@@ -149,7 +149,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p010-t227 pages=10-11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 177 | Prévention de l’exclusion et insertion des personnes vulnérables | 1 048 260 577 | 1 042 000 000 |  | 1 045 480 577 | 992 987 942 |  |
 | › 01 | Prévention de l’exclusion | 60 237 474 | 57 998 274 |  | 60 237 474 | 57 998 274 |  |
@@ -344,7 +344,7 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 <!-- tableau id=p019-t254 pages=19 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion |  | 57 998 274 | 57 998 274 |  |
 | 02 | Actions en faveur des plus vulnérables |  | 905 021 298 | 905 021 298 |  |
@@ -358,7 +358,7 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 <!-- tableau id=p019-t426 pages=19 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion |  | 57 998 274 | 57 998 274 |  |
 | 02 | Actions en faveur des plus vulnérables |  | 855 789 240 | 855 789 240 |  |
@@ -377,7 +377,7 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 <!-- tableau id=p020-t255 pages=20 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion |  | 60 237 474 | 60 237 474 |  |
 | 02 | Actions en faveur des plus vulnérables |  | 788 825 175 | 788 825 175 |  |
@@ -392,7 +392,7 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 <!-- tableau id=p020-t454 pages=20 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion |  | 60 237 474 | 60 237 474 |  |
 | 02 | Actions en faveur des plus vulnérables |  | 788 825 175 | 788 825 175 |  |
@@ -434,7 +434,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p022-t321 pages=22 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 120203 | Exonération des allocations, indemnités et prestations d’assistance et d’assurance (Impôt sur le revenu) | 20 | 20 | 20 |
@@ -446,7 +446,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p022-t473 pages=22 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 070202 | Dégrèvement d’office en faveur des bénéficiaires du RMI (Taxe d’habitation) | 326 | 350 | 372 |
@@ -460,7 +460,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p022-t626 pages=22-24 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 110201 | Réduction d’impôt au titre des dons (Impôt sur le revenu) | 820 | 880 | 820 |
@@ -526,7 +526,7 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion | 57 998 274 | 57 998 274 |
 | 02 | Actions en faveur des plus vulnérables | 905 021 298 | 855 789 240 |
@@ -1043,7 +1043,7 @@ Précisions méthodologiques : L’indicateur mesure le taux de liquidation des 
 <!-- tableau id=p048-t221 pages=48 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion |  | 57 998 274 | 57 998 274 |  | 57 998 274 | 57 998 274 |
 | 02 | Actions en faveur des plus vulnérables |  | 905 021 298 | 905 021 298 |  | 855 789 240 | 855 789 240 |
@@ -1549,7 +1549,7 @@ Le présent programme bénéficie du soutien du programme « Conduite et soutien
 <!-- tableau id=p068-t254 pages=68 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Expérimentation du revenu de solidarité active (nouveau) | 2 500 000 | 22 500 000 | 25 000 000 |  |
 | 02 | Autres expériences en matière sociale et d’économie sociale | 500 000 | 14 500 000 | 15 000 000 |  |
@@ -1562,7 +1562,7 @@ Le présent programme bénéficie du soutien du programme « Conduite et soutien
 <!-- tableau id=p068-t408 pages=68 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Expérimentation du revenu de solidarité active (nouveau) | 2 500 000 | 22 500 000 | 25 000 000 |  |
 | 02 | Autres expériences en matière sociale et d’économie sociale | 500 000 | 14 500 000 | 15 000 000 |  |
@@ -1580,7 +1580,7 @@ Le présent programme bénéficie du soutien du programme « Conduite et soutien
 <!-- tableau id=p069-t255 pages=69 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Expérimentation du revenu de solidarité active |  |  |  |  |
 | 02 | Autres expériences en matière sociale et d’économie sociale | 960 000 | 10 092 500 | 11 052 500 |  |
@@ -1592,7 +1592,7 @@ Le présent programme bénéficie du soutien du programme « Conduite et soutien
 <!-- tableau id=p069-t401 pages=69 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Expérimentation du revenu de solidarité active |  |  |  |  |
 | 02 | Autres expériences en matière sociale et d’économie sociale | 960 000 | 10 092 500 | 11 052 500 |  |
@@ -1628,7 +1628,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p071-t236 pages=71 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Expérimentation du revenu de solidarité active (nouveau) | 25 000 000 | 25 000 000 |
 | 02 | Autres expériences en matière sociale et d’économie sociale (nouveau) | 15 000 000 | 15 000 000 |
@@ -1789,7 +1789,7 @@ Rapport entre le nombre de projets faisant l’objet d’une évaluation positiv
 <!-- tableau id=p079-t221 pages=79 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Expérimentation du revenu de solidarité active |  | 25 000 000 | 25 000 000 |  | 25 000 000 | 25 000 000 |
 | 02 | Autres expériences en matière sociale et d’économie sociale |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
@@ -2092,7 +2092,7 @@ communes, Caisses d’allocations familiales (CAF), associations…) ;
 <!-- tableau id=p090-t254 pages=90 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents |  | 23 000 000 | 23 000 000 |  |
 | 02 | Soutien en faveur des familles monoparentales |  | 1 020 000 000 | 1 020 000 000 |  |
@@ -2105,7 +2105,7 @@ communes, Caisses d’allocations familiales (CAF), associations…) ;
 <!-- tableau id=p090-t421 pages=90 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents |  | 23 000 000 | 23 000 000 |  |
 | 02 | Soutien en faveur des familles monoparentales |  | 1 020 000 000 | 1 020 000 000 |  |
@@ -2123,7 +2123,7 @@ communes, Caisses d’allocations familiales (CAF), associations…) ;
 <!-- tableau id=p091-t255 pages=91 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents |  | 25 879 005 | 25 879 005 |  |
 | 02 | Soutien en faveur des familles monoparentales |  | 909 464 110 | 909 464 110 |  |
@@ -2136,7 +2136,7 @@ communes, Caisses d’allocations familiales (CAF), associations…) ;
 <!-- tableau id=p091-t421 pages=91 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents |  | 25 879 005 | 25 879 005 |  |
 | 02 | Soutien en faveur des familles monoparentales |  | 909 464 110 | 909 464 110 |  |
@@ -2154,7 +2154,7 @@ communes, Caisses d’allocations familiales (CAF), associations…) ;
 <!-- tableau id=p092-t255 pages=92 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents | 37 380 | 25 174 574 | 25 211 954 |
 | 02 | Soutien en faveur des familles monoparentales |  | 874 175 766 | 874 175 766 |
@@ -2167,7 +2167,7 @@ communes, Caisses d’allocations familiales (CAF), associations…) ;
 <!-- tableau id=p092-t421 pages=92 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents |  | 21 155 694 | 21 155 694 |
 | 02 | Soutien en faveur des familles monoparentales |  | 874 175 766 | 874 175 766 |
@@ -2205,7 +2205,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p094-t321 pages=94-95 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 100202 | Abattement en faveur des contribuables ayant des enfants mariés à charge du fait de leur rattachement au foyer fiscal (Impôt sur le revenu) | 5 | 5 | 5 |
@@ -2258,7 +2258,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p095-t517 pages=95-96 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 110109 | Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d’invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d’invalidité (Impôt sur le revenu) | 90 | 90 | 100 |
@@ -2302,7 +2302,7 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 <!-- tableau id=p097-t236 pages=97 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents | 23 000 000 | 23 000 000 |
 | 02 | Soutien en faveur des familles monoparentales | 1 020 000 000 | 1 020 000 000 |
@@ -2593,7 +2593,7 @@ Moyenne nationale majorée de 20 % relative au ratio moyens alloués (financemen
 <!-- tableau id=p109-t221 pages=109 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents |  | 23 000 000 | 23 000 000 |  | 23 000 000 | 23 000 000 |
 | 02 | Soutien en faveur des familles monoparentales |  | 1 020 000 000 | 1 020 000 000 |  | 1 020 000 000 | 1 020 000 000 |
@@ -3026,7 +3026,7 @@ dans l’année rapporté au nombre d’entrées en ESAT de l’année
 <!-- tableau id=p126-t254 pages=126 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Évaluation et orientation personnalisée des personnes handicapées |  |  | 14 096 351 | 14 096 351 |  |
 | 02 | Incitation à l’activité professionnelle |  |  | 2 343 159 164 | 2 343 159 164 |  |
@@ -3042,7 +3042,7 @@ dans l’année rapporté au nombre d’entrées en ESAT de l’année
 <!-- tableau id=p126-t467 pages=126 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Évaluation et orientation personnalisée des personnes handicapées |  |  | 14 096 351 | 14 096 351 |  |
 | 02 | Incitation à l’activité professionnelle |  |  | 2 343 159 164 | 2 343 159 164 |  |
@@ -3063,7 +3063,7 @@ dans l’année rapporté au nombre d’entrées en ESAT de l’année
 <!-- tableau id=p127-t255 pages=127 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Évaluation et orientation personnalisée des personnes handicapées |  |  | 14 667 770 | 14 667 770 |  |
 | 02 | Incitation à l’activité professionnelle |  |  | 2 272 300 000 | 2 272 300 000 |  |
@@ -3079,7 +3079,7 @@ dans l’année rapporté au nombre d’entrées en ESAT de l’année
 <!-- tableau id=p127-t467 pages=127 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Évaluation et orientation personnalisée des personnes handicapées |  |  | 14 667 770 | 14 667 770 |  |
 | 02 | Incitation à l’activité professionnelle |  |  | 2 272 300 000 | 2 272 300 000 |  |
@@ -3100,7 +3100,7 @@ dans l’année rapporté au nombre d’entrées en ESAT de l’année
 <!-- tableau id=p128-t255 pages=128 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Évaluation et orientation personnalisée des personnes handicapées | 387 401 |  | 37 418 305 | 37 805 706 |
 | 02 | Incitation à l’activité professionnelle | 5 488 648 |  | 2 156 957 043 | 2 162 445 691 |
@@ -3116,7 +3116,7 @@ dans l’année rapporté au nombre d’entrées en ESAT de l’année
 <!-- tableau id=p128-t467 pages=128 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Évaluation et orientation personnalisée des personnes handicapées |  |  | 31 600 652 | 31 600 652 |
 | 02 | Incitation à l’activité professionnelle |  |  | 2 153 601 248 | 2 153 601 248 |
@@ -3164,7 +3164,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p130-t321 pages=130-131 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 100105 | Déduction des avantages en nature consentis en l’absence d’obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable (Impôt sur le revenu) | 2 | 1 | 1 |
@@ -3228,7 +3228,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p132-t143 pages=132 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 050101 | Exonération en faveur des personnes âgées ou de condition modeste (Taxe foncière sur les propriétés bâties) | 265 | 278 | 291 |
@@ -3250,7 +3250,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p132-t452 pages=132-133 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 110214 | Réduction d’impôt au titre de l’emploi, par les particuliers, d’un salarié à domicile sans condition particulière jusqu’aux revenus 2006 et, à compter des revenus 2007, pour les seuls contribuables n’exerçant pas une activité professionnelle ou demandeurs d’emploi depuis moins de trois mois (Impôt sur le revenu) | 2060 | 2100 | 1040 |
@@ -3311,7 +3311,7 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 <!-- tableau id=p134-t236 pages=134 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Évaluation et orientation personnalisée des personnes handicapées | 14 096 351 | 14 096 351 |
 | 02 | Incitation à l’activité professionnelle | 2 343 159 164 | 2 343 159 164 |
@@ -3671,7 +3671,7 @@ Précisions méthodologiques : Le réseau des antennes ALMA (« Allô maltraitan
 <!-- tableau id=p149-t221 pages=149 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Évaluation et orientation personnalisée des personnes handicapées |  | 14 096 351 | 14 096 351 |  | 14 096 351 | 14 096 351 |
 | 02 | Incitation à l’activité professionnelle |  | 2 343 159 164 | 2 343 159 164 |  | 2 343 159 164 | 2 343 159 164 |
@@ -4206,7 +4206,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p167-t254 pages=167 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 50 000 000 |  |
 | 02 | Aide médicale de l’Etat | 413 000 000 |  |
@@ -4219,7 +4219,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p167-t413 pages=167 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 50 000 000 |  |
 | 02 | Aide médicale de l’Etat | 413 000 000 |  |
@@ -4237,7 +4237,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p168-t255 pages=168 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 114 660 000 |  |
 | 02 | Aide médicale de l’Etat | 233 480 000 |  |
@@ -4250,7 +4250,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p168-t413 pages=168 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 114 660 000 |  |
 | 02 | Aide médicale de l’Etat | 233 480 000 |  |
@@ -4268,7 +4268,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p169-t255 pages=169 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 294 901 | 323 532 651 | 323 827 552 |
 | 02 | Aide médicale de l’Etat | 46 540 | 236 097 105 | 236 143 645 |
@@ -4281,7 +4281,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p169-t413 pages=169 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 293 733 | 323 532 651 | 323 826 384 |
 | 02 | Aide médicale de l’Etat | 42 130 | 235 944 311 | 235 986 441 |
@@ -4317,7 +4317,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p171-t321 pages=171-172 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 120117 | Exonération des indemnités et prestations servies aux victimes d’accidents du travail et de maladies professionnelles (Impôt sur le revenu) | 900 | 800 | 850 |
@@ -4365,7 +4365,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p173-t236 pages=173 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 50 000 000 | 50 000 000 |
 | 02 | Aide médicale de l’Etat | 413 000 000 | 413 000 000 |
@@ -4674,7 +4674,7 @@ Précisions méthodologiques : suivi mensuel de l'évolution des délais de paie
 <!-- tableau id=p183-t221 pages=183 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
 | 02 | Aide médicale de l’Etat |  | 413 000 000 | 413 000 000 |  | 413 000 000 | 413 000 000 |
@@ -5083,7 +5083,7 @@ Le programme 137 intègre, d’autre part, les crédits permettant le fonctionne
 <!-- tableau id=p198-t254 pages=198 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès des femmes aux responsabilités et à la prise de décision |  |  | 725 000 | 725 000 |  |
 | 02 | Égalité professionnelle |  |  | 5 791 018 | 5 791 018 |  |
@@ -5098,7 +5098,7 @@ Le programme 137 intègre, d’autre part, les crédits permettant le fonctionne
 <!-- tableau id=p198-t446 pages=198 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès des femmes aux responsabilités et à la prise de décision |  |  | 725 000 | 725 000 |  |
 | 02 | Égalité professionnelle |  |  | 5 791 018 | 5 791 018 |  |
@@ -5118,7 +5118,7 @@ Le programme 137 intègre, d’autre part, les crédits permettant le fonctionne
 <!-- tableau id=p199-t255 pages=199 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès des femmes aux responsabilités et à la prise de décision |  |  | 881 164 | 881 164 |  |
 | 02 | Égalité professionnelle |  |  | 5 604 494 | 5 604 494 | 340 000 |
@@ -5133,7 +5133,7 @@ Le programme 137 intègre, d’autre part, les crédits permettant le fonctionne
 <!-- tableau id=p199-t446 pages=199 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès des femmes aux responsabilités et à la prise de décision |  |  | 881 164 | 881 164 |  |
 | 02 | Égalité professionnelle |  |  | 5 604 494 | 5 604 494 | 340 000 |
@@ -5153,7 +5153,7 @@ Le programme 137 intègre, d’autre part, les crédits permettant le fonctionne
 <!-- tableau id=p200-t255 pages=200 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès des femmes aux responsabilités et à la prise de décision |  | 8 598 |  | 638 590 | 647 188 |
 | 02 | Égalité professionnelle |  | 17 341 |  | 5 150 374 | 5 167 715 |
@@ -5168,7 +5168,7 @@ Le programme 137 intègre, d’autre part, les crédits permettant le fonctionne
 <!-- tableau id=p200-t446 pages=200 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès des femmes aux responsabilités et à la prise de décision |  |  |  | 640 175 | 640 175 |
 | 02 | Égalité professionnelle |  |  |  | 5 161 871 | 5 161 871 |
@@ -5216,7 +5216,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
 <!-- tableau id=p202-t333 pages=202-203 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 110203 | Crédit d’impôt pour frais de garde des enfants âgés de moins de 6 ans (Impôt sur le revenu) | 350 | 800 | 800 |
@@ -5261,7 +5261,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p204-t236 pages=204 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Accès des femmes aux responsabilités et à la prise de décision | 725 000 | 725 000 |
 | 02 | Égalité professionnelle | 5 791 018 | 5 791 018 |
@@ -5636,7 +5636,7 @@ Précisions méthodologiques :
 <!-- tableau id=p216-t221 pages=216 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès des femmes aux responsabilités et à la prise de décision |  | 725 000 | 725 000 |  | 725 000 | 725 000 |
 | 02 | Égalité professionnelle |  | 5 791 018 | 5 791 018 |  | 5 791 018 | 5 791 018 |
@@ -5700,7 +5700,7 @@ Le GVT positif (ou effet de carrière) est estimé à 1,97 % en 2008, ce qui rep
 <!-- tableau id=p217-t386 pages=217 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 05 | Soutien du programme égalité entre les hommes et les femmes | 200 |
 | Total |  | 200 |
@@ -6177,7 +6177,7 @@ production et de la bonne répartition des principales ressources attendues des 
 <!-- tableau id=p232-t254 pages=232 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major de l’administration sanitaire et sociale | 37 396 046 | 15 088 200 | 3 758 795 | 56 243 041 |  |
 | 02 | Statistiques, études et recherche | 19 953 646 | 13 351 317 | 1 000 000 | 34 304 963 | 281 000 |
@@ -6207,7 +6207,7 @@ production et de la bonne répartition des principales ressources attendues des 
 <!-- tableau id=p233-t254 pages=233 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major de l’administration sanitaire et sociale | 37 396 046 | 15 088 200 | 3 758 795 | 56 243 041 |  |
 | 02 | Statistiques, études et recherche | 19 953 646 | 13 351 317 | 1 000 000 | 34 304 963 | 281 000 |
@@ -6239,7 +6239,7 @@ production et de la bonne répartition des principales ressources attendues des 
 <!-- tableau id=p234-t255 pages=234 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major de l’administration sanitaire et sociale | 37 590 844 | 17 711 642 | 435 135 | 4 932 222 | 60 669 843 |  |
 | 02 | Statistiques, études et recherche | 18 593 833 | 12 165 707 | 1 192 151 | 993 459 | 32 945 150 | 281 000 |
@@ -6269,7 +6269,7 @@ production et de la bonne répartition des principales ressources attendues des 
 <!-- tableau id=p235-t254 pages=235 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major de l’administration sanitaire et sociale | 37 590 844 | 17 711 642 | 435 135 | 4 932 222 | 60 669 843 |  |
 | 02 | Statistiques, études et recherche | 18 593 833 | 12 165 707 | 1 192 151 | 993 459 | 32 945 150 | 281 000 |
@@ -6334,7 +6334,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p237-t236 pages=237 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | État-major de l’administration sanitaire et sociale | 56 243 041 | 56 243 041 |
 | 02 | Statistiques, études et recherche | 34 304 963 | 34 304 963 |
@@ -6709,7 +6709,7 @@ Précisions méthodologiques : Les coûts d’exploitation concernent les dépen
 <!-- tableau id=p250-t221 pages=250 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major de l’administration sanitaire et sociale | 37 396 046 | 18 846 995 | 56 243 041 | 37 396 046 | 18 846 995 | 56 243 041 |
 | 02 | Statistiques, études et recherche | 19 953 646 | 14 351 317 | 34 304 963 | 19 953 646 | 14 351 317 | 34 304 963 |
@@ -6821,7 +6821,7 @@ Le GVT positif (ou effet de carrière) est estimé à 1,48% en 2008, ce qui repr
 <!-- tableau id=p253-t472 pages=253 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | État-major de l’administration sanitaire et sociale | 491 |
 | 02 | Statistiques, études et recherche | 332 |

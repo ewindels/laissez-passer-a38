@@ -145,7 +145,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique |  |  |  |  |  |  |
 |  |  | 1.464.705.143 | 1.793.965.537 | 285.600 | 1.618.005.143 | 1.642.974.537 | 285.600 |
@@ -188,7 +188,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique |  |  |  |  |  |  |
 | › |  | 1.464.705.143 | 1.793.965.537 | 285.600 | 1.618.005.143 | 1.642.974.537 | 285.600 |
@@ -246,7 +246,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 5.784.102 |  |  | 5.784.102 | 0 |
 | 02 | Prospective des systèmes de forces | 16.931.251 | 26.043.465 |  | 4.585.500 | 47.560.216 | 105.600 |
@@ -270,7 +270,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t529 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 4.570.379 |  |  | 4.570.379 | 0 |
 | 02 | Prospective des systèmes de forces | 16.931.251 | 19.301.886 |  | 4.582.500 | 40.815.637 | 105.600 |
@@ -938,7 +938,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p026-t125 pages=26 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales)** |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales)** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  |  |  | 1.281 | 1.293 |  | \+12 |  | 104.742.840 |
 | Catégorie B (personnels civils titulaires et non titulaires) |  |  |  | 998 | 999 |  | \+1 |  | 53.354.394 |
@@ -1130,7 +1130,7 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 51
 <!-- tableau id=p030-t171 pages=30 -->
 Les principales mesures générales affectant le programme se décomposent comme suit :
 
-| Mesures générales | Mesures générales | Montant (en milliers d'euros) |
+| Mesures générales | + | Montant (en milliers d'euros) |
 | --- | --- | --- |
 | Valeur du point fonction publique 53,711 euros (progressions de 1,8% par rapport au montant prévu par la LFI pour 2005) |  | 3 307 |
 | Réforme de la grille des agents de catégorie C intervenue au 1er octobre 2005 |  | 105 |
@@ -1878,7 +1878,7 @@ Diplomatie de défense
 <!-- tableau id=p047-t136 pages=47 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique |  | 4.570.379 | 0 | \+6.637.825 | 11.208.204 |
 | Prospective des systèmes de forces |  | 40.815.637 | 0 | \+4.472.854 | 45.288.491 |
@@ -1947,7 +1947,7 @@ La contribution de ce programme est calculée selon les modalités précisées d
 <!-- tableau id=p050-t244 pages=50-51 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite |  |  |  |  |  |  |
 |  | des opérations | 628.476.114 | 66.739.868 | 55.694.000 | 114.641.595 | 865.551.577 |  |
@@ -2015,7 +2015,7 @@ Autorisations d’engagement
 <!-- tableau id=p051-t598 pages=51-53 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 Planification des moyens et conduite des opérations |  | 628.476.114 | 64.028.482 | 48.955.000 | 114.493.595 | 855.953.191 |  |
 | › 01-10 Définition du cadre d’emploi |  | 65.438.450 | 14.580.776 |  |  | 80.019.226 |  |
@@ -2088,7 +2088,7 @@ Crédits de paiement
 <!-- tableau id=p054-t174 pages=54 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite |  |  |  |  |  |  |
 |  | des opérations | 375.851.943 | 17.123.010 | 37.648.111 |  | 430.623.064 |  |
@@ -2107,7 +2107,7 @@ Autorisations d’engagement
 <!-- tableau id=p054-t386 pages=54 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite |  |  |  |  |  |  |
 |  | des opérations | 375.851.943 | 19.263.010 | 36.148.111 |  | 431.263.064 |  |
@@ -3296,7 +3296,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 <!-- pied-page: 80 -->
 
 <!-- tableau id=p080-t078 pages=80 -->
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ouvriers de l’Etat |  |  | 25.745 | 25.481 | -264 | 1.202.424.437 |
 | Officiers |  |  | 31.454 | 31.481 | \+27 | 2.820.818.827 |
@@ -3489,7 +3489,7 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 26
 <!-- tableau id=p084-t154 pages=84 -->
 Les principales mesures générales affectant le programme se décomposent comme suit :
 
-| Mesures générales | Mesures générales | Montant › (en milliers d'euros) |
+| Mesures générales | + | Montant › (en milliers d'euros) |
 | --- | --- | --- |
 | Valeur du point fonction publique 53,711 euros (progression de 1,8% par rapport au montant prévu par la LFI pour 2005) |  | 126 690 |
 | Réforme de la grille des agents de catégorie C intervenue au 1er octobre 2005 |  | 30 651 |
@@ -6271,7 +6271,7 @@ Surcoûts liés aux opérations intérieures
 <!-- tableau id=p141-t136 pages=141 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations |  | 855.953.191 | \+34.756.707 | \+12.704.156 | 903.414.054 |
 | Préparation des forces terrestres |  | 9.292.188.830 | \+83.416.098 | \+876.620.726 | 10.252.225.654 |
@@ -6354,7 +6354,7 @@ Les crédits du programme « Soutien de la politique de défense » reversés su
 <!-- tableau id=p144-t244 pages=144 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144.380.785 | 12.234.645 |  | 265.000 | 156.880.430 | 19.400.000 |
 | 02 | Fonction de contrôle | 31.241.058 | 1.394.534 |  |  | 32.635.592 | 2.350.000 |
@@ -6375,7 +6375,7 @@ Autorisations d’engagement
 <!-- tableau id=p144-t487 pages=144 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144.380.785 | 11.262.753 |  | 265.000 | 155.908.538 | 19.400.000 |
 | 02 | Fonction de contrôle | 31.241.058 | 1.314.546 |  |  | 32.555.604 | 2.350.000 |
@@ -7179,7 +7179,7 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 66
 <!-- tableau id=p161-t154 pages=161 -->
 Les principales mesures générales affectant le programme se décomposent comme suit :
 
-| Mesures générales | Mesures générales | Montant › (en milliers d'euros) |
+| Mesures générales | + | Montant › (en milliers d'euros) |
 | --- | --- | --- |
 | Valeur du point fonction publique 53,711 euros (progressions de 1,8% par rapport au montant prévu par la LFI pour 2005) |  | 5 638 |
 | Réforme de la grille des agents de catégorie C intervenue au 1er octobre 2005 |  | 147 |
@@ -7224,7 +7224,7 @@ Les principales mesures catégorielles relatives aux statuts qui affectent le pr
 <!-- tableau id=p162-t392 pages=162 -->
 Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit :
 
-| Mesures catégorielles relatives au régime indemnitaire | Mesures catégorielles relatives au régime indemnitaire | Montant (en milliers d'euros ) |
+| Mesures catégorielles relatives au régime indemnitaire | + | Montant (en milliers d'euros ) |
 | --- | --- | --- |
 | Personnel civil dont : Revalorisation de l'indemnité forfaitaire pour travaux supplémentaires (IFTS) et de la prime de rendement des agents de catégorie A et B d'administration centrale Revalorisation de l'indemnité forfaitaire pour travaux supplémentaires (IFTS) des services déconcentrés Revalorisation de l'indemnité d'administration et de technicité (IAT) d'administration centrale Personnel militaire dont : Revalorisation de l'ICM au taux non logé Prime de haute technicité D’autres mesures catégorielles pourront être mises en œuvre en 2006 en fonction des disponibilités budgétaires |  | 2 531 343 |
 |  | Total | 2 874 |
@@ -7741,7 +7741,7 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 <!-- tableau id=p172-t407 pages=172 -->
 Utilisation des crédits de paiements au titre de l'année 2006
 
-| Paiements sur AE ouvertes antérieurement à 2006 | Paiements sur AE ouvertes antérieurement à 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
+| Paiements sur AE ouvertes antérieurement à 2006 | + | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 170,98 |  | 170,98 |  | AE | 30,27 |  | 30,27 |
 | TOTAL |  |  |  |  | TOTAL |  |  |  |  |
@@ -7823,7 +7823,7 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 <!-- tableau id=p173-t456 pages=173 -->
 Utilisation des crédits de paiements au titre de l'année 2006
 
-| Paiements sur AE ouvertes antérieurement à 2006 | Paiements sur AE ouvertes antérieurement à 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
+| Paiements sur AE ouvertes antérieurement à 2006 | + | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 49,78 |  | 49,78 |  | AE | 30,05 |  | 30,05 |
 | TOTAL |  |  |  |  | TOTAL |  |  |  |  |
@@ -7896,7 +7896,7 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 <!-- tableau id=p174-t506 pages=174 -->
 Utilisation des crédits de paiements au titre de l'année 2006
 
-| Paiements sur AE ouvertes antérieurement à 2006 | Paiements sur AE ouvertes antérieurement à 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
+| Paiements sur AE ouvertes antérieurement à 2006 | + | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 84,08 |  | 84,08 |  | AE | 3,40 |  | 3,40 |
 | TOTAL |  |  |  |  | TOTAL |  |  |  |  |
@@ -7966,7 +7966,7 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 <!-- tableau id=p175-t453 pages=175 -->
 Utilisation des crédits de paiements au titre de l'année 2006
 
-| Paiements sur AE ouvertes antérieurement à 2006 | Paiements sur AE ouvertes antérieurement à 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
+| Paiements sur AE ouvertes antérieurement à 2006 | + | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 67,54 |  | 67,54 |  | AE | 3,51 |  | 3,51 |
 | TOTAL |  |  |  |  | TOTAL |  |  |  |  |
@@ -8424,7 +8424,7 @@ Coûts synthétiques
 <!-- tableau id=p184-t241 pages=184 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 5.052.078 | 5.029.078 | 7.209.991 | 6.848.991 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -8496,7 +8496,7 @@ PRÉPARATION ET EMPLOI DES FORCES
 <!-- tableau id=p186-t136 pages=186 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage |  | 155.908.538 | 0 | -59.486.538 | 96.422.000 |
 | Fonction de contrôle |  | 32.555.604 | 0 | -32.555.604 | 0 |
@@ -8596,7 +8596,7 @@ Les crédits de cette action sont ventilés au prorata des effectifs des actions
 <!-- tableau id=p190-t244 pages=190-192 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante |  |  |  |  |  |
 |  | interarmées | 0 | 392.007.606 | 1.866.404.629 | 2.258.412.235 | 1.000.000 |
@@ -9986,7 +9986,7 @@ Volontaires
 <!-- tableau id=p219-t182 pages=219 -->
 Les principales mesures générales affectant le programme se décomposent comme suit :
 
-| Mesures générales | Mesures générales | Montant (en milliers d'euros) |
+| Mesures générales | + | Montant (en milliers d'euros) |
 | --- | --- | --- |
 | Valeur du point fonction publique 53,711 euros (progressions de 1,8% par rapport au montant prévu par la LFI pour 2005) |  | 6 579 |
 | Réforme de la grille des agents de catégorie C intervenue au 1er octobre 2005 |  | 102 |
@@ -15411,7 +15411,7 @@ Systèmes acoustiques et de guerre des mines : Thales, DCN.
 <!-- pied-page: 311 -->
 
 <!-- tableau id=p311-t078 pages=311 -->
-| Années | Années | >2005 | 2005 | 2006 | 2007 | 2008 | Ap 2008 | Cible totale |
+| Années | + | >2005 | 2005 | 2006 | 2007 | 2008 | Ap 2008 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CMD Panther STD 2 | Commande |  |  | 16 |  |  |  | 16 |
 | › | Livraison |  |  |  |  | 1 | 15 | 16 |
@@ -16033,7 +16033,7 @@ M2000N-K3 : Le marché principal est passé en co-traitance à Dassault Aviation
 <!-- tableau id=p322-t236 pages=322 -->
 2.2 Echéancier commandes-livraisons (s'il y a lieu)
 
-| Années | Années | av 2003 | 2003 | 2004 | 2005 | 2006 | Cible totale |
+| Années | + | av 2003 | 2003 | 2004 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Commande |  |  |  |  | 11 | 11 |
 | C 135 |  |  |  |  |  |  |  |
@@ -18484,7 +18484,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- tableau id=p364-t241 pages=364 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 2.003.939 | 2.003.939 |  |  |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -18606,7 +18606,7 @@ SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 <!-- tableau id=p367-t136 pages=367 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Équipement de la composante interarmées |  | 1.894.726.761 | \+215.079.768 | \+20.751.480 | 2.130.558.009 |
 | Équipement des forces terrestres |  | 1.770.068.140 | \+200.929.154 | \+20.836.901 | 1.991.834.195 |

@@ -776,7 +776,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p032-t405 pages=32 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 730233 | Taux de 10 % applicable aux abonnements souscrits pour recevoir des services de télévision Assiette et taux Bénéficiaires 2020 : 82 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2019 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-b octies | 335 | 350 | 370 |
 | 730305 | Taux de 2,10 % applicable aux publications de presse Assiette et taux Bénéficiaires 2020 : 1550 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1976 - Dernière modification : 2009 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 298 septies | 144 | 152 | 161 |
@@ -795,7 +795,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 <!-- tableau id=p033-t150 pages=33 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 090110 | Exonération en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes Cotisation foncière des entreprises Bénéficiaires 2020 : 5556 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1458 bis | 5 | 5 | 5 |
 | 040110 | Exonération de cotisation sur la valeur ajoutée en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes Cotisation sur la valeur ajoutée des entreprises Bénéficiaires 2020 : 1891 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1458 bis, 1586 ter | 5 | 3 | 3 |
@@ -807,7 +807,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p033-t418 pages=33 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 720203 | Exonération des publications des collectivités publiques et des organismes à but non lucratif Exonérations Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1976 - Dernière modification : 1976 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 298 duodecies | 1 | 1 | 1 |
 | Total |  | 1 | 1 | 1 |
@@ -818,7 +818,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 <!-- tableau id=p033-t591 pages=33 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 090110 | Exonération en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes Cotisation foncière des entreprises Bénéficiaires 2020 : 5556 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1458 bis | 5 | 5 | 5 |
 | 040110 | Exonération de cotisation sur la valeur ajoutée en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes Cotisation sur la valeur ajoutée des entreprises Bénéficiaires 2020 : 1891 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1458 bis, 1586 ter | 5 | 3 | 3 |
@@ -1844,7 +1844,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p065-t425 pages=65-66 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 320129 | Crédit d'impôt pour dépenses de production d'oeuvres audiovisuelles Modalités particulières d'imposition Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2004 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 220 sexies, 220 F | 148 | 140 | 140 |
 | 320140 | Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutive Modalités particulières d'imposition Bénéficiaires 2020 : 54 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2008 - Dernière modification : 2020 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2024 - code général des impôts : 220 quaterdecies, 220 Z bis, 223 O-1-z | 73 | 77 | 97 |

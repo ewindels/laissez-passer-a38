@@ -2433,7 +2433,7 @@ Dans le PLF pour 2019, la fiscalité transférée aux collectivités territorial
 <!-- tableau id=p093-t317 pages=93 -->
 Ces évaluations confirment le caractère dynamique de la fiscalité transférée de LFI à LFI, comme l’illustre le tableau ci-dessous.
 
-| Evolution de la fiscalité transférée | Evolution de la fiscalité transférée | LFI › 2012 | LFI › 2013 | LFI › 2014 | LFI › 2015 | LFI › 2016 | LFI › 2017 | LFI › 2018 | PLF › 2019 |
+| Evolution de la fiscalité transférée | + | LFI › 2012 | LFI › 2013 | LFI › 2014 | LFI › 2015 | LFI › 2016 | LFI › 2017 | LFI › 2018 | PLF › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fiscalité transférée au titre de l'acte I de la décentralisation | Droit départemental d'enregistrement et taxe de publicité foncière (Départements - Hors DMTO-RTP) | 8 147 | 7 880 | 8 085 | 7 779 | 7 924 | 9 159 | 10 263 | 10 658 |
 |  | Cartes grises - (régions - décentralisation acte I) | 1 925 | 1 988 | 2 051 | 2 062 | 2 140 | 2 174 | 2 244 | 2 300 |

@@ -1961,7 +1961,7 @@ Les crédits votés sont en baisse de 20 % sur la période. En sciences du vivan
 <!-- tableau id=p108-t510 pages=108 -->
 Tableau n° 23 : évolution des crédits en LFI 2014-2020 par action
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+| Numéro et intitulé de l’action | + | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Recherche duale en sciences du vivant | 11 508 299 | 11 808 299 | 7 630 000 | 7 775 100 | 7 940 000 | 7 850 566 | 6 350 566 |
 | 2 | Recherche duale en sciences et techniques de l’information et de la communication | 3 405 888 | 3 511 888 | 6 299 000 | 6 349 900 | 6 698 031 | 8 891 343 | 4 891 343 |

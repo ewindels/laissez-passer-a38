@@ -7761,7 +7761,7 @@ Le montant des crédits ainsi consacrés à la protection et à la sécurité de
 ## PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p226-t235 pages=226 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire Bénéficiaires 2019 : 2227679 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1992 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater F | 170 | 205 | 202 |
 | 120109 | Exonération du salaire des apprentis et des gratifications versées aux stagiaires versées à compter du 12 juillet 2014 Bénéficiaires 2019 : (nombre non déterminé) Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1977 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81 bis | 540 | 550 | 415 |

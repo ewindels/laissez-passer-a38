@@ -95,7 +95,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
+| Programme | + | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Charge de la dette et trésorerie de l’État | Ministre de l’économie, des finances et de | 39 191 000 000 |  | 39 191 000 000 |  |
 |  | (crédits évaluatifs) | l’industrie |  |  |  |  |
@@ -112,7 +112,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 | Charge de la dette et trésorerie ’ de lÉtat (crédits évaluatifs) | 39 028 600 000 | 39 191 000 000 |  | 39 028 600 000 | 39 191 000 000 |  |
 | › 01 | Dette négociable | 38 977 600 000 | 39 185 000 000 |  | 38 977 600 000 | 39 185 000 000 |  |
@@ -252,7 +252,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’Etat | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’Etat | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 39 185 000 000 |  |
 | 02 | Dette non négociable | 6 000 000 |  |
@@ -265,7 +265,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p016-t403 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’Etat | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’Etat | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 39 185 000 000 |  |
 | 02 | Dette non négociable | 6 000 000 |  |
@@ -283,7 +283,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’Etat | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’Etat | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 38 977 600 000 |  |
 | 02 | Dette non négociable | 30 000 000 |  |
@@ -296,7 +296,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p017-t402 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’Etat | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’Etat | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 38 977 600 000 |  |
 | 02 | Dette non négociable | 30 000 000 |  |
@@ -331,7 +331,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 39 185 000 000 | 39 185 000 000 |
 | 02 | Dette non négociable | 6 000 000 | 6 000 000 |
@@ -1485,7 +1485,7 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 <!-- tableau id=p060-t255 pages=60 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 5 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 24 000 000 |  |
@@ -1505,7 +1505,7 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 <!-- tableau id=p060-t523 pages=60 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 5 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 24 000 000 |  |
@@ -1530,7 +1530,7 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 <!-- tableau id=p061-t255 pages=61 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 600 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 5 300 000 |  |
@@ -1550,7 +1550,7 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 <!-- tableau id=p061-t522 pages=61 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 600 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 5 300 000 |  |
@@ -1590,7 +1590,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p063-t236 pages=63 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 5 500 000 | 5 500 000 |
 | 02 | Soutien au domaine social, logement, santé | 24 000 000 | 24 000 000 |
@@ -1844,7 +1844,7 @@ Précisions méthodologiques : Rapport entre la somme des chiffres d’affaires 
 <!-- tableau id=p074-t221 pages=74 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 5 500 000 | 5 500 000 |  | 5 500 000 | 5 500 000 |
 | 02 | Soutien au domaine social, logement, santé |  | 24 000 000 | 24 000 000 |  | 24 000 000 | 24 000 000 |
@@ -2225,7 +2225,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p087-t255 pages=87 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 143 231 000 |  |
 | 02 | Instruments de financement du logement | 5 769 000 |  |
@@ -2237,7 +2237,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p087-t398 pages=87 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 143 231 000 |  |
 | 02 | Instruments de financement du logement | 5 769 000 |  |
@@ -2254,7 +2254,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p088-t255 pages=88 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 191 060 000 |  |
 | 02 | Instruments de financement du logement | 8 940 000 |  |
@@ -2266,7 +2266,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p088-t398 pages=88 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 191 060 000 |  |
 | 02 | Instruments de financement du logement | 8 940 000 |  |
@@ -2299,7 +2299,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p090-t254 pages=90-91 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100112 | Déduction des cotisations versées au titre de l’épargne retraite individuelle et facultative ( PERP ) | 370 | 450 | 450 |
 | 110205 | Réduction d’impôt au titre de certaines primes d’assurances | 20 | 10 | 10 |
@@ -2352,7 +2352,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p092-t236 pages=92 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 143 231 000 | 1 143 231 000 |
 | 02 | Instruments de financement du logement | 5 769 000 | 5 769 000 |
@@ -2577,7 +2577,7 @@ Précisions méthodologiques : Source des données : Rapport annuel de la CDC. M
 <!-- tableau id=p101-t221 pages=101 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement |  | 1 143 231 000 | 1 143 231 000 |  | 1 143 231 000 | 1 143 231 000 |
 | 02 | Instruments de financement du logement |  | 5 769 000 | 5 769 000 |  | 5 769 000 | 5 769 000 |
@@ -2882,7 +2882,7 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 <!-- tableau id=p113-t255 pages=113 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 230 000 000 |  |
 | Totaux 230 000 000 |  |  |  |
@@ -2893,7 +2893,7 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 <!-- tableau id=p113-t386 pages=113 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 230 000 000 |  |
 | Totaux 230 000 000 |  |  |  |
@@ -2909,7 +2909,7 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 <!-- tableau id=p114-t255 pages=114 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 237 000 000 |  |
 | Totaux 237 000 000 |  |  |  |
@@ -2920,7 +2920,7 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 <!-- tableau id=p114-t385 pages=114 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 237 000 000 |  |
 | Totaux 237 000 000 |  |  |  |
@@ -2952,7 +2952,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p116-t236 pages=116 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 230 000 000 | 230 000 000 |
 | Totaux |  | 230 000 000 | 230 000 000 |
@@ -2992,7 +2992,7 @@ Caisse Nationale de Prévoyance (CNP) et 80 % pour les contrats souscrits auprè
 <!-- tableau id=p119-t221 pages=119 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères |  | 230 000 000 | 230 000 000 |  | 230 000 000 | 230 000 000 |
 | Totaux |  |  | 230 000 000 | 230 000 000 |  | 230 000 000 | 230 000 000 |

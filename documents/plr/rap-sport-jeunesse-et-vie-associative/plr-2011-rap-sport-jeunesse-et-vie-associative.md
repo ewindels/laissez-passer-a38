@@ -445,7 +445,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | Prévision LFI 2010 | 2 841 000 |  | 13 343 500 | 16 184 500 | 32 184 500 |
 | + |  | Consommation 2010 | 4 658 850 | 432 041 | 29 272 713 |  | 34 363 604 |
@@ -464,7 +464,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p020-t464 pages=20 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | Prévision LFI 2010 | 2 841 000 |  | 13 343 500 | 16 184 500 | 32 184 500 |
 | + |  | Consommation 2010 | 4 788 650 | 0 | 29 116 130 |  | 33 904 780 |
@@ -488,7 +488,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p021-t377 pages=21 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 33 916 980 |
 | 02 | Développement du sport de haut niveau | 341 696 784 |
@@ -646,7 +646,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p025-t342 pages=25 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 160205 | Exonération, dans la limite de 14,5 % d’un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs | 16 | 15 | 16 |
 |  | Impôt sur le revenu |  |  |  |
@@ -677,7 +677,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p026-t236 pages=26 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 36 120 387 | 35 983 402 | 156 643 396 | 33 916 980 | 161 635 864 |
 | 02 | Développement du sport de haut niveau | 136 315 377 | 148 996 472 | 233 007 682 | 341 696 784 | 430 750 058 |
@@ -2907,7 +2907,7 @@ L’année 2011, déclarée Année européenne du volontariat et du bénévolat 
 <!-- tableau id=p086-t255 pages=86 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative (libellé modifié) | Prévision LFI 2010 | 655 000 |  | 11 595 400 | 12 250 400 | 12 250 400 |
 | + |  | Consommation 2010 | 24 967 066 |  | 22 224 445 |  | 47 191 511 |
@@ -2924,7 +2924,7 @@ L’année 2011, déclarée Année européenne du volontariat et du bénévolat 
 <!-- tableau id=p086-t452 pages=86 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative (libellé modifié) | Prévision LFI 2010 | 655 000 |  | 11 595 400 | 12 250 400 | 12 250 400 |
 | + |  | Consommation 2010 | 25 021 134 |  | 22 467 572 |  | 47 488 706 |
@@ -2946,7 +2946,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p087-t377 pages=87 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Développement de la vie associative (libellé modifié) | 10 747 122 |
 | 02 | Actions en faveur de la jeunesse et de l’éducation populaire (libellé modifié) | 124 646 087 |
@@ -3078,7 +3078,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p091-t342 pages=91-92 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (13)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 1 000 | 1 000 | 1 080 |
 | › | Impôt sur le revenu |  |  |  |
@@ -3166,7 +3166,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (13)
 <!-- tableau id=p093-t221 pages=93 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 920101 | Exonération de taxe sur la publicité télévisée sur les messages passés pour le compte d’oeuvres d’utilité publique à l’occasion de grandes campagnes nationales | nc | nc | nc |
 | › | Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications électroniques |  |  |  |
@@ -3188,7 +3188,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p094-t236 pages=94 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative (libellé modifié) | 12 779 370 | 12 838 285 | 19 232 261 | 10 747 122 | 17 410 741 |
 | 02 | Actions en faveur de la jeunesse et de l’éducation populaire (libellé modifié) | 77 665 397 | 78 008 546 | 115 661 963 | 124 646 087 | 163 887 402 |

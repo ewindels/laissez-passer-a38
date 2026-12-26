@@ -229,7 +229,7 @@ L’exécution 2013 de la mission Engagements financiers de l’Etat s’établi
 <!-- tableau id=p010-t335 pages=10 -->
 Exécution de la mission Engagements financiers de l’Etat
 
-| M€ | M€ | PGM 117 | PGM 114 | PGM 145 | PGM 168 | PGM 336 | PGM 338 | Mission |
+| M€ | + | PGM 117 | PGM 114 | PGM 145 | PGM 168 | PGM 336 | PGM 338 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | AE | 46 895 | 207,9 | 724,7 | 181 | 0 | 1 617 | 49 625,6 |
 | › | CP | 46 895 | 207,9 | 724,6 | 181 | 6 523 | 1 617 | 56 149,0 |
@@ -418,7 +418,7 @@ Les mises en réserve réglementaire opérées sur le périmètre de la mission 
 <!-- tableau id=p017-t264 pages=17 -->
 Mise en réserve réglementaire - mission Engagements financiers de l’Etat
 
-| M€ | M€ | PGM 145 | PGM 168 | Ensemble |
+| M€ | + | PGM 145 | PGM 168 | Ensemble |
 | --- | --- | --- | --- | --- |
 | LFI | AE | 724,7 | 181 | 905,7 |
 | › | CP | 724,6 | 181 | 905,6 |
@@ -524,7 +524,7 @@ Entre 2009 et 2013, l’exécution du programme 114 – Appels en garantie de l�
 <!-- tableau id=p021-t252 pages=21 -->
 Exécution du programme 114 – Appels en garantie de l’Etat, par actions
 
-| € | € | Exécution 2009 | Exécution 2010 | Exécution 2011 | Exécution Exécution 2012 2013 | Exécution Exécution 2012 2013 |
+| € | + | Exécution 2009 | Exécution 2010 | Exécution 2011 | Exécution Exécution 2012 2013 | Exécution Exécution 2012 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 0 | 0 | 0 | 0 | 0 |
 | 01. agriculture et environnement |  |  |  |  |  |  |
@@ -716,7 +716,7 @@ Le programme 145 – Epargne comprend deux actions, l’une à portée général
 <!-- tableau id=p029-t191 pages=29 -->
 Exécution du programme 145 – Epargne, par actions
 
-| € | € | Exécution 2009 | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 |
+| € | + | Exécution 2009 | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 1 156 440 684 | 1 332 453 981 | 692 640 632 | 650 133 061 | 572 794 565 |
 | 01. épargne logement |  |  |  |  |  |  |
@@ -1323,7 +1323,7 @@ Source : Cour des Comptes, direction générale du Trésor
 <!-- tableau id=p056-t233 pages=56 -->
 Annexe n°5 : Evolution des encours des principales garanties octroyées
 
-| Action Encours au 31.12 (M€) | Action Encours au 31.12 (M€) | 2009 | 2010 | 2011 | 2012 2013 | 2012 2013 |
+| Action Encours au 31.12 (M€) | + | 2009 | 2010 | 2011 | 2012 2013 | 2012 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Garanties de protection des épargnants (1) | 307 019 | 313 693 | 339 417 | 394 422 | 415 515 |
 | 05 | Fonds européen de stabilité financière | n/a | 1 066 | 7 336 | 58 143 | 70 362 |
@@ -1566,7 +1566,7 @@ Source : NEB 2012, RAP 2012, PAP 2013, PAP 2014 et direction générale du Trés
 <!-- tableau id=p065-t243 pages=65 -->
 Annexe n°13 : Indicateurs de performance du programme 145
 
-| Indicateur | Indicateur | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Cible Réalisé 2013 2013 | Cible Réalisé 2013 2013 | Cible 2015 |
+| Indicateur | + | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Cible Réalisé 2013 2013 | Cible Réalisé 2013 2013 | Cible 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1 | Pourcentage des ressources centralisées au fonds d’épargne et employées au financement du logement social et de la politique de la ville (%) | 56,4 | 65,3 | 65,4 | 58,7 | entre 65 et 80 | 62 | entre 65 et 80 |
 |  | Part de l’encours des prêts sur fonds d’épargne consacrée au financement du programme du logement social et de la politique de la ville (%) | n/a | 89,8 | 88,8 | 87,3 | >= 90 | 87 | >= 90 |
@@ -1588,7 +1588,7 @@ Source : NEB 2012, RAP 2012, PAP 2014
 <!-- tableau id=p066-t243 pages=66 -->
 Annexe n°14 : Indicateurs de performance du programme 336
 
-| Indicateur | Indicateur | Réalisé 2011 | Réalisé 2012 | Cible Réalisé 2013 2013 | Cible Réalisé 2013 2013 | Cible 2015 |
+| Indicateur | + | Réalisé 2011 | Réalisé 2012 | Cible Réalisé 2013 2013 | Cible Réalisé 2013 2013 | Cible 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1.1 | Taux de revues positives | n/a | 100 | 100 | 100 | 100 |
 | 1.2 | Taux de mesures « observées » | n/a | 92 |  | 64,1 |  |

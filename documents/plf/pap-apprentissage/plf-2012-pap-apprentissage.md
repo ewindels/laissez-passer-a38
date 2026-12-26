@@ -236,7 +236,7 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 <!-- tableau id=p015-t254 pages=15 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | Total |  | 200 000 000 |  |
@@ -247,7 +247,7 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 <!-- tableau id=p015-t380 pages=15 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | Total |  | 200 000 000 |  |
@@ -349,7 +349,7 @@ Les données relatives à ce second critère sont fournies par la direction de l
 <!-- tableau id=p021-t221 pages=21 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
 | Total |  |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
@@ -585,7 +585,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p030-t236 pages=30 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 | 355 000 000 |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 | 5 000 000 |
@@ -709,7 +709,7 @@ Le renseignement de cet indicateur implique que l’ensemble des bilans d’exé
 <!-- tableau id=p034-t221 pages=34 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage |  | 355 000 000 | 355 000 000 |  | 355 000 000 | 355 000 000 |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
@@ -980,7 +980,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p045-t236 pages=45 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % | 10 000 000 | 10 000 000 |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 5 000 000 | 5 000 000 |
@@ -1113,7 +1113,7 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif pr
 <!-- tableau id=p050-t221 pages=50 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |

@@ -23998,7 +23998,7 @@ L’opération comprend notamment la maîtrise technique de la flotte Alphajet e
 <!-- tableau id=p532-t472 pages=532 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2022 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2022 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 | 17 |  |
 | › | Simulateurs FMS* | 2 | 2 | 2 |  |

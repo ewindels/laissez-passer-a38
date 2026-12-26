@@ -430,7 +430,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | Prévision LFI 2009 |  | 1 600 000 | 1 000 000 |  | 2 600 000 | 2 600 000 |
 | + |  | Consommation 2009 |  | 725 320 |  |  |  | 725 320 |
@@ -449,7 +449,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p020-t464 pages=20 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | Prévision LFI 2009 |  | 1 600 000 | 1 000 000 |  | 2 600 000 | 2 600 000 |
 | + |  | Consommation 2009 |  | 666 671 |  |  |  | 666 671 |
@@ -473,7 +473,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p021-t377 pages=21 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | 2 623 175 |
 | 02 | Garantie de l’exercice du droit d’asile | 471 012 612 |
@@ -627,7 +627,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | 2 894 031 | 2 803 733 | 32 266 322 | 2 623 175 | 32 635 364 |
 | 02 | Garantie de l’exercice du droit d’asile | 456 132 142 | 456 502 357 | 470 015 286 | 471 012 612 | 485 081 218 |
@@ -1038,7 +1038,7 @@ Le nombre d’ETP au 31/12/2010 correspond aux effectifs rémunérés en PSOP.
 <!-- tableau id=p034-t516 pages=34 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 04 | Soutien | 615 | 579 |
 | Total Transferts de gestion |  | 615 | 579 |
@@ -2234,7 +2234,7 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 <!-- tableau id=p066-t254 pages=66 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI 2010 | 15 000 000 |  |  | 15 000 000 | 20 360 000 |
 | + |  | Consommation 2010 | 18 609 451 |  | 5 237 886 | 23 847 337 |  |
@@ -2255,7 +2255,7 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 <!-- tableau id=p066-t521 pages=66 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI 2010 | 15 000 000 |  |  | 15 000 000 | 20 360 000 |
 | + |  | Consommation 2010 | 18 609 451 |  | 5 237 886 | 23 847 337 |  |
@@ -2281,7 +2281,7 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 <!-- tableau id=p067-t255 pages=67 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI 2009 | 10 303 592 |  |  | 10 303 592 | 15 673 592 |
 | + |  | Consommation 2009 | 4 700 000 |  | 3 789 979 |  | 8 489 979 |
@@ -2300,7 +2300,7 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 <!-- tableau id=p067-t484 pages=67 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI 2009 | 10 303 592 |  |  | 10 303 592 | 15 673 592 |
 | + |  | Consommation 2009 | 4 700 000 |  | 3 618 787 |  | 8 318 787 |
@@ -2324,7 +2324,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p068-t377 pages=68 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | 23 847 336 |
 | 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | 62 041 996 |
@@ -2454,7 +2454,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p072-t342 pages=72 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120208 | Exonération d’impôt sur le revenu de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -2475,7 +2475,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p073-t236 pages=73 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | 23 847 337 | 23 847 337 | 26 732 344 | 23 847 336 | 26 749 111 |
 | 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | 61 624 868 | 61 418 128 | 65 767 769 | 62 041 996 | 66 554 342 |
@@ -2628,7 +2628,7 @@ Durée moyenne d’instruction d’un dossier de naturalisation : le délai moye
 <!-- tableau id=p078-t221 pages=78 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI |  | 15 000 000 | 20 360 000 |  | 15 000 000 | 20 360 000 |
 | + |  | Consommation |  | 23 847 337 | 23 847 337 |  | 23 847 337 | 23 847 337 |

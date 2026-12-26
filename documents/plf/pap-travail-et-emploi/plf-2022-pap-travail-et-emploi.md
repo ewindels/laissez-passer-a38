@@ -1302,7 +1302,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p038-t425 pages=38 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 720106 | Exonération des associations intermédiaires conventionnées, visées à l'article L. 5132-7 du code du travail dont la gestion est désintéressée Exonérations Bénéficiaires 2020 : 650 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1987 - Dernière modification : 1998 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 261-7-1° bis | 87 | 95 | 100 |
 | Total |  | 87 | 95 | 100 |
@@ -3545,7 +3545,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p097-t425 pages=97-98 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d'impôt au titre de l'emploi d'un salarié à domicile Calcul de l'impôt Bénéficiaires 2020 : 4229258 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2006 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 sexdecies-1 à 4 | 4 958 | 4 700 | 4 850 |
 | 120146 | Exonération de l’impôt sur le revenu, sous certaines conditions et limites, des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019 Traitements, salaires, pensions et rentes viagères Bénéficiaires 2020 : (nombre non déterminé) Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2018 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81 quater | 1 879 | 2 091 | 1 667 |
@@ -5469,7 +5469,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p153-t425 pages=153-154 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 10% pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations Assiette et taux Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1968 - Dernière modification : 2013 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-a bis | 385 | 425 | 449 |
 | 120111 | Exonération de la participation des employeurs au financement des titres-restaurant Traitements, salaires, pensions et rentes viagères Bénéficiaires 2020 : 4400000 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1967 - Dernière modification : 2019 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-19° | 420 | 420 | 420 |

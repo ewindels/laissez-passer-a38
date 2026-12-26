@@ -263,7 +263,7 @@ Les partenariats avec Bpifrance sont traités directement par l'échelon central
 <!-- tableau id=p013-t142 pages=13 -->
 COHÉSION DES TERRITOIRES
 
-| En M€ | En M€ | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
+| En M€ | + | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MINISTERE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES |  |  |  |  |  |  |  |
 | Mission Politique des territoires |  |  |  |  |  |  |  |
@@ -323,7 +323,7 @@ En 2020, les crédits consacrés à la PAT sont en baisse et 2,9 M€ d’AE ont
 <!-- tableau id=p015-t142 pages=15 -->
 TRANSITION ÉCOLOGIE ET SOLIDAIRE
 
-| En M€ | En M€ |  | Exécution 2019 › AE | Exécution 2019 | Exécution 2019 › CP |  | LFI 2020 › AE | LFI 2020 | LFI 2020 › CP |  | PLF 2021 › AE | PLF 2021 | PLF 2021 › CP |
+| En M€ | + |  | Exécution 2019 › AE | Exécution 2019 | Exécution 2019 › CP |  | LFI 2020 › AE | LFI 2020 | LFI 2020 › CP |  | PLF 2021 › AE | PLF 2021 | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 4,94 |  | 1,20 |  | 0,00 |  | 4,72 |  | 0,00 |  | 2,12 |  |
 |  | 1. Actions destinées spécifiquement aux PME |  | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |
@@ -631,7 +631,7 @@ D’après l’enquête trimestrielle de la Banque de France auprès des entrepr
 <!-- tableau id=p025-t114 pages=25 -->
 Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
 
-| % | % | 2017 | 2018 | 2019 |
+| % | + | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | TPE | Crédit de trésorerie | 67 | 69 | 71 |
 | › | Crédit d’investissement | 83 | 85 | 88 |
@@ -672,7 +672,7 @@ Les taux d’accès des entreprises aux crédits de trésorerie se replient au p
 Les taux d’obtention des crédits d’investissement diminuent légèrement tout en se maintenant à un niveau élevé. En effet, au premier trimestre 2020, 92 % des PME (vs. 97 % au T4 2019), 85 % des TPE (vs. 88 % au T4 2019) et 94 % des ETI (vs. 98 % au T4 2019) obtiennent en totalité ou à plus de 75 % les financements souhaités.
 
 <!-- tableau id=p026-t164 pages=26 -->
-| % | % | Obtention de nouveaux crédits en totalité ou à plus de 75% › T1 2020 | Demande de nouveaux crédits › T1 2020 |
+| % | + | Obtention de nouveaux crédits en totalité ou à plus de 75% › T1 2020 | Demande de nouveaux crédits › T1 2020 |
 | --- | --- | --- | --- |
 | TPE | Crédit de trésorerie | 56 | 13 |
 | › | Crédit d’investissement | 85 | 8 |

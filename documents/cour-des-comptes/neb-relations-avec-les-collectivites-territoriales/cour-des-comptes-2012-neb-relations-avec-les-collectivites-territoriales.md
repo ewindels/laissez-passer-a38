@@ -208,7 +208,7 @@ La consommation s’élève à 2,72 Md€ en AE et 2,66 Md€ en CP. Elle est en
 <!-- tableau id=p009-t258 pages=9 -->
 Aperçu général de l’exécution des crédits en AE (en M€)
 
-| Programmes | Programmes | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
+| Programmes | + | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | 0119 | Concours financiers aux communes et groupements de communes | 815,28 | 817,27 | 766,77 |
 | 0120 | Concours financiers aux départements | 492,86 | 489,09 | 480,66 |
@@ -224,7 +224,7 @@ Aperçu général de l’exécution des crédits en AE (en M€)
 <!-- tableau id=p009-t455 pages=9 -->
 Aperçu général de l’exécution des crédits en CP (en M€)
 
-| Programmes | Programmes | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
+| Programmes | + | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | 0119 | Concours financiers aux communes et groupements de communes | 780,57 | 771,93 | 743,45 |
 | 0120 | Concours financiers aux départements | 492,86 | 485,13 | 480,67 |

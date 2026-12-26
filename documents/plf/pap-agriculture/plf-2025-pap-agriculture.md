@@ -1125,7 +1125,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p035-t427 pages=35-38 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (32)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 800229 | Tarif réduit (remboursement) pour les gazoles, les fiouls lourds et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers Produits énergétiques autres que les gaz naturels et les charbons Bénéficiaires 2023 : 138984 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2004 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des impositions sur les biens et les services : L. 312-60 et L. 312-61 | 1 135 | 1 135 | 1 135 |
 | 300101 | Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d'entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions Exonérations Bénéficiaires 2023 : 1026 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1948 - Dernière modification : 1983 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 207-1-2°, 3° et 3° bis | 168 | 191 | 191 |
@@ -1173,7 +1173,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (32)
 <!-- tableau id=p039-t151 pages=39 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 060102 | Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20 % Taxe foncière sur les propriétés non bâties Bénéficiaires 2023 : (nombre non déterminé) Entreprises et ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2005 - Dernière modification : 2005 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1394 B bis | 103 | 101 | 151 |
 | 060203 | Dégrèvement d'office jeunes agriculteurs Taxe foncière sur les propriétés non bâties Bénéficiaires 2023 : 50535 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1991 - Dernière modification : 2001 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1647-00 bis | 8 | 8 | 8 |
@@ -1189,7 +1189,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
 <!-- tableau id=p039-t613 pages=39-40 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 060102 | Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20 % Taxe foncière sur les propriétés non bâties Bénéficiaires 2023 : (nombre non déterminé) Entreprises et ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2005 - Dernière modification : 2005 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1394 B bis | 103 | 101 | 151 |
 | 060203 | Dégrèvement d'office jeunes agriculteurs Taxe foncière sur les propriétés non bâties Bénéficiaires 2023 : 50535 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1991 - Dernière modification : 2001 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1647-00 bis | 8 | 8 | 8 |

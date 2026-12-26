@@ -1055,7 +1055,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p035-t425 pages=35-37 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 130302 | Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine (immeubles bâtis) Revenus fonciers Bénéficiaires 2018 : (nombre non déterminé) Menages - Méthode de chiffrage : Simulation - Fiabilité : Bonne - Création : 1976 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 156-I-3° 1er alinéa,156 bis | 62 | 62 | 62 |
 | 580102 | Suppression du prélèvement de 20 % sur les capitaux décès lorsque le bénéficiaire est exonéré de droit de mutation à titre gratuit Prélèvement de 20% sur l'assurance vie Bénéficiaires 2018 : (nombre non déterminé) Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2005 - Dernière modification : 2013 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 795, 990 I-I, 795-0 A, 796-0 bis, 796-0 ter | 50 | 50 | 50 |
@@ -4204,7 +4204,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p124-t425 pages=124-125 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 730231 | Taux de 5,5 % applicable aux théâtres, cirques, concerts, spectacles de variété, sur les droits d’entrée dans les salles de cinéma et des parcs zoologiques Assiette et taux Bénéficiaires 2018 : 95.8 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 278-0 bis F, G et L | 475 | 486 | 501 |
 | 730230 | Taux de 10 % applicable aux foires, salons, expositions autorisés, jeux et manèges forains et visites de parcs à décors animés Assiette et taux Bénéficiaires 2018 : 52.9 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279 b bis et 279 b nonies | 220 | 220 | 225 |
@@ -4227,7 +4227,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
 <!-- tableau id=p125-t597 pages=125-126 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 110244 | Réduction d'impôt au titre des souscriptions en numéraire, réalisées entre le 1er janvier 2006 et le 31 décembre 2020, au capital de sociétés anonymes agréées ayant pour seule activité le financement d’oeuvres cinématographiques ou audiovisuelles Calcul de l'impôt Bénéficiaires 2018 : 74.66 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2006 - Dernière modification : 2017 - Dernière incidence budgétaire : 2021 - Fin du fait générateur : 2020 - code général des impôts : 199 unvicies | 29 | 29 | 29 |
 | 320121 | Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques Modalités particulières d'imposition Bénéficiaires 2018 : 3.19 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2003 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 220 sexies, 220 F | 169 | nc | nc |

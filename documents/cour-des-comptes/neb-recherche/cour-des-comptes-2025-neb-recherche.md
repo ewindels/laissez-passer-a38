@@ -731,7 +731,7 @@ UNE EXÉCUTION 2025 MARQUÉE PAR UNE DIMINUTION DES CRÉDITS PROGRAMMÉS SUR LA 
 <!-- tableau id=p027-t501 pages=27-28 -->
 Tableau n° 2 :  exécution budgétaire en AE/CP (en M€)
 
-| Programmes | Programmes | LFI | Crédits disponibles | Crédits consommés | Taux |
+| Programmes | + | LFI | Crédits disponibles | Crédits consommés | Taux |
 | --- | --- | --- | --- | --- | --- |
 | En AE |  |  |  |  |  |
 | 142 | Enseignement supérieur et recherche agricoles | 424,1 | 416,0 | 415,7 | 99,9% |
@@ -953,7 +953,7 @@ Le programme 142 est dans la même situation concernant les dix établissements 
 <!-- tableau id=p033-t325 pages=33 -->
 Tableau n° 4 : évolution et exécution du plafond d'emplois des ministères sur la période 2023-2025 et taux de vacance sous plafond (en ETPT et %)
 
-| Programme | Programme | 2023 | 2024 | 2025 |
+| Programme | + | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 |  | LFI | 2 832 | 2 845 | 2 845 |
 | 142 | Exécution | 2 813 | 2 838 | 2 844 |
@@ -979,7 +979,7 @@ En LFI 2025, le plafond d’emplois rémunérés par les opérateurs rattachés 
 <!-- tableau id=p034-t147 pages=34 -->
 Tableau n° 5 : évolution et exécution du plafond d'emplois des opérateurs 2023-2025 et taux de vacance sous plafond (en ETPT et %)
 
-| Programme | Programme | 2023 | 2024 | 2025 | Évolution 2024/2025 |
+| Programme | + | 2023 | 2024 | 2025 | Évolution 2024/2025 |
 | --- | --- | --- | --- | --- | --- |
 |  | LFI | 1 215 | 1 137 | 1 137 | 0 ETPT |
 | › 142 | Exécution | 1 085 | 1 101 | 1 105 | \+ 4 ETPT. |
@@ -1361,7 +1361,7 @@ Sur le programme, 8,1 M€ d’AE ont été engagées en 2025 (444,2 M€ en 202
 <!-- tableau id=p050-t322 pages=50 -->
 Tableau n° 9 : dépenses relatives au campus hospitalo-universitaire Grand-Paris-Nord sur le programme 150
 
-| En M€ | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
+| En M€ | + | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI (nette de réserve) | AE CP |  | 28,0 | 8,0 | 2,3 | 6,4 | 12,9 | 302,6 | 134,4 | 9,0 | 33,7 | 24,6 |
 | + |  |  |  | 12,5 |  | 3,5 | 11,2 | 12,1 | 55,7 | 65,7 | 98,1 | 154,9 |

@@ -942,7 +942,7 @@ En 2024, 312,3 M€ AE et 15,8 M€ CP ont été reportés de l’exercice 2023 
 <!-- tableau id=p050-t326 pages=50 -->
 suivi de l’exécution des dépenses relatives au Campus hospitalo-universitaire Grand-Paris-Nord sur le programme 150 - Formations supérieures
 
-| En M€ | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025* | 2026 | 2027 |
+| En M€ | + | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025* | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI (nette de la réserve) | AE CP |  | 28,0 | 8,0 | 2,3 | 6,4 | 12,9 | 302,6 | 134,4 | 9,0 | 33,7 | 24,6 |
 | + |  |  |  | 12,5 |  | 3,5 | 11,2 | 12,1 | 55,7 | 65,7 | 98,1 | 154,9 |

@@ -1484,7 +1484,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p048-t407 pages=48-49 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
 | 110103 | Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 74 ans titulaires de la carte du combattant et, à compter de 2021, pour les veuves de plus de 74 ans des personnes ayant bénéficié de la retraite du combattant Calcul de l'impôt Bénéficiaires 2019 : 884707 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1945 - Dernière modification : 2019 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 195-1-f, 195-6 | 531 | 550 | 540 |
 | 120126 | Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant et des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, ainsi que de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits Traitements, salaires, pensions et rentes viagères Bénéficiaires 2019 : 1493520 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1934 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-4° (a, b et c), 81-12° | 165 | 155 | 150 |
@@ -2985,7 +2985,7 @@ Avertissement Le niveau de fiabilité des chiffrages de dépenses fiscales dépe
 <!-- tableau id=p088-t399 pages=88 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant et des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, ainsi que de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits Traitements, salaires, pensions et rentes viagères Bénéficiaires 2019 : 1493520 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1934 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-4° (a, b et c), 81-12° | 165 | 155 | 150 |
 | Total |  | 165 | 155 | 150 |

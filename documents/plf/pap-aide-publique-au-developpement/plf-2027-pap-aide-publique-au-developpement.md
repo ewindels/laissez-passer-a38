@@ -807,7 +807,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p033-t427 pages=33 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 140308 | Prélèvement libératoire à taux réduit sur les produits de placement à revenus fixes abandonnés dans le cadre d'un mécanisme d'épargne solidaire Revenus de capitaux mobiliers Bénéficiaires 2025 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2007 - Dernière modification : 2007 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 125 A | 2 | 2 | 2 |
 | Coût total des dépenses fiscales |  | 2 | 2 | 2 |

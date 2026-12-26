@@ -1391,7 +1391,7 @@ Les cotisations et contributions dues par l’employeur ou l’apprenti sont cal
 <!-- tableau id=p043-t446 pages=43 -->
 Rémunération et assiette sociale des apprentis (cas de la France métropolitaine) :
 
-| Avant 18 ans | Avant 18 ans | De 18 à 20 ans | 21 ans et plus |
+| Avant 18 ans | + | De 18 à 20 ans | 21 ans et plus |
 | --- | --- | --- | --- |
 | 1re année d’apprentissage |  |  |  |
 | › Rémunération | 25 % du SMIC | 41 % du SMIC | 53 % du SMIC |

@@ -1069,7 +1069,7 @@ Quelle que soit la composante du rSa, la persistance de l’état observé croî
 <!-- tableau id=p045-t104 pages=45 -->
 Tableau 1.3 : Devenir en décembre 2010 du stock des individus adultes bénéficiaires du rSa activité seul en décembre 2009, selon leur âge
 
-| Âge de l’individu adulte bénéficiaire du rSa activité seul en décembre 2009 | Âge de l’individu adulte bénéficiaire du rSa activité seul en décembre 2009 | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa socle seul | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa socle et activité | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa activité seul | Situation du foyer du bénéficiaire en décembre 2010 › Pas de rSa | Situation du foyer du bénéficiaire en décembre 2010 › Pas de rSa | Total | Total |
+| Âge de l’individu adulte bénéficiaire du rSa activité seul en décembre 2009 | + | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa socle seul | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa socle et activité | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa activité seul | Situation du foyer du bénéficiaire en décembre 2010 › Pas de rSa | Situation du foyer du bénéficiaire en décembre 2010 › Pas de rSa | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Moins de 25 ans |  | 13 % |  | 5 % |  | 33 % |  | 49 % |  | 100 % |
 | › | 25 à 29 ans |  | 10 % |  | 4 % |  | 35 % |  | 51 % |  | 100 % |
@@ -2156,7 +2156,7 @@ La variation de gain financier entre le rSa et le RMI ou l’API dépend par ail
 <!-- tableau id=p089-t124 pages=89 -->
 a- Court terme (1)
 
-| SITUATION FAMILIALE DU MENAGE | SITUATION FAMILIALE DU MENAGE | REPRISE D’UN EMPLOI A … › Mi-temps › rSa majoré / API | REPRISE D’UN EMPLOI A … › Mi-temps › rSa / RMI | REPRISE D’UN EMPLOI A … › Temps plein › rSa majoré / API | REPRISE D’UN EMPLOI A … › Temps plein › rSa / RMI |
+| SITUATION FAMILIALE DU MENAGE | + | REPRISE D’UN EMPLOI A … › Mi-temps › rSa majoré / API | REPRISE D’UN EMPLOI A … › Mi-temps › rSa / RMI | REPRISE D’UN EMPLOI A … › Temps plein › rSa majoré / API | REPRISE D’UN EMPLOI A … › Temps plein › rSa / RMI |
 | --- | --- | --- | --- | --- | --- |
 | Célibataire inactif | Sans enfant | - | -29 | - | -205 |
 | › | 1 enfant | -20 | -20 | -138 | -207 |
@@ -2183,7 +2183,7 @@ a- Court terme (1)
 <!-- tableau id=p089-t454 pages=89 -->
 b- Moyen terme (1)
 
-| SITUATION FAMILIALE DU MENAGE | SITUATION FAMILIALE DU MENAGE | REPRISE D’UN EMPLOI A … › Mi-temps › rSa majoré / API | REPRISE D’UN EMPLOI A … › Mi-temps › rSa / RMI | REPRISE D’UN EMPLOI A … › Temps plein › rSa majoré / API | REPRISE D’UN EMPLOI A … › Temps plein › rSa / RMI |
+| SITUATION FAMILIALE DU MENAGE | + | REPRISE D’UN EMPLOI A … › Mi-temps › rSa majoré / API | REPRISE D’UN EMPLOI A … › Mi-temps › rSa / RMI | REPRISE D’UN EMPLOI A … › Temps plein › rSa majoré / API | REPRISE D’UN EMPLOI A … › Temps plein › rSa / RMI |
 | --- | --- | --- | --- | --- | --- |
 | Célibataire inactif | Sans enfant | - | 144 | - | 0 |
 | › | 1 enfant | 261 | 264 | 204 | 110 |

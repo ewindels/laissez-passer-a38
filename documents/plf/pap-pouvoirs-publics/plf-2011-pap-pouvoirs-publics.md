@@ -82,7 +82,7 @@ Récapitulation des crédits 8
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET ACTION
 
 <!-- tableau id=p008-t244 pages=8 -->
-| Numéro et intitulé de la dotation et de l’action | Numéro et intitulé de la dotation et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé de la dotation et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 501 | Présidence de la République | 112 533 700 | 112 298 700 |  | 112 533 700 | 112 298 700 |  |
 | › 01 | Présidence de la République | 112 533 700 | 112 298 700 |  | 112 533 700 | 112 298 700 |  |

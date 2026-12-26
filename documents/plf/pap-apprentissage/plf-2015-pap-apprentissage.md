@@ -282,7 +282,7 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- tableau id=p016-t254 pages=16 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 03 | Répartition régionale de la ressource consacrée au développement de l’apprentissage | 1 397 823 400 |  |
 |  | (nouveau) |  |  |
@@ -294,7 +294,7 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- tableau id=p016-t396 pages=16 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 03 | Répartition régionale de la ressource consacrée au développement de l’apprentissage | 1 397 823 400 |  |
 |  | (nouveau) |  |  |
@@ -355,7 +355,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t221 pages=19 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 | Répartition régionale de la ressource consacrée au développement de l’apprentissage |  | 1 397 823 400 | 1 397 823 400 |  | 1 397 823 400 | 1 397 823 400 |
 | Total |  |  | 1 397 823 400 | 1 397 823 400 |  | 1 397 823 400 | 1 397 823 400 |
@@ -519,7 +519,7 @@ Ces prévisions et cibles tiennent compte de l’objectif fixé dans le pacte de
 <!-- tableau id=p026-t254 pages=26 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage | 92 906 600 |  |
 |  | (nouveau) |  |  |
@@ -531,7 +531,7 @@ Ces prévisions et cibles tiennent compte de l’objectif fixé dans le pacte de
 <!-- tableau id=p026-t404 pages=26 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage | 92 906 600 |  |
 |  | (nouveau) |  |  |
@@ -563,7 +563,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p028-t221 pages=28 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage |  | 92 906 600 | 92 906 600 |  | 92 906 600 | 92 906 600 |
 | Total |  |  | 92 906 600 | 92 906 600 |  | 92 906 600 | 92 906 600 |

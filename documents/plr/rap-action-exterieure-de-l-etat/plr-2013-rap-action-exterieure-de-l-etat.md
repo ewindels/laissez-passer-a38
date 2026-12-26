@@ -1188,7 +1188,7 @@ L’optimisation de la politique des achats du MAE en lien avec le Service des A
 <!-- tableau id=p063-t255 pages=63 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | Prévision LFI 2012 | 55 197 600 | 19 207 595 |  | 2 420 000 |  | 76 825 195 | 76 825 195 |
 | + |  | Consommation 2012 | 58 213 922 | 16 698 149 |  | 2 343 494 |  |  | 77 255 565 |
@@ -1211,7 +1211,7 @@ L’optimisation de la politique des achats du MAE en lien avec le Service des A
 <!-- tableau id=p063-t510 pages=63 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | Prévision LFI 2012 | 55 197 600 | 19 207 595 |  | 2 420 000 |  | 76 825 195 | 76 825 195 |
 | + |  | Consommation 2012 | 58 213 922 | 17 035 391 |  | 2 347 994 |  |  | 77 597 307 |
@@ -1239,7 +1239,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p064-t377 pages=64 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 49 975 271 |
 | 02 | Action européenne | 120 257 774 |
@@ -1667,7 +1667,7 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 <!-- tableau id=p074-t610 pages=74 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 866 | 841 |
 | 02 | Action européenne | 107 | 74 |
@@ -3692,7 +3692,7 @@ France expertise internationale (FEI) L’objectif principal du contrat d’obje
 <!-- tableau id=p140-t255 pages=140 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI 2012 |  | 47 160 374 |  | 1 461 525 |  | 48 621 899 | 48 621 899 |
 | + |  | Consommation 2012 |  | 43 275 479 | 45 795 | 1 819 027 |  |  | 45 140 301 |
@@ -3715,7 +3715,7 @@ France expertise internationale (FEI) L’objectif principal du contrat d’obje
 <!-- tableau id=p140-t522 pages=140 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI 2012 |  | 47 160 374 |  | 1 461 525 |  | 48 621 899 | 48 621 899 |
 | + |  | Consommation 2012 |  | 43 104 077 | 49 981 | 2 678 795 |  |  | 45 832 853 |
@@ -3743,7 +3743,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p141-t377 pages=141 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Animation du réseau | 45 081 106 |
 | 02 | Coopération culturelle et promotion du français | 86 866 425 |
@@ -4152,7 +4152,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p150-t572 pages=150 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 06 | Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence" | 973 | 903 |
 | Total Transferts de gestion |  | 973 | 903 |
@@ -5992,7 +5992,7 @@ En administration centrale, le nombre de documents délivrés par ETPT en établ
 <!-- tableau id=p203-t255 pages=203 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2012 | 158 460 203 | 22 282 727 |  | 20 166 700 | 200 909 630 | 200 964 630 |
 | + |  | Consommation 2012 | 167 414 333 | 21 887 256 |  | 17 386 921 |  | 206 688 516 |
@@ -6011,7 +6011,7 @@ Consommations sur le titre 1 : 6
 <!-- tableau id=p203-t451 pages=203 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2012 | 158 460 203 | 22 282 727 |  | 20 166 700 | 200 909 630 | 200 964 630 |
 | + |  | Consommation 2012 | 167 414 333 | 23 643 182 |  | 17 387 203 |  | 208 444 724 |
@@ -6035,7 +6035,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p204-t377 pages=204 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 191 946 065 |
 | 02 | Accès des élèves français au réseau AEFE | 166 661 782 |
@@ -6366,7 +6366,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p211-t389 pages=211 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 2 541 | 2 490 |
 | 03 | Instruction des demandes de visa | 849 | 841 |

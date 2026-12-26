@@ -987,7 +987,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p037-t427 pages=37-39 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (26)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 800229 | Tarif réduit (remboursement ou application dès la facturation) pour les gazoles, les fiouls lourds et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers Produits énergétiques autres que les gaz naturels et les charbons Bénéficiaires 2025 : 102461 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2004 - Dernière modification : 2025 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des impositions sur les biens et les services : L. 312-60 et L. 312-61 | 2 288 | 1 719 | 1 719 |
 | 210316 | Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2025 : 37508 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2006 - Dernière modification : 2024 - Dernière incidence budgétaire : 2029 - Fin du fait générateur : 2028 - code général des impôts : 244 quater L, 199 ter K, 220 M, 223 O-1-n | 165 | 191 | 191 |
@@ -1029,7 +1029,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (26)
 <!-- tableau id=p040-t151 pages=40 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 060102 | Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 30 % Taxe foncière sur les propriétés non bâties Bénéficiaires 2025 : (nombre non déterminé) Parcelles - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2005 - Dernière modification : 2025 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1394 B bis | 100 | 151 | 151 |
 | 060203 | Dégrèvement d'office jeunes agriculteurs Taxe foncière sur les propriétés non bâties Bénéficiaires 2025 : 50080 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1991 - Dernière modification : 2001 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1647-00 bis | 7 | 7 | 7 |
@@ -1045,7 +1045,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
 <!-- tableau id=p040-t613 pages=40-41 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 060102 | Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 30 % Taxe foncière sur les propriétés non bâties Bénéficiaires 2025 : (nombre non déterminé) Parcelles - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2005 - Dernière modification : 2025 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1394 B bis | 100 | 151 | 151 |
 | 060203 | Dégrèvement d'office jeunes agriculteurs Taxe foncière sur les propriétés non bâties Bénéficiaires 2025 : 50080 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1991 - Dernière modification : 2001 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1647-00 bis | 7 | 7 | 7 |

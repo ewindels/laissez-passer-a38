@@ -363,7 +363,7 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2012 | 50 000 | 50 000 |
 | + |  | Consommation 2012 | 20 122 | 20 122 |
@@ -378,7 +378,7 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 <!-- tableau id=p019-t431 pages=19 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2012 | 50 000 | 50 000 |
 | + |  | Consommation 2012 | 19 622 | 19 622 |
@@ -678,7 +678,7 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 <!-- tableau id=p031-t255 pages=31 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -693,7 +693,7 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 <!-- tableau id=p031-t402 pages=31 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -928,7 +928,7 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 <!-- tableau id=p042-t254 pages=42 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | 0 | 0 |
 | 03 | Fonds de soutien à la filière automobile (nouveau) | 15 000 000 | 15 000 000 |
@@ -944,7 +944,7 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 <!-- tableau id=p042-t462 pages=42 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | 0 | 0 |
 | 03 | Fonds de soutien à la filière automobile (nouveau) | 15 000 000 | 15 000 000 |
@@ -965,7 +965,7 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 <!-- tableau id=p043-t255 pages=43 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -980,7 +980,7 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 <!-- tableau id=p043-t402 pages=43 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -1044,7 +1044,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p046-t221 pages=46 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile |  | 0 | 0 |  | 0 | 0 |
 | 03 | Fonds de soutien à la filière automobile (nouveau) |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |

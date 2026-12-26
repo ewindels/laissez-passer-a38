@@ -1264,7 +1264,7 @@ d'infrastructure M (debatpublic.fr). Voir également l’étude de Laurent Meuni
 <!-- tableau id=p051-t104 pages=51 -->
 Tableau n° 6 : Les cinq principales dépenses fiscales liées à l’énergie (en 2021)
 
-| Dépense fiscale | Dépense fiscale | Impôt concerné | Évaluation (Md€) |  | Émissions de CO 2 associées (Mt) | Soutien en €/tonne de CO 2 |
+| Dépense fiscale | + | Impôt concerné | Évaluation (Md€) |  | Émissions de CO 2 associées (Mt) | Soutien en €/tonne de CO 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | « Outre-mer » (DF 800401) : | Ancienne TICPE | 1,51 | 4132 |  | 377,5 |
 |  | Taxe spéciale sur la consommation appliquée à l’outre-mer |  |  |  |  |  |
@@ -2759,7 +2759,7 @@ Tableau n° 13 : Orientations de la SNBC en lien avec la fiscalité de l’éner
 <!-- pied-page: 116 -->
 
 <!-- tableau id=p116-t086 pages=116 -->
-| Orientations | Orientations | Points de vigilance | Indicateurs et suivi |  |
+| Orientations | + | Points de vigilance | Indicateurs et suivi |  |
 | --- | --- | --- | --- | --- |
 | visibilité nécessaire sur les politiques climatiques |  | - Veiller à la bonne utilisation des recettes générées par les taxes et les marchés carbone, en cohérence avec les objectifs du gouvernement en matière de finances publiques, qui peuvent ainsi financer les actions en faveur de la transition bas carbone et les politiques destinées à atténuer les impacts négatifs de la transition bas-carbone sur les acteurs ou sur l’économie en général. - accompagner les ménages modestes, les entreprises exposées à la concurrence | - Indicateur de « subventions » aux énergies fossiles (en Md€) (définition AIE, OCDE et FMI) - Périmètre des biens soumis pleinement à l’ETS ou à la composante carbone |  |
 | › ECO2 : assurer une transition juste pour tous |  |  |  | - Taux d’effort énergétique des ménages (par catégorie de ménages) |

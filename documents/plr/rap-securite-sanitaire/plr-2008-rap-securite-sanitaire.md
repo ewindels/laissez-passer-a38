@@ -343,7 +343,7 @@ l’application ERSEI (Évaluation des Risques Sanitaires dans les Études d’I
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2007 | 57 595 617 |  | 5 686 021 | 63 281 638 | 63 281 638 |
 | + |  | Consommation 2007 | 58 435 452 |  | 4 501 785 |  | 62 937 237 |
@@ -362,7 +362,7 @@ l’application ERSEI (Évaluation des Risques Sanitaires dans les Études d’I
 <!-- tableau id=p016-t476 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2007 | 57 595 617 |  | 5 686 021 | 63 281 638 | 63 281 638 |
 | + |  | Consommation 2007 | 57 297 839 | 1 158 | 4 945 285 |  | 62 244 282 |
@@ -386,7 +386,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p017-t377 pages=17 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 80 326 590 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 13 973 274 |
@@ -588,7 +588,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 78 987 404 | 79 133 718 | 144 938 948 | 80 326 590 | 147 053 785 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 66 156 628 | 43 614 798 | 68 383 316 | 13 973 274 | 39 088 812 |
@@ -2199,7 +2199,7 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 69 -->
 
 <!-- tableau id=p069-t154 pages=69 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | S’assurer que les conditions de production des |  |  | végétaux garantissent la santé |
 | › publique et la protection de l’environnement |  |  |  |  |  |
@@ -2232,7 +2232,7 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- tableau id=p070-t254 pages=70 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2008 |  | 8 093 006 | 0 | 7 171 874 | 15 264 880 | 15 264 880 |
 | + |  | Consommation 2008 |  | 8 057 797 | 9 215 943 | 11 854 289 | 29 128 029 |  |
@@ -2261,7 +2261,7 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- tableau id=p071-t254 pages=71 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2008 |  | 9 394 529 | 2 230 000 | 7 211 660 | 18 836 189 | 23 771 189 |
 | + |  | Consommation 2008 |  | 7 709 865 | 3 767 855 | 11 226 068 | 22 703 788 |  |
@@ -2292,7 +2292,7 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- tableau id=p072-t255 pages=72 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2007 |  | 13 785 516 | 611 715 | 1 000 000 | 15 397 231 | 16 001 231 |
 | + |  | Consommation 2007 |  | 6 458 847 | 2 659 338 | 12 128 138 |  | 21 246 323 |
@@ -2319,7 +2319,7 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- tableau id=p073-t254 pages=73 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2007 |  | 14 077 162 | 894 869 | 1 000 000 | 15 972 031 | 16 576 031 |
 | + |  | Consommation 2007 |  | 5 787 751 | 945 704 | 11 788 650 |  | 18 522 105 |
@@ -2348,7 +2348,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p074-t377 pages=74 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 11 462 579 |
 | 02 | Lutte contre les maladies animales et protection des animaux | 201 727 345 |
@@ -2531,7 +2531,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p078-t236 pages=78 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 29 128 029 | 22 703 788 | 65 877 567 | 11 462 579 | 53 696 641 |
 | 02 | Lutte contre les maladies animales et protection des animaux | 207 673 125 | 199 127 773 | 295 312 607 | 201 727 345 | 293 946 570 |
@@ -2838,7 +2838,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p087-t386 pages=87 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 5 012 | 4 818 |

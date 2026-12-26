@@ -199,7 +199,7 @@ Le régime de la TVA s’étend à partir de 2013 aux annonces des marchés publ
 <!-- tableau id=p011-t186 pages=11 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2012 | 2013 | Différence entre 2012 et 2013 |
+| Numéro des lignes et désignation des recettes | + | 2012 | 2013 | Différence entre 2012 et 2013 |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 198 790 794 | 218 550 000 | \+19 759 206 |
 | 7100 | Variation des stocks (production stockée) |  | 0 | 0 |
@@ -218,7 +218,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p011-t400 pages=11 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2012 | 2013 | Différence entre 2012 et 2013 |
+| Numéro des lignes et désignation des recettes | + | 2012 | 2013 | Différence entre 2012 et 2013 |
 | --- | --- | --- | --- | --- |
 | Reprise du résultat d’exploitation |  | 27 033 551 | 39 685 800 | \+12 652 249 |
 | 9800 | Dotations aux amortissements |  | 0 | 0 |
@@ -674,7 +674,7 @@ Il est recherché de faire progresser le chiffre d’affaires moyen des nouveaut
 <!-- tableau id=p027-t254 pages=27 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 645 172 | 3 165 419 | 38 810 591 |  |
 | 02 | Edition et information administrative | 59 400 125 | 8 835 000 | 68 235 125 |  |
@@ -686,7 +686,7 @@ Il est recherché de faire progresser le chiffre d’affaires moyen des nouveaut
 <!-- tableau id=p027-t387 pages=27 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 902 711 | 3 391 418 | 39 294 129 |  |
 | 02 | Edition et information administrative | 59 931 807 | 8 819 780 | 68 751 587 |  |
@@ -814,7 +814,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p031-t221 pages=31 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 6 949 598 | 31 860 993 | 38 810 591 | 6 949 598 | 32 344 531 | 39 294 129 |
 | 02 | Edition et information administrative | 27 996 118 | 40 239 007 | 68 235 125 | 27 996 118 | 40 755 469 | 68 751 587 |
@@ -886,7 +886,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p032-t406 pages=32 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Diffusion légale | 105 |
 | 02 | Edition et information administrative | 349 |
@@ -1538,7 +1538,7 @@ A la suite des nouvelles implantations à Metz et avenue de Ségur, les ratios o
 <!-- tableau id=p048-t254 pages=48 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 74 199 722 | 19 343 000 | 93 542 722 |  |
 | 02 | Promotion et distribution des publications | 9 387 953 |  | 9 387 953 |  |
@@ -1550,7 +1550,7 @@ A la suite des nouvelles implantations à Metz et avenue de Ségur, les ratios o
 <!-- tableau id=p048-t395 pages=48 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 74 641 729 | 20 500 993 | 95 142 722 |  |
 | 02 | Promotion et distribution des publications | 9 387 953 |  | 9 387 953 |  |
@@ -1665,7 +1665,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p052-t221 pages=52 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 36 771 608 | 56 771 114 | 93 542 722 | 36 771 608 | 58 371 114 | 95 142 722 |
 | 02 | Promotion et distribution des publications | 5 959 067 | 3 428 886 | 9 387 953 | 5 959 067 | 3 428 886 | 9 387 953 |
@@ -1756,7 +1756,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p053-t511 pages=53 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 277 |
 | 02 | Promotion et distribution des publications | 104 |

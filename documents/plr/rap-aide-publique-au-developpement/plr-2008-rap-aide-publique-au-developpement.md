@@ -323,7 +323,7 @@ Le programme 110 « Aide économique et financière au développement » partici
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | Prévision LFI 2007 |  | 1 159 787 395 |  | 1 159 787 395 | 1 159 787 395 |
 | + |  | Consommation 2007 |  | 1 079 416 080 |  |  | 1 079 416 080 |
@@ -340,7 +340,7 @@ Le programme 110 « Aide économique et financière au développement » partici
 <!-- tableau id=p016-t448 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | Prévision LFI 2007 |  | 639 120 150 | 1 547 245 | 640 667 395 | 640 667 395 |
 | + |  | Consommation 2007 |  | 624 956 416 |  |  | 624 956 416 |
@@ -362,7 +362,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p017-t377 pages=17 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | 14 826 911 |
 | 02 | Aide économique et financière bilatérale | 508 944 844 |
@@ -449,7 +449,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | 1 673 799 085 | 643 298 293 | 644 002 076 | 14 826 911 | 15 535 800 |
 | 02 | Aide économique et financière bilatérale | 408 168 265 | 173 713 784 | 175 707 834 | 508 944 844 | 510 953 364 |
@@ -2004,7 +2004,7 @@ La France a ainsi plus particulièrement concrétisé son engagement auprès des
 <!-- tableau id=p062-t254 pages=62 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau et coordination de l’aide au développement (libellé modifié) | Prévision LFI 2008 | 59 630 419 | 43 209 782 |  | 0 | 102 840 201 | 102 970 201 |
 | + |  | Consommation 2008 | 52 057 204 | 102 043 181 | 512 500 | -474 667 | 154 138 218 |  |
@@ -2031,7 +2031,7 @@ La France a ainsi plus particulièrement concrétisé son engagement auprès des
 <!-- tableau id=p063-t254 pages=63 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau et coordination de l’aide au développement (libellé modifié) | Prévision LFI 2008 | 59 630 419 | 43 209 782 |  | 0 | 102 840 201 | 102 970 201 |
 | + |  | Consommation 2008 | 52 057 204 | 50 724 437 | 512 500 | 0 | 103 294 141 |  |
@@ -2060,7 +2060,7 @@ La France a ainsi plus particulièrement concrétisé son engagement auprès des
 <!-- tableau id=p064-t255 pages=64 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau et coordination de l’aide au développement (libellé modifié) | Prévision LFI 2007 | 29 088 040 | 58 860 823 |  | 87 948 863 | 88 078 863 |
 | + |  | Consommation 2007 | 39 642 305 | 58 360 383 |  |  | 98 002 688 |
@@ -2082,7 +2082,7 @@ La France a ainsi plus particulièrement concrétisé son engagement auprès des
 <!-- tableau id=p064-t541 pages=64 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau et coordination de l’aide au développement (libellé modifié) | Prévision LFI 2007 | 29 088 040 | 58 860 823 |  | 87 948 863 | 88 078 863 |
 | + |  | Consommation 2007 | 39 642 305 | 59 456 493 |  |  | 99 098 798 |
@@ -2109,7 +2109,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p065-t377 pages=65 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Animation du réseau et coordination de l’aide au développement (libellé modifié) | 130 753 582 |
 | 02 | Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire (libellé modifié) | 50 776 044 |
@@ -2245,7 +2245,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p069-t236 pages=69 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau et coordination de l’aide au développement (libellé modifié) | 154 138 218 | 103 294 141 | 1 120 000 | 130 753 582 | 1 120 000 |
 | 02 | Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire (libellé modifié) | 26 300 377 | 151 949 371 | 200 153 791 | 50 776 044 | 113 916 845 |
@@ -2939,7 +2939,7 @@ La consommation des crédits du titre 2 s’établit à 96 % des crédits ouvert
 <!-- tableau id=p088-t611 pages=88 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Animation du réseau et coordination de l’aide au développement (libellé modifié) | 933 | 906 |
@@ -2959,7 +2959,7 @@ Dans le PAP, les dotations en ETP sont réparties par actions. Les outils de ges
 <!-- tableau id=p089-t137 pages=89 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | + | Effectifs gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (Effectifs physiques ou ETP) |  | 16 072 |
 | Effectifs gérants | 377 | 2,35 |
@@ -5315,7 +5315,7 @@ OBJECTIF 1 Promouvoir les actions de gestion concertée des flux migratoires et 
 <!-- tableau id=p137-t255 pages=137 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -5331,7 +5331,7 @@ OBJECTIF 1 Promouvoir les actions de gestion concertée des flux migratoires et 
 <!-- tableau id=p137-t424 pages=137 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -5352,7 +5352,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p138-t377 pages=138 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Aides multilatérales en faveur du codéveloppement (nouveau) | 6 525 000 |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine (nouveau) | 2 500 000 |
@@ -5467,7 +5467,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p141-t342 pages=141 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 100113 | Déduction plafonnée des sommes versées annuellement sur un compte épargne codéveloppement | - | 10 | ε |
 |  | Impôt sur le revenu |  |  |  |
@@ -5489,7 +5489,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p142-t236 pages=142 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides multilatérales en faveur du codéveloppement (nouveau) | 6 625 000 | 1 025 000 | 1 025 000 | 6 525 000 | 6 525 000 |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine (nouveau) | 2 500 000 | 1 250 000 | 1 250 000 | 2 500 000 | 2 500 000 |

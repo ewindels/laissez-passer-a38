@@ -2072,7 +2072,7 @@ Les crédits de titre 6 programmés ont pour vocation de couvrir la subvention a
 <!-- tableau id=p057-t538 pages=57-58 -->
 La prévision de fonds de concours (FDC) et attributions de produit (ADP) s'établit comme suit :
 
-| Nom et code du fonds | Nom et code du fonds | Titre | Objet | Montants AE=CP |
+| Nom et code du fonds | + | Titre | Objet | Montants AE=CP |
 | --- | --- | --- | --- | --- |
 | Transition numérique de l’Etat et modernisation de l’action publique (1-2-00588) | FDC | 2 | Financement dans le cadre du programme d'investissement d'avenir (PIA) porté par le Cour de cassation | 0 |
 | Opérations d’investissement des services judiciaires (1-2-00398) | FDC | 5 | Participations d'organismes publics ou privés à des opérations d'investissement immobilier des services judiciaires | 450 000 |
@@ -7469,7 +7469,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p197-t407 pages=197 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
 | 740102 | Franchise en base pour les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI Régimes particuliers Bénéficiaires 2019 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1990 - Dernière modification : 2011 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 293 B-III-1° | 15 | 16 | 16 |
 | 110308 | Décharge de paiement d'impôt sur le revenu en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Calcul de l'impôt Bénéficiaires 2019 : 1 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1691 ter | 0 | 0 | 0 |
@@ -7486,7 +7486,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 <!-- tableau id=p198-t150 pages=198 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2019 : 5 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2024 - Fin du fait générateur : 2023 - code général des impôts : 1691 ter | 0 | 0 | 0 |
 | Total |  |  |  |  |
@@ -7497,7 +7497,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p198-t343 pages=198 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2019 : 5 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2024 - Fin du fait générateur : 2023 - code général des impôts : 1691 ter | 0 | 0 | 0 |
 | Total |  |  |  |  |

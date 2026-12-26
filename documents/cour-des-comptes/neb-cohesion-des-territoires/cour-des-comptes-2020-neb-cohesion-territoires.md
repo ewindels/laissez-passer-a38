@@ -742,7 +742,7 @@ Le programme 162 connait un niveau d’exécution nettement amélioré en 2020 ;
 <!-- tableau id=p039-t339 pages=39 -->
 Tableau n° 4 : Taux d’exécution rapporté aux crédits disponibles en LFI
 
-| En M€ | En M€ | LFI 2019 | Taux 2019 | Solde en M€ | LFI 2020 | Taux 2020 | Solde en M€ |
+| En M€ | + | LFI 2019 | Taux 2019 | Solde en M€ | LFI 2020 | Taux 2020 | Solde en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 13 442,6 | 100,0% | 0,00 | 12 038,9 | 100,0% | -0,1 |
 | › 109 | CP | 13 442,6 | 100,0% | 0,00 | 12 038,9 | 100,0% | -0,1 |
@@ -1569,7 +1569,7 @@ L’exécution 2020 s’établit à 2 434 M€ en CP, soit 355,8 M€ de plus qu
 <!-- tableau id=p070-t206 pages=70 -->
 Tableau n° 14 : Évolution des crédits inscrits en LFI et exécutés du programme 177 en 2019 et 2020 (en M€)
 
-| ACTIVITES | ACTIVITES | LFI | Exécution | LFI 2019 | Exécution 2019 | LFI 2020 | Exécution 2020 |
+| ACTIVITES | + | LFI | Exécution | LFI 2019 | Exécution 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allocation et dépenses d'aide sociales |  | 33 | 36 | 32 | 74 | 32 | 34 |
 | Action de prévention et accès aux droits |  | 18 | 20 | 13 | 26 | 18 | 21 |

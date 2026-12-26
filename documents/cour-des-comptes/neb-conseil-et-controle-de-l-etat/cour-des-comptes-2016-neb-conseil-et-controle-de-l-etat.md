@@ -358,7 +358,7 @@ Pour le programme 340, en LFI, la masse salariale représente 71 % et les crédi
 <!-- tableau id=p023-t308 pages=23 -->
 Tableau n° 2 :  Evolution du plafond d’emploi et de son exécution
 
-| en ETPT | en ETPT | 2014 | 2015 | 2016 |
+| en ETPT | + | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
 | Programme 165 * | Schéma d'emploi | 42 | 46 | 64 |
 | › | Plafond d'emploi (ETPT) | 3 738 | 3 784 | 3 819 |

@@ -410,7 +410,7 @@ INDICATEUR 2.2 Taux d’insertion professionnelle des jeunes ayant bénéficié 
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises | Prévision LFI 2009 |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
 | + |  | Consommation 2009 |  | 82 021 |  | 1 557 223 094 |  | 1 557 305 115 |
@@ -425,7 +425,7 @@ INDICATEUR 2.2 Taux d’insertion professionnelle des jeunes ayant bénéficié 
 <!-- tableau id=p019-t418 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises | Prévision LFI 2009 |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
 | + |  | Consommation 2009 |  | 41 011 |  | 1 557 223 094 |  | 1 557 264 105 |
@@ -445,7 +445,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p020-t377 pages=20 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Soutien aux entreprises | 995 175 059 |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 176 238 661 |
@@ -595,7 +595,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p024-t342 pages=24-25 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 710104 | Régime particulier des départements de la Guadeloupe, de la Martinique et de la Réunion. | 160 | 100 | 100 |
 |  | Déductibilité de la taxe afférente à certains produits exonérés |  |  |  |
@@ -659,7 +659,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p026-t236 pages=26 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises | 1 047 025 627 | 1 046 572 933 | 1 060 090 109 | 995 175 059 | 1 007 494 364 |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 182 698 704 | 175 633 515 | 177 891 132 | 176 238 661 | 178 413 336 |
@@ -901,7 +901,7 @@ Les 25 emplois de l’administration centrale correspondent aux postes de l’é
 <!-- tableau id=p034-t201 pages=34 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 3 789 | 3 789 |
 | Total Transferts de gestion |  | 3 789 | 3 789 |
@@ -1944,7 +1944,7 @@ OBJECTIF 2 Accompagner les collectivités d’outre-mer dans leur action en fave
 <!-- tableau id=p064-t255 pages=64 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Prévision LFI 2009 |  |  | 255 148 516 | 255 148 516 | 255 148 516 |
 | + |  | Consommation 2009 | 1 708 800 |  | 277 622 406 |  | 279 331 206 |
@@ -1969,7 +1969,7 @@ OBJECTIF 2 Accompagner les collectivités d’outre-mer dans leur action en fave
 <!-- tableau id=p064-t534 pages=64 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Prévision LFI 2009 |  |  | 206 386 477 | 206 386 477 | 206 386 477 |
 | + |  | Consommation 2009 | 351 461 |  | 204 512 505 |  | 204 863 966 |
@@ -1999,7 +1999,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p065-t377 pages=65 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Logement | 296 200 215 |
 | 02 | Aménagement du territoire | 155 277 312 |
@@ -2161,7 +2161,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p069-t342 pages=69-70 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 710103 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion. Fixation des taux | 1 090 | 1 180 | 1 090 |
 |  | à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit |  |  |  |
@@ -2245,7 +2245,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
 <!-- tableau id=p071-t137 pages=71 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 050109 | Abattement sur la base d’imposition des établissements situés dans les départements d’outre-mer | 70 | 70 | 70 |
 |  | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -2280,7 +2280,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p072-t236 pages=72 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | 281 875 439 | 238 328 700 | 241 392 211 | 296 200 215 | 299 855 140 |
 | 02 | Aménagement du territoire | 168 091 725 | 161 437 109 | 163 512 243 | 155 277 312 | 157 193 337 |

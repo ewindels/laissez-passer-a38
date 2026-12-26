@@ -953,7 +953,7 @@ Le cumul des virements et transferts atteint 8 M€ en AE et 34 M€ en CP soit 
 <!-- tableau id=p043-t207 pages=43 -->
 Tableau n° 23 : Mouvements réglementaires intervenus en cours d’exercice
 
-| En M€ d'AE | En M€ d'AE | P144 | P146 | P178 | P212 | Mission |
+| En M€ d'AE | + | P144 | P146 | P178 | P212 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
 | Virements | ouverture | 6,1 | 0,7 | 1,0 | 1,3 | 9,1 |
 |  | annulations | -0,3 | -0,7 | -7,4 | -0,7 | -9,1 |
@@ -2063,7 +2063,7 @@ Cependant, d’une part, la structuration des programmes en actions et sous-acti
 <!-- tableau id=p085-t220 pages=85 -->
 Tableau n° 54 :  Evolution de l’architecture budgétaire (actions) des programmes 144 et 212 entre 2012 et 2013
 
-| Structure en 2012 | Structure en 2012 | Structure en 2013 | Structure en 2013 |
+| Structure en 2012 | + | Structure en 2013 | Structure en 2013 |
 | --- | --- | --- | --- |
 | Programme 144 |  |  |  |
 | › 1 | Analyse stratégique | 7 | Prospective de défense |

@@ -1434,7 +1434,7 @@ Les effectifs sous plafond des opérateurs rattachés à titre principal à la m
 <!-- tableau id=p063-t219 pages=63 -->
 Tableau n° 15 : Exécution du plafond d’emplois des opérateurs
 
-| en ETPT | en ETPT | 2014 | 2015 | 2016 | 2016 /2015 |
+| en ETPT | + | 2014 | 2015 | 2016 | 2016 /2015 |
 | --- | --- | --- | --- | --- | --- |
 |  | Plafond d'emplois (LFI) | 46 742 | 46 742 | 46 742 | 0 |
 | › Pôle emploi | Exécution | 46 634 | 46 345 | 46 445 | 100 |

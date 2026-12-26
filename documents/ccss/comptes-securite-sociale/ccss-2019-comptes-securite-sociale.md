@@ -4489,7 +4489,7 @@ L’amélioration du service rendu et de sa perception par les usagers constitue
 <!-- tableau id=p104-t196 pages=104 -->
 Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des branches du régime général
 
-| Les délais de traitement | Les délais de traitement | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
+| Les délais de traitement | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maladie | Délais de remboursement aux assurés (en jours calendaires) de 90% des feuilles de soins électroniques | 6,5 | 6,6 | 6,7 | 6,5 | 6,5 | 6,4 |
 | Famille | Délai de traitement des pièces relatives aux minima sociaux traitées dans un délai inférieur à 10 jours ouvrés (en %) | 93,2 | 96,6 | 95,2 | 92 | 94 | 95 |
@@ -11623,7 +11623,7 @@ Source : FRR
 <!-- tableau id=p274-t077 pages=274 -->
 Tableau 2 ● Comptes définitifs 2015-2018 et prévisionnels 2019
 
-| (en millions d’euros) | (en millions d’euros) | 2015 | 2016 | 2017 | 2018 | 2019(p) |
+| (en millions d’euros) | + | 2015 | 2016 | 2017 | 2018 | 2019(p) |
 | --- | --- | --- | --- | --- | --- | --- |
 | PRODUITS NETS |  | 4150 | 3445 | 4026 | 3083 | 3337 |
 | Abondements |  | 0 | 0 | 0 | 0 | 0 |
@@ -12050,7 +12050,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
 <!-- tableau id=p285-t456 pages=285 -->
 Tableau 5● Taux de cotisations applicables avant et après la fusion des deux régimes
 
-| Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | Taux des cotisations |
+| Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | + | Taux des cotisations |
 | --- | --- | --- |
 | Régime ARRCO - salarié non cadre et cadre Régime ARRCO - salarié non cadre | Revenu dans la limite de 1 PSS Revenu compris entre 1 et 3 PSS | 4,65%* 3,10%* 12,15%** 8,10%** |
 | › Régime AGIRC - salarié cadre | Revenu compris entre 1 et 4 PSS Revenu compris entre 4 et 8 PSS | 12,75%* 7,80%* 12,75%* 7,80%* |

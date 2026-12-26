@@ -1617,7 +1617,7 @@ La loi organique du 2 août 2005 impose que toute nouvelle opération de reprise
 Finalité : le suivi du montant de la dette sociale portée par la CADES permet d’apprécier l’évolution du niveau d’endettement de la sécurité sociale, pour la part de la dette sociale dont le financement est assuré en recourant à des emprunts à moyen et long termes. Résultats :
 
 <!-- tableau id=p070-t415 pages=70 -->
-| Année | Année | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 (p) | Objectif |
+| Année | + | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dette transférée à la CADES | en Md€ | 102,0 | 107,7 | 107,6* | 117,6 | 134,6 | 134,6 |  |
 | › | en pts de PIB | 6,0 | 6,0 | 5,7 | 6,0 | 7,1 | 6,9 |  |
@@ -1637,7 +1637,7 @@ Objectif n° 1 : Garantir la viabilité financière des régimes de base Indicat
 <!-- tableau id=p071-t276 pages=71 -->
 Résultats :
 
-| Année | Année | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 (p) | Objectif |
+| Année | + | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des ressources affectées | en Md€ | 5,2 | 5,5 | 5,7 | 6,0 | 8,1 | 8,1 |  |
 | Intérêts versés par la CADES | en Md€ | 2,5 | 2,7 | 3,1 | 3,1 | 2,8 | 3,1 |  |

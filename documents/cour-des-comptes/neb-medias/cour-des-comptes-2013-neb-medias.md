@@ -697,7 +697,7 @@ En 2013, s’agissant de l’audiovisuel public en général, les crédits effec
 <!-- tableau id=p030-t203 pages=30 -->
 Tableau n°11 : Évolution de l’exécution des dotations allouées à l’audiovisuel public entre 2012 et 2013
 
-| en M€ HT pour les crédits des progrmmes de la mission Avance à l'audiovisuel public | en M€ HT pour les crédits des progrmmes de la mission Avance à l'audiovisuel public | Exécution 2012 | Exécution 2013 | Ecart Exécution 2013 / 2012 |
+| en M€ HT pour les crédits des progrmmes de la mission Avance à l'audiovisuel public | + | Exécution 2012 | Exécution 2013 | Ecart Exécution 2013 / 2012 |
 | --- | --- | --- | --- | --- |
 | Arte - programme 842 |  | 263 | 263 | 0,0% |
 | Radio France - programme | 843 | 610 | 605 | -0,8% |

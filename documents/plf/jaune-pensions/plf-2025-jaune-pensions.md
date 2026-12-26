@@ -4857,7 +4857,7 @@ Sur la période 2000-2023, la progression de la pension moyenne a été supérie
 <!-- tableau id=p161-t639 pages=161 -->
 Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2023
 
-| Année | Année | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
+| Année | + | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2000 (en € 2000) |  |  | 1 092 € | 913 € |  | 977 € |  | 942 € | 1 069 € |  |
 | 1 438 € |  |  |  |  |  |  |  |  |  |  |
@@ -4962,7 +4962,7 @@ PARTIE IV : PRINCIPALES DONNEES
 <!-- tableau id=p164-t107 pages=164 -->
 Tableau 79 : Durée validée sur le flux de liquidations 2023
 
-| En années | En années | Fonctionnaires civils de l’État | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
+| En années | + | Fonctionnaires civils de l’État | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services effectifs |  | 34 ans et 11 | 24 ans et 6 | 27 ans et 1 mois |  | 29 ans et 8 | 28 ans et 0 | n.d. |  |
 | › |  | mois | mois |  |  | mois | mois |  |  |
@@ -5814,7 +5814,7 @@ Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidatio
 <!-- tableau id=p190-t614 pages=190 -->
 droit direct par versant et catégorie statutaire
 
-| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
+| Versant/ Catégorie statutaire | + | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
 | --- | --- | --- | --- | --- | --- |
 |  | Fonction publique de l'État - civils | 53 891 | 2 388 | 67,4% | 66,0% |
 | › | Catégorie A | 31 036 | 2 866 | 67,0% | 66,0% |

@@ -3765,7 +3765,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- /tableau -->
 
 <!-- tableau id=p098-t566 pages=98 -->
-| Effectifs inclus dans le plafond d'emplois | Effectifs inclus dans le plafond d'emplois | Effectifs hors plafond d'emploi | Effectifs hors plafond d'emploi |
+| Effectifs inclus dans le plafond d'emplois | + | Effectifs hors plafond d'emploi | Effectifs hors plafond d'emploi |
 | --- | --- | --- | --- |
 | intégralement gérés | partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) | partiellement gérés (agents en détachement sortant et en MAD entrante) |
 | › 64,89 % 1 340 effectifs physiques | 22,86 % 472 effectifs physiques | 3,10 % 64 effectifs physiques | 9,15 % 189 effectifs physiques |

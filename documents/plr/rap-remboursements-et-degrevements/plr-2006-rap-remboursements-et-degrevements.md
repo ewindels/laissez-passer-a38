@@ -182,7 +182,7 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’Et
 <!-- tableau id=p013-t254 pages=13-14 -->
 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 2 407 000 000 | 2 407 000 000 |
 | 02 | Impôt sur le revenu | 2 147 000 000 | 2 147 000 000 |
@@ -240,7 +240,7 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’Et
 <!-- tableau id=p015-t255 pages=15-17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi |  | 2 682 600 214 | 2 682 600 214 |
 | 02 | Impôt sur le revenu |  | 2 177 781 129 | 2 177 781 129 |
@@ -306,7 +306,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p018-t335 pages=18 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 2 069 234 414 | 2 069 234 414 |
 | 02 | Impôt sur le revenu | 1 944 617 334 | 1 944 617 334 |
@@ -376,7 +376,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 2 682 600 214 | 2 682 600 214 |
 | 02 | Impôt sur le revenu | 2 177 781 129 | 2 177 781 129 |
@@ -464,7 +464,7 @@ Les réalisations des indicateurs de performance du programme de la mission « R
 <!-- tableau id=p025-t252 pages=25-26 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi |  | 2 407 000 000 | 2 407 000 000 |  | 2 407 000 000 | 2 407 000 000 |
 | 02 | Impôt sur le revenu |  | 2 147 000 000 | 2 147 000 000 |  | 2 147 000 000 | 2 147 000 000 |
@@ -519,7 +519,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p026-t620 pages=26-28 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi |  | 2 682 600 214 | 2 682 600 214 |  | 2 682 600 214 | 2 682 600 214 |
 | 02 | Impôt sur le revenu |  | 2 177 781 129 | 2 177 781 129 |  | 2 177 781 129 | 2 177 781 129 |
@@ -793,7 +793,7 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- tableau id=p037-t254 pages=37 -->
 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 9 450 000 000 | 9 450 000 000 |
 | 02 | Taxes foncières | 540 000 000 | 540 000 000 |
@@ -820,7 +820,7 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- tableau id=p038-t255 pages=38 -->
 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 8 715 149 917 | 8 715 149 917 |
 | 02 | Taxes foncières | 573 819 715 | 573 819 715 |
@@ -839,7 +839,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p039-t335 pages=39 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 7 750 788 746 | 7 750 788 746 |
 | 02 | Taxes foncières | 529 814 146 | 529 814 146 |
@@ -907,7 +907,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p042-t236 pages=42 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 8 715 149 917 | 8 715 149 917 |
 | 02 | Taxes foncières | 573 819 715 | 573 819 715 |
@@ -977,7 +977,7 @@ Les réalisations de l’indicateur de performance du programme « Remboursement
 <!-- tableau id=p045-t252 pages=45 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle |  | 9 450 000 000 | 9 450 000 000 |  | 9 450 000 000 | 9 450 000 000 |
 | 02 | Taxes foncières |  | 540 000 000 | 540 000 000 |  | 540 000 000 | 540 000 000 |
@@ -1001,7 +1001,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p045-t586 pages=45 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle |  | 8 715 149 917 | 8 715 149 917 |  | 8 715 149 917 | 8 715 149 917 |
 | 02 | Taxes foncières |  | 573 819 715 | 573 819 715 |  | 573 819 715 | 573 819 715 |

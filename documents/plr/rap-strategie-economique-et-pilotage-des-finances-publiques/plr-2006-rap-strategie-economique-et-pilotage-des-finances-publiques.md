@@ -250,7 +250,7 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- tableau id=p014-t254 pages=14 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 46 041 282 | 153 181 745 |  |  | 199 223 027 | 199 223 027 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 27 569 035 | 1 083 214 |  |  | 28 652 249 | 28 652 249 |
@@ -273,7 +273,7 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- tableau id=p014-t527 pages=14 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 46 041 282 | 153 181 745 |  |  | 199 223 027 | 199 223 027 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 27 569 035 | 1 083 214 |  |  | 28 652 249 | 28 652 249 |
@@ -301,7 +301,7 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- tableau id=p015-t255 pages=15 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 43 574 029 | 184 853 174 |  | 236 552 | 228 663 755 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 25 405 677 | 153 274 |  |  | 25 558 951 |
@@ -316,7 +316,7 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- tableau id=p015-t470 pages=15 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 43 574 029 | 179 944 607 |  | 236 552 | 223 755 188 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 25 405 677 | 2 011 916 |  |  | 27 417 593 |
@@ -336,7 +336,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p016-t378 pages=16 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 224 803 116 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 28 079 083 |
@@ -356,7 +356,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p017-t335 pages=17 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 33 166 767 | 176 546 791 |  | 209 713 558 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 23 255 187 | 418 727 |  | 23 673 914 |
@@ -477,7 +477,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 Les dépenses fiscales présentées dans le tableau ci-dessous constituent, pour la plupart, des mesures de politique économique générale (par exemple en faveur de la consommation ou de la circulation du patrimoine), qui ne pourraient par conséquent être rattachées à d'autres programmes. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p020-t355 pages=20 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 110231 | Réduction d’impôt au titre des intérêts payés en 2004 et 2005 au titre de prêts à la consommation conclus entre le 1er mai 2004 et le 31 mai 2005 | 80 | 310 | 200 |
 |  | Dans le cadre du PLF pour 2006, la dépense a été calculée sur la base des données du rapport BABEAU pour le comité consultatif du secteur financier sur le crédit à la consommation (durée moyenne des crédits comprise entre douze et dix-huit mois notamment). Ces hypothèses, non consubstantielles à la mesure, se sont avérées trop volontaristes à l’examen. Nombre de bénéficiaires 2005: 2.300.000 |  |  |  |
@@ -509,7 +509,7 @@ Les dépenses fiscales présentées dans le tableau ci-dessous constituent, pour
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 228 663 755 | 223 755 188 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 25 558 951 | 27 417 593 |
@@ -762,7 +762,7 @@ L’indicateur obtenu pour l’année 2006 s’élève à 66 sur 100, conformém
 <!-- tableau id=p029-t252 pages=29 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 46 041 282 | 153 181 745 | 199 223 027 | 46 041 282 | 153 181 745 | 199 223 027 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 27 569 035 | 1 083 214 | 28 652 249 | 27 569 035 | 1 083 214 | 28 652 249 |
@@ -790,7 +790,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p030-t131 pages=30 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 43 574 029 | 185 089 726 | 228 663 755 | 43 574 029 | 180 181 159 | 223 755 188 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 25 405 677 | 153 274 | 25 558 951 | 25 405 677 | 2 011 916 | 27 417 593 |
@@ -840,7 +840,7 @@ La prévision de consommation d’emplois du programme s’élevait en 2006 à 1
 <!-- tableau id=p031-t150 pages=31 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 649 |  | 632 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 329 |  | 305 |
@@ -1680,7 +1680,7 @@ Le programme « statistiques et études économiques » est un programme essenti
 <!-- tableau id=p058-t254 pages=58 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 113 930 254 | 21 474 820 |  | 17 933 604 | 153 338 678 | 163 138 678 |
 | 02 | Information sur les entreprises et synthèses économiques | 77 049 616 | 4 031 190 |  |  | 81 080 806 | 86 070 806 |
@@ -1703,7 +1703,7 @@ Le programme « statistiques et études économiques » est un programme essenti
 <!-- tableau id=p058-t517 pages=58 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 113 930 254 | 19 313 820 |  | 17 933 604 | 151 177 678 | 160 977 678 |
 | 02 | Information sur les entreprises et synthèses économiques | 77 049 616 | 2 643 190 |  |  | 79 692 806 | 84 682 806 |
@@ -1731,7 +1731,7 @@ Le programme « statistiques et études économiques » est un programme essenti
 <!-- tableau id=p059-t255 pages=59 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 127 244 662 | 26 104 043 | 378 303 | 13 951 968 | 149 932 | 167 828 908 |
 | 02 | Information sur les entreprises et synthèses économiques | 65 991 135 | 5 463 536 | 37 407 |  |  | 71 492 078 |
@@ -1746,7 +1746,7 @@ Le programme « statistiques et études économiques » est un programme essenti
 <!-- tableau id=p059-t441 pages=59 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 127 244 662 | 16 661 621 | 94 952 | 17 800 777 |  | 161 802 012 |
 | 02 | Information sur les entreprises et synthèses économiques | 65 991 135 | 4 014 844 | 78 794 |  |  | 70 084 773 |
@@ -1766,7 +1766,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p060-t378 pages=60 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Infrastructure statistique | 164 717 016 |
 | 02 | Information sur les entreprises et synthèses économiques | 71 848 451 |
@@ -1786,7 +1786,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p061-t335 pages=61 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 89 219 085 | 20 646 887 | 417 980 | 20 086 419 | 130 370 371 |
 | 02 | Information sur les entreprises et synthèses économiques | 70 520 400 | 2 649 270 | 139 327 |  | 73 308 997 |
@@ -1984,7 +1984,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p067-t236 pages=67 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 167 828 908 | 161 802 012 |
 | 02 | Information sur les entreprises et synthèses économiques | 71 492 078 | 70 084 773 |
@@ -2184,7 +2184,7 @@ Commentaires techniques : Les résultats 2005 et 2006 ne sont pas disponibles. L
 <!-- tableau id=p075-t252 pages=75 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 113 930 254 | 39 408 424 | 163 138 678 | 113 930 254 | 37 247 424 | 160 977 678 |
 | 02 | Information sur les entreprises et synthèses économiques | 77 049 616 | 4 031 190 | 86 070 806 | 77 049 616 | 2 643 190 | 84 682 806 |
@@ -2209,7 +2209,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p075-t607 pages=75 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 127 244 662 | 40 584 246 | 167 828 908 | 127 244 662 | 34 557 350 | 161 802 012 |
 | 02 | Information sur les entreprises et synthèses économiques | 65 991 135 | 5 500 943 | 71 492 078 | 65 991 135 | 4 093 638 | 70 084 773 |
@@ -2255,7 +2255,7 @@ La prévision de consommation d’emplois du programme s’élevait en 2006 à 6
 <!-- tableau id=p076-t618 pages=76 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 1 926 |  | 2 269 |
 | 02 | Information sur les entreprises et synthèses économiques | 1 302 |  | 1 141 |

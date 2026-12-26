@@ -97,7 +97,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 228 | Veille et sécurité sanitaires | 104 567 572 | 186 261 555 | 2 500 000 | 104 567 572 | 166 261 555 | 2 500 000 |
 | › 01 | Veille, surveillance, expertise et alerte | 63 281 638 | 71 821 714 |  | 63 281 638 | 71 821 714 |  |
@@ -213,7 +213,7 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 <!-- tableau id=p014-t254 pages=14 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 61 318 778 | 10 502 936 | 71 821 714 |  |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 85 879 416 |  | 85 879 416 |  |
@@ -227,7 +227,7 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 <!-- tableau id=p014-t450 pages=14 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 61 318 778 | 10 502 936 | 71 821 714 |  |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 65 879 416 |  | 65 879 416 |  |
@@ -246,7 +246,7 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 <!-- tableau id=p015-t255 pages=15 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 57 595 617 | 5 686 021 | 63 281 638 |  |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 9 099 188 | 3 200 000 | 12 299 188 |  |
@@ -260,7 +260,7 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 <!-- tableau id=p015-t450 pages=15 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 57 595 617 | 5 686 021 | 63 281 638 |  |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 9 099 188 | 3 200 000 | 12 299 188 |  |
@@ -279,7 +279,7 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 48 984 389 |  | 6 464 805 | 55 449 194 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 422 840 948 | 1 851 968 | 5 603 785 | 430 296 701 |
@@ -293,7 +293,7 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 <!-- tableau id=p016-t450 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 48 866 713 | 1 544 | 3 769 071 | 52 637 328 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 217 872 904 | 2 783 042 | 4 455 383 | 225 111 329 |
@@ -337,7 +337,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t236 pages=18 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 71 821 714 | 71 821 714 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 85 879 416 | 65 879 416 |
@@ -634,7 +634,7 @@ Précisions méthodologiques : Rapport du nombre de captages protégés (c’est
 <!-- tableau id=p032-t221 pages=32 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte |  | 71 821 714 | 71 821 714 |  | 71 821 714 | 71 821 714 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises |  | 85 879 416 | 85 879 416 |  | 65 879 416 | 65 879 416 |
@@ -1805,7 +1805,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p065-t236 pages=65 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 15 543 320 | 19 107 570 |
 | 02 | Lutte contre les maladies animales et protection des animaux | 103 524 128 | 106 173 011 |
@@ -2121,7 +2121,7 @@ Précisions méthodologiques : L’indicateur mesure le taux d’évaluation qui
 <!-- tableau id=p078-t221 pages=78 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 15 543 320 | 15 543 320 |  | 19 107 570 | 19 107 570 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 103 524 128 | 103 524 128 |  | 106 173 011 | 106 173 011 |
@@ -2230,7 +2230,7 @@ Coûts moyens par catégorie d’emplois :
 <!-- tableau id=p080-t250 pages=80 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 5 012 |
 | Total |  | 5 012 |
@@ -2451,7 +2451,7 @@ L’expérimentation de bonnes pratiques agricoles et d’itinéraires technique
 Les bonnes pratiques agricoles font l’objet, au moyen des « avertissements agricoles », d’une large diffusion chez les agriculteurs. Ils constituent le support de communication du MAP en matière de qualité, de santé et de protection des végétaux. Les informations à caractère technique et réglementaire qu’ils contiennent visent à accompagner les démarches de protection raisonnée des cultures. Les avertissements agricoles résultent de la valorisation du réseau de surveillance biologique et de vigilance dans le domaine de la santé des végétaux organisé par les SRPV.
 
 <!-- tableau id=p086-t452 pages=86 -->
-| Avertissements agricoles | Avertissements agricoles | AE | CP |
+| Avertissements agricoles | + | AE | CP |
 | --- | --- | --- | --- |
 | Gestion du parc des stations agrométéorologiques d’avertissements agricoles DÉPENSES D’INVESTISSEMENT Catégorie Autorisations d’engagement Dépenses pour immobilisations corporelles de l’État 0 | Crédits de paiement 2 230 000 | 200 000 | 200 000 |
 <!-- /tableau -->

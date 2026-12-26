@@ -354,7 +354,7 @@ OBJECTIF P178-10022 : Assurer la fonction stratégique intervention
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p016-t215 pages=16 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant et des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, ainsi que de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits Bénéficiaires 2021 : 1404206 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1934 - Dernière modification : 2022 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-4° (a, b et c), 81-12° | 112 | 105 | 104 |
 | 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat Bénéficiaires 2021 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2000 - Dernière modification : 2010 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-17°, DM | 72 | 75 | 75 |
@@ -3667,7 +3667,7 @@ Cette action concerne les activités de sécurité publique et civile exercées 
 <!-- tableau id=p120-t150 pages=120 -->
 Moyens consacrés par le ministère de l’Intérieur et des Outre-mer au titre du programme « Administration territoriale de l’État »
 
-| Programme 354 « Administration territoriale de l’État » | Programme 354 « Administration territoriale de l’État » | Exécution 2021 › Autorisations d’engagement | Exécution 2021 › Crédits de paiement | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
+| Programme 354 « Administration territoriale de l’État » | + | Exécution 2021 › Autorisations d’engagement | Exécution 2021 › Crédits de paiement | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 354 | Administration territoriale de l’État | 91,98 | 91,98 | 94,76 | 94,76 | 96,28 | 96,28 |
 | › Action 1 | Coordination de la sécurité des personnes et des biens | 87,00 | 87,00 | 89,81 | 89,81 | 91,32 | 91,32 |

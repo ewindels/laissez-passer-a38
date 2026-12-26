@@ -938,7 +938,7 @@ En 2013, 87 % des directives sont transposées avec moins de six mois de retard,
 <!-- tableau id=p036-t254 pages=36 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI 2013 | 66 389 540 | 56 883 046 | 4 210 000 | 9 167 892 |  | 136 650 478 | 136 650 478 |
 | + |  | Consommation 2013 | 63 476 939 | 52 833 383 | 1 161 367 | 7 998 059 |  | 125 469 748 |  |
@@ -972,7 +972,7 @@ En 2013, 87 % des directives sont transposées avec moins de six mois de retard,
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI 2013 | 66 389 540 | 59 283 046 | 4 050 000 | 9 167 892 |  | 138 890 478 | 138 890 478 |
 | + |  | Consommation 2013 | 63 476 939 | 55 440 562 | 2 097 368 | 8 068 059 |  | 129 082 928 |  |
@@ -1008,7 +1008,7 @@ En 2013, 87 % des directives sont transposées avec moins de six mois de retard,
 <!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI 2012 | 55 577 973 | 18 408 062 | 310 000 | 9 281 961 | 83 577 996 | 83 577 996 |
 | + |  | Consommation 2012 | 49 928 702 | 13 156 286 | 386 510 | 9 117 040 |  | 72 588 538 |
@@ -1040,7 +1040,7 @@ En 2013, 87 % des directives sont transposées avec moins de six mois de retard,
 <!-- tableau id=p039-t254 pages=39 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI 2012 | 55 577 973 | 18 408 062 | 310 000 | 9 281 961 | 83 577 996 | 83 577 996 |
 | + |  | Consommation 2012 | 49 928 702 | 14 129 664 | 512 036 | 9 117 040 |  | 73 687 442 |
@@ -1074,7 +1074,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p040-t377 pages=40 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 138 139 492 |
 | 02 | Coordination de la sécurité et de la défense | 178 274 625 |
@@ -1285,7 +1285,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p045-t342 pages=45 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 120104 | Exonération du traitement attaché à la légion d’honneur et à la médaille militaire | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -1306,7 +1306,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p046-t221 pages=46 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI | 66 389 540 | 70 260 938 | 136 650 478 | 66 389 540 | 72 500 938 | 138 890 478 |
 | + |  | Consommation | 63 476 939 | 61 992 809 | 125 469 748 | 63 476 939 | 65 605 989 | 129 082 928 |
@@ -1571,7 +1571,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p052-t135 pages=52 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 787 | 727 |
 | 02 | Coordination de la sécurité et de la défense | 531 | 515 |
@@ -1824,7 +1824,7 @@ En 2013, la consommation totale des crédits de paiement hors titre 2 du program
 <!-- tableau id=p058-t258 pages=58 -->
 La ventilation entre actions du programme 129 de la consommation des crédits de paiement hors titre 2 est indiquée ci-dessous en M€.
 
-| Actions | Actions | Consommation totale en CP hors titre 2 | Dont couverture des engagements antérieurs à 2013 | Dont couverture des engagements 2013 |
+| Actions | + | Consommation totale en CP hors titre 2 | Dont couverture des engagements antérieurs à 2013 | Dont couverture des engagements 2013 |
 | --- | --- | --- | --- | --- |
 | 1 | Coordination du travail gouvernemental | 65,6 | 15,5 | 50,1 |
 | 2 | Coordination de la sécurité et de la défense | 139,8 | 27,2 | 112,6 |
@@ -4653,7 +4653,7 @@ Depuis 2011, l’embauche de personnel en situation de handicap est un axe prior
 <!-- tableau id=p134-t255 pages=134 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | Prévision LFI 2012 | 11 322 063 | 3 666 670 |  | 51 000 | 15 039 733 | 15 039 733 |
 | + |  | Consommation 2012 | 10 964 947 | 3 047 161 | 166 793 | 45 000 |  | 14 223 901 |
@@ -4676,7 +4676,7 @@ Depuis 2011, l’embauche de personnel en situation de handicap est un axe prior
 <!-- tableau id=p134-t511 pages=134 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | Prévision LFI 2012 | 11 322 063 | 5 874 218 |  | 51 000 | 17 247 281 | 17 247 281 |
 | + |  | Consommation 2012 | 10 964 947 | 5 257 267 | 166 793 | 45 000 |  | 16 434 007 |
@@ -4704,7 +4704,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p135-t377 pages=135 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | 17 359 503 |
 | 03 | Conseil supérieur de l’audiovisuel | 35 644 975 |
@@ -5079,7 +5079,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p143-t442 pages=143 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | 175 | 173 |
 | 03 | Conseil supérieur de l’audiovisuel | 290 | 272 |
@@ -6142,7 +6142,7 @@ Les principales raisons de ce fléchissement sont inhérentes à la nature du pr
 <!-- tableau id=p173-t255 pages=173 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2012 | 92 598 831 | 6 000 000 |  | 98 598 831 | 101 957 831 |
 | + |  | Consommation 2012 | 92 415 580 | 12 763 902 | 41 751 |  | 105 221 293 |
@@ -6159,7 +6159,7 @@ Consommations sur le titre 1 : 60
 <!-- tableau id=p173-t434 pages=173 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2012 | 92 598 831 | 6 000 000 |  | 98 598 831 | 101 957 831 |
 | + |  | Consommation 2012 | 88 318 253 | 12 557 963 | 46 473 |  | 100 922 749 |
@@ -6181,7 +6181,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p174-t377 pages=174 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles | 94 903 758 |
 | 02 | Loyers et charges immobilières des administrations déconcentrées | 339 534 332 |
@@ -6526,7 +6526,7 @@ Les emplois relevant du P 333 correspondent aux situations suivantes :
 <!-- tableau id=p182-t719 pages=182 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 03 | Emplois déconcentrés des services du Premier ministre (nouveau) | 837 | 803 |
 | Total Transferts de gestion |  | 837 | 803 |

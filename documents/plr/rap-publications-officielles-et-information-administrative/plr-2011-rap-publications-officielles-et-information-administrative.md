@@ -204,7 +204,7 @@ SACIJO ;
 <!-- tableau id=p011-t186 pages=11 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 201 000 000 | 223 540 947 | \+22 540 947 |
 | 7100 | Variation des stocks (production stockée) | 0 |  | 0 |
@@ -223,7 +223,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p011-t400 pages=11 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 9800 | Dotations aux amortissements | 0 |  | 0 |
 | 9300 | Diminution de stocks constatée en fin de gestion | 0 |  | 0 |
@@ -519,7 +519,7 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 <!-- tableau id=p022-t254 pages=22 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 025 857 |  | 35 025 857 | 0 |
 | 02 | Edition et information administrative | 60 132 407 | 3 360 000 | 63 492 407 |  |
@@ -539,7 +539,7 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 <!-- tableau id=p022-t473 pages=22 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 025 857 |  | 35 025 857 | 0 |
 | 02 | Edition et information administrative | 59 786 046 | 13 975 000 | 73 761 046 |  |
@@ -564,7 +564,7 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 <!-- tableau id=p023-t255 pages=23 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 32 734 562 |  | 32 734 562 |
 | 02 | Edition et information administrative | 53 702 651 | 6 866 006 | 60 568 657 |
@@ -576,7 +576,7 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 <!-- tableau id=p023-t387 pages=23 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 32 378 193 |  | 32 378 193 |
 | 02 | Edition et information administrative | 55 972 046 | 9 138 269 | 65 110 315 |
@@ -593,7 +593,7 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 <!-- tableau id=p024-t255 pages=24 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 30 714 095 |  | 30 714 095 |
 | 02 | Edition et information administrative | 51 446 142 | 16 867 791 | 68 313 933 |
@@ -605,7 +605,7 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 <!-- tableau id=p024-t387 pages=24 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 29 323 861 |  | 29 323 861 |
 | 02 | Edition et information administrative | 47 748 074 | 10 834 893 | 58 582 967 |
@@ -683,7 +683,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 32 734 562 | 32 378 193 | 32 378 193 |  |  |
 | 02 | Edition et information administrative | 60 568 657 | 65 110 315 | 65 110 315 |  |  |
@@ -958,7 +958,7 @@ Le plafond d’emplois est fixé pour 2011 à 448 ETPT. Le niveau de consommatio
 <!-- tableau id=p036-t608 pages=36 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2011 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Diffusion légale | 107 | 95 |
 | 02 | Edition et information administrative | 341 | 324 |
@@ -1564,7 +1564,7 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- tableau id=p050-t254 pages=50 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 67 180 133 | 7 063 300 | 74 243 433 |  |
 | 02 | Promotion et distribution des publications | 10 085 353 |  | 10 085 353 |  |
@@ -1584,7 +1584,7 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- tableau id=p050-t481 pages=50 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 70 638 279 | 3 683 300 | 74 321 579 |  |
 | 02 | Promotion et distribution des publications | 10 085 353 |  | 10 085 353 |  |
@@ -1609,7 +1609,7 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- tableau id=p051-t255 pages=51 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 65 696 928 | 6 515 683 | 72 212 611 |
 | 02 | Promotion et distribution des publications | 9 607 301 |  | 9 607 301 |
@@ -1621,7 +1621,7 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- tableau id=p051-t395 pages=51 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 66 652 698 | 6 532 910 | 73 185 608 |
 | 02 | Promotion et distribution des publications | 9 479 957 |  | 9 479 957 |
@@ -1638,7 +1638,7 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- tableau id=p052-t255 pages=52 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 69 151 318 | 5 121 724 | 74 273 042 |
 | 02 | Promotion et distribution des publications | 15 712 814 |  | 15 712 814 |
@@ -1650,7 +1650,7 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- tableau id=p052-t395 pages=52 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 65 437 226 | 3 295 620 | 68 732 846 |
 | 02 | Promotion et distribution des publications | 14 573 888 |  | 14 573 888 |
@@ -1727,7 +1727,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p055-t236 pages=55 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 72 212 611 | 73 185 608 | 73 185 608 |  |  |
 | 02 | Promotion et distribution des publications | 9 607 301 | 9 479 957 | 9 479 957 |  |  |
@@ -1935,7 +1935,7 @@ Janvier : - 20.65 Décembre : - 13,33 2/ Les populations de CDI de droit privé 
 <!-- tableau id=p061-t573 pages=61 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2011 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 288 | 266 |
 | 02 | Promotion et distribution des publications | 114 | 102 |

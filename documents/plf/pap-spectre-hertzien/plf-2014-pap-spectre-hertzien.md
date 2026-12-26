@@ -233,7 +233,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p015-t254 pages=15 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | FDC et ADP attendus en 2014 |
 | --- | --- | --- |
 | 01 | Désendettement de l’État |  |
 | Total |  |  |
@@ -244,7 +244,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p015-t372 pages=15 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | FDC et ADP attendus en 2014 |
 | --- | --- | --- |
 | 01 | Désendettement de l’État |  |
 | Total |  |  |
@@ -260,7 +260,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p016-t255 pages=16 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -271,7 +271,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p016-t372 pages=16 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -339,7 +339,7 @@ Le Délégué général pour l’armement est responsable du programme. La Direc
 <!-- tableau id=p021-t254 pages=21 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 11 000 000 |  |
 | 02 | Interception et traitement des émissions électromagnétiques |  |  |
@@ -351,7 +351,7 @@ Le Délégué général pour l’armement est responsable du programme. La Direc
 <!-- tableau id=p021-t400 pages=21 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 11 000 000 |  |
 | 02 | Interception et traitement des émissions électromagnétiques |  |  |
@@ -368,7 +368,7 @@ Le Délégué général pour l’armement est responsable du programme. La Direc
 <!-- tableau id=p022-t255 pages=22 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 322 968 002 | 469 221 393 | 792 189 395 |  |
 | 02 | Interception et traitement des émissions électromagnétiques | 46 207 169 | 228 603 436 | 274 810 605 |  |
@@ -380,7 +380,7 @@ Le Délégué général pour l’armement est responsable du programme. La Direc
 <!-- tableau id=p022-t401 pages=22 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 322 968 002 | 469 221 393 | 792 189 395 |  |
 | 02 | Interception et traitement des émissions électromagnétiques | 46 207 169 | 228 603 436 | 274 810 605 |  |
@@ -414,7 +414,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p024-t221 pages=24 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien |  | 11 000 000 | 11 000 000 |  | 11 000 000 | 11 000 000 |
 | 02 | Interception et traitement des émissions électromagnétiques |  |  |  |  |  |  |
@@ -702,7 +702,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p034-t221 pages=34 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale |  | 0 | 0 |  | 0 | 0 |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale |  | 0 | 0 |  | 0 | 0 |

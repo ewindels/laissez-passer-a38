@@ -1519,7 +1519,7 @@ Parmi les retraités bénéficiant à la fois d’un droit direct et d’un droi
 <!-- tableau id=p044-t361 pages=44 -->
 Montant mensuel moyen de base* servi aux bénéficiaires d’un droit direct servi avec un droit dérivé au 31 décembre 2024
 
-| Montant de l'avantage de droit direct Hommes Montant de l'avantage de droit dérivé Total des deux avantages Montant de l'avantage de droit direct Femmes Montant de l'avantage de droit dérivé Total des deux avantages | Montant de l'avantage de droit direct Hommes Montant de l'avantage de droit dérivé Total des deux avantages Montant de l'avantage de droit direct Femmes Montant de l'avantage de droit dérivé Total des deux avantages | Montant mensuel moyen de base › 847 € 281 € | Part du montant de chaque avantage › 75,1% 24,9% | Effectif |
+| Montant de l'avantage de droit direct Hommes Montant de l'avantage de droit dérivé Total des deux avantages Montant de l'avantage de droit direct Femmes Montant de l'avantage de droit dérivé Total des deux avantages | + | Montant mensuel moyen de base › 847 € 281 € | Part du montant de chaque avantage › 75,1% 24,9% | Effectif |
 | --- | --- | --- | --- | --- |
 | Hommes |  |  |  | 204 381 |
 |  |  | 1 129 € 591 € | 100,0% 57,5% |  |
@@ -2132,7 +2132,7 @@ Parmi les retraités en paiement au 31 décembre 2024, 95 % étaient également 
 <!-- tableau id=p063-t110 pages=63 -->
 Situation d’assujettissement des retraités en paiement au 31 décembre 2023 et au 31 décembre 2024
 
-| Nombre de retraités en paiement au 31/12/2023 Situation assujettissement identique Passage d'assujetti à non assujetti | Nombre de retraités en paiement au 31/12/2023 Situation assujettissement identique Passage d'assujetti à non assujetti | Exonérés Taux faible Taux médian Taux fort 4 230 409 2 272 799 4 153 043 4 595 688 28% 15% 27% 30% 3 733 120 1 539 273 3 293 314 3 861 272 415 352 72 508 55 557 224 919 481 663 36 038 538 906 166 560 Assujettissement |  |  |  | Nombre total de retraités 15 251 939 100% 12 426 979 543 417 742 620 714 106 | Part des retraités selon la situation 84,7% 3,7% |
+| Nombre de retraités en paiement au 31/12/2023 Situation assujettissement identique Passage d'assujetti à non assujetti | + | Exonérés Taux faible Taux médian Taux fort 4 230 409 2 272 799 4 153 043 4 595 688 28% 15% 27% 30% 3 733 120 1 539 273 3 293 314 3 861 272 415 352 72 508 55 557 224 919 481 663 36 038 538 906 166 560 Assujettissement |  |  |  | Nombre total de retraités 15 251 939 100% 12 426 979 543 417 742 620 714 106 | Part des retraités selon la situation 84,7% 3,7% |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Retraités présents au 31/12/2023 et au 31/12/2024 | Changement de situation des retraités à taux faible Changement de situation des retraités à taux médian |  |  |  |  |  | 5,1% |
 | › |  | 15 102 15 194 | 160 098 62 795 |  |  |  | 4,9% |

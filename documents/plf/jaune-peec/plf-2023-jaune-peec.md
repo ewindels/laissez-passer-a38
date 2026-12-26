@@ -236,7 +236,7 @@ Il faut ajouter à ces ressources le recours à l’emprunt obligataire à parti
 <!-- tableau id=p010-t667 pages=10 -->
 Soit un total de ressources de près de 14,5 Md€ contre 17,8 Md€ d’emplois sur la même période, ce qui explique la décroissance de la trésorerie d’ALS de 2018 à 2021.
 
-| Trésorerie au 31/12 (en Md€) | Trésorerie au 31/12 (en Md€) | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2021 | 2021 |
+| Trésorerie au 31/12 (en Md€) | + | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2021 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action Logement Services |  | 3,62 |  | 4,04 |  | 5,9 |  | 4,21 | 2,61 |  |
 |  | Dont Fonds PEEC |  | 2,75 |  | 2,84 |  | 4,54 | 3,03 |  | 1,14 |

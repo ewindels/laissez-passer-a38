@@ -322,7 +322,7 @@ Ces incertitudes sur le programme 123 sont d’autant moins justifiées que, con
 <!-- tableau id=p021-t442 pages=21 -->
 Évolution du solde d’exécution 2018/2019
 
-| En M€ | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Total mission › AE | Total mission › CP |
+| En M€ | + | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2019 | Crédits disponibles | 879,28 | 722,61 | 1 726,35 | 1 732,28 | 2 606,27 | 2 455,53 |
 |  | Crédits consommés | 781,96 | 707,08 | 1 703,56 | 1 699,62 | 2 485,52 | 2 406,70 |
@@ -357,7 +357,7 @@ Enfin, le ministère de l’action et des comptes publics et le ministère des o
 <!-- tableau id=p023-t264 pages=23 -->
 Évolution de la réserve en gestion 2019
 
-| M€ | M€ | AE | CP |
+| M€ | + | AE | CP |
 | --- | --- | --- | --- |
 | Réserve | Réserve initiale | 75,76 | 73,19 |
 | › | Surgel des reports | 00,00 | 00,00 |

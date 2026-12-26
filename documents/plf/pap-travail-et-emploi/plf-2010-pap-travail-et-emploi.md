@@ -280,7 +280,7 @@ Indicateur 111-4.1 : Part des entreprises et des salariés concernés par une n�
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p012-t244 pages=12 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 102 | Accès et retour à l’emploi | 5 977 104 824 | 5 840 770 000 | 25 000 000 | 6 030 646 184 | 5 885 530 000 | 25 000 000 |
 | › 01 | Amélioration de l’efficacité du service public de l’emploi | 3 182 958 024 | 3 134 174 000 |  | 3 193 211 010 | 3 143 854 000 |  |
@@ -424,7 +424,7 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 <!-- tableau id=p018-t254 pages=18 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 1 450 993 191 | 1 683 180 809 | 3 134 174 000 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 90 993 191 | 1 488 147 809 | 1 579 141 000 |  |
@@ -440,7 +440,7 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 <!-- tableau id=p018-t499 pages=18 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 1 450 993 191 | 1 692 860 809 | 3 143 854 000 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 90 993 191 | 1 488 147 809 | 1 579 141 000 |  |
@@ -461,7 +461,7 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 <!-- tableau id=p019-t255 pages=19 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 1 446 587 963 | 1 736 370 061 | 3 182 958 024 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 86 587 963 | 1 627 657 061 | 1 714 245 024 |  |
@@ -477,7 +477,7 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 <!-- tableau id=p019-t499 pages=19 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 1 446 587 963 | 1 746 623 047 | 3 193 211 010 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 86 587 963 | 1 637 910 047 | 1 724 498 010 |  |
@@ -524,7 +524,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p021-t381 pages=21-22 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110227 | Prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité | 4 480 | 3 900 | 3 300 |
 |  | Impôt sur le revenu |  |  |  |
@@ -582,7 +582,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 3 134 174 000 | 3 143 854 000 |
 | 02 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 2 706 596 000 | 2 741 676 000 |
@@ -1016,7 +1016,7 @@ Le contrat d’autonomie étant orienté exclusivement vers les jeunes résidant
 <!-- tableau id=p038-t221 pages=38 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi |  | 3 134 174 000 | 3 134 174 000 |  | 3 143 854 000 | 3 143 854 000 |
 | › 01-01 | Indemnisation des demandeurs d’emploi |  | 1 579 141 000 | 1 579 141 000 |  | 1 579 141 000 | 1 579 141 000 |
@@ -2968,7 +2968,7 @@ Pour atteindre ces objectifs, plusieurs mesures incitatives, financées par le p
 <!-- tableau id=p085-t254 pages=85 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 1 662 512 | 344 507 488 | 346 170 000 | 34 094 000 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines |  | 46 800 000 | 46 800 000 |  |
@@ -2990,7 +2990,7 @@ Pour atteindre ces objectifs, plusieurs mesures incitatives, financées par le p
 <!-- tableau id=p086-t254 pages=86 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 1 662 512 | 344 507 488 | 346 170 000 | 34 094 000 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines |  | 46 800 000 | 46 800 000 |  |
@@ -3014,7 +3014,7 @@ Pour atteindre ces objectifs, plusieurs mesures incitatives, financées par le p
 <!-- tableau id=p087-t255 pages=87 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 2 017 456 | 474 870 397 | 476 887 853 | 9 200 000 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines |  | 61 800 000 | 61 800 000 |  |
@@ -3036,7 +3036,7 @@ Pour atteindre ces objectifs, plusieurs mesures incitatives, financées par le p
 <!-- tableau id=p088-t254 pages=88 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 2 017 456 | 483 070 397 | 485 087 853 | 9 200 000 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines |  | 61 800 000 | 61 800 000 |  |
@@ -3087,7 +3087,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p090-t342 pages=90-92 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (18)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d’impôt au titre de l’emploi d’un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d’emploi depuis au moins trois mois | 1 495 | 1 700 | 1 750 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3198,7 +3198,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (18)
 <!-- tableau id=p092-t568 pages=92-93 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 200215 | Amortissement exceptionnel sur douze mois des dépenses d’amélioration exposées dans les immeubles achevés depuis deux ans en vue de l’hébergement des salariés agricoles et apprentis | ε | 0 | 0 |
 | › | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -3230,7 +3230,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p094-t236 pages=94 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 346 170 000 | 346 170 000 |
 | 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences | 3 106 464 528 | 3 106 464 528 |
@@ -3626,7 +3626,7 @@ Explications sur l’indicateur : L’indicateur mesure la progression du nombre
 <!-- tableau id=p111-t197 pages=111 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi |  | 346 170 000 | 346 170 000 |  | 346 170 000 | 346 170 000 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines |  | 46 800 000 | 46 800 000 |  | 46 800 000 | 46 800 000 |
@@ -4915,7 +4915,7 @@ Le programme a pour objectif l’amélioration des conditions d’emploi et de t
 <!-- tableau id=p144-t254 pages=144 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail |  | 22 210 586 | 9 920 000 | 32 130 586 |  |
 | 02 | Qualité et effectivité du droit | 50 000 | 200 000 | 10 709 419 | 10 959 419 |  |
@@ -4929,7 +4929,7 @@ Le programme a pour objectif l’amélioration des conditions d’emploi et de t
 <!-- tableau id=p144-t417 pages=144 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail |  | 22 210 586 | 8 200 000 | 30 410 586 |  |
 | 02 | Qualité et effectivité du droit | 50 000 | 200 000 | 10 709 419 | 10 959 419 |  |
@@ -4948,7 +4948,7 @@ Le programme a pour objectif l’amélioration des conditions d’emploi et de t
 <!-- tableau id=p145-t255 pages=145 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail |  | 18 710 586 | 5 943 927 | 24 654 513 |  |
 | 02 | Qualité et effectivité du droit | 1 998 000 | 6 050 000 | 10 984 823 | 19 032 823 |  |
@@ -4962,7 +4962,7 @@ Le programme a pour objectif l’amélioration des conditions d’emploi et de t
 <!-- tableau id=p145-t418 pages=145 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail |  | 18 710 586 | 6 713 927 | 25 424 513 |  |
 | 02 | Qualité et effectivité du droit | 1 998 000 | 18 100 000 | 10 984 823 | 31 082 823 |  |
@@ -5008,7 +5008,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p147-t342 pages=147-148 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 820 | 820 | 830 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -5071,7 +5071,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p149-t236 pages=149 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 32 130 586 | 30 410 586 |
 | 02 | Qualité et effectivité du droit | 10 959 419 | 10 959 419 |
@@ -5510,7 +5510,7 @@ Nombre de PV pour travail illégal rapporté au nombre de contrôles pour travai
 <!-- tableau id=p163-t221 pages=163 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail |  | 32 130 586 | 32 130 586 |  | 30 410 586 | 30 410 586 |
 | 02 | Qualité et effectivité du droit | 50 000 | 10 909 419 | 10 959 419 | 50 000 | 10 909 419 | 10 959 419 |
@@ -6229,7 +6229,7 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- tableau id=p186-t254 pages=186 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 103 201 768 |  |  |  | 103 201 768 |  |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 75 335 723 |  |  |  | 75 335 723 |  |
@@ -6246,7 +6246,7 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- tableau id=p186-t499 pages=186 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 103 201 768 |  |  |  | 103 201 768 |  |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 75 335 723 |  |  |  | 75 335 723 |  |
@@ -6268,7 +6268,7 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- tableau id=p187-t255 pages=187 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 107 028 781 |  |  |  | 107 028 781 |  |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 83 281 125 |  |  |  | 83 281 125 |  |
@@ -6285,7 +6285,7 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- tableau id=p187-t499 pages=187 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 107 028 781 |  |  |  | 107 028 781 |  |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 83 281 125 |  |  |  | 83 281 125 |  |
@@ -6334,7 +6334,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p189-t236 pages=189 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 103 201 768 | 103 201 768 |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 75 335 723 | 75 335 723 |
@@ -6657,7 +6657,7 @@ L’indicateur est calculé par un prestataire externe de référence à partir 
 <!-- tableau id=p199-t221 pages=199 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 103 201 768 | 0 | 103 201 768 | 103 201 768 | 0 | 103 201 768 |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 75 335 723 | 0 | 75 335 723 | 75 335 723 | 0 | 75 335 723 |
@@ -6783,7 +6783,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p202-t135 pages=202 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 1 963 |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 1 374 |
@@ -6855,7 +6855,7 @@ Le PLF 2010 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- tableau id=p203-t694 pages=203 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| Catégorie ou intitulé de la mesure | + | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 |  | Mesures indemnitaires |  | 3 101 726 | 3 101 726 |
 | › | PRIMES | 12 | 2 501 726 | 2 501 726 |

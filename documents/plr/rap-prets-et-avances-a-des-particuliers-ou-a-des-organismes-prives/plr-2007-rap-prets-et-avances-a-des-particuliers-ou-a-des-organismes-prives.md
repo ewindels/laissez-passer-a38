@@ -295,7 +295,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
@@ -314,7 +314,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p017-t525 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
@@ -338,7 +338,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2006 |  |  | 150 000 | 150 000 | 150 000 |
 | + |  | Consommation 2006 |  |  | 26 109 |  | 26 109 |
@@ -360,7 +360,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2006 |  |  | 150 000 | 150 000 | 150 000 |
 | + |  | Consommation 2006 |  |  | 26 109 |  | 26 109 |
@@ -408,7 +408,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  |  |  |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 69 644 | 74 047 | 74 047 |  |  |
@@ -494,7 +494,7 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 <!-- tableau id=p024-t221 pages=24 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
@@ -720,7 +720,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p033-t236 pages=33 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social (nouveau) | 9 100 000 | 9 100 000 | 9 100 000 |  |  |
 | Totaux |  | 9 100 000 | 9 100 000 | 9 100 000 |  |  |

@@ -932,7 +932,7 @@ Tableau n° 7 : Seuils d’assujettissement à la CSG, la CRDS et la CASA applic
 <!-- pied-page: 35 -->
 
 <!-- tableau id=p035-t086 pages=35 -->
-| Allocations chômage | Allocations chômage | CRDS 0,5% | Taux réduit › CSG 3,8% › CRDS 0,5% | CRDS 0,5% | Taux médian › CSG 6,2% › CRDS 0,5% | Taux normal › CSG 6,2% › CRDS 0,5% |
+| Allocations chômage | + | CRDS 0,5% | Taux réduit › CSG 3,8% › CRDS 0,5% | CRDS 0,5% | Taux médian › CSG 6,2% › CRDS 0,5% | Taux normal › CSG 6,2% › CRDS 0,5% |
 | --- | --- | --- | --- | --- | --- | --- |
 | Seuils de RFR pour une part |  |  | 11 614 € |  | 15 183 € | 23 564 € |
 | › | Demi-part supplémentaire |  | 3 101 € |  | 4 054 € | 6 290 € |
@@ -1026,7 +1026,7 @@ Contrairement à l’ancien ISF, l’IFI ne porte pas sur l’ensemble du patrim
 <!-- tableau id=p038-t108 pages=38 -->
 Tableau n° 10 :  Barème d’imposition à l’IFI
 
-| Fraction de la valeur nette taxable du patrimoine | Fraction de la valeur nette taxable du patrimoine | Taux applicable |
+| Fraction de la valeur nette taxable du patrimoine | + | Taux applicable |
 | --- | --- | --- |
 |  | Tranche 1 : n’excédant pas 800 000€ | 0% |
 | › Tranche 2 : supérieure à 800 000€ et inférieur ou égale à 1,3 M€34 |  | 0,50% |
@@ -1905,7 +1905,7 @@ Assez logiquement, les gains sont concentrés sur les couples, et en particulier
 <!-- tableau id=p075-t108 pages=75 -->
 Tableau n° 20 :  Impôt annuel, gain/perte moyen et gain/perte total, par configuration familiale
 
-| Configuration familiale au sens de l’Insee77 | Configuration familiale au sens de l’Insee77 | Gain moyen (euros) | Gain total › M€ | Gain total › % | Perte moyenne (euros) | Perte totale › M€ | Perte totale › % |
+| Configuration familiale au sens de l’Insee77 | + | Gain moyen (euros) | Gain total › M€ | Gain total › % | Perte moyenne (euros) | Perte totale › M€ | Perte totale › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Célibataires |  | 1 206 | 1 774 | 6,3 | -449 | -8 | 1,7 |
 |  | Fam. monoparentales | 1 737 | 2 102 | 7,5 | -3 314 | -10 | 2,1 |

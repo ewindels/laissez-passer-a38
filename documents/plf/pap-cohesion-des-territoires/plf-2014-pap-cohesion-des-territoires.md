@@ -279,7 +279,7 @@ Indicateur 147-3.1 : Part des crédits consacrés aux communes prioritaires (hor
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t244 pages=13 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 177 | Prévention de l’exclusion et insertion des personnes vulnérables | 1 223 388 614 | 1 313 268 421 |  | 1 223 388 614 | 1 313 268 421 |  |
 | › 11 | Prévention de l’exclusion | 59 144 229 | 55 075 000 |  | 59 144 229 | 55 075 000 |  |
@@ -616,7 +616,7 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 <!-- tableau id=p025-t254 pages=25 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 55 075 000 | 55 075 000 |  |
 | 12 | Hébergement et logement adapté |  | 1 242 313 921 | 1 242 313 921 |  |
@@ -629,7 +629,7 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 <!-- tableau id=p025-t413 pages=25 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 55 075 000 | 55 075 000 |  |
 | 12 | Hébergement et logement adapté |  | 1 242 313 921 | 1 242 313 921 |  |
@@ -647,7 +647,7 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 <!-- tableau id=p026-t255 pages=26 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 59 144 229 | 59 144 229 |  |
 | 12 | Hébergement et logement adapté |  | 1 131 260 775 | 1 131 260 775 |  |
@@ -661,7 +661,7 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 <!-- tableau id=p026-t426 pages=26 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 59 144 229 | 59 144 229 |  |
 | 12 | Hébergement et logement adapté |  | 1 131 260 775 | 1 131 260 775 |  |
@@ -702,7 +702,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p028-t342 pages=28 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 120203 | Exonération des allocations, indemnités et prestations d’assistance et d’assurance | 45 | 45 | 45 |
 |  | Impôt sur le revenu |  |  |  |
@@ -717,7 +717,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p028-t514 pages=28-29 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (10)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 1 155 | 1 240 | 1 330 |
 |  | Impôt sur le revenu |  |  |  |
@@ -792,7 +792,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (10)
 <!-- tableau id=p030-t221 pages=30 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 55 075 000 | 55 075 000 |  | 55 075 000 | 55 075 000 |
 | 12 | Hébergement et logement adapté |  | 1 242 313 921 | 1 242 313 921 |  | 1 242 313 921 | 1 242 313 921 |
@@ -1444,7 +1444,7 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 <!-- tableau id=p053-t254 pages=53 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 048 683 259 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 8 000 000 |  |
@@ -1457,7 +1457,7 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 <!-- tableau id=p053-t413 pages=53 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 048 683 259 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 8 000 000 |  |
@@ -1475,7 +1475,7 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 <!-- tableau id=p054-t255 pages=54 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 875 699 897 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 8 248 000 |  |
@@ -1488,7 +1488,7 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 <!-- tableau id=p054-t413 pages=54 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 875 699 897 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 8 248 000 |  |
@@ -1527,7 +1527,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p056-t310 pages=56 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 120201 | Exonération de l’allocation logement et de l’aide personnalisée au logement | 55 | 60 | 60 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1547,7 +1547,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p056-t549 pages=56 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 070203 | Dégrèvement en faveur des personnes de condition modeste relogés dans le cadre d’un projet conventionné au titre du programme ANRU | 29 | 32 | 35 |
 |  | Taxe d’habitation |  |  |  |
@@ -1569,7 +1569,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p057-t221 pages=57 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles |  | 5 048 683 259 | 5 048 683 259 |  | 5 048 683 259 | 5 048 683 259 |
 | 02 | Information relative au logement et accompagnement des publics en difficulté |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
@@ -2076,7 +2076,7 @@ La mise en œuvre du programme, piloté par le directeur général de l’aména
 <!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 73 -->
 
 <!-- tableau id=p073-t153 pages=73 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
 | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues |  |
 | › INDICATEUR 1.1 |  | Fluidité du parc de logements sociaux |  |
@@ -2541,7 +2541,7 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 <!-- tableau id=p094-t254 pages=94 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 5 000 000 |  | 450 000 000 | 455 000 000 | 8 000 000 |
 | 02 | Soutien à l’accession à la propriété | 4 100 000 |  |  | 4 100 000 |  |
@@ -2558,7 +2558,7 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 <!-- tableau id=p094-t471 pages=94 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 5 000 000 |  | 276 928 500 | 281 928 500 | 181 000 000 |
 | 02 | Soutien à l’accession à la propriété | 4 100 000 |  |  | 4 100 000 |  |
@@ -2580,7 +2580,7 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 <!-- tableau id=p095-t255 pages=95 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  |  | 503 224 500 | 503 224 500 |  |
 | 02 | Soutien à l’accession à la propriété | 4 300 000 |  | 3 000 | 4 303 000 |  |
@@ -2597,7 +2597,7 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 <!-- tableau id=p095-t472 pages=95 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  |  | 438 115 500 | 438 115 500 |  |
 | 02 | Soutien à l’accession à la propriété | 4 300 000 |  | 3 000 | 4 303 000 |  |
@@ -2647,7 +2647,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p097-t342 pages=97-102 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (42)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 730213 | Taux de 7% (10% à compter du 1er janvier 2014) pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien portant sur des logements achevés depuis plus de deux ans | 5 040 | 5 040 | 3 890 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -2891,7 +2891,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (42)
 <!-- tableau id=p102-t510 pages=102 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 070201 | Dégrèvement d’office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées | 34 | 35 | 36 |
 |  | Taxe d’habitation |  |  |  |
@@ -2914,7 +2914,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p103-t137 pages=103 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie et du développement durable | 1 110 | 660 | 660 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2954,7 +2954,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p104-t221 pages=104 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 455 000 000 | 455 000 000 |  | 281 928 500 | 281 928 500 |
 | 02 | Soutien à l’accession à la propriété |  | 4 100 000 | 4 100 000 |  | 4 100 000 | 4 100 000 |
@@ -4378,7 +4378,7 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 <!-- tableau id=p148-t254 pages=148 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 332 418 427 | 332 418 427 |  |
 | 02 | Revitalisation économique et emploi | 22 155 000 | 113 068 591 | 135 223 591 |  |
@@ -4392,7 +4392,7 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 <!-- tableau id=p148-t442 pages=148 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 332 418 427 | 332 418 427 |  |
 | 02 | Revitalisation économique et emploi | 22 155 000 | 98 841 364 | 120 996 364 |  |
@@ -4411,7 +4411,7 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 <!-- tableau id=p149-t255 pages=149 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 0 | 331 991 794 | 331 991 794 |  |
 | 02 | Revitalisation économique et emploi | 22 893 726 | 118 659 945 | 141 553 671 |  |
@@ -4425,7 +4425,7 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 <!-- tableau id=p149-t442 pages=149 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 0 | 331 991 794 | 331 991 794 |  |
 | 02 | Revitalisation économique et emploi | 22 893 726 | 118 659 945 | 141 553 671 |  |
@@ -4469,7 +4469,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p151-t342 pages=151 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 220102 | Exonération plafonnée à 100 000 € du bénéfice réalisé par les entreprises qui exercent une activité dans une zone franche urbaine (ZFU) de troisième génération ou qui créent une activité dans une ZFU entre le 1er janvier 2006 et le 31 décembre 2014 | 145 | 160 | 175 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -4503,7 +4503,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p152-t137 pages=152-153 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (10)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 090107 | Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU | 6 | 5 | nc |
 |  | Cotisation foncière des entreprises |  |  |  |
@@ -4566,7 +4566,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p154-t221 pages=154 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 332 418 427 | 332 418 427 |  | 332 418 427 | 332 418 427 |
 | 02 | Revitalisation économique et emploi |  | 135 223 591 | 135 223 591 |  | 120 996 364 | 120 996 364 |
@@ -5703,7 +5703,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p192-t221 pages=192 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat | 689 341 454 | 0 | 689 341 454 | 689 341 454 | 0 | 689 341 454 |
 | 02 | Personnels oeuvrant au soutien du programme Conduite et pilotage de l’égalité des territoires, du logement et de la ville | 115 239 569 | 0 | 115 239 569 | 115 239 569 | 0 | 115 239 569 |
@@ -5815,7 +5815,7 @@ L’administration centrale comprend : les effectifs de l’action 2 (partie MET
 <!-- tableau id=p194-t694 pages=194 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat | 11 561 |
 | 02 | Personnels oeuvrant au soutien du programme Conduite et pilotage de l’égalité des territoires, du logement et de la ville | 1 916 |

@@ -5437,7 +5437,7 @@ CENTRES ÉDUCATIFS FERMÉS
 <!-- tableau id=p153-t310 pages=153 -->
 Un CEF nécessite donc une dépense budgétaire moyenne annuelle d’environ 1,9 M€ en T2 et de 0,3 M€ en HT2, soit au total 2,2 M€.
 
-| Prévisions de charges rattachées à 2024 | Prévisions de charges rattachées à 2024 | CEF › Montant | CEF › Part % |
+| Prévisions de charges rattachées à 2024 | + | CEF › Montant | CEF › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 34 299 527 | 86,6 % |
 |  | dépenses éducatives | 1 383 775 | 3,5 % |
@@ -5457,7 +5457,7 @@ Un CEF nécessite donc une dépense budgétaire moyenne annuelle d’environ 1,9
 <!-- /tableau -->
 
 <!-- tableau id=p153-t546 pages=153 -->
-| Prévisions de charges rattachées à 2025 | Prévisions de charges rattachées à 2025 | CEF › Montant | CEF › Part % |
+| Prévisions de charges rattachées à 2025 | + | CEF › Montant | CEF › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 36 177 028 | 87,0 % |
 |  | dépenses éducatives | 1 354 035 | 3,2 % |
@@ -5486,7 +5486,7 @@ CENTRES ÉDUCATIFS RENFORCÉS
 <!-- tableau id=p154-t219 pages=154 -->
 Les dépenses hors titre 2 s’élèvent à 0,6 M€ dont 0,1 M€ au titre des dépenses éducatives. Un CER coûte donc en moyenne annuelle de 0,8 M€ en T2 et 0,15 M€ en HT2, soit 0,95 M€.
 
-| Prévisions de charges rattachées à 2024 | Prévisions de charges rattachées à 2024 | CER › montant | CER › Part % |
+| Prévisions de charges rattachées à 2024 | + | CER › montant | CER › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 3 098 294 | 84,0 % |
 |  | dépenses éducatives | 117 696 | 3,2 % |
@@ -5506,7 +5506,7 @@ Les dépenses hors titre 2 s’élèvent à 0,6 M€ dont 0,1 M€ au titre des 
 <!-- /tableau -->
 
 <!-- tableau id=p154-t469 pages=154 -->
-| Prévisions de charges rattachées à 2025 | Prévisions de charges rattachées à 2025 | CER › montant | CER › Part % |
+| Prévisions de charges rattachées à 2025 | + | CER › montant | CER › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 3 161 448 | 84,5 % |
 |  | dépenses éducatives | 107 453 | 2,8 % |
@@ -6974,7 +6974,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p194-t361 pages=194 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 740102 | Franchise en base pour les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI Régimes particuliers Bénéficiaires 2023 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1990 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 293 B-III-1° | 7 | 7 | 5 |
 | 520127 | Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches Mutations à titre gratuit Bénéficiaires 2023 : (nombre non déterminé) Ménages - Création : 2015 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 796 bis | nc | nc | nc |
@@ -6987,7 +6987,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 <!-- tableau id=p194-t682 pages=194 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2023 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2023 - Fin du fait générateur : 2022 - code général des impôts : 1691 ter | ε | - | - |
 | Coût total des dépenses fiscales |  |  |  |  |
@@ -7001,7 +7001,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 <!-- tableau id=p195-t151 pages=195 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2023 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2023 - Fin du fait générateur : 2022 - code général des impôts : 1691 ter | ε | - | - |
 | Coût total des dépenses fiscales |  |  |  |  |

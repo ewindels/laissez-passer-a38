@@ -217,7 +217,7 @@ Les partenariats avec Bpifrance sont traités directement par l'échelon central
 ### COHÉSION DES TERRITOIRES
 
 <!-- tableau id=p011-t195 pages=11 -->
-| En M€ | En M€ | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
+| En M€ | + | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MINISTERE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES |  |  |  |  |  |  |  |
 | Mission Politique des territoires |  |  |  |  |  |  |  |
@@ -336,7 +336,7 @@ Les moyens mobilisés par l’État pour le GIE « réseau des CERC » (80 k€ 
 Les crédits budgétaires consacrés au développement des PME par le ministère de l’économie, des finances et de la relance sont inscrits sur le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission interministérielle « Recherche et enseignement supérieur » et sur le programme 134 « Développement des entreprises et régulations » de la mission « Économie ».
 
 <!-- tableau id=p016-t228 pages=16 -->
-| Exécution 2020 | Exécution 2020 | LFI 2021 | LFI 2021 | PLF 2022 | PLF 2022 |
+| Exécution 2020 | + | LFI 2021 | LFI 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- |
 | AE | CP | AE | CP | AE | CP |
 <!-- /tableau -->
@@ -430,7 +430,7 @@ D’après l’enquête trimestrielle de la Banque de France auprès des entrepr
 <!-- tableau id=p018-t756 pages=18-19 -->
 Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
 
-| % | % | 2018 | 2019 | 2020 | T1 2021 | T2 2021 |
+| % | + | 2018 | 2019 | 2020 | T1 2021 | T2 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | TPE | Crédit de trésorerie | 69 | 71 | 80 | 80 | 79 |
 | › | Crédit d’investissement | 85 | 88 | 87 | 89 | 85 |
@@ -1009,7 +1009,7 @@ En 2021, 2 nouveaux appels à projets sont programmés, qui concernent : -La pr�
 <!-- tableau id=p039-t167 pages=39 -->
 MINISTERE DES SOLIDARITES ET DE LA SANTE
 
-| En M€ | En M€ | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
+| En M€ | + | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mission Solidarité, insertion et égalité des chances |  |  |  |  |  |  |  |
 | › | Programme 137 - Égalité entre les hommes et les femmes | 1,10 | 1,10 | 1,60 | 1,60 | 1,60 | 1,60 |

@@ -754,7 +754,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p027-t425 pages=27 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 140308 | Prélèvement libératoire à taux réduit sur les produits de placement à revenus fixes abandonnés dans le cadre d'un mécanisme d'épargne solidaire Revenus de capitaux mobiliers Bénéficiaires 2021 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2007 - Dernière modification : 2007 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 125 A | 2 | 2 | 2 |
 | Total |  | 2 | 2 | 2 |

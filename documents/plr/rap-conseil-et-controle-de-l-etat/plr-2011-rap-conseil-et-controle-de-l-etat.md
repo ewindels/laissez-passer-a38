@@ -511,7 +511,7 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | Prévision LFI 2010 | 23 357 039 |  |  |  | 23 357 039 | 23 379 906 |
 | + |  | Consommation 2010 | 22 951 509 |  |  |  |  | 22 951 509 |
@@ -536,7 +536,7 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 <!-- tableau id=p022-t547 pages=22 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | Prévision LFI 2010 | 23 357 039 |  |  |  | 23 357 039 | 23 379 906 |
 | + |  | Consommation 2010 | 22 951 509 |  |  |  |  | 22 951 509 |
@@ -566,7 +566,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p023-t377 pages=23 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 22 028 959 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 46 908 114 |
@@ -722,7 +722,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 23 233 480 | 23 232 522 | 33 917 530 | 22 028 959 | 31 501 964 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 49 251 108 | 49 874 319 | 60 578 746 | 46 908 114 | 56 390 588 |
@@ -1145,7 +1145,7 @@ Au regard des spécificités des juridictions administratives (les tribunaux adm
 <!-- tableau id=p040-t135 pages=40 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2011 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 227 | 204 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 589 | 570 |
@@ -2156,7 +2156,7 @@ Depuis la réforme de 2008, le Conseil n’a pas encore été saisi par une pét
 <!-- tableau id=p068-t254 pages=68 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | Prévision LFI 2011 | 23 601 530 | 2 050 000 |  | 50 000 | 25 701 530 | 25 701 530 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2011 | 5 600 161 | 3 105 000 | 1 050 000 |  | 9 755 161 | 9 755 161 |
@@ -2174,7 +2174,7 @@ Depuis la réforme de 2008, le Conseil n’a pas encore été saisi par une pét
 <!-- tableau id=p068-t479 pages=68 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | Prévision LFI 2011 | 23 601 530 | 2 050 000 |  | 50 000 | 25 701 530 | 25 701 530 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2011 | 5 600 161 | 3 105 000 | 1 050 000 |  | 9 755 161 | 9 755 161 |
@@ -2197,7 +2197,7 @@ Depuis la réforme de 2008, le Conseil n’a pas encore été saisi par une pét
 <!-- tableau id=p069-t255 pages=69 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | Prévision LFI 2010 | 23 552 000 | 2 156 000 |  | 50 000 | 25 758 000 | 25 758 000 |
 | + |  | Consommation 2010 | 30 656 882 | 5 939 143 |  |  |  | 36 596 025 |
@@ -2213,7 +2213,7 @@ Depuis la réforme de 2008, le Conseil n’a pas encore été saisi par une pét
 <!-- tableau id=p069-t441 pages=69 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | Prévision LFI 2010 | 23 552 000 | 2 156 000 |  | 50 000 | 25 758 000 | 25 758 000 |
 | + |  | Consommation 2010 | 30 656 882 | 5 939 143 |  |  |  | 36 596 025 |
@@ -2301,7 +2301,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p072-t236 pages=72 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales |  |  |  |  |  |
 | 02 | Fonctionnement de l’institution | 6 705 000 | 6 705 000 | 6 705 000 |  |  |
@@ -2518,7 +2518,7 @@ Sources des données : CESE
 <!-- tableau id=p078-t221 pages=78 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales |  | 23 601 530 | 2 100 000 | 25 701 530 | 23 601 530 | 2 100 000 | 25 701 530 |
 | 02 | Fonctionnement de l’institution | Prévision LFI | 5 600 161 | 4 155 000 | 9 755 161 | 5 600 161 | 4 155 000 | 9 755 161 |
@@ -2595,7 +2595,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p079-t473 pages=79 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2011 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | 43 | 34 |
 | 02 | Fonctionnement de l’institution | 90 | 95 |
@@ -2988,7 +2988,7 @@ Dans ce contexte, le bilan qui ressort des données 2011 est le suivant : La cer
 <!-- tableau id=p091-t255 pages=91 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2010 | 44 138 358 | 1 700 000 |  |  | 45 838 358 | 45 838 358 |
 | + |  | Consommation 2010 | 37 847 376 | 767 504 |  |  |  | 38 614 880 |
@@ -3007,7 +3007,7 @@ Dans ce contexte, le bilan qui ressort des données 2011 est le suivant : La cer
 <!-- tableau id=p091-t470 pages=91 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2010 | 44 138 358 | 1 700 000 |  |  | 45 838 358 | 45 838 358 |
 | + |  | Consommation 2010 | 37 847 376 | 1 084 390 |  |  |  | 38 931 766 |
@@ -3031,7 +3031,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p092-t377 pages=92 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 39 643 865 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 100 873 728 |
@@ -3170,7 +3170,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p096-t236 pages=96 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 40 132 486 | 39 629 182 | 57 007 546 | 39 643 865 | 56 539 379 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 99 647 031 | 99 647 031 | 130 442 240 | 100 873 728 | 130 813 306 |
@@ -3625,7 +3625,7 @@ Au regard des spécificités des juridictions financières, le tableau ci-dessus
 <!-- tableau id=p109-t135 pages=109 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2011 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 487 | 465 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 885 | 824 |

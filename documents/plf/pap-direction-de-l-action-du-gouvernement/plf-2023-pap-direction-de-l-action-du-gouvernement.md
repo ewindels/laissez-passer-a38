@@ -1521,7 +1521,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p043-t425 pages=43 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 120143 | Exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit Traitements, salaires, pensions et rentes viagères Bénéficiaires 2021 : 215 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2010 - Dernière modification : 2010 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-33° ter | 2 | 2 | 2 |
 | 120104 | Exonération du traitement attaché à la légion d'honneur et à la médaille militaire Traitements, salaires, pensions et rentes viagères Bénéficiaires 2021 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1939 - Dernière modification : 1941 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-7° | ε | ε | ε |

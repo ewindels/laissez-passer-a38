@@ -1072,7 +1072,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p038-t151 pages=38 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d'impôt au titre des dons Calcul de l'impôt Bénéficiaires 2025 : 5826003 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1948 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 200 | 2 171 | 2 249 | 2 249 |
 | 740105 | Exonération dérogatoire applicable aux activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas un seuil de chiffre d'affaires, indexé, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances de l'année Exonérations dérogatoires Bénéficiaires 2025 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1975 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des impositions sur les biens et les services : L. 213-105 | 79 | 80 | 86 |
@@ -1714,7 +1714,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p061-t427 pages=61 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 120201 | Exonération de l'aide personnalisée au logement, de l'allocation de logement familiale et de l'allocation de logement sociale Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : 5809000 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1971 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-2° et 2° bis | 60 | 62 | 62 |
 | Coût total des dépenses fiscales |  | 60 | 62 | 62 |
@@ -2805,7 +2805,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p092-t427 pages=92-97 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (47)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 730502 | Taux de 10 % pour les travaux légers (autre que de rénovation énergétique) sur un logement qui n'est pas neuf Taux dérogatoires Bénéficiaires 2025 : 305284 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1999 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des impositions sur les biens et les services : L. 213-248 | 2 250 | 2 300 | 2 470 |
 | 130201 | Déduction des dépenses de réparations et d'amélioration Revenus fonciers Bénéficiaires 2025 : 1994668 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Bonne - Création : 1989 - Dernière modification : 2008 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 31-I-1°-a, b et b bis et 31-I-2°-a pour les dépenses visées aux a, b et b bis du I-1° | 2 090 | 2 190 | 2 290 |
@@ -2865,7 +2865,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (47)
 <!-- tableau id=p097-t301 pages=97 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 050102 | Exonération en faveur des immeubles à caractère social Taxe foncière sur les propriétés bâties Bénéficiaires 2025 : 2720000 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1936 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1384, 1384-0 A, 1384 A à D | 96 | 122 | 122 |
 | 070201 | Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées Taxe d'habitation Bénéficiaires 2025 : 26300 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1998 - Dernière modification : 2025 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2025 - code général des impôts : 1414-II | 51 | - | - |
@@ -2877,7 +2877,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p097-t532 pages=97 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 110210 | Réduction d’impôt au titre des investissements locatifs et de la souscription au capital de certaines sociétés réalisés jusqu’au 31/12/2017 et au titre des travaux de réhabilitation de logements réalisés jusqu’au 31/12/2029, dans les départements d'outre-mer, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises Calcul de l'impôt Bénéficiaires 2025 : 6648 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2023 - Dernière incidence budgétaire : 2036 - Fin du fait générateur : 2029 - code général des impôts : 199 undecies A | 19 | 15 | 14 |
 | 110258 | Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER outre-mer Calcul de l'impôt Bénéficiaires 2025 : (nombre non déterminé) Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2023 - Dernière incidence budgétaire : 2050 - Fin du fait générateur : 2025 - code général des impôts : 199 septvicies XI | ε | ε | ε |
@@ -2893,7 +2893,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
 <!-- tableau id=p098-t151 pages=98 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 050102 | Exonération en faveur des immeubles à caractère social Taxe foncière sur les propriétés bâties Bénéficiaires 2025 : 2720000 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1936 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1384, 1384-0 A, 1384 A à D | 96 | 122 | 122 |
 | 070201 | Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées Taxe d'habitation Bénéficiaires 2025 : 26300 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1998 - Dernière modification : 2025 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2025 - code général des impôts : 1414-II | 51 | - | - |
@@ -4411,7 +4411,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p151-t427 pages=151-153 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (17)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 220104 | Exonération d’impôt sur les bénéfices pour les entreprises créées ou reprises dans les ZRR Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2025 : 52100 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2011 - Dernière modification : 2026 - Dernière incidence budgétaire : 2032 - Fin du fait générateur : 2024 - code général des impôts : 44 quindecies | 470 | 433 | 379 |
 | 710201 | Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse Régimes particuliers Bénéficiaires 2025 : 11143 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 1967 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des impositions sur les biens et les services : L. 213-151, 158, 159, 166, 168 et suivants, 189, 191 et suivants, 197, 202, 206, 207, 219, 221, 222, 226, 231, 232, 233, 235, 239, 240, 252 et suivants, 260, 263 et 264 | 215 | 223 | 238 |
@@ -4441,7 +4441,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (17)
 <!-- tableau id=p153-t387 pages=153-154 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (8)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 090104 | Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales. Cotisation foncière des entreprises Bénéficiaires 2025 : 32301 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2009 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1472 A ter | 8 | 8 | 8 |
 | 040112 | Exonération en faveur des établissements dans une zone de développement prioritaire (ZDP) pouvant bénéficier de l’exonération de CFE Cotisation sur la valeur ajoutée des entreprises Bénéficiaires 2025 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2018 - Dernière modification : 2025 - Dernière incidence budgétaire : 2029 - Fin du fait générateur : 2029 - code général des impôts : 1463 B et 1586 ter | 0 | - | - |
@@ -4465,7 +4465,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p155-t151 pages=155 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (8)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 090104 | Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales. Cotisation foncière des entreprises Bénéficiaires 2025 : 32301 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2009 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1472 A ter | 8 | 8 | 8 |
 | 040112 | Exonération en faveur des établissements dans une zone de développement prioritaire (ZDP) pouvant bénéficier de l’exonération de CFE Cotisation sur la valeur ajoutée des entreprises Bénéficiaires 2025 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2018 - Dernière modification : 2025 - Dernière incidence budgétaire : 2029 - Fin du fait générateur : 2029 - code général des impôts : 1463 B et 1586 ter | 0 | - | - |
@@ -5562,7 +5562,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p192-t427 pages=192 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 220102 | Exonération du bénéfice réalisé par les entreprises qui exercent une activité dans une zone urbaine de 3e génération ou qui créent une activité dans une zone franche urbaine-territoire entrepreneur (ZFU-TE) entre le 1er janvier 2006 et le 31 décembre 2025 Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2025 : 12000 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2006 - Dernière modification : 2025 - Dernière incidence budgétaire : 2033 - Fin du fait générateur : 2025 - code général des impôts : 44 octies A | 98 | 86 | 86 |
 | 110266 | Réduction d'impôt accordée au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital d'une société foncière solidaire Calcul de l'impôt Bénéficiaires 2025 : 7285 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2019 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 terdecies-0 AB | 12 | 13 | 13 |
@@ -5578,7 +5578,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- tableau id=p193-t151 pages=193 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (7)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 050106 | Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016) Taxe foncière sur les propriétés bâties Bénéficiaires 2025 : 2220000 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2024 - Dernière incidence budgétaire : 2031 - Fin du fait générateur : 2030 - code général des impôts : 1388 bis | 141 | 142 | 142 |
 | 040107 | Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale Cotisation sur la valeur ajoutée des entreprises Bénéficiaires 2025 : 4672 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2025 - Dernière incidence budgétaire : 2029 - Fin du fait générateur : 2014 - code général des impôts : 1466 A-I sexies, 1586 nonies-III | 3 | 3 | 2 |
@@ -5598,7 +5598,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p194-t151 pages=194 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (7)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 050106 | Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016) Taxe foncière sur les propriétés bâties Bénéficiaires 2025 : 2220000 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2024 - Dernière incidence budgétaire : 2031 - Fin du fait générateur : 2030 - code général des impôts : 1388 bis | 141 | 142 | 142 |
 | 040107 | Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale Cotisation sur la valeur ajoutée des entreprises Bénéficiaires 2025 : 4672 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2025 - Dernière incidence budgétaire : 2029 - Fin du fait générateur : 2014 - code général des impôts : 1466 A-I sexies, 1586 nonies-III | 3 | 3 | 2 |

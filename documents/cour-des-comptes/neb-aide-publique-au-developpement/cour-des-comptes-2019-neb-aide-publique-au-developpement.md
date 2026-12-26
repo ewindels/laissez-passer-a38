@@ -1184,7 +1184,7 @@ Rapport au Parlement, Le pilotage stratégique par le ministère de l’Europe e
 <!-- tableau id=p064-t217 pages=64 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 1 305,8 | 1 074,8 | 3 194,3 | 2 003,7 | 4 500,1 | 3 078,5 |
 | LFR | Ouverture Annulations | -261,4 | -80,2 | -40,9 | -5,2 | -302,3 | -85,4 |

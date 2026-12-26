@@ -150,7 +150,7 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du 28 décembre 2001, le montant des crédits initiaux ouverts au titre des dotations des assemblées parlementaires ne peut être modifié, en cours d’exercice, que par une loi de finances rectificative. En outre, et en application du principe d’autonomie financière des assemblées, les dotations leur sont intégralement versées. En conséquence, le montant des dépenses constatées est toujours égal à celui des crédits ouverts. L’utilisation de la dotation du Sénat et les résultats de son exécution budgétaire pour l’année 2007 sont développés dans le rapport d’information de sa Commission spéciale chargée de vérifier et d’apurer les comptes, dont la publication doit intervenir avant la date limite de dépôt du projet de loi de règlement, soit le 1er juin 2008.
 
 <!-- tableau id=p013-t329 pages=13 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Dotation 2007 | Crédits ouverts | Dépenses constatées |
+| Numéro et intitulé de l’action | + | Dotation 2007 | Crédits ouverts | Dépenses constatées |
 | --- | --- | --- | --- | --- |
 | 01 | Sénat | 301 865 785 | 301 865 785 | 301 865 785 |
 | 02 | Jardin du Luxembourg | 11 405 380 | 11 405 380 | 11 405 380 |
@@ -166,7 +166,7 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 L'utilisation de la dotation de la chaîne parlementaire et les résultats des sociétés de programme La Chaîne Parlementaire - Assemblée nationale et Public Sénat pour l'année 2007 sont développés, respectivement, dans les rapports d'information des commissions spéciales chargées de vérifier et d'apurer les comptes de l'Assemblée nationale et du Sénat.
 
 <!-- tableau id=p014-t267 pages=14 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Dotation 2007 | Crédits ouverts | Dépenses constatées |
+| Numéro et intitulé de l’action | + | Dotation 2007 | Crédits ouverts | Dépenses constatées |
 | --- | --- | --- | --- | --- |
 | 01 | La Chaîne Parlementaire – Assemblée nationale | 12 750 000 | 12 750 000 | 12 750 000 |
 | 02 | Public Sénat | 13 595 000 | 13 595 000 | 13 595 000 |

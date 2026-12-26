@@ -3999,7 +3999,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p114-t427 pages=114 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2000 - Dernière modification : 2010 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-17°, DM | 113 | 113 | 110 |
 | 120144 | Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015 Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-23° bis | 8 | 12 | 12 |
@@ -8714,7 +8714,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p230-t427 pages=230 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 120140 | Exonération du pécule modulable d'incitation au départ des militaires Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2008 - Dernière modification : 2019 - Dernière incidence budgétaire : 2031 - Fin du fait générateur : 2030 - code général des impôts : 81-30° | 3 | 1 | 2 |
 | 230605 | Exonération du bénéfice réalisé par les entreprises créées en zones de restructuration de la défense (ZRD) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2025 : 135 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2008 - Dernière modification : 2020 - Dernière incidence budgétaire : 2034 - Fin du fait générateur : 2027 - code général des impôts : 44 terdecies | 1 | 1 | 1 |
@@ -14651,7 +14651,7 @@ L’opération « Programme intégration CONTACT » (PIC) a pour enjeu l’inté
 <!-- tableau id=p371-t570 pages=371 -->
 II – Cible
 
-| Matériels | Matériels | Initiale | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
 | CONTACT étape 1 | Postes portatifs | 2 000 | 2 846 | Mise en cohérence avec mesure de réarmement |
 | › | Stations postes élémentaires | - | 3 100 | Mise en cohérence avec mesure de réarmement |
@@ -17668,7 +17668,7 @@ L’opération ATEF vise à répondre au besoin de l’armée de l’Air et de l
 <!-- tableau id=p435-t597 pages=435 -->
 II – Cible
 
-| Matériels | Matériels | Initiale | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC21 | 17 | 17 |  |
 | › | Simulateurs FMS* | 2 | 2 |  |

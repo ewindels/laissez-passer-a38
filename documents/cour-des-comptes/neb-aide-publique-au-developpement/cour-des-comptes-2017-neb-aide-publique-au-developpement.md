@@ -1244,7 +1244,7 @@ Sans objet.
 <!-- tableau id=p069-t234 pages=69 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 2 142,5 | 966,0 | 1 663,5 | 1 639 | 3 806,5 | 2 605 |
 | LFR | Ouverture Annulations | 35,8 |  | 0,0 | 0,0 | 36 |  |

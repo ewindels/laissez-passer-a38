@@ -1038,7 +1038,7 @@ Tableau 3 : Évaluation de la part des aides MaPrimeRénov et les CEE finançant
 <!-- tableau id=p053-t101 pages=53 -->
 et matériaux importés en 2022
 
-| Équipement et matériau | Équipement et matériau | Part des produits importés estimée (1) | Part des produits importés estimée (1) | Part de l’équipement dans le montant des travaux (2)1 | Part de l’équipement dans le montant des travaux (2)1 |  | MaPrimeRénov › Part dans le prix | MaPrimeRénov › Financement de matériels | CEE › Part dans le prix des | CEE › Financement de matériels |
+| Équipement et matériau | + | Part des produits importés estimée (1) | Part des produits importés estimée (1) | Part de l’équipement dans le montant des travaux (2)1 | Part de l’équipement dans le montant des travaux (2)1 |  | MaPrimeRénov › Part dans le prix | MaPrimeRénov › Financement de matériels | CEE › Part dans le prix des | CEE › Financement de matériels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | des |  |  |  |
 |  |  |  |  |  |  |  |  | importés | travaux | importés |

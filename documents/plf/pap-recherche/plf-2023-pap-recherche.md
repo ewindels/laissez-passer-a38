@@ -2635,7 +2635,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p070-t425 pages=70 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d'impôt au titre des dons Calcul de l'impôt Bénéficiaires 2021 : 5166156 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1948 - Dernière modification : 2021 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 200 | 1 620 | 1 745 | 1 745 |
 | 440201 | Réduction d'impôt au titre de certains dons Impôt sur la fortune immobilière Bénéficiaires 2021 : 29160 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2017 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 978 | 119 | 133 | 133 |
@@ -6015,7 +6015,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p157-t425 pages=157 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 120132 | Exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires Traitements, salaires, pensions et rentes viagères Bénéficiaires 2021 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2004 - Dernière modification : 2007 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-36° | 329 | 353 | 367 |
 | 110242 | Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur Calcul de l'impôt Bénéficiaires 2021 : 1437595 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1992 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater F | 205 | 215 | 215 |
@@ -6031,7 +6031,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- tableau id=p158-t150 pages=158 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 10% pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations Assiette et taux Bénéficiaires 2021 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1968 - Dernière modification : 2013 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-a bis | 330 | 364 | 382 |
 | 120109 | Exonération du salaire des apprentis et des gratifications versées aux stagiaires versées à compter du 12 juillet 2014 Traitements, salaires, pensions et rentes viagères Bénéficiaires 2021 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1977 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81 bis | 234 | 322 | 327 |
@@ -7701,7 +7701,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p204-t425 pages=204 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 200302 | Crédit d'impôt en faveur de la recherche Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices agricoles) et à l'impôt sur les sociétés Bénéficiaires 2021 : 21695 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1982 - Dernière modification : 2021 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 244 quater B, 199 ter B, 220 B, 223 O-1-b | 6 383 | 7 031 | 7 061 |
 | 200311 | Crédit d’impôt en faveur de la recherche collaborative Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices agricoles) et à l'impôt sur les sociétés Bénéficiaires 2021 : (nombre non déterminé) Entreprises - Création : 2021 - Dernière incidence budgétaire : 2029 - Fin du fait générateur : 2025 - code général des impôts : 244 quater B bis, 199 ter B bis, et 220 B bis et; 223 O 1 b bis | - | - | 150 |
@@ -14305,7 +14305,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p385-t405 pages=385 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 200310 | Crédit d'impôt en faveur de l'innovation Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices agricoles) et à l'impôt sur les sociétés Bénéficiaires 2021 : 8177 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2012 - Dernière modification : 2021 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2024 - code général des impôts : 244 quater B-II-k, 199 ter B, 220 B, 223 O-1-b | 280 | 303 | 320 |
 | 110218 | Réduction d'impôt au titre de la souscription de parts de fonds communs de placement dans l'innovation (FCPI) Calcul de l'impôt Bénéficiaires 2021 : 28472 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1996 - Dernière modification : 2021 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 terdecies-0 A, VI | 48 | 58 | 58 |
@@ -15989,7 +15989,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p431-t425 pages=431 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 300201 | Exonération des revenus patrimoniaux des établissements publics scientifiques, d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers Exonérations Bénéficiaires 2021 : (nombre non déterminé) Entreprises - Création : 1948 - Dernière modification : 2019 - Dernière incidence budgétaire : 2024 - Fin du fait générateur : 2023 - code général des impôts : 206-5 | nc | nc | nc |
 | Total |  |  |  |  |
@@ -16000,7 +16000,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 <!-- tableau id=p431-t593 pages=431 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 110242 | Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur Calcul de l'impôt Bénéficiaires 2021 : 1437595 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1992 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater F | 205 | 215 | 215 |
 | Total |  | 205 | 215 | 215 |

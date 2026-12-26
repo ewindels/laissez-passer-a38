@@ -9833,7 +9833,7 @@ S’agissant d’une politique transversale soutenant l’action de l’État, l
 - autres dépenses.
 
 <!-- tableau id=p266-t602 pages=266-286 -->
-| En M€ | En M€ | 2022 › AE | 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
+| En M€ | + | 2022 › AE | 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères | Brique Propriétaire | 51,5 | 50,6 | 89,9 | 80,7 | 105,9 | 96,8 |
 | › (P105) | Acquisitions/ constructions | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
@@ -10667,7 +10667,7 @@ S’agissant d’une politique transversale soutenant l’action de l’État, l
 <!-- entete-page: 286 Politique immobilière de l'État DPT Annexes PLF 2024 -->
 
 <!-- tableau id=p286-t242 pages=286-300 -->
-| En M€ | En M€ | 2017 › AE | 2017 › CP | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP |
+| En M€ | + | 2017 › AE | 2017 › CP | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères (P105) | Brique Propriétaire | 11,4 | 10,3 | 22,8 | 18,8 | 20,6 | 17,6 | 25,6 | 27,0 | 41,8 | 50,3 |
 | › | Acquisitions/constructions | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |

@@ -322,7 +322,7 @@ Indicateur 302-2.1 : Délai moyen d’immobilisation des marchandises dédouané
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14-15 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 156 | Gestion fiscale et financière de l’État et du secteur public local | 8 550 521 555 | 8 566 167 871 | 20 370 700 | 8 513 912 004 | 8 361 632 871 | 20 370 700 |
 | › 01 | Fiscalité des grandes entreprises | 100 940 175 | 101 533 639 |  | 100 940 175 | 101 533 639 |  |
@@ -1089,7 +1089,7 @@ L’estimation de l’évolution du taux de productivité de 2013 à 2015 est ca
 <!-- tableau id=p036-t254 pages=36 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 92 273 639 | 9 260 000 |  |  | 101 533 639 |  |
 | 02 | Fiscalité des PME | 1 698 249 832 | 59 850 000 | 1 830 000 |  | 1 759 929 832 | 1 170 000 |
@@ -1109,7 +1109,7 @@ L’estimation de l’évolution du taux de productivité de 2013 à 2015 est ca
 <!-- tableau id=p036-t509 pages=36 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 92 273 639 | 9 260 000 |  |  | 101 533 639 |  |
 | 02 | Fiscalité des PME | 1 698 249 832 | 60 250 000 | 3 100 000 |  | 1 761 599 832 | 1 170 000 |
@@ -1134,7 +1134,7 @@ L’estimation de l’évolution du taux de productivité de 2013 à 2015 est ca
 <!-- tableau id=p037-t255 pages=37 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 91 940 175 | 9 000 000 |  |  | 100 940 175 |  |
 | 02 | Fiscalité des PME | 1 737 342 227 | 60 410 000 | 3 740 000 |  | 1 801 492 227 | 1 881 000 |
@@ -1154,7 +1154,7 @@ L’estimation de l’évolution du taux de productivité de 2013 à 2015 est ca
 <!-- tableau id=p037-t509 pages=37 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 91 940 175 | 9 000 000 |  |  | 100 940 175 |  |
 | 02 | Fiscalité des PME | 1 737 342 227 | 62 030 000 | 3 100 000 |  | 1 802 472 227 | 1 881 000 |
@@ -1209,7 +1209,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p039-t342 pages=39 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 110211 | Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | 38 | 42 | 46 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1237,7 +1237,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 92 273 639 | 9 260 000 | 101 533 639 | 92 273 639 | 9 260 000 | 101 533 639 |
 | 02 | Fiscalité des PME | 1 698 249 832 | 61 680 000 | 1 759 929 832 | 1 698 249 832 | 63 350 000 | 1 761 599 832 |
@@ -1395,7 +1395,7 @@ La ligne “ Administration centrale ”  correspond aux effectifs de la directi
 <!-- tableau id=p043-t286 pages=43 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 1 217 |
 | 02 | Fiscalité des PME | 24 696 |
@@ -3526,7 +3526,7 @@ S’agissant du programme ONP, la poursuite de la construction du SI-Paye a fait
 <!-- tableau id=p095-t254 pages=95 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 34 506 096 | 1 900 000 |  | 36 406 096 |  |
 | 04 | Modernisation de l’Etat |  |  |  |  |  |
@@ -3542,7 +3542,7 @@ S’agissant du programme ONP, la poursuite de la construction du SI-Paye a fait
 <!-- tableau id=p095-t475 pages=95 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 34 506 096 | 1 900 000 |  | 36 406 096 |  |
 | 04 | Modernisation de l’Etat |  |  |  |  |  |
@@ -3563,7 +3563,7 @@ S’agissant du programme ONP, la poursuite de la construction du SI-Paye a fait
 <!-- tableau id=p096-t255 pages=96 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 34 863 049 | 2 074 025 |  |  | 36 937 074 |  |
 | 04 | Modernisation de l’Etat | 0 | 0 | 0 | 0 | 0 |  |
@@ -3579,7 +3579,7 @@ S’agissant du programme ONP, la poursuite de la construction du SI-Paye a fait
 <!-- tableau id=p096-t475 pages=96 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 34 863 049 | 2 074 025 |  |  | 36 937 074 |  |
 | 04 | Modernisation de l’Etat | 0 | 0 | 0 | 0 | 0 |  |
@@ -3622,7 +3622,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p098-t221 pages=98 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 34 506 096 | 1 900 000 | 36 406 096 | 34 506 096 | 1 900 000 | 36 406 096 |
 | 04 | Modernisation de l’Etat |  |  |  |  |  |  |
@@ -3751,7 +3751,7 @@ La rubrique « Autres » reprend les effectifs des deux services à compétence 
 <!-- tableau id=p100-t508 pages=100 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 391 |
 | 05 | Information financière de l’Etat | 188 |
@@ -5028,7 +5028,7 @@ Le Premier ministre a demandé au service France Domaine de veiller au respect d
 <!-- tableau id=p133-t254 pages=133 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 164 877 385 | 178 162 000 | 3 086 813 |  | 310 000 | 346 436 198 | 300 000 |
 | 02 | Expertise, audit, évaluation et contrôle | 65 116 798 | 140 000 |  |  |  | 65 256 798 |  |
@@ -5043,7 +5043,7 @@ Le Premier ministre a demandé au service France Domaine de veiller au respect d
 <!-- tableau id=p133-t455 pages=133 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 164 877 385 | 177 492 000 | 3 736 813 |  | 310 000 | 346 416 198 | 300 000 |
 | 02 | Expertise, audit, évaluation et contrôle | 65 116 798 | 140 000 |  |  |  | 65 256 798 |  |
@@ -5063,7 +5063,7 @@ Le Premier ministre a demandé au service France Domaine de veiller au respect d
 <!-- tableau id=p134-t255 pages=134 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 165 687 254 | 177 060 316 | 3 830 000 |  | 310 000 | 346 887 570 |  |
 | 02 | Expertise, audit, évaluation et contrôle | 66 443 598 | 301 497 |  |  |  | 66 745 095 |  |
@@ -5078,7 +5078,7 @@ Le Premier ministre a demandé au service France Domaine de veiller au respect d
 <!-- tableau id=p134-t456 pages=134 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 165 687 254 | 177 406 113 | 3 480 000 |  | 310 000 | 346 883 367 |  |
 | 02 | Expertise, audit, évaluation et contrôle | 66 443 598 | 1 307 610 |  |  |  | 67 751 208 |  |
@@ -5127,7 +5127,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p136-t221 pages=136 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 164 877 385 | 181 558 813 | 346 436 198 | 164 877 385 | 181 538 813 | 346 416 198 |
 | 02 | Expertise, audit, évaluation et contrôle | 65 116 798 | 140 000 | 65 256 798 | 65 116 798 | 140 000 | 65 256 798 |
@@ -5279,7 +5279,7 @@ La ligne « Autres » porte sur les effectifs des services à compétence nation
 <!-- tableau id=p138-t672 pages=138 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 1 998 |
 | 02 | Expertise, audit, évaluation et contrôle | 455 |
@@ -6643,7 +6643,7 @@ Le montant des droits et taxes redressés s’est établi à 294 M€ en 2012, a
 <!-- tableau id=p178-t254 pages=178 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 411 178 053 | 34 079 474 | 6 900 000 |  | 452 157 527 | 144 099 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 130 361 201 | 23 068 868 | 63 849 144 |  | 217 279 213 | 11 736 937 |
@@ -6658,7 +6658,7 @@ Le montant des droits et taxes redressés s’est établi à 294 M€ en 2012, a
 <!-- tableau id=p178-t486 pages=178 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 411 178 053 | 34 079 474 | 5 700 000 |  | 450 957 527 | 144 099 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 130 361 201 | 23 068 868 | 41 360 000 |  | 194 790 069 | 11 736 937 |
@@ -6678,7 +6678,7 @@ Le montant des droits et taxes redressés s’est établi à 294 M€ en 2012, a
 <!-- tableau id=p179-t255 pages=179 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 409 396 603 | 34 797 230 | 6 300 000 |  | 450 493 833 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 129 528 589 | 24 380 254 | 41 360 000 |  | 195 268 843 | 5 030 000 |
@@ -6693,7 +6693,7 @@ Le montant des droits et taxes redressés s’est établi à 294 M€ en 2012, a
 <!-- tableau id=p179-t487 pages=179 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 409 396 603 | 34 797 230 | 8 300 000 |  | 452 493 833 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 129 528 589 | 24 380 254 | 33 095 172 |  | 187 004 015 | 5 030 000 |
@@ -6741,7 +6741,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p181-t221 pages=181 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 411 178 053 | 40 979 474 | 452 157 527 | 411 178 053 | 39 779 474 | 450 957 527 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 130 361 201 | 86 918 012 | 217 279 213 | 130 361 201 | 64 428 868 | 194 790 069 |
@@ -6874,7 +6874,7 @@ Les effectifs repris dans la rubrique « Administration centrale » comprennent 
 <!-- tableau id=p184-t164 pages=184 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 7 070 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 1 416 |
@@ -7931,7 +7931,7 @@ La prévision 2013 a été évaluée à 55 % compte tenu des valeurs atteintes e
 <!-- tableau id=p220-t254 pages=220 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 02 | Contrôles réglementaires | 6 588 235 |  | 6 588 235 |  |
 | 03 | Audits, expertises, diagnostics | 1 317 647 | 564 706 | 1 882 353 |  |
@@ -7946,7 +7946,7 @@ La prévision 2013 a été évaluée à 55 % compte tenu des valeurs atteintes e
 <!-- tableau id=p220-t430 pages=220 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 02 | Contrôles réglementaires | 7 000 000 |  | 7 000 000 |  |
 | 03 | Audits, expertises, diagnostics | 1 400 000 | 600 000 | 2 000 000 |  |
@@ -7966,7 +7966,7 @@ La prévision 2013 a été évaluée à 55 % compte tenu des valeurs atteintes e
 <!-- tableau id=p221-t255 pages=221 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 02 | Contrôles réglementaires | 20 500 000 |  | 20 500 000 |  |
 | 03 | Audits, expertises, diagnostics | 2 050 000 |  | 2 050 000 |  |
@@ -7981,7 +7981,7 @@ La prévision 2013 a été évaluée à 55 % compte tenu des valeurs atteintes e
 <!-- tableau id=p221-t430 pages=221 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 02 | Contrôles réglementaires | 20 500 000 |  | 20 500 000 |  |
 | 03 | Audits, expertises, diagnostics | 2 050 000 |  | 2 050 000 |  |
@@ -8018,7 +8018,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p223-t221 pages=223 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Contrôles réglementaires |  | 6 588 235 | 6 588 235 |  | 7 000 000 | 7 000 000 |
 | 03 | Audits, expertises, diagnostics |  | 1 882 353 | 1 882 353 |  | 2 000 000 | 2 000 000 |
@@ -8989,7 +8989,7 @@ La prévision est justifiée par le dynamisme de la prestation dont la diffusion
 <!-- tableau id=p247-t254 pages=247 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 250 000 | 74 830 750 |  | 5 936 237 | 81 016 987 |  |
 | 02 | Action sociale interministérielle |  | 108 362 221 | 9 341 070 | 2 129 181 | 119 832 472 | 1 024 000 |
@@ -9001,7 +9001,7 @@ La prévision est justifiée par le dynamisme de la prestation dont la diffusion
 <!-- tableau id=p247-t384 pages=247 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 250 000 | 74 830 750 |  | 5 936 237 | 81 016 987 |  |
 | 02 | Action sociale interministérielle |  | 109 586 551 | 13 557 546 | 2 129 181 | 125 273 278 | 1 024 000 |
@@ -9018,7 +9018,7 @@ La prévision est justifiée par le dynamisme de la prestation dont la diffusion
 <!-- tableau id=p248-t255 pages=248 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 250 000 | 75 797 562 |  | 2 631 187 | 78 678 749 |  |
 | 02 | Action sociale interministérielle |  | 112 585 259 | 16 245 567 | 5 682 619 | 134 513 445 | 760 000 |
@@ -9030,7 +9030,7 @@ La prévision est justifiée par le dynamisme de la prestation dont la diffusion
 <!-- tableau id=p248-t385 pages=248 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 250 000 | 75 797 562 |  | 2 631 187 | 78 678 749 |  |
 | 02 | Action sociale interministérielle |  | 120 911 156 | 11 784 959 | 5 683 119 | 138 379 234 | 760 000 |
@@ -9073,7 +9073,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p250-t221 pages=250 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 250 000 | 80 766 987 | 81 016 987 | 250 000 | 80 766 987 | 81 016 987 |
 | 02 | Action sociale interministérielle |  | 119 832 472 | 119 832 472 |  | 125 273 278 | 125 273 278 |

@@ -2479,7 +2479,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p078-t446 pages=78-81 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 120108 | Exonération des sommes versées au titre de la participation, de l'intéressement, de l'abondement ou d'un partage de plus-value, aux plans d'épargne salariale et aux plans d'épargne retraite d'entreprise collectifs ou obligatoires Traitements, salaires, pensions et rentes viagères Bénéficiaires 2022 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1973 - Dernière modification : 2019 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 80 sexdecies, 81-18°-a, 81-18°-a bis, 81-18°-a ter, 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B | 2 580 | 2 580 | 2 580 |
 | 140102 | Exonération des intérêts des livrets A Revenus de capitaux mobiliers Bénéficiaires 2022 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1952 - Dernière modification : 2008 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 157-7° | 131 | 386 | 906 |
@@ -2522,7 +2522,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
 <!-- tableau id=p081-t663 pages=81 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 120508 | Imposition au taux forfaitaire des prestations de retraite versées sous forme de capital : 12,8 % pour la part correspondant aux produits provenant d'un plan d'épargne retraite ; 7,5 % pour les autres prestations de retraite servies sous forme de capital Traitements, salaires, pensions et rentes viagères Bénéficiaires 2022 : 63572 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Bonne - Création : 2006 - Dernière modification : 2019 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 158-5-b quinquies-2° et 163 bis | 243 | 320 | 332 |
 | Total |  | 243 | 320 | 332 |

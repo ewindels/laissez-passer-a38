@@ -4988,7 +4988,7 @@ Les résultats des régressions déterminent les facteurs favorisant la sortie d
 <!-- tableau id=p102-t295 pages=102 -->
 Tableau n° 36 : Probabilité de sortir du RSA
 
-| (Intercept) | (Intercept) | estimate std.error statistic p.value |
+| (Intercept) | + | estimate std.error statistic p.value |
 | --- | --- | --- |
 |  |  | 1.22 0.0974 2.08 3.74e-2 |
 | Tranche d'âge |  |  |
@@ -5068,7 +5068,7 @@ L’âge influence le retour à l’emploi, en effet, plus la personne est âgé
 <!-- tableau id=p105-t106 pages=105 -->
 Tableau n° 39 : Probabilité d’être en emploi
 
-| (Intercept) Sexe Homme Femme Tranche d'âge [18,30) [30,40) [40,50) [50,65) Situation familiale Célibataire avec enfant Célibataire sans enfant Couple avec enfant Couple sans enfant | (Intercept) Sexe Homme Femme Tranche d'âge [18,30) [30,40) [40,50) [50,65) Situation familiale Célibataire avec enfant Célibataire sans enfant Couple avec enfant Couple sans enfant | estimate std.error statistic p.value 0.0807 0.0555 -45.3 0. 1 1.29 0.0185 13.9 6.02e-44 1 1.21 0.0300 6.37 1.84e-10 1.43 0.0295 12.1 7.51e-34 2.36 0.0294 29.3 3.58e-188 1 2.61 0.0288 33.3 7.59e-244 2.19 0.0290 27.0 1.18e-160 2.82 0.0383 27.0 5.12e-161 |
+| (Intercept) Sexe Homme Femme Tranche d'âge [18,30) [30,40) [40,50) [50,65) Situation familiale Célibataire avec enfant Célibataire sans enfant Couple avec enfant Couple sans enfant | + | estimate std.error statistic p.value 0.0807 0.0555 -45.3 0. 1 1.29 0.0185 13.9 6.02e-44 1 1.21 0.0300 6.37 1.84e-10 1.43 0.0295 12.1 7.51e-34 2.36 0.0294 29.3 3.58e-188 1 2.61 0.0288 33.3 7.59e-244 2.19 0.0290 27.0 1.18e-160 2.82 0.0383 27.0 5.12e-161 |
 | --- | --- | --- |
 | Niveau d'étude |  |  |
 | Sans diplôme 1.80 0.0221 26.7 1.07e-156 Niveau CAP - BEP 1.08 0.0243 3.23 1.23e-3 Niveau Bac et plus 1 Ancienneté dans le RSA (2016) Moins de 2 ans 3.17 0.0357 32.3 2.43e-228 Entre 2 et 4 ans 4.70 0.0407 38.0 0. Plus de 4 ans 8.10 0.0316 66.2 0. Non bénéficiaire du RSA 1 Taux de chômage dans le département de résidence |  |  |

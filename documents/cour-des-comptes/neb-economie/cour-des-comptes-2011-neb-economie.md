@@ -223,7 +223,7 @@ Le programme 305-Stratégie économique et fiscale a vocation à aider l’exéc
 <!-- tableau id=p014-t458 pages=14 -->
 CREDITS DE LA MISSION EN 2011
 
-| Programmes | Programmes | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°134 | Développement des entreprises et de l'emploi | 1 081,88 | 1 040,96 | 1018,77 |
 | n°220 | Statistiques et études économiques | 437,90 | 469,25 | 447,19 |
@@ -238,7 +238,7 @@ CREDITS DE LA MISSION EN 2011
 <!-- entete-page: MISSION ECONOMIE 15 -->
 
 <!-- tableau id=p015-t173 pages=15 -->
-| Programmes | Programmes | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°134 | Développement des entreprises et de l'emploi | 1 092,62 | 1 055,25 | 1 046,75 |
 | n°220 | Statistiques et études économiques | 434,60 | 456,41 | 448,46 |

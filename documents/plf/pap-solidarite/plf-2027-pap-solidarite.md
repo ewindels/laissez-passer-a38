@@ -938,7 +938,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p035-t427 pages=35-36 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 110203 | Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans Calcul de l'impôt Bénéficiaires 2025 : 1948887 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1988 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 200 quater B | 1 791 | 1 767 | 1 767 |
 | 120202 | Exonération des prestations familiales et de l'allocation aux adultes handicapés Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1926 - Dernière modification : 2014 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-2°, 81-14° et 81-14° bis | 1 577 | 1 598 | 1 598 |
@@ -965,7 +965,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
 <!-- tableau id=p037-t151 pages=37 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d'impôt au titre de l'emploi d'un salarié à domicile Calcul de l'impôt Bénéficiaires 2025 : 5190866 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2006 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 sexdecies-1 à 4 | 6 879 | 7 107 | 7 117 |
 | 110109 | Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d'invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d'invalidité Calcul de l'impôt Bénéficiaires 2025 : 339670 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1963 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 195-2, 196 A bis | 191 | 209 | 209 |
@@ -2138,7 +2138,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p072-t427 pages=72-73 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 120401 | Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : 15334698 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1977 - Dernière modification : 1998 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 158-5-a | 5 347 | 5 598 | 4 715 |
 | 110104 | Demi-part supplémentaire pour les contribuables invalides Calcul de l'impôt Bénéficiaires 2025 : 1514669 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1945 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 195-1-c,d,d bis, 195-3 à 5 | 596 | 652 | 652 |
@@ -2170,7 +2170,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
 <!-- tableau id=p074-t178 pages=74 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 050201 | Dégrèvement d'office en faveur des personnes de condition modeste 65-75 ans Taxe foncière sur les propriétés bâties Bénéficiaires 2025 : 413003 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1391 B, 1391 B bis | 41 | 42 | 42 |
 | 050101 | Exonération en faveur des personnes âgées ou de condition modeste Taxe foncière sur les propriétés bâties Bénéficiaires 2025 : 1690000 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1965 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1390, 1391, 1391 B bis | 31 | 33 | 33 |
@@ -2183,7 +2183,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p074-t459 pages=74-75 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 120202 | Exonération des prestations familiales et de l'allocation aux adultes handicapés Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1926 - Dernière modification : 2014 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-2°, 81-14° et 81-14° bis | 1 577 | 1 598 | 1 598 |
 | 720107 | Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 7232-1 du code du travail Modalités particulières Bénéficiaires 2025 : 4644 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1991 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des impositions sur les biens et les services : L. 213-107 | 82 | 83 | 89 |
@@ -2202,7 +2202,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
 <!-- tableau id=p075-t329 pages=75 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 050201 | Dégrèvement d'office en faveur des personnes de condition modeste 65-75 ans Taxe foncière sur les propriétés bâties Bénéficiaires 2025 : 413003 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1391 B, 1391 B bis | 41 | 42 | 42 |
 | 050101 | Exonération en faveur des personnes âgées ou de condition modeste Taxe foncière sur les propriétés bâties Bénéficiaires 2025 : 1690000 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1965 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1390, 1391, 1391 B bis | 31 | 33 | 33 |
@@ -2851,7 +2851,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p098-t427 pages=98 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d'impôt au titre de l'emploi d'un salarié à domicile Calcul de l'impôt Bénéficiaires 2025 : 5190866 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2006 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 sexdecies-1 à 4 | 6 879 | 7 107 | 7 117 |
 | 110203 | Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans Calcul de l'impôt Bénéficiaires 2025 : 1948887 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1988 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 200 quater B | 1 791 | 1 767 | 1 767 |

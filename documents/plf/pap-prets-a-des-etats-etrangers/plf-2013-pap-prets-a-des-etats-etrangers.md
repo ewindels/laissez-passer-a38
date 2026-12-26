@@ -353,7 +353,7 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 <!-- tableau id=p018-t254 pages=18 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 380 000 000 |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -365,7 +365,7 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 <!-- tableau id=p018-t403 pages=18 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 447 000 000 |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -382,7 +382,7 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 <!-- tableau id=p019-t255 pages=19 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 400 000 000 |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -394,7 +394,7 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 <!-- tableau id=p019-t403 pages=19 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 390 000 000 |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -426,7 +426,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p021-t221 pages=21 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  | 380 000 000 | 380 000 000 |  | 447 000 000 | 447 000 000 |
 | Total |  |  | 380 000 000 | 380 000 000 |  | 447 000 000 | 447 000 000 |
@@ -717,7 +717,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p031-t221 pages=31 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France |  | 250 210 000 | 250 210 000 |  | 250 210 000 | 250 210 000 |
 | Total |  |  | 250 210 000 | 250 210 000 |  | 250 210 000 | 250 210 000 |
@@ -925,7 +925,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 447 000 000 | 447 000 000 |  | 330 000 000 | 330 000 000 |
 | Total |  |  | 447 000 000 | 447 000 000 |  | 330 000 000 | 330 000 000 |
@@ -1135,7 +1135,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p048-t254 pages=48 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne | 0 |  |
 |  | dont la monnaie est l’euro |  |  |
@@ -1147,7 +1147,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p048-t395 pages=48 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne | 0 |  |
 |  | dont la monnaie est l’euro |  |  |
@@ -1164,7 +1164,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p049-t255 pages=49 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne | 0 |  |
 |  | dont la monnaie est l’euro |  |  |
@@ -1176,7 +1176,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p049-t395 pages=49 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne | 3 894 000 000 |  |
 |  | dont la monnaie est l’euro |  |  |
@@ -1208,7 +1208,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p051-t221 pages=51 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro |  | 0 | 0 |  | 0 | 0 |
 | Total |  |  | 0 | 0 |  | 0 | 0 |

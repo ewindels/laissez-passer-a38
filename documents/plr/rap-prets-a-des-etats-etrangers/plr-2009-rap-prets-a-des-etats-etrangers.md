@@ -333,7 +333,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- tableau id=p017-t254 pages=17 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -351,7 +351,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- tableau id=p017-t453 pages=17 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -374,7 +374,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- tableau id=p018-t255 pages=18 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -389,7 +389,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- tableau id=p018-t416 pages=18 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -429,7 +429,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 718 675 204 | 147 349 391 | 147 349 391 |  |  |
 | Total |  | 718 675 204 | 147 349 391 | 147 349 391 |  |  |
@@ -651,7 +651,7 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 <!-- tableau id=p031-t254 pages=31 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -669,7 +669,7 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 <!-- tableau id=p031-t461 pages=31 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -692,7 +692,7 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 <!-- tableau id=p032-t255 pages=32 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -707,7 +707,7 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 <!-- tableau id=p032-t424 pages=32 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -772,7 +772,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p035-t236 pages=35 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 1 989 517 775 | 1 994 361 262 | 1 994 361 262 |  |  |
 | Total |  | 1 989 517 775 | 1 994 361 262 | 1 994 361 262 |  |  |
@@ -999,7 +999,7 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- tableau id=p045-t254 pages=45 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -1017,7 +1017,7 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- tableau id=p045-t453 pages=45 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -1040,7 +1040,7 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- tableau id=p046-t255 pages=46 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -1055,7 +1055,7 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- tableau id=p046-t416 pages=46 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -1102,7 +1102,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p048-t236 pages=48 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 383 700 000 | 159 000 000 | 159 000 000 |  |  |
 | Total |  | 383 700 000 | 159 000 000 | 159 000 000 |  |  |

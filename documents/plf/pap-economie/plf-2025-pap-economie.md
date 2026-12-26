@@ -1119,7 +1119,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p036-t361 pages=36-42 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (61)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 730221 | Taux de 10% pour la restauration commerciale (consommation sur place et vente à emporter en vue d'une consommation immédiate) Assiette et taux Bénéficiaires 2023 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2009 - Dernière modification : 2012 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-m | 2 000 | 2 015 | 2 123 |
 | 520110 | Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d'entreprises exploitées sous la forme individuelle ou détenues sous forme sociale Mutations à titre gratuit Bénéficiaires 2023 : (nombre non déterminé) Entreprises et ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 1999 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 787 B, 787 C | 800 | 800 | 800 |
@@ -1193,7 +1193,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (61)
 <!-- tableau id=p042-t609 pages=42 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 090112 | Exonération de la cotisation minimum de CFE des redevables réalisant un très faible chiffre d'affaires Cotisation foncière des entreprises Bénéficiaires 2023 : 1726178 Entreprises - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2017 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1647 D | 265 | 306 | 306 |
 | Coût total des dépenses fiscales |  | 265 | 306 | 306 |
@@ -1207,7 +1207,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 <!-- tableau id=p043-t151 pages=43 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 230606 | Exonération d’impôt sur les bénéfices pour les entreprises qui exercent ou créent une activité dans les bassins d’emploi à redynamiser (BER) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2023 : 575 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2006 - Dernière modification : 2023 - Dernière incidence budgétaire : 2029 - Fin du fait générateur : 2024 - code général des impôts : 44 duodecies | 5 | 5 | 5 |
 | 120129 | Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (art. L. 5141-2 du code du travail) Traitements, salaires, pensions et rentes viagères Bénéficiaires 2023 : 1255 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2003 - Dernière modification : 2005 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-35° | ε | ε | ε |
@@ -1219,7 +1219,7 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (2)
 <!-- tableau id=p043-t390 pages=43 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 090112 | Exonération de la cotisation minimum de CFE des redevables réalisant un très faible chiffre d'affaires Cotisation foncière des entreprises Bénéficiaires 2023 : 1726178 Entreprises - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2017 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1647 D | 265 | 306 | 306 |
 | Coût total des dépenses fiscales |  | 265 | 306 | 306 |
@@ -3081,7 +3081,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p097-t205 pages=97 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 920301 | Exclusion de l’assiette de la TOCE des dotations aux amortissements afférents aux matériels et équipements acquis pour les besoins des infrastructures et des réseaux de communications électroniques Taxes sur le chiffre d'affaires des opérateurs du secteur audiovisuel et de communications électroniques Bénéficiaires 2023 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 302 bis KH | 18 | 19 | 20 |
 | Coût total des dépenses fiscales |  | 18 | 19 | 20 |
@@ -4568,7 +4568,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p140-t361 pages=140 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 530102 | Application d'un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d'intérêt public au profit d'un établissement reconnu d'utilité publique effectuée dans un but d'intérêt général ou de bonne administration Mutations à titre onéreux - Taxe de publicité foncière Bénéficiaires 2023 : (nombre non déterminé) Entreprises - Création : 1969 - Dernière modification : 1996 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1020 et 1039 | nc | nc | nc |
 | 230411 | Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2023 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 39 quinquies GF | 46 | 60 | nc |

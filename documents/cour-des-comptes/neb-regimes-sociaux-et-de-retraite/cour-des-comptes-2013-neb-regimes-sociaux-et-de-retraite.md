@@ -165,7 +165,7 @@ Les dépenses d’intervention de la mission sont gérées par des caisses sur l
 <!-- tableau id=p012-t331 pages=12 -->
 Tableau n°1 : gouvernance de la mission
 
-| Programme et organisme | Programme et organisme | Responsabilité gestionnaire (RPROG) | Responsabilité opérationnelle | Tutelle | COG | Présence de l’Etat au CA |
+| Programme et organisme | + | Responsabilité gestionnaire (RPROG) | Responsabilité opérationnelle | Tutelle | COG | Présence de l’Etat au CA |
 | --- | --- | --- | --- | --- | --- | --- |
 | P 198 | CPRP SNCF9 | DGITM10 | CPRP SNCF | Oui | Oui | commissaires du gouvernement11 |
 | › | CPR RATP12 | DGITM | CPR RATP | Oui | Oui | commissaires du gouvernement |

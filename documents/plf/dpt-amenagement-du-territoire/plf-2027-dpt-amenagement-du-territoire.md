@@ -394,7 +394,7 @@ OBJECTIF DPT-2748 : Promouvoir la planification , la connaissance et le dévelop
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p019-t213 pages=19-21 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 050106 | Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016) Bénéficiaires 2025 : 2220000 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2024 - Dernière incidence budgétaire : 2031 - Fin du fait générateur : 2030 - code général des impôts : 1388 bis | 141 | 142 | 142 |
 | 110228 | Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) Bénéficiaires 2025 : 8274 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2003 - Dernière modification : 2025 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2025 - code général des impôts : 199 terdecies-0 A VI | 8 | - | - |

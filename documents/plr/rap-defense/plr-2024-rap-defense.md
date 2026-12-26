@@ -22951,7 +22951,7 @@ Pour les autres opérations :
 <!-- tableau id=p537-t140 pages=537 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2024 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2024 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 | 17 |  |
 | › | Simulateurs FMS* | 2 | 2 | 2 |  |

@@ -99,7 +99,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 161 | Intervention des services opérationnels | 259 500 667 | 270 256 592 | 1 276 136 | 255 431 667 | 239 746 592 | 1 276 136 |
 | › 01 | Participation de l’État à la lutte contre les feux de forêts | 122 480 976 | 133 367 163 |  | 127 300 976 | 122 734 595 |  |
@@ -216,7 +216,7 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 64 746 763 | 56 925 600 | 11 694 800 | 133 367 163 |  |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 21 279 502 | 3 052 000 | 1 924 000 | 26 255 502 | 400 000 |
@@ -230,7 +230,7 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 <!-- tableau id=p016-t439 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 64 746 763 | 46 215 600 | 11 772 232 | 122 734 595 |  |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 21 279 502 | 3 052 000 | 863 710 | 25 195 212 | 400 000 |
@@ -249,7 +249,7 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 53 079 413 | 58 545 999 | 10 855 564 | 122 480 976 |  |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 27 713 665 | 3 893 538 | 1 381 298 | 32 988 501 |  |
@@ -263,7 +263,7 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 <!-- tableau id=p017-t439 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 53 079 413 | 44 458 999 | 29 762 564 | 127 300 976 |  |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 27 713 665 | 3 180 538 | 1 183 298 | 32 077 501 |  |
@@ -305,7 +305,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t254 pages=19 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 520116 | Exonération des successions des sapeurs-pompiers décédés en opération de secours | ε | ε | ε |
 <!-- /tableau -->
@@ -322,7 +322,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 133 367 163 | 122 734 595 |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 26 255 502 | 25 195 212 |
@@ -584,7 +584,7 @@ Précisions méthodologiques : L’indicateur prend en compte la moyenne des dé
 <!-- tableau id=p030-t221 pages=30 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 64 746 763 | 68 620 400 | 133 367 163 | 64 746 763 | 57 987 832 | 122 734 595 |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 21 279 502 | 4 976 000 | 26 255 502 | 21 279 502 | 3 915 710 | 25 195 212 |
@@ -1233,7 +1233,7 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 <!-- tableau id=p052-t255 pages=52 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 7 972 408 | 1 742 793 | 170 000 | 2 811 313 |  | 12 696 514 |  |
 | 02 | Coordination des acteurs de la sécurité civile | 2 997 246 | 4 667 625 | 118 638 000 | 123 940 569 | 2 500 000 | 252 743 440 | 1 090 000 |
@@ -1246,7 +1246,7 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 <!-- tableau id=p052-t422 pages=52 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 7 972 408 | 1 742 793 | 170 000 | 2 811 313 |  | 12 696 514 |  |
 | 02 | Coordination des acteurs de la sécurité civile | 2 997 246 | 4 667 625 | 13 182 000 | 123 940 569 | 2 500 000 | 147 287 440 | 1 090 000 |
@@ -1264,7 +1264,7 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 <!-- tableau id=p053-t255 pages=53 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 1 873 890 | 1 707 793 | 1 001 377 | 1 771 536 | 6 354 596 |  |
 | 02 | Coordination des acteurs de la sécurité civile | 1 841 170 | 7 375 207 |  | 155 042 448 | 164 258 825 |  |
@@ -1277,7 +1277,7 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 <!-- tableau id=p053-t418 pages=53 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 1 873 890 | 1 707 793 | 1 001 377 | 1 771 536 | 6 354 596 |  |
 | 02 | Coordination des acteurs de la sécurité civile | 1 841 170 | 7 375 207 |  | 152 892 448 | 162 108 825 |  |
@@ -1325,7 +1325,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p055-t254 pages=55 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120123 | Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires | 20 | 25 | 25 |
 <!-- /tableau -->
@@ -1342,7 +1342,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p056-t236 pages=56 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 12 696 514 | 12 696 514 |
 | 02 | Coordination des acteurs de la sécurité civile | 252 743 440 | 147 287 440 |
@@ -1525,7 +1525,7 @@ Précisions méthodologiques : Numérateur : nombre de sapeurs-pompiers exploita
 <!-- tableau id=p063-t221 pages=63 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 7 972 408 | 4 724 10 | 6 12 696 514 | 7 972 408 | 4 724 106 | 12 696 514 |
 | 02 | Coordination des acteurs de la sécurité civile | 2 997 246 | 249 746 19 | 4 252 743 440 | 2 997 246 | 144 290 194 | 147 287 440 |
@@ -1602,7 +1602,7 @@ Une enveloppe de 141 500 € est prévue pour le programme au titre des mesures 
 <!-- tableau id=p065-t225 pages=65 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 137 |
 | 02 | Coordination des acteurs de la sécurité civile | 48 |

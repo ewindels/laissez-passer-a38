@@ -300,7 +300,7 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 <!-- tableau id=p018-t254 pages=18 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 108 000 000 |  |
 | Total |  | 108 000 000 |  |
@@ -311,7 +311,7 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 <!-- tableau id=p018-t380 pages=18 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 108 000 000 |  |
 | Total |  | 108 000 000 |  |
@@ -327,7 +327,7 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 <!-- tableau id=p019-t255 pages=19 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 80 000 000 |  |
 | Total |  | 80 000 000 |  |
@@ -338,7 +338,7 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 <!-- tableau id=p019-t380 pages=19 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 80 000 000 |  |
 | Total |  | 80 000 000 |  |
@@ -369,7 +369,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p021-t221 pages=21 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État |  | 108 000 000 | 108 000 000 |  | 108 000 000 | 108 000 000 |
 | Total |  |  | 108 000 000 | 108 000 000 |  | 108 000 000 | 108 000 000 |
@@ -552,7 +552,7 @@ La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. L
 <!-- tableau id=p030-t254 pages=30 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières | 418 817 226 |  |
 | Total |  | 418 817 226 |  |
@@ -563,7 +563,7 @@ La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. L
 <!-- tableau id=p030-t372 pages=30 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières | 413 000 000 |  |
 | Total |  | 413 000 000 |  |
@@ -579,7 +579,7 @@ La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. L
 <!-- tableau id=p031-t255 pages=31 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières | 485 000 000 |  |
 | Total |  | 485 000 000 |  |
@@ -590,7 +590,7 @@ La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. L
 <!-- tableau id=p031-t372 pages=31 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières | 470 000 000 |  |
 | Total |  | 470 000 000 |  |
@@ -621,7 +621,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p033-t221 pages=33 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dépenses immobilières |  | 418 817 226 | 418 817 226 |  | 413 000 000 | 413 000 000 |
 | Total |  |  | 418 817 226 | 418 817 226 |  | 413 000 000 | 413 000 000 |

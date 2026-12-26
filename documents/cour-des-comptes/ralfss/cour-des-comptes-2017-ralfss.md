@@ -1515,7 +1515,7 @@ L’impact net positif des mesures nouvelles reflète pour l’essentiel les aug
 <!-- tableau id=p068-t375 pages=68 -->
 En Md€
 
-| Intitulé de la mesure | Intitulé de la mesure |  | Impact sur les recettes nettes consolidées |
+| Intitulé de la mesure | + |  | Impact sur les recettes nettes consolidées |
 | --- | --- | --- | --- |
 |  | Mesures à compenser liées au pacte et aux autres réductions de charges sociales | -2,5 |  |
 | › Baisse des cotisations famille |  |  | -0,9 |

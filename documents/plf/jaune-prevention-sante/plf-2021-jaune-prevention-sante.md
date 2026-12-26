@@ -5140,7 +5140,7 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 <!-- pied-page: Prévention et promotion de la santé − Page 225 sur 277 -->
 
 <!-- tableau id=p225-t057 pages=225 -->
-| ACTIONS / PROJETS | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
+| ACTIONS / PROJETS | + | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme « personnes âgées » Les maladies neurodégéné-ratives et maladies liées au vieillissement |  | VIEILLISSEMENT | 560 209,53 € | 887 805,88 € | 684 421,00 € | 599 175,42 € | ° | ° | DSS |
 | › Covid-19 |  | CRISE SANITAIRE | ° | ° | 4 127 287,38 € | 3 813 887,73 € | ° | ° | DSS |

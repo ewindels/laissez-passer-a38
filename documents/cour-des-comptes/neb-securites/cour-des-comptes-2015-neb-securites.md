@@ -368,7 +368,7 @@ L’exécution 2015 confirme une inflexion dans l’orientation de la dépense. 
 <!-- tableau id=p017-t204 pages=17 -->
 Tableau 3. Exécution 2013-2015 par programme et par titre20 (en CP)
 
-| En M€ | En M€ | P 152 | P 176 | P16121 | P 207 | Mission22 |
+| En M€ | + | P 152 | P 176 | P16121 | P 207 | Mission22 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Titre 2 | 6 825,97 | 8 421,55 | 164,11 | 79,48 | 15 491,11 |
 |  | Titre 3 | 1 107,03 | 751,15 | 145,70 | 31,36 | 2 035,24 |
@@ -718,7 +718,7 @@ Néanmoins, même en présence de schémas d’emplois favorables, renforcés pa
 <!-- tableau id=p032-t223 pages=32 -->
 Tableau 9. Evolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2013 | 2014 | 2015 |
+| En ETPT | + | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 97 093 | 97 167 | 97 215 |
 |  | P 176 | 142 317 | 143 606 | 145 197 |
@@ -1462,7 +1462,7 @@ A l’occasion de l’examen de l’exécution budgétaire 2014, la Cour avait a
 <!-- tableau id=p057-t356 pages=57 -->
 Tableau 36. Ecarts entre les données CHORUS et les données du programme 152- Gendarmerie nationale
 
-| En M€ | En M€ |  | Programme 152- Gendarmerie nationale › AE | Programme 152- Gendarmerie nationale | Programme 152- Gendarmerie nationale › CP |
+| En M€ | + |  | Programme 152- Gendarmerie nationale › AE | Programme 152- Gendarmerie nationale | Programme 152- Gendarmerie nationale › CP |
 | --- | --- | --- | --- | --- | --- |
 | Données CHORUS | Titre 3 | 1143,25 |  | 1128,6 |  |
 | › | Titre 5 | 102 |  | 101,3 |  |
@@ -1704,7 +1704,7 @@ A l’issue de l’examen des conditions d’exécution du budget 2015 de la mis
 <!-- tableau id=p069-t111 pages=69-70 -->
 Evolution 2013 -2015 de l’exécution de la mission Sécurités par programme et par titre
 
-| En € | En € | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | Exécution 2015 › AE | Exécution 2015 › CP | Montants ouverts en LFI › AE | Montants ouverts en LFI › CP |
+| En € | + | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | Exécution 2015 › AE | Exécution 2015 › CP | Montants ouverts en LFI › AE | Montants ouverts en LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 161 – Sécurité civile100 | Titre 2 | 164 106 690 | 164 106 690 | 164 907 498 | 164 907 498 | 164 121 619 | 164 121 619 | 166 611 496 | 166 611 496 |
 | › | Titre 3 | 139 291 561 | 145 700 291 | 118 187 858 | 140 377 732 | 341 421 319 | 133 328 751 | 89 583 286 | 117 478 728 |

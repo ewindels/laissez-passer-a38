@@ -1102,7 +1102,7 @@ Indicateur n° 3-3 : Taux d’effort et reste à charge des familles selon le mo
 <!-- tableau id=p066-t270 pages=66 -->
 Pour un couple
 
-| garde effectuée en… › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | garde effectuée en… › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | 2007 › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | 2008 › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | 2009 › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | 2010 › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | Objectif › Renforcement de la liberté de choix par l'égalisation des taux d'effort selon les modes d'accueil |
+| garde effectuée en… › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | + | 2007 › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | 2008 › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | 2009 › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | 2010 › Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 900 € en 2010) | Objectif › Renforcement de la liberté de choix par l'égalisation des taux d'effort selon les modes d'accueil |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 SMIC | taux d'effort | 7,4% | 7,7% | 7,5% | 7,5% |  |
 | › | reste à charge | 160 € | 172 € | 169 € | 172 € |  |

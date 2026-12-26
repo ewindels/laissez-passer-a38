@@ -135,7 +135,7 @@ L’exécution des crédits de la mission fait apparaître une sous-exécution g
 <!-- tableau id=p009-t577 pages=9 -->
 Autorisations d’engagement (AE) en M€
 
-| Programmes | Programmes | Aperçu général de l'exécution 2011 - › LFI | Aperçu général de l'exécution 2011 - › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 - › LFI | Aperçu général de l'exécution 2011 - › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°180 | Presse | 421,48 | 441,73 | 417,90 |
 | n°334 | Livre et industries culturelles | 298,82 | 295,87 | 290,87 |
@@ -157,7 +157,7 @@ Autorisations d’engagement (AE) en M€
 <!-- tableau id=p010-t274 pages=10 -->
 Crédits de paiement (CP) en M€
 
-| Programmes | Programmes | Aperçu général de l'exécution 2011 › LFI | Aperçu général de l'exécution 2011 › Crédits ouverts (a) | Aperçu général de l'exécution 2011 › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 › LFI | Aperçu général de l'exécution 2011 › Crédits ouverts (a) | Aperçu général de l'exécution 2011 › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°18 0 | Presse | 419,92 | 422,63 | 413,56 |
 | n°33 4 | Livre et industries culturelles | 303,82 | 290,87 | 284,24 |
@@ -413,7 +413,7 @@ D’une façon générale, il apparaît que la mécanique des contrats d’objec
 <!-- p. 23 -->
 
 <!-- tableau id=p023-t093 pages=23 -->
-| AE unité: € | AE unité: € | 2011 › LFI | 2011 › Mouvements de crédits | 2011 › Reports | 2011 › Consommations | 2011 › var LFI/conso | Var conso 2011/20 10 |
+| AE unité: € | + | 2011 › LFI | 2011 › Mouvements de crédits | 2011 › Reports | 2011 › Consommations | 2011 › var LFI/conso | Var conso 2011/20 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 180 | Presse | 421 477 426 | 4 400 000 | 15 856 092 | 417 903 236 | -1% | -7,0% |
 | Programme 334 | Livre et industries culturelles | 298 823 043 | - 2 950 091 |  | 290 867 513 | -3% | -5,4% |

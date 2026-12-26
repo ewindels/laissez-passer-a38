@@ -96,7 +96,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 176 | Police nationale | 8 334 988 905 | 8 553 830 583 | 20 200 000 | 8 126 301 072 | 8 445 757 764 | 20 200 000 |
 | › 01 | Ordre public et protection de la souveraineté | 979 250 660 | 988 692 282 | 9 400 000 | 979 250 660 | 988 692 282 | 9 400 000 |
@@ -239,7 +239,7 @@ réimplantation des laboratoires de la police scientifique de Paris) amorce la f
 <!-- tableau id=p015-t254 pages=15 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 892 791 545 | 85 900 737 | 10 000 000 | 988 692 282 | 9 400 000 |
 | 02 | Sécurité et paix publiques | 2 547 893 599 | 126 734 552 |  | 2 674 628 151 |  |
@@ -255,7 +255,7 @@ réimplantation des laboratoires de la police scientifique de Paris) amorce la f
 <!-- tableau id=p015-t467 pages=15 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 892 791 545 | 85 900 737 | 10 000 000 | 988 692 282 | 9 400 000 |
 | 02 | Sécurité et paix publiques | 2 547 893 599 | 126 734 552 |  | 2 674 628 151 |  |
@@ -276,7 +276,7 @@ réimplantation des laboratoires de la police scientifique de Paris) amorce la f
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 874 305 268 | 90 945 392 | 14 000 000 | 979 250 660 | 9 400 000 |
 | 02 | Sécurité et paix publiques | 2 448 443 504 | 131 281 993 |  | 2 579 725 497 |  |
@@ -292,7 +292,7 @@ réimplantation des laboratoires de la police scientifique de Paris) amorce la f
 <!-- tableau id=p016-t467 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 874 305 268 | 90 945 392 | 14 000 000 | 979 250 660 | 9 400 000 |
 | 02 | Sécurité et paix publiques | 2 448 443 504 | 131 281 993 |  | 2 579 725 497 |  |
@@ -342,7 +342,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t236 pages=18 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 988 692 282 | 988 692 282 |
 | 02 | Sécurité et paix publiques | 2 674 628 151 | 2 674 628 151 |
@@ -859,7 +859,7 @@ Précisions méthodologiques : Les versements effectués au titre des retraites 
 <!-- tableau id=p036-t221 pages=36 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 892 791 545 | 95 900 737 | 988 692 282 | 892 791 545 | 95 900 737 | 988 692 282 |
 | 02 | Sécurité et paix publiques | 2 547 893 599 | 126 734 552 | 2 674 628 151 | 2 547 893 599 | 126 734 552 | 2 674 628 151 |
@@ -960,7 +960,7 @@ Le montant du GVT positif est estimé à 75,8M€ hors CAS pension. Le montant d
 <!-- tableau id=p039-t137 pages=39 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 17 088 |
 | 02 | Sécurité et paix publiques | 52 004 |
@@ -1992,7 +1992,7 @@ Gendarmerie
 <!-- tableau id=p070-t254 pages=70 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 766 009 744 |  |  |  | 2 766 009 744 |  |
 | 02 | Sécurité routière | 741 122 680 |  |  |  | 741 122 680 |  |
@@ -2007,7 +2007,7 @@ Gendarmerie
 <!-- tableau id=p070-t438 pages=70 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 766 009 744 |  |  |  | 2 766 009 744 |  |
 | 02 | Sécurité routière | 741 122 680 |  |  |  | 741 122 680 |  |
@@ -2027,7 +2027,7 @@ Gendarmerie
 <!-- tableau id=p071-t255 pages=71 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 731 432 899 |  |  |  | 2 731 432 899 |  |
 | 02 | Sécurité routière | 738 693 584 |  |  |  | 738 693 584 |  |
@@ -2042,7 +2042,7 @@ Gendarmerie
 <!-- tableau id=p071-t438 pages=71 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 731 432 899 |  |  |  | 2 731 432 899 |  |
 | 02 | Sécurité routière | 738 693 584 |  |  |  | 738 693 584 |  |
@@ -2107,7 +2107,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p074-t236 pages=74 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 766 009 744 | 2 766 009 744 |
 | 02 | Sécurité routière | 741 122 680 | 741 122 680 |
@@ -2606,7 +2606,7 @@ Précisions méthodologiques : Sources des données: service des opérations et 
 <!-- tableau id=p093-t221 pages=93 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 766 009 744 | 0 | 2 766 009 744 | 2 766 009 744 | 0 | 2 766 009 744 |
 | 02 | Sécurité routière | 741 122 680 | 0 | 741 122 680 | 741 122 680 | 0 | 741 122 680 |
@@ -2797,7 +2797,7 @@ Au niveau ministériel, le taux du Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p098-t378 pages=98 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 47 051 |
 | 02 | Sécurité routière | 12 364 |

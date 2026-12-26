@@ -1761,7 +1761,7 @@ Le rapport de la MEC conclut ainsi ce dossier : « L’affaire paraît ainsi rel
 <!-- tableau id=p080-t216 pages=80 -->
 Annexe n° 6 : Immobilier universitaire : crédits exécutés en 2016 au titre de l’opération « Campus »
 
-| En M€ › Projets | En M€ › Projets | Ligne de dépense | Programmation initiale 2016 (LFI) › AE | Programmation initiale 2016 (LFI) › CP | Exécution 2016 (inclus report 2015) › AE | Exécution 2016 (inclus report 2015) › CP |
+| En M€ › Projets | + | Ligne de dépense | Programmation initiale 2016 (LFI) › AE | Programmation initiale 2016 (LFI) › CP | Exécution 2016 (inclus report 2015) › AE | Exécution 2016 (inclus report 2015) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | TOTAL |  |  | 191,29 | 61,44 | 194,27 | 33,04 |
 |  | - réalisés en PPP |  | 176,26 | 21,03 | 159,49 | 18,38 |
@@ -3411,7 +3411,7 @@ L’appréciation de cette évolution au sein de l’Union européenne confirme 
 <!-- tableau id=p135-t341 pages=135 -->
 Tableau n° 40 :  Production scientifique mondiale (2010-2014)
 
-| Part mondiale (%) de publications France | Part mondiale (%) de publications France | 2010 4,1 | 2012 3,7 | évolution 2013 2012/2010 (%) -8 3,6 | évolution 2013 2012/2010 (%) -8 3,6 | évolution 2014 2013/2010 (%) -12 3,5 | évolution 2014 2013/2010 (%) -12 3,5 | évolution 2014/2010 (%) -15 |
+| Part mondiale (%) de publications France | + | 2010 4,1 | 2012 3,7 | évolution 2013 2012/2010 (%) -8 3,6 | évolution 2013 2012/2010 (%) -8 3,6 | évolution 2014 2013/2010 (%) -12 3,5 | évolution 2014 2013/2010 (%) -12 3,5 | évolution 2014/2010 (%) -15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allemagne |  | 5,5 | 5,2 | -6 | 5,0 | -10 | 4,9 | -12 |
 | Royaume -Uni |  | 5,1 | 4,7 | -7 | 4,5 | -12 | 4,3 | -14 |

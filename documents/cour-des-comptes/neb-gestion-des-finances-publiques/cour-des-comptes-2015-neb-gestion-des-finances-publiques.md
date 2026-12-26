@@ -603,7 +603,7 @@ Comme en 2013, la consommation des crédits de personnel est inférieure aux mon
 <!-- tableau id=p025-t356 pages=25 -->
 Tableau n° 9 :  Prévisions et exécutions du titre 2 de la mission GFPRH
 
-| En M€ | En M€ | P 156 | P 218 | P 302 | P 148 | Mission |
+| En M€ | + | P 156 | P 218 | P 302 | P 148 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits ouverts en LFI 2015 | CAS Pens. | 2 219,2 | 145,2 | 342,8 |  | 2 707,3 |
 |  | Hors CAS | 4 858,5 | 365,9 | 788,9 | 0,2 | 6 013,5 |

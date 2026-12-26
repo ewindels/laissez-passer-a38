@@ -1902,7 +1902,7 @@ Le troisième rapport du CGCSPE affine ces montants d’engagement. Il évalue l
 <!-- tableau id=p107-t209 pages=107 -->
 Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 202074
 
-| M€ (euros courants) | M€ (euros courants) | Scénario 56 › Total soutien | Scénario 56 › Reste à payer | Scénario 42 › Total soutien | Scénario 42 › Reste à payer |
+| M€ (euros courants) | + | Scénario 56 › Total soutien | Scénario 56 › Reste à payer | Scénario 42 › Total soutien | Scénario 42 › Reste à payer |
 | --- | --- | --- | --- | --- | --- |
 | Solaire pré-moratoire |  | 39 111 | 20 782 | 39 470 | 21 141 |
 | Éolien terrestre |  | 31 740 | 20 327 | 38 608 | 27 195 |

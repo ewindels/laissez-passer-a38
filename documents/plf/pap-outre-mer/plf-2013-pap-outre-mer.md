@@ -213,7 +213,7 @@ Indicateur 123-1.1 : Fluidité du parc de logements sociaux
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 138 | Emploi outre-mer | 1 312 871 975 | 1 405 623 174 | 14 700 000 | 1 338 091 975 | 1 395 011 174 | 14 700 000 |
 | › 01 | Soutien aux entreprises | 1 088 687 153 | 1 166 335 556 |  | 1 089 187 153 | 1 166 335 556 |  |
@@ -408,7 +408,7 @@ Source des données : Source externe : LADOM LADOM réalise des enquêtes auprè
 <!-- tableau id=p020-t254 pages=20 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises |  |  |  | 1 166 335 556 | 1 166 335 556 |  |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 137 654 673 | 41 494 000 | 28 412 000 | 28 822 945 | 236 383 618 | 14 700 000 |
@@ -421,7 +421,7 @@ Source des données : Source externe : LADOM LADOM réalise des enquêtes auprè
 <!-- tableau id=p020-t413 pages=20 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises |  |  |  | 1 166 335 556 | 1 166 335 556 |  |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 137 654 673 | 41 494 000 | 17 800 000 | 28 822 945 | 225 771 618 | 14 700 000 |
@@ -439,7 +439,7 @@ Source des données : Source externe : LADOM LADOM réalise des enquêtes auprè
 <!-- tableau id=p021-t255 pages=21 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises | 0 |  |  | 1 088 687 153 | 1 088 687 153 |  |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 133 587 347 | 41 884 530 | 19 890 000 | 28 822 945 | 224 184 822 | 12 810 000 |
@@ -451,7 +451,7 @@ Source des données : Source externe : LADOM LADOM réalise des enquêtes auprè
 <!-- tableau id=p021-t393 pages=21 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises | 0 |  |  | 1 089 187 153 | 1 089 187 153 |  |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 133 587 347 | 41 884 530 | 44 610 000 | 28 822 945 | 248 904 822 | 12 810 000 |
@@ -500,7 +500,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p023-t342 pages=23-24 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 710102 | Exonération de certains produits et matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la Martinique et de la Réunion | 185 | 190 | 190 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -567,7 +567,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p025-t221 pages=25 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises |  | 1 166 335 556 | 1 166 335 556 |  | 1 166 335 556 | 1 166 335 556 |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 137 654 673 | 98 728 945 | 236 383 618 | 137 654 673 | 88 116 945 | 225 771 618 |
@@ -685,7 +685,7 @@ Les 34 ETPT de l’administration centrale correspondent aux postes de l’état
 <!-- tableau id=p027-t537 pages=27 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 5 086 |
 | Total |  | 5 086 |
@@ -1790,7 +1790,7 @@ Source des données :
 <!-- tableau id=p058-t254 pages=58 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | 1 000 000 | 271 758 664 | 272 758 664 |  |
 | 02 | Aménagement du territoire | 100 000 | 184 765 400 | 184 865 400 | 300 000 |
@@ -1808,7 +1808,7 @@ Source des données :
 <!-- tableau id=p058-t492 pages=58 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | 1 000 000 | 226 009 777 | 227 009 777 |  |
 | 02 | Aménagement du territoire | 100 000 | 164 815 400 | 164 915 400 | 300 000 |
@@ -1831,7 +1831,7 @@ Source des données :
 <!-- tableau id=p059-t255 pages=59 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | 1 000 000 | 272 048 887 | 273 048 887 |  |
 | 02 | Aménagement du territoire | 100 000 | 208 766 428 | 208 866 428 | 3 961 225 |
@@ -1849,7 +1849,7 @@ Source des données :
 <!-- tableau id=p059-t492 pages=59 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | 1 000 000 | 213 148 887 | 214 148 887 |  |
 | 02 | Aménagement du territoire | 100 000 | 144 335 309 | 144 435 309 | 3 961 225 |
@@ -1898,7 +1898,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p061-t342 pages=61-63 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 710103 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion. Fixation des taux | 1 140 | 1 225 | 1 255 |
 |  | à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit |  |  |  |
@@ -1995,7 +1995,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 <!-- tableau id=p063-t294 pages=63 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 060108 | Exonération partielle des terres agricoles situées dans les départements d’outre-mer | 8 | 8 | 8 |
 |  | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -2036,7 +2036,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p064-t221 pages=64 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement |  | 272 758 664 | 272 758 664 |  | 227 009 777 | 227 009 777 |
 | 02 | Aménagement du territoire |  | 184 865 400 | 184 865 400 |  | 164 915 400 | 164 915 400 |

@@ -1702,7 +1702,7 @@ En outre, 15 515 152 € en AE et 12 714 838 € en CP de fonds de concours ont 
 <!-- tableau id=p052-t486 pages=52 -->
 En AE, les fonds de concours et attributions de produits rattachés en 2014 se répartissent comme suit :
 
-| Action Libellé | Action Libellé | AE › AFITF | AE › Autres tiers | AE › Total |
+| Action Libellé | + | AE › AFITF | AE › Autres tiers | AE › Total |
 | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | 30 000 000 | 44 456 726 | 74 456 726 |
 | 10 | Infrastructures de transports collectifs et ferroviaires | 16 500 000 | 1 268 680 | 17 768 679 |
@@ -1716,7 +1716,7 @@ En AE, les fonds de concours et attributions de produits rattachés en 2014 se r
 <!-- tableau id=p052-t639 pages=52 -->
 En CP, les fonds de concours et attributions de produits rattachés en 2014 se répartissent comme suit :
 
-| Action Libellé | Action Libellé | CP › AFITF | CP › Autres tiers | CP › Total |
+| Action Libellé | + | CP › AFITF | CP › Autres tiers | CP › Total |
 | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | 437 299 667 | 259 575 057 | 696 874 724 |
 | 10 | Infrastructures de transports collectifs et ferroviaires | 406 066 706 | 1 288 680 | 407 355 386 |

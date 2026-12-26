@@ -720,7 +720,7 @@ Le plafond d’emplois de la mission Sécurités exécuté, représentant 249 25
 <!-- tableau id=p034-t206 pages=34 -->
 Tableau n° 12 : Évolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2016 | 2017 | 2018 |
+| En ETPT | + | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 99 790 | 100 192 | 100 768 |
 |  | P 176 | 147 076 | 149 079 | 150 708 |

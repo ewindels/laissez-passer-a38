@@ -1679,7 +1679,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- tableau id=p045-t446 pages=45 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 120145 | Exonération de l’impôt sur le revenu de l’indemnité journalière d’absence temporaire versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles Traitements, salaires, pensions et rentes viagères Bénéficiaires 2022 : 25286 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-23° ter | 12 | 12 | 12 |
 | 520122 | Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l'accomplissement de leur mission Mutations à titre gratuit Bénéficiaires 2022 : 10 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2009 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 796-I-9° et 10° | ε | ε | ε |
@@ -4629,7 +4629,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- tableau id=p117-t446 pages=117 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat Traitements, salaires, pensions et rentes viagères Bénéficiaires 2022 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2000 - Dernière modification : 2010 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-17°, DM | 80 | 93 | 93 |
 | 120145 | Exonération de l’impôt sur le revenu de l’indemnité journalière d’absence temporaire versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles Traitements, salaires, pensions et rentes viagères Bénéficiaires 2022 : 25286 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-23° ter | 12 | 12 | 12 |
@@ -7342,7 +7342,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- tableau id=p183-t432 pages=183 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 120123 | Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires Traitements, salaires, pensions et rentes viagères Bénéficiaires 2022 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1996 - Dernière modification : 2004 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-29° | 71 | 71 | 71 |
 | 540102 | Exonération de droit d'enregistrement et de taxe de publicité foncière des cessions effectuées par une personne publique et des actes de notoriété et décisions judiciaires constatant l'usucapion réalisés, au profit de propriétaires irréguliers de biens immeubles situés à Mayotte, du 1er janvier 2018 au 31 décembre 2025 Actes soumis à un droit fixe d'enregistrement ou à une taxe fixe de publicité foncière Bénéficiaires 2022 : (nombre non déterminé) Ménages - Création : 2017 - Dernière modification : 2017 - Dernière incidence budgétaire : 2026 - Fin du fait générateur : 2025 - code général des impôts : 1043 B | nc | nc | nc |
@@ -7360,7 +7360,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 <!-- tableau id=p184-t179 pages=184 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 520127 | Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches Mutations à titre gratuit Bénéficiaires 2022 : (nombre non déterminé) Ménages - Création : 2015 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 796 bis | nc | nc | nc |
 | Total |  |  |  |  |

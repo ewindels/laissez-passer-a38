@@ -357,7 +357,7 @@ Aux premiers rangs des priorités gouvernementales, l’amélioration de la séc
 <!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2007 | 874 305 268 | 90 945 392 | 14 000 000 |  | 979 250 660 | 988 650 660 |
 | + |  | Consommation 2007 | 991 547 583 | 73 226 454 | 12 080 831 |  | 1 076 854 868 |  |
@@ -483,7 +483,7 @@ Ces deux tableaux présentent la restitution comptable brute :
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2006 | 824 772 722 | 81 035 975 | 16 232 950 |  | 922 041 647 | 931 441 647 |
 | + |  | Consommation 2006 | 974 166 876 | 77 483 976 | 33 662 270 |  |  | 1 085 313 122 |
@@ -506,7 +506,7 @@ Ces deux tableaux présentent la restitution comptable brute :
 <!-- tableau id=p019-t500 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2006 | 824 772 722 | 81 035 975 | 16 232 950 |  | 922 041 647 | 931 441 647 |
 | + |  | Consommation 2006 | 974 166 876 | 71 028 368 | 31 235 186 |  |  | 1 076 430 430 |
@@ -542,7 +542,7 @@ Cet exercice de répartition des crédits des services entre les actions opérat
 <!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2006 | 824 772 722 | 81 035 975 | 16 232 950 |  | 922 041 647 | 931 441 647 |
 | + |  | Consommation 2006 | 974 487 413 | 94 210 533 | 6 041 382 |  |  | 1 074 739 328 |
@@ -565,7 +565,7 @@ Cet exercice de répartition des crédits des services entre les actions opérat
 <!-- tableau id=p020-t510 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2006 | 824 772 722 | 81 035 975 | 16 232 950 |  | 922 041 647 | 931 441 647 |
 | + |  | Consommation 2006 | 974 487 413 | 90 971 264 | 5 955 054 |  |  | 1 071 413 731 |
@@ -593,7 +593,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2008 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), et le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p021-t377 pages=21 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 116 104 223 |
 | 02 | Sécurité et paix publiques | 2 685 806 396 |
@@ -815,7 +815,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p026-t236 pages=26 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement Dépenses directes | Dépenses complètes | Coûts directs | Coûts complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement Dépenses directes | Dépenses complètes | Coûts directs | Coûts complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 076 854 868 | 1 076 729 288 | 1 315 192 184 | 1 102 097 627 | 1 345 095 977 |
 | 02 | Sécurité et paix publiques | 2 565 541 143 | 2 565 541 143 | 5 756 648 082 | 2 625 986 714 | 3 264 659 194 |
@@ -837,7 +837,7 @@ Pour restituer une information fidèle à la réalité de l'activité des servic
 Cet exercice de répartition des crédits des services entre les actions opérationnelles en fonction de la répartition constatée de l'activité des services fonde donc l'élaboration du RAP 2007. Les données ci-dessous présentent la restitution comptable brute :
 
 <!-- tableau id=p026-t621 pages=26 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 092 042 087 | 1 088 550 371 | 1 346 075 593 | 1 116 104 223 | 1 362 047 384 |
 | 02 | Sécurité et paix publiques | 2 564 022 171 | 2 553 341 197 | 3 233 841 199 | 2 685 806 396 | 3 332 965 292 |
@@ -1391,7 +1391,7 @@ La consommation annuelle d'ETPT en 2007 s'est élevée à 148 410 ETPT soit un d
 <!-- tableau id=p044-t722 pages=44-45 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Ordre public et protection de la souveraineté | 17 511 | 19 854 |
@@ -2737,7 +2737,7 @@ En 2007, la politique conduite par le gouvernement pour améliorer la sécurité
 <!-- tableau id=p084-t255 pages=84 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | Prévision LFI 2006 | 2 737 890 300 |  |  |  | 2 737 890 300 | 2 738 373 300 |
 | + |  | Consommation 2006 | 2 672 552 478 |  |  |  |  | 2 672 552 478 |
@@ -2758,7 +2758,7 @@ En 2007, la politique conduite par le gouvernement pour améliorer la sécurité
 <!-- tableau id=p084-t488 pages=84 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | Prévision LFI 2006 | 2 737 890 300 |  |  |  | 2 737 890 300 | 2 738 373 300 |
 | + |  | Consommation 2006 | 2 672 552 478 |  |  |  |  | 2 672 552 478 |
@@ -2784,7 +2784,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2008 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), et le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p085-t377 pages=85 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 193 482 600 |
 | 02 | Sécurité routière | 573 863 248 |
@@ -2949,7 +2949,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 <!-- tableau id=p089-t336 pages=89 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2970,7 +2970,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p090-t236 pages=90 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 765 231 620 | 2 765 231 620 | 4 174 226 459 | 2 193 482 600 | 4 192 706 820 |
 | 02 | Sécurité routière | 738 790 885 | 738 790 885 | 1 122 678 847 | 573 863 248 | 1 118 488 881 |
@@ -3800,7 +3800,7 @@ Pour le programme 152 « Gendarmerie nationale », le taux de Glissement Vieille
 <!-- tableau id=p114-t327 pages=114 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Ordre et sécurité publics | 46 123 | 45 995 |
@@ -4014,7 +4014,7 @@ Homme  575,84 M €
 <!-- tableau id=p118-t188 pages=118 -->
 BILAN FIN 2007  (Les données d’exécution ont été arrêtées à la date du 10 mars 2008)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 799,43 | 1 000,00 | 1 799,43 |
 | › | PLR (b) | 693,83 | 466,82 (a) | 1 160 ,65 |
@@ -4677,7 +4677,7 @@ SYNTHESE LPM / HLPM – ACTION 4 (HORS TITRE 2)
 <!-- tableau id=p136-t307 pages=136 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 799,43 | 1 000,00 | 1 799,43 |
 | › | PLR (b) | 693,83 | 466,82 | 1 160,65 |

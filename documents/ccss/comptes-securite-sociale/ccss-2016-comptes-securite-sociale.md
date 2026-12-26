@@ -4378,7 +4378,7 @@ Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des br
 
 Note de lecture : les chiffres de la branche maladie intègrent les effectifs du réseau UGECAM (13 708 etpma cdi+cdd en 2015).
 
-| Les délais de traitement | Les délais de traitement | 2012 | 2013 | 2014 | 2015 |
+| Les délais de traitement | + | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Maladie | Délais de remboursement aux assurés (en jours calendaires) de 90% des feuilles de soins électroniques | 6,7 | 6,5 | 6,6 | 6,7 |
 | Famille | Demandes traitées en moins de 15 jours (en%) | 77,8 | 75,9 | 89,6 | 92,5 |

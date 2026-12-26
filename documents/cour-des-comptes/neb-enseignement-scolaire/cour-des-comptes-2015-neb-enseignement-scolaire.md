@@ -1272,7 +1272,7 @@ En 2015, la consommation des crédits de titre 2 hors contribution au CAS Pensio
 <!-- tableau id=p052-t194 pages=52 -->
 Tableau n° 23 : LPFP et exécution des crédits pour la MIES
 
-| CP hors CAS (en Md€) | CP hors CAS (en Md€) | 2013 | 2014* | 2014* | 2015 46,58 | 2016 | 2017 |
+| CP hors CAS (en Md€) | + | 2013 | 2014* | 2014* | 2015 46,58 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPFP 2012-2017 | Plafond LPFP | 45,69 | 46,10 |  |  |  |  |
 | › | LFI | 45,69 | 46,12 |  | 47,43 |  |  |

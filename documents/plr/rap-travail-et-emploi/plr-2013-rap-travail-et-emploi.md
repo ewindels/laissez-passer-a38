@@ -986,7 +986,7 @@ La dynamique de prescription des emplois d’avenir s’est accompagnée d’un 
 <!-- tableau id=p030-t254 pages=30 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | Prévision LFI 2013 | 1 468 574 359 | 1 120 896 141 | 2 589 470 500 | 2 589 470 500 |
 | + |  | Consommation 2013 | 1 489 172 225 | 1 538 810 259 | 3 027 982 484 |  |
@@ -1015,7 +1015,7 @@ La dynamique de prescription des emplois d’avenir s’est accompagnée d’un 
 <!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | Prévision LFI 2013 | 1 468 574 359 | 1 129 896 141 | 2 598 470 500 | 2 598 470 500 |
 | + |  | Consommation 2013 | 1 489 172 225 | 1 550 338 412 | 3 039 510 637 |  |
@@ -1046,7 +1046,7 @@ La dynamique de prescription des emplois d’avenir s’est accompagnée d’un 
 <!-- tableau id=p032-t255 pages=32 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | Prévision LFI 2012 | 1 361 570 000 | 1 107 577 418 | 2 469 147 418 | 2 469 147 418 |
 | + |  | Consommation 2012 | 1 410 174 952 | 1 364 950 611 |  | 2 775 125 563 |
@@ -1069,7 +1069,7 @@ La dynamique de prescription des emplois d’avenir s’est accompagnée d’un 
 <!-- tableau id=p032-t524 pages=32 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | Prévision LFI 2012 | 1 361 570 000 | 1 112 577 418 | 2 474 147 418 | 2 474 147 418 |
 | + |  | Consommation 2012 | 1 413 953 913 | 1 372 078 371 |  | 2 786 032 284 |
@@ -1097,7 +1097,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p033-t377 pages=33 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 3 043 213 080 |
 | 02 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 3 094 686 979 |
@@ -1234,7 +1234,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p037-t256 pages=37 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 110227 | Prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité | 2 900 | 2 460 | 2 400 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1270,7 +1270,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p038-t221 pages=38 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | Prévision LFI |  | 2 589 470 500 | 2 589 470 500 |  | 2 598 470 500 | 2 598 470 500 |
 | + |  | Consommation |  | 3 027 982 484 | 3 027 982 484 |  | 3 039 510 637 | 3 039 510 637 |
@@ -1815,7 +1815,7 @@ La dépense d’intervention en 2013 pour les maisons de l’emploi s’est éle
 Cette dépense (à comparer à une budgétisation de 54,11 M€ en AE et 63,11 M€ en CP) a permis de financer 188 MDE. L’écart entre la LFI et l’exécution correspond au gel des crédits mobilisé sur d’autres dispositifs à forts surcoûts (solidarité, emplois aidés). Ces crédits sont répartis comme suit :
 
 <!-- tableau id=p051-t257 pages=51 -->
-| en M€ | en M€ | AE 2013 | CP 2013 |
+| en M€ | + | AE 2013 | CP 2013 |
 | --- | --- | --- | --- |
 | DECONCENTRE | Fonctionnement | 39,61 | 46,88 |
 |  | CPER | 1,98 | 2,75 |
@@ -3432,7 +3432,7 @@ Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont ét
 <!-- tableau id=p096-t254 pages=96 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI 2013 | 13 084 000 | 319 331 791 |  | 332 415 791 | 342 011 312 |
 | + |  | Consommation 2013 | 14 130 654 | 656 943 080 |  | 671 073 734 |  |
@@ -3467,7 +3467,7 @@ Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont ét
 <!-- tableau id=p097-t254 pages=97 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI 2013 | 13 084 000 | 355 158 761 |  | 368 242 761 | 377 838 282 |
 | + |  | Consommation 2013 | 5 296 411 | 535 990 498 |  | 541 286 909 |  |
@@ -3504,7 +3504,7 @@ Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont ét
 <!-- tableau id=p098-t255 pages=98 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI 2012 | 541 000 | 324 903 411 | 325 444 411 | 336 584 411 |
 | + |  | Consommation 2012 | 1 228 513 | 462 404 300 |  | 463 632 813 |
@@ -3536,7 +3536,7 @@ Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont ét
 <!-- tableau id=p099-t254 pages=99 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI 2012 | 541 000 | 384 403 411 | 384 944 411 | 396 084 411 |
 | + |  | Consommation 2012 | 1 540 844 | 483 792 658 |  | 485 333 502 |
@@ -3570,7 +3570,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p100-t377 pages=100 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 553 911 968 |
 | 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences | 3 332 019 719 |
@@ -3754,7 +3754,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p105-t342 pages=105-107 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d’impôt au titre de l’emploi d’un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d’emploi depuis au moins trois mois | 2 000 | 2 100 | 2 035 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3858,7 +3858,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
 <!-- tableau id=p108-t221 pages=108 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI |  | 332 415 791 | 342 011 312 |  | 368 242 761 | 377 838 282 |
 | + |  | Consommation |  | 671 073 734 | 671 073 734 |  | 541 286 909 | 541 286 909 |
@@ -5502,7 +5502,7 @@ Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibili
 <!-- tableau id=p155-t254 pages=155 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | Prévision LFI 2013 | 20 030 000 |  | 6 560 000 | 26 590 000 | 26 590 000 |
 | + |  | Consommation 2013 | 20 225 683 |  | 5 337 582 | 25 563 265 |  |
@@ -5524,7 +5524,7 @@ Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibili
 <!-- tableau id=p155-t525 pages=155 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | Prévision LFI 2013 | 20 030 000 |  | 7 208 265 | 27 238 265 | 27 238 265 |
 | + |  | Consommation 2013 | 20 258 209 |  | 6 003 446 | 26 261 655 |  |
@@ -5551,7 +5551,7 @@ Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibili
 <!-- tableau id=p156-t255 pages=156 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | Prévision LFI 2012 | 20 500 000 |  | 7 963 000 | 28 463 000 | 28 463 000 |
 | + |  | Consommation 2012 | 20 352 537 |  | 7 271 754 |  | 27 624 291 |
@@ -5572,7 +5572,7 @@ Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibili
 <!-- tableau id=p156-t488 pages=156 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | Prévision LFI 2012 | 20 500 000 |  | 6 633 000 | 27 133 000 | 27 133 000 |
 | + |  | Consommation 2012 | 20 354 664 |  | 7 017 871 |  | 27 372 535 |
@@ -5598,7 +5598,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p157-t377 pages=157 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 26 298 699 |
 | 02 | Qualité et effectivité du droit | 8 679 726 |
@@ -5673,7 +5673,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p160-t342 pages=160-161 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5% (7% à compter du 1er janvier 2012) pour les recettes provenant de la fourniture des | 675 | 790 | 675 |
 |  | repas par les cantines d’entreprises ou d’administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA |  |  |  |
@@ -5733,7 +5733,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 <!-- tableau id=p162-t221 pages=162 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | Prévision LFI |  | 26 590 000 | 26 590 000 |  | 27 238 265 | 27 238 265 |
 | + |  | Consommation |  | 25 563 265 | 25 563 265 |  | 26 261 655 | 26 261 655 |
@@ -6697,7 +6697,7 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 <!-- tableau id=p192-t254 pages=192 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI 2013 | 102 457 198 |  |  |  | 102 457 198 | 102 457 198 |
 | + |  | Consommation 2013 | 96 074 249 |  |  |  | 96 074 249 |  |
@@ -6726,7 +6726,7 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 <!-- tableau id=p193-t254 pages=193 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI 2013 | 102 457 198 |  |  |  | 102 457 198 | 102 457 198 |
 | + |  | Consommation 2013 | 96 074 249 |  |  |  | 96 074 249 |  |
@@ -6757,7 +6757,7 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 <!-- tableau id=p194-t255 pages=194 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI 2012 | 87 109 126 |  |  |  | 87 109 126 | 87 109 126 |
 | + |  | Consommation 2012 | 86 559 848 | 15 971 |  |  |  | 86 575 819 |
@@ -6783,7 +6783,7 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 <!-- tableau id=p195-t254 pages=195 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI 2012 | 87 109 126 |  |  |  | 87 109 126 | 87 109 126 |
 | + |  | Consommation 2012 | 86 559 848 | 16 435 |  |  |  | 86 576 283 |
@@ -6811,7 +6811,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p196-t377 pages=196 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | 96 090 591 |
 | 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | 93 440 293 |
@@ -7224,7 +7224,7 @@ Précisions méthodologiques *La catégorie "Autres" correspond aux élèves ins
 <!-- tableau id=p206-t403 pages=206 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | 1 667 | 1 560 |
 | 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | 1 452 | 1 472 |

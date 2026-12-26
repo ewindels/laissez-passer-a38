@@ -928,7 +928,7 @@ Elle a augmenté de 1,3 % entre 2011 et 2012 (soit + 48 M€). Ce secteur ne con
 <!-- tableau id=p035-t258 pages=35 -->
 Tableau n°16 : Evolution de l’exécution des dotations allouées à l’audiovisuel public entre 2011 et 2012
 
-| en M€ HT | en M€ HT | Exécution 2011 | Exécution 2012 | Ecart Exécution 2011 / 2012 |
+| en M€ HT | + | Exécution 2011 | Exécution 2012 | Ecart Exécution 2011 / 2012 |
 | --- | --- | --- | --- | --- |
 | Arte - programme | 842 | 246,6 | 262,6 | 6,5% |
 | Radio France - programme 843 |  | 594,1 | 610,2 | 2,7% |

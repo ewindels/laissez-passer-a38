@@ -1784,7 +1784,7 @@ Tableau 11 – Effet de l’apprentissage sur la probabilité d’emploi pour le
 <!-- tableau id=p052-t497 pages=52 -->
 ayant préparé un baccalauréat professionnel (régression de deuxième étape)
 
-| Effet d’une hausse d’un point de suivre une formation par l’apprentissage | Effet d’une hausse d’un point de suivre une formation par l’apprentissage | À 6 mois | À 12 mois | À 18 mois |
+| Effet d’une hausse d’un point de suivre une formation par l’apprentissage | + | À 6 mois | À 12 mois | À 18 mois |
 | --- | --- | --- | --- | --- |
 | Instrument de la distance | Emploi | -0,28 | -0,05 | 0,00 |
 | au lieu d’inscription | Emploi en CDI | 0,00 | 0,11 | 0,08 |

@@ -4506,7 +4506,7 @@ Le PLF 2025 prévoyait 470 M€ en AE et 472 M€ en CP (hors fonds de concours 
 <!-- tableau id=p126-t142 pages=126 -->
 AMENDEMENTS PLF 2025
 
-| Amendements | Amendements | Amendements AE T2 (Cas + Hors CAS) | Amendements AE HT2 | Amendements CP T2 (Cas + Hors CAS) | Amendements CP HT2 |
+| Amendements | + | Amendements AE T2 (Cas + Hors CAS) | Amendements AE HT2 | Amendements CP T2 (Cas + Hors CAS) | Amendements CP HT2 |
 | --- | --- | --- | --- | --- | --- |
 | II-5008 | Levée de gage ECO (Insee) | 0 | 12 300 000 | 0 | 14 300 000 |
 | II-3669 | French Tech Tremplin | 0 | -1 000 000 | 0 | -1 000 000 |

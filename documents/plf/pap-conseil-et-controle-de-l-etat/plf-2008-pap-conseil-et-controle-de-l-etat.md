@@ -102,7 +102,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 165 | Conseil d’État et autres juridictions administratives | 252 582 535 | 267 553 897 | 382 867 | 250 438 390 | 265 992 082 | 382 867 |
 | › 01 | Fonction juridictionnelle : Conseil d’État | 20 868 677 | 22 051 670 | 22 867 | 20 868 677 | 22 051 670 | 22 867 |
@@ -228,7 +228,7 @@ Conseil d’Etat
 <!-- tableau id=p014-t254 pages=14 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 22 051 670 |  |  |  | 22 051 670 | 22 867 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 40 320 835 | 5 785 676 |  |  | 46 106 511 |  |
@@ -244,7 +244,7 @@ Conseil d’Etat
 <!-- tableau id=p014-t483 pages=14 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 22 051 670 |  |  |  | 22 051 670 | 22 867 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 40 320 835 | 5 068 775 | 756 208 |  | 46 145 818 |  |
@@ -265,7 +265,7 @@ Conseil d’Etat
 <!-- tableau id=p015-t255 pages=15 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 20 868 677 |  |  |  | 20 868 677 | 22 867 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 38 955 547 | 4 811 879 | 0 |  | 43 767 426 |  |
@@ -281,7 +281,7 @@ Conseil d’Etat
 <!-- tableau id=p015-t483 pages=15 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 20 868 677 |  |  |  | 20 868 677 | 22 867 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 38 955 547 | 4 022 785 | 1 100 000 |  | 44 078 332 |  |
@@ -302,7 +302,7 @@ Conseil d’Etat
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 20 290 086 |  |  | 20 290 086 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 34 773 586 | 4 444 383 | 520 021 | 39 737 990 |
@@ -318,7 +318,7 @@ Conseil d’Etat
 <!-- tableau id=p016-t483 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 20 290 086 |  |  | 20 290 086 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 34 773 586 | 3 986 552 | 550 589 | 39 310 727 |
@@ -366,7 +366,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t236 pages=18 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 22 051 670 | 22 051 670 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 46 106 511 | 46 145 818 |
@@ -688,7 +688,7 @@ Précisions méthodologiques Source de données : les données sont issues des a
 <!-- tableau id=p028-t221 pages=28 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 22 051 670 | 0 | 22 051 670 | 22 051 670 | 0 | 22 051 670 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 40 320 835 | 5 785 676 | 46 106 511 | 40 320 835 | 5 824 983 | 46 145 818 |
@@ -761,7 +761,7 @@ Le GVT positif (ou effet de carrière) constaté en 2006 est de 3,18 % pour l’
 <!-- tableau id=p029-t472 pages=29 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 203 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 544 |
@@ -1365,7 +1365,7 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- tableau id=p049-t254 pages=49 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales (libellé modifié) | 17 908 140 | 1 800 000 |  | 19 708 140 |  |
 | 02 | Fonctionnement de l’institution | 10 449 010 | 3 094 256 | 1 150 000 | 14 693 266 |  |
@@ -1380,7 +1380,7 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- tableau id=p049-t429 pages=49 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales (libellé modifié) | 17 908 140 | 1 800 000 |  | 19 708 140 |  |
 | 02 | Fonctionnement de l’institution | 10 449 010 | 3 094 256 | 1 150 000 | 14 693 266 |  |
@@ -1400,7 +1400,7 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- tableau id=p050-t255 pages=50 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil économique et social | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 |  |
 | Totaux |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 |  |
@@ -1411,7 +1411,7 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- tableau id=p050-t372 pages=50 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil économique et social | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 |  |
 | Totaux |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 |  |
@@ -1427,7 +1427,7 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- tableau id=p051-t255 pages=51 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil économique et social | 30 775 699 | 3 816 847 | 999 681 | 35 592 227 |
 | Totaux |  | 30 775 699 | 3 816 847 | 999 681 | 35 592 227 |
@@ -1438,7 +1438,7 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- tableau id=p051-t372 pages=51 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil économique et social | 30 775 699 | 3 816 847 | 999 681 | 35 592 227 |
 | Totaux |  | 30 775 699 | 3 816 847 | 999 681 | 35 592 227 |
@@ -1475,7 +1475,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p053-t236 pages=53 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales (libellé modifié) | 19 708 140 | 19 708 140 |
 | 02 | Fonctionnement de l’institution (nouveau) | 14 693 266 | 14 693 266 |
@@ -1720,7 +1720,7 @@ Sources des données : CES.
 <!-- tableau id=p060-t221 pages=60 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales (libellé modifié) | 17 908 140 | 1 800 000 | 19 708 140 | 17 908 140 | 1 800 000 | 19 708 140 |
 | 02 | Fonctionnement de l’institution | 10 449 010 | 4 244 256 | 14 693 266 | 10 449 010 | 4 244 256 | 14 693 266 |
@@ -1763,7 +1763,7 @@ Le plafond d’emploi est fixé à 162, dont 145 titulaires : Il est globalement
 <!-- tableau id=p061-t137 pages=61 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Fonctionnement de l’institution (nouveau) | 144 |
 | 03 | Communication et international (nouveau) | 18 |
@@ -1975,7 +1975,7 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- tableau id=p069-t254 pages=69 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 42 920 000 | 1 700 000 |  |  | 44 620 000 |  |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 84 250 000 |  |  |  | 84 250 000 |  |
@@ -1989,7 +1989,7 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- tableau id=p069-t442 pages=69 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 42 920 000 | 1 700 000 |  |  | 44 620 000 |  |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 84 250 000 |  |  |  | 84 250 000 |  |
@@ -2008,7 +2008,7 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- tableau id=p070-t255 pages=70 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 40 700 000 |  |  | 40 700 000 |  |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 79 740 000 |  |  | 79 740 000 |  |
@@ -2022,7 +2022,7 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- tableau id=p070-t442 pages=70 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 40 700 000 |  |  | 40 700 000 |  |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 79 740 000 |  |  | 79 740 000 |  |
@@ -2041,7 +2041,7 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- tableau id=p071-t255 pages=71 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 37 302 389 |  |  |  | 37 302 389 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 75 886 239 |  |  |  | 75 886 239 |
@@ -2055,7 +2055,7 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- tableau id=p071-t442 pages=71 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 37 302 389 |  |  |  | 37 302 389 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 75 886 239 |  |  |  | 75 886 239 |
@@ -2101,7 +2101,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p073-t236 pages=73 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 44 620 000 | 44 620 000 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 84 250 000 | 84 250 000 |
@@ -2315,7 +2315,7 @@ Précisions méthodologiques : L’indicateur est constitué du rapport : masse 
 <!-- tableau id=p081-t221 pages=81 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 42 920 000 | 1 700 000 | 44 620 000 | 42 920 000 | 1 700 000 | 44 620 000 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 84 250 000 | 0 | 84 250 000 | 84 250 000 | 0 | 84 250 000 |
@@ -2387,7 +2387,7 @@ Le total des arrivées envisagées pour 2008 s’élèverait à 188. Ce niveau d
 <!-- tableau id=p083-t188 pages=83 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 521 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 841 |

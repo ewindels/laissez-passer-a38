@@ -209,7 +209,7 @@ Indicateur 220-2.1 : Pourcentage de communes pour lesquelles l’enquête de rec
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p012-t244 pages=12-13 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 | Développement des entreprises et de l’emploi | 1 113 904 494 | 1 130 633 398 | 264 000 | 1 103 104 494 | 1 115 733 398 | 264 000 |
 | › 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 197 651 021 | 189 614 198 |  | 187 351 021 | 174 370 435 |  |
@@ -382,7 +382,7 @@ INDICATEUR 4.5 Temps consacré aux enquêtes (concurrence et marchés publics, p
 <!-- tableau id=p021-t254 pages=21 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 34 957 964 | 20 560 000 |  | 134 096 234 | 189 614 198 |  |
 | 03 | Actions en faveur des entreprises industrielles | 93 645 411 | 61 906 939 |  | 108 939 214 | 264 491 564 | 264 000 |
@@ -408,7 +408,7 @@ INDICATEUR 4.5 Temps consacré aux enquêtes (concurrence et marchés publics, p
 <!-- tableau id=p022-t254 pages=22 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 34 957 964 | 20 560 000 |  | 118 852 471 | 174 370 435 |  |
 | 03 | Actions en faveur des entreprises industrielles | 93 645 411 | 61 906 477 |  | 108 533 439 | 264 085 327 | 264 000 |
@@ -436,7 +436,7 @@ INDICATEUR 4.5 Temps consacré aux enquêtes (concurrence et marchés publics, p
 <!-- tableau id=p023-t255 pages=23 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 35 768 421 | 189 000 |  | 161 693 600 | 197 651 021 |  |
 | 03 | Actions en faveur des entreprises industrielles | 85 867 506 | 61 608 580 |  | 111 985 147 | 259 461 233 | 310 000 |
@@ -462,7 +462,7 @@ INDICATEUR 4.5 Temps consacré aux enquêtes (concurrence et marchés publics, p
 <!-- tableau id=p024-t254 pages=24 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 35 768 421 | 189 000 |  | 151 393 600 | 187 351 021 |  |
 | 03 | Actions en faveur des entreprises industrielles | 85 867 506 | 61 608 580 |  | 116 585 147 | 264 061 233 | 310 000 |
@@ -521,7 +521,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p026-t342 pages=26-34 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (74)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 730221 | Taux de 5,5% applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques | - | 1 250 | 3 000 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -925,7 +925,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (74)
 <!-- tableau id=p034-t612 pages=34-35 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110245 | Réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité | 7 | 8 | 8 |
 |  | (FIP) investis dans les entreprises corses |  |  |  |
@@ -967,7 +967,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p035-t403 pages=35 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière subsidiaire | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 080108 | Abattement dégressif en faveur des établissements situés dans la Zone Franche Corse et ayant préalablement fait l’objet d’une exonération totale | ε | ε | ε |
 | › | Taxe professionnelle |  |  |  |
@@ -987,7 +987,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉT
 <!-- tableau id=p036-t236 pages=36 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 189 614 198 | 174 370 435 |
 | 03 | Actions en faveur des entreprises industrielles | 264 491 564 | 264 085 327 |
@@ -1747,7 +1747,7 @@ Le traitement de certains différends et plaintes est soumis à délais tandis q
 <!-- tableau id=p064-t221 pages=64 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 34 957 964 | 154 656 234 | 189 614 198 | 34 957 964 | 139 412 471 | 174 370 435 |
 | 03 | Actions en faveur des entreprises industrielles | 93 645 411 | 170 846 153 | 264 491 564 | 93 645 411 | 170 439 916 | 264 085 327 |
@@ -1898,7 +1898,7 @@ La majorité des effectifs du programme 134 se trouve dans les services déconce
 <!-- tableau id=p067-t728 pages=67-68 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 459 |
 | 03 | Actions en faveur des entreprises industrielles | 1 285 |
@@ -3923,7 +3923,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p127-t254 pages=127 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | 34 735 749 | 7 741 000 | 42 476 749 |  |
 | 02 | Économie du tourisme et développement de l’activité touristique | 2 355 550 | 8 410 333 | 10 765 883 |  |
@@ -3937,7 +3937,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p127-t442 pages=127 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | 34 735 749 | 7 741 000 | 42 476 749 |  |
 | 02 | Économie du tourisme et développement de l’activité touristique | 2 255 550 | 7 834 541 | 10 090 091 |  |
@@ -3956,7 +3956,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p128-t255 pages=128 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | 33 575 234 | 7 272 237 | 40 847 471 |  |
 | 02 | Économie du tourisme et développement de l’activité touristique | 2 920 903 | 10 345 115 | 13 266 018 | 57 000 |
@@ -3970,7 +3970,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p128-t442 pages=128 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | 33 575 234 | 7 272 237 | 40 847 471 |  |
 | 02 | Économie du tourisme et développement de l’activité touristique | 4 320 903 | 14 065 115 | 18 386 018 | 57 000 |
@@ -4015,7 +4015,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p130-t342 pages=130-131 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 730205 | Taux de 5,5 % pour la fourniture de logements dans les hôtels | 1 540 | 1 540 | 1 560 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -4067,7 +4067,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p131-t294 pages=131 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 180305 | Imputation sur le revenu global, sur agrément, des déficits industriels et commerciaux non professionnels provenant de la location d’un hôtel, d’une résidence de tourisme ou d’un village de vacances classé, situé dans les départements d’outre-mer, et ayant fait l’objet de travaux de rénovation ou de réhabilitation | 3 | 2 | 2 |
 |  | Impôt sur le revenu |  |  |  |
@@ -4092,7 +4092,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p132-t236 pages=132 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | 42 476 749 | 42 476 749 |
 | 02 | Économie du tourisme et développement de l’activité touristique | 10 765 883 | 10 090 091 |
@@ -4289,7 +4289,7 @@ Source des données : extrait d’une enquête BVA pour le compte de l’ANCV.
 <!-- tableau id=p141-t221 pages=141 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire |  | 42 476 749 | 42 476 749 |  | 42 476 749 | 42 476 749 |
 | 02 | Économie du tourisme et développement de l’activité touristique |  | 10 765 883 | 10 765 883 |  | 10 090 091 | 10 090 091 |
@@ -4933,7 +4933,7 @@ L’amélioration de l’efficience du programme est systématiquement recherch�
 <!-- tableau id=p165-t254 pages=165 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 103 648 432 | 7 642 535 |  | 22 900 000 | 134 190 967 | 6 518 800 |
 | 02 | Information sur les entreprises et synthèses économiques | 46 177 313 | 6 694 185 |  |  | 52 871 498 | 1 958 990 |
@@ -4948,7 +4948,7 @@ L’amélioration de l’efficience du programme est systématiquement recherch�
 <!-- tableau id=p165-t438 pages=165 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 103 648 432 | 6 392 500 |  | 22 900 000 | 132 940 932 | 6 518 800 |
 | 02 | Information sur les entreprises et synthèses économiques | 46 177 313 | 6 294 185 |  |  | 52 471 498 | 1 958 990 |
@@ -4968,7 +4968,7 @@ L’amélioration de l’efficience du programme est systématiquement recherch�
 <!-- tableau id=p166-t255 pages=166 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 99 496 953 | 9 443 032 |  | 22 700 000 | 131 639 985 | 6 518 800 |
 | 02 | Information sur les entreprises et synthèses économiques | 49 500 366 | 7 155 000 |  |  | 56 655 366 | 1 958 990 |
@@ -4983,7 +4983,7 @@ L’amélioration de l’efficience du programme est systématiquement recherch�
 <!-- tableau id=p166-t438 pages=166 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 99 496 953 | 8 013 000 |  | 22 700 000 | 130 209 953 | 6 518 800 |
 | 02 | Information sur les entreprises et synthèses économiques | 49 500 366 | 5 895 000 |  |  | 55 395 366 | 1 958 990 |
@@ -5029,7 +5029,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p168-t236 pages=168 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 134 190 967 | 132 940 932 |
 | 02 | Information sur les entreprises et synthèses économiques | 52 871 498 | 52 471 498 |
@@ -5280,7 +5280,7 @@ La construction de l’indicateur s’appuie sur les données collectées depuis
 <!-- tableau id=p179-t221 pages=179 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 103 648 432 | 30 542 535 | 134 190 967 | 103 648 432 | 29 292 500 | 132 940 932 |
 | 02 | Information sur les entreprises et synthèses économiques | 46 177 313 | 6 694 185 | 52 871 498 | 46 177 313 | 6 294 185 | 52 471 498 |
@@ -5407,7 +5407,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p181-t604 pages=181 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Infrastructure statistique | 1 655 |
 | 02 | Information sur les entreprises et synthèses économiques | 765 |
@@ -5478,7 +5478,7 @@ Par ailleurs, un montant de 0,7 M€ a été prévu au titre des mesures d’acc
 <!-- tableau id=p183-t225 pages=183 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| Catégorie ou intitulé de la mesure | + | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  | 509 055 | 509 055 |
 | › | Plan de qualification ministériel | 01 | 509 055 | 509 055 |
@@ -6047,7 +6047,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p201-t254 pages=201 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 54 074 914 | 157 220 000 |  | 180 000 | 211 474 914 |  |
 | 02 | Développement international de l’économie française | 94 228 907 | 25 837 464 | 2 220 000 |  | 122 286 371 |  |
@@ -6060,7 +6060,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p201-t429 pages=201 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 54 074 914 | 157 220 000 |  | 180 000 | 211 474 914 |  |
 | 02 | Développement international de l’économie française | 94 228 907 | 25 837 464 | 2 220 000 |  | 122 286 371 |  |
@@ -6078,7 +6078,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p202-t255 pages=202 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 54 378 728 | 141 070 028 |  | 178 796 | 195 627 552 |  |
 | 02 | Développement international de l’économie française | 110 200 428 | 28 253 009 | 2 234 950 |  | 140 688 387 |  |
@@ -6091,7 +6091,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p202-t429 pages=202 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 54 378 728 | 141 070 028 |  | 178 796 | 195 627 552 |  |
 | 02 | Développement international de l’économie française | 110 200 428 | 28 253 009 | 2 234 950 |  | 140 688 387 |  |
@@ -6136,7 +6136,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p204-t342 pages=204 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 140125 | Exonération des intérêts des prêts familiaux | 10 | 10 | 10 |
 |  | Impôt sur le revenu |  |  |  |
@@ -6170,7 +6170,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p205-t236 pages=205 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 211 474 914 | 211 474 914 |
 | 02 | Développement international de l’économie française | 122 286 371 | 122 286 371 |
@@ -6444,7 +6444,7 @@ Précisions méthodologiques
 <!-- tableau id=p216-t221 pages=216 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 54 074 914 | 157 400 000 | 211 474 914 | 54 074 914 | 157 400 000 | 211 474 914 |
 | 02 | Développement international de l’économie française | 94 228 907 | 28 057 464 | 122 286 371 | 94 228 907 | 28 057 464 | 122 286 371 |
@@ -6576,7 +6576,7 @@ Les 175 ETPT retracés sur la ligne « Autre » correspondent aux personnels en 
 <!-- tableau id=p218-t589 pages=218 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 705 |
 | 02 | Développement international de l’économie française | 1 381 |

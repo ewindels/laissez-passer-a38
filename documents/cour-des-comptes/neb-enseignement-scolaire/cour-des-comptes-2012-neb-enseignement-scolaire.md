@@ -326,7 +326,7 @@ Recommandation n°2 : désigner un chef de file unique pour la mission intermini
 <!-- tableau id=p014-t292 pages=14 unite="(En M€)" -->
 Tableau n°2 : exécution budgétaire en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) › LFI | Autorisations d'engagement (AE) › Crédits ouverts (a) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
+| Programmes | + | Autorisations d'engagement (AE) › LFI | Autorisations d'engagement (AE) › Crédits ouverts (a) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 141 | 18 317 | 18 310 |
 | n°141 | 2nd degré public | 29 641 | 29 557 | 29 550 |
@@ -338,7 +338,7 @@ Tableau n°2 : exécution budgétaire en AE/CP
 <!-- /tableau -->
 
 <!-- tableau id=p014-t434 pages=14 -->
-| Programmes | Programmes | Crédits de paiement (CP) › LFI | Crédits de paiement (CP) › Crédits ouverts (a) | Crédits de paiement (CP) › Dépenses nettes (b) |
+| Programmes | + | Crédits de paiement (CP) › LFI | Crédits de paiement (CP) › Crédits ouverts (a) | Crédits de paiement (CP) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 141 | 18 317 | 18 311 |
 | n°141 | 2nd degré public | 29 641 | 29 557 | 29 550 |
@@ -371,7 +371,7 @@ Les dépenses des cinq programmes ont augmenté de 0,26 % en AE et de 1,05 % en 
 <!-- tableau id=p015-t333 pages=15 unite="(En M€)" -->
 Tableau n° 3 : évolution des dépenses en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) › Exécution 2011 | Autorisations d'engagement (AE) › Exécution 2012 | Autorisations d'engagement (AE) › Evolution |
+| Programmes | + | Autorisations d'engagement (AE) › Exécution 2011 | Autorisations d'engagement (AE) › Exécution 2012 | Autorisations d'engagement (AE) › Evolution |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 084 | 18 310 | 1,25% |
 | n°141 | 2nd degré public | 29 341 | 29 550 | 0,71% |
@@ -585,7 +585,7 @@ Les mouvements de fongibilité asymétrique se sont élevés à 15,58 M€ pour 
 <!-- tableau id=p024-t212 pages=24 unite="(En euros)" -->
 Tableau n°6 : mouvements de fongibilité asymétrique réalisés en 2012
 
-| Programme | Programme | Montant | Motif |
+| Programme | + | Montant | Motif |
 | --- | --- | --- | --- |
 | n°140 | 1er degré public | 55 000 | Rémunération d'un enseignant détaché auprès de la Fondation pour l'éducation à la science. |
 | + |  | 6 694 037 | Transfert vers les collectivités territoriales en application de la loi 2008-790 du 20 août 2008 instituant un droit d'accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire. |

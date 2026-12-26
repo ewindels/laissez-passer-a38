@@ -246,7 +246,7 @@ Concernant les versements au titre des transferts de compétences, une partie de
 <!-- tableau id=p015-t254 pages=15 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 250 000 000 |  |
@@ -259,7 +259,7 @@ Concernant les versements au titre des transferts de compétences, une partie de
 <!-- tableau id=p015-t416 pages=15 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 250 000 000 |  |
@@ -277,7 +277,7 @@ Concernant les versements au titre des transferts de compétences, une partie de
 <!-- tableau id=p016-t255 pages=16 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | Total |  | 200 000 000 |  |
@@ -288,7 +288,7 @@ Concernant les versements au titre des transferts de compétences, une partie de
 <!-- tableau id=p016-t380 pages=16 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | Total |  | 200 000 000 |  |
@@ -319,7 +319,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t221 pages=18 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage |  | 250 000 000 | 250 000 000 |  | 250 000 000 | 250 000 000 |
@@ -685,7 +685,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p029-t221 pages=29 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage |  | 355 000 000 | 355 000 000 |  | 355 000 000 | 355 000 000 |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
@@ -1016,7 +1016,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage |  | 4 900 000 | 4 900 000 |  | 4 900 000 | 4 900 000 |

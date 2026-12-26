@@ -1831,7 +1831,7 @@ Revenu d’activité mensuel net (en % du smic net à temps plein)
 <!-- tableau id=p060-t092 pages=60 -->
 Tableau 5  Écart de niveau de vie, à configuration familiale donnée, entre des ménages sans revenu d’activité, avec un demi-smic ou avec un smic net à temps plein
 
-| Revenus d’activité | Revenus d’activité | Personne seule | Personne seule | Personne seule | Personne seule | Couple | Couple | Couple | Couple |
+| Revenus d’activité | + | Personne seule | Personne seule | Personne seule | Personne seule | Couple | Couple | Couple | Couple |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’enfant(s) |  |  |  |  |  |  |  |  |  |
 |  |  | 0 | 1 | 2 | 3 | 0 | 1 | 2 | 3 |

@@ -115,7 +115,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8-9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 154 | Gestion durable de l’agriculture, de la pêche et développement rural | 1 081 871 952 | 1 282 720 469 | 6 000 000 | 1 061 894 184 | 1 047 980 469 | 6 000 000 |
 | › 01 | Soutien aux territoires et aux acteurs ruraux | 82 917 741 | 69 656 090 |  | 86 404 109 | 79 796 090 |  |
@@ -246,7 +246,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 <!-- tableau id=p016-t254 pages=16 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | 400 000 | 600 000 | 68 656 090 | 69 656 090 |  |
 | 02 | Politique du cheval | 46 913 364 | 600 000 | 12 137 540 | 59 650 904 |  |
@@ -263,7 +263,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 <!-- tableau id=p016-t519 pages=16 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | 400 000 | 600 000 | 78 796 090 | 79 796 090 |  |
 | 02 | Politique du cheval | 46 913 364 | 600 000 | 12 137 540 | 59 650 904 |  |
@@ -285,7 +285,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 <!-- tableau id=p017-t255 pages=17 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | 1 528 066 | 5 986 894 | 75 402 781 | 82 917 741 |  |
 | 02 | Politique du cheval | 45 865 584 | 864 393 | 13 918 499 | 60 648 476 |  |
@@ -302,7 +302,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 <!-- tableau id=p017-t520 pages=17 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | 1 527 919 | 1 555 799 | 83 320 391 | 86 404 109 |  |
 | 02 | Politique du cheval | 45 861 104 | 864 309 | 13 917 168 | 60 642 581 |  |
@@ -354,7 +354,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p019-t321 pages=19-21 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 100110 | Déduction des souscriptions en numéraire au capital de sociétés agréées ayant pour objet le financement de la pêche artisanale (SOFIPECHE) (Impôt sur le revenu) | 5 | ε | ε |
@@ -443,7 +443,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p021-t430 pages=21-22 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 050105 | Exonération en faveur des bâtiments liés à certaines activités équestres (Taxe foncière sur les propriétés bâties) | 2 | 1 | 1 |
@@ -485,7 +485,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | 69 656 090 | 79 796 090 |
 | 02 | Politique du cheval | 59 650 904 | 59 650 904 |
@@ -844,7 +844,7 @@ Précisions méthodologiques :
 <!-- tableau id=p036-t221 pages=36 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux |  | 69 656 090 | 69 656 090 |  | 79 796 090 | 79 796 090 |
 | 02 | Politique du cheval |  | 59 650 904 | 59 650 904 |  | 59 650 904 | 59 650 904 |
@@ -2063,7 +2063,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p068-t254 pages=68 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 16 100 000 | 379 926 681 | 396 026 681 |  |
 | 02 | Gestion des aléas de production |  | 41 000 000 | 41 000 000 |  |
@@ -2077,7 +2077,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p068-t442 pages=68 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 16 100 000 | 371 152 181 | 387 252 181 |  |
 | 02 | Gestion des aléas de production |  | 60 000 000 | 60 000 000 |  |
@@ -2096,7 +2096,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p069-t255 pages=69 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 16 422 486 | 417 504 414 | 433 926 900 |  |
 | 02 | Gestion des aléas de production |  | 54 597 776 | 54 597 776 |  |
@@ -2110,7 +2110,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p069-t442 pages=69 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 16 425 141 | 438 576 176 | 455 001 317 |  |
 | 02 | Gestion des aléas de production |  | 56 726 499 | 56 726 499 |  |
@@ -2129,7 +2129,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p070-t255 pages=70 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 16 175 830 | 836 720 106 | 852 895 936 |
 | 02 | Gestion des aléas de production |  | 278 675 028 | 278 675 028 |
@@ -2143,7 +2143,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p070-t442 pages=70 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 15 567 148 | 603 949 939 | 619 517 087 |
 | 02 | Gestion des aléas de production |  | 171 458 920 | 171 458 920 |
@@ -2183,7 +2183,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p072-t321 pages=72-73 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 170104 | Déduction immédiate des charges correspondant aux stocks agricoles à rotation lente (Impôt sur le revenu) | 35 | _ | _ |
@@ -2254,7 +2254,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p074-t143 pages=74 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 060202 | Association foncière pastorale (Taxe foncière sur les propriétés non bâties) | nc | nc | nc |
@@ -2271,7 +2271,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p075-t236 pages=75 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 396 026 681 | 387 252 181 |
 | 02 | Gestion des aléas de production | 41 000 000 | 60 000 000 |
@@ -2614,7 +2614,7 @@ Précisions méthodologiques :
 <!-- tableau id=p087-t221 pages=87 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés |  | 396 026 681 | 396 026 681 |  | 387 252 181 | 387 252 181 |
 | 02 | Gestion des aléas de production |  | 41 000 000 | 41 000 000 |  | 60 000 000 | 60 000 000 |
@@ -3378,7 +3378,7 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 <!-- tableau id=p112-t254 pages=112 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 14 286 224 |  | 23 069 869 | 37 356 093 |  |
 | 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | 170 220 619 | 571 474 |  | 170 792 093 | 350 000 |
@@ -3392,7 +3392,7 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 <!-- tableau id=p112-t442 pages=112 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 13 977 768 |  | 20 953 162 | 34 930 930 |  |
 | 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | 170 220 619 | 964 142 | 8 800 000 | 179 984 761 | 350 000 |
@@ -3411,7 +3411,7 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 <!-- tableau id=p113-t255 pages=113 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 12 376 349 |  | 24 818 961 | 37 195 310 |  |
 | 02 | Mise en oeuvre du régime forestier | 152 876 202 |  |  | 152 876 202 | 350 000 |
@@ -3425,7 +3425,7 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 <!-- tableau id=p113-t434 pages=113 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 12 458 377 |  | 21 774 396 | 34 232 773 |  |
 | 02 | Mise en oeuvre du régime forestier | 152 905 733 | 8 742 438 |  | 161 648 171 | 350 000 |
@@ -3444,7 +3444,7 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 <!-- tableau id=p114-t255 pages=114 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 5 707 905 |  | 14 376 678 | 20 084 583 |
 | 02 | Mise en oeuvre du régime forestier | 142 999 041 | 4 431 | 37 779 365 | 180 782 837 |
@@ -3458,7 +3458,7 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 <!-- tableau id=p114-t434 pages=114 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 6 414 108 |  | 16 794 496 | 23 208 604 |
 | 02 | Mise en oeuvre du régime forestier | 142 999 041 | 28 041 | 1 136 849 | 144 163 931 |
@@ -3503,7 +3503,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p116-t321 pages=116-117 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 110226 | Réduction d’impôt sur le revenu pour investissements et travaux forestiers (Impôt sur le revenu) | 3 | 3 | 3 |
@@ -3548,7 +3548,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p117-t353 pages=117 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 060103 | Exonération en faveur des terrains plantés en bois (Taxe foncière sur les propriétés non bâties) | 6 | 7 | 7 |
@@ -3566,7 +3566,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p118-t236 pages=118 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 37 356 093 | 34 930 930 |
 | 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | 170 792 093 | 179 984 761 |
@@ -3749,7 +3749,7 @@ Précisions méthodologiques :
 <!-- tableau id=p126-t221 pages=126 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois |  | 37 356 093 | 37 356 093 |  | 34 930 930 | 34 930 930 |
 | 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) |  | 170 792 093 | 170 792 093 |  | 179 984 761 | 179 984 761 |
@@ -4517,7 +4517,7 @@ objectif 3 « optimiser la gestion des moyens de fonctionnement » : l’indicat
 <!-- tableau id=p148-t254 pages=148 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 162 158 942 | 43 170 358 | 310 000 | 150 000 | 205 789 300 | 98 500 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 15 740 300 | 5 934 186 |  |  | 21 674 486 | 2 109 000 |
@@ -4531,7 +4531,7 @@ objectif 3 « optimiser la gestion des moyens de fonctionnement » : l’indicat
 <!-- tableau id=p148-t482 pages=148 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 162 158 942 | 39 040 623 | 310 000 | 150 000 | 201 659 565 | 98 500 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 15 740 300 | 5 284 186 |  |  | 21 024 486 | 2 109 000 |
@@ -4550,7 +4550,7 @@ objectif 3 « optimiser la gestion des moyens de fonctionnement » : l’indicat
 <!-- tableau id=p149-t255 pages=149 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 174 065 519 | 59 309 425 |  |  | 233 374 944 | 259 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 3 980 200 | 6 766 675 | 99 495 |  | 10 846 370 | 2 051 000 |
@@ -4564,7 +4564,7 @@ objectif 3 « optimiser la gestion des moyens de fonctionnement » : l’indicat
 <!-- tableau id=p149-t482 pages=149 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 174 065 519 | 40 177 541 |  |  | 214 243 060 | 259 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 3 980 200 | 5 296 129 | 99 346 |  | 9 375 675 | 2 051 000 |
@@ -4614,7 +4614,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p151-t236 pages=151 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 205 789 300 | 201 659 565 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 21 674 486 | 21 024 486 |
@@ -4938,7 +4938,7 @@ Données de base :
 <!-- tableau id=p162-t221 pages=162 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 162 158 942 | 43 630 358 | 205 789 300 | 162 158 942 | 39 500 623 | 201 659 565 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 15 740 300 | 5 934 186 | 21 674 486 | 15 740 300 | 5 284 186 | 21 024 486 |
@@ -5050,7 +5050,7 @@ Le GVT positif est estimé à 1,98% en 2008 ce qui représente une progression d
 <!-- tableau id=p164-t445 pages=164 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 2 214 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 153 |

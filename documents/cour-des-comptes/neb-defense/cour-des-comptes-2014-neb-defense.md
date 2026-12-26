@@ -45,7 +45,7 @@ errata: []
 <!-- tableau id=p002-t415 pages=2 -->
 Programme 402 – Excellence technologique des industries de défense
 
-| LFI1 | LFI1 | Crédits ouverts2 | Exécution |
+| LFI1 | + | Crédits ouverts2 | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 41,90 Md€ 38,92 Md€ | 52,41 Md€ 40,26 Md€ | 42,05 Md€ 39,87 Md€ |
 <!-- /tableau -->

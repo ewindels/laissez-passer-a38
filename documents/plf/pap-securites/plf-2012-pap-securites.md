@@ -311,7 +311,7 @@ Indicateur 152-4.1 : Taux détaillé d’élucidation (principaux indicateurs de
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 176 | Police nationale | 9 137 713 213 | 9 275 870 785 | 22 700 000 | 9 083 347 411 | 9 210 360 780 | 22 700 000 |
 | › 01 | Ordre public et protection de la souveraineté | 1 236 609 087 | 1 168 023 090 | 11 500 000 | 1 217 663 994 | 1 167 743 640 | 11 500 000 |
@@ -459,7 +459,7 @@ La police nationale poursuivra la rationalisation de ses structures et la recher
 <!-- tableau id=p021-t254 pages=21 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 074 287 103 | 80 333 068 | 13 402 919 |  | 1 168 023 090 | 11 500 000 |
 | 02 | Sécurité et paix publiques | 2 892 311 432 | 130 762 457 | 11 307 674 |  | 3 034 381 563 |  |
@@ -475,7 +475,7 @@ La police nationale poursuivra la rationalisation de ses structures et la recher
 <!-- tableau id=p021-t467 pages=21 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 074 287 103 | 80 053 618 | 13 402 919 |  | 1 167 743 640 | 11 500 000 |
 | 02 | Sécurité et paix publiques | 2 892 311 432 | 129 670 221 | 11 307 674 |  | 3 033 289 327 |  |
@@ -496,7 +496,7 @@ La police nationale poursuivra la rationalisation de ses structures et la recher
 <!-- tableau id=p022-t255 pages=22 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 121 413 119 | 105 195 968 | 10 000 000 |  | 1 236 609 087 | 11 500 000 |
 | 02 | Sécurité et paix publiques | 2 796 326 982 | 166 181 387 |  | 23 000 | 2 962 531 369 |  |
@@ -512,7 +512,7 @@ La police nationale poursuivra la rationalisation de ses structures et la recher
 <!-- tableau id=p022-t467 pages=22 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 121 413 119 | 86 250 875 | 10 000 000 |  | 1 217 663 994 | 11 500 000 |
 | 02 | Sécurité et paix publiques | 2 796 326 982 | 124 515 298 |  | 23 000 | 2 920 865 280 |  |
@@ -563,7 +563,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p024-t342 pages=24 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 520122 | Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l’accomplissement de leur mission | ε | ε | ε |
 | › | Droits d’enregistrement et de timbre |  |  |  |
@@ -585,7 +585,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 168 023 090 | 1 167 743 640 |
 | 02 | Sécurité et paix publiques | 3 034 381 563 | 3 033 289 327 |
@@ -1184,7 +1184,7 @@ L'indicateur mesure la performance de la direction des ressources et des compét
 <!-- tableau id=p043-t221 pages=43 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 074 287 103 | 93 735 987 | 1 168 023 090 | 1 074 287 103 | 93 456 537 | 1 167 743 640 |
 | 02 | Sécurité et paix publiques | 2 892 311 432 | 142 070 131 | 3 034 381 563 | 2 892 311 432 | 140 977 895 | 3 033 289 327 |
@@ -1339,7 +1339,7 @@ La catégorie « services régionaux » regroupe les services inter-régionaux e
 <!-- tableau id=p046-t621 pages=46 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 18 270 |
 | 02 | Sécurité et paix publiques | 50 669 |
@@ -2683,7 +2683,7 @@ Responsables de budget opérationnel de programme (RBOP) ou d'unité opérationn
 <!-- tableau id=p085-t254 pages=85 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 077 461 538 |  |  |  | 3 077 461 538 |  |
 | 02 | Sécurité routière | 785 965 514 |  |  |  | 785 965 514 |  |
@@ -2698,7 +2698,7 @@ Responsables de budget opérationnel de programme (RBOP) ou d'unité opérationn
 <!-- tableau id=p085-t438 pages=85 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 077 461 538 |  |  |  | 3 077 461 538 |  |
 | 02 | Sécurité routière | 785 965 514 |  |  |  | 785 965 514 |  |
@@ -2718,7 +2718,7 @@ Responsables de budget opérationnel de programme (RBOP) ou d'unité opérationn
 <!-- tableau id=p086-t255 pages=86 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 004 469 222 |  |  |  | 3 004 469 222 |  |
 | 02 | Sécurité routière | 800 145 575 |  |  | 7 000 | 800 152 575 |  |
@@ -2733,7 +2733,7 @@ Responsables de budget opérationnel de programme (RBOP) ou d'unité opérationn
 <!-- tableau id=p086-t438 pages=86 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 004 469 222 |  |  |  | 3 004 469 222 |  |
 | 02 | Sécurité routière | 800 145 575 |  |  | 7 000 | 800 152 575 |  |
@@ -2783,7 +2783,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p088-t342 pages=88 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2810,7 +2810,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p089-t236 pages=89 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 077 461 538 | 3 077 461 538 |
 | 02 | Sécurité routière | 785 965 514 | 785 965 514 |
@@ -3567,7 +3567,7 @@ Source des données: recensement réalisé par le Commandement de la Gendarmerie
 <!-- tableau id=p113-t221 pages=113 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 077 461 538 | 0 | 3 077 461 538 | 3 077 461 538 | 0 | 3 077 461 538 |
 | 02 | Sécurité routière | 785 965 514 | 0 | 785 965 514 | 785 965 514 | 0 | 785 965 514 |
@@ -3708,7 +3708,7 @@ Dans la ligne « autres » figurent les emplois :
 <!-- tableau id=p116-t441 pages=116 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 43 698 |
 | 02 | Sécurité routière | 11 677 |

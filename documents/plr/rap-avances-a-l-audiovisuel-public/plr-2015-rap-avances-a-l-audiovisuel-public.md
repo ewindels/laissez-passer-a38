@@ -1701,7 +1701,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 <!-- tableau id=p053-t127 pages=53 -->
-| A C T I F 2015 | A C T I F 2015 | A C T I F 2015 › BRUT | A C T I F 2015 › AMORT. ET PROV. | A C T I F 2015 › NET | 2014 › NET |
+| A C T I F 2015 | + | A C T I F 2015 › BRUT | A C T I F 2015 › AMORT. ET PROV. | A C T I F 2015 › NET | 2014 › NET |
 | --- | --- | --- | --- | --- | --- |
 |  | IMMOBILISATIONS INCORPORELLES | 20 136 352 | 15 861 489 | 4 274 862 | 4 646 124 |
 | › | Frais d'établissement | - | - |  |  |
@@ -1767,7 +1767,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: 54 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p054-t126 pages=54 -->
-| P A S S I F | P A S S I F | 2015 | 2014 |
+| P A S S I F | + | 2015 | 2014 |
 | --- | --- | --- | --- |
 |  | CAPITAUX PROPRES | 159 225 088 | 157 300 608 |
 | › C | Capital social (dont versé : 9 147 315 Euros) | 9 147 315 | 9 147 315 |

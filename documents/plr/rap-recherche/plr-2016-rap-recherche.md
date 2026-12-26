@@ -4575,7 +4575,7 @@ En particulier, les montants des subventions, des transferts et dotations en fon
 <!-- tableau id=p123-t226 pages=123 -->
 Le montant total des crédits versés par le programme 150 de la DGESIP aux opérateurs de l’État s'établit à 12 milliards d'euros répartis comme suit :
 
-| en milliers d'euros | en milliers d'euros | AE | CP |
+| en milliers d'euros | + | AE | CP |
 | --- | --- | --- | --- |
 | Opérateurs du ro ramme150 | Subvention pour charges de service public | 11 968 757 | 11 966 681 |
 |  | Dotations en fonds propres | 287 485 | 120 132 |

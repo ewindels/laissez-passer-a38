@@ -1530,7 +1530,7 @@ Finalité : le taux d’effort et le reste à charge des familles reflètent le 
 <!-- tableau id=p081-t246 pages=81 -->
 Pour un couple d’actifs
 
-| Assistant maternel | Assistant maternel | 2006 › Assistant maternel | 2008 › Assistant maternel | 2010 › Assistant maternel | 2012 › Assistant maternel | 2013 › Assistant maternel | Objectif › Rapprochement des taux d'effort selon les modes d'accueil |
+| Assistant maternel | + | 2006 › Assistant maternel | 2008 › Assistant maternel | 2010 › Assistant maternel | 2012 › Assistant maternel | 2013 › Assistant maternel | Objectif › Rapprochement des taux d'effort selon les modes d'accueil |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 SMIC | taux d'effort | 7,4% | 8,0% | 9,3% | 10,6% | 11,9% |  |
 | › | reste à charge | 155 € | 178 € | 212 € | 255 € | 288 € |  |

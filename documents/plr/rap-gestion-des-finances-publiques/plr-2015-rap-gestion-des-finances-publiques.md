@@ -5204,7 +5204,7 @@ Il intègre les dépenses d’investissement, de maintenance, de personnel et de
 <!-- tableau id=p135-t368 pages=135 -->
 Le tableau suivant synthétise les données budgétaires du projet Chorus pour l’AIFE :
 
-| Consommations en M€ | Consommations en M€ | Réalisé à fin 2012 | 2013 (réalisé) | 2014 (réalisé) | 2015 (réalisé) | Total Chorus |
+| Consommations en M€ | + | Réalisé à fin 2012 | 2013 (réalisé) | 2014 (réalisé) | 2015 (réalisé) | Total Chorus |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 671,04 | 44,60 | 53,69 | 42,65 | 811,98 |
 | Investissement / Maintenance |  |  |  |  |  |  |

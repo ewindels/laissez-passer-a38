@@ -1434,7 +1434,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p044-t446 pages=44 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 110211 | Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés Calcul de l'impôt Bénéficiaires 2022 : 245402 Entreprises - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1982 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater B | 122 | 126 | 126 |
 | Total |  | 122 | 126 | 126 |
@@ -5178,7 +5178,7 @@ L’Informatique des services centraux (42,97 M€ en AE et 43,69 M€ en CP)
 <!-- tableau id=p131-t494 pages=131 -->
 Les dépenses de fonctionnement courant : 28,45 M€ en AE et 29,17 M€ en CP
 
-| DÉPENSES DE FONCTIONNEMENT (PAP 2024) | DÉPENSES DE FONCTIONNEMENT (PAP 2024) | AE | CP |
+| DÉPENSES DE FONCTIONNEMENT (PAP 2024) | + | AE | CP |
 | --- | --- | --- | --- |
 | Services applicatifs |  | 6 031 890 € | 6 031 890 € |
 | › | Convention SIRHIUS | 600 000 € | 600 000 € |
@@ -5221,7 +5221,7 @@ Concernant enfin les services mutualisés, la hausse des crédits s’explique a
 <!-- tableau id=p132-t484 pages=132 -->
 Les projets informatiques : 14,52 M€ en AE et en CP
 
-| PROJETS INFORMATIQUES (PAP 2024) | PROJETS INFORMATIQUES (PAP 2024) | AE | CP |
+| PROJETS INFORMATIQUES (PAP 2024) | + | AE | CP |
 | --- | --- | --- | --- |
 | Projets et évolutions applicatifs |  | 11 630 984 € | 11 630 984 € |
 | › | dont applications RH | 1 445 000 € | 1 445 000 € |
@@ -6260,7 +6260,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p158-t446 pages=158 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 710109 | Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à La Réunion Régimes ultramarins Bénéficiaires 2022 : (nombre non déterminé) Entreprises et ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 1976 - Dernière modification : 1976 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 298 sexdecies | 25 | 25 | 25 |
 | Total |  | 25 | 25 | 25 |

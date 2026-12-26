@@ -1109,7 +1109,7 @@ Les dépenses s’élèvent à 170,8 M€ en AE et 169,9 M€ en CP, soit une pr
 <!-- tableau id=p050-t315 pages=50 -->
 Tableau n° 14 : Décomposition de la dépense d’aide alimentaire
 
-| Action 14 - Aide alimentaire | Action 14 - Aide alimentaire | LFI 2020 › AE | LFI 2020 › AE | LFI 2020 › CP | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2020 › CP |
+| Action 14 - Aide alimentaire | + | LFI 2020 › AE | LFI 2020 › AE | LFI 2020 › CP | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits nationaux |  |  | 4 539 760 |  | 4 539 760 |  | 40 975 726 |  | 40 975 726 |
 | Épiceries sociales |  |  | 8 640 825 |  | 8 640 825 |  | 8 482 084 |  | 8 482 084 |

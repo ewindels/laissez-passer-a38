@@ -287,7 +287,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t221 pages=18 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre |  | 149 000 000 | 149 000 000 |  | 149 000 000 | 149 000 000 |
 | Total |  |  | 149 000 000 | 149 000 000 |  | 149 000 000 | 149 000 000 |
@@ -460,7 +460,7 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- tableau id=p023-t254 pages=23 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la | 0 |  |
 |  | Banque de France |  |  |
@@ -472,7 +472,7 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- tableau id=p023-t387 pages=23 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la | 0 |  |
 |  | Banque de France |  |  |
@@ -489,7 +489,7 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- tableau id=p024-t255 pages=24 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2012 |
 | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la Banque de France |  |
 | Total |  |  |
@@ -500,7 +500,7 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- tableau id=p024-t380 pages=24 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2012 |
 | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la Banque de France |  |
 | Total |  |  |
@@ -530,7 +530,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p026-t221 pages=26 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la Banque de France |  | 0 | 0 |  | 0 | 0 |
 | Total |  |  | 0 | 0 |  | 0 | 0 |

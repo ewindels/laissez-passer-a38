@@ -732,7 +732,7 @@ Les pathologies prises en compte couvrent la morbidité de l’ensemble des orga
 <!-- pied-page: 20 -->
 
 <!-- tableau id=p020-t071 pages=20 -->
-| Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 › N | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 › % |
+| Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 | + | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 › N | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 › % |
 | --- | --- | --- | --- |
 |  | Population de 18 ans et plus en 2024 (cartographie version G13) | 54 095 987 | 100 |
 | Pathologies regroupées en domaines (32 pathologies regroupées en 6 domaines) |  |  |  |

@@ -129,7 +129,7 @@ Analyse des coûts du programme et des actions 231
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t170 pages=11-12 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 2 701 009 329 | 2 721 720 108 | 2 810 000 | 2 505 769 329 | 2 605 867 321 | 2 810 000 |
 | › 01 | Traitement et jugement des contentieux civils | 706 972 545 | 738 913 064 |  | 706 972 545 | 735 325 617 |  |
@@ -309,7 +309,7 @@ L’institution judiciaire se doit de garantir l’Etat de droit, c’est-à-dir
 <!-- tableau id=p018-t255 pages=18 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 687 612 588 | 51 300 476 |  |  | 738 913 064 |  |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 659 410 993 | 300 542 856 |  |  | 959 953 849 |  |
@@ -327,7 +327,7 @@ L’institution judiciaire se doit de garantir l’Etat de droit, c’est-à-dir
 <!-- tableau id=p018-t506 pages=18 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 687 612 588 | 47 713 029 |  |  | 735 325 617 |  |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 659 410 993 | 279 018 173 |  |  | 938 429 166 |  |
@@ -350,7 +350,7 @@ L’institution judiciaire se doit de garantir l’Etat de droit, c’est-à-dir
 <!-- tableau id=p019-t255 pages=19 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 641 926 571 | 63 014 893 |  | 2 031 081 | 706 972 545 | 120 000 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 749 570 829 | 251 745 633 |  |  | 1 001 316 462 | 40 000 |
@@ -367,7 +367,7 @@ L’institution judiciaire se doit de garantir l’Etat de droit, c’est-à-dir
 <!-- tableau id=p019-t485 pages=19 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 641 926 571 | 63 014 893 |  | 2 031 081 | 706 972 545 | 120 000 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 749 570 829 | 251 745 633 |  |  | 1 001 316 462 | 40 000 |
@@ -416,7 +416,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 738 913 064 | 735 325 617 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 959 953 849 | 938 429 166 |
@@ -903,7 +903,7 @@ Précisions méthodologiques : Cet indicateur mesure les progrès accomplis par 
 <!-- tableau id=p037-t221 pages=37 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 687 612 588 | 51 300 476 | 738 913 064 | 687 612 588 | 47 713 029 | 735 325 617 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 659 410 993 | 300 542 856 | 959 953 849 | 659 410 993 | 279 018 173 | 938 429 166 |
@@ -986,7 +986,7 @@ Les mesures catégorielles se limitent à la prise en compte de l'accord sur l�
 <!-- tableau id=p039-t602 pages=39 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 11 679 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 11 200 |
@@ -1787,7 +1787,7 @@ Le coût d’une journée de détention est un indicateur qui doit être utilis�
 <!-- tableau id=p068-t255 pages=68 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 996 539 047 | 24 986 455 | 849 789 838 | 6 960 000 | 1 878 275 340 |  |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice (libellé modifié) | 335 303 824 | 328 336 990 |  | 7 955 019 | 671 595 833 | 414 000 |
@@ -1800,7 +1800,7 @@ Le coût d’une journée de détention est un indicateur qui doit être utilis�
 <!-- tableau id=p068-t427 pages=68 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 996 539 047 | 24 986 455 | 260 189 838 | 6 160 000 | 1 287 875 340 |  |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice (libellé modifié) | 335 303 824 | 328 336 990 |  | 7 955 019 | 671 595 833 | 414 000 |
@@ -1818,7 +1818,7 @@ Le coût d’une journée de détention est un indicateur qui doit être utilis�
 <!-- tableau id=p069-t255 pages=69 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 956 510 436 | 606 088 031 | 354 191 337 | 6 000 000 | 1 922 789 804 |  |
 | 02 | Accueil des personnes en détention | 156 809 948 | 349 377 568 | 1 328 133 | 1 804 412 | 509 320 061 |  |
@@ -1833,7 +1833,7 @@ Le coût d’une journée de détention est un indicateur qui doit être utilis�
 <!-- tableau id=p069-t459 pages=69 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 956 510 436 | 44 986 455 | 228 681 337 | 5 200 000 | 1 235 378 228 |  |
 | 02 | Accueil des personnes en détention | 156 809 948 | 348 574 721 | 1 328 133 | 1 804 412 | 508 517 214 |  |
@@ -1883,7 +1883,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p071-t236 pages=71 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 878 275 340 | 1 287 875 340 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice (libellé modifié) | 671 595 833 | 671 595 833 |
@@ -2259,7 +2259,7 @@ Précisions méthodologiques : Définition : La première mesure de l’indicate
 <!-- tableau id=p085-t221 pages=85 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 996 539 047 | 881 736 29 | 3 1 878 275 340 | 996 539 047 | 291 336 293 | 1 287 875 340 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice (libellé modifié) | 335 303 824 | 336 292 00 | 9 671 595 833 | 335 303 824 | 336 292 009 | 671 595 833 |
@@ -3023,7 +3023,7 @@ L’efficacité finale est conditionnée par, l’utilisation optimale des moyen
 <!-- tableau id=p109-t255 pages=109 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 197 090 276 | 204 789 508 | 2 728 865 |  | 404 608 649 |  |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 95 236 453 | 181 504 397 | 1 648 506 |  | 278 389 356 |  |
@@ -3037,7 +3037,7 @@ L’efficacité finale est conditionnée par, l’utilisation optimale des moyen
 <!-- tableau id=p109-t447 pages=109 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 197 090 276 | 190 938 508 | 2 728 865 |  | 390 757 649 |  |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 95 236 453 | 168 565 397 | 1 648 506 |  | 265 450 356 |  |
@@ -3056,7 +3056,7 @@ L’efficacité finale est conditionnée par, l’utilisation optimale des moyen
 <!-- tableau id=p110-t255 pages=110 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 174 813 305 | 157 352 665 | 2 806 549 |  | 334 972 519 |  |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 97 992 111 | 158 726 530 | 1 925 687 |  | 258 644 328 |  |
@@ -3070,7 +3070,7 @@ L’efficacité finale est conditionnée par, l’utilisation optimale des moyen
 <!-- tableau id=p110-t447 pages=110 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 174 813 305 | 157 352 665 | 2 806 549 |  | 334 972 519 |  |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 97 992 111 | 158 726 530 | 1 925 687 |  | 258 644 328 |  |
@@ -3114,7 +3114,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p112-t236 pages=112 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 404 608 649 | 390 757 649 |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 278 389 356 | 265 450 356 |
@@ -3527,7 +3527,7 @@ Il convient de noter que cet indicateur est interdépendant entre les services j
 <!-- tableau id=p128-t221 pages=128 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 197 090 276 | 207 518 373 | 404 608 649 | 197 090 276 | 193 667 373 | 390 757 649 |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 95 236 453 | 183 152 903 | 278 389 356 | 95 236 453 | 170 213 903 | 265 450 356 |
@@ -3614,7 +3614,7 @@ Les mesures catégorielles prennent en compte de l'accord sur l’amélioration 
 <!-- tableau id=p130-t472 pages=130 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 4 408 |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 2 130 |
@@ -4281,7 +4281,7 @@ Partenariale, la politique d’accès au droit est tournée vers l’usager, qu�
 <!-- tableau id=p152-t255 pages=152 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 354 000 000 | 354 000 000 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 3 580 118 | 113 745 | 3 693 863 |  |
@@ -4295,7 +4295,7 @@ Partenariale, la politique d’accès au droit est tournée vers l’usager, qu�
 <!-- tableau id=p152-t431 pages=152 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 323 023 714 | 323 023 714 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 3 580 118 | 113 745 | 3 693 863 |  |
@@ -4314,7 +4314,7 @@ Partenariale, la politique d’accès au droit est tournée vers l’usager, qu�
 <!-- tableau id=p153-t255 pages=153 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 17 972 370 |  | 303 023 714 | 320 996 084 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 8 162 780 | 4 157 960 | 43 600 | 12 364 340 |  |
@@ -4327,7 +4327,7 @@ Partenariale, la politique d’accès au droit est tournée vers l’usager, qu�
 <!-- tableau id=p153-t410 pages=153 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 17 972 370 |  | 303 023 714 | 320 996 084 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 8 162 780 | 4 157 960 | 43 600 | 12 364 340 |  |
@@ -4368,7 +4368,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p155-t254 pages=155 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 730209 | Taux de 5,5 % applicable aux prestations réalisées par les avocats et les avoués dans le cadre de l’aide juridictionnelle | 40 | 45 | 50 |
 | 740102 | Franchise en base pour les avocats et les avoués dont le chiffre d’affaires n’excède pas 37 400 euros | 10 | 10 | 10 |
@@ -4386,7 +4386,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p156-t236 pages=156 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 354 000 000 | 323 023 714 |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 3 693 863 | 3 693 863 |
@@ -5108,7 +5108,7 @@ Actions couvertes par le programme « Conduite et pilotage de la politique de ju
 <!-- tableau id=p188-t255 pages=188 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major (libellé modifié) | 9 071 072 | 3 530 526 |  |  | 12 601 598 |  |
 | 02 | Activité normative | 20 874 145 |  |  |  | 20 874 145 |  |
@@ -5126,7 +5126,7 @@ Actions couvertes par le programme « Conduite et pilotage de la politique de ju
 <!-- tableau id=p188-t490 pages=188 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major (libellé modifié) | 9 071 072 | 3 530 526 |  |  | 12 601 598 |  |
 | 02 | Activité normative | 20 874 145 |  |  |  | 20 874 145 |  |
@@ -5149,7 +5149,7 @@ Actions couvertes par le programme « Conduite et pilotage de la politique de ju
 <!-- tableau id=p189-t255 pages=189 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major : ministres, cabinets, bureau du cabinet, communication | 8 155 356 | 3 476 575 |  |  | 11 631 931 |  |
 | 02 | Activité normative | 20 709 001 |  |  |  | 20 709 001 |  |
@@ -5167,7 +5167,7 @@ Actions couvertes par le programme « Conduite et pilotage de la politique de ju
 <!-- tableau id=p189-t497 pages=189 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major : ministres, cabinets, bureau du cabinet, communication | 8 155 356 | 3 476 575 |  |  | 11 631 931 |  |
 | 02 | Activité normative | 20 709 001 |  |  |  | 20 709 001 |  |
@@ -5214,7 +5214,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p191-t254 pages=191 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120104 | Exonération du traitement attaché à la légion d’honneur et à la médaille militaire | ε | ε | ε |
 <!-- /tableau -->
@@ -5231,7 +5231,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p192-t236 pages=192 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | État major (libellé modifié) | 12 601 598 | 12 601 598 |
 | 02 | Activité normative | 20 874 145 | 20 874 145 |
@@ -5546,7 +5546,7 @@ Précisions méthodologiques : Sources des données : Sous-direction de l’info
 <!-- tableau id=p202-t221 pages=202 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major (libellé modifié) | 9 071 072 | 3 530 526 | 12 601 598 | 9 071 072 | 3 530 526 | 12 601 598 |
 | 02 | Activité normative | 20 874 145 | 0 | 20 874 145 | 20 874 145 | 0 | 20 874 145 |
@@ -5621,7 +5621,7 @@ Les mesures catégorielles se limitent à la prise en compte de l’accord sur l
 <!-- tableau id=p204-t586 pages=204 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | État major (libellé modifié) | 183 |
 | 02 | Activité normative | 339 |

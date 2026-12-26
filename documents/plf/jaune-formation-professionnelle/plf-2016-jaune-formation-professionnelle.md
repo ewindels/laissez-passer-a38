@@ -320,7 +320,7 @@ Ce programme permet aux régions de disposer d’une recette dynamique assise su
 <!-- tableau id=p015-t135 pages=15 -->
 Budget de la politique de formation professionnelle (périmètre 2016)
 
-| Programme 103 | Programme 103 | En M€ | Dépenses 2014 › AE | Dépenses 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | PLF 2016 › AE | PLF 2016 › CP | Variation › 2016/2015 › CP |
+| Programme 103 | + | En M€ | Dépenses 2014 › AE | Dépenses 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | PLF 2016 › AE | PLF 2016 › CP | Variation › 2016/2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Politique contractuelle - GPEC/EDEC (y compris CPER) | 47,69 | 70,80 | 40,00 | 54,00 | 24,00 | 37,50 | -16,5 |
 | › Action 1 | Sous action 1 | Appui au SPE - Accompagnement des mutations économiques | 10,31 | 7,00 | 11,33 | 11,33 | 9,00 | 9,00 | -2,3 |
@@ -1041,7 +1041,7 @@ Ces dépenses correspondent au montant de la taxe d’apprentissage assise sur l
 Le fonds social européen (FSE) intervient en complément de financements nationaux, régionaux, publics ou privés, dans un but de cohésion économique et sociale entre les différentes régions de l’Union européenne. À ce titre, il peut être sollicité pour cofinancer des actions de formation professionnelle. Les financements servant exclusivement à la formation sont parfois difficiles à isoler, car le champ d’action du FSE inclut d’autres types de dépenses. Les contributions comptabilisées ici ne prennent en compte que celles au titre du programme « compétitivité régionale et emploi » 2007-2013 en matière de formation professionnelle continue et d’apprentissage. Tableau C  Transferts entre financeurs en 2013
 
 <!-- tableau id=p037-t373 pages=37 -->
-| En millions d'euros › De | En millions d'euros › De | En millions d'euros › Vers | État | Régions | Entreprises |  | Organismes Paritaires Collecteurs Agréés | Organismes Collecteurs de la Taxe d'Apprentissage |  | Autres publics (associations, CT, …) |
+| En millions d'euros › De | + | En millions d'euros › Vers | État | Régions | Entreprises |  | Organismes Paritaires Collecteurs Agréés | Organismes Collecteurs de la Taxe d'Apprentissage |  | Autres publics (associations, CT, …) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | État |  |  | 2 029 |  | 87 |  |  |  | 34 |
 |  | Régions |  |  |  |  | 59 |  |  |  |  |
@@ -4205,7 +4205,7 @@ Champ : organismes ayant réalisé des actions de formation continue
 <!-- entete-page: 150 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 <!-- tableau id=p150-t333 pages=150 -->
-| Tableau 1 : Les organismes de formation en 2012 | Tableau 1 : Les organismes de formation en 2012 | Tableau 1 : Les organismes de formation en 2012 › Organismes › (en nombre) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Chiffre d'affaires › (en millions d'euros) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre de stagiaires (2) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre d'heures-stagiaires (3) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) |
+| Tableau 1 : Les organismes de formation en 2012 | + | Tableau 1 : Les organismes de formation en 2012 › Organismes › (en nombre) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Chiffre d'affaires › (en millions d'euros) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre de stagiaires (2) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre d'heures-stagiaires (3) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble |  | 62 658 | 6,8 | 13 555 | 3,6 | 24 355 | 2,2 | 1 155 471 | 4,1 |
 | Selon le statut (en %) |  |  |  |  |  |  |  |  |  |

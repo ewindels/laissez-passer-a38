@@ -10,8 +10,6 @@
 {"controle": "chevron-seul", "tableau": "p082-t381"}
 {"controle": "contradiction", "tableaux": ["plf-2018-vm-t1#p019-t186", "plf-2018-vm-t1#p028-t186", "plf-2018-vm-t1#p037-t186", "plf-2018-vm-t1#p042-t186"]}
 {"controle": "en-tete-repete", "tableau": "p007-t619"}
-{"controle": "en-tete-repete", "tableau": "p137-t142"}
-{"controle": "en-tete-repete", "tableau": "p139-t142"}
 {"controle": "en-tete-repete", "tableau": "p183-t157"}
 {"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:1-impot-sur-le-revenu"}
 {"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}

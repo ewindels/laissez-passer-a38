@@ -136,7 +136,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Enseignement scolaire public du | Ministre de l’éducation nation., de | 15.767.413.101 |  | 15.767.413.101 |  | 335.398 |  |
 |  | premier degré | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
@@ -160,7 +160,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7-8 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du premier |  |  |  |  |  |  |
 |  |  | 14.613.782.586 | 15.767.413.101 |  | 14.613.782.586 | 15.767.413.101 |  |
@@ -242,7 +242,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p009-t154 pages=9 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du premier |  |  |  |  |  |  |
 | › |  | 14.613.782.586 | 15.767.413.101 |  | 14.613.782.586 | 15.767.413.101 |  |
@@ -314,7 +314,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p012-t244 pages=12 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 3.870.152.776 | 1.916.997 | 6.832.750 | 3.878.902.523 |  |
 | 02 | Enseignement élémentaire | 7.351.675.772 | 22.675.537 | 19.079.542 | 7.393.430.851 |  |
@@ -331,7 +331,7 @@ Autorisations d’engagement
 <!-- tableau id=p012-t431 pages=12 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 3.870.152.776 | 1.916.997 | 6.832.750 | 3.878.902.523 |  |
 | 02 | Enseignement élémentaire | 7.351.675.772 | 22.675.537 | 19.079.542 | 7.393.430.851 |  |
@@ -2043,7 +2043,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p044-t109 pages=44 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire |  | 3.878.902.523 | \+687.993.363 | \+154.689.467 | 4.721.585.353 |
 | Enseignement élémentaire |  | 7.393.430.851 | \+1.309.104.032 | \+294.902.899 | 8.997.437.782 |
@@ -2121,7 +2121,7 @@ Les crédits restants sont ventilés au prorata des effectifs d’ETP d’enseig
 <!-- tableau id=p048-t244 pages=48 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.889.085.785 | 1.870.815 | 4.911.078 | 9.895.867.678 |  |
 | 02 | Enseignement général et |  |  |  |  |  |
@@ -2185,7 +2185,7 @@ Crédits de paiement
 <!-- tableau id=p050-t174 pages=50 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.334.918.861 | 1.870.815 | 4.911.078 | 9.341.700.754 |  |
 | 02 | Enseignement général et |  |  |  |  |  |
@@ -2215,7 +2215,7 @@ Autorisations d’engagement
 <!-- tableau id=p050-t501 pages=50 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.334.918.861 | 1.870.815 | 4.911.078 | 9.341.700.754 |  |
 | 02 | Enseignement général et |  |  |  |  |  |
@@ -5470,7 +5470,7 @@ LA RECHERCHE
 <!-- tableau id=p109-t106 pages=109 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège |  | 9.895.867.678 | \+1.892.457.145 | \+399.450.777 | 12.187.775.600 |
 | Enseignement général et technologique en lycée |  | 5.971.867.725 | \+1.543.925.057 | \+254.666.246 | 7.770.459.028 |
@@ -5605,7 +5605,7 @@ Les crédits destinés aux missions des personnels exerçant des fonctions admin
 <!-- tableau id=p114-t244 pages=114 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la |  |  |  |  |  |
 |  | responsabilité | 917.680.582 | 21.827.046 | 1.043.882.591 | 1.983.390.219 |  |
@@ -5622,7 +5622,7 @@ Autorisations d’engagement
 <!-- tableau id=p114-t421 pages=114 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la |  |  |  |  |  |
 |  | responsabilité | 917.680.582 | 21.827.046 | 1.043.882.591 | 1.983.390.219 |  |
@@ -6580,7 +6580,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p132-t483 pages=132 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants stagiaires |  |  | 461 | 444 |  | -17 |  | 15.515.580 |
 | Personnels d’accompagnement et de suivi des élèves et étudiants |  |  | 39.784 | 38.616 | -1.168 |  | 1.161.028.656 |  |
@@ -7134,7 +7134,7 @@ Accueil et service aux élèves
 <!-- tableau id=p146-t106 pages=146 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité |  | 1.983.390.219 |  | \+82.404.638 | 2.065.794.857 |
 | Santé scolaire |  | 332.349.193 |  | \+15.915.374 | 348.264.567 |
@@ -7182,7 +7182,7 @@ Ce programme se singularise dans la mesure où aucun de ses crédits n’est ven
 <!-- tableau id=p148-t244 pages=148 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 562.365.331 |  |  | 562.365.331 |  |
 | 02 | Enseignement élémentaire | 1.003.191.495 |  |  | 1.003.191.495 |  |
@@ -7208,7 +7208,7 @@ Autorisations d’engagement
 <!-- tableau id=p148-t529 pages=148 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 562.365.331 |  |  | 562.365.331 |  |
 | 02 | Enseignement élémentaire | 1.003.191.495 |  |  | 1.003.191.495 |  |
@@ -8826,7 +8826,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p176-t603 pages=176 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  |  | 43.790 | 43.843 | \+53 | 1.655.248.622 |
 | Enseignants du 2nd degré |  |  | 85.338 | 85.246 | -92 | 3.766.679.756 |
@@ -9347,7 +9347,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p187-t106 pages=187 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire |  | 562.365.331 | \+46.046.674 | \+21.878.502 | 630.290.507 |
 | Enseignement élémentaire |  | 1.003.191.495 | \+81.819.398 | \+39.008.784 | 1.124.019.677 |
@@ -9431,7 +9431,7 @@ Action « Soutien ». Cette action comprend les crédits destinés aux prestatio
 <!-- tableau id=p190-t244 pages=190 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des |  |  |  |  |  |  |
 |  | politiques éducatives et de recherche | 329.236.891 |  |  | 34.944.312 | 364.181.203 |  |
@@ -9454,7 +9454,7 @@ Autorisations d’engagement
 <!-- tableau id=p190-t495 pages=190 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des |  |  |  |  |  |  |
 |  | politiques éducatives et de recherche | 329.236.891 |  |  | 34.944.312 | 364.181.203 |  |
@@ -10491,7 +10491,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p208-t562 pages=208 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  |  | 108 | 108 |  | 0 |  | 5.073.516 |
 | Enseignants du 2nd degré |  |  | 120 | 115 |  | -5 |  | 6.748.200 |
@@ -11535,7 +11535,7 @@ Le chapitre III de la loi n°2004-809 du 13 août 2004 relative aux libertés et
 <!-- tableau id=p229-t241 pages=229 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 166.255.386 | 166.213.386 | 167.466.494 | 167.424.494 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -12066,7 +12066,7 @@ RECHERCHE SPATIALE
 <!-- tableau id=p239-t106 pages=239 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Pilotage et mise en oeuvre des politiques éducatives et de recherche |  | 364.181.203 |  | -364.181.203 | 0 |
 | Évaluation et contrôle |  | 51.652.657 |  | -51.652.657 | 0 |
@@ -12152,7 +12152,7 @@ Les crédits restants relèvent exclusivement de la mission « Enseignement scol
 <!-- tableau id=p242-t244 pages=242 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement |  |  |  |  |  |  |
 |  | dans les établissements publics | 659.204.136 | 5.921.283 | 170.000 | 21.965.954 | 687.261.373 |  |
@@ -12172,7 +12172,7 @@ Autorisations d’engagement
 <!-- tableau id=p242-t446 pages=242 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement |  |  |  |  |  |  |
 |  | dans les établissements publics | 659.204.136 | 5.921.283 | 436.500 | 21.965.954 | 687.527.873 |  |
@@ -13474,7 +13474,7 @@ L’Observatoire National de l’Enseignement Agricole (ONEA) doit disposer dans
 <!-- tableau id=p271-t241 pages=271 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 4.103.217 | 4.103.217 | 2.366.000 | 2.366.000 |
 | Transferts ou dotations |  |  |  | 92.000 | 1.838.700 | 990.000 | 990.000 |
@@ -13660,7 +13660,7 @@ Moyens communs à l’enseignement technique agricole, public et privé
 <!-- tableau id=p275-t130 pages=275 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics |  | 687.527.873 | -29.167.704 | \+35.515.303 | 693.875.472 |
 | Mise en oeuvre des enseignements dans les établissements privés |  | 483.255.062 | \+6.783.883 | \+15.359.143 | 505.398.088 |

@@ -1860,7 +1860,7 @@ Cet indicateur d’impact a été introduit en 2018 pour la douane judiciaire un
 <!-- tableau id=p061-t566 pages=61 -->
 Facilitation et sécurisation des échanges (302)
 
-| action | action | Exécution 2020 | Exécution 2020 | LFI 2021 | LFI 2021 | PLF 2022 | PLF 2022 |
+| action | + | Exécution 2020 | Exécution 2020 | LFI 2021 | LFI 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Numéro et intitulé de l’action |  | AE | CP | AE | CP | AE | CP |
 | n°1 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière | 546788122 | 540099318 | 534787854 | 534468491 | 553605474 | 545089756 |

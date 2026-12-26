@@ -310,7 +310,7 @@ En ce qui concerne la création, l’indicateur retenu au niveau de la mission e
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 175 | Patrimoines | 761 078 604 | 745 573 227 |  | 746 560 927 | 751 011 287 |  |
 | › 01 | Patrimoine monumental | 345 234 450 | 340 367 541 |  | 332 233 123 | 327 853 214 |  |
@@ -855,7 +855,7 @@ Le ministère vise à faire progresser le niveau déjà élevé du taux de resso
 <!-- tableau id=p032-t254 pages=32 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental | 38 100 930 | 96 531 204 | 153 401 667 | 52 333 740 | 340 367 541 |  |
 | 02 | Architecture | 18 529 603 |  | 8 548 750 | 685 313 | 27 763 666 |  |
@@ -872,7 +872,7 @@ Le ministère vise à faire progresser le niveau déjà élevé du taux de resso
 <!-- tableau id=p032-t470 pages=32 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental | 38 100 930 | 80 893 948 | 161 924 596 | 46 933 740 | 327 853 214 |  |
 | 02 | Architecture | 18 629 603 |  | 8 548 750 | 685 313 | 27 863 666 |  |
@@ -894,7 +894,7 @@ Le ministère vise à faire progresser le niveau déjà élevé du taux de resso
 <!-- tableau id=p033-t255 pages=33 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental | 36 959 116 | 102 848 204 | 156 977 735 | 48 449 395 | 345 234 450 | 2 630 000 |
 | 02 | Architecture | 18 360 849 |  | 8 704 750 | 685 313 | 27 750 912 |  |
@@ -911,7 +911,7 @@ Le ministère vise à faire progresser le niveau déjà élevé du taux de resso
 <!-- tableau id=p033-t470 pages=33 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental | 37 099 116 | 89 583 948 | 162 600 664 | 42 949 395 | 332 233 123 | 4 780 000 |
 | 02 | Architecture | 18 460 849 |  | 8 704 750 | 685 313 | 27 850 912 |  |
@@ -964,7 +964,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p035-t342 pages=35-37 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 100102 | Déduction des charges foncières afférentes aux monuments historiques dont la gestion ne procure pas de revenus | 40 | 40 | 40 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1062,7 +1062,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 <!-- tableau id=p038-t221 pages=38 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental |  | 340 367 541 | 340 367 541 |  | 327 853 214 | 327 853 214 |
 | 02 | Architecture |  | 27 763 666 | 27 763 666 |  | 27 863 666 | 27 863 666 |
@@ -4362,7 +4362,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p128-t342 pages=128-129 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 730301 | Taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles | 60 | 60 | 60 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -4423,7 +4423,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p129-t419 pages=129-130 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 320129 | Crédit d’impôt pour dépenses de production d’oeuvres audiovisuelles | 56 | 60 | 72 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -4472,7 +4472,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p131-t221 pages=131 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant |  | 657 079 626 | 657 079 626 |  | 667 882 452 | 667 882 452 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques |  | 60 654 297 | 60 654 297 |  | 66 379 106 | 66 379 106 |
@@ -7023,7 +7023,7 @@ En 2013, la réalisation a été bien inférieure aux prévisions ainsi qu’à 
 <!-- tableau id=p203-t254 pages=203 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  | 140 259 185 | 14 750 000 | 90 984 893 | 8 032 581 | 254 026 659 | 500 000 |
 | 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 4 462 267 |  | 77 051 000 |  | 81 513 267 |  |
@@ -7037,7 +7037,7 @@ En 2013, la réalisation a été bien inférieure aux prévisions ainsi qu’à 
 <!-- tableau id=p203-t436 pages=203 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  | 140 259 185 | 27 486 902 | 88 984 893 | 8 032 581 | 264 763 561 | 1 000 000 |
 | 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 4 462 267 |  | 77 051 000 |  | 81 513 267 |  |
@@ -7056,7 +7056,7 @@ En 2013, la réalisation a été bien inférieure aux prévisions ainsi qu’à 
 <!-- tableau id=p204-t255 pages=204 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  | 138 797 590 | 9 900 000 | 82 731 395 | 7 632 579 | 239 061 564 |  |
 | 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 2 033 365 |  | 83 746 373 |  | 85 779 738 |  |
@@ -7071,7 +7071,7 @@ En 2013, la réalisation a été bien inférieure aux prévisions ainsi qu’à 
 <!-- tableau id=p204-t456 pages=204 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  | 138 797 590 | 21 980 000 | 80 531 395 | 7 632 579 | 248 941 564 | 2 190 000 |
 | 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 2 033 365 |  | 83 746 373 |  | 85 779 738 |  |
@@ -7126,7 +7126,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p206-t398 pages=206-207 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 320129 | Crédit d’impôt pour dépenses de production d’oeuvres audiovisuelles | 56 | 60 | 72 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -7181,7 +7181,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p208-t221 pages=208 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  | 254 026 659 | 254 026 659 |  | 264 763 561 | 264 763 561 |
 | 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 81 513 267 | 81 513 267 |  | 81 513 267 | 81 513 267 |
@@ -7314,7 +7314,7 @@ La ligne « Opérateurs » comprend l’ensemble des personnels des opérateurs 
 <!-- tableau id=p211-t516 pages=211 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 07 | Fonctions de soutien du ministère | 10 961 |
 | Total |  | 10 961 |

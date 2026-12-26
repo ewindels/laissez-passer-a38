@@ -64,7 +64,7 @@ errata: []
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 3 -->
 
 <!-- tableau id=p003-t197 pages=3 -->
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 7,57 Md€ 7,80 Md€ | 8,51 Md€ 7,71 Md€ | 7,38 Md€ 7,66 Md€ |
 <!-- /tableau -->

@@ -546,7 +546,7 @@ L’année 2013 s’inscrit en forte progression par rapport à 2012 dans la mes
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises | Prévision LFI 2012 | 0 |  |  | 1 088 687 153 |  | 1 088 687 153 | 1 088 687 153 |
 | + |  | Consommation 2012 |  | 603 737 |  | 1 102 197 580 |  |  | 1 102 801 317 |
@@ -561,7 +561,7 @@ L’année 2013 s’inscrit en forte progression par rapport à 2012 dans la mes
 <!-- tableau id=p022-t422 pages=22 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises | Prévision LFI 2012 | 0 |  |  | 1 089 187 153 |  | 1 089 187 153 | 1 089 187 153 |
 | + |  | Consommation 2012 |  | 411 549 |  | 1 098 488 579 |  |  | 1 098 900 128 |
@@ -581,7 +581,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p023-t377 pages=23 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Soutien aux entreprises | 1 497 068 648 |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 228 484 275 |
@@ -739,7 +739,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p027-t342 pages=27-28 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 710102 | Exonération de certains produits et matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la Martinique et de la Réunion | 190 | 190 | 190 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -870,7 +870,7 @@ Les fonds de concours et attributions de produits bénéficiant au programme 138
 <!-- tableau id=p031-t194 pages=31 -->
 La réserve de précaution, de 6 % sur le HT2 et de 0,5 % sur le titre 2, appliquée au programme 138 a évolué de la manière suivante en 2013 :
 
-| P 138 | P 138 | Mise en réserve initiale (dont Etat exemplaire/ T3) | Surgel complément aire | Gel sur report | Dégel surgel T3 | Dégel pour annulation LFR n° 2013-1284 | Gel résiduel au 31/12/2013 |
+| P 138 | + | Mise en réserve initiale (dont Etat exemplaire/ T3) | Surgel complément aire | Gel sur report | Dégel surgel T3 | Dégel pour annulation LFR n° 2013-1284 | Gel résiduel au 31/12/2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T 2 CAS | AE | 242 808,00 |  |  |  | -19 559 | 223 249,00 |
 | › | CP | 242 808,00 |  |  |  | -19 559 | 223 249,00 |
@@ -1074,7 +1074,7 @@ Les emplois classés dans la catégorie «autres» correspondent aux volontaires
 <!-- tableau id=p035-t499 pages=35 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 5 086 | 5 086 |
 | Total Transferts de gestion |  | 5 086 | 5 086 |
@@ -2760,7 +2760,7 @@ L’exercice 2013 a été marqué par une progression du nombre de bénéficiair
 <!-- tableau id=p082-t255 pages=82 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Prévision LFI 2012 | 1 000 000 |  | 272 048 887 | 273 048 887 | 273 048 887 |
 | + |  | Consommation 2012 | -130 616 166 | 6 655 | 361 150 875 |  | 230 541 364 |
@@ -2787,7 +2787,7 @@ L’exercice 2013 a été marqué par une progression du nombre de bénéficiair
 <!-- tableau id=p082-t534 pages=82 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Prévision LFI 2012 | 1 000 000 |  | 213 148 887 | 214 148 887 | 214 148 887 |
 | + |  | Consommation 2012 | 1 109 807 | 25 670 | 226 148 421 |  | 227 283 898 |
@@ -2819,7 +2819,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p083-t377 pages=83 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Logement | 237 885 945 |
 | 02 | Aménagement du territoire | 153 081 831 |
@@ -2957,7 +2957,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p087-t256 pages=87-88 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 710103 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion. Fixation des taux | 1 160 | 1 255 | 1 160 |
 |  | à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit |  |  |  |
@@ -3057,7 +3057,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 <!-- tableau id=p089-t221 pages=89 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 040108 | Abattement en faveur des entreprises dont les établissements situés dans les départements d’outre-mer peuvent bénéficier d’un abattement sur leurs bases nettes imposables à la CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | 20 | nc | 20 |
 |  | Cotisation sur la valeur ajoutée des entreprises |  |  |  |
@@ -3203,7 +3203,7 @@ La répartition des engagements et mandatements entre actions, titres et catégo
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 93 -->
 
 <!-- tableau id=p093-t114 pages=93 -->
-| Numéro et intitulé de l'action | Numéro et intitulé de l'action | Catégories | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 (Chorus retraité) › AE | Exécution 2013 (Chorus retraité) › CP | Exécution 2013 (farandole) › AE | Exécution 2013 (farandole) › CP |
+| Numéro et intitulé de l'action | + | Catégories | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 (Chorus retraité) › AE | Exécution 2013 (Chorus retraité) › CP | Exécution 2013 (farandole) › AE | Exécution 2013 (farandole) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Transfert aux ménages | 52 500 000 | 61 000 000 | 50 353 953 | 48 699 182 | 40 635 298 | 60 655 655 |
 | › |  | Transfert aux entreprises | 155 258 664 | 110 009 777 | 133 373 013 | 146 862 022 | 157 899 982 | 170 367 012 |

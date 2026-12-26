@@ -576,7 +576,7 @@ En 2020 et 2021, les responsables de programme ont mené des efforts pour comble
 <!-- tableau id=p025-t232 pages=25 -->
 Tableau n° 7 :  évolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2018 | 2019 | 2019 format 2020* | 2020 | 2021 | 2022 | 2023 |
+| En ETPT | + | 2018 | 2019 | 2019 format 2020* | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 100 768 | 100 491 | 100 271 | 100 428 | 101 449 | 101 348 | 102 162 |
 |  | P 176 | 150 708 | 151 532 | 147 483 | 147 398 | 148 571 | 149 686 | 151 020 |

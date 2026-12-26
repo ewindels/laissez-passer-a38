@@ -405,7 +405,7 @@ Les importants mouvements en gestion, particulièrement sur le programme 138, en
 <!-- tableau id=p019-t138 pages=19 -->
 Tableau n° 3 : :évolution des crédits en gestion 2022
 
-| En M€ | En M€ | Programme 123 | Programme 123 › AE | Programme 123 › CP | Programme 138 | Programme 138 › AE | Programme 138 › CP |
+| En M€ | + | Programme 123 | Programme 123 › AE | Programme 123 › CP | Programme 138 | Programme 138 › AE | Programme 138 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | LFI (a) |  | 846,55 | 694,63 |  | 1 788,67 | 1 777,74 |
 |  | LFR (b) |  | 36,04 | -29,84 |  | 274,33 | 279,26 |
@@ -628,7 +628,7 @@ Ces sous-consommation entraînent logiquement des demandes de reports sur 2023 p
 <!-- tableau id=p026-t138 pages=26 -->
 Tableau n° 8 :  répartition des crédits disponibles en fin de gestion 2022
 
-| En M€ | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP |  | Total mission › AE | Total mission | Total mission › CP |
+| En M€ | + | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP |  | Total mission › AE | Total mission | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Crédits disponibles | 860,9 | 688,2 | 2 090,1 | 2 080,8 |  | 2 951,0 |  | 2 769,0 |
 |  | Crédits consommés Chorus | 783,1 | 680,3 | 2 045,8 | 2 046,2 |  | 2 828,9 |  | 2 726,5 |

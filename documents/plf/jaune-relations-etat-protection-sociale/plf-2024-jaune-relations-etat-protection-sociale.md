@@ -640,7 +640,7 @@ Conformément aux engagements du Président de la République, l’AAH a fait l�
 -Les crédits alloués aux « Autres dispositifs de solidarité » sont marqués par la recentralisation des dépenses de revenu de solidarité active (RSA) à Mayotte et en Guyane depuis le 1er janvier 2019 et à La Réunion depuis le 1er janvier 2020. Si la progression du nombre d’allocataires a diminué depuis 2021 dans ces territoires, la recentralisation, à titre expérimental, du RSA en Seine-Saint-Denis et dans les Pyrénées-Orientales, effective depuis le 1er janvier 2022, puis en Ariège depuis le 1er janvier 2023, devrait porter les crédits associés à cette prestation à 1 559 M€ en 2024. La dépense de RSA recentralisé est en légère hausse, en raison de la hausse des barèmes en lien avec l’inflation, qui serait presque compensée par la diminution du chômage. Les autres dispositifs de solidarité (RSA Jeunes et prime de Noël) sont en légère baisse du fait de la diminution attendue du nombre de bénéficiaires des minima sociaux, notamment du RSA. Tableau 10 : Crédits de la mission Solidarité, insertion et égalité des chances dédiés au financement de la protection sociale (en M€)
 
 <!-- tableau id=p027-t521 pages=27 -->
-| Dispositif | Dispositif | Programme |  |  | Exécution › 2022 | LFI 2023 | PLF 2024 |
+| Dispositif | + | Programme |  |  | Exécution › 2022 | LFI 2023 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Allocation aux adultes handicapés | 157 - Handicap et dépendance |  | 11 916 |  | 12 532 | 13 703 |
 |  | Allocation supplémentaire d'invalidité |  |  | 0 |  | 0 | 0 |
@@ -697,7 +697,7 @@ L’exonération pour l’emploi de travailleurs occasionnels agricoles (TO-DE) 
 <!-- tableau id=p029-t401 pages=29 -->
 Tableau 12 : Crédits de la mission Agriculture, alimentation, forêt et affaires rurales dédiés au financement de la protection sociale (en M€)
 
-| Dispositif | Dispositif | Programme |  |  | Exécution › 2022 |  | LFI › 2023 |  | PLF › 2024 |
+| Dispositif | + | Programme |  |  | Exécution › 2022 |  | LFI › 2023 |  | PLF › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Travailleurs occasionnels - demandeurs d'emplois |  |  | 149 - Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture | 133 |  | 134 |  | 155 |  |
 | › |  |  | 381 - Allègements du coût du travail en agriculture | 0 |  | 427 |  | 423 |  |

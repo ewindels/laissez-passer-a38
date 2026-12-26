@@ -124,7 +124,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 154 | Gestion durable de l’agriculture, de la pêche et développement rural | 2 365 104 875 | 1 505 792 202 | 3 280 000 | 1 457 493 573 | 1 489 320 552 | 3 280 000 |
 | › 01 | Soutien aux territoires et aux acteurs ruraux | 33 821 142 | 78 185 142 |  | 42 267 942 | 86 734 942 |  |
@@ -270,7 +270,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux |  | 1 537 979 | 6 025 726 | 70 621 437 | 78 185 142 |  |
 | 02 | Politique du cheval |  | 46 666 348 | 870 000 | 13 874 621 | 61 410 969 |  |
@@ -287,7 +287,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 <!-- tableau id=p016-t525 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux |  | 1 537 979 | 1 575 526 | 83 621 437 | 86 734 942 |  |
 | 02 | Politique du cheval |  | 46 666 348 | 870 000 | 13 874 621 | 61 410 969 |  |
@@ -309,7 +309,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux |  | 1 067 129 | 297 000 | 32 457 013 | 33 821 142 |  |
 | 02 | Politique du cheval |  | 32 775 255 |  | 15 603 701 | 48 378 956 | 4 000 |
@@ -326,7 +326,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 <!-- tableau id=p017-t525 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux |  | 1 367 129 | 296 000 | 40 604 813 | 42 267 942 |  |
 | 02 | Politique du cheval |  | 32 775 255 |  | 15 603 701 | 48 378 956 | 4 000 |
@@ -378,7 +378,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t254 pages=19-20 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100110 | Déduction des souscriptions en numéraire au capital de sociétés agréées ayant pour objet le financement de la pêche artisanale (SOFIPECHE) | 10 | 2 | 0 |
 | 110239 | Réduction d’impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles | _ | 0 | 2 |
@@ -419,7 +419,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p020-t230 pages=20 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 050105 | Exonération en faveur des bâtiments liés à certaines activités équestres | 2 | 2 | 2 |
 | 060102 | Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20% | _ | 163 | 166 |
@@ -439,7 +439,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | 78 185 142 | 86 734 942 |
 | 02 | Politique du cheval | 61 410 969 | 61 410 969 |
@@ -831,7 +831,7 @@ Données de base :
 <!-- tableau id=p035-t221 pages=35 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux |  | 78 185 142 | 78 185 142 |  | 86 734 942 | 86 734 942 |
 | 02 | Politique du cheval |  | 61 410 969 | 61 410 969 |  | 61 410 969 | 61 410 969 |
@@ -2206,7 +2206,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p070-t255 pages=70 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 16 331 971 | 419 651 741 | 435 983 712 |  |
 | 02 | Gestion des aléas de production |  | 60 000 000 | 60 000 000 |  |
@@ -2220,7 +2220,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p070-t447 pages=70 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 16 331 971 | 440 793 580 | 457 125 551 |  |
 | 02 | Gestion des aléas de production |  | 57 100 000 | 57 100 000 |  |
@@ -2239,7 +2239,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p071-t255 pages=71 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 15 589 072 | 785 564 157 | 801 153 229 |  |
 | 02 | Gestion des aléas de production |  | 174 582 933 | 174 582 933 |  |
@@ -2253,7 +2253,7 @@ notamment dans le domaine qualitatif ;
 <!-- tableau id=p071-t447 pages=71 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 15 589 072 | 467 428 137 | 483 017 209 |  |
 | 02 | Gestion des aléas de production |  | 59 818 276 | 59 818 276 |  |
@@ -2291,7 +2291,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p073-t254 pages=73 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 170104 | Déduction immédiate des charges correspondant aux stocks agricoles à rotation lente | 35 | 35 | _ |
 | 170105 | Déduction pour aléas | ε | ε | ε |
@@ -2312,7 +2312,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p073-t613 pages=73 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 060101 | Exonération des parts départementales et régionales en faveur des terres agricoles | 325 | 325 | 325 |
 | 060202 | Association foncière pastorale | nc | nc | nc |
@@ -2330,7 +2330,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p074-t236 pages=74 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 435 983 712 | 457 125 551 |
 | 02 | Gestion des aléas de production | 60 000 000 | 57 100 000 |
@@ -2663,7 +2663,7 @@ Précisions méthodologiques :
 <!-- tableau id=p086-t221 pages=86 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés |  | 435 983 712 | 435 983 712 |  | 457 125 551 | 457 125 551 |
 | 02 | Gestion des aléas de production |  | 60 000 000 | 60 000 000 |  | 57 100 000 | 57 100 000 |
@@ -3373,7 +3373,7 @@ Le Gouvernement entend développer une politique forestière inscrite dans la du
 <!-- tableau id=p107-t255 pages=107 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 12 527 116 |  | 24 920 330 | 37 447 446 |  |
 | 02 | Mise en oeuvre du régime forestier | 153 912 500 |  |  | 153 912 500 | 350 000 |
@@ -3387,7 +3387,7 @@ Le Gouvernement entend développer une politique forestière inscrite dans la du
 <!-- tableau id=p107-t439 pages=107 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 12 606 446 |  | 21 851 723 | 34 458 169 |  |
 | 02 | Mise en oeuvre du régime forestier | 153 912 500 | 8 800 000 |  | 162 712 500 | 350 000 |
@@ -3406,7 +3406,7 @@ Le Gouvernement entend développer une politique forestière inscrite dans la du
 <!-- tableau id=p108-t255 pages=108 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 7 187 830 |  | 18 611 149 | 25 798 979 |  |
 | 02 | Mise en oeuvre du régime forestier | 143 939 837 |  | 11 435 711 | 155 375 548 | 350 000 |
@@ -3420,7 +3420,7 @@ Le Gouvernement entend développer une politique forestière inscrite dans la du
 <!-- tableau id=p108-t439 pages=108 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 7 187 830 |  | 20 023 422 | 27 211 252 |  |
 | 02 | Mise en oeuvre du régime forestier | 143 939 837 |  | 9 752 471 | 153 692 308 | 350 000 |
@@ -3464,7 +3464,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p110-t254 pages=110 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110226 | Réduction d’impôt sur le revenu pour investissement forestier | 3 | 3 | 3 |
 | 110241 | Réduction d’impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés | _ | _ | 1 |
@@ -3481,7 +3481,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p110-t546 pages=110 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 060103 | Exonération en faveur des terrains plantés en bois | 6 | 7 | 7 |
 <!-- /tableau -->
@@ -3498,7 +3498,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p111-t236 pages=111 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 37 447 446 | 34 458 169 |
 | 02 | Mise en oeuvre du régime forestier | 153 912 500 | 162 712 500 |
@@ -3745,7 +3745,7 @@ Précisions méthodologiques :
 <!-- tableau id=p120-t221 pages=120 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois |  | 37 447 446 | 37 447 446 |  | 34 458 169 | 34 458 169 |
 | 02 | Mise en oeuvre du régime forestier |  | 153 912 500 | 153 912 500 |  | 162 712 500 | 162 712 500 |
@@ -4325,7 +4325,7 @@ Le programme 215 « conduite et pilotage des politiques de l’agriculture » re
 <!-- tableau id=p140-t255 pages=140 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 174 065 519 | 59 811 732 |  |  | 233 877 251 | 259 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique |  | 6 801 050 | 100 000 |  | 6 901 050 | 2 051 000 |
@@ -4339,7 +4339,7 @@ Le programme 215 « conduite et pilotage des politiques de l’agriculture » re
 <!-- tableau id=p140-t439 pages=140 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 174 065 519 | 40 643 398 |  |  | 214 708 917 | 259 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique |  | 5 331 000 | 100 000 |  | 5 431 000 | 2 051 000 |
@@ -4358,7 +4358,7 @@ Le programme 215 « conduite et pilotage des politiques de l’agriculture » re
 <!-- tableau id=p141-t255 pages=141 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 160 298 747 | 27 980 456 | 1 035 431 |  | 189 314 634 | 210 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique |  | 4 821 659 | 1 160 621 |  | 5 982 280 | 2 133 000 |
@@ -4372,7 +4372,7 @@ Le programme 215 « conduite et pilotage des politiques de l’agriculture » re
 <!-- tableau id=p141-t439 pages=141 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 160 298 747 | 27 914 168 | 1 035 431 |  | 189 248 346 | 210 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique |  | 4 821 659 | 1 017 284 |  | 5 838 943 | 2 133 000 |
@@ -4419,7 +4419,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p143-t236 pages=143 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 233 877 251 | 214 708 917 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 6 901 050 | 5 431 000 |
@@ -4751,7 +4751,7 @@ Données de base :
 <!-- tableau id=p153-t221 pages=153 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 174 065 519 | 59 811 732 | 233 877 251 | 174 065 519 | 40 643 398 | 214 708 917 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique |  | 6 901 050 | 6 901 050 |  | 5 431 000 | 5 431 000 |
@@ -4866,7 +4866,7 @@ Les mesures indemnitaires s’inscrivent dans la poursuite de la politique d’h
 <!-- tableau id=p156-t263 pages=156 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 2 236 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique |  |

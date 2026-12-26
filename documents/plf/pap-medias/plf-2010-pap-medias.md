@@ -262,7 +262,7 @@ Indicateur 115-1.1 : Audience réelle
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 180 | Presse | 282 691 351 | 419 311 337 |  | 277 691 351 | 419 311 337 |  |
 | › 01 | Abonnement de l’État à l’AFP | 111 382 348 | 113 387 230 |  | 111 382 348 | 113 387 230 |  |
@@ -375,7 +375,7 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 <!-- tableau id=p020-t254 pages=20 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 113 387 230 |  | 113 387 230 |  |
 | 02 | Aides à la presse |  | 305 924 107 | 305 924 107 |  |
@@ -387,7 +387,7 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 <!-- tableau id=p020-t384 pages=20 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 113 387 230 |  | 113 387 230 |  |
 | 02 | Aides à la presse |  | 305 924 107 | 305 924 107 |  |
@@ -404,7 +404,7 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 <!-- tableau id=p021-t255 pages=21 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 111 382 348 |  | 111 382 348 |  |
 | 02 | Aides à la presse |  | 171 309 003 | 171 309 003 |  |
@@ -416,7 +416,7 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 <!-- tableau id=p021-t385 pages=21 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 111 382 348 |  | 111 382 348 |  |
 | 02 | Aides à la presse |  | 166 309 003 | 166 309 003 |  |
@@ -455,7 +455,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p023-t342 pages=23 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 730305 | Taux de 2,10 % applicable aux publications de presse | 200 | 200 | 200 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -483,7 +483,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p024-t137 pages=24 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 720203 | Exonération des publications des collectivités publiques et des organismes à but non lucratif | 1 | 1 | 1 |
 | › | Taxe sur la valeur ajoutée |  |  |  |
@@ -502,7 +502,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 113 387 230 | 113 387 230 |
 | 02 | Aides à la presse | 305 924 107 | 305 924 107 |
@@ -703,7 +703,7 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 <!-- tableau id=p035-t221 pages=35 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP |  | 113 387 230 | 113 387 230 |  | 113 387 230 | 113 387 230 |
 | 02 | Aides à la presse |  | 305 924 107 | 305 924 107 |  | 305 924 107 | 305 924 107 |
@@ -1046,7 +1046,7 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- tableau id=p054-t254 pages=54 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 28 884 000 | 28 884 000 |  |
 | 02 | Fonction support | 116 000 |  | 116 000 |  |
@@ -1058,7 +1058,7 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- tableau id=p054-t392 pages=54 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 28 884 000 | 28 884 000 |  |
 | 02 | Fonction support | 116 000 |  | 116 000 |  |
@@ -1075,7 +1075,7 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- tableau id=p055-t255 pages=55 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 26 418 800 | 26 418 800 |  |
 | 02 | Fonction support | 106 000 |  | 106 000 |  |
@@ -1087,7 +1087,7 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- tableau id=p055-t393 pages=55 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 26 418 800 | 26 418 800 |  |
 | 02 | Fonction support | 106 000 |  | 106 000 |  |
@@ -1121,7 +1121,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p057-t236 pages=57 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale | 28 884 000 | 28 884 000 |
 | 02 | Fonction support | 116 000 | 116 000 |
@@ -1221,7 +1221,7 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 <!-- tableau id=p062-t221 pages=62 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 28 884 000 | 28 884 000 |  | 28 884 000 | 28 884 000 |
 | 02 | Fonction support |  | 116 000 | 116 000 |  | 116 000 | 116 000 |
@@ -1468,7 +1468,7 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 <!-- tableau id=p072-t254 pages=72 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) | 457 875 000 |  |
 | 02 | Passage à la télévision tout numérique (nouveau) | 40 000 000 |  |
@@ -1480,7 +1480,7 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 <!-- tableau id=p072-t392 pages=72 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) | 457 875 000 |  |
 | 02 | Passage à la télévision tout numérique (nouveau) | 40 000 000 |  |
@@ -1497,7 +1497,7 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 <!-- tableau id=p073-t255 pages=73 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) | 473 000 000 |  |
 | 02 | Passage à la télévision tout numérique | 15 000 000 |  |
@@ -1509,7 +1509,7 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 <!-- tableau id=p073-t393 pages=73 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) | 473 000 000 |  |
 | 02 | Passage à la télévision tout numérique | 15 000 000 |  |
@@ -1545,7 +1545,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p075-t342 pages=75 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 920202 | Taux réduit de la taxe sur la publicité diffusée par les chaînes de télévision applicable aux services de télévision autres que ceux diffusés par voie hertzienne terrestre en mode analogique | - | ε | ε |
 | › | Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications électroniques |  |  |  |
@@ -1571,7 +1571,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p076-t236 pages=76 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) | 457 875 000 | 457 875 000 |
 | 02 | Passage à la télévision tout numérique (nouveau) | 40 000 000 | 40 000 000 |
@@ -1772,7 +1772,7 @@ L’information de la population est recueillie grâce à des sondages à raison
 <!-- tableau id=p082-t221 pages=82 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) |  | 457 875 000 | 457 875 000 |  | 457 875 000 | 457 875 000 |
 | 02 | Passage à la télévision tout numérique |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
@@ -1957,7 +1957,7 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 <!-- tableau id=p090-t254 pages=90 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure (libellé modifié) | 199 070 000 |  |
 | Total |  | 199 070 000 |  |
@@ -1968,7 +1968,7 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 <!-- tableau id=p090-t380 pages=90 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure (libellé modifié) | 199 070 000 |  |
 | Total |  | 199 070 000 |  |
@@ -1984,7 +1984,7 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 <!-- tableau id=p091-t255 pages=91 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure | 233 070 000 |  |
 | Total |  | 233 070 000 |  |
@@ -1995,7 +1995,7 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 <!-- tableau id=p091-t372 pages=91 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure | 233 070 000 |  |
 | Total |  | 233 070 000 |  |
@@ -2463,7 +2463,7 @@ Sources des données : Audiovisuel Extérieur de la France, France 24, RFI et TV
 <!-- tableau id=p106-t221 pages=106 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure (libellé modifié) |  | 199 070 000 | 199 070 000 |  | 199 070 000 | 199 070 000 |
 | Total |  |  | 199 070 000 | 199 070 000 |  | 199 070 000 | 199 070 000 |

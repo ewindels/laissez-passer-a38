@@ -972,7 +972,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p033-t425 pages=33-40 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (65)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 210324 | Crédit d'impôt en faveur de la compétitivité et de l'emploi Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2020 : 313508 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2012 - Dernière modification : 2018 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 244 quater C, 199 ter C, 220 C, 223 O-1-c | 8 650 | 7 035 | 6 423 |
 | 730221 | Taux de 10% pour la restauration commerciale (consommation sur place et vente à emporter en vue d'une consommation immédiate) Assiette et taux Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2009 - Dernière modification : 2012 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-m | 2 942 | 3 244 | 3 424 |
@@ -1053,7 +1053,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (65)
 <!-- tableau id=p041-t150 pages=41 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 090112 | Exonération de la cotisation minimum de CFE des redevables réalisant un très faible chiffre d'affaires Cotisation foncière des entreprises Bénéficiaires 2020 : 1275582 Entreprises - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2017 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1647 D | 169 | nc | nc |
 | 090202 | Dégrèvement exceptionnel de la cotisation foncière des entreprises au titre de 2020 au profit des entreprises de taille petite ou moyenne des secteurs relevant du tourisme, de l’hôtellerie, de la restauration, du sport, de la culture, du transport aérien et de l’événementiel particulièrement affectés par la crise sanitaire Cotisation foncière des entreprises Bénéficiaires 2020 : 97705 Entreprises - Méthode de chiffrage : Reconstitution de base tavable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2020 - Dernière incidence budgétaire : 2021 - Fin du fait générateur : 2020 - : non codifiée | 102 | 23 | - |
@@ -1065,7 +1065,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p041-t410 pages=41 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 230606 | Exonération d’impôt sur les bénéfices pour les entreprises qui exercent ou créent une activité dans les bassins d’emploi à redynamiser (BER) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2020 : 790 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2006 - Dernière modification : 2020 - Dernière incidence budgétaire : 2027 - Fin du fait générateur : 2022 - code général des impôts : 44 duodecies | 8 | 6 | 7 |
 | 120129 | Exonération de l'aide financière versée par l'État aux créateurs ou repreneurs d'entreprises (art. L. 5141-2 du code du travail) Traitements, salaires, pensions et rentes viagères Bénéficiaires 2020 : 2231 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2003 - Dernière modification : 2005 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-35° | 1 | 1 | 1 |
@@ -1080,7 +1080,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 <!-- tableau id=p042-t150 pages=42 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 090112 | Exonération de la cotisation minimum de CFE des redevables réalisant un très faible chiffre d'affaires Cotisation foncière des entreprises Bénéficiaires 2020 : 1275582 Entreprises - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2017 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1647 D | 169 | nc | nc |
 | 090202 | Dégrèvement exceptionnel de la cotisation foncière des entreprises au titre de 2020 au profit des entreprises de taille petite ou moyenne des secteurs relevant du tourisme, de l’hôtellerie, de la restauration, du sport, de la culture, du transport aérien et de l’événementiel particulièrement affectés par la crise sanitaire Cotisation foncière des entreprises Bénéficiaires 2020 : 97705 Entreprises - Méthode de chiffrage : Reconstitution de base tavable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2020 - Dernière incidence budgétaire : 2021 - Fin du fait générateur : 2020 - : non codifiée | 102 | 23 | - |
@@ -2768,7 +2768,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p087-t425 pages=87 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 920301 | Exclusion de l’assiette de la taxe sur les services fournis par les opérateurs de communications électroniques (TOCÉ) des dotations aux amortissements afférents aux matériels et équipements acquis pour les besoins des infrastructures et des réseaux de communications électroniques Taxes sur le chiffre d'affaires des opérateurs du secteur audiovisuel et de communications électroniques Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Création : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 302 bis KH | nc | nc | nc |
 | Total |  |  |  |  |
@@ -4354,7 +4354,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p131-t425 pages=131 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 530102 | Application d'un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d'intérêt public au profit d'un établissement reconnu d'utilité publique effectuée dans un but d'intérêt général ou de bonne administration Mutations à titre onéreux - Taxe de publicité foncière Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Création : 1969 - Dernière modification : 1996 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1020 et 1039 | nc | nc | nc |
 | 230411 | Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2020 : 1 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 39 quinquies GF | 3 | 38 | nc |

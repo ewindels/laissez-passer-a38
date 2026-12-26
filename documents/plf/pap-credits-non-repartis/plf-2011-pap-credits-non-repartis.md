@@ -85,7 +85,7 @@ Récapitulation des crédits 8
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET ACTION
 
 <!-- tableau id=p008-t244 pages=8 -->
-| Numéro et intitulé de la dotation et de l’action | Numéro et intitulé de la dotation et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé de la dotation et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 551 | Provision relative aux rémunérations publiques | 0 | 59 000 000 |  | 0 | 59 000 000 |  |
 | › 01 | Provision relative aux rémunérations publiques | 0 | 59 000 000 |  | 0 | 59 000 000 |  |
@@ -241,7 +241,7 @@ ACTION n° 01 : Provision relative aux rémunérations publiques
 <!-- tableau id=p017-t221 pages=17 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Provision relative aux rémunérations publiques | 59 000 000 | 0 | 59 000 000 | 59 000 000 | 0 | 59 000 000 |
 | Total |  | 59 000 000 | 0 | 59 000 000 | 59 000 000 | 0 | 59 000 000 |
@@ -383,7 +383,7 @@ ACTION n° 01 : Dépenses accidentelles et imprévisibles
 <!-- tableau id=p025-t221 pages=25 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dépenses accidentelles et imprévisibles |  | 200 765 014 | 200 765 014 |  | 200 765 014 | 200 765 014 |
 | Total |  |  | 200 765 014 | 200 765 014 |  | 200 765 014 | 200 765 014 |

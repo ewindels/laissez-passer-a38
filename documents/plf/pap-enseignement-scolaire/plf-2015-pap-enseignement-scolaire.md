@@ -439,7 +439,7 @@ Le diplôme reste, dans un contexte de crise, le moyen le plus sûr pour accéde
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p020-t244 pages=20-21 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du premier degré | 19 260 347 719 | 19 839 829 295 | 230 000 | 19 260 347 719 | 19 839 829 295 | 230 000 |
 | › 01 | Enseignement pré-élémentaire | 4 931 942 089 | 5 011 030 538 |  | 4 931 942 089 | 5 011 030 538 |  |
@@ -939,7 +939,7 @@ Entre 2012 et la prévision actualisée 2014, l’écart des taux d’encadremen
 <!-- tableau id=p042-t254 pages=42 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 5 010 687 988 | 342 550 |  | 5 011 030 538 |  |
 | 02 | Enseignement élémentaire | 9 597 448 537 | 2 480 870 | 7 443 834 | 9 607 373 241 |  |
@@ -956,7 +956,7 @@ Entre 2012 et la prévision actualisée 2014, l’écart des taux d’encadremen
 <!-- tableau id=p042-t463 pages=42 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 5 010 687 988 | 342 550 |  | 5 011 030 538 |  |
 | 02 | Enseignement élémentaire | 9 597 448 537 | 2 480 870 | 7 443 834 | 9 607 373 241 |  |
@@ -978,7 +978,7 @@ Entre 2012 et la prévision actualisée 2014, l’écart des taux d’encadremen
 <!-- tableau id=p043-t255 pages=43 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 931 454 282 | 347 507 | 140 300 | 4 931 942 089 |  |
 | 02 | Enseignement élémentaire | 9 402 600 531 | 2 491 074 | 7 432 235 | 9 412 523 840 |  |
@@ -995,7 +995,7 @@ Entre 2012 et la prévision actualisée 2014, l’écart des taux d’encadremen
 <!-- tableau id=p043-t463 pages=43 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 931 454 282 | 347 507 | 140 300 | 4 931 942 089 |  |
 | 02 | Enseignement élémentaire | 9 402 600 531 | 2 491 074 | 7 432 235 | 9 412 523 840 |  |
@@ -1040,7 +1040,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p045-t221 pages=45 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 5 010 687 988 | 342 550 | 5 011 030 538 | 5 010 687 988 | 342 550 | 5 011 030 538 |
 | 02 | Enseignement élémentaire | 9 597 448 537 | 9 924 704 | 9 607 373 241 | 9 597 448 537 | 9 924 704 | 9 607 373 241 |
@@ -1217,7 +1217,7 @@ La rubrique « Services régionaux » regroupe les effectifs des services décon
 <!-- tableau id=p049-t404 pages=49 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 85 788 |
 | 02 | Enseignement élémentaire | 163 655 |
@@ -2872,7 +2872,7 @@ Le pourcentage d’heures d’enseignement délivrées devant des groupes de dix
 <!-- tableau id=p098-t254 pages=98 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 975 065 139 | 4 929 714 | 23 590 762 | 11 003 585 615 |  |
 | 02 | Enseignement général et technologique en lycée | 6 899 143 120 | 1 800 200 | 17 545 389 | 6 918 488 709 |  |
@@ -2898,7 +2898,7 @@ Le pourcentage d’heures d’enseignement délivrées devant des groupes de dix
 <!-- tableau id=p099-t254 pages=99 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 975 065 139 | 4 929 714 | 23 590 762 | 11 003 585 615 |  |
 | 02 | Enseignement général et technologique en lycée | 6 899 143 120 | 1 800 200 | 17 545 389 | 6 918 488 709 |  |
@@ -2926,7 +2926,7 @@ Le pourcentage d’heures d’enseignement délivrées devant des groupes de dix
 <!-- tableau id=p100-t255 pages=100 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 843 005 205 | 4 929 714 | 22 496 041 | 10 870 430 960 |  |
 | 02 | Enseignement général et technologique en lycée | 6 840 466 157 | 1 920 109 | 17 325 348 | 6 859 711 614 |  |
@@ -2952,7 +2952,7 @@ Le pourcentage d’heures d’enseignement délivrées devant des groupes de dix
 <!-- tableau id=p101-t254 pages=101 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 843 005 205 | 4 929 714 | 22 496 041 | 10 870 430 960 |  |
 | 02 | Enseignement général et technologique en lycée | 6 840 466 157 | 1 920 109 | 17 325 348 | 6 859 711 614 |  |
@@ -3009,7 +3009,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p103-t310 pages=103 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 40 | 40 | 40 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3024,7 +3024,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p103-t482 pages=103 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 335 | 335 | 335 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3051,7 +3051,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p104-t221 pages=104 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 975 065 139 | 28 520 476 | 11 003 585 615 | 10 975 065 139 | 28 520 476 | 11 003 585 615 |
 | 02 | Enseignement général et technologique en lycée | 6 899 143 120 | 19 345 589 | 6 918 488 709 | 6 899 143 120 | 19 345 589 | 6 918 488 709 |
@@ -3287,7 +3287,7 @@ La rubrique « Services régionaux » regroupe les effectifs des services décon
 <!-- tableau id=p109-t405 pages=109 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Enseignement en collège | 161 768 |
 | 02 | Enseignement général et technologique en lycée | 97 359 |
@@ -5170,7 +5170,7 @@ Dans le premier degré, le taux d’enseignants formés ou en cours de formation
 <!-- tableau id=p160-t254 pages=160 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 1 023 541 689 | 22 330 000 | 1 315 376 622 | 2 361 248 311 |  |
 | 02 | Santé scolaire | 469 184 135 | 2 400 000 | 2 790 296 | 474 374 431 |  |
@@ -5186,7 +5186,7 @@ Dans le premier degré, le taux d’enseignants formés ou en cours de formation
 <!-- tableau id=p160-t475 pages=160 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 1 023 541 689 | 22 330 000 | 1 315 376 622 | 2 361 248 311 |  |
 | 02 | Santé scolaire | 469 184 135 | 2 400 000 | 2 790 296 | 474 374 431 |  |
@@ -5207,7 +5207,7 @@ Dans le premier degré, le taux d’enseignants formés ou en cours de formation
 <!-- tableau id=p161-t255 pages=161 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 989 973 344 | 26 930 000 | 1 291 024 942 | 2 307 928 286 |  |
 | 02 | Santé scolaire | 455 553 928 | 2 400 000 | 2 790 296 | 460 744 224 |  |
@@ -5223,7 +5223,7 @@ Dans le premier degré, le taux d’enseignants formés ou en cours de formation
 <!-- tableau id=p161-t475 pages=161 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 989 973 344 | 26 930 000 | 1 291 024 942 | 2 307 928 286 |  |
 | 02 | Santé scolaire | 455 553 928 | 2 400 000 | 2 790 296 | 460 744 224 |  |
@@ -5273,7 +5273,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p163-t342 pages=163 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 235 | 235 | 235 |
 |  | Impôt sur le revenu |  |  |  |
@@ -5289,7 +5289,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p163-t506 pages=163 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 7% (10% à compter du 1er janvier 2014) pour les recettes provenant de la fourniture des | 830 | 760 | 775 |
 |  | repas par les cantines d’entreprises ou d’administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA |  |  |  |
@@ -5312,7 +5312,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p164-t221 pages=164 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 1 023 541 689 | 1 337 706 622 | 2 361 248 311 | 1 023 541 689 | 1 337 706 622 | 2 361 248 311 |
 | 02 | Santé scolaire | 469 184 135 | 5 190 296 | 474 374 431 | 469 184 135 | 5 190 296 | 474 374 431 |
@@ -5466,7 +5466,7 @@ Par convention, la rubrique « Services régionaux » regroupe les effectifs des
 <!-- tableau id=p167-t686 pages=167 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 12 370 |
 | 02 | Santé scolaire | 9 390 |
@@ -6494,7 +6494,7 @@ La gestion de ce programme est déconcentrée et conduite au niveau académique 
 - Circulaire n° 2014-091 du 11 juillet 2014 relative aux modalités, pour l’année scolaire 2014-2015, d’affectation et d’organisation de l’année de stage des lauréats des concours de recrutement des maitres des établissements d’enseignement prives des premier et second degrés sous contrat - année scolaire 2014-2015.
 
 <!-- tableau id=p197-t524 pages=197 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
 | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire |  |
 | › INDICATEUR 1.1 |  | Proportion d’élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun |  |
@@ -7137,7 +7137,7 @@ La réalisation 2013 ayant été supérieure à la prévision, la cible pour 201
 <!-- tableau id=p212-t254 pages=212 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 446 097 372 |  |  | 446 097 372 |  |
 | 02 | Enseignement élémentaire | 1 179 553 087 |  |  | 1 179 553 087 |  |
@@ -7162,7 +7162,7 @@ La réalisation 2013 ayant été supérieure à la prévision, la cible pour 201
 <!-- tableau id=p213-t254 pages=213 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 446 097 372 |  |  | 446 097 372 |  |
 | 02 | Enseignement élémentaire | 1 179 553 087 |  |  | 1 179 553 087 |  |
@@ -7189,7 +7189,7 @@ La réalisation 2013 ayant été supérieure à la prévision, la cible pour 201
 <!-- tableau id=p214-t255 pages=214 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 444 551 721 |  |  | 444 551 721 |  |
 | 02 | Enseignement élémentaire | 1 173 325 035 |  |  | 1 173 325 035 |  |
@@ -7214,7 +7214,7 @@ La réalisation 2013 ayant été supérieure à la prévision, la cible pour 201
 <!-- tableau id=p215-t254 pages=215 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 444 551 721 |  |  | 444 551 721 |  |
 | 02 | Enseignement élémentaire | 1 173 325 035 |  |  | 1 173 325 035 |  |
@@ -7264,7 +7264,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p217-t221 pages=217 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 446 097 372 | 0 | 446 097 372 | 446 097 372 | 0 | 446 097 372 |
 | 02 | Enseignement élémentaire | 1 179 553 087 | 0 | 1 179 553 087 | 1 179 553 087 | 0 | 1 179 553 087 |
@@ -7391,7 +7391,7 @@ La rubrique « Services régionaux » regroupe les effectifs pris en charge fina
 <!-- tableau id=p220-t135 pages=220 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 10 153 |
 | 02 | Enseignement élémentaire | 28 504 |
@@ -7852,7 +7852,7 @@ Implantées dans les lycées, les sections de techniciens supérieurs (STS) sont
 Les classes préparatoires aux grandes écoles (CPGE) ont pour fonction d’accroître le niveau des connaissances des bacheliers dans différents champs disciplinaires, de manière à les rendre aptes à suivre une formation de niveau supérieur dans les filières littéraires, économiques, commerciales et scientifiques. Le taux de 30 % d’étudiants boursiers en CPGE demeure un objectif primordial d’ouverture sociale de ces classes, souvent peu ouvertes aux catégories socio-professionnelles modestes. Pour cette action, 2 006 enseignants sont mobilisés. Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
 
 <!-- tableau id=p231-t325 pages=231 -->
-| Années scolaires | Années scolaires | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 |
+| Années scolaires | + | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ombre | d'élèves | 60 001 | 62 682 | 63 031 | 64 662 | 67 212 | 67 998 |
 | › | CPGE | 11 458 | 11 698 | 11 646 | 11 714 | 12 004 | 12 397 |
@@ -9077,7 +9077,7 @@ En lien avec les orientations du service des achats de l’État (SAE), la polit
 <!-- tableau id=p270-t254 pages=270 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 385 402 846 |  |  |  | 385 402 846 |  |
 | 02 | Évaluation et contrôle | 72 947 235 | 4 793 232 |  |  | 77 740 467 | 80 000 |
@@ -9097,7 +9097,7 @@ En lien avec les orientations du service des achats de l’État (SAE), la polit
 <!-- tableau id=p270-t509 pages=270 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 385 402 846 |  |  |  | 385 402 846 |  |
 | 02 | Évaluation et contrôle | 72 947 235 | 4 793 232 |  |  | 77 740 467 | 80 000 |
@@ -9122,7 +9122,7 @@ En lien avec les orientations du service des achats de l’État (SAE), la polit
 <!-- tableau id=p271-t255 pages=271 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 382 639 897 |  |  | 193 200 | 382 833 097 | 20 000 |
 | 02 | Évaluation et contrôle | 72 897 620 | 4 903 855 |  |  | 77 801 475 |  |
@@ -9142,7 +9142,7 @@ En lien avec les orientations du service des achats de l’État (SAE), la polit
 <!-- tableau id=p271-t509 pages=271 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 382 639 897 |  |  | 193 200 | 382 833 097 | 20 000 |
 | 02 | Évaluation et contrôle | 72 897 620 | 4 903 855 |  |  | 77 801 475 |  |
@@ -9196,7 +9196,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p273-t221 pages=273 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 385 402 846 | 0 | 385 402 846 | 385 402 846 | 0 | 385 402 846 |
 | 02 | Évaluation et contrôle | 72 947 235 | 4 793 232 | 77 740 467 | 72 947 235 | 4 793 232 | 77 740 467 |
@@ -9314,7 +9314,7 @@ Par convention, la rubrique « Services régionaux » regroupe les effectifs des
 <!-- tableau id=p276-t135 pages=276 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 6 936 |
 | 02 | Évaluation et contrôle | 1 034 |
@@ -11476,7 +11476,7 @@ Au vu des résultats au niveau des classes, des options et des dédoublements de
 <!-- tableau id=p336-t254 pages=336 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 665 777 343 |  | 39 467 633 | 705 244 976 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 232 382 773 |  | 346 368 818 | 578 751 591 |  |
@@ -11492,7 +11492,7 @@ Au vu des résultats au niveau des classes, des options et des dédoublements de
 <!-- tableau id=p336-t470 pages=336 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 665 777 343 |  | 39 467 633 | 705 244 976 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 232 382 773 |  | 346 368 818 | 578 751 591 |  |
@@ -11513,7 +11513,7 @@ Au vu des résultats au niveau des classes, des options et des dédoublements de
 <!-- tableau id=p337-t255 pages=337 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 643 041 884 |  | 39 634 935 | 682 676 819 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 219 382 733 |  | 346 551 422 | 565 934 155 |  |
@@ -11529,7 +11529,7 @@ Au vu des résultats au niveau des classes, des options et des dédoublements de
 <!-- tableau id=p337-t470 pages=337 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 643 041 884 |  | 39 634 935 | 682 676 819 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 219 382 733 |  | 346 551 422 | 565 934 155 |  |
@@ -11577,7 +11577,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p339-t342 pages=339 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 235 | 235 | 235 |
 |  | Impôt sur le revenu |  |  |  |
@@ -11600,7 +11600,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p340-t221 pages=340 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 665 777 343 | 39 467 633 | 705 244 976 | 665 777 343 | 39 467 633 | 705 244 976 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 232 382 773 | 346 368 818 | 578 751 591 | 232 382 773 | 346 368 818 | 578 751 591 |
@@ -11699,7 +11699,7 @@ Le plafond d’emploi du programme 143 de 14 987 ETPT est réparti uniquement da
 <!-- tableau id=p342-t135 pages=342 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 10 255 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 4 732 |

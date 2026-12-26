@@ -148,7 +148,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p010-t242 pages=10 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 161 | Intervention des services opérationnels | 563 018 091 | 261 980 919 | 445 173 | 239 253 091 | 241 949 439 | 445 173 |
 | › 01 | Participation de l’État à la lutte contre les feux de forêts | 447 182 784 | 104 143 226 |  | 108 125 784 | 108 476 826 |  |
@@ -279,7 +279,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p016-t254 pages=16 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 52 015 719 | 48 862 907 | 3 264 600 | 104 143 226 |  |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 26 681 199 | 3 045 122 | 1 806 400 | 31 532 721 | 210 808 |
@@ -293,7 +293,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p016-t434 pages=16 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 52 015 719 | 50 362 907 | 6 098 200 | 108 476 826 |  |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 26 681 199 | 3 045 122 | 3 028 800 | 32 755 121 | 210 808 |
@@ -312,7 +312,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p017-t255 pages=17 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 50 111 586 | 388 000 198 | 9 071 000 | 447 182 784 |  |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 25 398 493 | 3 239 015 | 3 314 000 | 31 951 508 | 400 000 |
@@ -326,7 +326,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p017-t434 pages=17 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 50 111 586 | 50 550 198 | 7 464 000 | 108 125 784 |  |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 25 398 493 | 3 239 015 | 1 876 000 | 30 513 508 | 400 000 |
@@ -373,7 +373,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p019-t342 pages=19 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 520116 | Exonération de droits de mutation des successions des sapeurs-pompiers décédés en opération de secours | ε | ε | ε |
 | › | Droits d’enregistrement et de timbre |  |  |  |
@@ -394,7 +394,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 104 143 226 | 108 476 826 |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 31 532 721 | 32 755 121 |
@@ -679,7 +679,7 @@ Le service ne maîtrisant pas ce type d’intervention, il n’y a pas de levier
 <!-- tableau id=p030-t221 pages=30 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 52 015 719 | 52 127 507 | 104 143 226 | 52 015 719 | 56 461 107 | 108 476 826 |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 26 681 199 | 4 851 522 | 31 532 721 | 26 681 199 | 6 073 922 | 32 755 121 |
@@ -746,7 +746,7 @@ Le GVT positif (ou effet de carrière) est estimé à 1,5% en 2009, ce qui repr�
 <!-- tableau id=p031-t623 pages=31 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | 948 |
 | 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 545 |
@@ -1471,7 +1471,7 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 <!-- tableau id=p054-t254 pages=54 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 8 557 439 | 3 875 639 | 3 895 000 | 4 785 849 |  | 21 113 927 |  |
 | 02 | Coordination des acteurs de la sécurité civile | 1 999 516 | 4 785 843 | 14 000 000 | 115 185 781 | 2 468 548 | 138 439 688 | 1 040 000 |
@@ -1484,7 +1484,7 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 <!-- tableau id=p054-t416 pages=54 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 8 557 439 | 2 645 639 | 2 445 000 | 4 785 849 |  | 18 433 927 |  |
 | 02 | Coordination des acteurs de la sécurité civile | 1 999 516 | 6 109 042 | 8 497 250 | 115 185 781 | 2 468 548 | 134 260 137 | 1 040 000 |
@@ -1502,7 +1502,7 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 <!-- tableau id=p055-t255 pages=55 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 8 284 255 | 1 675 639 | 167 861 | 2 983 240 |  | 13 110 995 |  |
 | 02 | Coordination des acteurs de la sécurité civile | 2 390 533 | 4 605 843 | 0 | 115 858 907 | 2 468 548 | 125 323 831 | 1 290 000 |
@@ -1515,7 +1515,7 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 <!-- tableau id=p055-t417 pages=55 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 8 284 255 | 1 675 639 | 167 861 | 2 983 240 |  | 13 110 995 |  |
 | 02 | Coordination des acteurs de la sécurité civile | 2 390 533 | 4 605 843 | 10 000 000 | 115 858 907 | 2 468 548 | 135 323 831 | 1 290 000 |
@@ -1568,7 +1568,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p057-t342 pages=57 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 120123 | Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1589,7 +1589,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p058-t236 pages=58 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 21 113 927 | 18 433 927 |
 | 02 | Coordination des acteurs de la sécurité civile | 138 439 688 | 134 260 137 |
@@ -1805,7 +1805,7 @@ Précisions méthodologiques : Numérateur : nombre de sapeurs-pompiers exploita
 <!-- tableau id=p066-t221 pages=66 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 8 557 439 | 12 556 488 | 21 113 927 | 8 557 439 | 9 876 488 | 18 433 927 |
 | 02 | Coordination des acteurs de la sécurité civile | 1 999 516 | 136 440 172 | 138 439 688 | 1 999 516 | 132 260 621 | 134 260 137 |
@@ -1881,7 +1881,7 @@ Le GVT positif (ou effet de carrière) est estimé à 1,2% en 2009, ce qui repr�
 <!-- tableau id=p067-t607 pages=67 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 136 |
 | 02 | Coordination des acteurs de la sécurité civile | 30 |

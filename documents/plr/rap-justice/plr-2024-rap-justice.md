@@ -8770,7 +8770,7 @@ Le décret n° 2024-1077 portant transfert de crédits du 28 novembre 2024 a tra
 <!-- tableau id=p239-t154 pages=239 -->
 La décomposition des ouvertures et des annulations, fonds de concours inclus, entre les actions est la suivante :
 
-| AE | AE | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
+| AE | + | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | rattachement d’un fonds de concours |  |  | 24 359 |  | 24 359 |
 |  | report général |  | 120 000 | 154 534 |  | 274 534 |
@@ -8988,7 +8988,7 @@ Les dépenses de l’action « aide juridictionnelle » concernent : 1 – les a
 4 – l’UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) pour sa contribution à la fourniture de données concernant la rétribution des avocats. La décomposition des crédits d’intervention consommés en 2024 par types de bénéficiaires est la suivante :
 
 <!-- tableau id=p245-t348 pages=245 -->
-| En euros | En euros | AE | CP |
+| En euros | + | AE | CP |
 | --- | --- | --- | --- |
 | Avocats | Aide juridictionnelle au sens strict § 1.2.1 Gardes à vue, retenues, auditions libres § 1.2.2 Médiation et composition pénales, « défèrements » § 1.2.3 Assistance aux détenus § 1.2.4 Réduction de la trésorerie des CARPA § 1.3 | 617 059 100 | 617 059 100 |
 | Autres auxiliaires intervenant à l’aide juridictionnelle § 2 |  | 19 470 883 | 19 397 881 |

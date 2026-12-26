@@ -157,7 +157,7 @@ Enfin, l’architecture comptable de la mission est stable depuis 2011. Aujourd�
 <!-- tableau id=p010-t292 pages=10 -->
 Tableau n° 1 : Présentation budgétaire en M€
 
-| Intitulé du programme | Intitulé du programme | AE | CP | Part de la mission |
+| Intitulé du programme | + | AE | CP | Part de la mission |
 | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée | 43 | 43 | 2% |
 | 169 | Reconnaissance et réparation en faveur du monde combattant | 2 317 | 2 318 | 94% |

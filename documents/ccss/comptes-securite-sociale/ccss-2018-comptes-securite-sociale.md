@@ -4269,7 +4269,7 @@ L’amélioration du service rendu et de sa perception par les usagers constitue
 <!-- tableau id=p098-t093 pages=98 -->
 Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des branches du régime général
 
-| Les délais de traitement | Les délais de traitement | 2013 | 2014 | 2015 | 2016 | 2017 |
+| Les délais de traitement | + | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Maladie | Délais de remboursement aux assurés (en jours calendaires) de 90% des feuilles de soins électroniques | 6,5 | 6,6 | 6,7 | 6,5 | 6,5 |
 | Famille | Délai de traitement des pièces relatives aux minima sociaux traitées dans un délai inférieur à 10 jours ouvrés (en %) | 93,2 | 96,6 | 95,2 | 92 | 94 |

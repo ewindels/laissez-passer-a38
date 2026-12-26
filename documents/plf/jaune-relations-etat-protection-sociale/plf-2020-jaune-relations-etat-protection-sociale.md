@@ -716,7 +716,7 @@ viii. Autres missions participant au financement de la protection sociale 922 M�
 <!-- tableau id=p027-t101 pages=27 -->
 Tableau 15 : Crédits des autres missions dédiés au financement de la protection sociale (en M€)
 
-| Dispositif | Dispositif | Mission | Mission | Programme | Programme |  | Exécution › 2018 |  | LFI › 2019 |  | PLF › 2020 |
+| Dispositif | + | Mission | Mission | Programme | Programme |  | Exécution › 2018 |  | LFI › 2019 |  | PLF › 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allocation pour demandeur d'asile |  |  | Immigration, asile et intégration | 303 - Immigration et asile |  | 434 |  | 336 |  | 448 |  |
 |  | Exonérations en faveur des marins (ENIM) | Écologie, Développement et Mobilité durables |  | 205 - Sécurité, affaires maritimes, pêche et aquaculture |  | 41 |  | 42 |  | 42 |  |

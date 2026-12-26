@@ -404,7 +404,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p019-t255 pages=19 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -419,7 +419,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p019-t402 pages=19 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -463,7 +463,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p021-t342 pages=21 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 240 | 210 | 250 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10% |  |  |  |
@@ -485,7 +485,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions | 1 985 845 000 | 1 985 845 000 | 1 985 845 000 |  |  |
 | Total |  | 1 985 845 000 | 1 985 845 000 | 1 985 845 000 |  |  |
@@ -1079,7 +1079,7 @@ S’agissant des nouvelles technologies, ARTE France a continué à jouer un rô
 <!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 842 ARTE-France 41 -->
 
 <!-- tableau id=p041-t173 pages=41 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | S’adresser au public le plus large, en proposant |  | une programmation axée sur la |  |
 | › création française et européenne |  |  |  |  |  |
@@ -1142,7 +1142,7 @@ S’agissant des nouvelles technologies, ARTE France a continué à jouer un rô
 <!-- tableau id=p043-t255 pages=43 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -1157,7 +1157,7 @@ S’agissant des nouvelles technologies, ARTE France a continué à jouer un rô
 <!-- tableau id=p043-t402 pages=43 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -1201,7 +1201,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p045-t342 pages=45 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 240 | 210 | 250 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10% |  |  |  |
@@ -1223,7 +1223,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p046-t236 pages=46 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | ARTE-France | 223 333 540 | 223 333 540 | 223 333 540 |  |  |
 | Total |  | 223 333 540 | 223 333 540 | 223 333 540 |  |  |
@@ -1536,7 +1536,7 @@ Les comptes sociaux ne seront arrêtés qu’en juin 2009. En voici les versions
 <!-- tableau id=p056-t224 pages=56 -->
 COMPTE DE RÉSULTAT PROVISOIRE D’ARTE FRANCE :
 
-| C O M P T E D E R E S U L T A T | C O M P T E D E R E S U L T A T | EXERCICE 2008 › FRANCE | EXPORT | EXERCICE 2008 › TOTAL | 2007 › TOTAL |
+| C O M P T E D E R E S U L T A T | + | EXERCICE 2008 › FRANCE | EXPORT | EXERCICE 2008 › TOTAL | 2007 › TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | E | Redevance d'exploitation | 126 646 786 |  | 126 646 786 | 122 938 992 |
 |  | Ventes de programmes | 673 693 | 1 765 759 | 2 439 452 | 2 030 292 |
@@ -1592,7 +1592,7 @@ COMPTE DE RÉSULTAT PROVISOIRE D’ARTE FRANCE :
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE-France 57 -->
 
 <!-- tableau id=p057-t134 pages=57 -->
-| COMPTE DE RESULTAT ( SUITE ) | COMPTE DE RESULTAT ( SUITE ) | 2008 | 2007 |
+| COMPTE DE RESULTAT ( SUITE ) | + | 2008 | 2007 |
 | --- | --- | --- | --- |
 | E |  |  |  |
 | X | Produits exceptionnels sur opérations de gestion | 0 | 633 |
@@ -1621,7 +1621,7 @@ COMPTE DE RÉSULTAT PROVISOIRE D’ARTE FRANCE :
 <!-- tableau id=p058-t159 pages=58 -->
 BILAN PROVISOIRE D’ARTE FRANCE – ACTIF :
 
-| A C T I F 2008 | A C T I F 2008 | A C T I F 2008 › BRUT | A C T I F 2008 › AMORT. ET PROV. | A C T I F 2008 › NET | 2007 › NET |
+| A C T I F 2008 | + | A C T I F 2008 › BRUT | A C T I F 2008 › AMORT. ET PROV. | A C T I F 2008 › NET | 2007 › NET |
 | --- | --- | --- | --- | --- | --- |
 |  | IMMOBILISATIONS INCORPORELLES | 9 476 105 | 6 711 208 | 2 764 896 | 3 007 076 |
 | A |  |  |  |  |  |
@@ -1687,7 +1687,7 @@ BILAN PROVISOIRE D’ARTE FRANCE – ACTIF :
 <!-- tableau id=p059-t159 pages=59 -->
 BILAN PROVISOIRE D’ARTE FRANCE – PASSIF :
 
-| P A S S I F | P A S S I F | 2008 | 2007 |
+| P A S S I F | + | 2008 | 2007 |
 | --- | --- | --- | --- |
 | C | CAPITAUX PROPRES | 125 210 057 | 118 661 306 |
 | › | Capital social (dont versé : 9 147 315 Euros) | 9 147 315 | 9 147 315 |
@@ -1848,7 +1848,7 @@ Concernant la réhabilitation de la Maison de Radio France, l’année 2008 a é
 <!-- tableau id=p065-t255 pages=65 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -1863,7 +1863,7 @@ Concernant la réhabilitation de la Maison de Radio France, l’année 2008 a é
 <!-- tableau id=p065-t402 pages=65 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -1907,7 +1907,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p067-t342 pages=67 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 240 | 210 | 250 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10% |  |  |  |
@@ -1929,7 +1929,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p068-t236 pages=68 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radio France | 539 455 560 | 539 455 560 | 539 455 560 |  |  |
 | Total |  | 539 455 560 | 539 455 560 | 539 455 560 |  |  |
@@ -2537,7 +2537,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p086-t255 pages=86 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -2552,7 +2552,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p086-t402 pages=86 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -2596,7 +2596,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p088-t342 pages=88 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 240 | 210 | 250 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10% |  |  |  |
@@ -2618,7 +2618,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p089-t236 pages=89 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radio France Internationale | 58 717 000 | 58 717 000 | 58 717 000 |  |  |
 | Total |  | 58 717 000 | 58 717 000 | 58 717 000 |  |  |
@@ -2996,7 +2996,7 @@ En matière de gestion, la part des charges de personnel est en diminution et la
 <!-- tableau id=p102-t255 pages=102 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -3011,7 +3011,7 @@ En matière de gestion, la part des charges de personnel est en diminution et la
 <!-- tableau id=p102-t402 pages=102 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |
 | Consommation 2007 |  |  |  |
@@ -3055,7 +3055,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p104-t342 pages=104 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 240 | 210 | 250 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10% |  |  |  |
@@ -3077,7 +3077,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p105-t236 pages=105 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 83 313 600 | 83 313 600 | 83 313 600 |  |  |
 | Total |  | 83 313 600 | 83 313 600 | 83 313 600 |  |  |

@@ -18741,7 +18741,7 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 Le plafond d’emplois ministériel a été fixé à 9 156,81 ETPT en LFI 2025. Ce plafond a été respecté, avec une consommation à hauteur de 9 001,59 ETPT, soit 98,3 % du plafond fixé en LFI. Cet écart entre la réalisation et la prévision d’exécution est détaillé dans le tableau suivant. Il s’explique notamment par la vacance d’emplois constatée pour certains opérateurs (établissements publics bi-titres, ayant des agents rémunérés directement par le ministère sur le titre 2).
 
 <!-- tableau id=p452-t442 pages=452 -->
-| Service | Service | LFI 2025 | Réalisation 2025 | Écart à la LFI |
+| Service | + | LFI 2025 | Réalisation 2025 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
 | Administration centrale |  | 1 496,13 | 1 479,27 | -16,86 |
 | Services régionaux - Directions régionales des affaires culturelles |  | 2 397,29 | 2 397,23 | -0,06 |

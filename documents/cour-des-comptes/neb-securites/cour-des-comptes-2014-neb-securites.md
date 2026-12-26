@@ -46,7 +46,7 @@ ____________________________________________
 <!-- tableau id=p002-t313 pages=2 -->
 Programme 207 – Sécurité et éducation routières
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 18,260 Md€ 18,238 Md€ | 18,378 Md€ 18,185 Md€ | 17,979 Md€ 18,096 Md€ |
 <!-- /tableau -->

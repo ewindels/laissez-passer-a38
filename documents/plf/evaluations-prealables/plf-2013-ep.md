@@ -828,7 +828,7 @@ Cet article s’applique à compter de l’imposition des revenus de l’année 
 <!-- tableau id=p025-t130 pages=25 -->
 Le tableau suivant résume les évolutions proposées :
 
-| Dispositif | Dispositif |  | Avantage maximal en impôt |  | Avantage maximal en impôt |
+| Dispositif | + |  | Avantage maximal en impôt |  | Avantage maximal en impôt |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | Situation actuelle |  | Mesure proposée (IR revenus 2012) |
 | › | Demi-part « Enfant à charge » (articles 197-I-2, al 1 et 194) | 2 336 € par ½ part 1 168 € (soit 2 336/2) par ¼ part |  | 2 000 € par ½ part 1 000 € (soit 2 000/2) par ¼ part |  |

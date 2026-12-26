@@ -105,7 +105,7 @@ La mission « remboursements et dégrèvements » comporte deux programmes dont 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t244 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | 75 153 430 000 | 85 172 311 000 |  | 75 153 430 000 | 85 172 311 000 |  |
 | › 11 | Remboursements et restitutions liés à la mécanique de l’impôt | 59 723 098 000 | 65 050 000 000 |  | 59 723 098 000 | 65 050 000 000 |  |
@@ -280,7 +280,7 @@ Précisions méthodologiques
 <!-- tableau id=p016-t230 pages=16 -->
 2013 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt |  | 65 050 000 000 | 65 050 000 000 |  |
 | › 11-01 | Impôts sur les sociétés |  | 12 300 000 000 | 12 300 000 000 |  |
@@ -316,7 +316,7 @@ Précisions méthodologiques
 <!-- tableau id=p017-t255 pages=17 -->
 2012/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt |  | 59 723 098 000 | 59 723 098 000 |  |
 | › 11-01 | Impôts sur les sociétés |  | 10 596 021 000 | 10 596 021 000 |  |
@@ -370,7 +370,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t221 pages=19-20 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt |  | 65 050 000 000 | 65 050 000 000 |  | 65 050 000 000 | 65 050 000 000 |
 | › 11-01 | Impôts sur les sociétés |  | 12 300 000 000 | 12 300 000 000 |  | 12 300 000 000 | 12 300 000 000 |
@@ -866,7 +866,7 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 <!-- tableau id=p038-t254 pages=38 -->
 2013 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 5 915 000 000 |  |
 | 02 | Taxes foncières | 856 900 000 |  |
@@ -885,7 +885,7 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 <!-- tableau id=p039-t255 pages=39 -->
 2012/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 5 610 000 000 |  |
 | 02 | Taxes foncières | 798 500 000 |  |
@@ -919,7 +919,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p041-t221 pages=41 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  | 5 915 000 000 | 5 915 000 000 |  | 5 915 000 000 | 5 915 000 000 |
 | 02 | Taxes foncières |  | 856 900 000 | 856 900 000 |  | 856 900 000 | 856 900 000 |

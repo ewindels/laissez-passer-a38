@@ -237,7 +237,7 @@ Indicateur 220-2.1 : Pourcentage de communes pour lesquelles l’enquête de rec
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t257 pages=13-14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 | Développement des entreprises et du tourisme (libellé modifié) (LFI 2012 retraitée) | 1 025 279 663 | 832 814 169 | 285 000 | 1 039 122 080 | 838 274 861 | 285 000 |
 | › 02 | Commerce, artisanat et services (libellé modifié) | 131 931 471 | 101 298 341 |  | 131 931 471 | 101 298 341 |  |
@@ -703,7 +703,7 @@ Mode de calcul : La part du partenariat qui correspond à la contribution d’op
 <!-- tableau id=p030-t254 pages=30 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commerce, artisanat et services (libellé modifié) | 35 514 669 | 9 153 000 | 56 630 672 | 101 298 341 |  |
 | 03 | Actions en faveur des entreprises industrielles | 95 606 225 | 25 301 733 | 82 159 228 | 203 067 186 | 285 000 |
@@ -730,7 +730,7 @@ Mode de calcul : La part du partenariat qui correspond à la contribution d’op
 <!-- tableau id=p031-t254 pages=31 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commerce, artisanat et services (libellé modifié) | 35 514 669 | 9 153 000 | 56 630 672 | 101 298 341 |  |
 | 03 | Actions en faveur des entreprises industrielles | 95 606 225 | 25 301 306 | 92 759 228 | 213 666 759 | 285 000 |
@@ -759,7 +759,7 @@ Mode de calcul : La part du partenariat qui correspond à la contribution d’op
 <!-- tableau id=p032-t255 pages=32 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commerce, artisanat et services (libellé modifié) | 33 898 671 | 12 711 000 |  | 85 321 800 | 131 931 471 |  |
 | 03 | Actions en faveur des entreprises industrielles | 93 658 496 | 22 885 363 |  | 87 369 748 | 203 913 607 | 285 000 |
@@ -786,7 +786,7 @@ Mode de calcul : La part du partenariat qui correspond à la contribution d’op
 <!-- tableau id=p033-t254 pages=33 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commerce, artisanat et services (libellé modifié) | 33 898 671 | 12 711 000 |  | 85 321 800 | 131 931 471 |  |
 | 03 | Actions en faveur des entreprises industrielles | 93 658 496 | 22 884 936 |  | 98 869 748 | 215 413 180 | 285 000 |
@@ -848,7 +848,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p035-t342 pages=35-43 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (72)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 730221 | Taux de 5,5% (7% à compter du 1er janvier 2012) applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques | 3 300 | 3 010 | 3 080 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -1255,7 +1255,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (72)
 <!-- tableau id=p044-t162 pages=44 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 200309 | Exonération des entreprises qui exercent une activité dans les bassins d’emploi à redynamiser | 3 | 3 | 3 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -1296,7 +1296,7 @@ portée du total s’avère enfin limitée en raison des interactions éventuell
 <!-- tableau id=p045-t221 pages=45 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commerce, artisanat et services (libellé modifié) | 35 514 669 | 65 783 672 | 101 298 341 | 35 514 669 | 65 783 672 | 101 298 341 |
 | 03 | Actions en faveur des entreprises industrielles | 95 606 225 | 107 460 961 | 203 067 186 | 95 606 225 | 118 060 534 | 213 666 759 |
@@ -1469,7 +1469,7 @@ La catégorie « Autres » est composée des agents des autorités administrativ
 <!-- tableau id=p049-t135 pages=49 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Commerce, artisanat et services (libellé modifié) | 415 |
 | 03 | Actions en faveur des entreprises industrielles | 1 185 |
@@ -4048,7 +4048,7 @@ Source des données : INSEE – site internet.
 <!-- tableau id=p121-t254 pages=121 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 120 513 797 | 6 140 075 |  | 22 200 000 | 148 853 872 | 6 020 000 |
 | 02 | Information sur les entreprises et synthèses économiques | 50 270 398 | 2 510 762 |  |  | 52 781 160 | 1 500 000 |
@@ -4063,7 +4063,7 @@ Source des données : INSEE – site internet.
 <!-- tableau id=p121-t438 pages=121 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 120 513 797 | 5 667 382 |  | 22 200 000 | 148 381 179 | 6 020 000 |
 | 02 | Information sur les entreprises et synthèses économiques | 50 270 398 | 2 467 920 |  |  | 52 738 318 | 1 500 000 |
@@ -4083,7 +4083,7 @@ Source des données : INSEE – site internet.
 <!-- tableau id=p122-t255 pages=122 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 111 409 429 | 11 200 879 |  | 25 725 000 | 148 335 308 | 1 820 000 |
 | 02 | Information sur les entreprises et synthèses économiques | 54 362 044 | 1 700 000 |  |  | 56 062 044 | 1 300 000 |
@@ -4098,7 +4098,7 @@ Source des données : INSEE – site internet.
 <!-- tableau id=p122-t438 pages=122 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 111 409 429 | 10 620 879 |  | 25 725 000 | 147 755 308 | 1 820 000 |
 | 02 | Information sur les entreprises et synthèses économiques | 54 362 044 | 1 700 000 |  |  | 56 062 044 | 1 300 000 |
@@ -4144,7 +4144,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p124-t221 pages=124 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 120 513 797 | 28 340 075 | 148 853 872 | 120 513 797 | 27 867 382 | 148 381 179 |
 | 02 | Information sur les entreprises et synthèses économiques | 50 270 398 | 2 510 762 | 52 781 160 | 50 270 398 | 2 467 920 | 52 738 318 |
@@ -4272,7 +4272,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p127-t135 pages=127 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Infrastructure statistique | 1 792 |
 | 02 | Information sur les entreprises et synthèses économiques | 709 |
@@ -5022,7 +5022,7 @@ Le programme, piloté par le directeur général du Trésor, s’appuie sur l’
 <!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 305 Stratégie économique et fiscale 147 -->
 
 <!-- tableau id=p147-t192 pages=147 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
 | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Assurer la qualité de l’analyse et des prévisions finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales | présentées dans le projet de loi de |  |
 | › INDICATEUR 1.1 |  | Fiabilité comparée, au vu des réalisations, des prévisions le RESF et de celles des instituts de conjoncture |  | du Gouvernement présentées dans |
@@ -5324,7 +5324,7 @@ Source des données : Banque de France
 <!-- tableau id=p154-t254 pages=154 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 61 361 133 | 336 871 190 |  | 1 500 000 | 399 732 323 | 1 500 000 |
 | 02 | Développement international de l’économie française | 74 546 712 | 16 939 337 | 1 680 000 |  | 93 166 049 | 70 000 |
@@ -5337,7 +5337,7 @@ Source des données : Banque de France
 <!-- tableau id=p154-t429 pages=154 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 61 361 133 | 336 871 190 |  | 1 500 000 | 399 732 323 | 1 500 000 |
 | 02 | Développement international de l’économie française | 74 546 712 | 16 939 337 | 1 680 000 |  | 93 166 049 | 70 000 |
@@ -5355,7 +5355,7 @@ Source des données : Banque de France
 <!-- tableau id=p155-t255 pages=155 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 59 579 906 | 335 018 499 |  | 1 600 000 | 396 198 405 | 1 500 000 |
 | 02 | Développement international de l’économie française | 73 272 344 | 18 145 416 | 1 841 885 |  | 93 259 645 | 70 000 |
@@ -5368,7 +5368,7 @@ Source des données : Banque de France
 <!-- tableau id=p155-t429 pages=155 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 59 579 906 | 335 018 499 |  | 1 600 000 | 396 198 405 | 1 500 000 |
 | 02 | Développement international de l’économie française | 73 272 344 | 18 145 416 | 1 841 885 |  | 93 259 645 | 70 000 |
@@ -5415,7 +5415,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p157-t342 pages=157 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 550103 | Exonération des droits d’enregistrement pour les actes portant changement de régime matrimonial | 5 | 12 | 12 |
 |  | Droits d’enregistrement et de timbre |  |  |  |
@@ -5451,7 +5451,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p158-t221 pages=158 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 61 361 133 | 338 371 190 | 399 732 323 | 61 361 133 | 338 371 190 | 399 732 323 |
 | 02 | Développement international de l’économie française | 74 546 712 | 18 619 337 | 93 166 049 | 74 546 712 | 18 619 337 | 93 166 049 |
@@ -5572,7 +5572,7 @@ Les 176 ETPT inscrits dans la ligne « Autres » correspondent aux effectifs de 
 <!-- tableau id=p160-t635 pages=160 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 704 |
 | 02 | Développement international de l’économie française | 1 014 |

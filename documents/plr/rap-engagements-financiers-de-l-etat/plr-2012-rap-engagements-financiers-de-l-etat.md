@@ -720,7 +720,7 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 <!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI 2012 | 47 917 000 000 | 47 917 000 000 |
 | + |  | Consommation 2012 | 46 301 707 519 |  |
@@ -739,7 +739,7 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 <!-- tableau id=p025-t486 pages=25 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI 2012 | 47 917 000 000 | 47 917 000 000 |
 | + |  | Consommation 2012 | 46 301 707 519 |  |
@@ -763,7 +763,7 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 <!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI 2011 | 44 718 000 000 | 44 718 000 000 |
 | + |  | Consommation 2011 | 46 254 428 052 | 46 254 428 052 |
@@ -779,7 +779,7 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 <!-- tableau id=p026-t441 pages=26 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI 2011 | 44 718 000 000 | 44 718 000 000 |
 | + |  | Consommation 2011 | 46 254 428 052 | 46 254 428 052 |
@@ -800,7 +800,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p027-t377 pages=27 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Dette négociable | 46 301 707 519 |
 | 02 | Dette non négociable | 1 010 320 |
@@ -868,7 +868,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p030-t221 pages=30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI |  | 47 917 000 000 | 47 917 000 000 |  | 47 917 000 000 | 47 917 000 000 |
 | + |  | Consommation |  | 46 301 707 519 | 46 301 707 519 |  | 46 301 707 519 | 46 301 707 519 |
@@ -1883,7 +1883,7 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 <!-- tableau id=p058-t254 pages=58 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2012 | 6 900 000 | 6 900 000 |
@@ -1917,7 +1917,7 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 <!-- tableau id=p059-t254 pages=59 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2012 | 6 900 000 | 6 900 000 |
@@ -1953,7 +1953,7 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 <!-- tableau id=p060-t255 pages=60 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2011 | 28 800 000 | 28 800 000 |
@@ -1986,7 +1986,7 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 <!-- tableau id=p061-t254 pages=61 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2011 | 28 800 000 | 28 800 000 |
@@ -2021,7 +2021,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p062-t377 pages=62 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Agriculture et environnement | 0 |
 | 02 | Soutien au domaine social, logement, santé | 5 100 000 |
@@ -2061,7 +2061,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p064-t221 pages=64 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI |  | 6 900 000 | 6 900 000 |  | 6 900 000 | 6 900 000 |
@@ -2733,7 +2733,7 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- tableau id=p083-t255 pages=83 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | Prévision LFI 2011 | 866 244 | 1 115 669 749 | 1 116 535 993 | 1 116 535 993 |
 | + |  | Consommation 2011 | 640 632 | 692 000 000 |  | 692 640 632 |
@@ -2748,7 +2748,7 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- tableau id=p083-t418 pages=83 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | Prévision LFI 2011 | 866 244 | 1 115 669 749 | 1 116 535 993 | 1 116 535 993 |
 | + |  | Consommation 2011 | 640 632 | 692 000 000 |  | 692 640 632 |
@@ -2768,7 +2768,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p084-t377 pages=84 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Épargne logement | 655 421 064 |
 | 02 | Instruments de financement du logement | 3 693 569 |
@@ -2836,7 +2836,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p087-t342 pages=87-90 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (26)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120108 | Exonération des sommes versées au titre de la participation, de l’intéressement et de l’abondement aux plans d’épargne salariale | 1 120 | 1 150 | 1 440 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2976,7 +2976,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (26)
 <!-- tableau id=p090-t504 pages=90 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120508 | Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire (PERP) au titre de la primo-accession à la propriété de la résidence principale lors de la retraite | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -3508,7 +3508,7 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- tableau id=p104-t255 pages=104 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -3523,7 +3523,7 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- tableau id=p104-t395 pages=104 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -3838,7 +3838,7 @@ Indicateur 1.1 L’avancement du programme est toujours jugé très satisfaisant
 Indicateur 1.2 Les conditionnalités sectorielles imposées à l’Espagne dans le cadre de l’assistance financière apportée par le MES ont été quasiment toutes observées dans les temps, ce qui est remarquable étant donné le degré d’ambition des mesures demandées. Parmi les vingt-sept mesures devant être observées au plus tard le 1er janvier 2013 (voir la liste complète ci-dessous), vingt-quatre le sont effectivement, deux sont en cours de mise en œuvre et la dernière n’est pas applicable (voir explication ci-dessous). Par ailleurs, certaines des conditionnalités prévues pour 2013 ont été mises en œuvre dès 2012 ou étaient en cours de mise en œuvre en 2012. L’ensemble des conditionnalités fixées dans le protocole d’accord devrait être observé fin 2013. Liste des mesures exigibles au 1er janvier 2013
 
 <!-- tableau id=p116-t289 pages=116 -->
-| Mesure | Mesure | Date | Statut |
+| Mesure | + | Date | Statut |
 | --- | --- | --- | --- |
 | 1. | Fournir les données nécessaires au suivi du secteur bancaire dans son ensemble et de la situation des banques présentant un intérêt particulier en raison de leur caractère systémique ou de leur état. | Régulièrement, sur toute la durée du programme, à partir de la fin-juillet 2013. | Mesure observée - améliorations constatées |
 | 2. | Préparer les plans de résolution ou de restructuration des banques du Groupe 1, en lien avec la Commission européenne; finaliser ces plans à la lumière des résultats du Stress Test, de manière à assurer l'approbation de ces plans par la Commission européenne au mois de novembre. | Juillet 2012 - mi-août 2012 | Mesure observée - plans approuvés le 28 novembre 2012 |
@@ -3903,7 +3903,7 @@ Liste des mesures non exigibles au 1er janvier 2013 (pour information)
 <!-- tableau id=p118-t254 pages=118 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Dotation en capital du Mécanisme européen de stabilité (nouveau) | 6 523 488 000 |  |
 | Total des AE prévues en LFI |  |  |  |
@@ -3918,7 +3918,7 @@ Liste des mesures non exigibles au 1er janvier 2013 (pour information)
 <!-- tableau id=p118-t439 pages=118 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Dotation en capital du Mécanisme européen de stabilité (nouveau) | 6 523 488 000 |  |
 | Total des CP prévus en LFI |  |  |  |
@@ -3983,7 +3983,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p121-t221 pages=121 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dotation en capital du Mécanisme européen de stabilité (nouveau) |  | 6 523 488 000 | 6 523 488 000 |  | 6 523 488 000 | 6 523 488 000 |
 | Total des crédits prévus en LFI |  |  |  |  |  |  |  |
@@ -4193,7 +4193,7 @@ Le programme « recapitalisation de Dexia » a été créé par la loi de financ
 <!-- tableau id=p127-t254 pages=127 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Recapitalisation de Dexia (nouveau) | 2 585 000 000 |  |
 | Total des AE prévues en LFI |  |  |  |
@@ -4208,7 +4208,7 @@ Le programme « recapitalisation de Dexia » a été créé par la loi de financ
 <!-- tableau id=p127-t439 pages=127 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Recapitalisation de Dexia (nouveau) | 2 585 000 000 |  |
 | Total des CP prévus en LFI |  |  |  |
@@ -4273,7 +4273,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p130-t221 pages=130 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recapitalisation de Dexia (nouveau) |  | 2 585 000 000 | 2 585 000 000 |  | 2 585 000 000 | 2 585 000 000 |
 | Total des crédits prévus en LFI |  |  |  |  |  |  |  |

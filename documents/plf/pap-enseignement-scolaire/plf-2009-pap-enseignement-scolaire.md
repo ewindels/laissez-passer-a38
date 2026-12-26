@@ -195,7 +195,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 ###### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t242 pages=13-14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du premier degré | 16 680 179 002 | 17 263 218 282 |  | 16 680 179 002 | 17 263 218 282 |  |
 | › 01 | Enseignement pré-élémentaire | 4 165 001 179 | 4 325 519 910 |  | 4 165 001 179 | 4 325 519 910 |  |
@@ -394,7 +394,7 @@ L’accompagnement contribuera à l’égalité des chances entre les élèves e
 <!-- tableau id=p022-t254 pages=22 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 320 352 473 | 5 167 437 |  | 4 325 519 910 |  |
 | 02 | Enseignement élémentaire | 8 249 785 519 | 29 566 272 | 1 042 069 | 8 280 393 860 |  |
@@ -411,7 +411,7 @@ L’accompagnement contribuera à l’égalité des chances entre les élèves e
 <!-- tableau id=p022-t463 pages=22 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 320 352 473 | 5 167 437 |  | 4 325 519 910 |  |
 | 02 | Enseignement élémentaire | 8 249 785 519 | 29 566 272 | 1 042 069 | 8 280 393 860 |  |
@@ -433,7 +433,7 @@ L’accompagnement contribuera à l’égalité des chances entre les élèves e
 <!-- tableau id=p023-t255 pages=23 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 159 557 486 | 5 341 193 | 102 500 | 4 165 001 179 |  |
 | 02 | Enseignement élémentaire | 7 942 648 684 | 33 180 159 | 1 041 042 | 7 976 869 885 |  |
@@ -450,7 +450,7 @@ L’accompagnement contribuera à l’égalité des chances entre les élèves e
 <!-- tableau id=p023-t463 pages=23 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 159 557 486 | 5 341 193 | 102 500 | 4 165 001 179 |  |
 | 02 | Enseignement élémentaire | 7 942 648 684 | 33 180 159 | 1 041 042 | 7 976 869 885 |  |
@@ -494,7 +494,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 325 519 910 | 4 325 519 910 |
 | 02 | Enseignement élémentaire | 8 280 393 860 | 8 280 393 860 |
@@ -1272,7 +1272,7 @@ Précisions méthodologiques :
 <!-- tableau id=p047-t221 pages=47 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 320 352 473 | 5 167 437 | 4 325 519 910 | 4 320 352 473 | 5 167 437 | 4 325 519 910 |
 | 02 | Enseignement élémentaire | 8 249 785 519 | 30 608 341 | 8 280 393 860 | 8 249 785 519 | 30 608 341 | 8 280 393 860 |
@@ -1367,7 +1367,7 @@ Les entrées correspondent, pour la catégorie « personnels enseignants du prem
 <!-- tableau id=p049-t672 pages=49 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 84 543 |
 | 02 | Enseignement élémentaire | 162 003 |
@@ -2031,7 +2031,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p070-t254 pages=70 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 115 773 028 | 4 195 096 | 66 696 874 | 10 186 664 998 |  |
 | 02 | Enseignement général et technologique en lycée | 6 317 632 683 | 2 161 783 | 21 078 737 | 6 340 873 203 |  |
@@ -2057,7 +2057,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p071-t254 pages=71 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 115 773 028 | 4 195 096 | 66 696 874 | 10 186 664 998 |  |
 | 02 | Enseignement général et technologique en lycée | 6 317 632 683 | 2 161 783 | 21 078 737 | 6 340 873 203 |  |
@@ -2085,7 +2085,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p072-t255 pages=72 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 086 362 686 | 3 318 197 | 66 967 338 | 10 156 648 221 | 40 000 |
 | 02 | Enseignement général et technologique en lycée | 6 229 265 364 | 1 728 711 | 21 164 232 | 6 252 158 307 |  |
@@ -2111,7 +2111,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p073-t254 pages=73 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 086 362 686 | 3 318 197 | 66 967 338 | 10 156 648 221 | 40 000 |
 | 02 | Enseignement général et technologique en lycée | 6 229 265 364 | 1 728 711 | 21 164 232 | 6 252 158 307 |  |
@@ -2169,7 +2169,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p075-t342 pages=75 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 40 | 40 | 40 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2184,7 +2184,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p075-t506 pages=75 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 210 | 240 | 270 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2211,7 +2211,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p076-t236 pages=76 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 186 664 998 | 10 186 664 998 |
 | 02 | Enseignement général et technologique en lycée | 6 340 873 203 | 6 340 873 203 |
@@ -2567,7 +2567,7 @@ Le baccalauréat professionnel atteste des compétences et des connaissances cor
 Des mentions complémentaires attestent une spécialisation obtenue après un premier diplôme. Elles peuvent être soit de niveau V soit de niveau IV selon le diplôme auquel elles font suite. D’une durée d’un an, les formations qui y conduisent accueillent 4 730 élèves en 2007, dans 37 spécialités de niveau V et 20 spécialités de niveau IV. Le second cycle professionnel en 2007-2008 (FM + DOM, public) :
 
 <!-- tableau id=p087-t466 pages=87 -->
-| Nombre d'élèves en 2nd cycle Pro (y compris classes de 1er cycle situées en lycée ou LP, hors EREA | Nombre d'élèves en 2nd cycle Pro (y compris classes de 1er cycle situées en lycée ou LP, hors EREA |  | CAP en un an |  | 2066 |
+| Nombre d'élèves en 2nd cycle Pro (y compris classes de 1er cycle situées en lycée ou LP, hors EREA | + |  | CAP en un an |  | 2066 |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 1ère année CAP 2 |  | 35 504 |  |
 |  |  | 2ème année CAP 2 |  | 29 063 |  |
@@ -3761,7 +3761,7 @@ Précisions méthodologiques :
 <!-- tableau id=p119-t221 pages=119 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 115 773 028 | 70 891 970 | 10 186 664 998 | 10 115 773 028 | 70 891 970 | 10 186 664 998 |
 | 02 | Enseignement général et technologique en lycée | 6 317 632 683 | 23 240 520 | 6 340 873 203 | 6 317 632 683 | 23 240 520 | 6 340 873 203 |
@@ -3866,7 +3866,7 @@ Les entrées correspondent, pour la catégorie « personnels enseignants du seco
 <!-- tableau id=p122-t137 pages=122 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Enseignement en collège | 164 332 |
 | 02 | Enseignement général et technologique en lycée | 100 210 |
@@ -4783,7 +4783,7 @@ Les conditions de scolarisation des élèves et de travail pour les enseignants 
 <!-- tableau id=p148-t254 pages=148 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 955 916 690 | 27 971 672 | 1 396 525 892 | 2 380 414 254 |  |
 | 02 | Santé scolaire | 368 837 665 | 2 500 000 | 4 700 000 | 376 037 665 |  |
@@ -4798,7 +4798,7 @@ Les conditions de scolarisation des élèves et de travail pour les enseignants 
 <!-- tableau id=p148-t438 pages=148 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 955 916 690 | 27 971 672 | 1 396 525 892 | 2 380 414 254 |  |
 | 02 | Santé scolaire | 368 837 665 | 2 500 000 | 4 700 000 | 376 037 665 |  |
@@ -4818,7 +4818,7 @@ Les conditions de scolarisation des élèves et de travail pour les enseignants 
 <!-- tableau id=p149-t255 pages=149 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 769 157 647 | 28 344 219 | 1 270 668 478 | 2 068 170 344 |  |
 | 02 | Santé scolaire | 268 503 740 | 2 545 294 | 7 869 757 | 278 918 791 |  |
@@ -4833,7 +4833,7 @@ Les conditions de scolarisation des élèves et de travail pour les enseignants 
 <!-- tableau id=p149-t438 pages=149 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 769 157 647 | 28 344 219 | 1 270 668 478 | 2 068 170 344 |  |
 | 02 | Santé scolaire | 268 503 740 | 2 545 294 | 7 869 757 | 278 918 791 |  |
@@ -4880,7 +4880,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p151-t342 pages=151 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 235 | 245 |
 |  | Impôt sur le revenu |  |  |  |
@@ -4895,7 +4895,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p151-t498 pages=151 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 740 | 770 | 790 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -4916,7 +4916,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p152-t236 pages=152 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 2 380 414 254 | 2 380 414 254 |
 | 02 | Santé scolaire | 376 037 665 | 376 037 665 |
@@ -5348,7 +5348,7 @@ Précisions méthodologiques :
 <!-- tableau id=p168-t221 pages=168 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 955 916 690 | 1 424 497 564 | 2 380 414 254 | 955 916 690 | 1 424 497 564 | 2 380 414 254 |
 | 02 | Santé scolaire | 368 837 665 | 7 200 000 | 376 037 665 | 368 837 665 | 7 200 000 | 376 037 665 |
@@ -5432,7 +5432,7 @@ La mise en œuvre de la décentralisation confère, en effet, aux collectivités
 <!-- tableau id=p170-t276 pages=170 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 12 139 |
 | 02 | Santé scolaire | 8 759 |
@@ -6108,7 +6108,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p194-t254 pages=194 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 426 968 362 |  |  | 426 968 362 |  |
 | 02 | Enseignement élémentaire | 1 124 854 224 |  |  | 1 124 854 224 |  |
@@ -6133,7 +6133,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p195-t254 pages=195 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 426 968 362 |  |  | 426 968 362 |  |
 | 02 | Enseignement élémentaire | 1 124 854 224 |  |  | 1 124 854 224 |  |
@@ -6160,7 +6160,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p196-t255 pages=196 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 426 104 075 |  |  | 426 104 075 |  |
 | 02 | Enseignement élémentaire | 1 122 406 788 |  |  | 1 122 406 788 |  |
@@ -6185,7 +6185,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p197-t254 pages=197 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 426 104 075 |  |  | 426 104 075 |  |
 | 02 | Enseignement élémentaire | 1 122 406 788 |  |  | 1 122 406 788 |  |
@@ -6235,7 +6235,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p199-t236 pages=199 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 426 968 362 | 426 968 362 |
 | 02 | Enseignement élémentaire | 1 124 854 224 | 1 124 854 224 |
@@ -7549,7 +7549,7 @@ Précisions méthodologiques :
 <!-- tableau id=p234-t221 pages=234 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 426 968 362 | 0 | 426 968 362 | 426 968 362 | 0 | 426 968 362 |
 | 02 | Enseignement élémentaire | 1 124 854 224 | 0 | 1 124 854 224 | 1 124 854 224 | 0 | 1 124 854 224 |
@@ -7630,7 +7630,7 @@ HYPOTHÈSES D’ENTRÉES ET DE SORTIES
 <!-- tableau id=p236-t137 pages=236 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 10 968 |
 | 02 | Enseignement élémentaire | 27 636 |
@@ -8327,7 +8327,7 @@ Le programme « Soutien de la politique de l’éducation nationale » regroupe 
 <!-- tableau id=p255-t254 pages=255 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives (libellé modifié) | 349 715 169 | 984 218 |  | 58 795 000 | 409 494 387 |  |
 | 02 | Évaluation et contrôle | 65 726 972 | 5 185 000 |  |  | 70 911 972 | 200 000 |
@@ -8347,7 +8347,7 @@ Le programme « Soutien de la politique de l’éducation nationale » regroupe 
 <!-- tableau id=p255-t517 pages=255 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives (libellé modifié) | 349 715 169 | 984 218 |  | 58 795 000 | 409 494 387 |  |
 | 02 | Évaluation et contrôle | 65 726 972 | 5 185 000 |  |  | 70 911 972 | 200 000 |
@@ -8372,7 +8372,7 @@ Le programme « Soutien de la politique de l’éducation nationale » regroupe 
 <!-- tableau id=p256-t255 pages=256 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 347 321 070 | 1 330 542 |  | 58 893 858 | 407 545 470 |  |
 | 02 | Évaluation et contrôle | 63 592 155 | 5 563 413 |  |  | 69 155 568 | 250 000 |
@@ -8392,7 +8392,7 @@ Le programme « Soutien de la politique de l’éducation nationale » regroupe 
 <!-- tableau id=p256-t517 pages=256 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 347 321 070 | 1 330 542 |  | 58 893 858 | 407 545 470 |  |
 | 02 | Évaluation et contrôle | 63 592 155 | 5 563 413 |  |  | 69 155 568 | 250 000 |
@@ -8446,7 +8446,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p258-t236 pages=258 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives (libellé modifié) | 409 494 387 | 409 494 387 |
 | 02 | Évaluation et contrôle | 70 911 972 | 70 911 972 |
@@ -9078,7 +9078,7 @@ Précisions méthodologiques
 <!-- tableau id=p273-t221 pages=273 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives (libellé modifié) | 349 715 169 | 59 779 218 | 409 494 387 | 349 715 169 | 59 779 218 | 409 494 387 |
 | 02 | Évaluation et contrôle | 65 726 972 | 5 185 000 | 70 911 972 | 65 726 972 | 5 185 000 | 70 911 972 |
@@ -9182,7 +9182,7 @@ Les entrées correspondent essentiellement aux flux de recrutement.
 <!-- tableau id=p276-t162 pages=276 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives (libellé modifié) | 6 191 |
 | 02 | Évaluation et contrôle | 1 239 |
@@ -10924,7 +10924,7 @@ Le deuxième objectif a trait à l’efficience des autres missions spécifiques
 <!-- tableau id=p320-t254 pages=320 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 600 750 734 | 1 730 000 | 38 973 000 | 641 453 734 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 215 236 559 |  | 321 670 695 | 536 907 254 |  |
@@ -10940,7 +10940,7 @@ Le deuxième objectif a trait à l’efficience des autres missions spécifiques
 <!-- tableau id=p320-t470 pages=320 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 600 750 734 | 1 730 000 | 37 973 000 | 640 453 734 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 215 236 559 |  | 309 270 695 | 524 507 254 |  |
@@ -10961,7 +10961,7 @@ Le deuxième objectif a trait à l’efficience des autres missions spécifiques
 <!-- tableau id=p321-t255 pages=321 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 613 239 602 | 1 699 419 | 28 358 211 | 643 297 232 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 211 943 030 |  | 345 052 822 | 556 995 852 |  |
@@ -10977,7 +10977,7 @@ Le deuxième objectif a trait à l’efficience des autres missions spécifiques
 <!-- tableau id=p321-t470 pages=321 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 613 239 602 | 1 699 419 | 28 326 100 | 643 265 121 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 211 943 030 |  | 303 024 933 | 514 967 963 |  |
@@ -11028,7 +11028,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p323-t342 pages=323 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 235 | 245 |
 |  | Impôt sur le revenu |  |  |  |
@@ -11050,7 +11050,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p324-t236 pages=324 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 641 453 734 | 640 453 734 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 536 907 254 | 524 507 254 |
@@ -11368,7 +11368,7 @@ dont enseignement dédoublés - Précisions méthodologiques : Sources des donn�
 <!-- tableau id=p334-t221 pages=334 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 600 750 734 | 40 703 000 | 641 453 734 | 600 750 734 | 39 703 000 | 640 453 734 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 215 236 559 | 321 670 695 | 536 907 254 | 215 236 559 | 309 270 695 | 524 507 254 |
@@ -11467,7 +11467,7 @@ Le GVT solde est estimé à 0,55% en 2009, dont +1,93 % de GVT positif, et -1,38
 <!-- tableau id=p336-t150 pages=336 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 10 925 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 4 884 |

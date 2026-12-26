@@ -696,7 +696,7 @@ Alors que la poursuite de la diversification des moyens de contrôle et le vieil
 <!-- tableau id=p023-t254 pages=23 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 93 135 477 | 25 679 960 |  |  | 118 815 437 |  |
 | 02 | Centre national de traitement | 80 273 566 |  |  | 14 030 997 | 94 304 563 |  |
@@ -709,7 +709,7 @@ Alors que la poursuite de la diversification des moyens de contrôle et le vieil
 <!-- tableau id=p023-t404 pages=23 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 93 135 477 | 25 679 960 |  |  | 118 815 437 |  |
 | 02 | Centre national de traitement | 80 273 566 |  |  | 14 030 997 | 94 304 563 |  |
@@ -727,7 +727,7 @@ Alors que la poursuite de la diversification des moyens de contrôle et le vieil
 <!-- tableau id=p024-t255 pages=24 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 98 710 000 | 15 350 000 |  | 114 060 000 |  |
 | 02 | Centre national de traitement | 78 260 000 |  | 15 960 000 | 94 220 000 |  |
@@ -740,7 +740,7 @@ Alors que la poursuite de la diversification des moyens de contrôle et le vieil
 <!-- tableau id=p024-t404 pages=24 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 98 710 000 | 15 350 000 |  | 114 060 000 |  |
 | 02 | Centre national de traitement | 78 260 000 |  | 15 960 000 | 94 220 000 |  |
@@ -781,7 +781,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p026-t221 pages=26 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle |  | 118 815 437 | 118 815 437 |  | 118 815 437 | 118 815 437 |
 | 02 | Centre national de traitement |  | 94 304 563 | 94 304 563 |  | 94 304 563 | 94 304 563 |
@@ -1428,7 +1428,7 @@ Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et
 <!-- tableau id=p043-t254 pages=43 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 19 000 000 |  |
 | Total |  | 19 000 000 |  |
@@ -1439,7 +1439,7 @@ Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et
 <!-- tableau id=p043-t380 pages=43 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 19 000 000 |  |
 | Total |  | 19 000 000 |  |
@@ -1455,7 +1455,7 @@ Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et
 <!-- tableau id=p044-t255 pages=44 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 18 640 000 | 9 038 524 | 27 678 524 |  |
 | Total |  | 18 640 000 | 9 038 524 | 27 678 524 |  |
@@ -1466,7 +1466,7 @@ Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et
 <!-- tableau id=p044-t380 pages=44 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 18 640 000 | 9 038 524 | 27 678 524 |  |
 | Total |  | 18 640 000 | 9 038 524 | 27 678 524 |  |
@@ -1499,7 +1499,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p046-t221 pages=46 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire |  | 19 000 000 | 19 000 000 |  | 19 000 000 | 19 000 000 |
 | Total |  |  | 19 000 000 | 19 000 000 |  | 19 000 000 | 19 000 000 |
@@ -1703,7 +1703,7 @@ La cible retenue pour 2015 est fixée à 90%. Elle correspond à l'objectif fix�
 <!-- tableau id=p055-t254 pages=55 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique | 31 559 321 |  |
 | Total |  | 31 559 321 |  |
@@ -1714,7 +1714,7 @@ La cible retenue pour 2015 est fixée à 90%. Elle correspond à l'objectif fix�
 <!-- tableau id=p055-t380 pages=55 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique | 31 559 321 |  |
 | Total |  | 31 559 321 |  |
@@ -1774,7 +1774,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p058-t221 pages=58 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique |  | 31 559 321 | 31 559 321 |  | 31 559 321 | 31 559 321 |
 | Total |  |  | 31 559 321 | 31 559 321 |  | 31 559 321 | 31 559 321 |
@@ -2181,7 +2181,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p072-t221 pages=72 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières |  | 679 773 440 | 679 773 440 |  | 679 773 440 | 679 773 440 |
 | Total |  |  | 679 773 440 | 679 773 440 |  | 679 773 440 | 679 773 440 |
@@ -2336,7 +2336,7 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- tableau id=p077-t254 pages=77 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 452 063 239 |  |
 | Total |  | 452 063 239 |  |
@@ -2347,7 +2347,7 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- tableau id=p077-t372 pages=77 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 452 063 239 |  |
 | Total |  | 452 063 239 |  |
@@ -2363,7 +2363,7 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- tableau id=p078-t255 pages=78 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 458 493 464 |  |
 | Total |  | 458 493 464 |  |
@@ -2374,7 +2374,7 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- tableau id=p078-t372 pages=78 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 458 493 464 |  |
 | Total |  | 458 493 464 |  |
@@ -2405,7 +2405,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p080-t221 pages=80 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Désendettement de l’État |  | 452 063 239 | 452 063 239 |  | 452 063 239 | 452 063 239 |
 | Total |  |  | 452 063 239 | 452 063 239 |  | 452 063 239 | 452 063 239 |

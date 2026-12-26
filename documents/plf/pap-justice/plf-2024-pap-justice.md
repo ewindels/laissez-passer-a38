@@ -6169,7 +6169,7 @@ Les dépenses du hors titre 2 sont estimées à 5,3 M€ (13 % du coût budgé
 <!-- tableau id=p172-t370 pages=172 -->
 Un CEF nécessite donc une dépense budgétaire moyenne annuelle d’environ 1,9 M€ en T2 et de 0,3 M€ en HT2, soit au total 2,2 M€.
 
-| Prévisions de charges rattachées à 2023 | Prévisions de charges rattachées à 2023 | CEF › Montant | CEF › Part % |
+| Prévisions de charges rattachées à 2023 | + | CEF › Montant | CEF › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 33 741 901 | 86,4 % |
 | › HT2 | dépenses éducatives | 1 251 542 | 3,2 % |
@@ -6188,7 +6188,7 @@ Un CEF nécessite donc une dépense budgétaire moyenne annuelle d’environ 1,9
 <!-- /tableau -->
 
 <!-- tableau id=p172-t634 pages=172-173 -->
-| Prévisions de charges rattachées à 2024 | Prévisions de charges rattachées à 2024 | CEF › Montant | CEF › Part % |
+| Prévisions de charges rattachées à 2024 | + | CEF › Montant | CEF › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 34 299 527 | 86,6 % |
 | › HT2 | dépenses éducatives | 1 383 775 | 3,5 % |
@@ -6218,7 +6218,7 @@ Les dépenses hors titre 2 s’élèvent à 0,6 M€ dont 0,1 M€ au titre de
 <!-- tableau id=p173-t303 pages=173 -->
 Un CER coûte donc en moyenne annuelle de 0,77 M€ en T2 et 0,15 M€ en HT2, soit 0,9 M€.
 
-| Prévisions de charges rattachées à 2023 | Prévisions de charges rattachées à 2023 | CER › montant | CER › Part % |
+| Prévisions de charges rattachées à 2023 | + | CER › montant | CER › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 3 112 461 | 83,8 % |
 | › HT2 | dépenses éducatives | 111 307 | 3,0 % |
@@ -6237,7 +6237,7 @@ Un CER coûte donc en moyenne annuelle de 0,77 M€ en T2 et 0,15 M€ en HT2,
 <!-- /tableau -->
 
 <!-- tableau id=p173-t582 pages=173-174 -->
-| Prévisions de charges rattachées à 2024 | Prévisions de charges rattachées à 2024 | CER › montant | CER › Part % |
+| Prévisions de charges rattachées à 2024 | + | CER › montant | CER › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 3 098 294 | 84,0 % |
 | › HT2 | dépenses éducatives | 117 696 | 3,2 % |
@@ -6263,7 +6263,7 @@ Un CER coûte donc en moyenne annuelle de 0,77 M€ en T2 et 0,15 M€ en HT2,
 20 ETP dont 1 RUE, 1 AA, 14 éducateurs, 1 psychologue, 3 adjoints techniques sont affectés à chacune des 68 UEHC. Pour 2024, l’estimation des dépenses de titre 2 est de 92,9  M€, soit 83 % du coût budgétaire total. Les dépenses du hors titre 2 s’élèvent à 19,5 M€ dont 6 M€ au titre des dépenses éducatives. Une UEHC coûtera en moyenne annuellement 1,4 M€ en T2 et 0,3 M€ en HT2, soit 1,7 M€ au total.
 
 <!-- tableau id=p174-t250 pages=174 -->
-| Prévisions de charges rattachées à 2023 | Prévisions de charges rattachées à 2023 | UEHC › montant | UEHC › Part % |
+| Prévisions de charges rattachées à 2023 | + | UEHC › montant | UEHC › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 105 092 701 | 84,3 % |
 | › HT2 | dépenses éducatives | 5 524 726 | 4,4 % |
@@ -6282,7 +6282,7 @@ Un CER coûte donc en moyenne annuelle de 0,77 M€ en T2 et 0,15 M€ en HT2,
 <!-- /tableau -->
 
 <!-- tableau id=p174-t529 pages=174 -->
-| Prévisions de charges rattachées à 2024 | Prévisions de charges rattachées à 2024 | UEHC › montant | UEHC › Part % |
+| Prévisions de charges rattachées à 2024 | + | UEHC › montant | UEHC › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 92 948 831 | 82,6 % |
 | › HT2 | dépenses éducatives | 6 047 899 | 5,4 % |
@@ -7903,7 +7903,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- tableau id=p214-t446 pages=214 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 740102 | Franchise en base pour les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI Régimes particuliers Bénéficiaires 2022 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1990 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 293 B-III-1° | 6 | 5 | 4 |
 | 520127 | Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches Mutations à titre gratuit Bénéficiaires 2022 : (nombre non déterminé) Ménages - Création : 2015 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 796 bis | nc | nc | nc |
@@ -7919,7 +7919,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- tableau id=p215-t151 pages=215 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2022 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2023 - Fin du fait générateur : 2022 - code général des impôts : 1691 ter | ε | ε | - |
 | Total |  |  |  |  |
@@ -7930,7 +7930,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p215-t336 pages=215 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2022 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2023 - Fin du fait générateur : 2022 - code général des impôts : 1691 ter | ε | ε | - |
 | Total |  |  |  |  |

@@ -187,7 +187,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| Programme | + | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formations supérieures et recherche universitaire |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 10 514 808 924 |  | 10 664 507 723 |  | 146 129 |  |
 | Vie étudiante |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 1 846 786 704 |  | 1 846 786 704 |  | 1 507 |  |
@@ -213,7 +213,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t170 pages=11-14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 150 | Formations supérieures et recherche universitaire | 9 907 409 423 | 10 514 808 924 | 31 400 000 | 10 096 579 230 | 10 664 507 723 | 50 400 000 |
 | › 01 | Formation initiale et continue du baccalauréat à la licence | 2 067 705 931 | 2 217 429 503 | 860 000 | 2 067 705 931 | 2 217 429 503 | 860 000 |
@@ -496,7 +496,7 @@ D’ores et déjà le dynamisme de la recherche universitaire a été démontré
 <!-- tableau id=p023-t255 pages=23 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 1 964 366 840 | 253 062 663 |  |  |  | 2 217 429 503 | 860 000 |
 | 02 | Formation initiale et continue de niveau master | 1 638 074 467 | 286 715 011 |  |  |  | 1 924 789 478 | 540 000 |
@@ -525,7 +525,7 @@ D’ores et déjà le dynamisme de la recherche universitaire a été démontré
 <!-- tableau id=p024-t131 pages=24 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 1 964 366 840 | 253 062 663 |  |  |  | 2 217 429 503 | 860 000 |
 | 02 | Formation initiale et continue de niveau master | 1 638 074 467 | 286 715 011 |  |  |  | 1 924 789 478 | 540 000 |
@@ -556,7 +556,7 @@ D’ores et déjà le dynamisme de la recherche universitaire a été démontré
 <!-- tableau id=p025-t255 pages=25 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 1 936 453 710 | 131 252 221 |  |  | 2 067 705 931 | 860 000 |
 | 02 | Formation initiale et continue de niveau master | 1 619 984 411 | 166 873 005 |  |  | 1 786 857 416 | 540 000 |
@@ -585,7 +585,7 @@ D’ores et déjà le dynamisme de la recherche universitaire a été démontré
 <!-- tableau id=p026-t131 pages=26 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 1 936 453 710 | 131 252 221 |  |  | 2 067 705 931 | 860 000 |
 | 02 | Formation initiale et continue de niveau master | 1 619 984 411 | 166 873 005 |  |  | 1 786 857 416 | 540 000 |
@@ -645,7 +645,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p028-t236 pages=28 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 2 217 429 503 | 2 217 429 503 |
 | 02 | Formation initiale et continue de niveau master | 1 924 789 478 | 1 924 789 478 |
@@ -1541,7 +1541,7 @@ Précisions méthodologiques : L’indicateur est en cours de définition dans l
 <!-- tableau id=p058-t221 pages=58 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 1 964 366 840 | 253 062 663 | 2 217 429 503 | 1 964 366 840 | 253 062 663 | 2 217 429 503 |
 | 02 | Formation initiale et continue de niveau master | 1 638 074 467 | 286 715 011 | 1 924 789 478 | 1 638 074 467 | 286 715 011 | 1 924 789 478 |
@@ -3961,7 +3961,7 @@ Le système d’aide sociale relevant de la responsabilité du ministère de l�
 <!-- tableau id=p132-t255 pages=132 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 22 455 145 | 1 411 772 767 | 7 048 980 | 1 441 276 892 | 5 000 000 |
 | 02 | Aides indirectes |  | 222 485 814 | 6 472 425 |  | 228 958 239 |  |
@@ -3975,7 +3975,7 @@ Le système d’aide sociale relevant de la responsabilité du ministère de l�
 <!-- tableau id=p132-t446 pages=132 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 22 455 145 | 1 411 772 767 | 7 048 980 | 1 441 276 892 | 5 000 000 |
 | 02 | Aides indirectes |  | 222 485 814 | 6 472 425 |  | 228 958 239 |  |
@@ -3994,7 +3994,7 @@ Le système d’aide sociale relevant de la responsabilité du ministère de l�
 <!-- tableau id=p133-t255 pages=133 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 22 455 145 | 1 346 976 504 | 7 048 980 | 1 376 480 629 | 6 000 000 |
 | 02 | Aides indirectes |  | 226 065 820 | 1 147 419 |  | 227 213 239 |  |
@@ -4008,7 +4008,7 @@ Le système d’aide sociale relevant de la responsabilité du ministère de l�
 <!-- tableau id=p133-t446 pages=133 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 22 455 145 | 1 346 976 504 | 7 048 980 | 1 376 480 629 | 6 000 000 |
 | 02 | Aides indirectes |  | 226 065 820 | 1 147 419 |  | 227 213 239 |  |
@@ -4054,7 +4054,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p135-t254 pages=135 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110238 | Crédit d’impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus | _ | 1 | 5 |
 | 110242 | Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur | 160 | 160 | 165 |
@@ -4066,7 +4066,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p135-t407 pages=135 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 190 | 200 | 220 |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 30 | 30 | 30 |
@@ -4086,7 +4086,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p136-t236 pages=136 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aides directes | 1 441 276 892 | 1 441 276 892 |
 | 02 | Aides indirectes | 228 958 239 | 228 958 239 |
@@ -4412,7 +4412,7 @@ Précisions méthodologiques : (1) Les élections ont lieu tous les deux ans mai
 <!-- tableau id=p147-t221 pages=147 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 1 441 276 892 | 1 441 276 892 |  | 1 441 276 892 | 1 441 276 892 |
 | 02 | Aides indirectes |  | 228 958 239 | 228 958 239 |  | 228 958 239 | 228 958 239 |
@@ -4493,7 +4493,7 @@ Une enveloppe catégorielle de 0,06 M€ hors CAS pensions (Cas pensions : 0,03 
 <!-- tableau id=p149-t213 pages=149 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Aides directes |  |
 | 02 | Aides indirectes |  |
@@ -5090,7 +5090,7 @@ Le dispositif de recherche français, comme celui des autres pays de l’OCDE, e
 <!-- tableau id=p170-t255 pages=170 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 1 004 043 992 | 85 526 226 | 1 089 570 218 |  |
 | 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 449 653 073 |  | 449 653 073 |  |
@@ -5113,7 +5113,7 @@ Le dispositif de recherche français, comme celui des autres pays de l’OCDE, e
 <!-- tableau id=p171-t131 pages=171 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 1 004 043 992 | 85 526 226 | 1 089 570 218 |  |
 | 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 449 653 073 |  | 449 653 073 |  |
@@ -5138,7 +5138,7 @@ Le dispositif de recherche français, comme celui des autres pays de l’OCDE, e
 <!-- tableau id=p172-t255 pages=172 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 958 634 519 | 93 014 618 | 1 051 649 137 |  |
 | 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 455 336 100 | 521 000 | 455 857 100 |  |
@@ -5161,7 +5161,7 @@ Le dispositif de recherche français, comme celui des autres pays de l’OCDE, e
 <!-- tableau id=p173-t131 pages=173 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 958 634 519 | 93 014 618 | 1 051 649 137 |  |
 | 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 455 336 100 | 521 000 | 455 857 100 |  |
@@ -5203,7 +5203,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p175-t254 pages=175 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 700 | 800 | 800 |
 | 210309 | Réduction d’impôt au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général | 150 | 150 | 150 |
@@ -5221,7 +5221,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p176-t236 pages=176 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 1 089 570 218 | 1 089 570 218 |
 | 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 449 653 073 | 449 653 073 |
@@ -5535,7 +5535,7 @@ Les chiffres de l’année 2004 sont provisoires car basés sur des données inc
 <!-- tableau id=p189-t221 pages=189 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé |  | 1 089 570 218 | 1 089 570 218 |  | 1 089 570 218 | 1 089 570 218 |
 | 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies |  | 449 653 073 | 449 653 073 |  | 449 653 073 | 449 653 073 |
@@ -6838,7 +6838,7 @@ Le programme finalisé « Recherche dans le domaine de la gestion des milieux et
 <!-- tableau id=p236-t255 pages=236 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 250 050 372 |  |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 243 022 351 |  |
@@ -6859,7 +6859,7 @@ Le programme finalisé « Recherche dans le domaine de la gestion des milieux et
 <!-- tableau id=p237-t131 pages=237 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 250 050 372 |  |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 243 022 351 |  |
@@ -6882,7 +6882,7 @@ Le programme finalisé « Recherche dans le domaine de la gestion des milieux et
 <!-- tableau id=p238-t255 pages=238 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 202 715 664 |  |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 228 384 390 |  |
@@ -6903,7 +6903,7 @@ Le programme finalisé « Recherche dans le domaine de la gestion des milieux et
 <!-- tableau id=p239-t131 pages=239 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 202 715 664 |  |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 228 384 390 |  |
@@ -6941,7 +6941,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p241-t236 pages=241 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 250 050 372 | 250 050 372 |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 243 022 351 | 243 022 351 |
@@ -7231,7 +7231,7 @@ Précisions méthodologiques : La communauté scientifique est fortement interco
 <!-- tableau id=p253-t221 pages=253 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité |  | 250 050 372 | 250 050 372 |  | 250 050 372 | 250 050 372 |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés |  | 243 022 351 | 243 022 351 |  | 243 022 351 | 243 022 351 |
@@ -8556,7 +8556,7 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- tableau id=p300-t255 pages=300 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 62 469 962 | 65 075 000 | 127 544 962 |  |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 95 606 202 | 112 340 000 | 207 946 202 |  |
@@ -8573,7 +8573,7 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- tableau id=p300-t525 pages=300 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 62 469 962 | 65 075 000 | 127 544 962 |  |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 95 606 202 | 112 340 000 | 207 946 202 |  |
@@ -8595,7 +8595,7 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- tableau id=p301-t255 pages=301 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 68 900 000 | 88 910 000 | 157 810 000 |  |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 8 199 500 | 94 610 000 | 102 809 500 |  |
@@ -8612,7 +8612,7 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- tableau id=p301-t525 pages=301 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 68 900 000 | 88 910 000 | 157 810 000 |  |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 8 199 500 | 94 610 000 | 102 809 500 |  |
@@ -8651,7 +8651,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p303-t236 pages=303 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 127 544 962 | 127 544 962 |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 207 946 202 | 207 946 202 |
@@ -8986,7 +8986,7 @@ Précisions méthodologiques Source de données : CNES La base des données est 
 <!-- tableau id=p314-t221 pages=314 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science |  | 127 544 962 | 127 544 962 |  | 127 544 962 | 127 544 962 |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre |  | 207 946 202 | 207 946 202 |  | 207 946 202 | 207 946 202 |
@@ -9630,7 +9630,7 @@ européenne
 <!-- tableau id=p336-t255 pages=336 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | 300 000 | 3 120 000 | 11 756 770 | 15 176 770 | 810 000 |
 | 02 | Actions incitatives et soutien à l’innovation |  | 9 000 000 | 8 378 000 | 17 378 000 | 7 000 000 |
@@ -9644,7 +9644,7 @@ européenne
 <!-- tableau id=p336-t447 pages=336 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | 300 000 | 3 120 000 | 11 756 770 | 15 176 770 | 810 000 |
 | 02 | Actions incitatives et soutien à l’innovation |  | 9 000 000 | 8 378 000 | 17 378 000 | 7 000 000 |
@@ -9663,7 +9663,7 @@ européenne
 <!-- tableau id=p337-t255 pages=337 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | 383 000 | 1 994 000 | 12 349 000 | 14 726 000 |  |
 | 02 | Actions incitatives et soutien à l’innovation |  | 6 400 000 | 10 178 000 | 16 578 000 |  |
@@ -9677,7 +9677,7 @@ européenne
 <!-- tableau id=p337-t463 pages=337 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | 383 000 | 1 994 000 | 12 349 000 | 14 726 000 |  |
 | 02 | Actions incitatives et soutien à l’innovation |  | 6 400 000 | 10 360 500 | 16 760 500 |  |
@@ -9721,7 +9721,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p339-t254 pages=339 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 200302 | Crédit d’impôt en faveur de la recherche | 700 | 730 | 900 |
 | 300208 | Exonération des établissements publics de recherche, des établissements publics d’enseignement supérieur, des personnes morales créées pour la gestion d’un pôle de recherche et d’enseignement supérieur et des fondations d’utilité publique du secteur de la recherche pour leurs revenus tirés d’activités relevant d’une mission de service public | _ | _ | 5 |
@@ -9732,7 +9732,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p339-t415 pages=339 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 080204 | Dégrèvement afférent aux immobilisations affectées à la recherche | 9 | 10 | 11 |
 <!-- /tableau -->
@@ -9742,7 +9742,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p339-t519 pages=339 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 200308 | Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement | 0 | 0 | 50 |
 <!-- /tableau -->
@@ -9759,7 +9759,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p340-t236 pages=340 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | 15 176 770 | 15 176 770 |
 | 02 | Actions incitatives et soutien à l’innovation | 17 378 000 | 17 378 000 |
@@ -10142,7 +10142,7 @@ Les montants des contributions prises en compte sont celles qui figurent dans le
 <!-- tableau id=p354-t221 pages=354 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | 300 000 | 14 876 770 | 15 176 770 | 300 000 | 14 876 770 | 15 176 770 |
 | 02 | Actions incitatives et soutien à l’innovation |  | 17 378 000 | 17 378 000 |  | 17 378 000 | 17 378 000 |
@@ -10899,7 +10899,7 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 <!-- tableau id=p378-t255 pages=378 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 4 900 000 |  | 4 900 000 |  |
 | 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 100 000 |  | 1 100 000 |  |
@@ -10914,7 +10914,7 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 <!-- tableau id=p378-t516 pages=378 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 4 900 000 |  | 4 900 000 |  |
 | 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 100 000 |  | 1 100 000 |  |
@@ -10934,7 +10934,7 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 <!-- tableau id=p379-t255 pages=379 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 4 900 000 |  | 4 900 000 |  |
 | 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 100 000 |  | 1 100 000 |  |
@@ -10949,7 +10949,7 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 <!-- tableau id=p379-t516 pages=379 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 4 900 000 |  | 4 900 000 |  |
 | 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 100 000 |  | 1 100 000 |  |
@@ -10990,7 +10990,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p381-t236 pages=381 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 4 900 000 | 4 900 000 |
 | 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 100 000 | 1 100 000 |
@@ -11375,7 +11375,7 @@ Précisions méthodologiques : L’indicateur est exprimé par le montant des d�
 <!-- tableau id=p397-t221 pages=397 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions |  | 4 900 000 | 4 900 000 |  | 4 900 000 | 4 900 000 |
 | 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
@@ -11986,7 +11986,7 @@ industriels au financement des projets de recherche financés sur fonds publics 
 <!-- tableau id=p418-t255 pages=418 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | 439 600 000 |  | 439 600 000 |  |
 | 02 | Nouvelles technologies de l’énergie | 76 251 459 |  | 76 251 459 |  |
@@ -11999,7 +11999,7 @@ industriels au financement des projets de recherche financés sur fonds publics 
 <!-- tableau id=p418-t451 pages=418 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | 439 600 000 |  | 439 600 000 |  |
 | 02 | Nouvelles technologies de l’énergie | 76 251 459 |  | 76 251 459 |  |
@@ -12017,7 +12017,7 @@ industriels au financement des projets de recherche financés sur fonds publics 
 <!-- tableau id=p419-t255 pages=419 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | 414 806 102 |  | 414 806 102 |  |
 | 02 | Nouvelles technologies de l’énergie | 56 693 033 |  | 56 693 033 |  |
@@ -12030,7 +12030,7 @@ industriels au financement des projets de recherche financés sur fonds publics 
 <!-- tableau id=p419-t450 pages=419 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | 415 654 602 |  | 415 654 602 |  |
 | 02 | Nouvelles technologies de l’énergie | 56 693 033 |  | 56 693 033 |  |
@@ -12066,7 +12066,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p421-t254 pages=421 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 230404 | Provision pour reconstitution des gisements d’hydrocarbures | 5 | ε | nc |
 <!-- /tableau -->
@@ -12083,7 +12083,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p422-t236 pages=422 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | 439 600 000 | 439 600 000 |
 | 02 | Nouvelles technologies de l’énergie | 76 251 459 | 76 251 459 |
@@ -12394,7 +12394,7 @@ Comme pour l’indicateur précédent, la réalisation 2005, supérieure aux pr�
 <!-- tableau id=p435-t221 pages=435 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire |  | 439 600 000 | 439 600 000 |  | 439 600 000 | 439 600 000 |
 | 02 | Nouvelles technologies de l’énergie |  | 76 251 459 | 76 251 459 |  | 76 251 459 | 76 251 459 |
@@ -12991,7 +12991,7 @@ OSEO-anvar.
 <!-- tableau id=p459-t255 pages=459 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base | 85 418 950 |  | 85 418 950 |  |
 | 02 | Soutien et diffusion de l’innovation technologique | 55 150 000 | 112 000 000 | 167 150 000 |  |
@@ -13004,7 +13004,7 @@ OSEO-anvar.
 <!-- tableau id=p459-t427 pages=459 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base | 85 418 950 |  | 85 418 950 |  |
 | 02 | Soutien et diffusion de l’innovation technologique | 55 150 000 | 112 000 000 | 167 150 000 |  |
@@ -13022,7 +13022,7 @@ OSEO-anvar.
 <!-- tableau id=p460-t255 pages=460 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base | 82 819 096 |  | 82 819 096 |  |
 | 02 | Soutien et diffusion de l’innovation technologique | 46 650 000 | 182 650 000 | 229 300 000 |  |
@@ -13035,7 +13035,7 @@ OSEO-anvar.
 <!-- tableau id=p460-t426 pages=460 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base | 82 819 096 |  | 82 819 096 |  |
 | 02 | Soutien et diffusion de l’innovation technologique | 46 650 000 | 194 350 000 | 241 000 000 |  |
@@ -13072,7 +13072,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p462-t254 pages=462 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110218 | Réduction d’impôt au titre de la souscription de parts de fonds communs de placement dans l’innovation | 90 | 100 | 100 |
 | 140124 | Exonération des dividendes perçus par l’associé unique d’une société unipersonnelle d’investissement à risque (SUIR) | ε | ε | ε |
@@ -13099,7 +13099,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p463-t131 pages=463 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 320103 | Taxation réduite des plus-values à long terme provenant des cessions de titres de participation et de certaines parts de FCPR et de SCR, et des produits de concession de brevet. Taxation à 0 % sous réserve d’une quote-part de 5 % des plus-values provenant de la cession de certains titres de participation réalisée dans le cadre d’une admission aux négociations sur certains marchés d’instruments financiers | 1600 | 2000 | 2300 |
 <!-- /tableau -->
@@ -13114,7 +13114,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p464-t236 pages=464 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base | 85 418 950 | 85 418 950 |
 | 02 | Soutien et diffusion de l’innovation technologique | 167 150 000 | 167 150 000 |
@@ -13537,7 +13537,7 @@ Précisions méthodologiques : L’effet de levier moyen est calculé en rapport
 <!-- tableau id=p477-t221 pages=477 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base |  | 85 418 950 | 85 418 950 |  | 85 418 950 | 85 418 950 |
 | 02 | Soutien et diffusion de l’innovation technologique |  | 167 150 000 | 167 150 000 |  | 167 150 000 | 167 150 000 |
@@ -14121,7 +14121,7 @@ Le programme « Recherche dans le domaine des transports, de l’équipement et 
 <!-- tableau id=p497-t255 pages=497 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 43 540 370 | 1 651 374 |  | 45 191 744 | 0 |
 | › 01-01 | Réseau génie civil et urbain (RGCU) | 198 706 | 1 651 374 |  | 1 850 080 | 0 |
@@ -14147,7 +14147,7 @@ Le programme « Recherche dans le domaine des transports, de l’équipement et 
 <!-- tableau id=p498-t131 pages=498 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 43 540 370 | 2 112 394 |  | 45 652 764 | 0 |
 | › 01-01 | Réseau génie civil et urbain (RGCU) | 198 706 | 2 112 394 |  | 2 311 100 | 0 |
@@ -14175,7 +14175,7 @@ Le programme « Recherche dans le domaine des transports, de l’équipement et 
 <!-- tableau id=p499-t255 pages=499 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 41 932 890 | 1 651 374 |  | 43 584 264 | 34 000 |
 | › 01-01 | Réseau génie civil et urbain (RGCU) | 198 706 | 1 651 374 |  | 1 850 080 | 34 000 |
@@ -14201,7 +14201,7 @@ Le programme « Recherche dans le domaine des transports, de l’équipement et 
 <!-- tableau id=p500-t131 pages=500 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 41 926 611 | 2 118 672 |  | 44 045 283 | 34 000 |
 | › 01-01 | Réseau génie civil et urbain (RGCU) | 192 427 | 2 118 672 |  | 2 311 099 | 34 000 |
@@ -14252,7 +14252,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p502-t236 pages=502 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 45 191 744 | 45 652 764 |
 | 02 | Recherche et développement dans le domaine de l’aéronautique civile | 262 147 000 | 258 415 000 |
@@ -14482,7 +14482,7 @@ Précisions méthodologiques : Il s’agit du taux de remboursement des avances 
 <!-- tableau id=p512-t221 pages=512 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement |  | 45 191 744 | 45 191 744 |  | 45 652 764 | 45 652 764 |
 | › 01-01 | Réseau génie civil et urbain (RGCU) |  | 1 850 080 | 1 850 080 |  | 2 311 100 | 2 311 100 |
@@ -15227,7 +15227,7 @@ Pour les quatre actions, les mêmes objectifs et indicateurs correspondants ont 
 <!-- tableau id=p537-t255 pages=537 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 20 000 000 |  |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 5 000 000 |  |
@@ -15241,7 +15241,7 @@ Pour les quatre actions, les mêmes objectifs et indicateurs correspondants ont 
 <!-- tableau id=p537-t463 pages=537 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 20 000 000 |  |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 5 000 000 |  |
@@ -15260,7 +15260,7 @@ Pour les quatre actions, les mêmes objectifs et indicateurs correspondants ont 
 <!-- tableau id=p538-t255 pages=538 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 20 000 000 |  |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 5 000 000 |  |
@@ -15274,7 +15274,7 @@ Pour les quatre actions, les mêmes objectifs et indicateurs correspondants ont 
 <!-- tableau id=p538-t463 pages=538 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 20 000 000 |  |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 5 000 000 |  |
@@ -15308,7 +15308,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p540-t236 pages=540 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 20 000 000 | 20 000 000 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 5 000 000 | 5 000 000 |
@@ -15467,7 +15467,7 @@ INDICATEUR 3.1 : Pourcentage de montant total des projets dont bénéficient les
 <!-- tableau id=p546-t221 pages=546 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
@@ -15882,7 +15882,7 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 <!-- tableau id=p559-t255 pages=559 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines |  | 3 151 799 | 1 112 496 | 2 857 076 | 7 121 371 | 40 000 |
 | 02 | Recherche en faveur de la création |  | 1 151 304 |  | 916 608 | 2 067 912 |  |
@@ -15896,7 +15896,7 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 <!-- tableau id=p559-t439 pages=559 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines |  | 3 149 995 | 947 662 | 2 867 739 | 6 965 396 | 40 000 |
 | 02 | Recherche en faveur de la création |  | 1 112 673 |  | 914 475 | 2 027 148 |  |
@@ -15915,7 +15915,7 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 <!-- tableau id=p560-t255 pages=560 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines | 5 312 791 | 3 370 991 | 1 204 000 | 3 092 074 | 12 979 856 | 0 |
 | 02 | Recherche en faveur de la création | 255 842 | 1 246 000 |  | 980 345 | 2 482 187 |  |
@@ -15929,7 +15929,7 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 <!-- tableau id=p560-t439 pages=560 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines | 5 312 791 | 3 376 991 | 1 028 000 | 3 110 852 | 12 828 634 | 365 000 |
 | 02 | Recherche en faveur de la création | 255 842 | 1 207 000 |  | 980 345 | 2 443 187 |  |
@@ -15975,7 +15975,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p562-t236 pages=562 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines | 7 121 371 | 6 965 396 |
 | 02 | Recherche en faveur de la création | 2 067 912 | 2 027 148 |
@@ -16185,7 +16185,7 @@ Précisions méthodologiques : Le périmètre des ressources prises en compte re
 <!-- tableau id=p572-t221 pages=572 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines |  | 7 121 371 | 7 121 371 |  | 6 965 396 | 6 965 396 |
 | 02 | Recherche en faveur de la création |  | 2 067 912 | 2 067 912 |  | 2 027 148 | 2 027 148 |
@@ -16252,7 +16252,7 @@ Une enveloppe pour les mesures catégorielles de 0,2 M€ hors CAS pensions, int
 <!-- tableau id=p574-t247 pages=574 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines |  |
 | 02 | Recherche en faveur de la création |  |
@@ -16858,7 +16858,7 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 <!-- tableau id=p594-t255 pages=594 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 156 657 779 | 44 955 274 | 29 349 444 | 230 962 497 |  |
 | 02 | Recherche, développement et transfert de technologie | 2 277 253 | 32 623 829 | 7 306 400 | 42 207 482 |  |
@@ -16870,7 +16870,7 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 <!-- tableau id=p594-t398 pages=594 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 156 657 779 | 46 555 274 | 29 349 444 | 232 562 497 |  |
 | 02 | Recherche, développement et transfert de technologie | 2 277 253 | 32 913 829 | 8 861 400 | 44 052 482 |  |
@@ -16887,7 +16887,7 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 <!-- tableau id=p595-t255 pages=595 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 145 027 767 | 45 825 195 | 28 971 741 | 219 824 703 |  |
 | 02 | Recherche, développement et transfert de technologie | 15 679 174 | 9 567 139 | 14 891 514 | 40 137 827 |  |
@@ -16899,7 +16899,7 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 <!-- tableau id=p595-t398 pages=595 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 145 027 767 | 46 609 195 | 28 971 741 | 220 608 703 |  |
 | 02 | Recherche, développement et transfert de technologie | 15 679 174 | 9 722 139 | 15 733 514 | 41 134 827 |  |
@@ -16938,7 +16938,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p597-t254 pages=597 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 300201 | Exonération des revenus patrimoniaux des établissements publics scientifiques d’enseignement et d’assistance pour leurs revenus fonciers agricoles et mobiliers | nc | nc | nc |
 <!-- /tableau -->
@@ -16948,7 +16948,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p597-t366 pages=597 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110242 | Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur | 160 | 160 | 165 |
 <!-- /tableau -->
@@ -16965,7 +16965,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p598-t236 pages=598 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 230 962 497 | 232 562 497 |
 | 02 | Recherche, développement et transfert de technologie | 42 207 482 | 44 052 482 |
@@ -17203,7 +17203,7 @@ Précisions méthodologiques : (indicateur en cours de construction)
 <!-- tableau id=p607-t221 pages=607 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 156 657 779 | 74 304 71 | 8 230 962 497 | 156 657 779 | 75 904 718 | 232 562 497 |
 | 02 | Recherche, développement et transfert de technologie | 2 277 253 | 39 930 22 | 9 42 207 482 | 2 277 253 | 41 775 229 | 44 052 482 |
@@ -17311,7 +17311,7 @@ Le coût de ces mesures est estimé à 0,077M€.
 <!-- tableau id=p609-t585 pages=609 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Enseignement supérieur | 2 634 |
 | 02 | Recherche, développement et transfert de technologie | 36 |

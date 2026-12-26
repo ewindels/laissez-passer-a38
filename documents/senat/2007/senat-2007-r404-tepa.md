@@ -2826,7 +2826,7 @@ Redevables concernés par la version du bouclier fiscal introduite en loi de fin
 <!-- tableau id=p116-t142 pages=116 -->
 (nombre de redevables et millions d’euros)
 
-| Déciles de revenu fiscal de référence | Déciles de revenu fiscal de référence | Patrimoine <720.000 | Patrimoine <1.160.000 | Patrimoine <2.300.000 | Patrimoine <3.600.000 | Patrimoine <6.900.000 | Patrimoine <15.000.000 | Patrimoine >15.000.000 | TOTAL |
+| Déciles de revenu fiscal de référence | + | Patrimoine <720.000 | Patrimoine <1.160.000 | Patrimoine <2.300.000 | Patrimoine <3.600.000 | Patrimoine <6.900.000 | Patrimoine <15.000.000 | Patrimoine >15.000.000 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | <5.332 euros | Redevables concernés | 76.521 | 2.439 | 1.710 | 420 | 218 | 27 | 13 | 81.349 |
 |  | Impact budgétaire | 32,52 | 4,17 | 6,97 | 4,71 | 4,91 | 1,44 | 1,59 | 56,30 |

@@ -293,7 +293,7 @@ Source des données : DGEC. Mode de calcul : Nombre de kilomètres de ligne rés
 <!-- tableau id=p017-t254 pages=17 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 03 | Renforcement des réseaux (nouveau) |  | 184 000 000 | 184 000 000 |  |
 | 04 | Extension des réseaux (nouveau) |  | 46 700 000 | 46 700 000 |  |
@@ -309,7 +309,7 @@ Source des données : DGEC. Mode de calcul : Nombre de kilomètres de ligne rés
 <!-- tableau id=p017-t467 pages=17 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 03 | Renforcement des réseaux (nouveau) |  | 184 000 000 | 184 000 000 |  |
 | 04 | Extension des réseaux (nouveau) |  | 46 700 000 | 46 700 000 |  |
@@ -330,7 +330,7 @@ Source des données : DGEC. Mode de calcul : Nombre de kilomètres de ligne rés
 <!-- tableau id=p018-t255 pages=18 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aides pour l’électrification rurale |  | 367 600 000 | 367 600 000 |  |
 | 02 | Fonction support | 1 400 000 |  | 1 400 000 |  |
@@ -342,7 +342,7 @@ Source des données : DGEC. Mode de calcul : Nombre de kilomètres de ligne rés
 <!-- tableau id=p018-t385 pages=18 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aides pour l’électrification rurale |  | 367 600 000 | 367 600 000 |  |
 | 02 | Fonction support | 1 400 000 |  | 1 400 000 |  |
@@ -377,7 +377,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p020-t221 pages=20 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 | Renforcement des réseaux |  | 184 000 000 | 184 000 000 |  | 184 000 000 | 184 000 000 |
 | 04 | Extension des réseaux |  | 46 700 000 | 46 700 000 |  | 46 700 000 | 46 700 000 |
@@ -724,7 +724,7 @@ Explication des valeurs cibles : Le calcul est effectué sur la base des donnée
 <!-- tableau id=p030-t254 pages=30 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 02 | Sites isolés (nouveau) | 4 920 000 |  |
 | 03 | Installations de proximité en zone non interconnectée (nouveau) |  |  |
@@ -739,7 +739,7 @@ Explication des valeurs cibles : Le calcul est effectué sur la base des donnée
 <!-- tableau id=p030-t446 pages=30 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 02 | Sites isolés (nouveau) | 4 920 000 |  |
 | 03 | Installations de proximité en zone non interconnectée (nouveau) |  |  |
@@ -802,7 +802,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p033-t221 pages=33 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Sites isolés |  | 4 920 000 | 4 920 000 |  | 4 920 000 | 4 920 000 |
 | 03 | Installations de proximité en zone non interconnectée |  |  |  |  |  |  |

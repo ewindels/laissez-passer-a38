@@ -332,7 +332,7 @@ Les dépenses de la mission ont progressé de 2,36 % en AE et de 1,75 % en CP.
 <!-- tableau id=p016-t318 pages=16 -->
 Tableau n°3 :  évolution des dépenses en AE et CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) › Exécution 2012 | Autorisations d'engagement (AE) › Exécution 2013 | Autorisations d'engagement (AE) › Evolution |
+| Programmes | + | Autorisations d'engagement (AE) › Exécution 2012 | Autorisations d'engagement (AE) › Exécution 2013 | Autorisations d'engagement (AE) › Evolution |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 310,51 | 18 748,28 | 2,39% |
 | n°141 | 2nd degré public | 29 550,03 | 29 880,95 | 1,12% |
@@ -520,7 +520,7 @@ Le tableau ci-dessous fournit le détail des mouvements de fongibilité asymétr
 <!-- tableau id=p024-t342 pages=24 -->
 Tableau n°5 : Mouvements de fongibilité asymétrique réalisés en 2013 (en euros)
 
-| Programme | Programme | Montant | Motif |
+| Programme | + | Montant | Motif |
 | --- | --- | --- | --- |
 | n°140 | 1er degré public | 60 000 | Rémunération d'un enseignant détaché auprès de la Fondation pour l'éducation à la science. |
 | + |  | 86 400 | Rémunération des 120 étudiants ayant participé à l'étude sur la maîtrise de la langue et des apprentissages fondamentaux menée par l'ENS de Lyon |

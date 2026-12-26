@@ -359,7 +359,7 @@ de France et la consolidation du site de repli en province ; – la rénovation 
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI 2010 | 42 324 000 000 | 42 324 000 000 |
 | + |  | Consommation 2010 | 40 502 089 493 |  |
@@ -378,7 +378,7 @@ de France et la consolidation du site de repli en province ; – la rénovation 
 <!-- tableau id=p018-t486 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI 2010 | 42 324 000 000 | 42 324 000 000 |
 | + |  | Consommation 2010 | 40 502 089 493 |  |
@@ -402,7 +402,7 @@ de France et la consolidation du site de repli en province ; – la rénovation 
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI 2009 | 42 917 000 000 | 42 917 000 000 |
 | + |  | Consommation 2009 | 37 623 066 885 | 37 623 066 885 |
@@ -418,7 +418,7 @@ de France et la consolidation du site de repli en province ; – la rénovation 
 <!-- tableau id=p019-t441 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI 2009 | 42 917 000 000 | 42 917 000 000 |
 | + |  | Consommation 2009 | 37 623 066 885 | 37 623 066 885 |
@@ -439,7 +439,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p020-t377 pages=20 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Dette négociable | 40 502 089 492 |
 | 02 | Dette non négociable | 1 162 416 |
@@ -520,7 +520,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | 40 502 089 493 | 40 502 089 493 | 40 508 661 088 | 40 502 089 492 | 40 508 661 087 |
 | 02 | Dette non négociable | 1 162 416 | 1 162 416 | 1 162 416 | 1 162 416 | 1 162 416 |
@@ -874,7 +874,7 @@ Sont ici répertoriés les incidents liés aux systèmes impliqués dans les op�
 <!-- tableau id=p035-t221 pages=35 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dette négociable | Prévision LFI |  | 42 324 000 000 | 42 324 000 000 |  | 42 324 000 000 | 42 324 000 000 |
 | + |  | Consommation |  | 40 502 089 493 | 40 502 089 493 |  | 40 502 089 493 | 40 502 089 493 |
@@ -1630,7 +1630,7 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 55 -->
 
 <!-- tableau id=p055-t154 pages=55 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
 | --- | --- | --- |
 |  | OBJECTIF 1 | Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, |
 | › notamment en maintenant une dispersion suffisante des catégories de risques garantis |  |  |
@@ -1656,7 +1656,7 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- tableau id=p056-t254 pages=56 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2010 | 26 200 000 | 26 200 000 |
@@ -1690,7 +1690,7 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- tableau id=p057-t254 pages=57 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2010 | 26 200 000 | 26 200 000 |
@@ -1726,7 +1726,7 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- tableau id=p058-t255 pages=58 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2009 | 25 200 000 | 25 200 000 |
@@ -1758,7 +1758,7 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- tableau id=p059-t254 pages=59 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2009 | 25 200 000 | 25 200 000 |
@@ -1792,7 +1792,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p060-t377 pages=60 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Agriculture et environnement | 0 |
 | 02 | Soutien au domaine social, logement, santé | 58 343 679 |
@@ -1878,7 +1878,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p063-t236 pages=63 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  |  |  | 0 | 0 |
 | 02 | Soutien au domaine social, logement, santé | 25 295 429 | 25 295 429 | 25 295 429 | 58 343 679 | 58 343 679 |
@@ -2074,7 +2074,7 @@ En flux, le nombre de dossiers pris en garantie a diminué de 7% mais le nombre 
 <!-- tableau id=p070-t221 pages=70 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI |  | 26 200 000 | 26 200 000 |  | 26 200 000 | 26 200 000 |
@@ -2615,7 +2615,7 @@ Le secteur de l’assurance en général et de l’assurance vie en particulier 
 <!-- tableau id=p087-t255 pages=87 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | Prévision LFI 2009 | 1 000 000 | 1 156 200 000 | 1 157 200 000 | 1 157 200 000 |
 | + |  | Consommation 2009 | 690 646 | 1 155 750 038 |  | 1 156 440 684 |
@@ -2630,7 +2630,7 @@ Le secteur de l’assurance en général et de l’assurance vie en particulier 
 <!-- tableau id=p087-t418 pages=87 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | Prévision LFI 2009 | 1 000 000 | 1 156 200 000 | 1 157 200 000 | 1 157 200 000 |
 | + |  | Consommation 2009 | 690 646 | 1 155 750 038 |  | 1 156 440 684 |
@@ -2650,7 +2650,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p088-t377 pages=88 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Épargne logement | 18 729 343 |
 | 02 | Instruments de financement du logement | 5 007 993 |
@@ -2734,7 +2734,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p091-t342 pages=91-94 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (29)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120108 | Exonération des sommes versées au titre de la participation, de l’intéressement et de l’abondement aux plans d’épargne salariale | 1 400 | 1 000 | 1 400 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2896,7 +2896,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (29)
 <!-- tableau id=p095-t137 pages=95 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120508 | Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire (PERP) au titre de la primo-accession à la propriété de la résidence principale lors de la retraite | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -2915,7 +2915,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p096-t236 pages=96 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 332 453 981 | 1 332 454 006 | 1 336 007 649 | 18 729 343 | 22 282 986 |
 | 02 | Instruments de financement du logement | 5 007 993 | 5 007 993 | 5 007 993 | 5 007 993 | 5 007 993 |
@@ -3607,7 +3607,7 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- tableau id=p120-t255 pages=120 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -3622,7 +3622,7 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- tableau id=p120-t395 pages=120 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -3703,7 +3703,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p123-t236 pages=123 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 204 104 500 | 204 104 500 | 204 104 500 |  |  |
 | Total |  | 204 104 500 | 204 104 500 | 204 104 500 |  |  |

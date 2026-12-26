@@ -173,7 +173,7 @@ Simple et rapide, sans plafond autre que les crédits ouverts au sein des progra
 <!-- tableau id=p010-t341 pages=10 -->
 Tableau n° 1 : exécution 2018 et programmation 2019 de la mission Crédits non répartis
 
-| En M€ | En M€ | PLF 2018 | LFI 2018 | Exéc. 2018 | PLF 2019 | LFI 2019 |
+| En M€ | + | PLF 2018 | LFI 2018 | Exéc. 2018 | PLF 2019 | LFI 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 290,5 | 0 | 0 | 79 | 52,75 |
 | Prog. 551 |  |  |  |  |  |  |

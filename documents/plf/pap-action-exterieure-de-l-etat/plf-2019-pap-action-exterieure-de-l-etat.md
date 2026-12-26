@@ -1735,7 +1735,7 @@ CONTRIBUTIONS EUROPÉENNES total 42 905 332
 Les contributions aux organisations internationales à vocation européenne s'élèveront à 42,9 M€ en 2019. La variation observée de + 4,5 % par rapport à la LFI 2018 est due à la hausse du budget du Conseil de l’Europe, notamment les dépenses structurellement dynamiques liées au paiement des retraites, ainsi qu’au moindre volume de reliquats des contributions des années antérieures dans un contexte de trésorerie tendu résultant des arriérés de paiement de la Russie et de la décision de la Turquie de renoncer à son statut de « grand contributeur. Il a été également tenu compte du fait que la France exercera la présidence du Conseil de l'Europe en 2019.
 
 <!-- tableau id=p052-t222 pages=52 -->
-| Crédits affectés aux différentes organisations, en € | Crédits affectés aux différentes organisations, en € | AE = CP |
+| Crédits affectés aux différentes organisations, en € | + | AE = CP |
 | --- | --- | --- |
 | CE | Conseil de l'Europe | 38 405 332 |
 | AFETI | Expertise France (Agence Française d’Expertise Technique Internationale) | 1 200 000 |

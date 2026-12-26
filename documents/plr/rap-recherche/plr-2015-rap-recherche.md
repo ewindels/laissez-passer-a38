@@ -4569,7 +4569,7 @@ En particulier, les montants de subventions, de transfert et de dotations en fon
 <!-- tableau id=p127-t152 pages=127 -->
 Le montant total des crédits versés par la DGESIP aux opérateurs de l'État s'établit à 12 milliards d'euros répartis comme suit :
 
-| en milliers d'euros | en milliers d'euros | AE | CP |
+| en milliers d'euros | + | AE | CP |
 | --- | --- | --- | --- |
 |  | Subventions pour charges de service public versées par le P150 | 11 804 048 | 11 814 450 |
 |  | Subventions pour charges de service public versées par le P231 | 38 167 | 38 167 |

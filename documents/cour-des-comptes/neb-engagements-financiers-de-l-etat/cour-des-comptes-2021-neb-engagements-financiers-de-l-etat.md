@@ -1455,7 +1455,7 @@ Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécutio
 <!-- tableau id=p074-t214 pages=74 -->
 Annexe n° 3 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
 
-| Indicateur | Indicateur | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Réalisé 2020 | Réalisé 2021 |
+| Indicateur | + | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Réalisé 2020 | Réalisé 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |  |  |  |  |  |  |  |  |  |  |
 | › 1.1 | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (stock) | 2,83 | 2,71 | 3,04 | 3,43 | 2,87 | 2,76 | 2,74 | 2,67 | 2,77 |
@@ -1484,7 +1484,7 @@ Annexe n° 3 : Indicateurs de performance du programme 114 « Appels en garantie
 <!-- tableau id=p075-t211 pages=75 -->
 Annexe n° 4 : Indicateurs de performance du programme 145 -Épargne
 
-| Indicateur | Indicateur | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Réalisé 2020 | Prév. 2021 |
+| Indicateur | + | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Réalisé 2020 | Prév. 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n° 1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne |  |  |  |  |  |  |  |  |  |  |  |
 | 1.1 | Montant de l’exonération d’impôt sur le revenu et de prélèvements sociaux du livret A et du LDD (M€) | 1 635 | 1 730 | 1523 | 1189 | 914 | 951 | 842* | 709 | 739 | 548** |

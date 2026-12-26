@@ -186,7 +186,7 @@ Précision méthodologique : cet indicateur correspond à la moyenne, pondérée
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p010-t244 pages=10 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198 | Régimes sociaux et de retraite des transports terrestres | 3 877 046 488 | 4 080 200 000 |  | 3 876 757 761 | 4 080 200 000 |  |
 | › 03 | Régime de retraite du personnel de la SNCF | 3 189 560 296 | 3 359 100 000 |  | 3 189 312 463 | 3 359 100 000 |  |
@@ -308,7 +308,7 @@ Le programme « Régimes sociaux et de retraite des transports terrestres » est
 <!-- tableau id=p016-t254 pages=16 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | 3 359 100 000 |  |
 | 04 | Régime de retraite du personnel de la RATP | 552 000 000 |  |
@@ -321,7 +321,7 @@ Le programme « Régimes sociaux et de retraite des transports terrestres » est
 <!-- tableau id=p016-t413 pages=16 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | 3 359 100 000 |  |
 | 04 | Régime de retraite du personnel de la RATP | 552 000 000 |  |
@@ -339,7 +339,7 @@ Le programme « Régimes sociaux et de retraite des transports terrestres » est
 <!-- tableau id=p017-t255 pages=17 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | 3 189 560 296 |  |
 | 04 | Régime de retraite du personnel de la RATP | 526 286 192 |  |
@@ -352,7 +352,7 @@ Le programme « Régimes sociaux et de retraite des transports terrestres » est
 <!-- tableau id=p017-t413 pages=17 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | 3 189 312 463 |  |
 | 04 | Régime de retraite du personnel de la RATP | 526 245 298 |  |
@@ -386,7 +386,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | 3 359 100 000 | 3 359 100 000 |
 | 04 | Régime de retraite du personnel de la RATP | 552 000 000 | 552 000 000 |
@@ -727,7 +727,7 @@ Un système de comptage automatique permet de fournir des données fiables depui
 <!-- tableau id=p029-t221 pages=29 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF |  | 3 359 100 000 | 3 359 100 000 |  | 3 359 100 000 | 3 359 100 000 |
 | 04 | Régime de retraite du personnel de la RATP |  | 552 000 000 | 552 000 000 |  | 552 000 000 | 552 000 000 |
@@ -1023,7 +1023,7 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 <!-- tableau id=p039-t254 pages=39 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 12 206 000 | 837 072 092 | 849 278 092 |  |
 | 03 | Action sanitaire et sociale des marins | 1 108 000 | 6 070 000 | 7 178 000 |  |
@@ -1035,7 +1035,7 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 <!-- tableau id=p039-t392 pages=39 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 12 206 000 | 837 072 092 | 849 278 092 |  |
 | 03 | Action sanitaire et sociale des marins | 1 108 000 | 6 070 000 | 7 178 000 |  |
@@ -1052,7 +1052,7 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 <!-- tableau id=p040-t255 pages=40 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 10 208 279 | 779 120 000 | 789 328 279 |  |
 | 03 | Action sanitaire et sociale des marins | 670 000 | 7 280 000 | 7 950 000 |  |
@@ -1064,7 +1064,7 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 <!-- tableau id=p040-t393 pages=40 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 10 208 279 | 779 120 000 | 789 328 279 |  |
 | 03 | Action sanitaire et sociale des marins | 670 000 | 7 280 000 | 7 950 000 |  |
@@ -1098,7 +1098,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p042-t236 pages=42 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 849 278 092 | 849 278 092 |
 | 03 | Action sanitaire et sociale des marins | 7 178 000 | 7 178 000 |
@@ -1337,7 +1337,7 @@ Le taux de recouvrement (à 3 mois et à 1 an) est apprécié par rapport aux é
 <!-- tableau id=p049-t221 pages=49 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins |  | 849 278 092 | 849 278 092 |  | 849 278 092 | 849 278 092 |
 | 03 | Action sanitaire et sociale des marins |  | 7 178 000 | 7 178 000 |  | 7 178 000 | 7 178 000 |
@@ -1859,7 +1859,7 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- tableau id=p063-t254 pages=63 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines |  | 1 371 580 000 | 1 371 580 000 |  |
 | 02 | Régime de retraite de la SEITA |  | 55 500 000 | 55 500 000 |  |
@@ -1877,7 +1877,7 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- tableau id=p063-t519 pages=63 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines |  | 1 371 580 000 | 1 371 580 000 |  |
 | 02 | Régime de retraite de la SEITA |  | 55 500 000 | 55 500 000 |  |
@@ -1900,7 +1900,7 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- tableau id=p064-t255 pages=64 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 1 209 000 000 |  |
 | 02 | Régime de retraite de la SEITA | 139 420 000 |  |
@@ -1918,7 +1918,7 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- tableau id=p064-t520 pages=64 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 1 209 000 000 |  |
 | 02 | Régime de retraite de la SEITA | 139 420 000 |  |
@@ -1958,7 +1958,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p066-t236 pages=66 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 1 371 580 000 | 1 371 580 000 |
 | 02 | Régime de retraite de la SEITA | 55 500 000 | 55 500 000 |
@@ -2137,7 +2137,7 @@ Dans ces conditions de démographie et de localisation, le nombre de trop-versé
 <!-- tableau id=p073-t221 pages=73 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
 | 02 | Régime de retraite de la SEITA |  | 55 500 000 | 55 500 000 |  | 55 500 000 | 55 500 000 |

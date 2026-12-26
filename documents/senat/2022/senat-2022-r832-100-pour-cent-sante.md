@@ -1860,7 +1860,7 @@ L’année 2022 voit le lancement d’une offre destinée aux chirurgiens-dentis
 <!-- tableau id=p101-t189 pages=101 -->
 Tableau n° 22 : écart de pénétration du panier 100 % santé par rapport aux prévisions
 
-| Secteur | Secteur | 2019 | 2020 | 2021 |
+| Secteur | + | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
 |  | Prévision | 32 % | 38 % | 46 % |
 | › Audio | Réalisation | 13 % | 12 % | 39 % |

@@ -2840,7 +2840,7 @@ Source: Site OCDE/ CAD 2a et DG Trésor (*les données 2017 sont en cours de val
 <!-- tableau id=p100-t298 pages=100 -->
 Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
 
-| PMA : APD nette en millions d'euros | PMA : APD nette en millions d'euros | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
+| PMA : APD nette en millions d'euros | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total | 712 | 738 | 718 | 696 | 650 | 646 | 671 |
 |  | Dons hors annulation |  |  |  |  |  |  |  |
@@ -2883,7 +2883,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 <!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES 101 DPT -->
 
 <!-- tableau id=p101-t114 pages=101 -->
-| PRITS: APD nette en millions d'euros | PRITS: APD nette en millions d'euros | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
+| PRITS: APD nette en millions d'euros | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total | 692 | 722 | 703 | 691 | 639 | 641 | 665 |
 |  | Dons hors annulation |  |  |  |  |  |  |  |

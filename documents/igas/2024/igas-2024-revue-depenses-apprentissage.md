@@ -1070,7 +1070,7 @@ Toutefois, il apparait pertinent de moduler le montant du ticket modérateur sel
 <!-- tableau id=p036-t089 pages=36 -->
 Tableau 6 : Scénarios de modulation du ticket modérateur du CPF
 
-| Scénarios | Scénarios | Économie projetée |
+| Scénarios | + | Économie projetée |
 | --- | --- | --- |
 | 50 € Ticket modérateur universel à | Ticket modérateur de 50 € pour un taux de chute de 10 %, les demandeurs d’emplois (DE) étant exonérés | 192 M€ |
 | › type de formation Ticket modérateur selon le | Ticket modérateur de 30€ sur les formations RS/RNCP et de 80€ sur les autres formations (taux de chute à 10 %), avec exonérations des DE | 193 M€ |

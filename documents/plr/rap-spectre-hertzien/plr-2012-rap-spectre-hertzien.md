@@ -254,7 +254,7 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 <!-- tableau id=p017-t254 pages=17 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 | 0 |
 | Total des AE prévues en LFI |  | 0 | 0 |
@@ -269,7 +269,7 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 <!-- tableau id=p017-t439 pages=17 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 | 0 |
 | Total des CP prévus en LFI |  | 0 | 0 |
@@ -289,7 +289,7 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 <!-- tableau id=p018-t255 pages=18 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 | 0 |
 | Total des AE prévues en LFI |  | 0 | 0 |
@@ -301,7 +301,7 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 <!-- tableau id=p018-t395 pages=18 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 | 0 |
 | Total des CP prévus en LFI |  | 0 | 0 |
@@ -391,7 +391,7 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI 2011 | 324 248 680 | 349 627 475 | 673 876 155 | 673 876 155 |
 | + |  | Consommation 2011 | 11 102 530 | 32 000 000 |  | 43 102 530 |
@@ -406,7 +406,7 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- tableau id=p022-t418 pages=22 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI 2011 | 324 248 680 | 349 627 475 | 673 876 155 | 673 876 155 |
 | + |  | Consommation 2011 | 11 102 530 | 32 000 000 |  | 43 102 530 |

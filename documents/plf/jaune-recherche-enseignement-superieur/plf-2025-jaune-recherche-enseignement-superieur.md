@@ -7251,7 +7251,7 @@ La plus forte progression constatée concerne les établissements RCE, dont le t
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 229 -->
 
 <!-- tableau id=p229-t115 pages=229 -->
-| Année de l'enquête › Date d'observation des effectifs | Année de l'enquête › Date d'observation des effectifs | 2020 › 01/01/2019 | 2021 › 31/12/2020 | 2022 › 31/12/2021 | 2023 › 31/12/2022 | 2024 › 31/12/2023 |
+| Année de l'enquête › Date d'observation des effectifs | + | 2020 › 01/01/2019 | 2021 › 31/12/2020 | 2022 › 31/12/2021 | 2023 › 31/12/2022 | 2024 › 31/12/2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'emploi direct | Etablissements RCE* | 3,64 % | 3,82 % | 3,95% | 4,20% | 4,51% |
 | › | Etablissements non RCE Titre 2 (DOETH ministérielle)** | 2,99 % | 3,65 % | 4,21% | 4,14% | 4,21% |

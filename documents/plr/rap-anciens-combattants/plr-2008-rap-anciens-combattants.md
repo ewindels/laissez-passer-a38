@@ -301,7 +301,7 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 <!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | Prévision LFI 2008 | 127 107 281 | 27 997 025 | 1 140 000 | 45 000 |  | 156 289 306 | 156 511 106 |
 | + |  | Consommation 2008 | 125 384 123 | 21 121 148 | 92 773 | 45 000 |  | 146 643 044 |  |
@@ -327,7 +327,7 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 <!-- tableau id=p016-t550 pages=16 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | Prévision LFI 2008 | 127 107 281 | 28 680 013 | 180 000 | 45 000 |  | 156 012 294 | 156 234 094 |
 | + |  | Consommation 2008 | 125 384 123 | 26 917 513 | 113 700 | 45 000 |  | 152 460 336 |  |
@@ -358,7 +358,7 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 <!-- tableau id=p017-t181 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | Prévision LFI 2007 | 126 336 153 | 37 994 502 | 203 400 | 45 000 |  | 164 579 055 | 165 031 055 |
 | + |  | Consommation 2007 | 127 692 117 | 33 366 978 | 38 690 | 45 000 |  |  | 161 142 785 |
@@ -377,7 +377,7 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 <!-- tableau id=p017-t392 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | Prévision LFI 2007 | 126 336 153 | 31 164 502 | 203 400 | 45 000 |  | 157 749 055 | 158 201 055 |
 | + |  | Consommation 2007 | 127 692 117 | 29 344 949 | 64 787 | 45 000 |  |  | 157 146 853 |
@@ -401,7 +401,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p018-t377 pages=18 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 153 300 537 |
 | 02 | Politique de mémoire | 8 764 963 |
@@ -584,7 +584,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 146 643 044 | 152 460 336 | 169 218 788 | 153 300 537 | 195 183 387 |
 | 02 | Politique de mémoire | 10 084 197 | 9 685 557 | 9 685 557 | 8 764 963 | 8 764 963 |
@@ -781,7 +781,7 @@ La réalisation de l'objectif est mesurée par l'évolution du rapport entre les
 <!-- tableau id=p029-t221 pages=29 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | Prévision LFI | 127 107 281 | 29 182 025 | 156 511 106 | 127 107 281 | 28 905 013 | 156 234 094 |
 | + |  | Consommation | 125 384 123 | 21 258 921 | 146 643 044 | 125 384 123 | 27 076 213 | 152 460 336 |
@@ -1002,7 +1002,7 @@ Le calcul du glissement-vieillesse-technicité (GVT) fait actuellement l’objet
 <!-- tableau id=p033-t352 pages=33 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Journée d’appel de préparation à la défense | 2 750 | 2 623 |
@@ -1265,7 +1265,7 @@ Titre 3 Titre 5 Titre 6 Total (hors T2) : 36,98 M€
 <!-- tableau id=p039-t513 pages=39 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 6,9 | 12,2 | 19,0 |
 | › | PLR (b) | 1,2 | 12,7 | 13,9 |
@@ -1583,7 +1583,7 @@ AE CP
 <!-- tableau id=p047-t511 pages=47 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagements 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagements 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,00 | 1,14 | 1,14 |
 | › | PLR (b) | 0,02 | 0,10 | 0,12 |
@@ -1826,7 +1826,7 @@ AE CP
 <!-- tableau id=p054-t161 pages=54 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 2,31 | 3,81 | 6,12 |
 | › | PLR (b) | 0,77 | 1,89 | 2,66 |
@@ -2026,7 +2026,7 @@ En AE
 <!-- tableau id=p059-t344 pages=59 -->
 EN CP
 
-| Catégorie de coûts | Catégorie de coûts | LFI | Consommation | Ecart Consommation/ LFI | volume | Unité d’œuvre | Ratio |
+| Catégorie de coûts | + | LFI | Consommation | Ecart Consommation/ LFI | volume | Unité d’œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Frais de communication, documentation et relations publiques | Relations publiques : frais de représentation et de manifestation | 354 959 | 63 044 | - 291 915 | 5 | Nombre d’évèneme nts | 12 609 |
 | › | Production |  |  |  |  |  |  |
@@ -2169,7 +2169,7 @@ AE CP
 <!-- tableau id=p063-t161 pages=63 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 4,44 | 5,99 | 10,43 |
 | › | PLR (b) | 0,00 | 9,70 | 9,70 |
@@ -2394,7 +2394,7 @@ AE CP
 <!-- tableau id=p069-t161 pages=69 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagements 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagements 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,14 | 1,21 | 1,35 |
 | › | PLR (b) | 0,40 | 0,99 | 1,40 |
@@ -2717,7 +2717,7 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 <!-- tableau id=p080-t232 pages=80 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | Prévision LFI 2008 |  |  |  | 2 741 000 000 | 2 741 000 000 | 2 741 000 000 |
 | + |  | Consommation 2008 |  |  |  | 2 701 500 000 | 2 701 500 000 |  |
@@ -2770,7 +2770,7 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 <!-- tableau id=p081-t231 pages=81 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | Prévision LFI 2008 |  |  |  | 2 741 000 000 | 2 741 000 000 | 2 741 000 000 |
 | + |  | Consommation 2008 |  |  |  | 2 701 500 000 | 2 701 500 000 |  |
@@ -2825,7 +2825,7 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 <!-- tableau id=p082-t255 pages=82 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | Prévision LFI 2007 |  |  |  | 2 814 000 000 | 2 814 000 000 | 2 814 000 000 |
 | + |  | Consommation 2007 |  |  |  | 2 811 756 000 |  | 2 811 756 000 |
@@ -2875,7 +2875,7 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 <!-- tableau id=p083-t254 pages=83 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | Prévision LFI 2007 |  |  |  | 2 814 000 000 | 2 814 000 000 | 2 814 000 000 |
 | + |  | Consommation 2007 |  |  |  | 2 811 756 000 |  | 2 811 756 000 |
@@ -2927,7 +2927,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p084-t377 pages=84 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Administration de la dette viagère | 2 701 497 143 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 212 453 621 |
@@ -3098,7 +3098,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p088-t256 pages=88 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération de la retraite du combattant, des pensions militaires d’invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l’allocation de reconnaissance servie aux anciens membres des formations supplétives de l’armée française en | 250 | 270 | 250 |
 |  | Algérie (harkis) et à leurs veuves |  |  |  |
@@ -3138,7 +3138,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p089-t236 pages=89 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 2 701 500 000 | 2 701 500 000 | 2 721 042 608 | 2 701 497 143 | 2 727 552 126 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 223 412 351 | 223 389 401 | 249 961 949 | 212 453 621 | 247 832 093 |
@@ -3419,7 +3419,7 @@ L’objectif de performance fixé à l’institution nationale des Invalides (IN
 <!-- tableau id=p097-t221 pages=97 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action | + |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | Prévision LFI |  | 2 741 000 000 | 2 741 000 000 |  | 2 741 000 000 | 2 741 000 000 |
 | + |  | Consommation |  | 2 701 500 000 | 2 701 500 000 |  | 2 701 500 000 | 2 701 500 000 |
@@ -3620,7 +3620,7 @@ Le calcul du glissement-vieillesse-technicité (GVT) fait actuellement l’objet
 <!-- tableau id=p101-t162 pages=101 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 04 | Entretien des lieux de mémoire | 273 | 248 |
@@ -3828,7 +3828,7 @@ Effectifs RC Effectifs PMI
 <!-- tableau id=p106-t156 pages=106 -->
 BILAN FIN 2008  (Données d’exécution arrêtées à la date du 6 mars 2009
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,7 | 2,6 | 3,3 |
 | › | PLR (b) | 0,7 | 1,4 | 2,1 |
@@ -4541,7 +4541,7 @@ LFI
 <!-- tableau id=p120-t602 pages=120 -->
 EN CP
 
-| Type de prestation | Type de prestation | LFI | Consommation | Écart consommation/ LFI | Volume | Unité d'œuvre | Ratio |
+| Type de prestation | + | LFI | Consommation | Écart consommation/ LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Allocations diverses | 35 000 | 3 794 | -31 206 | NC | Nombre de bénéficiaires | NC |
 | › Interventions | Frais de pèlerinage | 200 224 | 99 144 | -101 081 | 394 | Nombre de bénéficiaires | 251,63 |
@@ -4628,7 +4628,7 @@ AE CP
 <!-- tableau id=p122-t476 pages=122 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,70 | 2,60 | 3,30 |
 | › | PLR (b) | 0,70 | 1,43 | 2,13 |
@@ -4638,7 +4638,7 @@ BILAN FIN 2008
 <!-- /tableau -->
 
 <!-- tableau id=p122-t563 pages=122 -->
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,70 | 2,60 | 3,30 |
 | › | PLR (b) | 0,70 | 1,43 | 2,13 |
@@ -5329,7 +5329,7 @@ L’objectif prioritaire pour l’année 2008 a été de régler les dossiers av
 <!-- tableau id=p141-t254 pages=141 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2008 | 2 590 000 | 289 910 | 89 599 225 | 92 479 135 | 92 479 135 |
 | + |  | Consommation 2008 | 2 000 650 | -4 458 268 | 88 208 673 | 85 751 055 |  |
@@ -5347,7 +5347,7 @@ L’objectif prioritaire pour l’année 2008 a été de régler les dossiers av
 <!-- tableau id=p141-t483 pages=141 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2008 | 2 590 000 | 289 910 | 94 317 225 | 97 197 135 | 97 197 135 |
 | + |  | Consommation 2008 | 2 000 650 | 187 619 | 88 208 673 | 90 396 942 |  |
@@ -5370,7 +5370,7 @@ L’objectif prioritaire pour l’année 2008 a été de régler les dossiers av
 <!-- tableau id=p142-t255 pages=142 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2007 | 2 570 000 | 315 000 | 85 956 700 | 88 841 700 | 88 841 700 |
 | + |  | Consommation 2007 | 1 955 014 | -4 609 747 | 83 034 196 |  | 80 379 463 |
@@ -5385,7 +5385,7 @@ L’objectif prioritaire pour l’année 2008 a été de régler les dossiers av
 <!-- tableau id=p142-t445 pages=142 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2007 | 2 570 000 | 315 000 | 88 956 700 | 91 841 700 | 91 841 700 |
 | + |  | Consommation 2007 | 1 955 014 | 189 169 | 83 034 196 |  | 85 178 379 |
@@ -5405,7 +5405,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p143-t377 pages=143 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 53 540 549 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 26 555 215 |
@@ -5496,7 +5496,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p146-t236 pages=146 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 85 751 055 | 90 396 942 | 91 379 132 | 53 540 549 | 54 519 699 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 48 504 356 | 48 504 356 | 48 704 356 | 26 555 215 | 26 755 215 |
@@ -5662,7 +5662,7 @@ Le délai de transmission des recommandations par la CIVS est stable. Le délai 
 <!-- tableau id=p152-t162 pages=152 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 41 | 32 |

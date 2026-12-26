@@ -1430,7 +1430,7 @@ ANNEXES
 <!-- tableau id=p067-t150 pages=67 -->
 taux d’exécution des crédits disponibles
 
-| En M€ | En M€ | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Taux de conso. | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de conso. |
+| En M€ | + | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Taux de conso. | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de conso. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 1 340,2 | 1 217,5 | 90,8% | 3180,4 | 2811,6 | 88,4% |
 | › P110 | CP | 1 479,7 | 1 453,2 | 98,2% | 1850,5 | 1801,7 | 97,4% |

@@ -1470,7 +1470,7 @@ ANNEXE : ETATS FINANCIERS DE L’ETAT EN 2008 75
 <!-- tableau id=p083-t209 pages=83 -->
 \353. Le compte de résultat de 2008 : Tableau des charges nettes.
 
-| En millions € | En millions € | 2008 | 2007 | 2006 |
+| En millions € | + | 2008 | 2007 | 2006 |
 | --- | --- | --- | --- | --- |
 |  | Charges de personnel | 132 692 | 131 762 | 126 454 |
 | › CHARGES DE FONCTIONNEMENT NETTES | Achats, variations de stocks et prestations externes | 18 751 | 18 203 | 17 138 |

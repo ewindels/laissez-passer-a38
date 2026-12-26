@@ -292,7 +292,7 @@ PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19
 <!-- tableau id=p019-t195 pages=19 -->
 Tableau n° 1 : Les recettes du CAS PFE en 2020 – en M€
 
-| Opérations relevant du périmètre APE | Opérations relevant du périmètre APE |  |
+| Opérations relevant du périmètre APE | + |  |
 | --- | --- | --- |
 | Budget général (P. 358) | Augmentation de capital de la SNCF | 4 050,0 |
 |  | Avance en compte courant Air France KLM et |  |

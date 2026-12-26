@@ -803,7 +803,7 @@ L’exécution de la mission Sécurités en 2017 a été marquée par la fin du 
 <!-- tableau id=p039-t374 pages=39 -->
 2017
 
-| En CP et en M€ | En CP et en M€ | PLAT › T2* | PLAT › HT2 | PDS › T2* | PDS › HT2 | PSP › T2* | PSP › HT2 |
+| En CP et en M€ | + | PLAT › T2* | PLAT › HT2 | PDS › T2* | PDS › HT2 | PSP › T2* | PSP › HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | P161 | / | / | 1,2 | 31,8 |  | / |
 | › Crédits fléchés pour 2017 | P152 | 4,2 | 5,1 | / | 60,0 |  | 71,8 |
@@ -931,7 +931,7 @@ Le plafond d’emplois de la mission Sécurités exécuté, de 249 451 ETPT, res
 <!-- tableau id=p043-t372 pages=43 -->
 Tableau n° 19 : Évolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2015 | 2016 | 2017 |
+| En ETPT | + | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 97 215 | 99 790 | 100 192 |
 |  | P 176 | 145 197 | 147 076 | 149 079 |

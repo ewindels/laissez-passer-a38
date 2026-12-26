@@ -3603,7 +3603,7 @@ LES DÉPENSES DE L’ÉTAT EN 2013 155
 <!-- tableau id=p155-t191 pages=155 -->
 Exemples d’écarts entre prévision et exécution des schémas d’emplois
 
-| Exemples de mission* | Exemples de mission* | Schémas d’emplois › LFI | Schémas d’emplois › Exécution | Schémas d’emplois › Écart |
+| Exemples de mission* | + | Schémas d’emplois › LFI | Schémas d’emplois › Exécution | Schémas d’emplois › Écart |
 | --- | --- | --- | --- | --- |
 | « prioritaires » | Enseignement scolaire | \+8 781 | \+5 159 | -3 622 |
 | › | Justice | \+479 | \+126 | -353 |
@@ -3680,7 +3680,7 @@ Les dépenses d’intervention de l’État (crédits de titre 6) s’élèvent 
 <!-- tableau id=p158-t198 pages=158 -->
 Les dépenses de titre 6 de plus de 1 Md€ (en Md€ de CP)
 
-| Programmes | Programmes |  | Principal dispositif | Mission | Mission |  | Exéc. › 2012 |  | Exéc. › 2013 |  | 2013/2012 en % |
+| Programmes | + |  | Principal dispositif | Mission | Mission |  | Exéc. › 2012 |  | Exéc. › 2013 |  | 2013/2012 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Handicap et dépendance |  | AAH |  |  | Solidarité, insertion et égalité des chances | 10,80 |  | 11,24 |  | 4,1 % |  |
 | Aide à l’accès au logement |  | APL |  |  | Égalité des territoires, ville et logement | 5,75 |  | 5,16 |  | -10,2 % |  |

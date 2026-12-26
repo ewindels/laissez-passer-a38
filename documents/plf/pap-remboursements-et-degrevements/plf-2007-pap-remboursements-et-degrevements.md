@@ -90,7 +90,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | Remboursements et ’ ’ dégrèvements dimpôts dÉtat | 55 048 000 000 | 62 393 000 000 |  | 55 048 000 000 | 62 393 000 000 |  |
 |  | (crédits évaluatifs) |  |  |  |  |  |  |
@@ -174,7 +174,7 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- tableau id=p015-t255 pages=15-16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 3 284 000 000 |  |
 | 02 | Impôt sur le revenu | 2 200 000 000 |  |
@@ -224,7 +224,7 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- tableau id=p017-t255 pages=17-19 -->
 2006/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 2 407 000 000 |  |
 | 02 | Impôt sur le revenu | 2 147 000 000 |  |
@@ -306,7 +306,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 3 284 000 000 | 3 284 000 000 |
 | 02 | Impôt sur le revenu | 2 200 000 000 | 2 200 000 000 |
@@ -461,7 +461,7 @@ Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pource
 <!-- tableau id=p027-t221 pages=27-28 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi |  | 3 284 000 000 | 3 284 000 000 |  | 3 284 000 000 | 3 284 000 000 |
 | 02 | Impôt sur le revenu |  | 2 200 000 000 | 2 200 000 000 |  | 2 200 000 000 | 2 200 000 000 |
@@ -827,7 +827,7 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- tableau id=p039-t255 pages=39 -->
 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 9 800 000 000 |  |
 | 02 | Taxes foncières | 588 000 000 |  |
@@ -846,7 +846,7 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- tableau id=p040-t255 pages=40 -->
 2006/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 9 450 000 000 |  |
 | 02 | Taxes foncières | 540 000 000 |  |
@@ -881,7 +881,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p042-t236 pages=42 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 9 800 000 000 | 9 800 000 000 |
 | 02 | Taxes foncières | 588 000 000 | 588 000 000 |
@@ -1041,7 +1041,7 @@ INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’ha
 <!-- tableau id=p050-t221 pages=50 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle |  | 9 800 000 000 | 9 800 000 000 |  | 9 800 000 000 | 9 800 000 000 |
 | 02 | Taxes foncières |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |

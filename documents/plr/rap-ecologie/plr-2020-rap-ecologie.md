@@ -13223,7 +13223,7 @@ Les activités de l'ASN et les besoins en tant qu'employeur ne requièrent pas l
 <!-- tableau id=p339-t493 pages=339 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| (Effectifs physiques ou ETP) | (Effectifs physiques ou ETP) | G 446 |
+| (Effectifs physiques ou ETP) | + | G 446 |
 | --- | --- | --- |
 | Effectifs gérants | T=a+b+c+d 9 | T / G 2,01 % |
 | › administrant et gérant | a 5 | a / G 1,12 % |

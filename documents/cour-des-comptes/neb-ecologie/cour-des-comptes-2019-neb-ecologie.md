@@ -222,7 +222,7 @@ Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à
 <!-- tableau id=p013-t376 pages=13 -->
 périmètre constant
 
-| (en M€) | (en M€) | LFI 2019 | Autorisations d’engagements › LFI 2019 | Autorisations d’engagements › LFI 2018 | Autorisations d’engagements › Évolution › Périmètre › courant | Autorisations d’engagements › Évolution › Périmètre › constant | LFI 2019 | Crédits de paiement › LFI 2019 | Crédits de paiement › LFI 2018 | Crédits de paiement › Évolution › Périmètre › courant | Crédits de paiement › Évolution › Périmètre › constant |
+| (en M€) | + | LFI 2019 | Autorisations d’engagements › LFI 2019 | Autorisations d’engagements › LFI 2018 | Autorisations d’engagements › Évolution › Périmètre › courant | Autorisations d’engagements › Évolution › Périmètre › constant | LFI 2019 | Crédits de paiement › LFI 2019 | Crédits de paiement › LFI 2018 | Crédits de paiement › Évolution › Périmètre › courant | Crédits de paiement › Évolution › Périmètre › constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 113 |  |  | 164,10 | 147,81 | 11,02 % | 11,02 % |  | 159,90 | 147,81 | 8,17 % | 8,17 % |
 | P 159 |  |  | 513,00 | 516,14 | - 0,61 % | - 0,57 % |  | 513,00 | 515,13 | - 0,41 % | - 0,38 % |

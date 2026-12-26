@@ -2720,7 +2720,7 @@ Sur la durée du programme (2011-2015), 163 projets actifs ont été contractual
 <!-- entete-page: 84 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2021 -->
 
 <!-- tableau id=p084-t114 pages=84 -->
-| Indicateur | Indicateur | Valeur cible au 30 juin 2020 | Mode de calcul |
+| Indicateur | + | Valeur cible au 30 juin 2020 | Mode de calcul |
 | --- | --- | --- | --- |
 | Action formation | Nombre de formations ouvertes par niveau et filière | 900 | ∑ des formations nouvelles ou présentant un contenu enrichi, prévues dans les projets contractualisés |
 | › | Nombre d’inscrits en apprentissage supplémentaires accueillis | 14 938 | ∑ des inscrits en apprentissage supplémentaires prévus dans les projets contractualisés |

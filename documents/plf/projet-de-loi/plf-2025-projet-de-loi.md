@@ -13026,7 +13026,7 @@ Missions ministérielles
 <!-- entete-page: Projet de loi de finances 347 -->
 
 <!-- tableau id=p347-t150 pages=347 unite="(en euros)" -->
-| Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières |  |  |
+| Titre 7. Dépenses d’opérations financières | + |  |  |
 | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |  |
 | › | LFI 2024 PLF 2025 | LFI 2024 | PLF 2025 |

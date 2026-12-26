@@ -2458,7 +2458,7 @@ Cette évolution s’explique :
 <!-- tableau id=p069-t212 pages=69 -->
 ACTION 01 – Fiscalité des grandes entreprises
 
-| Action / Sous-action | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres |  | Total | Crédits de paiement › Titre 2 | Autres titres | Total |
+| Action / Sous-action | + |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres |  | Total | Crédits de paiement › Titre 2 | Autres titres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |  |  |  |
 | › | Réalisation |  |  |  |  |  |  |  |  |

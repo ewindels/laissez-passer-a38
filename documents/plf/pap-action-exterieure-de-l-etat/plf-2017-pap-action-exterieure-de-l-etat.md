@@ -2156,7 +2156,7 @@ Le montant des versements à opérer au titre des contributions internationales 
 75,3 % en valeur de ces contributions (y compris les OMP) sont appelées en devises et donc tributaires de l’évolution de six taux de change. 92 % de ces contributions en devises sont libellées en dollars américains (USD), soit 578,1 M€ et 72,7 % de l’action 4. Les taux de change retenus pour l’élaboration du PLF 2017 sont les suivants :
 
 <!-- tableau id=p060-t194 pages=60 -->
-| Taux de change retenus pour l’élaboration du PLF 2017 | Taux de change retenus pour l’élaboration du PLF 2017 | €/ 1 DEV | DEV/ 1 € |
+| Taux de change retenus pour l’élaboration du PLF 2017 | + | €/ 1 DEV | DEV/ 1 € |
 | --- | --- | --- | --- |
 | Couronnes danoises | DKK | 0,14 | 7,41 |
 | Dollars américains | USD | 0,91 | 1,10 |

@@ -1753,7 +1753,7 @@ Le montant total des décrets d'annulation de crédits 2015 sur le programme 203
 <!-- tableau id=p058-t624 pages=58 -->
 En AE, les fonds de concours et attributions de produits rattachés en 2015 se répartissent de la manière suivante :
 
-| Action Libellé | Action Libellé | AE › AFITF | AE › Autres tiers | AE › Total |
+| Action Libellé | + | AE › AFITF | AE › Autres tiers | AE › Total |
 | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | 405 300 000 | 205 804 251 | 611 104 251 |
 | 10 | Infrastructures de transports collectifs et ferroviaires | 427 831 721 | 8 712 664 | 436 544 385 |
@@ -1771,7 +1771,7 @@ En AE, les fonds de concours et attributions de produits rattachés en 2015 se r
 <!-- tableau id=p059-t152 pages=59 -->
 En CP, les fonds de concours et attributions de produits rattachés en 2015 se répartissent de la manière suivante :
 
-| Action Libellé | Action Libellé | CP › AFITF | CP › Autres tiers | CP › Total |
+| Action Libellé | + | CP › AFITF | CP › Autres tiers | CP › Total |
 | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | 935 030 881 | 306 263 453 | 1 241 294 334 |
 | 10 | Infrastructures de transports collectifs et ferroviaires | 204 157 845 | 8 716 159 | 212 874 004 |

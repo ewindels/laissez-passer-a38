@@ -9137,7 +9137,7 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- entete-page: — 154 — -->
 
 <!-- tableau id=p418-t116 pages=418 -->
-| Texte en vigueur | Texte en vigueur |  | Texte du projet de loi |  | Texte adopté par | Propositions |
+| Texte en vigueur | + |  | Texte du projet de loi |  | Texte adopté par | Propositions |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | l’Assemblée nationale | de la Commission |
 | › ___ |  |  | ___ |  | ___ | ___ |
@@ -9936,7 +9936,7 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- entete-page: — 184 — -->
 
 <!-- tableau id=p448-t116 pages=448 -->
-| Texte en vigueur | Texte en vigueur |  | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
+| Texte en vigueur | + |  | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
 | --- | --- | --- | --- | --- | --- | --- |
 | ___ |  |  | ___ |  | ___ | ___ |
 | › |  |  |  |  | « Dans un délai d’un mois, le maire fait connaître au président de la communauté concernée si la commune entend opérer la révision ou la modification nécessaire. Dans la négative ou à défaut de réponse dans ce délai, le président de la communauté peut engager et approuver, après avis du conseil municipal et enquête publique, la révision ou la modification du plan. Il en est de même si l’intention exprimée de la commune de procéder à la révision ou à la modification n’est pas suivie, dans un délai de six mois à compter de la notification initiale du président de la communauté, d’une délibération approuvant le projet correspondant. |  |
@@ -10482,7 +10482,7 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- entete-page: — 211 — -->
 
 <!-- tableau id=p475-t116 pages=475 -->
-| Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
+| Texte en vigueur | + | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | l’Assemblée nationale |  | de la Commission |
 | › ___ |  | ___ | ___ |  | ___ |
@@ -13300,7 +13300,7 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- entete-page: — 347 — -->
 
 <!-- tableau id=p611-t116 pages=611-612 -->
-| (1) TEXTE | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
+| (1) TEXTE | + | Texte du projet de loi | Texte adopté par | Propositions |
 | --- | --- | --- | --- | --- |
 | EN |  |  | l’Assemblée nationale | de la Commission |
 | › VIGUEUR |  | ___ | ___ | ___ |
@@ -14982,7 +14982,7 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- entete-page: — 433 — -->
 
 <!-- tableau id=p697-t116 pages=697 -->
-| Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  | Propositions de la Commission | Propositions de la Commission | Propositions de la Commission |
+| Texte en vigueur | + | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  | Propositions de la Commission | Propositions de la Commission | Propositions de la Commission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ___ |  | ___ | ___ |  |  | ___ |  |
 | › |  | III.- Au 5°, après les | 3° Après les mots : |  | 3° | (Alinéa | sans |
@@ -15256,7 +15256,7 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- entete-page: — 444 — -->
 
 <!-- tableau id=p708-t116 pages=708 -->
-| Texte en vigueur | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
+| Texte en vigueur | + |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
 | --- | --- | --- | --- | --- | --- |
 | ___ |  |  | ___ | ___ | ___ |
 | › Art. L. 2213-3 - Le |  |  |  |  |  |
@@ -16312,7 +16312,7 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- entete-page: — 488 — -->
 
 <!-- tableau id=p752-t116 pages=752 -->
-| Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
+| Texte en vigueur | + | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
 | --- | --- | --- | --- | --- | --- |
 | ___ |  | ___ |  | ___ | ___ |
 | › |  |  |  | « Il est également tenu |  |
@@ -16340,7 +16340,7 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- entete-page: — 489 — -->
 
 <!-- tableau id=p753-t116 pages=753 -->
-| Texte en vigueur | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
+| Texte en vigueur | + |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ___ |  |  | ___ |  | ___ |  | ___ |
 | › – les | offices publics |  |  |  |  |  | « Les organismes |
@@ -16673,7 +16673,7 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- entete-page: — 504 — -->
 
 <!-- tableau id=p768-t116 pages=768 -->
-| Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
+| Texte en vigueur | + | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
 | --- | --- | --- | --- | --- | --- | --- |
 | ___ |  | ___ | ___ |  |  | ___ |
 | ............................................. |  |  |  |  |  |  |

@@ -1876,7 +1876,7 @@ D’autre part, les montants de SCSP effectivement versés sont proches des mont
 <!-- tableau id=p072-t248 pages=72 -->
 Tableau n° 19 : évolution des SCSP (en M€)
 
-| Opérateur | Opérateur | COP | LFI | Versées |
+| Opérateur | + | COP | LFI | Versées |
 | --- | --- | --- | --- | --- |
 |  | ISAE | 41,0 | 45,5 | 45,3 |
 |  | École polytechnique | 100,1 | 110,8 | 109,6 |

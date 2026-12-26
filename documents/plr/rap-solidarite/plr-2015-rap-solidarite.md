@@ -5414,7 +5414,7 @@ Ont été obtenus 7 305 239 € en AE et 11 126 342 € en CP en reports de cré
 <!-- tableau id=p174-t174 pages=174 -->
 Les fonds de concours reçus au titre de l’année 2015 sont listés dans le tableau suivant :
 
-| Nature des mouvements | Nature des mouvements | AE | CP |
+| Nature des mouvements | + | AE | CP |
 | --- | --- | --- | --- |
 | 1-1-00926 | Contribution de la Commission européenne au financement d'actions en matière sociale ou de santé | 13 650 | 13 650 |
 | 1-2-00074 | Participation des parents au fonctionnement des crèches, du jardin d'enfants et du centre de loisirs | 169 520 | 169 520 |

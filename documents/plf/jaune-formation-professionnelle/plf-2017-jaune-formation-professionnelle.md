@@ -4737,7 +4737,7 @@ Source : Bilans pédagogiques et financiers ; traitement Dares.
 En 2013, les formations enregistrées au Répertoire national des certifications professionnelles (RNCP) ont représenté 11,9 % de l’ensemble des prestations (tableau 4). Les stagiaires se sont répartis pratiquement à part égale entre des certifications de niveau baccalauréat et inférieur et des certifications de niveau supérieur au baccalauréat. Ces formations se déroulent plus souvent que les autres dans le secteur public (26 % contre 15 % de l’ensemble des formations).  Le partage entre les différents types de prestataires est cependant variable selon le niveau de la certification. Les autres formations d’initiation ou de perfectionnement  représentent 80 % de l’ensemble des formations et ont lieu à 86 % dans le secteur privé. Enfin, les prestations d’orientation ou d’accompagnement, qui représentent moins de 10 % de l’ensemble des formations, se déroulent quasi-exclusivement dans le secteur privé, le plus souvent non lucratif.
 
 <!-- tableau id=p151-t488 pages=151 -->
-| Tableau 4 | Tableau 4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tableau 4 | + |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Répartition des stagiaires selon le statut des prestataires pour chaque objectif général en 2013* (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  | Formations visant une certification enregistrée au RNCP |  |  |  |  |  |  | Autres formations continues |  | Orientation et accompa-gnement |  | Ensemble des formations |  |

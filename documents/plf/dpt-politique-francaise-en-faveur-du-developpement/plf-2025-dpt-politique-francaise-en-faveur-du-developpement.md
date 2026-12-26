@@ -3573,7 +3573,7 @@ Note : Les indications PFR, PRITI, PRITS et PRE apparaissent après certains nom
 <!-- tableau id=p130-t529 pages=130 -->
 Répartition de l’APD par zones d’intervention et type de financement
 
-| Afrique Subsaharienne : APD en équivalent-don en millions d’euros | Afrique Subsaharienne : APD en équivalent-don en millions d’euros | 2020 | 2021 | 2022 | 2023* |
+| Afrique Subsaharienne : APD en équivalent-don en millions d’euros | + | 2020 | 2021 | 2022 | 2023* |
 | --- | --- | --- | --- | --- | --- |
 |  | Dons | 1 253 | 1 329 | 1 840 | 2 002 |
 |  | Prêts au secteur public | 755 | 522 | 642 | 579 |
@@ -3606,7 +3606,7 @@ Répartition de l’APD par zones d’intervention et type de financement
 Pays Méditerranéens jusqu’en 2018 : Algérie, Cisjordanie et bande de Gaza, Égypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Turquie ; pays d’Afrique du nord et du proche et moyen orient à partir de 2018 : Algérie, Cisjordanie et bande de Gaza, Égypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Yémen, Irak.
 
 <!-- tableau id=p131-t265 pages=131 -->
-| Pays fragiles : APD en équivalent-don en millions d’euros | Pays fragiles : APD en équivalent-don en millions d’euros | 2020 | 2021 | 2022 | 2023* |
+| Pays fragiles : APD en équivalent-don en millions d’euros | + | 2020 | 2021 | 2022 | 2023* |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 1 131 | 1 347 | 1 923 | 1 734 |
 | › | Prêts au secteur public | 413 | 471 | 591 | 507 |
@@ -3644,7 +3644,7 @@ Source : SNPCs, DG Trésor et CAD2a (site de l’OCDE) ; les données 2023 sont 
 <!-- tableau id=p131-t735 pages=131 -->
 Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
 
-| PMA et autres PFR : APD en équivalent-don en millions d’euros | PMA et autres PFR : APD en équivalent-don en millions d’euros | 2020 | 2021 | 2022 | 2023* |
+| PMA et autres PFR : APD en équivalent-don en millions d’euros | + | 2020 | 2021 | 2022 | 2023* |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Donsa | 873 | 1 065 | 1 266 | 1 327 |
 | › | Prêts au secteur public | 390 | 403 | 523 | 408 |

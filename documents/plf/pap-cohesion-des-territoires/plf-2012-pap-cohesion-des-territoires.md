@@ -264,7 +264,7 @@ Le comité interministériel des villes du 18 février 2011 a défini les grande
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t244 pages=13 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 177 | Prévention de l’exclusion et insertion des personnes vulnérables | 1 204 166 797 | 1 204 166 797 |  | 1 204 166 797 | 1 204 166 797 |  |
 | › 11 | Prévention de l’exclusion | 64 276 500 | 57 075 000 |  | 64 276 500 | 57 075 000 |  |
@@ -401,7 +401,7 @@ La modernisation du dispositif d’hébergement / accès au logement pourra enco
 <!-- tableau id=p020-t254 pages=20 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 57 075 000 | 57 075 000 |  |
 | 12 | Hébergement et logement adapté |  | 1 095 625 000 | 1 095 625 000 |  |
@@ -416,7 +416,7 @@ La modernisation du dispositif d’hébergement / accès au logement pourra enco
 <!-- tableau id=p020-t438 pages=20 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 57 075 000 | 57 075 000 |  |
 | 12 | Hébergement et logement adapté |  | 1 095 625 000 | 1 095 625 000 |  |
@@ -436,7 +436,7 @@ La modernisation du dispositif d’hébergement / accès au logement pourra enco
 <!-- tableau id=p021-t255 pages=21 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 64 276 500 | 64 276 500 |  |
 | 12 | Hébergement et logement adapté |  | 1 087 152 000 | 1 087 152 000 |  |
@@ -451,7 +451,7 @@ La modernisation du dispositif d’hébergement / accès au logement pourra enco
 <!-- tableau id=p021-t438 pages=21 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 64 276 500 | 64 276 500 |  |
 | 12 | Hébergement et logement adapté |  | 1 087 152 000 | 1 087 152 000 |  |
@@ -494,7 +494,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p023-t342 pages=23 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120203 | Exonération des allocations, indemnités et prestations d’assistance et d’assurance | 20 | 25 | 25 |
 |  | Impôt sur le revenu |  |  |  |
@@ -509,7 +509,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p023-t514 pages=23 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 070202 | Dégrèvement d’office en faveur des bénéficiaires du RMI | 26 | 26 | - |
 |  | Taxe d’habitation |  |  |  |
@@ -528,7 +528,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p024-t137 pages=24-25 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 1 000 | 1 080 | 1 080 |
 |  | Impôt sur le revenu |  |  |  |
@@ -602,7 +602,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
 <!-- tableau id=p026-t236 pages=26 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion | 57 075 000 | 57 075 000 |
 | 12 | Hébergement et logement adapté | 1 095 625 000 | 1 095 625 000 |
@@ -920,7 +920,7 @@ Il s’agit d’améliorer la fluidité dans les dispositifs d’hébergement af
 <!-- tableau id=p038-t221 pages=38 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion |  | 57 075 000 | 57 075 000 |  | 57 075 000 | 57 075 000 |
 | 12 | Hébergement et logement adapté |  | 1 095 625 000 | 1 095 625 000 |  | 1 095 625 000 | 1 095 625 000 |
@@ -1592,7 +1592,7 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 <!-- tableau id=p058-t254 pages=58 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 558 000 000 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 8 134 727 |  |
@@ -1605,7 +1605,7 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 <!-- tableau id=p058-t413 pages=58 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 558 000 000 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 8 134 727 |  |
@@ -1623,7 +1623,7 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 <!-- tableau id=p059-t255 pages=59 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles |  | 5 277 007 000 | 5 277 007 000 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 0 | 8 382 585 | 8 382 585 |  |
@@ -1636,7 +1636,7 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 <!-- tableau id=p059-t413 pages=59 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles |  | 5 277 007 000 | 5 277 007 000 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 0 | 8 382 585 | 8 382 585 |  |
@@ -1676,7 +1676,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p061-t310 pages=61 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120201 | Exonération de l’allocation logement et de l’aide personnalisée au logement | 45 | 45 | 45 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1696,7 +1696,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p061-t549 pages=61 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 070203 | Dégrèvement en faveur des personnes de condition modeste relogés dans le cadre d’un projet conventionné au titre du programme ANRU | 25 | 27 | 29 |
 |  | Taxe d’habitation |  |  |  |
@@ -1718,7 +1718,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p062-t236 pages=62 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 558 000 000 | 5 558 000 000 |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 8 134 727 | 8 134 727 |
@@ -1954,7 +1954,7 @@ Sources des données : Agence nationale pour l’information sur le logement (AN
 <!-- tableau id=p072-t221 pages=72 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles |  | 5 558 000 000 | 5 558 000 000 |  | 5 558 000 000 | 5 558 000 000 |
 | 02 | Information relative au logement et accompagnement des publics en difficulté |  | 8 134 727 | 8 134 727 |  | 8 134 727 | 8 134 727 |
@@ -2342,7 +2342,7 @@ Afin de lutter contre les phénomènes ségrégatifs et de favoriser la mixité 
 <!-- tableau id=p087-t254 pages=87 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 3 900 000 | 455 000 000 | 458 900 000 |  |
 | 02 | Soutien à l’accession à la propriété | 4 500 000 |  | 4 500 000 |  |
@@ -2357,7 +2357,7 @@ Afin de lutter contre les phénomènes ségrégatifs et de favoriser la mixité 
 <!-- tableau id=p087-t446 pages=87 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 3 900 000 | 318 713 500 | 322 613 500 | 140 000 000 |
 | 02 | Soutien à l’accession à la propriété | 4 500 000 |  | 4 500 000 |  |
@@ -2377,7 +2377,7 @@ Afin de lutter contre les phénomènes ségrégatifs et de favoriser la mixité 
 <!-- tableau id=p088-t255 pages=88 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 4 000 000 | 504 572 254 | 508 572 254 | 0 |
 | 02 | Soutien à l’accession à la propriété | 4 700 000 |  | 4 700 000 |  |
@@ -2392,7 +2392,7 @@ Afin de lutter contre les phénomènes ségrégatifs et de favoriser la mixité 
 <!-- tableau id=p088-t446 pages=88 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 4 000 000 | 464 565 982 | 468 565 982 | 80 000 000 |
 | 02 | Soutien à l’accession à la propriété | 4 700 000 |  | 4 700 000 |  |
@@ -2438,7 +2438,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p090-t342 pages=90-95 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (40)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 730213 | Taux de 5,5 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien portant sur des logements achevés depuis plus de deux ans | 5 200 | 5 200 | 5 200 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -2671,7 +2671,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (40)
 <!-- tableau id=p095-t486 pages=95 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 070201 | Dégrèvement d’office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées | 24 | 26 | 27 |
 |  | Taxe d’habitation |  |  |  |
@@ -2695,7 +2695,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p096-t137 pages=96 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie et du développement durable | 2 625 | 2 000 | 1 400 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2730,7 +2730,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p097-t236 pages=97 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 458 900 000 | 322 613 500 |
 | 02 | Soutien à l’accession à la propriété | 4 500 000 | 4 500 000 |
@@ -3287,7 +3287,7 @@ Mode de calcul : La consommation d’énergie comprend notamment les énergies r
 <!-- tableau id=p116-t221 pages=116 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 458 900 000 | 458 900 000 |  | 322 613 500 | 322 613 500 |
 | 02 | Soutien à l’accession à la propriété |  | 4 500 000 | 4 500 000 |  | 4 500 000 | 4 500 000 |
@@ -4336,7 +4336,7 @@ Enfin, dans le contexte économique actuel, pour lutter contre la perte d’attr
 Enfin, une circulaire du Premier ministre du 27 avril 2010 a lancé une expérimentation centrée sur la mobilisation des politiques de droit commun dans trente-trois quartiers couverts par des CUCS, afin de renforcer les engagements pris par l'ensemble des acteurs, et en particulier par l'État, en matière d'emploi / développement économique, d'éducation et de sécurité / prévention de la délinquance. L'expérimentation donnera lieu à une évaluation qui permettra de préparer la future génération des contrats urbains de cohésion sociale. Le CIV a également choisi de valoriser l'action des acteurs de terrain notamment en confortant les associations. Enfin, le CIV a réaffirmé le caractère territorial, partenarial et contractuel de la politique de la ville et souligné que les moyens publics (nationaux ou européens) doivent être orientés sur les quartiers prioritaires, y compris en s'appuyant sur la dynamique du Grand Paris. L’objectif 4 du programme visant à l’amélioration de la qualité de l’habitat pour les habitants des quartiers concernés par le programme national de rénovation urbaine (PNRU) sera l’une des priorités pour 2012 puisque le ministre de la ville, chargé du Grand Paris, est mandaté par le CIV pour mener, en lien avec l'ensemble des acteurs concernés, un bilan et une réflexion sur l’opportunité d’une éventuelle seconde phase de ce programme. Par ailleurs dans les quartiers où la rénovation urbaine est achevée, un dispositif, pour lequel une expérimentation sera conduite sur 10 sites à partir de l’été 2011, visera à préserver les acquis de celle-ci dans le cadre d’un partenariat entre l’Etat, les collectivités territoriales et les bailleurs sociaux. Enfin, le programme contribue également, via la Société du Grand Paris (SGP) qui lui est nouvellement rattachée, à la mise en œuvre du projet du Grand Paris et des projets d’investissements d’intérêt national y concourant. La SGP, établissement public de l’État à caractère industriel et commercial, créé en application de l’article 7 de la loi n° 2010-597 du 3 juin 2010 relative au Grand Paris, a pour mission principale de concevoir et d’élaborer le schéma d’ensemble et les projets d’infrastructures composant le réseau de transport public du Grand Paris et d’en assurer la réalisation.
 
 <!-- tableau id=p149-t423 pages=149 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Renforcer la mixité fonctionnelle des territoires urbains prioritaires |  |  |  |
 | › INDICATEUR 1.1 dans les ZFU et celle constatée dans les unités urbaines correspondantes |  | Écart entre la densité d’établissements exerçant une |  | activité d’industrie et de commerce |  |
@@ -4368,7 +4368,7 @@ Enfin, une circulaire du Premier ministre du 27 avril 2010 a lancé une expérim
 <!-- tableau id=p150-t254 pages=150 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 362 002 843 | 362 002 843 |  |
 | 02 | Revitalisation économique et emploi | 23 700 000 | 121 128 502 | 144 828 502 |  |
@@ -4383,7 +4383,7 @@ Enfin, une circulaire du Premier ministre du 27 avril 2010 a lancé une expérim
 <!-- tableau id=p150-t454 pages=150 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 361 802 843 | 361 802 843 |  |
 | 02 | Revitalisation économique et emploi | 23 700 000 | 121 128 502 | 144 828 502 |  |
@@ -4403,7 +4403,7 @@ Enfin, une circulaire du Premier ministre du 27 avril 2010 a lancé une expérim
 <!-- tableau id=p151-t255 pages=151 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 366 379 400 | 366 379 400 |  |
 | 02 | Revitalisation économique et emploi | 24 400 000 | 197 759 500 | 222 159 500 |  |
@@ -4418,7 +4418,7 @@ Enfin, une circulaire du Premier ministre du 27 avril 2010 a lancé une expérim
 <!-- tableau id=p151-t454 pages=151 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 365 879 400 | 365 879 400 |  |
 | 02 | Revitalisation économique et emploi | 24 400 000 | 197 759 500 | 222 159 500 |  |
@@ -4463,7 +4463,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p153-t342 pages=153 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 730216 | Taux de 5,5 % applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine | 110 | 110 | 110 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -4504,7 +4504,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p154-t162 pages=154-155 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (16)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 040107 | Exonération en faveur des entreprises dont les établissements existants ou créés entre le 1er janvier 2006 et le 31 décembre 2011 dans la première ou la deuxième ou la troisième génération de ZFU peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | - | 20 | 20 |
 |  | Cotisation sur la valeur ajoutée des entreprises |  |  |  |
@@ -4594,7 +4594,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p156-t236 pages=156 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 362 002 843 | 361 802 843 |
 | 02 | Revitalisation économique et emploi | 144 828 502 | 144 828 502 |
@@ -5084,7 +5084,7 @@ Cet indicateur est nouveau dans le cadre de cet objectif, mais il existait préc
 <!-- tableau id=p173-t221 pages=173 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 362 002 843 | 362 002 843 |  | 361 802 843 | 361 802 843 |
 | 02 | Revitalisation économique et emploi |  | 144 828 502 | 144 828 502 |  | 144 828 502 | 144 828 502 |

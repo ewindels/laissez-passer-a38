@@ -1754,7 +1754,7 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- pied-page: 85 -->
 
 <!-- tableau id=p085-t071 pages=85 -->
-| Accompagnement (tuteur) | Accompagnement (tuteur) | Le tutorat est réalisé par des instructeurs ou maîtres d'apprentissage au sein de l'entreprise (certifiés pour l'enseignement professionnel), et un responsable de la formation professionnelle existe dans les grandes entreprises. | Le tutorat est réalisé par des instructeurs ou maîtres d'apprentissage au sein de l'entreprise (certifiés pour l'enseignement professionnel), et un responsable de la formation professionnelle existe dans les grandes entreprises. |  | Le tuteur programme et | Le tuteur doit avoir une qualification en lien avec le métier visé. Il est supposé avoir plusieurs années d’expérience professionnelle. |
+| Accompagnement (tuteur) | + | Le tutorat est réalisé par des instructeurs ou maîtres d'apprentissage au sein de l'entreprise (certifiés pour l'enseignement professionnel), et un responsable de la formation professionnelle existe dans les grandes entreprises. | Le tutorat est réalisé par des instructeurs ou maîtres d'apprentissage au sein de l'entreprise (certifiés pour l'enseignement professionnel), et un responsable de la formation professionnelle existe dans les grandes entreprises. |  | Le tuteur programme et | Le tuteur doit avoir une qualification en lien avec le métier visé. Il est supposé avoir plusieurs années d’expérience professionnelle. |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | assure la formation en entreprise, et accompagne l'apprenti. En complément de qualification professionnelles il doit prouver des compétences en pédagogie : évaluées par examen, ou à l'issue d'une formation spécifique de 40 heures au tutorat. |  |
 |  | Financement |  |  |  |  |  |
@@ -2465,7 +2465,7 @@ Pour les aides en faveur des employeurs d’apprentis relevant de l’État, la 
 <!-- pied-page: 119 -->
 
 <!-- tableau id=p119-t072 pages=119 -->
-| Dispositif | Dispositif | Valorisation financière 2018 en M€ | Valorisation financière 2018 en M€ | Dernière donnée disponible sur les bénéficiaires | Dernière donnée disponible sur les bénéficiaires |
+| Dispositif | + | Valorisation financière 2018 en M€ | Valorisation financière 2018 en M€ | Dernière donnée disponible sur les bénéficiaires | Dernière donnée disponible sur les bénéficiaires |
 | --- | --- | --- | --- | --- | --- |
 |  | Compensation des exonérations | 1 275 |  | 306 036 entreprises en 2015 pour 447 897 contrats d’apprentissage |  |
 | de cotisations sociales patronales et salariales |  |  |  |  |  |
@@ -2498,7 +2498,7 @@ A l’occasion de la concertation sur la transformation de l’apprentissage org
 <!-- tableau id=p120-t260 pages=120 -->
 Ce constat d’aides diverses et peu lisible était déjà formulé en 2016 par le conseil de la simplification pour les entreprises.
 
-| Dispositif | Dispositif | Critères de seuil d'effectif de l'entreprise |  | Critère d'âge de l'apprenti | Critère d'âge de l'apprenti | Critère de niveau de diplôme préparé | Critère de niveau de diplôme préparé | Critère de durée du contrat d'apprentissage |
+| Dispositif | + | Critères de seuil d'effectif de l'entreprise |  | Critère d'âge de l'apprenti | Critère d'âge de l'apprenti | Critère de niveau de diplôme préparé | Critère de niveau de diplôme préparé | Critère de durée du contrat d'apprentissage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Exonérations de cotisations | Non |  | Non |  | Non |  | Non |
 | › sociales patronales et salariales |  |  |  |  |  |  |  |  |
@@ -4289,7 +4289,7 @@ Par ailleurs, les OPCA peuvent demander à être habilités en qualité d’orga
 <!-- tableau id=p196-t492 pages=196-197 -->
 Depuis 2005, la part des dépenses de formation transitant chaque année par les OPCA est en augmentation. En 2016, plus de 7 Md€ ont été collectés par les OPCA (+ 3,5 % par rapport à 2015).
 
-| OPCA | OPCA | TOTAL COLLECTE FPC 2016 | OPCA | TOTAL › COLLECTE FPC › 2016 |
+| OPCA | + | TOTAL COLLECTE FPC 2016 | OPCA | TOTAL › COLLECTE FPC › 2016 |
 | --- | --- | --- | --- | --- |
 |  | AGEFOS-PME | 969 570 216 € | FAFSEA | 286 668 581 € |
 | › | OPCAIM | 766 073 834 € | OPCALIM | 264 845 009 € |

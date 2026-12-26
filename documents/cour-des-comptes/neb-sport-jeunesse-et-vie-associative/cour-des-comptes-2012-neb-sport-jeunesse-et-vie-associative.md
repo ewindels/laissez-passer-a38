@@ -669,7 +669,7 @@ Les dépenses fiscales les plus significatives rattachées au programme 163 figu
 <!-- tableau id=p030-t254 pages=30 -->
 Tableau n°13 : principales dépenses fiscales rattachées au programme 163 – Jeunesse et vie associative en 2012
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage actualisé 2012 (En M€) |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage actualisé 2012 (En M€) |
 | --- | --- | --- |
 | 110201 | Réduction d’impôt sur le revenu (IR) au titre des dons | 1 190 |
 | 210309 | Réduction d’impôt au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général | 700 |

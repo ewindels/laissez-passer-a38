@@ -185,7 +185,7 @@ Ce programme fait actuellement l’objet d’une étude dont les conclusions ser
 <!-- tableau id=p011-t186 pages=11 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2014 | 2015 | Différence entre 2014 et 2015 |
+| Numéro des lignes et désignation des recettes | + | 2014 | 2015 | Différence entre 2014 et 2015 |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 213 650 000 | 204 880 000 | -8 770 000 |
 | 7100 | Variation des stocks (production stockée) | 0 | 0 | 0 |
@@ -204,7 +204,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p011-t400 pages=11 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2014 | 2015 | Différence entre 2014 et 2015 |
+| Numéro des lignes et désignation des recettes | + | 2014 | 2015 | Différence entre 2014 et 2015 |
 | --- | --- | --- | --- | --- |
 | Reprise du résultat d’exploitation |  | 28 576 731 | 31 925 371 | \+3 348 640 |
 | 9800 | Dotations aux amortissements | 0 | 0 | 0 |
@@ -666,7 +666,7 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 <!-- tableau id=p028-t254 pages=28 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 8 795 000 |  | 8 795 000 |  |
 | 02 | Information administrative, édition publique et promotion (libellé modifié) | 53 944 354 | 14 250 000 | 68 194 354 | 351 000 |
@@ -678,7 +678,7 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 <!-- tableau id=p028-t395 pages=28 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 8 795 000 |  | 8 795 000 |  |
 | 02 | Information administrative, édition publique et promotion (libellé modifié) | 39 248 015 | 15 675 000 | 54 923 015 | 351 000 |
@@ -798,7 +798,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p032-t221 pages=32 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale |  | 8 795 000 | 8 795 000 |  | 8 795 000 | 8 795 000 |
 | 02 | Information administrative, édition publique et promotion (libellé modifié) |  | 68 194 354 | 68 194 354 |  | 54 923 015 | 54 923 015 |
@@ -1235,7 +1235,7 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 <!-- tableau id=p047-t254 pages=47 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 6 613 879 |  | 6 613 879 |  |
 | 02 | Promotion et distribution des publications | 0 |  | 0 |  |
@@ -1249,7 +1249,7 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 <!-- tableau id=p047-t436 pages=47 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 7 905 658 |  | 7 905 658 |  |
 | 02 | Promotion et distribution des publications | 0 |  | 0 |  |
@@ -1398,7 +1398,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p053-t221 pages=53 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 631 890 | 5 981 989 | 6 613 879 | 631 890 | 7 273 768 | 7 905 658 |
 | 02 | Promotion et distribution des publications |  |  |  |  |  |  |
@@ -1466,7 +1466,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p054-t503 pages=54 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 03 | Dépenses de personnel | 782 |
 | Total |  | 782 |

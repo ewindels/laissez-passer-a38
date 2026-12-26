@@ -1657,7 +1657,7 @@ En 2016, 17 rapports réalisés à la demande du Parlement ont été publiés.
 <!-- tableau id=p085-t339 pages=85 -->
 Tableau n° 15 : enquêtes réalisées à la demande des commissions des finances publiées en 2016
 
-| Assemblée nationale | Assemblée nationale | La carte des syndicats intercommunaux (SIVU, SIVOM, SMF), une rationalisation à poursuivre |
+| Assemblée nationale | + | La carte des syndicats intercommunaux (SIVU, SIVOM, SMF), une rationalisation à poursuivre |
 | --- | --- | --- |
 |  |  | La protection juridique des majeurs, une réforme ambitieuse, une mise en œuvre défaillante |
 |  |  | Concours financiers de l’État et disparités de dépenses des communes et de leurs groupements |

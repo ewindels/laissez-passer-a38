@@ -2019,7 +2019,7 @@ Au titre de la mission Travail et emploi, l’AFPA a reçu les fonds suivants de
 <!-- tableau id=p074-t206 pages=74 -->
 Tableau n° 35 : Crédits consommés sur le budget de la mission Travail et emploi en faveur de l’AFPA depuis 2010
 
-| En M€ | En M€ | AE | 2010 › AE | 2010 › CP | AE | 2011 › AE | 2011 › CP | AE | 2012 | 2012 › CP | AE | 2013 | 2013 › CP | AE | 2014 | 2014 › CP | AE | 2015 | 2015 › CP |
+| En M€ | + | AE | 2010 › AE | 2010 › CP | AE | 2011 › AE | 2011 › CP | AE | 2012 | 2012 › CP | AE | 2013 | 2013 › CP | AE | 2014 | 2014 › CP | AE | 2015 | 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 102 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › PASP |  |  | 71,57 | 71,57 |  | 58,15 | 57,91 |  | - | 0,14 |  | - 0,08 | 0,02 |  | - | - |  | - | - |

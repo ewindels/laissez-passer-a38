@@ -2537,7 +2537,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p075-t140 pages=75 -->
 Le montant des crédits consommés s’élève à 2,66 M€ en AE= CP, répartis comme suit :
 
-| Bénéficiaires / projet (en M€) | Bénéficiaires / projet (en M€) | LFI › AE = CP | Exécution › AE | Exécution › CP |
+| Bénéficiaires / projet (en M€) | + | LFI › AE = CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
 | Patrimoine monumental | Direction générale des patrimoines (service du patrimoine) | 0,16 | 0,09 | 0,09 |
 | Musées | Réunion des musées nationaux (pour le compte des musées nationaux SCN) | 1,06 | 0,98 | 0,98 |
@@ -2614,7 +2614,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- tableau id=p076-t491 pages=76 -->
 Les dotations en fonds propres s’élèvent à 3,21 M€ en AE et en CP :
 
-| Bénéficiaires/projet (en M€) | Bénéficiaires/projet (en M€) | LFI › AE=CP | Exécution › AE = CP |
+| Bénéficiaires/projet (en M€) | + | LFI › AE=CP | Exécution › AE = CP |
 | --- | --- | --- | --- |
 | Patrimoine monumental | Centre des monuments nationaux (CMN) | 0,2 | 0,2 |
 | › Architecture | Cité de l’architecture et de patrimoine (CAPA) | 0,1 | 0,1 |

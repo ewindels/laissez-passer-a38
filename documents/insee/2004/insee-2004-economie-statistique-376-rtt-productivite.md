@@ -968,7 +968,7 @@ Les graphiques ci-contre illustrent le passage progressif de la plupart des entr
 <!-- tableau id=p027-t215 pages=27 -->
 Répartition des entreprises de plus de 20 salariés et dans champ de l’étude en fonction de l’accord de réduction du temps de travail fin 2000
 
-| Type d’accord | Type d’accord | Entreprises de plus de 20 salariés | Entreprises de plus de 20 salariés | Champ de l’étude | Champ de l’étude |
+| Type d’accord | + | Entreprises de plus de 20 salariés | Entreprises de plus de 20 salariés | Champ de l’étude | Champ de l’étude |
 | --- | --- | --- | --- | --- | --- |
 |  |  | En nombre % d’entreprises | En nombre % de salariés | En nombre % d’entreprises | En nombre % de salariés |
 | › Robien | Passées à 35 heures avant juillet 1998 Reçoivent les aides Robien | 1 689 2,14 | 599 333 6,65 |  |  |

@@ -161,7 +161,7 @@ Les deux directions des Journaux officiels et de la Documentation française fus
 <!-- tableau id=p011-t186 pages=11 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2009 | 2010 | Différence entre 2009 et 2010 |
+| Numéro des lignes et désignation des recettes | + | 2009 | 2010 | Différence entre 2009 et 2010 |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 193 980 830 | 191 935 124 | -2 045 706 |
 | 7100 | Variation des stocks (production stockée) | 0 |  | 0 |
@@ -180,7 +180,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p011-t400 pages=11 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2009 | 2010 | Différence entre 2009 et 2010 |
+| Numéro des lignes et désignation des recettes | + | 2009 | 2010 | Différence entre 2009 et 2010 |
 | --- | --- | --- | --- | --- |
 | Reprise du résultat d’exploitation |  | 11 710 971 | 16 570 919 | \+4 859 948 |
 | 9800 | Dotations aux amortissements | 0 |  | 0 |
@@ -448,7 +448,7 @@ Le programme 623 « Edition et diffusion » poursuit les orientations stratégiq
 <!-- tableau id=p023-t254 pages=23 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 38 244 663 |  | 38 244 663 |  |
 | 02 | Edition et information administratives (nouveau) | 50 593 505 | 12 195 000 | 62 788 505 |  |
@@ -460,7 +460,7 @@ Le programme 623 « Edition et diffusion » poursuit les orientations stratégiq
 <!-- tableau id=p023-t411 pages=23 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 38 244 663 |  | 38 244 663 |  |
 | 02 | Edition et information administratives (nouveau) | 50 674 805 | 10 673 958 | 61 348 763 |  |
@@ -568,7 +568,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 38 244 663 | 38 244 663 |
 | 02 | Edition et information administratives (nouveau) | 62 788 505 | 61 348 763 |
@@ -799,7 +799,7 @@ Il s’agit d’un nouveau mode de calcul par rapport à l’indicateur précéd
 <!-- tableau id=p036-t221 pages=36 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 7 596 663 | 30 648 000 | 38 244 663 | 7 596 663 | 30 648 000 | 38 244 663 |
 | 02 | Edition et information administratives | 23 763 004 | 39 025 501 | 62 788 505 | 23 763 004 | 37 585 759 | 61 348 763 |
@@ -860,7 +860,7 @@ Le plafond de 459 ETPT demandé pour  le programme 623 en 2010 représente respe
 <!-- tableau id=p037-t521 pages=37 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 115 |
 | 02 | Edition et information administratives (nouveau) | 344 |
@@ -1035,7 +1035,7 @@ La poursuite de l’opération de fiabilisation du courant  commencée dès 2006
 Le programme 624 « Pilotage et activités de développement des publications » a une triple vocation stratégique: accompagner le développement du numérique; cerner les économies d'échelle réalisées par la nouvelle direction unique, notamment concernant les personnels des activités de soutien; suivre les effets des plans sociaux de départs anticipés CAAPAT et RECAPS (2007-2011) et, au-delà, suivre les charges liées aux « inactifs ». Ce programme est donc novateur dans sa conception. Aussi, pour la première année de création de la nouvelle direction unique, seul l'ancien objectif de l'ex-DJO et ex-DDF concernant les activités de soutien a été repris “ assurer le soutien au moindre coût – avec ses deux indicateurs correspondants – efficience de la gestion bureautique et efficience de la gestion des ressources humaines ‘’ ; cet objectif, après un temps de recul, pourrait être enrichi d'autres indicateurs permettant un suivi des activités administratives diverses (comptables, financières, etc...); d'ores et déjà, un suivi de l'activité immobilière est instauré, grâce à l'objectif 2 – rationaliser l'occupation du parc immobilier –, la construction de cet indicateur et la détermination de valeurs cibles pour 2010 et au-delà restant toutefois extrêmement difficiles, vu les réorganisations structurelles en cours et à venir entres les trois sites des ex-directions des Journaux officiels et de la Documentation française (Paris rue Desaix, Paris quai Voltaire et Aubervilliers).
 
 <!-- tableau id=p048-t474 pages=48 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
 | --- | --- | --- |
 |  | OBJECTIF 1 | Assurer le soutien au moindre coût |
 | › INDICATEUR 1.1 |  | Ratio d’efficience bureautique |
@@ -1056,7 +1056,7 @@ Le programme 624 « Pilotage et activités de développement des publications »
 <!-- tableau id=p049-t254 pages=49 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 74 707 569 | 6 370 000 | 81 077 569 |  |
 | 02 | Promotion et distribution des publications (nouveau) | 17 316 686 |  | 17 316 686 |  |
@@ -1068,7 +1068,7 @@ Le programme 624 « Pilotage et activités de développement des publications »
 <!-- tableau id=p049-t419 pages=49 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 71 558 051 | 4 328 042 | 75 886 093 |  |
 | 02 | Promotion et distribution des publications (nouveau) | 17 386 686 |  | 17 386 686 |  |
@@ -1178,7 +1178,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p053-t236 pages=53 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 81 077 569 | 75 886 093 |
 | 02 | Promotion et distribution des publications (nouveau) | 17 316 686 | 17 386 686 |
@@ -1307,7 +1307,7 @@ Coût des travaux structurants - Précisions méthodologiques Les surfaces 2008 
 <!-- tableau id=p060-t221 pages=60 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 33 272 782 | 47 804 787 | 81 077 569 | 33 272 782 | 42 613 311 | 75 886 093 |
 | 02 | Promotion et distribution des publications | 7 983 228 | 9 333 458 | 17 316 686 | 7 983 228 | 9 403 458 | 17 386 686 |
@@ -1370,7 +1370,7 @@ Le plafond d’emplois de 439 ETPT demandé pour le programme 624 représente re
 <!-- tableau id=p061-t654 pages=61 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 304 |
 | 02 | Promotion et distribution des publications (nouveau) | 135 |

@@ -5327,7 +5327,7 @@ La charte dite Gissler constitue une cotation du niveau de risque des emprunts s
 <!-- tableau id=p281-t200 pages=281 -->
 LA DETTE DES HÔPITAUX : DES AMÉLIORATIONS FRAGILES, UNE VIGILANCE À MAINTENIR
 
-| Indices sous-jacents | Indices sous-jacents | Structures | Structures › Taux fixe simple. Taux variable simple. Échange de taux fixe contre taux variable ou inversement. |
+| Indices sous-jacents | + | Structures | Structures › Taux fixe simple. Taux variable simple. Échange de taux fixe contre taux variable ou inversement. |
 | --- | --- | --- | --- |
 | 1 | Indices zone euro | 1 | Échange de taux structuré contre taux variable ou taux fixe (sens unique). Taux variable simple plafonné (cap) ou encadré (tunnel). |
 | 2 | Indices inflation française ou inflation zone euro ou écart entre ces indices | 2 | Barrière simple. Pas d'effet de levier. |

@@ -398,7 +398,7 @@ L’aide aux victimes bénéficie en 2027 de 58,6 M€ (+ 0,8 M€, soit + 1,4 %
 -d’un parcours spécifique, proposé systématiquement aux victimes mineures pour faciliter leur compréhension de la procédure et leur prise en charge psychologique ; - d’un déploiement des chiens d’assistance judiciaire, qui sera consolidé en 2027 ; - de salles d’audition au sein des unités d’accueil pédiatrique enfants en danger ; - de soutiens aux associations locales d’aide aux victimes (en 2025, 10 % des victimes accompagnées par ces structures étaient des mineurs). Au total, la part de l’aide aux victimes consacrée à la protection de l’enfance est estimée à 4,3 M€ en 2027 (stable par rapport à 2026).
 
 <!-- tableau id=p021-t669 pages=21 -->
-| Actions | Actions |  | Exécution 2025 › AE | Exécution 2025 | Exécution 2025 › CP |  | LFI 2026 › AE | LFI 2026 | LFI 2026 › CP |  | PLFSS / PLF 2027 › AE | PLFSS / PLF 2027 | PLFSS / PLF 2027 › CP |
+| Actions | + |  | Exécution 2025 › AE | Exécution 2025 | Exécution 2025 › CP |  | LFI 2026 › AE | LFI 2026 | LFI 2026 › CP |  | PLFSS / PLF 2027 › AE | PLFSS / PLF 2027 | PLFSS / PLF 2027 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 - Aide juridictionnelle |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  | 27 654 714 |  | 27 654 714 |  | 30 000 000 |  | 30 000 000 |  | 109 772 750 |  | 109 772 750 |

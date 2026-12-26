@@ -306,7 +306,7 @@ Le solde, soit 48,5 M€, a fait l’objet d’un report de crédits sur 2016 po
 <!-- tableau id=p015-t415 pages=15 unite="(en M€)" -->
 Tableau n° 4 :  Mise en réserve des crédits pour 2016
 
-| AE Programme | AE Programme | Titre 2 › Crédits | Titre 2 › Mise en réserve initiale (hors reports) | Titre 2 › Levée de la réserve | Titre 2 › Annulations de crédits | Autres titres › Crédits | Autres titres › Mise en réserve initiale (hors reports) | Autres titres › Surgel des reports +autres | Autres titres › Levée de la réserve | Autres titres › Annulations de crédits* |
+| AE Programme | + | Titre 2 › Crédits | Titre 2 › Mise en réserve initiale (hors reports) | Titre 2 › Levée de la réserve | Titre 2 › Annulations de crédits | Autres titres › Crédits | Autres titres › Mise en réserve initiale (hors reports) | Autres titres › Surgel des reports +autres | Autres titres › Levée de la réserve | Autres titres › Annulations de crédits* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 20 155,11 | 100,78 | 100,78 | 0,00 | 38,23 | 3,04 | 1,37 | 0,00 | 4,41 |
 | n°141 | 2nd degré public | 31 015,93 | 155,08 | 155,08 | 0,00 | 257,14 | 20,57 | 0,55 | 1,00 | 20,11 |
@@ -447,7 +447,7 @@ Les mouvements de fongibilité asymétrique se sont élevés à 12,97 M€ pour 
 <!-- tableau id=p021-t368 pages=21 unite="(en euros)" -->
 Tableau n° 5 : Mouvements de fongibilité asymétrique 2016
 
-| Programme | Programme | Montant | Motif › Financement du droit d'accueil pour les élèves des écoles |
+| Programme | + | Montant | Motif › Financement du droit d'accueil pour les élèves des écoles |
 | --- | --- | --- | --- |
 |  | 1er | 3 251 101 | primaires en application de la loi n°2008-790 du 20 août 2008 Financement de la rémunération d'un enseignant détaché auprès de la fondation pour l'éducation à la science |
 | n°140 | degré |  |  |
@@ -494,7 +494,7 @@ D’après le CBCM du MENESR, au 29 février 2017, les charges à payer hors pro
 <!-- tableau id=p023-t246 pages=23 -->
 Tableau n° 6 : Exécution budgétaire en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 20 193,3 | 20 447,1 | 20 443,8 |
 | n°141 | 2nd degré public | 31 273,1 | 31 471,2 | 31 467,1 |
@@ -507,7 +507,7 @@ Tableau n° 6 : Exécution budgétaire en AE/CP
 <!-- /tableau -->
 
 <!-- tableau id=p023-t362 pages=23 -->
-| Programmes | Programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Crédits de paiement (CP) en M€ › Crédits consommés (b) |
+| Programmes | + | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Crédits de paiement (CP) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 20 193,3 | 20 447,1 | 20 443,4 |
 | n°141 | 2nd degré public | 31 273,1 | 31 471,2 | 31 466,2 |

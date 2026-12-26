@@ -1811,7 +1811,7 @@ BUDGETS ANNEXES
 <!-- tableau id=p076-t193 pages=76 unite="(En €)" -->
 COMPTES D’AFFECTATION SPÉCIALE
 
-| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
+| Mission / Programme | + | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- | --- |
 |  |  | ouvertes | ouverts |  |  |
 |  | Participation de la France au désendettement de |  |  |  |  |

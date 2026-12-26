@@ -1542,7 +1542,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: 52 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p052-t119 pages=52 -->
-| C O M P T E D E R E S U L T A T | C O M P T E D E R E S U L T A T | EXERCICE 2016 › FRANCE | EXPORT | EXERCICE 2016 › TOTAL | 2015 › TOTAL |
+| C O M P T E D E R E S U L T A T | + | EXERCICE 2016 › FRANCE | EXPORT | EXERCICE 2016 › TOTAL | 2015 › TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |  | Redevance d'exploitation | 142 277 093 | - | 142 277 093 | 141 774 675 |
 |  | Ventes de programmes | 2 000 445 | 3 047 880 | 5 048 325 | 5 230 138 |
@@ -1600,7 +1600,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 <!-- tableau id=p053-t126 pages=53 -->
-| COMPTE DE RESULTAT ( SUITE ) | COMPTE DE RESULTAT ( SUITE ) | 2016 | 2015 |
+| COMPTE DE RESULTAT ( SUITE ) | + | 2016 | 2015 |
 | --- | --- | --- | --- |
 | E | Produits exceptionnels sur opérations de gestion | 43 547 | 68 288 |
 | X | Produits exceptionnels sur opérations en capital | - 2 284 058 | 5 926 661 |
@@ -1625,7 +1625,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: 54 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p054-t127 pages=54 -->
-| A C T I F 2016 | A C T I F 2016 | A C T I F 2016 › BRUT | A C T I F 2016 › AMORT. ET PROV. | A C T I F 2016 › NET | 2015 › NET |
+| A C T I F 2016 | + | A C T I F 2016 › BRUT | A C T I F 2016 › AMORT. ET PROV. | A C T I F 2016 › NET | 2015 › NET |
 | --- | --- | --- | --- | --- | --- |
 |  | IMMOBILISATIONS INCORPORELLES | 22 592 269 | 17 951 147 | 4 641 122 | 4 274 862 |
 | › | Frais d'établissement | - | - |  |  |
@@ -1692,7 +1692,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 55 -->
 
 <!-- tableau id=p055-t126 pages=55 -->
-| P A S S I F | P A S S I F | 2016 | 2015 |
+| P A S S I F | + | 2016 | 2015 |
 | --- | --- | --- | --- |
 |  | CAPITAUX PROPRES | 161 252 745 | 159 225 088 |
 | › C | Capital social (dont versé : 9 147 315 Euros) | 9 147 315 | 9 147 315 |

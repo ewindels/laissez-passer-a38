@@ -1837,7 +1837,7 @@ Les indicateurs de suivi contenus dans les documents contractuels sont présent�
 <!-- tableau id=p055-t489 pages=55-56 -->
 INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « PME » (2017)
 
-| Indicateur | Indicateur | Valeur mesurée | Valeur cible |
+| Indicateur | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
 | Recherche contractuelle avec les TPE/PME et ETI | Nombre de contrats | 620 | 541 |
 |  | Montant des recettes (€) | 32 951 337 € | 62,8 M€ |
@@ -1912,7 +1912,7 @@ Le tableau ci-dessous détaille les indicateurs de résultat disponibles pour l�
 <!-- tableau id=p057-t167 pages=57-58 -->
 INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE INTERNATIONALE (2017)
 
-| Indicateur | Indicateur | Valeur mesurée | Valeur cible |
+| Indicateur | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
 | Recherche contractuelle avec le monde socio-économique et RTO étrangers | Nombre de contrats | 167 | 176 |
 |  | Montant des recettes | 23,11 M€ | 26,56 M€ |
@@ -2033,7 +2033,7 @@ Le tableau ci-dessous détaille les indicateurs d’impact disponibles pour l’
 <!-- tableau id=p059-t537 pages=59 -->
 INDICATEURS D’IMPACT – PME (EN 2017)
 
-| Indicateurs d’impact | Indicateurs d’impact | Valeur mesurée | Valeur cible |
+| Indicateurs d’impact | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
 | Nombre de personnes recrutées par des TPE, PME, ETI et RTO sur un emploi en France ayant occupé dans les douze derniers mois un emploi hors du territoire national | Quantité | Non fourni | Non contractuel |
 | › Nombre de personnes recrutées sur un emploi hors du territoire national ayant occupé dans les douze derniers mois un emploi sur le territoire national | Quantité | Non fourni | Non contractuel |
@@ -2051,7 +2051,7 @@ Le tableau ci-dessous détaille les indicateurs d’impact disponibles pour l’
 <!-- tableau id=p060-t167 pages=60 -->
 INDICATEURS D’IMPACT – INTERNATIONAL (EN 2016)
 
-| Indicateurs | Indicateurs | Valeur mesurée | Valeur cible |
+| Indicateurs | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
 | Nombre de personnes recrutées par des TPE, PME, ETI et RTO sur un emploi en France ayant occupé dans les douze derniers mois un emploi hors du territoire national | Quantité | Non fourni | Non contractuel |
 | › Nombre de personnes recrutées sur un emploi hors du territoire national ayant occupé dans les douze derniers mois un emploi sur le territoire national | Quantité | Non fourni | Non contractuel |
@@ -3424,7 +3424,7 @@ Chaque convention passée avec un bénéficiaire inclut des indicateurs de réal
 <!-- tableau id=p100-t137 pages=100 -->
 INDICATEURS DE SUIVI DE L’ACTION
 
-| Indicateur | Indicateur | Valeur mesurée | Valeur cible |
+| Indicateur | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
 | Action formation | Nombre de formations ouvertes par niveau et filière | 1 276 | ∑ des formations nouvelles ou présentant un contenu enrichi, prévues dans les projets contractualisés |
 | › | Nombre d’inscrits en apprentissage supplémentaires accueillis | 14 938 | ∑ des inscrits en apprentissage supplémentaires prévus dans les projets contractualisés |
@@ -5695,7 +5695,7 @@ En trois ans, l’action a permis de financer 139 projets pour 105 M€, soit au
 <!-- tableau id=p163-t544 pages=163 -->
 Le tableau suivant recense le nombre de projets financés selon le type de procédure :
 
-| Procédure | Procédure | Nombre de projets |
+| Procédure | + | Nombre de projets |
 | --- | --- | --- |
 | Gré à gré | n/a | 9 |
 | › AAP | Futurs publics | 8 |

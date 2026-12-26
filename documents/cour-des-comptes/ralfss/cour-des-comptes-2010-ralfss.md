@@ -9984,7 +9984,7 @@ la configuration familiale (RSA non majoré)
 <!-- tableau id=p440-t451 pages=440 -->
 En €/mois
 
-| Situation familiale du ménage | Situation familiale du ménage | Reprise d’un emploi à… › …0,25 SMIC › Sans RSA | Reprise d’un emploi à… › …0,25 SMIC › Avec RSA | Reprise d’un emploi à… › …0,5 SMIC › Sans RSA | Reprise d’un emploi à… › …0,5 SMIC › Avec RSA | Reprise d’un emploi à… › …1 SMIC › Sans RSA | Reprise d’un emploi à… › …1 SMIC › Avec RSA |
+| Situation familiale du ménage | + | Reprise d’un emploi à… › …0,25 SMIC › Sans RSA | Reprise d’un emploi à… › …0,25 SMIC › Avec RSA | Reprise d’un emploi à… › …0,5 SMIC › Sans RSA | Reprise d’un emploi à… › …0,5 SMIC › Avec RSA | Reprise d’un emploi à… › …1 SMIC › Sans RSA | Reprise d’un emploi à… › …1 SMIC › Avec RSA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personne seule |  | 0 | 161 | 130 | 262 | 458 | 458 |
 |  | 1 enfant | 0 | 161 | 110 | 322 | 488 | 497 |

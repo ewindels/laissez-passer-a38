@@ -2302,7 +2302,7 @@ Les cotisations et contributions dues par l’employeur ou l’apprenti sont cal
 <!-- tableau id=p077-t411 pages=77 -->
 Rémunération et assiette sociale des apprentis (cas de la France métropolitaine) :
 
-| Avant 18 ans | Avant 18 ans | De 18 à 20 ans | 21 ans et plus |
+| Avant 18 ans | + | De 18 à 20 ans | 21 ans et plus |
 | --- | --- | --- | --- |
 | 1ère année d’apprentissage |  |  |  |
 | › Rémunération | 25 % du SMIC | 41 % du SMIC | 53 % du SMIC |
@@ -3171,7 +3171,7 @@ Quelle que soit la forme de l’exonération, le montant de l’exonération est
 <!-- tableau id=p103-t465 pages=103 -->
 Tableau de synthèse des exonérations « LODEOM »
 
-| Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | Pour les employeurs ne pouvant pas bénéficier du CICE | A compter du 1er janvier 2016, pour les employeurs pouvant bénéficier du CICE |
+| Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | + | Pour les employeurs ne pouvant pas bénéficier du CICE | A compter du 1er janvier 2016, pour les employeurs pouvant bénéficier du CICE |
 | --- | --- | --- | --- |
 |  | Seuil d’exonération totale | 1,4 Smic | 1,3 Smic |
 | › Exonération de droit commun | Seuil à partir duquel l’exonération devient dégressive | 1,4 Smic | 1,3 Smic |

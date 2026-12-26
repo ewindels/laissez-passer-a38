@@ -4683,7 +4683,7 @@ Enfin, l’agence a poursuivi la mission stratégique qui lui a été confiée �
 Le coût du programme Chorus Le tableau suivant synthétise les données budgétaires du projet Chorus (le réalisé 2006-2014 d’une part, les prévisions d’autorisations d’engagements 2015 et leur traduction en crédits de paiement d’autre part) :
 
 <!-- tableau id=p124-t190 pages=124 -->
-| Consommations et prévisions de consommations du projet Chorus en M€ | Consommations et prévisions de consommations du projet Chorus en M€ | Réalisé à fin 2012 | 2013 (réalisé) | 2014 (réalisé) | Prévision 2015 | Total prévisionnel |
+| Consommations et prévisions de consommations du projet Chorus en M€ | + | Réalisé à fin 2012 | 2013 (réalisé) | 2014 (réalisé) | Prévision 2015 | Total prévisionnel |
 | --- | --- | --- | --- | --- | --- | --- |
 | Investissement / Maintenance | AE | 671,04 | 44,60 | 53,69 | 46,20 | 815,53 |
 |  | CP | 625,67 | 62,03 | 52,87 | 47,67 | 788,24 |

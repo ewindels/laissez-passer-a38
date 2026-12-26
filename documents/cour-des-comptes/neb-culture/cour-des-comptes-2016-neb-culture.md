@@ -970,7 +970,7 @@ D’un montant de 840,50 M€ en CP (contre 788,20 M€ en 2015), les dépenses 
 <!-- tableau id=p045-t384 pages=45 -->
 Tableau n° 12 : Dépenses d’intervention à périmètre constant entre 2012 et 2016, en M€, en CP
 
-| En M€ | En M€ | 2012 | 2013 | 2014 | 2015 | 2016 | Evol. 2014-2015 | Evol. 2015-2016 |
+| En M€ | + | 2012 | 2013 | 2014 | 2015 | 2016 | Evol. 2014-2015 | Evol. 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 175 |  | 176,3 | 230,35 | 210,8 | 181,3 | 221,3 | -1,6% | 22% |
 | Programme 131 |  | 467,68 | 461,2 | 465,1 | 433,2 | 426,5 | -6,9% | -1,55% |

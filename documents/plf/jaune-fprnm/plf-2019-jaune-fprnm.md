@@ -736,7 +736,7 @@ Au 31 décembre 2017 en millions d’euros
 <!-- tableau id=p041-t142 pages=41 -->
 A – Mesures d’acquisition de biens
 
-| Type de mesure | Type de mesure | Rappel 2017 | 2018 | T2 2018 | T3 2018 | T4 2018 | 2019 |
+| Type de mesure | + | Rappel 2017 | 2018 | T2 2018 | T3 2018 | T4 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dépenses | 3 | 6 | 2 | 2 | 2 | 6 |
 | › Expropriations | Dont Xynthia | 0,3 | 1 | 0 | 0 | 1 | 1 |

@@ -133,7 +133,7 @@ Toute personne qui souhaite solliciter la protection de notre pays doit être ce
 <!-- tableau id=p009-t600 pages=9 -->
 ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
+| Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 | Immigration et asile | 490 881 080 | 488 631 080 | 476 936 955 | 483 636 955 | 472 465 972 | 474 465 972 |
 | 104 | Intégration et accès à la nationalité française | 72 880 715 | 72 880 715 | 71 630 715 | 71 630 715 | 70 780 715 | 70 780 715 |
@@ -237,7 +237,7 @@ Indicateur 104-1.1 : Taux d’étrangers (non francophones) bénéficiaires d’
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t244 pages=13 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 | Immigration et asile | 485 700 770 | 490 881 080 | 12 270 361 | 478 057 110 | 488 631 080 | 12 270 361 |
 | › 01 | Circulation des étrangers et politique des visas | 2 600 000 | 2 550 000 |  | 2 600 000 | 2 550 000 |  |
@@ -362,7 +362,7 @@ L'immigration à fin d’installation durable en France est désormais tournée 
 <!-- tableau id=p021-t254 pages=21 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas |  | 1 550 000 | 1 000 000 |  | 2 550 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile |  | 34 500 000 |  | 293 250 000 | 327 750 000 | 4 928 274 |
@@ -376,7 +376,7 @@ L'immigration à fin d’installation durable en France est désormais tournée 
 <!-- tableau id=p021-t434 pages=21 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas |  | 1 550 000 | 1 000 000 |  | 2 550 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile |  | 34 500 000 |  | 293 250 000 | 327 750 000 | 4 928 274 |
@@ -395,7 +395,7 @@ L'immigration à fin d’installation durable en France est désormais tournée 
 <!-- tableau id=p022-t255 pages=22 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas |  | 1 600 000 | 1 000 000 |  | 2 600 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile |  | 32 000 000 |  | 283 815 760 | 315 815 760 | 8 247 695 |
@@ -409,7 +409,7 @@ L'immigration à fin d’installation durable en France est désormais tournée 
 <!-- tableau id=p022-t434 pages=22 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas |  | 1 600 000 | 1 000 000 |  | 2 600 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile |  | 32 000 000 |  | 284 315 760 | 316 315 760 | 8 247 695 |
@@ -458,7 +458,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | 2 550 000 | 2 550 000 |
 | 02 | Garantie de l’exercice du droit d’asile | 327 750 000 | 327 750 000 |
@@ -874,7 +874,7 @@ Source des données : Ministère de l'intérieur, de l'outre-mer et des collecti
 <!-- tableau id=p039-t221 pages=39 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas |  | 2 550 000 | 2 550 000 |  | 2 550 000 | 2 550 000 |
 | 02 | Garantie de l’exercice du droit d’asile |  | 327 750 000 | 327 750 000 |  | 327 750 000 | 327 750 000 |
@@ -959,7 +959,7 @@ La rubrique « Autres » recouvre les agents mis à disposition de l’Office fr
 <!-- tableau id=p040-t612 pages=40 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 04 | Soutien | 612 |
 | Total |  | 612 |
@@ -2036,7 +2036,7 @@ Les crédits de l’action 11 en faveur de l’OFII pour soutenir le financement
 <!-- tableau id=p070-t254 pages=70 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 14 400 715 |  | 14 400 715 | 3 850 714 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 2 850 000 | 39 000 000 | 41 850 000 | 3 125 501 |
@@ -2051,7 +2051,7 @@ Les crédits de l’action 11 en faveur de l’OFII pour soutenir le financement
 <!-- tableau id=p070-t458 pages=70 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 14 400 715 |  | 14 400 715 | 3 850 714 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 2 850 000 | 39 000 000 | 41 850 000 | 3 125 501 |
@@ -2071,7 +2071,7 @@ Les crédits de l’action 11 en faveur de l’OFII pour soutenir le financement
 <!-- tableau id=p071-t255 pages=71 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 15 000 000 |  | 15 000 000 | 5 360 000 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 3 000 000 | 45 175 742 | 48 175 742 | 3 970 000 |
@@ -2087,7 +2087,7 @@ Les crédits de l’action 11 en faveur de l’OFII pour soutenir le financement
 <!-- tableau id=p071-t470 pages=71 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 15 000 000 |  | 15 000 000 | 5 360 000 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 3 000 000 | 45 301 375 | 48 301 375 | 3 970 000 |
@@ -2135,7 +2135,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p073-t342 pages=73 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 120208 | Exonération d’impôt sur le revenu de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -2157,7 +2157,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p074-t236 pages=74 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 14 400 715 | 14 400 715 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 41 850 000 | 41 850 000 |
@@ -2380,7 +2380,7 @@ Source : Ministère de l’immigration, de l’intégration, de l’identité na
 <!-- tableau id=p083-t221 pages=83 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique |  | 14 400 715 | 14 400 715 |  | 14 400 715 | 14 400 715 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) |  | 41 850 000 | 41 850 000 |  | 41 850 000 | 41 850 000 |

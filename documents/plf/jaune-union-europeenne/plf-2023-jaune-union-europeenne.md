@@ -223,7 +223,7 @@ Source : Commission européenne.
 <!-- tableau id=p012-t085 pages=12 -->
 Comparaison du CFP adopté pour 2021-2017 au CFP 2014-2020
 
-| En M€courants | En M€courants | CFP 2014-2020 (UE27) | CFP 2021-2027 | Ecart (%) |
+| En M€courants | + | CFP 2014-2020 (UE27) | CFP 2021-2027 | Ecart (%) |
 | --- | --- | --- | --- | --- |
 | 1. Marché unique, innovation et digital |  | 114 511 | 149 512 | 31% |
 |  | 1. Recherche et innovation | 69 576 93 140 34% 31 301 32 978 5% 4 989 6 604 32% 11 286 15 152 34% - 2 642 1 639 |  |  |
@@ -2367,7 +2367,7 @@ En 2021, le taux d’exécution des crédits de paiement de l’ensemble de la r
 <!-- tableau id=p075-t123 pages=75 -->
 Exécution de la rubrique 5 « Administration » en 2021
 
-| En M€ | En M€ | Budget initial | 2021 › Budget initial › CE | 2021 › Budget initial | 2021 › Budget initial › CP | 2021 › Crédits ouverts au 31/12/2021 | 2021 › Crédits ouverts au 31/12/2021 › CE | 2021 › Crédits ouverts au 31/12/2021 | 2021 › Crédits ouverts au 31/12/2021 › CP | 2021 › Exécution | 2021 › Exécution › CE | 2021 › Exécution | 2021 › Exécution › CP | 2021 › Taux d'exécution | 2021 › Taux d'exécution › CE | 2021 › Taux d'exécution › CP |
+| En M€ | + | Budget initial | 2021 › Budget initial › CE | 2021 › Budget initial | 2021 › Budget initial › CP | 2021 › Crédits ouverts au 31/12/2021 | 2021 › Crédits ouverts au 31/12/2021 › CE | 2021 › Crédits ouverts au 31/12/2021 | 2021 › Crédits ouverts au 31/12/2021 › CP | 2021 › Exécution | 2021 › Exécution › CE | 2021 › Exécution | 2021 › Exécution › CP | 2021 › Taux d'exécution | 2021 › Taux d'exécution › CE | 2021 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Pensions |  | 2 178 |  | 2 178 |  | 2 178 |  | 2 178 |  | 2 173 |  | 2 173 |  | 99,8% | 99,8% |
 |  | Écoles européennes |  | 196 |  | 196 |  | 196 |  | 196 |  | 212 |  | 212 |  | 108,2% | 108,2% |

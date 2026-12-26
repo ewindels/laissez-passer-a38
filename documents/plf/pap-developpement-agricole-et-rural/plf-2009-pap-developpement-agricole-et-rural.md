@@ -253,7 +253,7 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- tableau id=p015-t254 pages=15 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert (libellé modifié) |  | 52 000 000 | 52 000 000 |  |
 | 02 | Fonction support | 100 000 |  | 100 000 |  |
@@ -265,7 +265,7 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- tableau id=p015-t392 pages=15 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert (libellé modifié) |  | 54 500 000 | 54 500 000 |  |
 | 02 | Fonction support | 100 000 |  | 100 000 |  |
@@ -282,7 +282,7 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- tableau id=p016-t255 pages=16 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural pluriannuel |  | 90 000 000 | 90 000 000 |  |
 | 02 | Fonction support | 400 000 |  | 400 000 |  |
@@ -294,7 +294,7 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- tableau id=p016-t393 pages=16 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural pluriannuel |  | 98 000 000 | 98 000 000 |  |
 | 02 | Fonction support | 400 000 |  | 400 000 |  |
@@ -328,7 +328,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t236 pages=18 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement et transfert (libellé modifié) | 52 000 000 | 54 500 000 |
 | 02 | Fonction support | 100 000 | 100 000 |
@@ -441,7 +441,7 @@ Précision méthodologique : Pour comptabiliser le nombre d’exploitations enga
 <!-- tableau id=p023-t221 pages=23 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert (libellé modifié) |  | 52 000 000 | 52 000 000 |  | 54 500 000 | 54 500 000 |
 | 02 | Fonction support |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
@@ -595,7 +595,7 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- tableau id=p031-t254 pages=31 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation (libellé modifié) |  | 61 000 000 | 61 000 000 |  |
 | 02 | Fonction support | 400 000 |  | 400 000 |  |
@@ -607,7 +607,7 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- tableau id=p031-t392 pages=31 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation (libellé modifié) |  | 63 500 000 | 63 500 000 |  |
 | 02 | Fonction support | 400 000 |  | 400 000 |  |
@@ -624,7 +624,7 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- tableau id=p032-t255 pages=32 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Innovation et partenariat |  | 12 000 000 | 12 000 000 |  |
 | 02 | Fonction support | 100 000 |  | 100 000 |  |
@@ -636,7 +636,7 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- tableau id=p032-t385 pages=32 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Innovation et partenariat |  | 12 000 000 | 12 000 000 |  |
 | 02 | Fonction support | 100 000 |  | 100 000 |  |
@@ -670,7 +670,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p034-t236 pages=34 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation (libellé modifié) | 61 000 000 | 63 500 000 |
 | 02 | Fonction support | 400 000 | 400 000 |
@@ -768,7 +768,7 @@ Observation : l’indicateur rend compte, notamment, de la cohérence des action
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation (libellé modifié) |  | 61 000 000 | 61 000 000 |  | 63 500 000 | 63 500 000 |
 | 02 | Fonction support |  | 400 000 | 400 000 |  | 400 000 | 400 000 |

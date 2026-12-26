@@ -9842,7 +9842,7 @@ Sous indicateurs 2.1.1 et 2.1.2 :
 <!-- entete-page: 286 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 <!-- tableau id=p286-t114 pages=286 -->
-| Sous indicateur 2.1.2 | Sous indicateur 2.1.2 | 2017 | 2017 | 2018 | 2018 | 2019 |
+| Sous indicateur 2.1.2 | + | 2017 | 2017 | 2018 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | s | INERIS | 2 191 082 | 2 324 000 | 2 211 300 | 2 300 000 | 2 300 000 |
 | › | IRSN | 3 920 000 | 4 947 840 | 4 000 000 | 4 000 000 | 4 000 000 |

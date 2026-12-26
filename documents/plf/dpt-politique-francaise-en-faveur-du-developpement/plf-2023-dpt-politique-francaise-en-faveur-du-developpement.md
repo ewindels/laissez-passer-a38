@@ -903,7 +903,7 @@ La France a consacré près de 1 458 M€ au secteur de la gouvernance en 2020
 <!-- entete-page: 40 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 <!-- tableau id=p040-t126 pages=40 -->
-| Encadré n° 15 : Les équivale Le tableau ci-dessous présente les équiv codes secteurs, ou marqueurs, de la base Secteurs CICID Codes se | Encadré n° 15 : Les équivale Le tableau ci-dessous présente les équiv codes secteurs, ou marqueurs, de la base Secteurs CICID Codes se | nces entre les secteurs CICID et les secteurs CAD alences entre les secteurs prioritaires du CICID et les de données SNPC du CAD de l’OCDE. cteurs CAD ou marqueurs |
+| Encadré n° 15 : Les équivale Le tableau ci-dessous présente les équiv codes secteurs, ou marqueurs, de la base Secteurs CICID Codes se | + | nces entre les secteurs CICID et les secteurs CAD alences entre les secteurs prioritaires du CICID et les de données SNPC du CAD de l’OCDE. cteurs CAD ou marqueurs |
 | --- | --- | --- |
 | Crises et fragilités | Codes CAD : 152 (paix et sécu (prévention des catastrophes) | rité), 720 (intervention d’urgence), 730 (reconstruction post-urgence), 740 |
 | › Éducation | Code CAD 110 : éducation |  |
@@ -4031,7 +4031,7 @@ Répartition de l’APD par zones d’intervention et type de financement
 <!-- /tableau -->
 
 <!-- tableau id=p133-t458 pages=133 -->
-| Pays Méditerranéens : APD en équivalent-don en millions d’euros | Pays Méditerranéens : APD en équivalent-don en millions d’euros | 2018 | 2019 | 2020 | 2021 |
+| Pays Méditerranéens : APD en équivalent-don en millions d’euros | + | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 546 | 563 | 609 | 667 |
 | › | Prêts au secteur public | 201 | 228 | 333 | 361 |
@@ -4047,7 +4047,7 @@ Répartition de l’APD par zones d’intervention et type de financement
 Pays Méditerranéens jusqu’en 2018 : Algérie, Cisjordanie et bande de Gaza, Égypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Turquie  ; pays d’Afrique du nord et du proche et moyen orient à partir de 2018 : Algérie, Cisjordanie et bande de Gaza, Égypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Yémen, Irak.
 
 <!-- tableau id=p133-t634 pages=133 -->
-| Pays fragiles : APD en équivalent-don en millions d’euros | Pays fragiles : APD en équivalent-don en millions d’euros | 2018 | 2019 | 2020 | 2021 |
+| Pays fragiles : APD en équivalent-don en millions d’euros | + | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 1 104 | 1 274 | 1 131 | 1 347 |
 | › | Prêts au secteur public | 358 | 529 | 413 | 471 |
@@ -4066,7 +4066,7 @@ Liste des pays fragiles de l’OCDE.
 <!-- entete-page: 134 Politique française en faveur du développement DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p134-t126 pages=134 -->
-| Pays du Sahel : APD en équivalent-don en millions d’euros | Pays du Sahel : APD en équivalent-don en millions d’euros | 2018 | 2019 | 2020 | 2021 |
+| Pays du Sahel : APD en équivalent-don en millions d’euros | + | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 217 | 291 | 322 | 337 |
 | › | Prêts au secteur public | 54 | 69 | 75 | 48 |
@@ -4088,7 +4088,7 @@ Source : SNPCs, DG Trésor et CAD2a (site de l’OCDE) ; les données 2021 son
 <!-- tableau id=p134-t342 pages=134 -->
 Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
 
-| PMA et autres PFR : APD en équivalent-don en millions d’euros | PMA et autres PFR : APD en équivalent-don en millions d’euros | 2018 | 2019 | 2020 | 2021 |
+| PMA et autres PFR : APD en équivalent-don en millions d’euros | + | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 704 | 783 | 873 | 1 065 |
 | › | Prêts au secteur public | 221 | 384 | 390 | 403 |
@@ -4102,7 +4102,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 <!-- /tableau -->
 
 <!-- tableau id=p134-t501 pages=134 -->
-| PRITI : APD en équivalent-don en millions d’euros | PRITI : APD en équivalent-don en millions d’euros | 2018 | 2019 | 2020 | 2021 |
+| PRITI : APD en équivalent-don en millions d’euros | + | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 962 | 921 | 776 | 920 |
 | › | Prêts au secteur public | 731 | 849 | 1 189 | 906 |
@@ -4116,7 +4116,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 <!-- /tableau -->
 
 <!-- tableau id=p134-t659 pages=134 -->
-| PRITS : APD en équivalent-don en millions d’euros | PRITS : APD en équivalent-don en millions d’euros | 2018 | 2019 | 2020 | 2021 |
+| PRITS : APD en équivalent-don en millions d’euros | + | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 628 | 655 | 708 | 632 |
 | › | Prêts au secteur public | 224 | 166 | 590 | 456 |

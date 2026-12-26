@@ -2418,7 +2418,7 @@ Depuis 2018 le montant de crédits ouverts en loi de finances sur le CAS est sta
 <!-- tableau id=p121-t326 pages=121 unite="(en milliers d’euros)" -->
 Les crédits du CAS par programme en 2025
 
-| Programme | Programme | Exécution 2023 | LFI 2024 | PLF 2025 |
+| Programme | + | Exécution 2023 | LFI 2024 | PLF 2025 |
 | --- | --- | --- | --- | --- |
 | 793 « Électrification rurale » | AE | 334,0 | 357,0 | 357,0 |
 | › | CP | 362,3 | 357,0 | 357,0 |

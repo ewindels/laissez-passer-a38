@@ -528,7 +528,7 @@ Comme en 2012, le montant des indus générés sur l'année 2013 est inférieur 
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | Prévision LFI 2012 | 3 359 100 000 | 3 359 100 000 |
 | + |  | Consommation 2012 | 3 307 400 000 | 3 307 400 000 |
@@ -545,7 +545,7 @@ Comme en 2012, le montant des indus générés sur l'année 2013 est inférieur 
 <!-- tableau id=p020-t441 pages=20 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | Prévision LFI 2012 | 3 359 100 000 | 3 359 100 000 |
 | + |  | Consommation 2012 | 3 307 400 000 | 3 307 400 000 |
@@ -1103,7 +1103,7 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résu
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2012 | 12 206 000 | 837 072 092 | 849 278 092 | 849 278 092 |
 | + |  | Consommation 2012 | 12 206 000 | 837 072 092 |  | 849 278 092 |
@@ -1118,7 +1118,7 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résu
 <!-- tableau id=p034-t418 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2012 | 12 206 000 | 837 072 092 | 849 278 092 | 849 278 092 |
 | + |  | Consommation 2012 | 12 206 000 | 837 072 092 |  | 849 278 092 |
@@ -1804,7 +1804,7 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 <!-- tableau id=p054-t254 pages=54 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2013 | 1 348 927 830 | 1 348 927 830 |
 | + |  | Consommation 2013 | 1 328 482 400 |  |
@@ -1833,7 +1833,7 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 <!-- tableau id=p055-t254 pages=55 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2013 | 1 348 927 830 | 1 348 927 830 |
 | + |  | Consommation 2013 | 1 328 482 400 |  |
@@ -1864,7 +1864,7 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 <!-- tableau id=p056-t255 pages=56 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2012 |  | 1 371 580 000 | 1 371 580 000 | 1 371 580 000 |
 | + |  | Consommation 2012 |  | 1 371 580 000 |  | 1 371 580 000 |
@@ -1888,7 +1888,7 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 <!-- tableau id=p056-t530 pages=56 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2012 |  | 1 371 580 000 | 1 371 580 000 | 1 371 580 000 |
 | + |  | Consommation 2012 |  | 1 371 580 000 |  | 1 371 580 000 |
@@ -1974,7 +1974,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p059-t221 pages=59 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 348 927 830 | 1 348 927 830 |  | 1 348 927 830 | 1 348 927 830 |
 | + |  | Consommation |  | 1 328 482 400 | 1 328 482 400 |  | 1 328 482 400 | 1 328 482 400 |

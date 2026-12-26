@@ -116,7 +116,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| Programme | + | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement de l’emploi |  | Ministre de l’emploi, de la cohésion sociale et du logement | 1 254 914 000 |  | 1 254 914 000 |  |  |  |
 | › Accès et retour à l’emploi |  | Ministre de l’emploi, de la cohésion sociale et du logement | 5 951 254 000 |  | 6 157 224 000 |  |  |  |
@@ -135,7 +135,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t170 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 133 | Développement de l’emploi | 845 983 324 | 1 254 914 000 |  | 845 983 324 | 1 254 914 000 |  |
 | › 01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | 546 090 000 | 893 090 000 |  | 546 090 000 | 893 090 000 |  |
@@ -258,7 +258,7 @@ Dans un contexte où coexistent des gisements d’emploi – en particulier dans
 <!-- tableau id=p017-t255 pages=17 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | 10 450 000 | 882 640 000 | 893 090 000 |  |
 | › 01-02 | Promotion de l’emploi dans les régions à faible attractivité économique (libellé modifié) |  | 36 090 000 | 36 090 000 |  |
@@ -279,7 +279,7 @@ Dans un contexte où coexistent des gisements d’emploi – en particulier dans
 <!-- tableau id=p018-t131 pages=18 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | 10 450 000 | 882 640 000 | 893 090 000 |  |
 | › 01-02 | Promotion de l’emploi dans les régions à faible attractivité économique (libellé modifié) |  | 36 090 000 | 36 090 000 |  |
@@ -302,7 +302,7 @@ Dans un contexte où coexistent des gisements d’emploi – en particulier dans
 <!-- tableau id=p019-t255 pages=19 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Allégement de cotisations sociales | 7 842 000 | 538 248 000 | 546 090 000 |  |
 | › 01-01 | Allégements généraux |  |  |  |  |
@@ -316,7 +316,7 @@ Dans un contexte où coexistent des gisements d’emploi – en particulier dans
 <!-- tableau id=p019-t415 pages=19 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Allégement de cotisations sociales | 7 842 000 | 538 248 000 | 546 090 000 |  |
 | › 01-01 | Allégements généraux |  |  |  |  |
@@ -355,7 +355,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p021-t254 pages=21 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110214 | Réduction d’impôt au titre de l’emploi, par les particuliers, d’un salarié à domicile | 1860 | 1970 | 2000 |
 | 110233 | Réduction d’impôt pour les tuteurs de chômeurs qui créent ou reprennent une entreprise | _ | _ | 25 |
@@ -372,7 +372,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p021-t510 pages=21 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120202 | Exonération des prestations familiales, de l’allocation aux adultes handicapés ou des pensions d’orphelin, de l’aide à la famille pour l’emploi d’une assistante maternelle agréée, de l’allocation de garde d’enfant à domicile, et, depuis le 1er janvier 2004, la prestation d’accueil du jeune enfant | 1700 | 1750 | 1800 |
 | 320115 | Taxation au taux réduit des associations conventionnées (art L 322-4-16-3 du code du travail) et des associations agréées de services aux personnes (art L 129-1 du code du travail) | nc | nc | nc |
@@ -390,7 +390,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | 893 090 000 | 893 090 000 |
 | 02 | Promotion de l’activité (libellé modifié) | 361 824 000 | 361 824 000 |
@@ -669,7 +669,7 @@ Atelier chantier d’insertion (ACI) Précisions méthodologiques : L’indicate
 <!-- tableau id=p033-t221 pages=33 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) |  | 893 090 000 | 893 090 000 |  | 893 090 000 | 893 090 000 |
 | › 01-02 | Promotion de l’emploi dans les régions à faible attractivité économique (libellé modifié) |  | 36 090 000 | 36 090 000 |  | 36 090 000 | 36 090 000 |
@@ -1168,7 +1168,7 @@ dans un délai inférieur à un an ; dont jeunes sans qualification (niveaux VI,
 <!-- tableau id=p050-t255 pages=50 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 1 451 525 000 | 1 277 895 000 | 2 729 420 000 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 91 525 000 | 1 120 895 000 | 1 212 420 000 |  |
@@ -1184,7 +1184,7 @@ dans un délai inférieur à un an ; dont jeunes sans qualification (niveaux VI,
 <!-- tableau id=p050-t497 pages=50 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 1 451 525 000 | 1 256 395 000 | 2 707 920 000 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 91 525 000 | 1 120 895 000 | 1 212 420 000 |  |
@@ -1205,7 +1205,7 @@ dans un délai inférieur à un an ; dont jeunes sans qualification (niveaux VI,
 <!-- tableau id=p051-t255 pages=51 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 1 488 426 078 | 1 348 985 000 | 2 837 411 078 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 85 281 000 | 1 198 979 000 | 1 284 260 000 |  |
@@ -1221,7 +1221,7 @@ dans un délai inférieur à un an ; dont jeunes sans qualification (niveaux VI,
 <!-- tableau id=p051-t496 pages=51 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 1 488 426 078 | 1 327 485 000 | 2 815 911 078 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 85 281 000 | 1 198 979 000 | 1 284 260 000 |  |
@@ -1265,7 +1265,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p053-t254 pages=53 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110227 | Prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité | 2700 | 3200 | 3700 |
 | 110237 | Crédit d’impôt en cas de déménagement pour reprise d’une activité salariée | _ | 50 | 100 |
@@ -1279,7 +1279,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 Il est rappelé que les estimations des dépenses fiscales sont ici présentées à législation constante, sauf mesures d'indexation. Elles n'intègrent donc pas le coût des mesures nouvelles présentées dans le projet de loi de finances pour 2007 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
 <!-- tableau id=p053-t506 pages=53 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 320115 | Taxation au taux réduit des associations conventionnées (art L 322-4-16-3 du code du travail) et des associations agréées de services aux personnes (art L 129-1 du code du travail) | nc | nc | nc |
 <!-- /tableau -->
@@ -1296,7 +1296,7 @@ Il est rappelé que les estimations des dépenses fiscales sont ici présentées
 <!-- tableau id=p054-t236 pages=54 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 2 729 420 000 | 2 707 920 000 |
 | 02 | Mise en situation d’emploi des publics fragiles | 3 221 834 000 | 3 449 304 000 |
@@ -1770,7 +1770,7 @@ Explications sur l’indicateur : Le maintien dans l'emploi vise à traiter, le 
 <!-- tableau id=p071-t221 pages=71 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi |  | 2 729 420 000 | 2 729 420 000 |  | 2 707 920 000 | 2 707 920 000 |
 | › 01-01 | Indemnisation des demandeurs d’emploi |  | 1 212 420 000 | 1 212 420 000 |  | 1 212 420 000 | 1 212 420 000 |
@@ -2878,7 +2878,7 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 <!-- tableau id=p104-t255 pages=104 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et gestion active des ressources humaines (libellé modifié) | 4 960 000 | 528 516 350 | 533 476 350 | 88 970 000 |
 | › 01-01 | Stimulation et accompagnement de projets collectifs (libellé modifié) |  | 73 524 435 | 73 524 435 |  |
@@ -2895,7 +2895,7 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 <!-- tableau id=p104-t533 pages=104 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et gestion active des ressources humaines (libellé modifié) | 4 960 000 | 528 516 350 | 533 476 350 | 88 970 000 |
 | › 01-01 | Stimulation et accompagnement de projets collectifs (libellé modifié) |  | 73 524 435 | 73 524 435 |  |
@@ -2917,7 +2917,7 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 <!-- tableau id=p105-t255 pages=105 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et développement de la mobilité professionnelle | 6 160 000 | 530 062 058 | 536 222 058 | 168 420 000 |
 | › 01-01 | Stimulation et accompagnement de projets collectifs favorables au développement de l’emploi et des ressources humaines |  | 97 816 135 | 97 816 135 |  |
@@ -2934,7 +2934,7 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 <!-- tableau id=p105-t557 pages=105 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et développement de la mobilité professionnelle | 6 160 000 | 520 122 058 | 526 282 058 | 168 420 000 |
 | › 01-01 | Stimulation et accompagnement de projets collectifs favorables au développement de l’emploi et des ressources humaines |  | 87 876 135 | 87 876 135 |  |
@@ -2979,7 +2979,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p108-t254 pages=108 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 190 | 200 | 220 |
 | 120115 | Exonération des indemnités de départ en retraite ou en préretraite | 30 | 30 | 30 |
@@ -2995,7 +2995,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p108-t458 pages=108 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 200215 | Amortissement exceptionnel sur douze mois des dépenses d’amélioration exposées dans les immeubles achevés depuis deux ans en vue de l’hébergement des salariés agricoles et des apprentis | ε | 2 | 2 |
 <!-- /tableau -->
@@ -3012,7 +3012,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p109-t236 pages=109 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et gestion active des ressources humaines (libellé modifié) | 533 476 350 | 533 476 350 |
 | 02 | Amélioration de l’accès des actifs à la qualification | 3 878 215 013 | 3 866 215 013 |
@@ -3386,7 +3386,7 @@ Précisions méthodologiques : Ce résultat sera approché en calculant la part 
 <!-- tableau id=p124-t221 pages=124 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et gestion active des ressources humaines (libellé modifié) |  | 533 476 350 | 533 476 350 |  | 533 476 350 | 533 476 350 |
 | › 01-01 | Stimulation et accompagnement de projets collectifs (libellé modifié) |  | 73 524 435 | 73 524 435 |  | 73 524 435 | 73 524 435 |
@@ -4105,7 +4105,7 @@ dans les entreprises
 <!-- tableau id=p148-t255 pages=148 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 22 350 000 | 11 070 000 | 33 420 000 | 50 000 |
 | 02 | Qualité et effectivité du droit | 15 120 000 | 9 800 000 | 24 920 000 |  |
@@ -4119,7 +4119,7 @@ dans les entreprises
 <!-- tableau id=p148-t423 pages=148 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 22 350 000 | 8 250 000 | 30 600 000 | 50 000 |
 | 02 | Qualité et effectivité du droit | 13 000 000 | 9 550 000 | 22 550 000 |  |
@@ -4138,7 +4138,7 @@ dans les entreprises
 <!-- tableau id=p149-t255 pages=149 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 20 650 000 | 9 070 000 | 29 720 000 | 50 000 |
 | 02 | Qualité et effectivité du droit | 33 000 450 | 10 288 000 | 43 288 450 |  |
@@ -4152,7 +4152,7 @@ dans les entreprises
 <!-- tableau id=p149-t423 pages=149 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 20 650 000 | 6 250 000 | 26 900 000 | 50 000 |
 | 02 | Qualité et effectivité du droit | 14 785 450 | 9 632 000 | 24 417 450 |  |
@@ -4193,7 +4193,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p151-t254 pages=151 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110202 | Réduction d’impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés | 80 | 115 | 115 |
 | 120111 | Exonération de la participation des employeurs au financement des titres-restaurant | 190 | 200 | 200 |
@@ -4219,7 +4219,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p152-t236 pages=152 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 33 420 000 | 30 600 000 |
 | 02 | Qualité et effectivité du droit | 24 920 000 | 22 550 000 |
@@ -4644,7 +4644,7 @@ Précisions méthodologiques : L’indicateur suit le montant des cotisations so
 <!-- tableau id=p166-t221 pages=166 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail |  | 33 420 000 | 33 420 000 |  | 30 600 000 | 30 600 000 |
 | 02 | Qualité et effectivité du droit |  | 24 920 000 | 24 920 000 |  | 22 550 000 | 22 550 000 |
@@ -5210,7 +5210,7 @@ Comité Technique Paritaire Régional (CTPR)
 <!-- tableau id=p184-t255 pages=184 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « développement de l’emploi » | 25 309 982 |  |  |  | 25 309 982 |  |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 110 744 521 |  |  |  | 110 744 521 |  |
@@ -5227,7 +5227,7 @@ Comité Technique Paritaire Régional (CTPR)
 <!-- tableau id=p184-t525 pages=184 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « développement de l’emploi » | 25 309 982 |  |  |  | 25 309 982 |  |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 110 744 521 |  |  |  | 110 744 521 |  |
@@ -5249,7 +5249,7 @@ Comité Technique Paritaire Régional (CTPR)
 <!-- tableau id=p185-t255 pages=185 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « développement de l’emploi » | 26 015 000 |  |  |  | 26 015 000 |  |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 78 045 000 |  |  |  | 78 045 000 |  |
@@ -5265,7 +5265,7 @@ Comité Technique Paritaire Régional (CTPR)
 <!-- tableau id=p185-t504 pages=185 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « développement de l’emploi » | 26 015 000 |  |  |  | 26 015 000 |  |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 78 045 000 |  |  |  | 78 045 000 |  |
@@ -5313,7 +5313,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p187-t236 pages=187 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Gestion du programme « développement de l’emploi » | 25 309 982 | 25 309 982 |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 110 744 521 | 110 744 521 |
@@ -5621,7 +5621,7 @@ Précisions méthodologiques : Source des données : Dagemo L’indicateur porte
 <!-- tableau id=p198-t221 pages=198 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « développement de l’emploi » | 25 309 982 | 0 | 25 309 982 | 25 309 982 | 0 | 25 309 982 |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 110 744 521 | 0 | 110 744 521 | 110 744 521 | 0 | 110 744 521 |

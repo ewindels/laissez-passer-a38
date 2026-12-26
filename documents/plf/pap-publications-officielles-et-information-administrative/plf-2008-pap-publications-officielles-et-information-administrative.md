@@ -124,7 +124,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p008-t187 pages=8 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2007 | 2008 | Différence entre 2007 et 2008 |
+| Numéro des lignes et désignation des recettes | + | 2007 | 2008 | Différence entre 2007 et 2008 |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 198 850 000 | 196 783 500 | -2 066 500 |
 | 7100 | Variation des stocks (production stockée) |  | 0 | 0 |
@@ -143,7 +143,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p008-t400 pages=8 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2007 | 2008 | Différence entre 2007 et 2008 |
+| Numéro des lignes et désignation des recettes | + | 2007 | 2008 | Différence entre 2007 et 2008 |
 | --- | --- | --- | --- | --- |
 | Reprise du résultat d’exploitation |  | 18 238 296 | 15 868 944 | -2 369 352 |
 | 9800 | Dotations aux amortissements |  | 0 | 0 |
@@ -405,7 +405,7 @@ Le plan stratégique de la Direction des Journaux officiels est fondé sur la pr
 <!-- tableau id=p019-t254 pages=19 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 54 477 801 | 1 487 051 | 55 964 852 |  |
 | 02 | Diffusion des données | 45 542 653 | 3 996 000 | 49 538 653 |  |
@@ -418,7 +418,7 @@ Le plan stratégique de la Direction des Journaux officiels est fondé sur la pr
 <!-- tableau id=p019-t434 pages=19 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 54 477 801 | 2 530 051 | 57 007 852 |  |
 | 02 | Diffusion des données | 45 542 653 | 5 506 000 | 51 048 653 |  |
@@ -588,7 +588,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 55 964 852 | 57 007 852 |
 | 02 | Diffusion des données | 49 538 653 | 51 048 653 |
@@ -840,7 +840,7 @@ Précisions méthodologiques : effectifs gérants (en ETPT) consacrant la majeur
 <!-- tableau id=p034-t221 pages=34 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 10 305 301 | 45 659 551 | 55 964 852 | 10 305 301 | 46 702 551 | 57 007 852 |
 | 02 | Diffusion des données | 15 627 253 | 33 911 400 | 49 538 653 | 15 627 253 | 35 421 400 | 51 048 653 |
@@ -880,7 +880,7 @@ Le plan de cessation anticipée d’activité des personnels (CAAPAT) de la dire
 <!-- tableau id=p035-t163 pages=35 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Intégration et édition des données | 156 |
 | 02 | Diffusion des données | 237 |
@@ -1121,7 +1121,7 @@ La Documentation française (DF) après une première année de fonctionnement d
 <!-- tableau id=p043-t254 pages=43 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 30 715 147 |  | 30 715 147 |  |
 | 02 | Renseignement administratif | 11 689 843 |  | 11 689 843 |  |
@@ -1134,7 +1134,7 @@ La Documentation française (DF) après une première année de fonctionnement d
 <!-- tableau id=p043-t426 pages=43 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 30 215 147 |  | 30 215 147 |  |
 | 02 | Renseignement administratif | 11 429 843 |  | 11 429 843 |  |
@@ -1285,7 +1285,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p048-t236 pages=48 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 30 715 147 | 30 215 147 |
 | 02 | Renseignement administratif | 11 689 843 | 11 429 843 |
@@ -1498,7 +1498,7 @@ Le changement de cadre budgétaire de la DDF n’ayant pas modifié la situation
 <!-- tableau id=p057-t221 pages=57 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 15 462 302 | 15 252 845 | 30 715 147 | 15 462 302 | 14 752 845 | 30 215 147 |
 | 02 | Renseignement administratif | 2 369 843 | 9 320 000 | 11 689 843 | 2 369 843 | 9 060 000 | 11 429 843 |
@@ -1573,7 +1573,7 @@ Le PLF 2008 a été construit sur l’hypothèse d’une valeur annuelle du poin
 <!-- tableau id=p058-t639 pages=58 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 280 |
 | 02 | Renseignement administratif | 49 |

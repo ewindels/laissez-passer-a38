@@ -3071,7 +3071,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p094-t427 pages=94 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis et des gratifications versées aux stagiaires versées à compter du 12 juillet 2014 Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : 1309081 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1977 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81 bis | 696 | 702 | 717 |
 | 120132 | Exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires Traitements, salaires, pensions et rentes viagères Bénéficiaires 2025 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2004 - Dernière modification : 2007 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-36° | 338 | 350 | 358 |
@@ -4537,7 +4537,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p132-t427 pages=132 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire Calcul de l'impôt Bénéficiaires 2025 : 3233249 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1992 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater F | 226 | 229 | 229 |
 | Coût total des dépenses fiscales |  | 226 | 229 | 229 |
@@ -7082,7 +7082,7 @@ Les enseignements post-baccalauréat assurés dans les lycées sont organisés p
 <!-- tableau id=p204-t270 pages=204 -->
 Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat depuis l’année scolaire 2011-2012
 
-| Années scolaires | Années scolaires | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 | 2025-2026 |
+| Années scolaires | + | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 | 2025-2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves |  | 64 662 | 67 212 | 67 998 | 68 989 | 70 427 | 71 060 | 70 383 | 71 549 | 71 440 | 72 901 | 69 559 | 62 458 | 59 688 | 59 712 | 60 401 |
 | › dont | CPGE | 11 714 | 12 004 | 12 397 | 12 613 | 12 995 | 13 097 | 12 911 | 13 190 | 13 156 | 12 990 | 12 517 | 11 905 | 11 827 | 12 378 | 12 229 |
@@ -7146,7 +7146,7 @@ La lutte contre le harcèlement en milieu scolaire se poursuivra à la rentrée 
 <!-- tableau id=p206-t436 pages=206 -->
 Élèves handicapés scolarisés dans les établissements privés sous contrat  :
 
-| Modalité de scolarité | Modalité de scolarité |  | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015 -2016 | 2016-2017 (1) | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 | 2025-2026 |
+| Modalité de scolarité | + |  | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015 -2016 | 2016-2017 (1) | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 | 2025-2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1er degré | Classes ordinaires |  | 10 269 | 10 799 | 11 320 | 12 214 | 12 992 | n.d. | 14 155 | 14 390 | 15 204 | 15 781 | 16 827 | 17 483 | 18 546 | 19 678 | 20 178 |
 | › | ULIS école |  | 2 714 | 2 784 | 2 850 | 2 931 | 3 046 | n.d | 3 199 | 3 325 | 3 271 | 3 396 | 3 410 | 3 352 | 3430 | 3 470 | 3 502 |
@@ -10699,7 +10699,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p308-t427 pages=308 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire Calcul de l'impôt Bénéficiaires 2025 : 3233249 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1992 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater F | 226 | 229 | 229 |
 | Coût total des dépenses fiscales |  | 226 | 229 | 229 |

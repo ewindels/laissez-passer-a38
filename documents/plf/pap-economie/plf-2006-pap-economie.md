@@ -133,7 +133,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| Programme | + | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement des entreprises |  |  | Ministre de l’économie, des finances et de l’industrie | 1.168.112.529 |  | 1.162.654.029 |  | 3.967 |  |
 |  | Contrôle et prévention des risques technologiques et développement industriel | Ministre de l’économie, des finances et de l’industrie |  | 271.795.796 |  | 260.648.146 |  | 2.443 |  |
@@ -152,7 +152,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 | Développement des entreprises | 1.164.702.309 | 1.168.112.529 | 12.780.000 | 1.199.430.309 | 1.162.654.029 | 12.780.000 |
 | › 01 | Politique de l’énergie et des matières premières | 94.672.143 | 70.033.621 |  | 86.986.143 | 69.685.121 |  |
@@ -198,7 +198,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 | Développement des entreprises | 1.164.702.309 | 1.168.112.529 | 12.780.000 | 1.199.430.309 | 1.162.654.029 | 12.780.000 |
 |  | Titre 2. Dépenses de personnel | 236.821.108 | 262.410.180 |  | 236.821.108 | 262.410.180 |  |
@@ -256,7 +256,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie et des matières |  |  |  |  |  |  |
 |  | premières | 16.257.971 | 24.868.400 |  | 28.907.250 | 70.033.621 |  |
@@ -279,7 +279,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t496 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie et des matières |  |  |  |  |  |  |
 |  | premières | 16.257.971 | 22.982.400 |  | 30.444.750 | 69.685.121 |  |
@@ -308,7 +308,7 @@ Crédits de paiement
 <!-- tableau id=p011-t174 pages=11 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie et des matières |  |  |  |  |  |  |
 |  | premières | 13.634.293 | 21.215.850 |  | 59.822.000 | 94.672.143 |  |
@@ -331,7 +331,7 @@ Autorisations d’engagement
 <!-- tableau id=p011-t426 pages=11 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie et des matières |  |  |  |  |  |  |
 |  | premières | 13.634.293 | 21.329.850 |  | 52.022.000 | 86.986.143 |  |
@@ -2328,7 +2328,7 @@ Par ailleurs, UBIFRANCE perçoit des subventions destinées à financer des acti
 <!-- tableau id=p056-t241 pages=56 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 232.987.662 | 241.087.662 | 246.531.552 | 246.581.552 |
 | Transferts ou dotations |  |  |  | 27.964.000 | 30.464.000 | 15.100.430 | 17.600.430 |
@@ -3090,7 +3090,7 @@ INDUSTRIEL
 <!-- tableau id=p071-t106 pages=71 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Politique de l’énergie et des matières premières |  | 69.685.121 | -70.498 | \+4.267.827 | 73.882.450 |
 | Développement des PME, du commerce, de l’artisanat et des professions libérales |  | 291.292.879 | 0 | \+6.914.265 | 298.207.144 |
@@ -3259,7 +3259,7 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 <!-- tableau id=p076-t244 pages=76 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des nuisances et des risques industriels |  |  |  |  |  |  |
 | › 02 | Contrôles techniques de sécurité et de |  |  |  |  |  |  |
@@ -3277,7 +3277,7 @@ Autorisations d’engagement
 <!-- tableau id=p076-t446 pages=76 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des nuisances et des risques industriels |  |  |  |  |  |  |
 | › 02 | Contrôles techniques de sécurité et de |  |  |  |  |  |  |
@@ -4220,7 +4220,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p096-t507 pages=96 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 85 | 85 | 0 | 8.717.264 |
 | Catégorie A |  |  | 718 | 718 | 0 | 54.083.568 |
@@ -4929,7 +4929,7 @@ Pour cette première année de budgétisation des AE, les dépenses courantes on
 <!-- tableau id=p111-t241 pages=111 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 3.035.658 | 3.035.658 | 3.040.000 | 3.040.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -5117,7 +5117,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p115-t130 pages=115 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Prévention des nuisances et des risques industriels |  |  | \+32.851.605 | -11.487.932 | 21.363.673 |
 | Contrôles techniques de sécurité et de métrologie |  | 51.709.835 | \+20.931.471 | \+3.438.116 | 76.079.422 |
@@ -5238,7 +5238,7 @@ Enfin, la répartition de la part des coûts de masse salariale des effectifs de
 <!-- tableau id=p120-t244 pages=120 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Régulation concurrentielle des |  |  |  |  |  |  |
 |  | marchés | 55.088.527 |  |  |  | 55.088.527 |  |
@@ -5264,7 +5264,7 @@ Autorisations d’engagement
 <!-- tableau id=p120-t522 pages=120 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Régulation concurrentielle des |  |  |  |  |  |  |
 |  | marchés | 55.088.527 |  |  |  | 55.088.527 |  |
@@ -7654,7 +7654,7 @@ Pour cette première année de budgétisation des AE, les dépenses ont été ca
 <!-- tableau id=p169-t241 pages=169 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 3.811.225 | 3.811.225 | 3.811.225 | 3.811.225 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -7755,7 +7755,7 @@ Soutien
 <!-- tableau id=p171-t136 pages=171 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Régulation concurrentielle des marchés |  | 55.088.527 | \+19.553.955 | \+5.077.320 | 79.719.802 |
 | Protection économique du consommateur |  | 106.202.566 | \+33.713.717 | \+8.754.000 | 148.670.283 |
@@ -7868,7 +7868,7 @@ La part des coûts de la DGDDI inscrits sur l’action « Soutien » du programm
 <!-- tableau id=p174-t244 pages=174 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion de l’après-mines | 3.412.000 |  | 71.032.453 | 74.444.453 |  |
 | › 02 | Indemnisation liée aux sinistres de |  |  |  |  |  |
@@ -7885,7 +7885,7 @@ Autorisations d’engagement
 <!-- tableau id=p174-t416 pages=174 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion de l’après-mines | 3.412.000 |  | 71.032.453 | 74.444.453 |  |
 | › 02 | Indemnisation liée aux sinistres de |  |  |  |  |  |
@@ -8757,7 +8757,7 @@ Le budget d'intervention de l'ANGDM en 2006 sera de 517 374 000 €, 3 000 000 �
 <!-- tableau id=p191-t652 pages=191-192 -->
 NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n’a pas de signification en raison de la très grande multiplicité des situations personnelles des bénéficiaires.
 
-| Prestations 2006 | Prestations 2006 | Bénéficiaires (moyenne annuelle) | Montants (en €) |
+| Prestations 2006 | + | Bénéficiaires (moyenne annuelle) | Montants (en €) |
 | --- | --- | --- | --- |
 | Prestations servies aux anciens mineurs de CDF |  |  | 460 710 000 |
 | › Dont : | Prestations de logement (nature et espèces) | 125 558 | 249 371 000 |
@@ -8803,7 +8803,7 @@ NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n
 <!-- tableau id=p192-t535 pages=192-193 -->
 2ème dispositif : prestations servies par la Caisse autonome nationale de Sécurité sociale dans les mines  (CANSSM) : AE = CP = 42 320 000 €
 
-| Prestations 2006 | Prestations 2006 | Bénéficiaires (moyenne annuelle) | Montants (en €) |
+| Prestations 2006 | + | Bénéficiaires (moyenne annuelle) | Montants (en €) |
 | --- | --- | --- | --- |
 | Pensions de retraite anticipée des anciens agents de CDF | Pensions | 2700 | 26 600 000 |
 |  | Allocations pour enfants à charge | 850 | 2 500 000 |
@@ -8865,7 +8865,7 @@ La somme de 19 668 000 € versée à la CNIEG en 2006 au titre de la prise en c
 <!-- tableau id=p194-t241 pages=194 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 14.321.000 | 14.321.000 | 13.224.000 | 13.224.000 |
 | Transferts ou dotations |  |  |  | 535.335.000 | 535.335.000 | 514.374.000 | 514.374.000 |
@@ -9117,7 +9117,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p200-t130 pages=200 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Gestion de l’après-mines |  | 74.444.453 | 0 | \+1.439.182 | 75.883.635 |
 | Indemnisation liée aux sinistres de l’après-mines |  | 500.000 | 0 | \+151.825 | 651.825 |

@@ -11369,7 +11369,7 @@ NB 2 : ce tableau inclut le financement des infrastructures de recherche (IR*) f
 Le tableau ci-dessous récapitule les contributions et subventions versées en titre 6 (dépenses d’intervention) par chaque action du P172 aux organisations scientifiques internationales (OSI) et aux infrastructures de recherche (IR*) financées en T6. (Rappel : certaines IR* sont financées en T3)
 
 <!-- tableau id=p288-t562 pages=288-289 -->
-| Crédits catégorie 64 (OSI et IR*) › OSI/IR* | Crédits catégorie 64 (OSI et IR*) › OSI/IR* | Crédits catégorie 64 (OSI et IR*) › Action 13 | Crédits catégorie 64 (OSI et IR*) › Action 15 | Action 17 | Action 18 | CP en M€ › Total |
+| Crédits catégorie 64 (OSI et IR*) › OSI/IR* | + | Crédits catégorie 64 (OSI et IR*) › Action 13 | Crédits catégorie 64 (OSI et IR*) › Action 15 | Action 17 | Action 18 | CP en M€ › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | CEBM-OEBM |  | 3,9 |  |  | 3,9 |
 |  | CERN |  |  | 173,2 |  | 173,2 |

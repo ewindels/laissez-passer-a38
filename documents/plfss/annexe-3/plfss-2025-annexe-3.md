@@ -1629,7 +1629,7 @@ Les catégories de dispositifs au titre desquels cette créance a été constitu
 <!-- tableau id=p040-t286 pages=40 -->
 Tableau 18 ● Situation arrêtée au 31 décembre 2023 au titre des exercices 2023 et antérieurs, par caisse ou régime (en €)
 
-| NOM DU REGIME › CNAM AM CNAM ATMP | NOM DU REGIME › CNAM AM CNAM ATMP | Situation nette au 31/12/2022 (a) › -580 924 679,96 € -153 167 177,18 € | Versements pour 2022 et antérieurs (b) › -7 211 095,20 € 1 330 179,32 € | Coût total de la mesure en 2023 › [c] › 3 036 890 856,25 € 112 252 608,26 € | Versements de l'Etat pour 2023 comptabilisés entre le 1er janvier et le 31 décembre 2023 (d) › 3 206 233 986,06 € 139 024 028,06 € | Situation nette au 31 décembre 2023 › [e]=(a-b)+(c-d) › -743 056 714,57 € -181 268 776,30 € |
+| NOM DU REGIME › CNAM AM CNAM ATMP | + | Situation nette au 31/12/2022 (a) › -580 924 679,96 € -153 167 177,18 € | Versements pour 2022 et antérieurs (b) › -7 211 095,20 € 1 330 179,32 € | Coût total de la mesure en 2023 › [c] › 3 036 890 856,25 € 112 252 608,26 € | Versements de l'Etat pour 2023 comptabilisés entre le 1er janvier et le 31 décembre 2023 (d) › 3 206 233 986,06 € 139 024 028,06 € | Situation nette au 31 décembre 2023 › [e]=(a-b)+(c-d) › -743 056 714,57 € -181 268 776,30 € |
 | --- | --- | --- | --- | --- | --- | --- |
 | CNAV | Prise en compte du dispositifplan | 1 037 406 711,94 € | -2 019 812,99 € | 3 282 028 930,10 € | 3 017 452 998,58 € | 1 304 002 456,45 € |
 | › CNAF d'uregence non détaillé par branche CNSA | d'uregence non détaillé par branche | -211 190 365,84 € 34 987 381,31 € | -34 346 914,91 € 12 298 266,90 € | 41 343 478 295,93 € 37 615 433,75 € | 41 557 271 578,66 € 17 819 592,47 € | -390 636 733,66 € 42 484 955,69 € |

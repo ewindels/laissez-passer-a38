@@ -1889,7 +1889,7 @@ Récapitulation des résultats du contrôle sur place :
 <!-- entete-page: 66 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2024 -->
 
 <!-- tableau id=p066-t114 pages=66 -->
-| (nombre en unités et montants en M€) | (nombre en unités et montants en M€) |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | % Évolution 2022/2021 |
+| (nombre en unités et montants en M€) | + |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | % Évolution 2022/2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | – Droits simples rappelés (ligne 10 + ligne 13) |  | 16 | 7 976 | 8 666 | 7 992 | 7 710 | 7 227 | 5 874 | 3 476 | 6 189 | 6 845 | 10,6 % |
 | – Pénalités (ligne 11 + ligne 14) |  | 17 | 2 908 | 3 769 | 2 778 | 3 014 | 2 289 | 1 758 | 961 | 1 877 | 2 231 | 18,8 % |

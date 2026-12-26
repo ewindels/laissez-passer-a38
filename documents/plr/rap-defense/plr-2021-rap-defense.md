@@ -19823,7 +19823,7 @@ L’incrément 5 a été lancé fin 2020 et s’attelle, notamment, à la réali
 <!-- tableau id=p446-t264 pages=446 -->
 II – CIBLE
 
-| CYBER (MTLID) | CYBER (MTLID) | Matériels › CYBER (MTLID) |  | Initiale › 12 systèmes surveillés |  | 11 systèmes surveillés | PAP 2021 › 11 systèmes surveillés | PAP 2021 › 11 systèmes surveillés |  |  | 11 systèmes surveillés | Actuelle › 11 systèmes surveillés | Actuelle › 11 systèmes surveillés | Actuelle › 11 systèmes surveillés |  |  |  | Raison de la modification › Révision | Raison de la modification › du besoin opérationnel | Raison de la modification › du besoin opérationnel | Raison de la modification › du besoin opérationnel |  |  |
+| CYBER (MTLID) | + | Matériels › CYBER (MTLID) |  | Initiale › 12 systèmes surveillés |  | 11 systèmes surveillés | PAP 2021 › 11 systèmes surveillés | PAP 2021 › 11 systèmes surveillés |  |  | 11 systèmes surveillés | Actuelle › 11 systèmes surveillés | Actuelle › 11 systèmes surveillés | Actuelle › 11 systèmes surveillés |  |  |  | Raison de la modification › Révision | Raison de la modification › du besoin opérationnel | Raison de la modification › du besoin opérationnel | Raison de la modification › du besoin opérationnel |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CYBER (Chiffreur IP) |  |  |  | 2 500 |  | Non défini lors du PAP 2021 |  |  |  |  |  | 2 | 500 |  |  |  | cible de l’incrément 5 définie au réalisation |  |  |  | lancement en |  |  |
 |  | Opérations |  |  | Évènements |  |  |  | PLF |  |  |  |  |  |  | PLR |  |  |  | Ecart en |  | mois |  |  |
@@ -20066,7 +20066,7 @@ L’opération « Programme intégration CONTACT (PIC) » a pour enjeu l’int
 <!-- tableau id=p451-t560 pages=451 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2021 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2021 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 |  | Postes véhicule | 2400 | 2400 | 2400 | - |
 | CONTACT étape 1 |  |  |  |  |  |
@@ -23536,7 +23536,7 @@ L’opération MENTOR est segmentée en deux étapes :
 <!-- tableau id=p520-t246 pages=520 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2021 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2021 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 | 17 | - |
 | › | Simulateurs FMS* | 2 | 2 | 2 | - |

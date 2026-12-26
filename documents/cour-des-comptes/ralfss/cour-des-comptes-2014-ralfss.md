@@ -2451,7 +2451,7 @@ Cette prévision se fondait notamment sur l’hypothèse d’un taux de de crois
 <!-- tableau id=p108-t301 pages=108 -->
 En Md€
 
-| Soins de ville | Soins de ville |  | ONDAM › 2009 |  | ONDAM › 2010 |  | ONDAM › 2011 |  | ONDAM › 2012 |  | ONDAM › 2013 |
+| Soins de ville | + |  | ONDAM › 2009 |  | ONDAM › 2010 |  | ONDAM › 2011 |  | ONDAM › 2012 |  | ONDAM › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Base (après opérations sur périmètre), retenue au moment du vote |  |  | 71,02 |  | 73,22 |  | 75,21 |  | 77,28 |  | 78,52 |
 | Évolution tendancielle selon PLFSS | Taux | 5,2 % |  | 5,0 % |  | 4,7 % |  | 4,3 % |  | 4,2 % |  |
@@ -2484,7 +2484,7 @@ L’ONDAM hospitalier voté dans la LFSS 2013 devait évoluer comme en 2012 à +
 <!-- tableau id=p109-t354 pages=109 -->
 En Md€
 
-| Établissements de santé | Établissements de santé |  | ONDAM › 2009 |  | ONDAM › 2010 |  | ONDAM › 2011 |  | ONDAM › 2012 |  | ONDAM › 2013 |
+| Établissements de santé | + |  | ONDAM › 2009 |  | ONDAM › 2010 |  | ONDAM › 2011 |  | ONDAM › 2012 |  | ONDAM › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Base (après opérations sur périmètre) |  |  | 67,56 |  | 69,30 |  | 70,92 |  | 72,74 |  | 74,59 |
 | Évolution tendancielle | Taux | 3,5 % |  | 3,2 % |  | 3,3 % |  | 3,3 % |  | 3,4 % |  |
@@ -2515,7 +2515,7 @@ Depuis 2006, la gestion des crédits de l’ONDAM médico-social est confiée à
 <!-- tableau id=p110-t383 pages=110 -->
 En Md€
 
-| Établissements et services médico-sociaux | Établissements et services médico-sociaux |  | ONDAM › 2009 |  | ONDAM › 2010 |  | ONDAM › 2011 |  | ONDAM › 2012 |  | ONDAM › 2013 |
+| Établissements et services médico-sociaux | + |  | ONDAM › 2009 |  | ONDAM › 2010 |  | ONDAM › 2011 |  | ONDAM › 2012 |  | ONDAM › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Base (après opérations sur périmètre), |  |  | 13,06 |  | 14,11 |  | 15,23 |  | 15,84 |  | 16,46 |
 | Évolution tendancielle | Taux | 6,3 % |  | 5,8 % |  | 5,8 % |  | 3,8 % |  | 4,0 % |  |

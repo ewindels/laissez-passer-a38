@@ -1006,7 +1006,7 @@ La survenue de la tempête Alex dans les Alpes-Maritimes en octobre 2020 avait c
 <!-- tableau id=p039-t269 pages=39 -->
 Tableau n° 15 :  L’incidence financière de la tempête Alex19
 
-| (en M€) | (en M€) | LFI 2021 | Reports 2020 | LFR | Fonds de concours | Crédits ouverts | Exécution |
+| (en M€) | + | LFI 2021 | Reports 2020 | LFR | Fonds de concours | Crédits ouverts | Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | DSEC19 | 40,0 | 91,7 | 8,6 | 0,0 | 140,3 | 120,0 |
 | › | Fonds FSUE | 0,0 | 0,0 | 0,0 | 59,3 | 59,3 | 6,0 |

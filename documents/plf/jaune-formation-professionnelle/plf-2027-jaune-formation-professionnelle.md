@@ -2446,7 +2446,7 @@ Au sein des formations destinées aux personnes en recherche d’emploi, on dist
 En 2025, les dépenses de fonctionnement des Régions en faveur des personnes en recherche d’emploi concernent majoritairement des formations certifiantes (65,9 %) (tableau 4) ; viennent ensuite les formations d’insertion sociale et professionnelle (27,4 %) puis les formations professionnalisantes (6,7 %). Tableau 4. Répartition par type de formation des dépenses de fonctionnement pour la formation professionnelle continue des personnes en recherche d’emploi en 2025
 
 <!-- tableau id=p089-t179 pages=89 -->
-| Région | Région | Montant des dépenses de fonctionnemen t en faveur des PRE | Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnel | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Ensemble |
+| Région | + | Montant des dépenses de fonctionnemen t en faveur des PRE | Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnel | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | (en M€) |  |  | le |  |  |
 | Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  | 72,3 |  | 42,3 | 49,1 | 8,6 | 100 |

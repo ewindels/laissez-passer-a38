@@ -422,7 +422,7 @@ Le détail des décrets de transfert et de virement figure en annexe 3.
 <!-- tableau id=p021-t211 pages=21 -->
 Tableau n° 4 : Mouvements de fongibilité asymétrique
 
-| Programme | Programme | Montant en € | Motif |
+| Programme | + | Montant en € | Motif |
 | --- | --- | --- | --- |
 | 140 | 1er degré public | 9 501 680 | Financement du droit d'accueil pour les élèves des écoles primaires en application de la loi n°2008-790 du 20 août 2008 |
 | + |  | 79 945 | Financement de la rémunération de personnels mis à disposition de 3 MDPH de l'académie d'Orléans-Tours |
@@ -510,7 +510,7 @@ Au cours de la gestion 2019, les AE ont été abondés de 292 M€ (soit une hau
 <!-- tableau id=p024-t192 pages=24 -->
 Tableau n° 6 : Évolution des dépenses en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI 2018 | Autorisations d'engagement (AE) en M€ › LFI 2019 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2018 | Autorisations d'engagement (AE) en M€ › Exécution 2019 | Autorisations d'engagement (AE) en M€ › Evolution |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › LFI 2018 | Autorisations d'engagement (AE) en M€ › LFI 2019 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2018 | Autorisations d'engagement (AE) en M€ › Exécution 2019 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | 1er degré public | 22 036,36 | 22 542,64 | 2,3% | 22 001,03 | 22 549,13 | 2,5% |
 | 141 | 2nd degré public | 32 751,66 | 33 193,17 | 1,3% | 32 916,39 | 33 203,50 | 0,9% |

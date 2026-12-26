@@ -187,7 +187,7 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p010-t244 pages=10 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 | Charge de la dette et trésorerie de l’État (crédits évaluatifs) | 46 895 000 000 | 46 654 000 000 |  | 46 895 000 000 | 46 654 000 000 |  |
 | › 01 | Dette | 45 939 000 000 | 45 740 000 000 |  | 45 939 000 000 | 45 740 000 000 |  |
@@ -671,7 +671,7 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- tableau id=p026-t254 pages=26 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Dette | 45 740 000 000 |  |
 | 03 | Trésorerie | 914 000 000 |  |
@@ -683,7 +683,7 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- tableau id=p026-t384 pages=26 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Dette | 45 740 000 000 |  |
 | 03 | Trésorerie | 914 000 000 |  |
@@ -700,7 +700,7 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- tableau id=p027-t255 pages=27 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Dette | 45 939 000 000 |  |
 | 03 | Trésorerie | 956 000 000 |  |
@@ -712,7 +712,7 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- tableau id=p027-t385 pages=27 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Dette | 45 939 000 000 |  |
 | 03 | Trésorerie | 956 000 000 |  |
@@ -746,7 +746,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p029-t221 pages=29 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dette |  | 45 740 000 000 | 45 740 000 000 |  | 45 740 000 000 | 45 740 000 000 |
 | 03 | Trésorerie |  | 914 000 000 | 914 000 000 |  | 914 000 000 | 914 000 000 |
@@ -1709,7 +1709,7 @@ Pour les bons risques : Afin de réduire la dépense budgétaire pour l’Etat, 
 <!-- tableau id=p054-t254 pages=54 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 8 500 000 |  |
@@ -1730,7 +1730,7 @@ Pour les bons risques : Afin de réduire la dépense budgétaire pour l’Etat, 
 <!-- tableau id=p054-t521 pages=54 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 8 500 000 |  |
@@ -1756,7 +1756,7 @@ Pour les bons risques : Afin de réduire la dépense budgétaire pour l’Etat, 
 <!-- tableau id=p055-t255 pages=55 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 7 200 000 |  |
@@ -1777,7 +1777,7 @@ Pour les bons risques : Afin de réduire la dépense budgétaire pour l’Etat, 
 <!-- tableau id=p055-t530 pages=55 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 7 200 000 |  |
@@ -1818,7 +1818,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p057-t221 pages=57 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
 | 02 | Soutien au domaine social, logement, santé |  | 8 500 000 | 8 500 000 |  | 8 500 000 | 8 500 000 |
@@ -2603,7 +2603,7 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 <!-- tableau id=p080-t254 pages=80 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 400 000 | 564 439 591 | 565 839 591 |  |
 | 02 | Instruments de financement du logement | 1 365 000 | 1 735 000 | 3 100 000 |  |
@@ -2615,7 +2615,7 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 <!-- tableau id=p080-t392 pages=80 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 533 000 | 564 439 591 | 565 972 591 |  |
 | 02 | Instruments de financement du logement | 1 365 000 | 1 735 000 | 3 100 000 |  |
@@ -2632,7 +2632,7 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 <!-- tableau id=p081-t255 pages=81 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 853 377 | 720 376 516 | 721 229 893 |  |
 | 02 | Instruments de financement du logement | 1 566 065 | 1 928 000 | 3 494 065 |  |
@@ -2644,7 +2644,7 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 <!-- tableau id=p081-t393 pages=81 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 720 377 | 720 376 516 | 721 096 893 |  |
 | 02 | Instruments de financement du logement | 1 566 065 | 1 928 000 | 3 494 065 |  |
@@ -2682,7 +2682,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p083-t342 pages=83-86 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (27)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 140119 | Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d’assurance-vie | 1 400 | 1 640 | 2 080 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2847,7 +2847,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (27)
 <!-- tableau id=p086-t608 pages=86 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 120508 | Prélèvement libératoire, sur option, au taux de 7,5% sur les prestations de retraite servies sous forme de capital à compter de 2011. Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire avant 2011 | nc | nc | nc |
 | › | Impôt sur le revenu |  |  |  |
@@ -2877,7 +2877,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p088-t221 pages=88 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement |  | 565 839 591 | 565 839 591 |  | 565 972 591 | 565 972 591 |
 | 02 | Instruments de financement du logement |  | 3 100 000 | 3 100 000 |  | 3 100 000 | 3 100 000 |
@@ -3375,7 +3375,7 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 <!-- tableau id=p105-t254 pages=105 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 171 000 000 |  |
 | Total |  | 171 000 000 |  |
@@ -3386,7 +3386,7 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 <!-- tableau id=p105-t380 pages=105 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 171 000 000 |  |
 | Total |  | 171 000 000 |  |
@@ -3402,7 +3402,7 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 <!-- tableau id=p106-t255 pages=106 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 181 000 000 |  |
 | Total |  | 181 000 000 |  |
@@ -3413,7 +3413,7 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 <!-- tableau id=p106-t380 pages=106 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 181 000 000 |  |
 | Total |  | 181 000 000 |  |
@@ -3445,7 +3445,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p108-t221 pages=108 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères |  | 171 000 000 | 171 000 000 |  | 171 000 000 | 171 000 000 |
 | Total |  |  | 171 000 000 | 171 000 000 |  | 171 000 000 | 171 000 000 |
@@ -3735,7 +3735,7 @@ La prévision de 100 % tient compte du fait que les décaissements du MES sont c
 <!-- tableau id=p119-t254 pages=119 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Dotation en capital du Mécanisme européen de stabilité |  |  |
 | Total |  |  |  |
@@ -3746,7 +3746,7 @@ La prévision de 100 % tient compte du fait que les décaissements du MES sont c
 <!-- tableau id=p119-t380 pages=119 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Dotation en capital du Mécanisme européen de stabilité | 3 261 744 000 |  |
 | Total |  | 3 261 744 000 |  |
@@ -3806,7 +3806,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p122-t221 pages=122 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dotation en capital du Mécanisme européen de stabilité |  |  |  |  | 3 261 744 000 | 3 261 744 000 |
 | Total |  |  |  |  |  | 3 261 744 000 | 3 261 744 000 |
@@ -3955,7 +3955,7 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- tableau id=p127-t254 pages=127 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Augmentation de capital de la | 0 |  |
 |  | Banque européenne d’investissement |  |  |
@@ -3967,7 +3967,7 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- tableau id=p127-t395 pages=127 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Augmentation de capital de la | 0 |  |
 |  | Banque européenne d’investissement |  |  |
@@ -3984,7 +3984,7 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- tableau id=p128-t255 pages=128 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Augmentation de capital de la | 1 617 003 000 |  |
 |  | Banque européenne d’investissement |  |  |
@@ -3996,7 +3996,7 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- tableau id=p128-t395 pages=128 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Augmentation de capital de la | 1 617 003 000 |  |
 |  | Banque européenne d’investissement |  |  |
@@ -4028,7 +4028,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p130-t221 pages=130 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentation de capital de la Banque européenne d’investissement |  | 0 | 0 |  | 0 | 0 |
 | Total |  |  | 0 | 0 |  | 0 | 0 |

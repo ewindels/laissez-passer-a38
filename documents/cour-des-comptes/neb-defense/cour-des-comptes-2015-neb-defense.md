@@ -858,7 +858,7 @@ Les principales évolutions ont lieu dans le domaine de l’acquisition de nouve
 <!-- tableau id=p035-t299 pages=35 -->
 Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mission Défense entre 2013 et 2015
 
-| (CP en M€) | (CP en M€) | 2013 | 2014 | 2015 |
+| (CP en M€) | + | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 | Programme à effet majeur PEM | LFI | 5 211,5 | 4 979,9 | 4 001,5 |
 |  | exécution | 5 052,0 | 5 295,3 | 5 362,2 |

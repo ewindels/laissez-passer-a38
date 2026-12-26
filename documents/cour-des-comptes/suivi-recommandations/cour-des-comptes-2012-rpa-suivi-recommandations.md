@@ -8051,7 +8051,7 @@ locales. Le risque inhérent à de telles pratiques est de contrevenir aux règl
 Sur le principe, la procédure d’instruction qui combine une phase centralisée (avis des administrations faisant partie de la commission interministérielle et de l’organisme extérieur chargé de l’expertise financière) et une phase déconcentrée, coordonnée par le préfet de région concerné, n’appelle pas de critique.
 
 <!-- tableau id=p420-t332 pages=420 -->
-| Acteurs concernés par les phases de la procédure | Acteurs concernés par les phases de la procédure | Entreprise | DATAR | CIALA et ministères | Experts financiers extérieurs | Services décentralisés | Services déconcentrés |
+| Acteurs concernés par les phases de la procédure | + | Entreprise | DATAR | CIALA et ministères | Experts financiers extérieurs | Services décentralisés | Services déconcentrés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montage du dossier | Recueil d'information en amont du dépôt |  |  |  |  | Collectivités territoriales, Agences locales | Préfet de région : garant du principe de subsidiarité, de la vérification de l'aspect réglementaire et de la recherche d'un soutien de l'ensemble des acteurs. |
 | › | Contenu du dossier de demande | X |  |  |  | X | Le préfet de région veille à l'exactitude des informations. |

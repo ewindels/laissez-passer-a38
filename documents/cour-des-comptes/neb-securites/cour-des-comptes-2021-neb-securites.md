@@ -628,7 +628,7 @@ Dans le même temps, le plafond d’emplois de la mission augmentait de 2 205 ET
 <!-- tableau id=p034-t528 pages=34 -->
 Tableau n° 10 : Évolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2017 | 2018 | 2019 | 2019 format › 2020* | 2020 | 2021 |
+| En ETPT | + | 2017 | 2018 | 2019 | 2019 format › 2020* | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 100 192 | 100 768 | 100 491 | 100 271 | 100 428 | 101 449 |
 | › | P 176 | 149 079 | 150 708 | 151 532 | 147 483 | 147 398 | 148 571 |

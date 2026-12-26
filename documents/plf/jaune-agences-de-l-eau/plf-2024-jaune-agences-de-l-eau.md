@@ -1567,7 +1567,7 @@ Aussi, le plafond global encadrant les dépenses des 11es programmes sur la pér
 <!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t071 pages=81 -->
-| Lignes Programme | Lignes Programme | Contenu (items principaux) |
+| Lignes Programme | + | Contenu (items principaux) |
 | --- | --- | --- |
 | Domaine 0 : Dépenses propres des agences de l'eau relatives à leur fonctionnement, au personnel et à leurs investissements. |  |  |
 | › 40 : Dépenses courantes et autres dépenses (41,42,43) | 41 : Dépenses de fonctionnement, hors amortissements, hors personnel | Conforme au périmètre de la masse budgétaire fonctionnement Hors charges de régularisation et charges financières |

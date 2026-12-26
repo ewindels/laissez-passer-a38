@@ -101,7 +101,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198 | Régimes sociaux et de retraite des transports terrestres | 3 289 936 911 | 3 476 730 000 |  | 3 289 936 911 | 3 476 730 000 |  |
 | › 01 | Régimes sociaux des transports terrestres | 93 300 000 | 94 100 000 |  | 93 300 000 | 94 100 000 |  |
@@ -198,7 +198,7 @@ totaux
 <!-- tableau id=p013-t254 pages=13 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | 94 100 000 |  |
 | 02 | Régimes de retraite des transports terrestres | 3 382 630 000 |  |
@@ -210,7 +210,7 @@ totaux
 <!-- tableau id=p013-t400 pages=13 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | 94 100 000 |  |
 | 02 | Régimes de retraite des transports terrestres | 3 382 630 000 |  |
@@ -227,7 +227,7 @@ totaux
 <!-- tableau id=p014-t255 pages=14 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | 93 300 000 |  |
 | 02 | Régimes de retraite des transports terrestres | 3 196 636 911 |  |
@@ -239,7 +239,7 @@ totaux
 <!-- tableau id=p014-t401 pages=14 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | 93 300 000 |  |
 | 02 | Régimes de retraite des transports terrestres | 3 196 636 911 |  |
@@ -256,7 +256,7 @@ totaux
 <!-- tableau id=p015-t255 pages=15 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | 95 808 756 | 95 808 756 |
 | 02 | Régimes de retraite des transports terrestres | 2 933 278 089 | 2 933 278 089 |
@@ -268,7 +268,7 @@ totaux
 <!-- tableau id=p015-t401 pages=15 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | 94 987 685 | 94 987 685 |
 | 02 | Régimes de retraite des transports terrestres | 2 933 278 089 | 2 933 278 089 |
@@ -302,7 +302,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p017-t236 pages=17 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | 94 100 000 | 94 100 000 |
 | 02 | Régimes de retraite des transports terrestres | 3 382 630 000 | 3 382 630 000 |
@@ -593,7 +593,7 @@ Précisions méthodologiques La caisse de retraites des agents RATP ne dispose p
 <!-- tableau id=p026-t221 pages=26 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres |  | 94 100 000 | 94 100 000 |  | 94 100 000 | 94 100 000 |
 | 02 | Régimes de retraite des transports terrestres |  | 3 382 630 000 | 3 382 630 000 |  | 3 382 630 000 | 3 382 630 000 |
@@ -859,7 +859,7 @@ dans le délai de deux mois - INDICATEUR 1.2 : Délai moyen de traitement d’un
 <!-- tableau id=p036-t254 pages=36 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 711 300 000 |  |
 | 02 | Prévoyance des marins |  |  |
@@ -872,7 +872,7 @@ dans le délai de deux mois - INDICATEUR 1.2 : Délai moyen de traitement d’un
 <!-- tableau id=p036-t405 pages=36 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 711 300 000 |  |
 | 02 | Prévoyance des marins |  |  |
@@ -890,7 +890,7 @@ dans le délai de deux mois - INDICATEUR 1.2 : Délai moyen de traitement d’un
 <!-- tableau id=p037-t255 pages=37 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 710 900 000 |  |
 | 02 | Prévoyance des marins | 0 |  |
@@ -903,7 +903,7 @@ dans le délai de deux mois - INDICATEUR 1.2 : Délai moyen de traitement d’un
 <!-- tableau id=p037-t405 pages=37 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 710 900 000 |  |
 | 02 | Prévoyance des marins | 0 |  |
@@ -921,7 +921,7 @@ dans le délai de deux mois - INDICATEUR 1.2 : Délai moyen de traitement d’un
 <!-- tableau id=p038-t255 pages=38 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 658 000 000 | 658 000 000 |
 | 02 | Prévoyance des marins |  |  |
@@ -934,7 +934,7 @@ dans le délai de deux mois - INDICATEUR 1.2 : Délai moyen de traitement d’un
 <!-- tableau id=p038-t405 pages=38 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 658 000 000 | 658 000 000 |
 | 02 | Prévoyance des marins |  |  |
@@ -967,7 +967,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p040-t236 pages=40 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 711 300 000 | 711 300 000 |
 | 03 | Action sanitaire et sociale des marins | 7 700 000 | 7 700 000 |
@@ -1288,7 +1288,7 @@ Précisions méthodologiques : Source des données : ENIM. Indicateur construit 
 <!-- tableau id=p052-t221 pages=52 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins |  | 711 300 000 | 711 300 000 |  | 711 300 000 | 711 300 000 |
 | 02 | Prévoyance des marins |  |  |  |  |  |  |
@@ -1702,7 +1702,7 @@ SEITA)
 <!-- tableau id=p068-t254 pages=68 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 800 000 000 |  |
 | 02 | Régime de retraite de la SEITA | 122 000 000 |  |
@@ -1717,7 +1717,7 @@ SEITA)
 <!-- tableau id=p068-t470 pages=68 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 800 000 000 |  |
 | 02 | Régime de retraite de la SEITA | 122 000 000 |  |
@@ -1737,7 +1737,7 @@ SEITA)
 <!-- tableau id=p069-t255 pages=69 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 845 400 000 |  |
 | 02 | Régime de retraite de la SEITA | 120 900 000 |  |
@@ -1752,7 +1752,7 @@ SEITA)
 <!-- tableau id=p069-t470 pages=69 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 845 400 000 |  |
 | 02 | Régime de retraite de la SEITA | 120 900 000 |  |
@@ -1772,7 +1772,7 @@ SEITA)
 <!-- tableau id=p070-t255 pages=70 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines |  | 680 000 000 | 680 000 000 |
 | 02 | Régime de retraite de la SEITA |  | 117 000 000 | 117 000 000 |
@@ -1788,7 +1788,7 @@ SEITA)
 <!-- tableau id=p070-t499 pages=70 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines |  | 680 000 000 | 680 000 000 |
 | 02 | Régime de retraite de la SEITA |  | 117 000 000 | 117 000 000 |
@@ -1826,7 +1826,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p072-t236 pages=72 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 800 000 000 | 800 000 000 |
 | 02 | Régime de retraite de la SEITA | 122 000 000 | 122 000 000 |
@@ -2034,7 +2034,7 @@ Précisions méthodologiques : Source des données : ces données seront issues 
 <!-- tableau id=p080-t221 pages=80 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines |  | 800 000 000 | 800 000 000 |  | 800 000 000 | 800 000 000 |
 | 02 | Régime de retraite de la SEITA |  | 122 000 000 | 122 000 000 |  | 122 000 000 | 122 000 000 |

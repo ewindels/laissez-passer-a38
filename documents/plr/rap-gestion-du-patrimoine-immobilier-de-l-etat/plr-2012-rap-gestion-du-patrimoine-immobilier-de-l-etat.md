@@ -430,7 +430,7 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 <!-- tableau id=p023-t255 pages=23 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -445,7 +445,7 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 <!-- tableau id=p023-t395 pages=23 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -740,7 +740,7 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- tableau id=p035-t255 pages=35 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |  |  |  |  |
 | Consommation 2011 |  |  |  |  |  |  |  |
@@ -755,7 +755,7 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- tableau id=p035-t402 pages=35 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |  |  |  |  |
 | Consommation 2011 |  |  |  |  |  |  |  |
@@ -1284,7 +1284,7 @@ L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint
 ### TABLEAU DES ACQUISITIONS DE BIENS IMMOBILIERS PAR L’ÉTAT EN 2012
 
 <!-- tableau id=p049-t169 pages=49 -->
-| Département | Département | Ministère | Code postal | Localité | Rue | Prix Acquisition | Date Signature |
+| Département | + | Ministère | Code postal | Localité | Rue | Prix Acquisition | Date Signature |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09 | Ariège | MINEFI | 09100 | Ax-les-Thermes | rue du parc du Teich | 603 000 € | 11/07/2012 |
 | 17 | Charente-Maritime | DDFiP | 17 340 | Chatelaillon Plage | 4-6 allée des bouchots | 634 100 € | 18/06/2012 |

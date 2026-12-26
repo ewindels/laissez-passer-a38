@@ -7233,7 +7233,7 @@ La répartition par nature de dépenses du HT2 correspond aux dépenses constat�
 <!-- tableau id=p186-t166 pages=186 -->
 Un CEF nécessite donc une dépense budgétaire annuelle d’environ 0,17 M€ euros en HT2 et de 1,4 M€ euros en T2, soit au total 1,6 M€.
 
-| LFI 2020 | LFI 2020 | CEF › 2020 | CEF › Part en % |
+| LFI 2020 | + | CEF › 2020 | CEF › Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 22 878 347 | 87 % |
 | › HT2 | Dépenses éducatives | 1 184 492 | 4,5 % |
@@ -7251,7 +7251,7 @@ Un CEF nécessite donc une dépense budgétaire annuelle d’environ 0,17 M€ 
 <!-- /tableau -->
 
 <!-- tableau id=p186-t402 pages=186 -->
-| Charges rattachées à 2020 | Charges rattachées à 2020 | CEF › 2020 | CEF › Part en % |
+| Charges rattachées à 2020 | + | CEF › 2020 | CEF › Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 23 587 683 | 88,8 % |
 | › HT2 | Dépenses éducatives* | 1 022 837 | 3,8 % |
@@ -7280,7 +7280,7 @@ Un CER coûte donc en moyenne 0,08 M€ en HT2 et 0,5 M€ en T2, soit 0,6 M�
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 187 -->
 
 <!-- tableau id=p187-t114 pages=187 -->
-| LFI 2020 | LFI 2020 | CER › 2020 | CER › Part en % |
+| LFI 2020 | + | CER › 2020 | CER › Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 2 482 645 | 87 % |
 | › HT2 | Dépenses éducatives | 151 117 | 5,3 % |
@@ -7298,7 +7298,7 @@ Un CER coûte donc en moyenne 0,08 M€ en HT2 et 0,5 M€ en T2, soit 0,6 M�
 <!-- /tableau -->
 
 <!-- tableau id=p187-t348 pages=187 -->
-| Charges rattachées à 2020 | Charges rattachées à 2020 | CER › 2020 | CER › Part en % |
+| Charges rattachées à 2020 | + | CER › 2020 | CER › Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 1 900 215 | 84,9 % |
 |  | Dépenses éducatives* | 94 678 | 4,2 % |
@@ -7327,7 +7327,7 @@ Une UEHC coûte donc en moyenne 0,15 M€ en HT2 et 1,2 M€ en T2, soit 1,3 
 <!-- entete-page: 188 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p188-t120 pages=188 -->
-| LFI 2020 | LFI 2020 | UEHC › 2020 | UEHC › Part en % |
+| LFI 2020 | + | UEHC › 2020 | UEHC › Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 74 591 416 | 86 % |
 |  | Dépenses éducatives | 4 612 110 | 5,3 % |

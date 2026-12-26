@@ -1917,7 +1917,7 @@ Mission : Justice Responsable du programme : Sébastien CAUWEL, Directeur de l'a
 <!-- tableau id=p073-t164 pages=73 -->
 EVALUATION DES CREDITS CONSACRES A LA POLITIQUE TRANSVERSALE
 
-| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Exécution 2024 › Autorisations d’engagement | Exécution 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
+| Numéro et intitulé du programme ou de l’action | + | Exécution 2024 › Autorisations d’engagement | Exécution 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Bracelet anti-rapprochement – BAR | 14 104 597 | 14 047 570 | 10 597 442 | 10 597 442 | 10 597 442 | 10 597 442 |
 |  | Prévention de la précarité menstruelle | 337 206 | 337 206 | 341 590 | 341 590 | 341 590 | 341 590 |
@@ -9779,7 +9779,7 @@ A ce stade de l’année 2025, 50 k€ ont été accordés à l’association Eu
 <!-- tableau id=p354-t136 pages=354 -->
 ACTIONS ET DÉPENSES DU PROGRAMME 105 CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
-| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Exécutés 2024 › Autorisations d’engagement | Exécutés 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
+| Numéro et intitulé du programme ou de l’action | + | Exécutés 2024 › Autorisations d’engagement | Exécutés 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P105 | Action de la France en Europe et dans le monde | 602 869 | 602 869 | 607 605 | 607 605 | 469 530 | 469 530 |
 | › 1 | Coordination de l’action diplomatique | 381 987 | 381987 | 394 207 | 394 207 | 260 414 | 260 414 |

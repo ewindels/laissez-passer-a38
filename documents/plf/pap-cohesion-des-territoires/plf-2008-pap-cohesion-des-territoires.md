@@ -114,7 +114,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 202 | Rénovation urbaine | 397 591 610 | 385 000 000 |  | 383 591 610 | 230 000 000 |  |
 | › 03 | Programme national de rénovation urbaine | 397 576 610 | 385 000 000 |  | 353 576 610 | 200 000 000 |  |
@@ -239,7 +239,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p014-t254 pages=14 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine | 385 000 000 |  |
 | 04 | Grands projets de ville - opérations de renouvellement urbain |  |  |
@@ -251,7 +251,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p014-t400 pages=14 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine | 200 000 000 |  |
 | 04 | Grands projets de ville - opérations de renouvellement urbain | 30 000 000 |  |
@@ -268,7 +268,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p015-t255 pages=15 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine | 397 576 610 |  |
 | 04 | Grands projets de ville - opérations de renouvellement urbain | 15 000 |  |
@@ -280,7 +280,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p015-t401 pages=15 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine | 353 576 610 |  |
 | 04 | Grands projets de ville - opérations de renouvellement urbain | 30 015 000 |  |
@@ -297,7 +297,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Logements participant à la rénovation urbaine | 255 500 000 | 255 500 000 |
 | 02 | Aménagement des quartiers participant à la rénovation urbaine | 109 644 034 | 109 644 034 |
@@ -309,7 +309,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p016-t401 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Logements participant à la rénovation urbaine | 127 902 007 | 127 902 007 |
 | 02 | Aménagement des quartiers participant à la rénovation urbaine | 88 985 454 | 88 985 454 |
@@ -364,7 +364,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine | 385 000 000 | 200 000 000 |
 | 04 | Grands projets de ville - opérations de renouvellement urbain |  | 30 000 000 |
@@ -622,7 +622,7 @@ Précisions méthodologiques : Indicateur nouveau Source des données : système
 <!-- tableau id=p029-t221 pages=29 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine |  | 385 000 000 | 385 000 000 |  | 200 000 000 | 200 000 000 |
 | 04 | Grands projets de ville - opérations de renouvellement urbain |  |  |  |  | 30 000 000 | 30 000 000 |
@@ -1037,7 +1037,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p046-t254 pages=46 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 341 800 000 | 341 800 000 |  |
 | 02 | Revitalisation économique et emploi |  |  | 375 400 000 | 375 400 000 |  |
@@ -1050,7 +1050,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p046-t413 pages=46 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 369 000 000 | 369 000 000 |  |
 | 02 | Revitalisation économique et emploi |  |  | 382 200 000 | 382 200 000 |  |
@@ -1068,7 +1068,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p047-t255 pages=47 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 348 581 385 | 348 581 385 |  |
 | 02 | Revitalisation économique et emploi |  |  | 359 130 000 | 359 130 000 |  |
@@ -1081,7 +1081,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p047-t413 pages=47 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 378 981 385 | 378 981 385 |  |
 | 02 | Revitalisation économique et emploi |  |  | 366 730 000 | 366 730 000 |  |
@@ -1099,7 +1099,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p048-t255 pages=48 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social | 7 249 040 | 329 605 | 259 595 457 | 267 174 102 |
 | 02 | Revitalisation économique et emploi | 203 621 |  | 328 370 420 | 328 574 041 |
@@ -1112,7 +1112,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p048-t413 pages=48 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 352 422 550 | 352 422 550 |
 | 02 | Revitalisation économique et emploi |  |  | 339 872 742 | 339 872 742 |
@@ -1155,7 +1155,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p050-t321 pages=50 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 220101 | Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine (Impôt sur le revenu et impôt sur les sociétés) | 100 | 100 | 100 |
@@ -1186,7 +1186,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p051-t143 pages=51 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 050103 | Exonération en faveur des immeubles situés dans les ZFU créées en 1996 (Taxe foncière sur les propriétés bâties) | 5 | 3 | 3 |
@@ -1219,7 +1219,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p052-t236 pages=52 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prévention et développement social | 341 800 000 | 369 000 000 |
 | 02 | Revitalisation économique et emploi | 375 400 000 | 382 200 000 |
@@ -1519,7 +1519,7 @@ Précisions méthodologiques : Source de données : délégation interministéri
 <!-- tableau id=p064-t221 pages=64 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  | 341 800 000 | 341 800 000 |  | 369 000 000 | 369 000 000 |
 | 02 | Revitalisation économique et emploi |  | 375 400 000 | 375 400 000 |  | 382 200 000 | 382 200 000 |
@@ -1558,7 +1558,7 @@ L’Agence nationale pour la cohésion sociale et l’égalité des chances (Acs
 Les crédits gérés par l’État seront consacrés d’une part au financement des mesures expérimentales, notamment celles décidées par le CIV du 9 mars 2006, en matière de prévention et citoyenneté, santé, éducation et culture, habitat et cadre de vie et emploi, et d’autre part au financement des actions en matière de stratégie et de soutien, notamment avec les subventions aux centres de ressources, l’animation de la politique de la ville et l’évaluation des contrats urbains de cohésion sociale. L’apurement de la dette relevant de l’ex-FIV investissement, la compensation des exonérations de charges sociales ainsi que les dépenses au titre du partenariat national associations seront également pris en charge par l’État (DIV et services déconcentrés). Les crédits alloués à l’Acsé seront dédiés principalement au financement des actions inscrites dans les contrats urbains de cohésion sociale et autres actions territorialisées qu’il s’agisse des crédits relevant de l’ex-FIV fonctionnement, des crédits Réussite éducative, Adultes relais ou ceux consacrés aux opérations Ville, vie, vacances, à l’exception des crédits consacrés aux collectivités d’Outre mer. L’établissement assurera en outre la gestion du service civil volontaire et des postes Fonjep.
 
 <!-- tableau id=p065-t298 pages=65 -->
-| Unité de budgétisation | Unité de budgétisation | CP 2008 | dont gérés par l'État | dont gérés par l’Acsé |
+| Unité de budgétisation | + | CP 2008 | dont gérés par l'État | dont gérés par l’Acsé |
 | --- | --- | --- | --- | --- |
 | Contrats urbains de cohésion sociale et autres actions territorialisées | Crédits de l’ex-FIV fonctionnement | 168 800 000 | 5 000 000 | 163 800 000 |
 | › | dont action 01 | 122 100 000 | 3 500 000 | 118 600 000 |
@@ -2165,7 +2165,7 @@ A la fin de l’année 2006, l’État a mis en place avec les partenaires socia
 <!-- tableau id=p087-t254 pages=87 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 985 900 000 |  |
 | 02 | Accompagnement des publics en difficulté | 8 000 000 |  |
@@ -2177,7 +2177,7 @@ A la fin de l’année 2006, l’État a mis en place avec les partenaires socia
 <!-- tableau id=p087-t392 pages=87 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 985 900 000 |  |
 | 02 | Accompagnement des publics en difficulté | 8 000 000 |  |
@@ -2194,7 +2194,7 @@ A la fin de l’année 2006, l’État a mis en place avec les partenaires socia
 <!-- tableau id=p088-t255 pages=88 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 933 010 000 |  |
 | 02 | Accompagnement des publics en difficulté | 8 025 500 |  |
@@ -2206,7 +2206,7 @@ A la fin de l’année 2006, l’État a mis en place avec les partenaires socia
 <!-- tableau id=p088-t393 pages=88 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 933 010 000 |  |
 | 02 | Accompagnement des publics en difficulté | 8 025 500 |  |
@@ -2223,7 +2223,7 @@ A la fin de l’année 2006, l’État a mis en place avec les partenaires socia
 <!-- tableau id=p089-t255 pages=89 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 107 000 000 | 5 107 000 000 |
 | 02 | Accompagnement des publics en difficulté | 7 811 020 | 7 811 020 |
@@ -2235,7 +2235,7 @@ A la fin de l’année 2006, l’État a mis en place avec les partenaires socia
 <!-- tableau id=p089-t393 pages=89 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 107 000 000 | 5 107 000 000 |
 | 02 | Accompagnement des publics en difficulté | 7 811 020 | 7 811 020 |
@@ -2268,7 +2268,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p091-t321 pages=91 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 110234 | Crédit d’impôt prime d’assurance contre les impayés de loyers (Impôt sur le revenu) | 3 | 5 | 5 |
@@ -2293,7 +2293,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p092-t236 pages=92 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 985 900 000 | 4 985 900 000 |
 | 02 | Accompagnement des publics en difficulté | 8 000 000 | 8 000 000 |
@@ -2578,7 +2578,7 @@ Cet indicateur couvre seulement les personnes se rendant sur place, avec ou sans
 <!-- tableau id=p101-t221 pages=101 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles |  | 4 985 900 000 | 4 985 900 000 |  | 4 985 900 000 | 4 985 900 000 |
 | 02 | Accompagnement des publics en difficulté |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
@@ -2956,7 +2956,7 @@ Il convient enfin de préciser que même si aucun indicateur ne figure au titre 
 <!-- tableau id=p115-t254 pages=115 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 5 860 000 | 1 338 000 000 | 1 343 860 000 |  |
 | 02 | Soutien à l’accession à la propriété |  | 4 650 000 | 1 800 000 | 6 450 000 |  |
@@ -2971,7 +2971,7 @@ Il convient enfin de préciser que même si aucun indicateur ne figure au titre 
 <!-- tableau id=p115-t446 pages=115 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 5 860 000 | 946 000 000 | 951 860 000 |  |
 | 02 | Soutien à l’accession à la propriété |  | 4 650 000 | 1 550 000 | 6 200 000 |  |
@@ -2991,7 +2991,7 @@ Il convient enfin de préciser que même si aucun indicateur ne figure au titre 
 <!-- tableau id=p116-t255 pages=116 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 5 827 808 | 999 159 300 | 1 004 987 108 |  |
 | 02 | Soutien à l’accession à la propriété |  | 4 674 180 | 2 983 520 | 7 657 700 |  |
@@ -3006,7 +3006,7 @@ Il convient enfin de préciser que même si aucun indicateur ne figure au titre 
 <!-- tableau id=p116-t446 pages=116 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 5 821 669 | 821 943 280 | 827 764 949 |  |
 | 02 | Soutien à l’accession à la propriété |  | 4 669 257 | 9 934 588 | 14 603 845 |  |
@@ -3026,7 +3026,7 @@ Il convient enfin de préciser que même si aucun indicateur ne figure au titre 
 <!-- tableau id=p117-t255 pages=117 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 5 930 469 | 275 176 | 877 066 624 | 883 272 269 |
 | 02 | Soutien à l’accession à la propriété | 6 210 819 |  | 38 677 156 | 44 887 975 |
@@ -3041,7 +3041,7 @@ Il convient enfin de préciser que même si aucun indicateur ne figure au titre 
 <!-- tableau id=p117-t446 pages=117 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 5 773 484 |  | 900 506 236 | 906 279 720 |
 | 02 | Soutien à l’accession à la propriété | 3 817 620 |  | 111 441 945 | 115 259 565 |
@@ -3091,7 +3091,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p119-t321 pages=119-123 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 110236 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur de l’aide aux personnes | 30 | 30 | 30 |
@@ -3247,7 +3247,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p123-t369 pages=123 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 050102 | Exonération en faveur des immeubles à caractère social (Taxe foncière sur les propriétés bâties) | 5 | 5 | 4 |
@@ -3282,7 +3282,7 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 <!-- tableau id=p124-t236 pages=124 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 1 343 860 000 | 951 860 000 |
 | 02 | Soutien à l’accession à la propriété | 6 450 000 | 6 200 000 |
@@ -3788,7 +3788,7 @@ Sources des données : observatoire de l’énergie - ministère de l’économi
 <!-- tableau id=p139-t221 pages=139 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 1 343 860 000 | 1 343 860 000 |  | 951 860 000 | 951 860 000 |
 | 02 | Soutien à l’accession à la propriété |  | 6 450 000 | 6 450 000 |  | 6 200 000 | 6 200 000 |
@@ -3865,7 +3865,7 @@ Le GVT positif est estimé à 1,48 % des rémunérations principales, ce qui rep
 <!-- tableau id=p140-t576 pages=140 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 05 | Soutien | 3 145 |
 | Total |  | 3 145 |

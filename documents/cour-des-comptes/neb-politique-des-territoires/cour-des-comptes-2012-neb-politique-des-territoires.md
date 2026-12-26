@@ -363,7 +363,7 @@ Les montants des crédits votés en LFI puis ouverts en 2012 en AE ont été inf
 <!-- tableau id=p016-t308 pages=16 -->
 Evolution des crédits de 2011 à 2012
 
-| M€ | M€ | AE | AE › 2011 | AE › 2012 | CP | CP › 2011 | CP › 2012 |
+| M€ | + | AE | AE › 2011 | AE › 2012 | CP | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Crédits ouverts |  | 302,6 | 282,8 |  | 286,8 | 300,5 |
 | Programme | Crédits disponibles |  | 328,5 | 266,0 |  | 278,4 | 254,3 |
@@ -464,7 +464,7 @@ Les dépenses de la mission sont principalement des dépenses d’intervention (
 <!-- tableau id=p020-t256 pages=20 -->
 Décomposition de la dépense par titre en 2012
 
-| M€ | M€ | Programme 112 | Programme 162 | Mission |
+| M€ | + | Programme 112 | Programme 162 | Mission |
 | --- | --- | --- | --- | --- |
 |  | Titre 2 | 9,38 |  | 9,38 |
 |  | Titre 3 | 15,46 | 4,28 | 19,74 |

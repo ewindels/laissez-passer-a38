@@ -147,7 +147,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p008-t187 pages=8 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 198 850 000 | 159 116 107 | -39 733 893 |
 | 7100 | Variation des stocks (production stockée) |  |  |  |
@@ -166,7 +166,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p008-t400 pages=8 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 9800 | Dotations aux amortissements |  |  |  |
 | 9300 | Diminution de stocks constatée en fin de gestion |  |  |  |
@@ -388,7 +388,7 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- tableau id=p018-t254 pages=18 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 58 269 277 | 350 000 | 58 619 277 |  |
 | 02 | Diffusion des données | 46 457 065 | 5 820 000 | 52 277 065 |  |
@@ -409,7 +409,7 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- tableau id=p018-t510 pages=18 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 58 269 277 | 4 559 000 | 62 828 277 |  |
 | 02 | Diffusion des données | 46 457 065 | 5 196 000 | 51 653 065 |  |
@@ -435,7 +435,7 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- tableau id=p019-t255 pages=19 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 57 476 894 | 2 950 161 | 60 427 055 |
 | 02 | Diffusion des données | 48 170 046 | 761 122 | 48 931 168 |
@@ -448,7 +448,7 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- tableau id=p019-t424 pages=19 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 57 129 635 | 3 677 498 | 60 807 133 |
 | 02 | Diffusion des données | 45 164 996 | 269 553 | 45 434 549 |
@@ -466,7 +466,7 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- tableau id=p020-t255 pages=20 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 55 649 970 | 4 695 613 | 60 345 583 |
 | 02 | Diffusion des données | 48 745 551 | 482 959 | 49 228 510 |
@@ -479,7 +479,7 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- tableau id=p020-t424 pages=20 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 54 120 403 | 1 822 930 | 55 943 333 |
 | 02 | Diffusion des données | 46 690 535 | 2 538 343 | 49 228 878 |
@@ -568,7 +568,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 60 427 055 | 60 807 133 | 60 807 133 |  |  |
 | 02 | Diffusion des données | 48 931 168 | 45 434 549 | 45 434 549 |  |  |
@@ -833,7 +833,7 @@ A fin 2007, les effectifs réalisés à la Direction des Journaux officiels s’
 <!-- tableau id=p031-t511 pages=31 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Intégration et édition des données | 163 | 146 |
@@ -1067,7 +1067,7 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 <!-- tableau id=p041-t510 pages=41 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 31 039 200 | 1 200 000 | 32 239 200 |  |
 | 02 | Renseignement administratif (nouveau) | 12 241 000 |  | 12 241 000 |  |
@@ -1093,7 +1093,7 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 <!-- tableau id=p042-t255 pages=42 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 31 287 391 | 983 663 | 32 271 054 |
 | 02 | Renseignement administratif (nouveau) | 9 859 963 |  | 9 859 963 |
@@ -1106,7 +1106,7 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 <!-- tableau id=p042-t424 pages=42 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 25 433 103 | 727 056 | 26 160 159 |
 | 02 | Renseignement administratif (nouveau) | 6 813 300 |  | 6 813 300 |
@@ -1184,7 +1184,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p045-t236 pages=45 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 32 271 054 | 26 160 159 | 26 160 159 |  |  |
 | 02 | Renseignement administratif (nouveau) | 9 859 963 | 6 813 300 | 6 813 300 |  |  |
@@ -1357,7 +1357,7 @@ La consommation du plafond d’emploi en 2007 est de 382 ETPT, dont 3 A+, 104 A,
 <!-- tableau id=p051-t150 pages=51 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Edition, diffusion, documentation (nouveau) | 286 | 270 |

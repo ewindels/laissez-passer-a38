@@ -137,7 +137,7 @@ Cinq programmes concourent aux politiques publiques menées par le ministère de
 <!-- tableau id=p010-t511 pages=10 -->
 ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
+| Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 4 133 008 346 | 2 959 680 413 | 3 566 218 203 | 2 959 200 247 | 2 980 661 906 | 2 970 537 915 |
 | 107 | Administration pénitentiaire | 3 270 447 658 | 2 811 928 579 | 4 743 404 818 | 3 004 341 059 | 5 669 028 665 | 3 031 962 388 |
@@ -239,7 +239,7 @@ Indicateur 182-1.4 : Part des jeunes âgés de moins de 17 ans à la clôture d�
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14-15 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 2 878 530 730 | 4 133 008 346 | 1 260 000 | 2 835 070 254 | 2 959 680 413 | 1 260 000 |
 | › 01 | Traitement et jugement des contentieux civils | 891 716 382 | 910 745 382 |  | 891 716 382 | 910 745 382 |  |
@@ -405,7 +405,7 @@ Gardienne de la liberté individuelle, l’autorité judiciaire s’attache à c
 <!-- tableau id=p023-t254 pages=23 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 850 745 382 | 60 000 000 |  |  | 910 745 382 |  |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 707 812 318 | 318 660 000 |  |  | 1 026 472 318 |  |
@@ -423,7 +423,7 @@ Gardienne de la liberté individuelle, l’autorité judiciaire s’attache à c
 <!-- tableau id=p023-t500 pages=23 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 850 745 382 | 60 000 000 |  |  | 910 745 382 |  |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 707 812 318 | 318 709 882 |  |  | 1 026 522 200 |  |
@@ -446,7 +446,7 @@ Gardienne de la liberté individuelle, l’autorité judiciaire s’attache à c
 <!-- tableau id=p024-t255 pages=24 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 837 716 382 | 54 000 000 |  |  | 891 716 382 | 0 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 694 068 099 | 267 765 518 |  |  | 961 833 617 | 0 |
@@ -464,7 +464,7 @@ Gardienne de la liberté individuelle, l’autorité judiciaire s’attache à c
 <!-- tableau id=p024-t500 pages=24 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 837 716 382 | 54 000 000 |  |  | 891 716 382 | 0 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 694 068 099 | 268 343 987 |  |  | 962 412 086 | 0 |
@@ -515,7 +515,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p026-t236 pages=26 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 910 745 382 | 910 745 382 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 1 026 472 318 | 1 026 522 200 |
@@ -1052,7 +1052,7 @@ La cible traduit par conséquent la volonté d’augmenter d’année en année 
 <!-- tableau id=p043-t221 pages=43 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 850 745 382 | 60 000 000 | 910 745 382 | 850 745 382 | 60 000 000 | 910 745 382 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 707 812 318 | 318 660 000 | 1 026 472 318 | 707 812 318 | 318 709 882 | 1 026 522 200 |
@@ -1190,7 +1190,7 @@ La catégorie « autres » inclut les personnels du casier judiciaire national (
 <!-- tableau id=p046-t135 pages=46 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 12 450 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 10 316 |
@@ -2572,7 +2572,7 @@ avec des quartiers en mode ouvert et en mode fermé, reposant sur l'évaluation 
 Plus d’efficience et plus d’homogénéité dans les prestations L‘administration pénitentiaire n’a pas retenu d’indicateur de coût dans ses objectifs de performance. En effet, le coût d’une journée de détention doit être utilisé avec précaution, car s’il permet des comparaisons dans le temps, entre différentes structures et différents modes de gestion (gestion publique et gestion déléguée), son interprétation est délicate – une baisse du coût peut signifier soit un gain de productivité, soit une baisse de la qualité – et ce ratio doit être analysé au regard du taux d’occupation des établissements. Pour autant, des données relatives au coût de la journée de détention figurent dans le programme annuel de performance mais dans sa partie « justification au premier euro ». S’agissant des prestations au profit des détenus, des chantiers sont également en cours pour déterminer des indicateurs communs de suivi de la performance entre les établissements en gestion déléguée et les établissements en gestion publique.
 
 <!-- tableau id=p086-t391 pages=86 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Renforcer la sécurité des établissements pénitentiaires |  |  |  |
 | › INDICATEUR 1.1 l’établissement) |  | Nombre d’évasions pour 10 000 détenus (sous | garde pénitentiaire directe/hors de |  |  |
@@ -2608,7 +2608,7 @@ Plus d’efficience et plus d’homogénéité dans les prestations L‘administ
 <!-- tableau id=p087-t254 pages=87 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 263 456 889 | 95 076 609 | 874 243 261 | 9 756 739 | 2 242 533 498 | 900 000 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 358 764 882 | 222 900 000 |  | 71 200 000 | 652 864 882 | 300 000 |
@@ -2621,7 +2621,7 @@ Plus d’efficience et plus d’homogénéité dans les prestations L‘administ
 <!-- tableau id=p087-t421 pages=87 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 263 456 889 | 95 076 609 | 263 482 511 | 16 156 739 | 1 638 172 748 | 900 000 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 358 764 882 | 389 800 000 |  | 71 200 000 | 819 764 882 | 300 000 |
@@ -2639,7 +2639,7 @@ Plus d’efficience et plus d’homogénéité dans les prestations L‘administ
 <!-- tableau id=p088-t255 pages=88 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 186 646 238 | 66 250 000 | 881 619 868 | 3 440 000 | 2 137 956 106 | 1 590 000 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 342 564 834 | 114 510 000 |  | 74 040 000 | 531 114 834 | 350 000 |
@@ -2652,7 +2652,7 @@ Plus d’efficience et plus d’homogénéité dans les prestations L‘administ
 <!-- tableau id=p088-t421 pages=88 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 186 646 238 | 74 261 852 | 291 531 744 | 10 440 000 | 1 562 879 834 | 1 590 000 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 342 564 834 | 354 756 000 |  | 74 040 000 | 771 360 834 | 350 000 |
@@ -2698,7 +2698,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p090-t236 pages=90 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 2 242 533 498 | 1 638 172 748 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 652 864 882 | 819 764 882 |
@@ -3170,7 +3170,7 @@ Pour les années antérieures à 2008, l’obligation retenue portait sur l’ob
 <!-- tableau id=p107-t221 pages=107 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 263 456 889 | 979 076 609 | 2 242 533 498 | 1 263 456 889 | 374 715 859 | 1 638 172 748 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 358 764 882 | 294 100 000 | 652 864 882 | 358 764 882 | 461 000 000 | 819 764 882 |
@@ -3316,7 +3316,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p110-t310 pages=110 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 24 918 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 6 580 |
@@ -4469,7 +4469,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p146-t254 pages=146 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -4486,7 +4486,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p146-t458 pages=146 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -4508,7 +4508,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p147-t255 pages=147 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 316 444 568 | 230 601 172 | 2 760 984 | 1 653 815 | 551 460 539 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -4526,7 +4526,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p147-t487 pages=147 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 316 444 568 | 232 629 085 | 2 760 984 | 1 653 815 | 553 488 452 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -4573,7 +4573,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p149-t236 pages=149 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants (libellé modifié) | 561 550 759 | 561 550 759 |
 | 03 | Soutien | 98 407 660 | 98 407 660 |
@@ -4922,7 +4922,7 @@ La mise en place d’un dispositif d’audit constitue un des quatre axes  du Pr
 <!-- tableau id=p163-t221 pages=163 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants (libellé modifié) | 323 807 693 | 237 743 066 | 561 550 759 | 323 807 693 | 237 743 066 | 561 550 759 |
 | 03 | Soutien | 78 599 175 | 19 808 485 | 98 407 660 | 78 599 175 | 19 808 485 | 98 407 660 |
@@ -5067,7 +5067,7 @@ Les effectifs des services régionaux comprennent, outre ceux des services éduc
 <!-- tableau id=p165-t740 pages=165-166 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants (libellé modifié) | 6 545 |
 | 03 | Soutien | 1 399 |
@@ -6104,7 +6104,7 @@ OBJECTIF 5 Développer l’efficacité des dispositifs permettant l’accompagne
 <!-- tableau id=p192-t254 pages=192 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 369 000 000 | 369 000 000 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 484 400 | 5 515 600 | 6 000 000 |  |
@@ -6118,7 +6118,7 @@ OBJECTIF 5 Développer l’efficacité des dispositifs permettant l’accompagne
 <!-- tableau id=p192-t426 pages=192 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 312 300 000 | 312 300 000 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 484 400 | 5 515 600 | 6 000 000 |  |
@@ -6137,7 +6137,7 @@ OBJECTIF 5 Développer l’efficacité des dispositifs permettant l’accompagne
 <!-- tableau id=p193-t255 pages=193 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 329 574 195 | 329 574 195 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 837 000 | 5 496 500 | 6 333 500 |  |
@@ -6151,7 +6151,7 @@ OBJECTIF 5 Développer l’efficacité des dispositifs permettant l’accompagne
 <!-- tableau id=p193-t426 pages=193 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 274 842 778 | 274 842 778 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 837 000 | 5 526 500 | 6 363 500 |  |
@@ -6193,7 +6193,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p195-t342 pages=195 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 730209 | Taux de 5,5 % applicable aux prestations réalisées par les avocats et les avoués dans le cadre de l’aide juridictionnelle | 40 | 40 | 40 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -6220,7 +6220,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p196-t236 pages=196 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 369 000 000 | 312 300 000 |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 6 000 000 | 6 000 000 |
@@ -6453,7 +6453,7 @@ L’enquête nationale de suivi des victimes d’infractions pénales menée par
 <!-- tableau id=p208-t221 pages=208 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 369 000 000 | 369 000 000 |  | 312 300 000 | 312 300 000 |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
@@ -6938,7 +6938,7 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 <!-- tableau id=p226-t254 pages=226 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 7 753 945 | 1 010 070 |  | 600 000 | 9 364 015 |  |
 | 02 | Activité normative | 20 627 432 |  |  |  | 20 627 432 |  |
@@ -6954,7 +6954,7 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 <!-- tableau id=p226-t442 pages=226 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 7 753 945 | 1 010 070 |  | 600 000 | 9 364 015 |  |
 | 02 | Activité normative | 20 627 432 |  |  |  | 20 627 432 |  |
@@ -6975,7 +6975,7 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 <!-- tableau id=p227-t255 pages=227 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 7 753 945 | 53 832 |  | 901 592 | 8 709 369 |  |
 | 02 | Activité normative | 22 599 462 |  |  |  | 22 599 462 |  |
@@ -6991,7 +6991,7 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 <!-- tableau id=p227-t443 pages=227 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 7 753 945 | 53 832 |  | 901 592 | 8 709 369 |  |
 | 02 | Activité normative | 22 599 462 |  |  |  | 22 599 462 |  |
@@ -7039,7 +7039,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p229-t236 pages=229 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | État major | 9 364 015 | 9 364 015 |
 | 02 | Activité normative | 20 627 432 | 20 627 432 |
@@ -7308,7 +7308,7 @@ Cet indicateur interministériel répond globalement à la définition de la cir
 <!-- tableau id=p236-t221 pages=236 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 7 753 945 | 1 610 070 | 9 364 015 | 7 753 945 | 1 610 070 | 9 364 015 |
 | 02 | Activité normative | 20 627 432 | 0 | 20 627 432 | 20 627 432 | 0 | 20 627 432 |
@@ -7456,7 +7456,7 @@ Les effectifs des unités opérationnelles délocalisées (antennes régionales 
 <!-- tableau id=p238-t596 pages=238 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | État major | 136 |
 | 02 | Activité normative | 302 |

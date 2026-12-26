@@ -292,7 +292,7 @@ Le sous-indicateur 2.2.5 « Part du partenariat dans le budget d’Atout France 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p015-t244 pages=15 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 1 840 499 521 | 1 794 700 146 | 4 198 175 | 1 847 899 521 | 1 799 665 146 | 4 198 175 |
 | › 01 | Coordination de l’action diplomatique | 87 958 112 | 82 729 358 | 591 000 | 87 958 112 | 82 729 358 | 591 000 |
@@ -1074,7 +1074,7 @@ La cible 2017 de 6,3 M€ initialement proposée par le SAE a été révisée. E
 <!-- tableau id=p041-t254 pages=41 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 61 692 523 | 18 771 835 |  | 2 265 000 | 82 729 358 | 591 000 |
 | 02 | Action européenne | 9 965 424 | 15 000 |  | 39 448 275 | 49 428 699 |  |
@@ -1090,7 +1090,7 @@ La cible 2017 de 6,3 M€ initialement proposée par le SAE a été révisée. E
 <!-- tableau id=p041-t450 pages=41 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 61 692 523 | 18 771 835 |  | 2 265 000 | 82 729 358 | 591 000 |
 | 02 | Action européenne | 9 965 424 | 15 000 |  | 39 448 275 | 49 428 699 |  |
@@ -1111,7 +1111,7 @@ La cible 2017 de 6,3 M€ initialement proposée par le SAE a été révisée. E
 <!-- tableau id=p042-t255 pages=42 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 62 770 946 | 22 870 166 |  | 2 317 000 | 87 958 112 | 900 000 |
 | 02 | Action européenne | 9 963 008 | 35 000 |  | 39 792 325 | 49 790 333 |  |
@@ -1127,7 +1127,7 @@ La cible 2017 de 6,3 M€ initialement proposée par le SAE a été révisée. E
 <!-- tableau id=p042-t451 pages=42 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 62 770 946 | 22 870 166 |  | 2 317 000 | 87 958 112 | 900 000 |
 | 02 | Action européenne | 9 963 008 | 35 000 |  | 39 792 325 | 49 790 333 |  |
@@ -1173,7 +1173,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p044-t221 pages=44 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 61 692 523 | 21 036 835 | 82 729 358 | 61 692 523 | 21 036 835 | 82 729 358 |
 | 02 | Action européenne | 9 965 424 | 39 463 275 | 49 428 699 | 9 965 424 | 39 463 275 | 49 428 699 |
@@ -1396,7 +1396,7 @@ Remarque: les personnels relevant des catégories LOLF G3 "CDD et volontaires in
 <!-- tableau id=p049-t135 pages=49 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 851 |
 | 02 | Action européenne | 106 |
@@ -2837,7 +2837,7 @@ Pour la période 2014-2017, l’objectif retenu est celui d’un taux d’autofi
 <!-- tableau id=p095-t254 pages=95 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 43 980 917 |  | 43 980 917 |  |
 | 02 | Coopération culturelle et promotion du français |  | 31 360 925 | 35 953 974 | 67 314 899 |  |
@@ -2854,7 +2854,7 @@ Pour la période 2014-2017, l’objectif retenu est celui d’un taux d’autofi
 <!-- tableau id=p095-t487 pages=95 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 43 980 917 |  | 43 980 917 |  |
 | 02 | Coopération culturelle et promotion du français |  | 31 360 925 | 35 953 974 | 67 314 899 |  |
@@ -2876,7 +2876,7 @@ Pour la période 2014-2017, l’objectif retenu est celui d’un taux d’autofi
 <!-- tableau id=p096-t255 pages=96 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 42 838 905 | 1 441 097 | 44 280 002 |  |
 | 02 | Coopération culturelle et promotion du français |  | 40 809 871 | 33 389 864 | 74 199 735 |  |
@@ -2892,7 +2892,7 @@ Pour la période 2014-2017, l’objectif retenu est celui d’un taux d’autofi
 <!-- tableau id=p096-t467 pages=96 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 42 838 905 | 1 441 097 | 44 280 002 |  |
 | 02 | Coopération culturelle et promotion du français |  | 40 809 871 | 33 389 864 | 74 199 735 |  |
@@ -2936,7 +2936,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p098-t221 pages=98 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 43 980 917 | 43 980 917 |  | 43 980 917 | 43 980 917 |
 | 02 | Coopération culturelle et promotion du français |  | 67 314 899 | 67 314 899 |  | 67 314 899 | 67 314 899 |
@@ -3223,7 +3223,7 @@ Remarque: les personnels relevant de la catégorie G3 « CDD et volontaires inte
 <!-- tableau id=p106-t367 pages=106 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 06 | Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence" | 918 |
 | Total |  | 918 |
@@ -4852,7 +4852,7 @@ L’indicateur 1.2 suppose des précautions méthodologiques car il ne tient com
 <!-- tableau id=p157-t254 pages=157 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 170 180 705 | 11 685 000 | 18 335 000 | 200 200 705 | 15 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 125 500 000 | 125 500 000 |  |
@@ -4865,7 +4865,7 @@ L’indicateur 1.2 suppose des précautions méthodologiques car il ne tient com
 <!-- tableau id=p157-t413 pages=157 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 170 180 705 | 11 685 000 | 18 335 000 | 200 200 705 | 15 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 125 500 000 | 125 500 000 |  |
@@ -4883,7 +4883,7 @@ L’indicateur 1.2 suppose des précautions méthodologiques car il ne tient com
 <!-- tableau id=p158-t255 pages=158 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 172 928 869 | 17 935 000 | 20 392 100 | 211 255 969 | 39 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 118 812 000 | 118 812 000 |  |
@@ -4896,7 +4896,7 @@ L’indicateur 1.2 suppose des précautions méthodologiques car il ne tient com
 <!-- tableau id=p158-t413 pages=158 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 172 928 869 | 17 935 000 | 20 392 100 | 211 255 969 | 39 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 118 812 000 | 118 812 000 |  |
@@ -4938,7 +4938,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p160-t221 pages=160 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 170 180 705 | 30 020 000 | 200 200 705 | 170 180 705 | 30 020 000 | 200 200 705 |
 | 02 | Accès des élèves français au réseau AEFE |  | 125 500 000 | 125 500 000 |  | 125 500 000 | 125 500 000 |
@@ -5037,7 +5037,7 @@ Remarque: les personnels relevant des catégories LOLF G3 "CDD et volontaires in
 <!-- tableau id=p162-t135 pages=162 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 2 487 |
 | 03 | Instruction des demandes de visa | 847 |
@@ -5611,7 +5611,7 @@ La France présidera la 21ème Conférence des Parties (COP 21) à la Convention
 <!-- tableau id=p178-t254 pages=178 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Préparation et suivi de la COP21 (nouveau) | 20 500 000 |  |
 | 02 | Organisation de la COP21 (nouveau) | 151 000 000 |  |
@@ -5624,7 +5624,7 @@ La France présidera la 21ème Conférence des Parties (COP 21) à la Convention
 <!-- tableau id=p178-t421 pages=178 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Préparation et suivi de la COP21 (nouveau) | 19 000 000 |  |
 | 02 | Organisation de la COP21 (nouveau) | 16 900 000 |  |
@@ -5657,7 +5657,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p180-t221 pages=180 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et suivi de la COP21 |  | 20 500 000 | 20 500 000 |  | 19 000 000 | 19 000 000 |
 | 02 | Organisation de la COP21 |  | 151 000 000 | 151 000 000 |  | 16 900 000 | 16 900 000 |

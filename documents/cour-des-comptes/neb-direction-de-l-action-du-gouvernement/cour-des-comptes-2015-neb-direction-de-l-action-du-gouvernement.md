@@ -465,7 +465,7 @@ Chorus. Seuls les engagements ont pu être enregistrés. C’est le cas, notamme
 <!-- tableau id=p021-t291 pages=21 -->
 Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
 
-| en ETPT | en ETPT | 2013 | 2014 | 2015 |
+| en ETPT | + | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 |  | Schéma d'emploi | 109 | 118,1 | 84,8 |
 | › Programme 129 | Plafond d'emploi (ETPT) | 2 185 | 2 228 | 2 500 * |

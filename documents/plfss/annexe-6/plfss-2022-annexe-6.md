@@ -813,7 +813,7 @@ L’ensemble de ces flux financiers de compensation ainsi que les autres transfe
 Les mécanismes de transfert coexistent avec des mécanismes d’intégration financière qui concernent essentiellement la branche maladie, désormais entièrement unifiée sur le modèle de la branche famille dans le cadre de la mise en place de la protection universelle maladie (cf. encadré 4) et dans une moindre mesure la branche vieillesse. Les branches maladie et vieillesse des salariés agricoles et du régime des cultes sont en effet intégrées au régime général. La suppression du RSI en 2018 implique la combinaison des comptes de l’ex-RSI, déjà intégré au régime général, dans les comptes de ce dernier, annulant ainsi les transferts entre ces deux entités.
 
 <!-- tableau id=p027-t206 pages=27 -->
-| Branche Maladie/PUMa (1) Régimes et fonds agricoles Salariés agricoles Intrégration financière PUMa (4) Exploitants agricoles Intrégration financière PUMa (4) hors IJ FCATA | Branche Maladie/PUMa (1) Régimes et fonds agricoles Salariés agricoles Intrégration financière PUMa (4) Exploitants agricoles Intrégration financière PUMa (4) hors IJ FCATA | Branche AT Transfert CNAM-AT Contribution des exploitants agricoles et assureurs privé+mutuelles | Branche Vieillesse Intégration financière |
+| Branche Maladie/PUMa (1) Régimes et fonds agricoles Salariés agricoles Intrégration financière PUMa (4) Exploitants agricoles Intrégration financière PUMa (4) hors IJ FCATA | + | Branche AT Transfert CNAM-AT Contribution des exploitants agricoles et assureurs privé+mutuelles | Branche Vieillesse Intégration financière |
 | --- | --- | --- | --- |
 | Régimes spéciaux |  |  |  |
 | › CNMSS | Intrégration financière PUMa |  |  |

@@ -8267,7 +8267,7 @@ Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, 
 <!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p202-t132 pages=202 -->
-| Type de dépense par OB ou activité (détailler les dépenses liées à CAPES Francce) | Type de dépense par OB ou activité (détailler les dépenses liées à CAPES Francce) | Imputation | Imputation | Consommation |
+| Type de dépense par OB ou activité (détailler les dépenses liées à CAPES Francce) | + | Imputation | Imputation | Consommation |
 | --- | --- | --- | --- | --- |
 | Actions civilo-militaire |  | Action 6 |  | 4 079 195 |
 | Externalisation du soutien hors CAPES |  | Action 6 |  | 86 311 540 |
@@ -18674,7 +18674,7 @@ Programme intégration CONTACT (PIC) L’opération « Programme intégration CO
 <!-- tableau id=p432-t490 pages=432 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2023 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2023 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 |  | Postes véhicule | 2400 | 2400 | 2400 | - |
 | CONTACT étape 1 |  |  |  |  |  |
@@ -22030,7 +22030,7 @@ L’opération comprend notamment la maîtrise technique de la flotte Alphajet e
 <!-- tableau id=p503-t574 pages=503 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2023 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2023 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 | 17 |  |
 | › | Simulateurs FMS* | 2 | 2 | 2 |  |

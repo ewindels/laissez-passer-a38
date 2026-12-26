@@ -137,7 +137,7 @@ Cette définition est naturellement imparfaite, puisqu’elle revient à comptab
 <!-- tableau id=p012-t126 pages=12 -->
 Tableau 1 – Typologie des impacts sur l’environnement de l’artificialisation des sols
 
-| Type de sol artificialisé ou anthroposol | Type de sol artificialisé ou anthroposol | Transformé | Reconstitué ou reconstruit | Ouvert | Scellé ou imperméabilisé |
+| Type de sol artificialisé ou anthroposol | + | Transformé | Reconstitué ou reconstruit | Ouvert | Scellé ou imperméabilisé |
 | --- | --- | --- | --- | --- | --- |
 | Exemple |  | Jardins, terrains d’agriculture urbaine sur sols reconstitués | Abords végétalisés d’installations industrielles ou de voiries, carrières réhabilitées | Friches urbaines ou industrielles, remblais ferroviaires, carrières abandonnées | Surface bâties, voiries, trottoirs, bâtiments |
 | › Impacts sur l’environ-nement, en comparaison d’un ENAF | Biodiversité des sols | Préservation voire amélioration de la biodiversité des sols (microorganismes, méso-, micro- et macrofaune) | Impacts négatifs à très négatifs sur la méso-, micro- et macrofaune, notamment liés aux pollutions diffuses |  | Destruction élevée de la biodiversité microbienne Impacts négatifs à très négatifs sur la méso-, micro- et macrofaune |

@@ -296,7 +296,7 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 <!-- tableau id=p014-t254 pages=14 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 5 784 102 |  |  | 5 784 102 | 5 784 102 |
 | 02 | Prospective des systèmes de forces | 16 931 251 | 24 610 465 |  | 4 585 500 | 46 127 216 | 46 232 816 |
@@ -329,7 +329,7 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 <!-- tableau id=p015-t254 pages=15 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 4 570 379 |  |  | 4 570 379 | 4 570 379 |
 | 02 | Prospective des systèmes de forces | 16 931 251 | 17 151 886 |  | 4 582 500 | 38 665 637 | 38 771 237 |
@@ -364,7 +364,7 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 7 358 886 |  |  | 7 358 886 |
 | 02 | Prospective des systèmes de forces | 30 620 292 | 24 218 834 | 1 372 017 | 1 160 552 | 57 371 695 |
@@ -386,7 +386,7 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 <!-- tableau id=p016-t527 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 2 897 681 |  |  | 2 897 681 |
 | 02 | Prospective des systèmes de forces | 30 620 292 | 17 732 133 | 308 622 | 1 160 552 | 49 821 599 |
@@ -413,7 +413,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p017-t335 pages=17 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 9 172 226 | 5 397 156 | 537 851 |  | 15 107 233 |
 | 02 | Prospective des systèmes de forces | 5 413 573 | 14 747 233 | 80 322 |  | 20 241 128 |
@@ -562,7 +562,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 7 358 886 | 2 897 681 |
 | 02 | Prospective des systèmes de forces | 57 371 695 | 49 821 599 |
@@ -788,7 +788,7 @@ Dans le but de maintenir et développer une capacité d’influence sur l’envi
 <!-- tableau id=p028-t252 pages=28 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 5 784 102 | 5 784 102 | 0 | 4 570 379 | 4 570 379 |
 | 02 | Prospective des systèmes de forces | 16 931 251 | 29 195 965 | 46 232 816 | 16 931 251 | 21 734 386 | 38 771 237 |
@@ -823,7 +823,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p029-t131 pages=29 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 7 358 886 | 7 358 886 |  | 2 897 681 | 2 897 681 |
 | 02 | Prospective des systèmes de forces | 30 620 292 | 26 751 403 | 57 371 695 | 30 620 292 | 19 201 307 | 49 821 599 |
@@ -968,7 +968,7 @@ Par rapport à ces prévisions, les entrées civiles et militaires du programme 
 <!-- tableau id=p033-t150 pages=33 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 |  | 0 |
 | 02 | Prospective des systèmes de forces | 242 |  | 239 |
@@ -2437,7 +2437,7 @@ OPINT)
 <!-- tableau id=p074-t254 pages=74-75 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 628 476 114 | 66 739 868 | 55 694 000 | 114 641 595 | 865 551 577 | 865 551 577 |
 | › 01-10 | Définition du cadre d’emploi | 65 438 450 | 15 198 222 |  |  | 80 636 672 | 80 636 672 |
@@ -2514,7 +2514,7 @@ OPINT)
 <!-- tableau id=p076-t254 pages=76-77 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 628 476 114 | 64 028 482 | 48 955 000 | 114 493 595 | 855 953 191 | 855 953 191 |
 | › 01-10 | Définition du cadre d’emploi | 65 438 450 | 14 580 776 |  |  | 80 019 226 | 80 019 226 |
@@ -2593,7 +2593,7 @@ OPINT)
 <!-- tableau id=p078-t255 pages=78-79 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 547 163 383 | 64 578 213 | 18 941 366 | 115 854 274 | 746 537 236 |
 | › 01-10 | Définition du cadre d’emploi | 116 271 452 | 8 119 396 |  |  | 124 390 848 |
@@ -2662,7 +2662,7 @@ OPINT)
 <!-- tableau id=p080-t254 pages=80-81 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 547 163 383 | 69 017 644 | 24 792 815 | 116 041 733 | 757 015 575 |
 | › 01-10 | Définition du cadre d’emploi | 116 271 452 | 7 272 582 |  |  | 123 544 034 |
@@ -2733,7 +2733,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p082-t335 pages=82 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 006 311 058 | 20 660 073 | 41 343 956 |  | 1 068 315 087 |
 | 02 | Préparation des forces terrestres | 4 448 321 649 | 1 578 189 121 | 225 637 826 | 448 100 | 6 252 596 696 |
@@ -2934,7 +2934,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p087-t331 pages=87 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 120125 | Exonération du pécule d’incitation au départ anticipé versé au personnel militaire | 0 | 0 | suppression |
 |  | Nombre de bénéficiaires non déterminé |  |  |  |
@@ -2954,7 +2954,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p088-t236 pages=88 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 746 537 236 | 757 015 575 |
 | 02 | Préparation des forces terrestres | 9 614 811 970 | 9 473 755 839 |
@@ -3632,7 +3632,7 @@ De la qualité du soutien des forces dépend en grande partie l’efficacité op
 <!-- tableau id=p107-t252 pages=107-108 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 628 476 114 | 237 075 463 | 865 551 577 | 628 476 114 | 227 477 077 | 855 953 191 |
 | › 01-10 | Définition du cadre d’emploi | 65 438 450 | 15 198 222 | 80 636 672 | 65 438 450 | 14 580 776 | 80 019 226 |
@@ -3711,7 +3711,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p109-t157 pages=109-110 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 547 163 383 | 199 373 853 | 746 537 236 | 547 163 383 | 209 852 192 | 757 015 575 |
 | › 01-10 | Définition du cadre d’emploi | 116 271 452 | 8 119 396 | 124 390 848 | 116 271 452 | 7 272 582 | 123 544 034 |
@@ -3923,7 +3923,7 @@ Pour le personnel militaire, le déficit constaté est inégalement réparti ent
 <!-- tableau id=p114-t588 pages=114 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 7 611 |  | 8 085 |
 | 02 | Préparation des forces terrestres | 153 701 |  | 149 667 |
@@ -6609,7 +6609,7 @@ Le programme « Soutien de la politique de la défense » regroupe les fonctions
 <!-- tableau id=p182-t254 pages=182 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144 380 785 | 12 234 645 |  | 265 000 | 156 880 430 | 176 280 430 |
 | 02 | Fonction de contrôle | 31 241 058 | 1 394 534 |  |  | 32 635 592 | 34 985 592 |
@@ -6638,7 +6638,7 @@ Le programme « Soutien de la politique de la défense » regroupe les fonctions
 <!-- tableau id=p183-t254 pages=183 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144 380 785 | 11 262 753 |  | 265 000 | 155 908 538 | 175 308 538 |
 | 02 | Fonction de contrôle | 31 241 058 | 1 314 546 |  |  | 32 555 604 | 34 905 604 |
@@ -6677,7 +6677,7 @@ Total
 <!-- tableau id=p184-t255 pages=184 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 160 849 261 | 4 847 817 | 1 491 854 | 2 777 000 | 169 965 932 |
 | 02 | Fonction de contrôle | 22 050 952 | 659 959 |  |  | 22 710 911 |
@@ -6697,7 +6697,7 @@ Total
 <!-- tableau id=p184-t501 pages=184 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 160 849 261 | 3 785 987 | 1 426 042 | 2 777 000 | 168 838 290 |
 | 02 | Fonction de contrôle | 22 050 952 | 634 152 |  |  | 22 685 104 |
@@ -6722,7 +6722,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p185-t335 pages=185 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 55 789 378 | 6 752 168 | 16 683 | 1 176 980 | 63 735 209 |
 | 02 | Fonction de contrôle | 16 229 557 | 580 900 | 10 989 |  | 16 821 446 |
@@ -6897,7 +6897,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p189-t236 pages=189 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 169 965 932 | 168 838 290 |
 | 02 | Fonction de contrôle | 22 710 911 | 22 685 104 |
@@ -7224,7 +7224,7 @@ En 2006, l'indicateur est stable par rapport à 2005 si l'on raisonne en périm�
 <!-- tableau id=p199-t252 pages=199 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144 380 785 | 12 499 645 | 176 280 430 | 144 380 785 | 11 527 753 | 175 308 538 |
 | 02 | Fonction de contrôle | 31 241 058 | 1 394 534 | 34 985 592 | 31 241 058 | 1 314 546 | 34 905 604 |
@@ -7254,7 +7254,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p199-t678 pages=199-200 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 160 849 261 | 9 116 671 | 169 965 932 | 160 849 261 | 7 989 029 | 168 838 290 |
 | 02 | Fonction de contrôle | 22 050 952 | 659 959 | 22 710 911 | 22 050 952 | 634 152 | 22 685 104 |
@@ -7403,7 +7403,7 @@ Ce solde négatif s'explique :
 <!-- tableau id=p203-t452 pages=203 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 876 |  | 809 |
 | 02 | Fonction de contrôle | 239 |  | 232 |
@@ -7841,7 +7841,7 @@ Les crédits de fonctionnement de cette action couvrent le fonctionnement couran
 Compte tenu des difficultés d’imputation rencontrées au cours de la gestion 2006, les dépenses exécutées sur le titre 3 de l’action 3 (151,44 M€) comprennent des dépenses de fonctionnement (à hauteur de 0,78 M€) qui ne relèvent pas de la gestion centrale mais d’autres actions du programme 212 « Soutien de la politique de la défense ». Les dépenses de fonctionnement (imputées au titre 3) relatives à la gestion centrale s’élèvent à 150,66 M€ (91,17 M€ au titre du soutien de l’administration centrale et 59,49 M€ au titre de l’accompagnement de la politique de ressources humaines) et sont analysées dans le tableau suivant.
 
 <!-- tableau id=p214-t459 pages=214 -->
-| Type de prestation | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
+| Type de prestation | + | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 | Soutien AC | Dépenses de fonctionnement courant | 30 307 626 | 29 288 847 | 20 513 964 | -8 774 883 |
 | › | - dont compensatrice SNCF | 98 235 | 98 235 | 105 064 | \+6 829 |
@@ -8270,7 +8270,7 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 Le programme a subi des retards techniques et le chantier du transfert de l'état-major de l’armée de terre (EMAT) devrait débuter au premier trimestre 2008 et le bâtiment pourrait être livré à l'été 2009. L'installation provisoire de l'EMAT et d'une partie de l'état-major des armées (EMA) à l'école militaire s'est achevée au troisième trimestre 2006. Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p224-t359 pages=224 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 7,00 | 24,99 | 31,99 |
 | PSP INFRA |  |  |  |  |
@@ -8285,7 +8285,7 @@ Le programme a subi des retards techniques et le chantier du transfert de l'éta
 <!-- /tableau -->
 
 <!-- tableau id=p224-t493 pages=224 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 4,03 | 2,97 |  | 7,00 | 2,43 | 22,56 | 24,99 | 5,40 | 22,56 | 31,99 |
 | PSP INFRA |  |  |  |  |  |  |  |  |  |  |  |
@@ -8334,7 +8334,7 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 Le chantier de construction du nouvel hôpital a accusé un ralentissement, dû principalement à des prestations réalisées qui n'ont pas donné satisfaction, sans toutefois remettre en cause sa date de livraison. Cela a engendré en 2006 une réduction de la consommation des crédits, les besoins correspondants étant reportés en 2007 et 2008. Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p225-t499 pages=225 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 170,98 | 30,27 | 201,25 |
 | Hôpital Sainte-Anne |  |  |  |  |
@@ -8345,7 +8345,7 @@ Le chantier de construction du nouvel hôpital a accusé un ralentissement, dû 
 <!-- tableau id=p225-t604 pages=225 -->
 Le coût du programme est en légère augmentation, notamment en raison de la forte progression des indices du coût de la construction (> 5%) et de l'augmentation du coût des matériaux.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hôpital Sainte-Anne | PAP | 97,48 | 73,45 |  | 170,93 | 6,00 | 24,27 | 30,27 | 79,45 | 24,27 | 201,25 |
 | › | RAP | 91,37 |  |  |  |  |  |  | 39,09 | 44,13 | 174,59 |
@@ -8433,7 +8433,7 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 Les paiements doivent être ajustés régulièrement en fonction des capacités du partenaire allemand, l’Allemagne remboursant une quote-part selon un échéancier donné et la France ajustant sa participation à hauteur du complément. Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p227-t430 pages=227 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 84,08 | 3,40 | 87,48 |
 | EHFA |  |  |  |  |
@@ -8444,7 +8444,7 @@ Les paiements doivent être ajustés régulièrement en fonction des capacités 
 <!-- tableau id=p227-t528 pages=227 -->
 Le programme est en phase d'achèvement.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 80,45 | 3,63 | 0 | 84,08 | 1,64 | 1,76 | 3,40 | 5,27 | 1,76 | 87,48 |
 | EHFA |  |  |  |  |  |  |  |  |  |  |  |
@@ -9058,7 +9058,7 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- tableau id=p245-t254 pages=245-247 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 0 | 392 007 606 | 1 866 404 629 | 2 258 412 235 | 2 259 412 235 |
 | › 01-11 | Dissuasion - ASMP/A |  | 627 000 | 290 228 000 | 290 855 000 | 290 855 000 |
@@ -9167,7 +9167,7 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- tableau id=p248-t254 pages=248-250 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 0 | 470 596 132 | 1 424 130 629 | 1 894 726 761 | 1 895 726 761 |
 | › 01-11 | Dissuasion - ASMP/A |  | 20 000 | 187 049 000 | 187 069 000 | 187 069 000 |
@@ -9278,7 +9278,7 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- tableau id=p251-t255 pages=251-253 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  | 133 049 556 | 2 759 683 614 |  | 2 892 733 170 |
 | › 01-11 | Dissuasion - ASMP/A |  |  | 195 801 314 |  | 195 801 314 |
@@ -9379,7 +9379,7 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- tableau id=p254-t254 pages=254-256 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  | 258 891 635 | 1 259 070 567 |  | 1 517 962 202 |
 | › 01-11 | Dissuasion - ASMP/A |  | 2 616 367 | 102 942 663 |  | 105 559 030 |
@@ -9482,7 +9482,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p257-t335 pages=257 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 3 695 227 | 24 378 751 | 1 444 950 592 |  | 1 473 024 570 |
 | 02 | Équipement des forces terrestres | 23 217 354 | 22 263 288 | 1 385 099 833 |  | 1 430 580 475 |
@@ -9678,7 +9678,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p262-t236 pages=262 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 2 892 733 170 | 1 517 962 202 |
 | 02 | Équipement des forces terrestres | 2 283 181 992 | 1 634 863 492 |
@@ -9945,7 +9945,7 @@ Indicateur 2.1: « Indice de réalisation des besoins en autres équipements par
 <!-- tableau id=p270-t252 pages=270-272 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 0 | 2 258 412 235 | 2 259 412 235 | 0 | 1 894 726 761 | 1 895 726 761 |
 | › 01-11 | Dissuasion - ASMP/A |  | 290 855 000 | 290 855 000 |  | 187 069 000 | 187 069 000 |
@@ -10056,7 +10056,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p273-t131 pages=273-275 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  | 2 892 733 170 | 2 892 733 170 |  | 1 517 962 202 | 1 517 962 202 |
 | › 01-11 | Dissuasion - ASMP/A |  | 195 801 314 | 195 801 314 |  | 105 559 030 | 105 559 030 |
@@ -10269,7 +10269,7 @@ Par rapport à ces prévisions, les entrées civiles et militaires du programme 
 <!-- tableau id=p278-t523 pages=278-280 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 0 |  | 0 |
 | › 01-11 | Dissuasion - ASMP/A |  |  |  |
@@ -10588,7 +10588,7 @@ Le décalage de la première capacité opérationnelle significative résulte de
 <!-- tableau id=p285-t584 pages=285 -->
 L’écart entre la LFI et les dépenses effectivement constatées recouvre notamment les crédits transférés au profit du CEA. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 825,89 | 236,28 | 1062,17 |
 | ASMPA |  |  |  |  |
@@ -10608,7 +10608,7 @@ La commande du premier lot de missiles a été décomposée en deux tranches don
 <!-- entete-page: 286 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p286-t113 pages=286 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 497,26 | 98,51 | 230,12 | 825,89 | 20,47 | 215,81 | 236,28 | 118,98 | 445,93 | 1062,17 |
 | ASMPA |  |  |  |  |  |  |  |  |  |  |  |
@@ -10670,7 +10670,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Les besoins en AE du programme M 51 ont augmenté en 2006 suite à l’engagement global du marché de conception du M 51.2 prévu initialement par tranches. Les AE supplémentaires ont été apportées par des mouvements au sein du programme 146. Par ailleurs, l’écart d’engagement résulte du report à début janvier 2006 d’un engagement prévu initialement fin 2005 (tranche du marché de développement M 51 sur des AP 2005 reportées en 2006). L’augmentation de paiements du programme M 51 résulte d’évolutions propres au programme et de l’évolution rapide des coûts des matières premières. L’écart entre la LFI et les dépenses effectivement constatées recouvre notamment les crédits transférés au profit du CEA. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p287-t435 pages=287 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 6236,28 | 797,57 | 7033,85 |
 | M51 |  |  |  |  |
@@ -10687,7 +10687,7 @@ Les besoins en AE du programme M 51 ont augmenté en 2006 suite à l’engagemen
 L’écart d’engagement résulte du report à début janvier 2006 d’un engagement prévu initialement fin 2005 (tranche du marché de développement M 51 sur des AP 2005 reportées en 2006) et de l’engagement global du marché de conception M 51.2 prévu initialement par tranches.
 
 <!-- tableau id=p287-t602 pages=287 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | M51 | PAP | 4049,69 | 559,52 | 1627,07 | 6236,28 | 48,49 | 749,08 | 797,57 | 608,01 | 2376,15 | 7033,85 |
 | › | RAP | 3889,16 |  |  |  |  |  |  | 632,92 | 2655,64 | 7177,72 |
@@ -10761,7 +10761,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 L’augmentation des engagements par rapport à la prévision correspond notamment à la notification d’un marché de MCO pour le système d’armes ASMP sur une durée de deux années au lieu d’une seule, en consommant des crédits affectés antérieurement à 2006. L’écart entre la LFI et les dépenses effectivement constatées recouvre notamment les crédits transférés au profit du CEA. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p289-t337 pages=289 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 1 2167,35 | 260,54 | 1 2427,89 |
 | DIS |  |  |  |  |
@@ -10772,7 +10772,7 @@ L’augmentation des engagements par rapport à la prévision correspond notamme
 <!-- tableau id=p289-t431 pages=289 -->
 Commentaires : Cf. § 5.1.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 11847,41 | 126,99 | 192,95 | 12167,35 | 84,26 | 176,28 | 260,54 | 211,25 | 369,23 | 12427,89 |
 | DIS |  |  |  |  |  |  |  |  |  |  |  |
@@ -10830,7 +10830,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 L’écart en AE sur Hélios s’explique par des gains liés à la coopération (arrivée de l’Italie et utilisation de fonds des autres partenaires). L’écart en AE sur la ligne « autres » s’explique essentiellement par le réajustement du coût du MCO et du besoin militaire. L’écart en CP s’explique par les mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2006, par une baisse du coût du MCO ainsi que par le décalage du marché « évolutions de la CSU ». 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p290-t620 pages=290 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 1585,65 | 71,70 | 1657,35 |
 | HELIOS II |  |  |  |  |
@@ -10848,7 +10848,7 @@ L’écart en AE sur Hélios s’explique par des gains liés à la coopération
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 291 -->
 
 <!-- tableau id=p291-t113 pages=291 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hélios | PAP | 1569,38 | 8,95 | 7,32 | 1585,65 | 24,04 | 47,66 | 71,70 | 32,99 | 54,98 | 1657,35 |
 | › | RAP | 1 556,62 |  |  |  |  |  |  | 31,28 | 23,04 | 1610,94 |
@@ -10908,7 +10908,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p292-t308 pages=292 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 666,87 | 37,01 | 703,88 |
 | SOCRATE |  |  |  |  |
@@ -10990,7 +10990,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 L’écart en CP s’explique par les mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2006. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p293-t596 pages=293 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 1394,06 | 215,56 | 1609,62 |
 | SYRACUSE III |  |  |  |  |
@@ -11008,7 +11008,7 @@ L’écart en CP s’explique par les mesures prises en gestion pour respecter l
 <!-- entete-page: 294 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p294-t113 pages=294 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SYRACUSE III | PAP | 985,57 | 183,66 | 224,83 | 1394,06 | 56,39 | 159,17 | 215,56 | 240,05 | 384,00 | 1609,62 |
 | › | RAP | 941,71 |  |  |  |  |  |  | 189,56 | 473,68 | 1604,95 |
@@ -11076,7 +11076,7 @@ La commande de 2005 a été fractionnée (3ème lot en cours de création) et le
 <!-- tableau id=p295-t369 pages=295 -->
 La commande de 2005 a été fractionnée (3ème lot en cours de création) et les livraisons ont été ré-échelonnées. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements |  |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
+| Engagements | + |  |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MIDS et suivi service | en | PAP |  | 229,51 | 2,56 |  | 232,07 |  |  |  |  |  |
 |  |  | RAP |  | 2,67 | 17,31 |  | 19,98 |  |  |  |  |  |
@@ -11160,7 +11160,7 @@ Les livraisons sur l'année 2006 ont été de 315 stations SELTIC compte tenu du
 <!-- tableau id=p297-t139 pages=297 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 89,90 | 13,01 | 102,91 |
 | SELTIC |  |  |  |  |
@@ -11177,7 +11177,7 @@ Les livraisons sur l'année 2006 ont été de 315 stations SELTIC compte tenu du
 <!-- tableau id=p297-t293 pages=297 -->
 La baisse des engagements a porté principalement sur le programme SSO (report de la commande du système de fédération début 2007) et sur le programme SICA.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SELTIC | PAP | 61,57 | 12,75 | 15,58 | 89,90 | 6,83 | 6,18 | 13,01 | 19,58 | 21,75 | 102,91 |
 | › | RAP | 68,64 |  |  |  |  |  |  | 16,40 | 17,52 | 102,56 |
@@ -11249,7 +11249,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p298-t508 pages=298 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 76,20 | 51,9 | 128,1 |
 | DNG3D |  |  |  |  |
@@ -11265,7 +11265,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Le décalage des engagements DNG3D s’explique par le glissement de « Kheper » (outil de production de données géographiques). Les autres écarts s’expliquent notamment par le report de plusieurs affaires, en particulier relatives à SECOIA et DETECBIO.
 
 <!-- tableau id=p298-t684 pages=298 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DNG3D | PAP | 55,67 | 5,13 | 15,4 | 76,20 | 18,36 | 33,54 | 51,9 | 23,49 | 48,94 | 128,10 |
 |  | RAP | 45,64 |  |  |  |  |  |  | 12,78 | 42,27 | 100,69 |
@@ -11493,7 +11493,7 @@ L’écart sur les CP est dû à des retards industriels ainsi qu’aux mesures 
 <!-- tableau id=p303-t139 pages=303 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 3655,80 | 132,69 | 3788,49 |
 | Tigre |  |  |  |  |
@@ -11510,7 +11510,7 @@ L’écart sur les CP est dû à des retards industriels ainsi qu’aux mesures 
 <!-- tableau id=p303-t281 pages=303 -->
 L’écart sur les engagements résulte de difficultés de négociation avec l’industrie.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 2196,60 | 178,50 | 1280,70 | 3655,80 | 13,66 | 119,03 | 132,69 | 192,16 | 1399,73 | 3788,49 |
 | Tigre |  |  |  |  |  |  |  |  |  |  |  |
@@ -11577,7 +11577,7 @@ Commentaires :  Cf. § 5.2. 5.2 – Utilisation des crédits de paiement au titr
 <!-- tableau id=p304-t486 pages=304 -->
 L’écart sur les engagements est dû à des décalages résultant d’ajustements de priorités.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 1546,16 | 44,16 | 72,53 | 1662,85 | 13,52 | 97.89 | 111,41 | 57,68 | 170,42 | 1774,26 |
 | › | RAP (b) | 1328,61 |  |  |  |  |  |  | 40,99 | 127,45 | 1497,05 |
@@ -11643,7 +11643,7 @@ Commentaires : Une partie des chars Leclerc livrés en 2006 l'a été en toute f
 <!-- tableau id=p306-t139 pages=306 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 3 837,79 | 39,28 | 3 877,07 |
 | LECLERC |  |  |  |  |
@@ -11661,7 +11661,7 @@ Commentaires : Une partie des chars Leclerc livrés en 2006 l'a été en toute f
 <!-- /tableau -->
 
 <!-- tableau id=p306-t285 pages=306 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 3563,26 | 190,00 | 84,53 | 3837,79 | 2,45 | 36,83 | 39,28 | 192,45 | 121,36 | 3877,07 |
 | LECLERC |  |  |  |  |  |  |  |  |  |  |  |
@@ -11733,7 +11733,7 @@ Commentaires : VBL : livraison de 22 VBL par anticipation fin 2005, de 36 en 200
 <!-- tableau id=p307-t668 pages=307 -->
 L’écart en CP s’explique par les livraisons moins nombreuses que prévu d’AMX10RCR. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 151,41 | 50,08 | 201,49 |
 | AMX 10 RC |  |  |  |  |
@@ -11756,7 +11756,7 @@ L’écart en CP s’explique par les livraisons moins nombreuses que prévu d�
 <!-- tableau id=p308-t160 pages=308 -->
 L’écart sur les engagements résulte d’ajustements réalisés sur diverses affaires.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 91,34 | 38,44 | 21,63 | 151,41 | 2,50 | 47,58 | 50,08 | 40,94 | 69,21 | 201,49 |
 | AMX 10 RC |  |  |  |  |  |  |  |  |  |  |  |
@@ -11826,7 +11826,7 @@ Décalage suite à la revue de conception détaillée de mars 2006.
 <!-- tableau id=p309-t445 pages=309 -->
 Commentaires : Cf. § 4.2. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 218,86 | 177,27 | 396,13 |
 | FELIN |  |  |  |  |
@@ -11837,7 +11837,7 @@ Commentaires : Cf. § 4.2. 5.2 – Utilisation des crédits de paiement au titre
 <!-- tableau id=p309-t540 pages=309 -->
 Commentaires : cf. § 4.2.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 54,84 | 45,84 | 118,18 | 218,86 | 8,84 | 168,43 | 177,27 | 54,68 | 286,61 | 396,13 |
 | FELIN |  |  |  |  |  |  |  |  |  |  |  |
@@ -11900,7 +11900,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p310-t667 pages=310 -->
 L’écart en AE est dû à un ajustement des priorités (report de 2006 à 2007 d’une commande de logistique série). 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 522,29 | 87,86 | 610,15 |
 | VBCI |  |  |  |  |
@@ -11917,7 +11917,7 @@ L’écart en engagements 2006 est dû à un ajustement des priorités (report d
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 311 -->
 
 <!-- tableau id=p311-t113 pages=311 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 206,90 | 55,98 | 259,41 | 522,29 | 4,32 | 83,54 | 87,86 | 60,3 | 342,95 | 610,15 |
 | VBCI |  |  |  |  |  |  |  |  |  |  |  |
@@ -11985,7 +11985,7 @@ Correction d’une erreur matérielle concernant ERYX (la commande relève du pr
 <!-- tableau id=p312-t378 pages=312 -->
 Commentaires : cf. § 5.2 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 301,19 | 11,17 | 312,36 |
 | Valo VAB |  |  |  |  |
@@ -12005,7 +12005,7 @@ Commentaires : cf. § 5.2 5.2 – Utilisation des crédits de paiement au titre 
 <!-- tableau id=p312-t558 pages=312 -->
 Montant des engagements 2006 revu à la baisse en raison du report en 2007 du VHM suite à un ajustement des priorités.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 186,84 | 46,59 | 67,76 | 301,19 | 1,00 | 10,17 | 11,17 | 47,59 | 77,93 | 312,36 |
 | Valo VAB |  |  |  |  |  |  |  |  |  |  |  |
@@ -12077,7 +12077,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 La baisse des engagements résulte de décalages d’essais technico-opérationnels (ajustements de priorités). Les paiements sont supérieurs à la LFI du fait du décalage de 2005 à 2006 de la fin des tirs de qualification suite aux difficultés industrielles de mise au point du missile (paiements effectués en 2006 au lieu de 2005 comme prévu lors de l’établissement du PAP). 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p314-t316 pages=314 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 1 384,49 | 40,7 | 1 425,19 |
 | Total |  |  |  |  |
@@ -12088,7 +12088,7 @@ La baisse des engagements résulte de décalages d’essais technico-opérationn
 <!-- tableau id=p314-t409 pages=314 -->
 Commentaires : cf. § 5.1.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP (a) | 555,16 | 125,51 | 703,82 | 1384,49 | 11,8 | 28,9 | 40,7 | 137,31 | 732,72 | 1425,19 |
 | Total |  |  |  |  |  |  |  |  |  |  |  |
@@ -12147,7 +12147,7 @@ Correction d’erreur matérielle par rapport au PAP 2006 : lire 87 au lieu de 1
 RMV Mistral : les reports d’AP 2005 ont permis d’effectuer les engagements 2006 au niveau indiqué dans le § 5.2 sans utiliser la totalité de la ressource en AE de la LFI. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p315-t579 pages=315 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 193,50 | 71,35 | 264,85 |
 | Martha 2 |  |  |  |  |
@@ -12168,7 +12168,7 @@ RMV Mistral : les reports d’AP 2005 ont permis d’effectuer les engagements 2
 <!-- entete-page: 316 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p316-t113 pages=316 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Martha 2 | PAP | 70,41 | 23,2 | 99,89 | 193,5 | 2,50 | 68,85 | 71,35 | 25,7 | 168,74 | 264,85 |
 | › | RAP | 69,38 |  |  |  |  |  |  | 24,77 | 153,67 | 244,38 |
@@ -12400,7 +12400,7 @@ L’augmentation du besoin d’AE s’explique par la commande de matériels de 
 <!-- tableau id=p321-t139 pages=321 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Valo SGEA | PAP | 112,61 | 7,43 | 120,04 |
 | › | RAP | 108,89 | 0 | 108,89 |
@@ -12414,7 +12414,7 @@ L’augmentation du besoin d’AE s’explique par la commande de matériels de 
 <!-- tableau id=p321-t278 pages=321 -->
 Pour les écarts sur les engagements en 2006, cf. commentaire § 5.1.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Valo SGEA | PAP | 91,36 | 10,62 | 10,63 | 112,61 | 3,31 | 4,12 | 7,43 | 13,93 | 14,75 | 120,04 |
 | › | RAP | 91,66 |  |  |  |  |  |  | 11,36 | 5,87 | 108,89 |
@@ -12450,7 +12450,7 @@ Commentaires : cf §4.1 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagemen
 <!-- tableau id=p322-t278 pages=322 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
+| Engagements | + |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP (a) |  | 188,2 | 48,06 |  | 236,26 |  |  |  |  |  |
 | Total |  |  |  |  |  |  |  |  |  |  |  |
@@ -12515,7 +12515,7 @@ La cible totale fait l’objet d’une analyse approfondie dans le cadre global 
 <!-- tableau id=p323-t500 pages=323 -->
 La réduction de la commande PR4G VS4-IP a conduit à revoir à la baisse le montant des AE nécessaires. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 156,80 | 43,8 | 200,6 |
 | PR4G VS4-IP |  |  |  |  |
@@ -12532,7 +12532,7 @@ La réduction de la commande PR4G VS4-IP a conduit à revoir à la baisse le mon
 <!-- tableau id=p323-t648 pages=323 -->
 Pour les écarts sur les engagements en 2006, cf. commentaire § 5.1.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 76,77 | 36,01 | 44.02 | 156,80 | 13,79 | 30,01 | 43,80 | 49,8 | 74,03 | 200,6 |
 | PR4G VS4-IP |  |  |  |  |  |  |  |  |  |  |  |
@@ -12610,7 +12610,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 L’écart sur les AE résulte des mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2006. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p325-t383 pages=325 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 461,38 | 48,15 | 509,53 |
 | SIR 1 |  |  |  |  |
@@ -12633,7 +12633,7 @@ L’écart sur les AE résulte des mesures prises en gestion pour respecter les 
 <!-- tableau id=p325-t574 pages=325 -->
 Commentaires : cf. § 5.1.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 299,23 | 63,70 | 98,45 | 461,38 | 3,00 | 45,15 | 48,15 | 66,7 | 143,6 | 509,53 |
 | SIR 1 |  |  |  |  |  |  |  |  |  |  |  |
@@ -12718,7 +12718,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p327-t352 pages=327 -->
 Commentaires : cf. IV. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 6,85 | 6,40 | 13,25 |
 | DRAC |  |  |  |  |
@@ -12738,7 +12738,7 @@ Commentaires : cf. IV. 5.2 – Utilisation des crédits de paiement au titre de 
 <!-- tableau id=p327-t519 pages=327 -->
 Commentaires : cf. IV.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DRAC | PAP | 1,42 | 2,19 | 3,24 | 6,85 | 0,30 | 6,10 | 6,40 | 2,49 | 9,34 | 13,25 |
 | › | RAP | 0,93 |  |  |  |  |  |  | 0,65 | 5,28 | 6,86 |
@@ -12803,7 +12803,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p329-t152 pages=329 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 0 | 9,38 | 9,38 |
 | PPT |  |  |  |  |
@@ -12818,7 +12818,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p329-t272 pages=329 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 0 | 0 | 0 | 0 | 0 | 9,38 | 9,38 | 0 | 9,38 | 9,38 |
 | PPT |  |  |  |  |  |  |  |  |  |  |  |
@@ -12882,7 +12882,7 @@ La commande de la totalité des 42 EBG valorisés est placée après 2006 sans i
 La commande SPRAT a été réalisée fin 2005. En ce qui concerne les autres opérations, l’écart sur les engagements résulte d’ajustements touchant diverses petites affaires. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p330-t541 pages=330 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 81,11 | 57,72 | 138,83 |
 | SPRAT |  |  |  |  |
@@ -12899,7 +12899,7 @@ La commande SPRAT a été réalisée fin 2005. En ce qui concerne les autres op�
 <!-- tableau id=p330-t682 pages=330 -->
 Commentaires : cf. § 5.1.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 21,14 | 13,99 | 45,98 | 81,11 | 3 | 54,72 | 57,72 | 16,99 | 100,7 | 138,83 |
 | SPRAT |  |  |  |  |  |  |  |  |  |  |  |
@@ -12956,7 +12956,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p331-t751 pages=331 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP (a) | 318,11 | 46,94 | 365,05 |
 | Total |  |  |  |  |
@@ -12970,7 +12970,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p332-t146 pages=332 -->
 L’écart sur les engagements est dû à des décalages résultant d’un ajustement des priorités.
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP (a) | 276,8 | 24,49 | 16,82 | 318,11 | 3,97 | 42,98 | 46,94 | 28,46 | 59,79 | 365,05 |
 | Total |  |  |  |  |  |  |  |  |  |  |  |
@@ -13223,7 +13223,7 @@ Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engage
 En AE, les écarts résultent d’un réajustement du besoin d’AE des programmes, en particulier du fait du report en début 2007 d'engagements prévus initialement en fin 2006 ou à l'inverse d'engagements dès 2005 d'affaires prévues en 2006 lors de l'établissement du PAP. En CP, les paiements ont augmenté suite au report de charge fin 2005 et aux besoins supplémentaires résultant de l’évolution rapide des coûts des matières premières. Les ressources supplémentaires proviennent de redéploiements et du report de crédit 2005. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p336-t649 pages=336 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 8470,59 | 398,33 | 8868,92 |
 | SNLE NG |  |  |  |  |
@@ -13297,7 +13297,7 @@ Sans objet. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédit
 Commentaires : L’écart sur les paiements résulte des mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2006. L’écart sur les engagements résulte de reports de fin 2006 à début 2007. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p338-t348 pages=338 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 472,64 | 152,21 | 624,85 |
 | › | RAP (b) | 479,28 | 96,37 | 575,65 |
@@ -13365,7 +13365,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p339-t714 pages=339 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 196,08 | 62,68 | 258,76 |
 | › | RAP (b) | 195,65 | 32,79 | 228,44 |
@@ -13435,7 +13435,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Commentaires : Le décalage d’un an de la notification du contrat PA2 induit un besoin d’AE engagées moindre. Les AE non affectées ont principalement été utilisées au profit du Barracuda (s/a 53). L’accord de coopération signé avec le Royaume-Uni en mars 2006 prévoit une contribution aux travaux britanniques de 80M€ augmentant le besoin de paiements 2006. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p341-t307 pages=341 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 16,81 | 1026,72 | 1043,53 |
 | › | RAP (b) | 20,88 | 188,61 | 209,49 |
@@ -13515,7 +13515,7 @@ Commentaires : L’augmentation de 21 M€ en AE pour le programme Rafale ACM et
 <!-- tableau id=p343-t137 pages=343 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 5691,33 | 231,19 | 5922,52 |
 | Rafale ACT et M88 |  |  |  |  |
@@ -13594,7 +13594,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p344-t510 pages=344 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 57,02 | 6,74 | 63,76 |
 | › | RAP (b) | 59,86 | 2,90 | 62,76 |
@@ -13657,7 +13657,7 @@ Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engage
 <!-- tableau id=p345-t721 pages=345 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 77,40 | 5,93 | 83,33 |
 | › | RAP (b) | 74,35 | 5,20 | 79,55 |
@@ -13786,7 +13786,7 @@ Le nombre de livraisons d’avions Super Étendard Modernisé SEM STD 5 a été 
 <!-- tableau id=p348-t453 pages=348 -->
 Commentaires : L’augmentation des engagements s’explique par le montant définitif de la tranche ferme du contrat de réalisation MdCN. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 25,75 | 552,74 | 578,49 |
 | MDCN |  |  |  |  |
@@ -13885,7 +13885,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Commentaires : La diminution des paiements réalisés en 2006, par rapport aux prévisions, est liée aux difficultés rencontrées par les industriels lors de travaux d'industrialisation, intégration et production des NFH. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p350-t392 pages=350 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 1551,60 | 90,63 | 1642,23 |
 | NH90 |  |  |  |  |
@@ -13956,7 +13956,7 @@ Commentaires : Des retards et aléas techniques ont donné lieu à un plan d’a
 <!-- tableau id=p351-t719 pages=351 -->
 Commentaires : Le décalage des paiements est dû au retard du programme. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 345,95 | 11,04 | 356,99 |
 | › | RAP (b) | 336,61 | 1,32 | 337,93 |
@@ -14037,7 +14037,7 @@ Commentaires : 60 missiles à autodirecteur électromagnétique et 6 missiles d�
 <!-- tableau id=p353-t528 pages=353 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 252,89 | 6,30 | 259,19 |
 | MICA |  |  |  |  |
@@ -14228,7 +14228,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p357-t739 pages=357 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 671,34 | 27,81 | 699,15 |
 | › | RAP (b) | 657,41 | 12,39 | 669,8 |
@@ -14299,7 +14299,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p359-t298 pages=359 -->
 Commentaires : Les écarts AE et CP sont justifiés par le retard du programme. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 1858,21 | 98,24 | 1956,45 |
 | › | RAP (b) | 1865,71 | 61,14 | 1926,85 |
@@ -14482,7 +14482,7 @@ Commentaires : L’écart en paiements résulte pour partie de la baisse des eng
 <!-- tableau id=p363-t137 pages=363 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 9,73 | 9,9 | 19,63 |
 | RMV MISTRAL |  |  |  |  |
@@ -14573,7 +14573,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p364-t495 pages=364 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 143,4 | 8,82 | 152,22 |
 | › | RAP (b) | 143,78 | 1,16 | 144,94 |
@@ -14646,7 +14646,7 @@ Commentaires : Les réceptions des BPC 1 et 2 ont été reportées en raison de 
 <!-- tableau id=p366-t137 pages=366 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 643,69 | 6,16 | 649,85 |
 | › | RAP (b) | 649,85 | 4,65 | 654,5 |
@@ -14691,7 +14691,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p367-t246 pages=367 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 0 | 0 | 0 |
 | › | RAP (b) | 0 | -0,07 | -0,07 |
@@ -14792,7 +14792,7 @@ OMAR : L’étalement des livraisons est la conséquence du glissement du calend
 Commentaires : En ce qui concerne les CP, l’écart est dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2006, à la révision du calendrier d’entretien programmé des bâtiments ainsi qu’à un léger glissement du développement SIC 21. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p369-t494 pages=369 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 892,88 | 17,2 | 910,08 |
 | AGE |  |  |  |  |
@@ -14872,7 +14872,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p371-t256 pages=371 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 359,02 | 35,81 | 394,83 |
 | › | RAP (b) | 324,94 | 12,23 | 337,17 |
@@ -15071,7 +15071,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Commentaires : Le report à 2007 de la rénovation avionique des ravitailleurs C135 a eu pour conséquence de ne pas consommer en totalité la ressource de la LFI sur la ligne correspondante ; ces crédits ont été redéployés sur le programme 146. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p375-t462 pages=375 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 37,99 | 47,43 | 85,42 |
 | RAFALE ASMPA |  |  |  |  |
@@ -15245,7 +15245,7 @@ Commentaires : L’industriel AMSL a annoncé en mars 2007 un report de trois mo
 <!-- tableau id=p378-t730 pages=378 -->
 Commentaires : Voir ci-dessous pour la partie CP. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | Total | PAP (a) | 6676,63 | 0,00 | 6676,63 |
 | › | RAP (b) | 6661,91 | 0,67 | 6662,58 |
@@ -15328,7 +15328,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Commentaires : Compte tenu du décalage de l’opération de rénovation des C130 à 2007 (cf. ci-dessus), les AE correspondantes n’ont pas été engagées. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p380-t504 pages=380 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 317,25 | 3,70 | 320,95 |
 | CASA 235 |  |  |  |  |
@@ -15424,7 +15424,7 @@ Commentaires : Cf. § II. La livraison d’un avion prévue initialement en 2005
 Commentaires : L’augmentation en AE pour le programme Rafale ACT et M88 est liée au besoin supplémentaire nécessaire à l’intégration de la fonction AGL (Armement Guidé Laser) et au développement et à l’intégration d’équipements de nouvelle génération. L’augmentation des paiements est liée au report de paiements de 2005 sur 2006 résultant des mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2005 ainsi qu’à un recalage des paiements comme suite au bon avancement des jalons cités (qualification intervenue dans les délais prévus, livraisons conformes au calendrier et mise en service du premier escadron air intervenue en avance sur le calendrier prévu). 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p382-t588 pages=382 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 14299,79 | 652,08 | 14951,87 |
 | RAFALE |  |  |  |  |
@@ -15509,7 +15509,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p384-t358 pages=384 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | M2000D | PAP (a) | 3040,58 | 0 | 3040,58 |
 | › | RAP (b) | 3033,89 | -2,8 | 3031,09 |
@@ -15587,7 +15587,7 @@ Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engage
 <!-- tableau id=p385-t606 pages=385 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 | AASM | PAP (a) | 140,98 | 15,67 | 156,65 |
 | › | RAP (b) | 140,36 | 10,67 | 151,03 |
@@ -15743,7 +15743,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- tableau id=p388-t726 pages=388 -->
 Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
-| Evénements | Evénements | Dates | Dates |
+| Evénements | + | Dates | Dates |
 | --- | --- | --- | --- |
 | matériels | Jalons 2006 | PAP | RAP |
 | › PDL Bombes et munitions | Pas de jalon significatif |  |  |
@@ -16807,7 +16807,7 @@ Cette sous-action supporte notamment les marchés réalisés par le programme 14
 <!-- tableau id=p410-t139 pages=410 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 622,95 | 9,13 | 632,08 |
 | Etudes communes |  |  |  |  |
@@ -16826,7 +16826,7 @@ Cette sous-action supporte notamment les marchés réalisés par le programme 14
 <!-- /tableau -->
 
 <!-- tableau id=p410-t307 pages=410 -->
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Etudes communes | PAP | 607,65 | 8,06 | 7,24 | 622,95 | 0,91 | 8,22 | 9,13 | 8,97 | 15,46 | 632,08 |
 | › | RAP | 429,80 |  |  |  |  |  |  | 2,93 | 4,13 | 436,86 |
@@ -16872,7 +16872,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 L’écart entre l’exécution 2006 et le PAP 2006 en CP résulte de divers mouvements de gestion répondant au besoin de paiements constaté (cf. § 5.2). 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 <!-- tableau id=p411-t336 pages=411 -->
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
+| Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
 |  | PAP | 0,00 | 8,00 | 8,00 |
 | aéronefs |  |  |  |  |
@@ -16889,7 +16889,7 @@ L’écart entre l’exécution 2006 et le PAP 2006 en CP résulte de divers mou
 <!-- tableau id=p411-t490 pages=411 -->
 Les engagements 2006 ont été contraints du fait du montant plus élevé que prévu des paiements inéluctables en 2006 (cf. tableau ci-dessous).
 
-| Paiements | Paiements | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
+| Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP | 0,00 | 0,00 | 0,00 | 0,00 | 8,00 | 0,00 | 8,00 | 8 | 0 | 8,00 |
 | Aéronefs |  |  |  |  |  |  |  |  |  |  |  |

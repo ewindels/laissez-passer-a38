@@ -1243,7 +1243,7 @@ Communication au Parlement, Le pilotage stratégique par le ministère de l’Eu
 <!-- tableau id=p064-t192 pages=64 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 365 › AE | Programme 365 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 365 › AE | Programme 365 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 1 381,7 | 1 465 | 2 771,3 | 2 476,3 | 1 453 | 1 453 | 5 606 | 5 394,3 |
 | LFR | Ouverture |  | 7,5 | 176,3 | 186,5 |  |  | 176,3 | 194 |

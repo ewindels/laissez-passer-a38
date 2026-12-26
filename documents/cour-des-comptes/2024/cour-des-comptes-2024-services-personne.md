@@ -3052,7 +3052,7 @@ Les recommandations de la Cour sont présentées sous forme de scénarios :
 <!-- tableau id=p154-t198 pages=154 -->
 Tableau n° 15 :  scénarios de réforme du crédit d’impôt
 
-| Activités couvertes par le crédit d’impôt | Activités couvertes par le crédit d’impôt | Règles actuelles › 26 activités (vie quotidienne, autonomie, garde d’enfants) | Règles actuelles › 26 activités (vie quotidienne, autonomie, garde d’enfants) | Scénario 1 › Liste resserrée (vie quotidienne uniquement) | Scénario 2 › Liste resserrée (vie quotidienne, autonomie, garde d’enfants) | Scénario 2 › Liste resserrée (vie quotidienne, autonomie, garde d’enfants) |
+| Activités couvertes par le crédit d’impôt | + | Règles actuelles › 26 activités (vie quotidienne, autonomie, garde d’enfants) | Règles actuelles › 26 activités (vie quotidienne, autonomie, garde d’enfants) | Scénario 1 › Liste resserrée (vie quotidienne uniquement) | Scénario 2 › Liste resserrée (vie quotidienne, autonomie, garde d’enfants) | Scénario 2 › Liste resserrée (vie quotidienne, autonomie, garde d’enfants) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux du crédit d’impôt |  | 50 % |  | 40 % | Autonomie et garde | 60 % |
 | › |  |  |  |  | Autres activités | 40 % |

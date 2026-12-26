@@ -1782,7 +1782,7 @@ Globalement, les retours financiers sont en baisse en comparaison de l’année 
 <!-- tableau id=p075-t266 pages=75 -->
 Tableau n° 22 : retours financiers réalisés et prévisionnels par nature (en M€)
 
-| Nature des retours | Nature des retours | Retours réalisés 2010-2021 | Retours réalisés 2010-2021 | 2022 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › 2023 | Retours prévisionnels › 2024 | Retours prévisionnels › 2024 | Retours prévisionnels › 2025 | Retours prévisionnels › 2025 | Retours prévisionnels | Retours prévisionnels › Après › 2026 | Total | Total |
+| Nature des retours | + | Retours réalisés 2010-2021 | Retours réalisés 2010-2021 | 2022 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › 2023 | Retours prévisionnels › 2024 | Retours prévisionnels › 2024 | Retours prévisionnels › 2025 | Retours prévisionnels › 2025 | Retours prévisionnels | Retours prévisionnels › Après › 2026 | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prêts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | Remboursement du principal (a) |  | 859 |  | 142 |  | 454 |  | 110 |  | 207 |  | 22 |  | 1 793 |
@@ -2172,7 +2172,7 @@ ANNEXES
 <!-- tableau id=p091-t160 pages=91 -->
 Tableau n° 26 :  Suivi des enveloppes du PIA 3 (en M€)
 
-| Actions | Actions | Opérateur | LFI 2017 | Au 31/12/2018 | Au 31/12/2019 | Au 31/12/2020 | Au 31/12/2021 | Au 31/12/2022 |
+| Actions | + | Opérateur | LFI 2017 | Au 31/12/2018 | Au 31/12/2019 | Au 31/12/2020 | Au 31/12/2021 | Au 31/12/2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 421 - soutenir les progrès de l'enseignement supérieur et de la recherche |  |  |  |  |  |  |  |  |
 | 1 | Nouveaux cursus à l'université | ANR | 250 | 250 | 250 | 280 | 280 | 280 |

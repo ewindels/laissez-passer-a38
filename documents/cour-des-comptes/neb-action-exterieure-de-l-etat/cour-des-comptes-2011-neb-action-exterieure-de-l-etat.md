@@ -1192,7 +1192,7 @@ MISSION ACTION EXTERIEURE DE L’ETAT 56
 <!-- tableau id=p056-t212 pages=56 -->
 Annexe 6 : Exécution pluriannuelle par nature des programmes 105, 151, et 185
 
-| AE en € | AE en € | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution | Exécution | Exécution | Exécution | Evolution 2007-2011 | Evolution 2007-2011 |
+| AE en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution | Exécution | Exécution | Exécution | Evolution 2007-2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Titre 2 Titre 3 Titre 5 Titre 6 Titre 7 | 495 326 652 322 296 796 40 578 261 779 880 327 0 | 522 313 369 231 993 207 80 331 054 815 857 424 49 855 | 544 498 327 309 429 957 106 653 075 845 728 588 9 057 | 558 053 289 442 071 257 -39 889 626 836 642 786 53 886 |  |  | 569 938 570 | 74 663 345 | 15% |
 | + |  |  |  |  |  |  |  | 302 648 403 | -19 648 393 | -6% |
@@ -1212,7 +1212,7 @@ Annexe 6 : Exécution pluriannuelle par nature des programmes 105, 151, et 185
 <!-- tableau id=p057-t170 pages=57 -->
 MISSION ACTION EXTERIEURE DE L’ETAT 57
 
-| AE en € | AE en € | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution | Exécution | Exécution | Exécution | Evolution 2007-2011 | Evolution 2007-2011 |
+| AE en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution | Exécution | Exécution | Exécution | Evolution 2007-2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 151 | Titre 2 Titre 3 Titre 5 Titre 6 | 183 347 929 24 591 524 7 256 263 71 387 146 | 186 735 622 22 292 744 1 466 673 88 427 130 | 192 553 236 15 262 529 139 768 105 182 892 |  | 198 534 350 |  | 204 941 080 | 21 593 151 | 12% |
 | + |  |  |  |  |  | 12 072 371 |  | 15 865 054 | -8 726 470 | -35% |
@@ -1230,7 +1230,7 @@ MISSION ACTION EXTERIEURE DE L’ETAT 57
 <!-- tableau id=p058-t172 pages=58 -->
 MISSION ACTION EXTERIEURE DE L’ETAT 58
 
-| AE en € | AE en € | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution | Exécution | Exécution | Exécution | Evolution 2007-2011 | Evolution 2007-2011 |  |
+| AE en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution | Exécution | Exécution | Exécution | Evolution 2007-2011 | Evolution 2007-2011 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 185 | Titre 2 Titre 3 Titre 5 Titre 6 | 91 239 178 317 271 046 145 000 67 222 069 | 86 763 734 323 784 271 145 000 65 351 699 | 84 092 901 446 842 483 62 997 689 |  | 87 639 844 |  | 87 822 249 | -3 416 929 | -4% |  |
 | › |  |  |  |  |  | 456 590 107 |  | 483 356 155 | 166 085 109 | 52% |  |

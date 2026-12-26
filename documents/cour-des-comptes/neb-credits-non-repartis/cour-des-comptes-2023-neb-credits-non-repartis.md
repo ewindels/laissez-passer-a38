@@ -151,7 +151,7 @@ Avec 1 454 M€ en AE et 1 154 M€ en CP en LFI, le montant des crédits de la 
 <!-- tableau id=p011-t357 pages=11 -->
 Tableau n° 1 :  mission Crédits non répartis – LFI 2022 et 2023
 
-| En M€ | En M€ | PLF 2022 | LFI 2022 | PLF 2023 | LFI 2023 | Variation LFI 2023/2022 |
+| En M€ | + | PLF 2022 | LFI 2022 | PLF 2023 | LFI 2023 | Variation LFI 2023/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 323,7 | 423,7 | 80,0 | 80,0 | -81,1 % |
 | › Prog. 551 | CP | 323,7 | 423,7 | 80,0 | 80,0 | -81,1 % |

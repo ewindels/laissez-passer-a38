@@ -3701,7 +3701,7 @@ La loi du 11 février 2005 pour l’égalité des droits, des chances, la partic
 -un recensement global ; - un recensement pour les établissements RCE ; - un recensement pour les établissements non RCE. Il est possible de constater que les établissements d’enseignement supérieur progressent, autour de 4 % de taux d’emploi. Ainsi, pour les établissements RCE, le taux d’emploi passe de 3,82 % en 2020 à 3,95 % en 2021, et, pour les établissements non RCE, de 3,65 % en 2020 à 4,21 % en 2021, montrant également les effets bénéfiques de l’animation de réseau renforcée menée par la DGRHB-MIPH depuis le CIH du 16 novembre 2020.
 
 <!-- tableau id=p203-t443 pages=203 -->
-| Année de déclaration (DOETH) › Date d'observation | Année de déclaration (DOETH) › Date d'observation | 2016 › 01/01/2015 | 2017 › 01/01/2016 | 2018 › 01/01/2017 | 2019 › 01/01/2018 | 2020 › 01/01/2019 | 2021 › 31/12/2020 | 2022 › 31/12/2021 |
+| Année de déclaration (DOETH) › Date d'observation | + | 2016 › 01/01/2015 | 2017 › 01/01/2016 | 2018 › 01/01/2017 | 2019 › 01/01/2018 | 2020 › 01/01/2019 | 2021 › 31/12/2020 | 2022 › 31/12/2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'emploi | établts RCE | 2,67 % | 2,88 % | 3,12 % | 3,43 % | 3,64 % | 3,82 % | 3,95 %42 |
 | › | étblts non RCE | 2,61 % | 2,62 % | 2,69 % | 2,97 % | 2,99 % | 3,65 % | 4,21 % |

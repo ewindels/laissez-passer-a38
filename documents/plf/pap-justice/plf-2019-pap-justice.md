@@ -1930,7 +1930,7 @@ La prévision des fonds de concours (FDC) et des attributions de produits (ADP) 
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 57 -->
 
 <!-- tableau id=p057-t114 pages=57 -->
-| Nom du FDC ou de l'ADP | Nom du FDC ou de l'ADP | Titre | Objet | Montant AE = CP |
+| Nom du FDC ou de l'ADP | + | Titre | Objet | Montant AE = CP |
 | --- | --- | --- | --- | --- |
 | Participation aux dépenses des tribunaux de commerce | FDC | 3 | Subventions accordées aux tribunaux de commerce par les chambres de commerce et d’industrie ou par d’autres organismes publics ou parapublics au titre des « participations diverses aux dépenses de réception, de formation et de fonctionnement courant des tribunaux de commerce » | 270 000 |
 | Opérations d’investissement des services judiciaires | FDC | 5 | Participations d'organismes publics ou privés à des opérations d'investissement immobilier des services judiciaires | 1 915 836 |

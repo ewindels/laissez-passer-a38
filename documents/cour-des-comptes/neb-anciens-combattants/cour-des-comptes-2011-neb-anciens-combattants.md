@@ -195,7 +195,7 @@ Aperçu général de l’exécution en AE et en CP
 <!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t173 pages=10 -->
-| Programmes | Programmes | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | 158 | Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 114,97 | 106,80 | 106,22 |
 | Mission Anciens combattants, mémoire et liens avec la nation " |  | 3 319,42 | 3 291,80 | 3 255,40 |

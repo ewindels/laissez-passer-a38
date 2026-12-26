@@ -709,7 +709,7 @@ En revanche, tant pour le programme 164 que pour le programme 165, les dépenses
 <!-- tableau id=p028-t509 pages=28 -->
 Tableau n° 6 :  évolution des dépenses de fonctionnement immobilières (en €)
 
-| Nature des dépenses | Nature des dépenses | Exécution 2023 › AE | Exécution 2023 › CP | Exécution 2024 › AE | Exécution 2024 › CP | Écart 2023/2024 › AE | Écart 2023/2024 › CP |
+| Nature des dépenses | + | Exécution 2023 › AE | Exécution 2023 › CP | Exécution 2024 › AE | Exécution 2024 › CP | Écart 2023/2024 › AE | Écart 2023/2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Loyers | 1 006 672 | 4 156 737 | 3 164 329 | 4 632 043 | 214 % | 11 % |
 |  | Fluides dont : | 1 770 585 | 1 331 246 | -275 125 | 1 093 229 | -116 % | -18 % |
@@ -740,7 +740,7 @@ Tableau n° 6 :  évolution des dépenses de fonctionnement immobilières (en �
 <!-- /tableau -->
 
 <!-- tableau id=p029-t223 pages=29 -->
-| Nature de dépenses | Nature de dépenses | 2023 | 2024 | Écart 2023/2024 |
+| Nature de dépenses | + | 2023 | 2024 | Écart 2023/2024 |
 | --- | --- | --- | --- | --- |
 |  | Gaz | 159 758 | 144 770 | -9 % |
 |  | Eau | 17 443 | 17 572* | 1 % |

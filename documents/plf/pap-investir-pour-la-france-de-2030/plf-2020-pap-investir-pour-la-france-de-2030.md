@@ -1077,7 +1077,7 @@ A ce titre, l'année 2020 sera marquée par la poursuite de la mise en œuvre et
 <!-- tableau id=p036-t668 pages=36 -->
 TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS
 
-| Opérateurs | Opérateurs |  | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total |
+| Opérateurs | + |  | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bpifrance |  |  | 50 000 000 |  |  | 600 000 000 | 650 000 000 |
 | Caisse des consignations | dépôts | et | 600 000 000 |  |  | 300 000 000 | 900 000 000 |

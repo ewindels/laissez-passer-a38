@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-86543 anomalies dans 3367 documents.
+66956 anomalies dans 3320 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -19,7 +19,7 @@
 | `chevron-seul` | 15937 | 2151 |
 | `contradiction` | 113 | 54 |
 | `donnee-en-tete` | 208 | 35 |
-| `en-tete-repete` | 45624 | 2742 |
+| `en-tete-repete` | 26037 | 2371 |
 | `hors-vocabulaire` | 505 | 27 |
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1543 | 704 |

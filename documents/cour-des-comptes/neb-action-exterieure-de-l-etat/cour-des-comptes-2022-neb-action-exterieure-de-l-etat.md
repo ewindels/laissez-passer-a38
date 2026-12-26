@@ -1987,7 +1987,7 @@ Source : données MEAE, AEBE au 08-02-2023, présentation Cour des comptes
 <!-- tableau id=p074-t126 pages=74 -->
 4- Taux d’exécution des crédits disponibles
 
-| M€ | M€ | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Taux de consommation | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de consommation |
+| M€ | + | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Taux de consommation | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 105 | AE | 1 885,56 | 1 800,63 | 95,5% | 2 010,19 | 1 918,48 | 95,4% |
 | › | CP | 1 866,80 | 1 809,46 | 96,9% | 1 975,06 | 1 912,28 | 96,8% |

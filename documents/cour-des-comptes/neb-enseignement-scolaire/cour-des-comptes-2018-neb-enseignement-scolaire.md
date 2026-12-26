@@ -268,7 +268,7 @@ Au 31 décembre 2018, les AENE se montent à 153,4 M€, soit une augmentation d
 <!-- tableau id=p015-t254 pages=15 -->
 Tableau n° 3 : Mise en réserve de crédits pour 2018 (en M€)
 
-| AE Programme | AE Programme | Titre 2 › Crédits | Titre 2 › Réserve initiale (a) | Titre 2 › Surgels (b) | Titre 2 › Dégels ( c ) | Titre 2 › Annulations de crédits gelés (d) | Titre 2 › Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) | Autres titres › Crédits | Autres titres › Réserve initiale (a) | Autres titres › Surgels (b) | Autres titres › Dégels ( c ) | Autres titres › Annulations de crédits gelés (d) | Autres titres › Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) |
+| AE Programme | + | Titre 2 › Crédits | Titre 2 › Réserve initiale (a) | Titre 2 › Surgels (b) | Titre 2 › Dégels ( c ) | Titre 2 › Annulations de crédits gelés (d) | Titre 2 › Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) | Autres titres › Crédits | Autres titres › Réserve initiale (a) | Autres titres › Surgels (b) | Autres titres › Dégels ( c ) | Autres titres › Annulations de crédits gelés (d) | Autres titres › Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 21 995,82 | 110,0 |  | 110,0 |  | - | 40,54 | 1,2 | 1,2 |  | 2,4 | - |
 | n°141 | 2nd degré public | 32 618,38 | 163,1 |  | 163,1 |  | - | 133,28 | 4,0 | 1,8 |  | 5,8 | - |
@@ -383,7 +383,7 @@ Sept décrets de transfert ont été pris en cours de gestion pour un solde posi
 <!-- tableau id=p021-t222 pages=21 -->
 Tableau n° 4 : Mouvements de fongibilité asymétrique
 
-| Programme | Programme | Montant en € | Motif |
+| Programme | + | Montant en € | Motif |
 | --- | --- | --- | --- |
 | 140 | 1er degré public | 4 893 705 | Financement du droit d'accueil pour les élèves des écoles primaires en application de la loi n°2008-790 du 20 août 2008 |
 | + |  | 75 000 | Financement de la rémunération d'un enseignant détaché auprès de la fondation pour l'éducation à la science |
@@ -433,7 +433,7 @@ Pour le programme rattaché au ministère de l’agriculture et de l’alimentat
 <!-- tableau id=p023-t280 pages=23 -->
 Tableau n° 5 : Exécution budgétaire en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
 | 140 | 1er degré public | 22 036,36 | 22 036,46 | 22 001,03 |
 | 141 | 2nd degré public | 32 751,66 | 32 936,19 | 32 916,39 |
@@ -446,7 +446,7 @@ Tableau n° 5 : Exécution budgétaire en AE/CP
 <!-- /tableau -->
 
 <!-- tableau id=p023-t406 pages=23 -->
-| Programmes | Programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Crédits de paiement (CP) en M€ › Crédits consommés (b) |
+| Programmes | + | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Crédits de paiement (CP) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
 | 140 | 1er degré public | 22 036,36 | 22 036,95 | 22 000,92 |
 | 141 | 2nd degré public | 32 751,66 | 32 937,75 | 32 916,82 |
@@ -472,7 +472,7 @@ Au cours de la gestion 2018, les AE ont été abondés de 360,8 M€ et les CP d
 <!-- tableau id=p024-t220 pages=24 -->
 Tableau n° 6 : Évolution des dépenses en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI 2017 | Autorisations d'engagement (AE) en M€ › LFI 2018 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2017 | Autorisations d'engagement (AE) en M€ › Exécution 2018 | Autorisations d'engagement (AE) en M€ › Evolution |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › LFI 2017 | Autorisations d'engagement (AE) en M€ › LFI 2018 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2017 | Autorisations d'engagement (AE) en M€ › Exécution 2018 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | 1er degré public | 21 525,73 | 22 036,36 | 2,4% | 21 573,81 | 22 001,03 | 2,0% |
 | 141 | 2nd degré public | 32 440,92 | 32 751,66 | 1,0% | 32 436,81 | 32 916,39 | 1,5% |

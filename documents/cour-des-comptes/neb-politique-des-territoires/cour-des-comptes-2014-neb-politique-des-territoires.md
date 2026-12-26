@@ -464,7 +464,7 @@ Source : Cour des comptes d’après rapports annuels de performances (RAP) 2013
 <!-- tableau id=p019-t432 pages=19 -->
 Décomposition de la dépense par titre en 2014
 
-| en M€ | en M€ | Programme 112 | Programme 112 | Programme 162 | Programme 162 | Mission | Mission |
+| en M€ | + | Programme 112 | Programme 112 | Programme 162 | Programme 162 | Mission | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Titre 2 | 14,74 | 7% | - | - | 14,74 | 6% |
 | › AE | Titre 3 | 26,20 | 13% | 2,15 | 7% | 28,35 | 12% |

@@ -631,7 +631,7 @@ Source : Cour des comptes et responsables de programme
 <!-- tableau id=p024-t439 pages=24 -->
 Tableau n° 8 :  évolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2017 | 2018 | 2019 | 2019 format 2020* | 2020 | 2021 | 2022 |
+| En ETPT | + | 2017 | 2018 | 2019 | 2019 format 2020* | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 100 192 | 100 768 | 100 491 | 100 271 | 100 428 | 101 449 | 101 348 |
 |  | P 176 | 149 079 | 150 708 | 151 532 | 147 483 | 147 398 | 148 571 | 149 686 |

@@ -698,7 +698,7 @@ Evolution des effectifs et de la masse salariale depuis 2009
 <!-- tableau id=p038-t210 pages=38 -->
 Estimation des économies attendues des réformes
 
-| En M € courants - structure constante 2008 | En M € courants - structure constante 2008 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | C um ul 2008-2015 |
+| En M € courants - structure constante 2008 | + | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | C um ul 2008-2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | Suppressions d'effectifs (E T PT) - objectifs initiaux | -2 426 | -6 496 | -8 108 | -7 910 | -7 641 | -7 541 | -7 091 | -3 320 | 0 | -54 000 |
 | › | Sur-réalisation de l'objectif | -3 534 | -553 | 620 |  |  |  |  |  |  |  |

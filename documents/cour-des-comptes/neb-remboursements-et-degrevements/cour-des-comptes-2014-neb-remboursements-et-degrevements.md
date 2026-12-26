@@ -40,7 +40,7 @@ errata: []
 ##### Programme 201 – Remboursements et dégrèvements d’impôts locaux
 
 <!-- tableau id=p002-t420 pages=2 -->
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 102,06 Md€ 102,06 Md€ | 96,25 Md€ 96,25 Md€ | 96,13 Md€ 96,13 Md€ |
 <!-- /tableau -->

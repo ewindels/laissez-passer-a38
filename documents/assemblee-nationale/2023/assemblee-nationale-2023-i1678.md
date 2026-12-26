@@ -862,7 +862,7 @@ Le système fiscal français fait appel à la totalité des motifs de perception
 <!-- tableau id=p036-t090 pages=36 -->
 PRINCIPAUX IMPÔTS SUR LE CAPITAL DES MÉNAGES, PAR CATÉGORIE
 
-| Motif de taxation | Motif de taxation | Assiette | Modalités d’imposition |
+| Motif de taxation | + | Assiette | Modalités d’imposition |
 | --- | --- | --- | --- |
 | Détention du patrimoine | Patrimoine immobilier | Valeurs cadastrales | Taxe foncière sur les propriétés bâties (TFPB) et non bâties (TFPNB) |
 | › |  | Évaluation du patrimoine immobilier au 1er janvier (déclaration du contribuable) | Impôt sur la fortune immobilière (IFI) (ex-ISF) |
@@ -2049,7 +2049,7 @@ Comme le montre le tableau suivant, entre 2018 et 2021, les montants d’IR éta
 <!-- tableau id=p083-t183 pages=83 unite="(en milliards d’euros)" -->
 RÉPARTITION DES RENDEMENTS D’IR AU TITRE DES REVENUS MOBILIERS
 
-| Année de revenus | Année de revenus | Rendement de l’IR |
+| Année de revenus | + | Rendement de l’IR |
 | --- | --- | --- |
 |  | PFU | 4,6 |
 | › 2018 | Barème | 0,9 |

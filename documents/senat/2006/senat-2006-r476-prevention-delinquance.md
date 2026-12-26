@@ -7298,7 +7298,7 @@ Dans tous les cas, il pourra, le cas échéant, prescrire que le mineur sera pla
 <!-- entete-page: - 294 - -->
 
 <!-- tableau id=p294-t070 pages=294 -->
-| Texte en vigueur | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
+| Texte en vigueur | + | Texte du projet de loi | Propositions de la commission |
 | --- | --- | --- | --- |
 | ___ |  | ___ | ___ |
 | › Lorsque la peine encourue est supérieure ou égale à sept ans et que le mineur est âgé de seize pourra rendre de jugement en chambre du conseil. | ans révolus, il ne |  |  |

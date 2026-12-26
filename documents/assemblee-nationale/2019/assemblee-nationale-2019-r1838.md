@@ -3218,7 +3218,7 @@ minimale, 4 décembre 2018.
 <!-- tableau id=p122-t292 pages=122 -->
 TABLEAU DE CORRESPONDANCE GÉNÉRALE DU DISPOSITIF PROPOSÉ DE TSN
 
-| Élément du dispositif | Élément du dispositif | Articles codifiés (du CGI, sauf mention contraire) |
+| Élément du dispositif | + | Articles codifiés (du CGI, sauf mention contraire) |
 | --- | --- | --- |
 | Assiette de la TSN | Assiette de la TSN – services concernés | I et II de l’article 299 I de l’article 299 quater |
 | › | Assiette de la TSN – notion de services réalisés en France et règles de répartition globale | Article 299 bis |
@@ -4444,7 +4444,7 @@ Le paiement des acomptes supposant d’avoir déjà acquitté la TSN l’année 
 <!-- tableau id=p159-t088 pages=159 -->
 SYNTHÈSE DU CALENDRIER DE DÉCLARATION ET DE PAIEMENT DE LA TSN
 
-| Régime de TVA | Régime de TVA | Réel normal | Réel normal | Réel simplifié | Réel simplifié | Autre |
+| Régime de TVA | + | Réel normal | Réel normal | Réel simplifié | Réel simplifié | Autre |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Déclaration TVA mensuelle | Déclaration TVA trimestrielle | Exercice coïncidant avec l’année civile | Autres cas |  |
 | › Déclaration de la TSN due au titre de N |  | Avril N+1 | Avril N+1 | 2e jour ouvré suivant le 1er mai N+1 | Dans les trois mois suivant la clôture de l’exercice | 25 avril N+1 |

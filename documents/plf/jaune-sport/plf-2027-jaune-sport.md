@@ -908,7 +908,7 @@ Un soutien au travers de notre contribution volontaire à l’OIF est possible e
 <!-- tableau id=p032-t110 pages=32 -->
 Chapitre 6 : Ministère de la Justice (administration pénitentiaire et PJJ)
 
-| En M€ | En M€ | AE | Exécution 2025 | Exécution 2025 › CP | AE | LFI 2026 | LFI 2026 › CP | AE | PLF 2027 › AE | PLF 2027 › CP |
+| En M€ | + | AE | Exécution 2025 | Exécution 2025 › CP | AE | LFI 2026 | LFI 2026 › CP | AE | PLF 2027 › AE | PLF 2027 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère de la Justice |  | 50,53 | 50,58 |  | 54,06 | 54,07 |  | 54,39 | 54,40 |
 | Dont T2 |  |  | 44,91 | 44,91 |  | 47,10 | 47,10 |  | 47,38 | 47,38 |

@@ -255,7 +255,7 @@ Indicateur 164-2.1 : Suites données aux recommandations de la Cour et des chamb
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p015-t244 pages=15 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 165 | Conseil d’État et autres juridictions administratives | 344 236 557 | 396 404 395 | 372 867 | 348 713 347 | 369 204 395 | 372 867 |
 | › 01 | Fonction juridictionnelle : Conseil d’État | 24 318 575 | 25 256 739 | 22 867 | 24 318 575 | 25 256 739 | 22 867 |
@@ -645,7 +645,7 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- tableau id=p027-t254 pages=27 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 25 256 739 |  |  | 25 256 739 | 22 867 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 48 850 671 |  |  | 48 850 671 |  |
@@ -662,7 +662,7 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- tableau id=p027-t495 pages=27 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 25 256 739 |  |  | 25 256 739 | 22 867 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 48 850 671 |  |  | 48 850 671 |  |
@@ -684,7 +684,7 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- tableau id=p028-t255 pages=28 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 24 318 575 |  |  |  | 24 318 575 | 22 867 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 46 550 142 | 5 700 084 |  |  | 52 250 226 |  |
@@ -701,7 +701,7 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- tableau id=p028-t496 pages=28 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 24 318 575 |  |  |  | 24 318 575 | 22 867 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 46 550 142 | 5 464 595 |  |  | 52 014 737 |  |
@@ -750,7 +750,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p030-t221 pages=30 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 25 256 739 | 0 | 25 256 739 | 25 256 739 | 0 | 25 256 739 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 48 850 671 | 0 | 48 850 671 | 48 850 671 | 0 | 48 850 671 |
@@ -831,7 +831,7 @@ Les tribunaux administratifs, les cours administratives d’appel et la cour nat
 <!-- tableau id=p031-t561 pages=31 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 227 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | 593 |
@@ -1752,7 +1752,7 @@ Bilan Carbonne : 95% des données sont fournies de façon contractuelle par Carl
 <!-- tableau id=p056-t254 pages=56 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | 25 703 322 | 1 300 000 |  | 27 003 322 |  |
 | 02 | Fonctionnement de l’institution | 6 311 534 | 2 565 000 | 1 550 000 | 10 426 534 |  |
@@ -1765,7 +1765,7 @@ Bilan Carbonne : 95% des données sont fournies de façon contractuelle par Carl
 <!-- tableau id=p056-t405 pages=56 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | 25 703 322 | 1 300 000 |  | 27 003 322 |  |
 | 02 | Fonctionnement de l’institution | 6 311 534 | 2 565 000 | 1 550 000 | 10 426 534 |  |
@@ -1783,7 +1783,7 @@ Bilan Carbonne : 95% des données sont fournies de façon contractuelle par Carl
 <!-- tableau id=p057-t255 pages=57 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 |  |
 | 02 | Fonctionnement de l’institution | 5 759 913 | 3 000 000 | 1 050 000 |  | 9 809 913 | 600 000 |
@@ -1796,7 +1796,7 @@ Bilan Carbonne : 95% des données sont fournies de façon contractuelle par Carl
 <!-- tableau id=p057-t405 pages=57 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 |  |
 | 02 | Fonctionnement de l’institution | 5 759 913 | 3 000 000 | 1 050 000 |  | 9 809 913 | 600 000 |
@@ -1839,7 +1839,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p059-t221 pages=59 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | 25 703 322 | 1 300 000 | 27 003 322 | 25 703 322 | 1 300 000 | 27 003 322 |
 | 02 | Fonctionnement de l’institution | 6 311 534 | 4 115 000 | 10 426 534 | 6 311 534 | 4 115 000 | 10 426 534 |
@@ -1930,7 +1930,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p061-t394 pages=61 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales | 43 |
 | 02 | Fonctionnement de l’institution | 87 |
@@ -2551,7 +2551,7 @@ Explication des valeurs cibles : les cibles fixées pour ce ratio correspondent 
 <!-- tableau id=p078-t254 pages=78 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21 | Examen des comptes publics (nouveau) | 36 696 144 | 1 400 000 |  |  | 38 096 144 | 1 322 994 |
 | 22 | Contrôle des finances publiques (nouveau) | 15 587 261 |  |  |  | 15 587 261 |  |
@@ -2568,7 +2568,7 @@ Explication des valeurs cibles : les cibles fixées pour ce ratio correspondent 
 <!-- tableau id=p078-t503 pages=78 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21 | Examen des comptes publics (nouveau) | 36 696 144 | 1 400 000 |  |  | 38 096 144 | 1 322 994 |
 | 22 | Contrôle des finances publiques (nouveau) | 15 587 261 |  |  |  | 15 587 261 |  |
@@ -2590,7 +2590,7 @@ Explication des valeurs cibles : les cibles fixées pour ce ratio correspondent 
 <!-- tableau id=p079-t255 pages=79 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 44 129 786 | 1 400 000 |  |  | 45 529 786 |  |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 105 693 532 |  |  | 0 | 105 693 532 |  |
@@ -2604,7 +2604,7 @@ Explication des valeurs cibles : les cibles fixées pour ce ratio correspondent 
 <!-- tableau id=p079-t442 pages=79 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 44 129 786 | 1 400 000 |  |  | 45 529 786 |  |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 105 693 532 |  |  | 0 | 105 693 532 |  |
@@ -2650,7 +2650,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p081-t221 pages=81 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21 | Examen des comptes publics | 36 696 144 | 1 400 000 | 38 096 144 | 36 696 144 | 1 400 000 | 38 096 144 |
 | 22 | Contrôle des finances publiques | 15 587 261 | 0 | 15 587 261 | 15 587 261 | 0 | 15 587 261 |
@@ -2799,7 +2799,7 @@ Les agents de la Cour des comptes sont indiqués sur la ligne « Administration 
 <!-- tableau id=p084-t620 pages=84 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 21 | Examen des comptes publics (nouveau) | 325 |
 | 22 | Contrôle des finances publiques (nouveau) | 144 |

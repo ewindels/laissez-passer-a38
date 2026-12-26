@@ -268,7 +268,7 @@ ADM : autres dépenses du ministère AFA : activités et fonctionnement des arm�
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14-15 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique de défense | 1 855 684 558 | 1 754 405 197 | 1 660 478 | 1 735 359 558 | 1 780 402 197 | 1 660 478 |
 | › 01 | Analyse stratégique | 5 695 000 | 5 691 820 |  | 4 095 201 | 4 130 670 |  |
@@ -401,7 +401,7 @@ européens au travers d'actions opérationnelles, notamment en termes d'industri
 <!-- entete-page: PLF 2010 Environnement et prospective de la politique de défense PROJET ANNUEL DE PERFORMANCES Programme n° 144 21 -->
 
 <!-- tableau id=p021-t154 pages=21 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
 | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Renforcer une démarche prospective européenne | en matière de sécurité et de défense |  |
 | › en promouvant une démarche prospective commune |  |  |  |  |
@@ -435,7 +435,7 @@ européens au travers d'actions opérationnelles, notamment en termes d'industri
 <!-- tableau id=p022-t254 pages=22 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 5 491 820 |  | 200 000 | 5 691 820 |  |
 | 02 | Prospective des systèmes de forces | 10 803 947 | 19 900 620 |  | 4 194 640 | 34 899 207 |  |
@@ -457,7 +457,7 @@ européens au travers d'actions opérationnelles, notamment en termes d'industri
 <!-- tableau id=p022-t527 pages=22 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 3 930 670 |  | 200 000 | 4 130 670 |  |
 | 02 | Prospective des systèmes de forces | 10 803 947 | 19 190 620 |  | 4 194 640 | 34 189 207 |  |
@@ -484,7 +484,7 @@ européens au travers d'actions opérationnelles, notamment en termes d'industri
 <!-- tableau id=p023-t255 pages=23 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 5 500 000 |  | 195 000 | 5 695 000 |  |
 | 02 | Prospective des systèmes de forces | 13 978 599 | 20 244 000 |  | 4 649 500 | 38 872 099 |  |
@@ -506,7 +506,7 @@ européens au travers d'actions opérationnelles, notamment en termes d'industri
 <!-- tableau id=p023-t527 pages=23 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 3 900 201 |  | 195 000 | 4 095 201 |  |
 | 02 | Prospective des systèmes de forces | 13 978 599 | 20 244 000 |  | 4 649 500 | 38 872 099 |  |
@@ -560,7 +560,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 5 691 820 | 4 130 670 |
 | 02 | Prospective des systèmes de forces | 34 899 207 | 34 189 207 |
@@ -937,7 +937,7 @@ Précisions méthodologiques sur l'indicateur : Les plans de coopération des AD
 <!-- tableau id=p041-t221 pages=41 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 5 691 820 | 5 691 820 |  | 4 130 670 | 4 130 670 |
 | 02 | Prospective des systèmes de forces | 10 803 947 | 24 095 260 | 34 899 207 | 10 803 947 | 23 385 260 | 34 189 207 |
@@ -1150,7 +1150,7 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- tableau id=p045-t654 pages=45 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Prospective des systèmes de forces | 189 |
 | 03 | Recherche et exploitation du renseignement intéressant la sécurité de la France | 5 880 |
@@ -1232,7 +1232,7 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p047-t135 pages=47 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| Catégorie ou intitulé de la mesure | + | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  | 10 000 |  |
 |  | Mesures statutaires |  | 3 111 310 | 3 111 310 |
@@ -3145,7 +3145,7 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- tableau id=p094-t254 pages=94-95 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 959 576 266 | 110 445 352 | 106 232 689 | 161 264 088 | 1 337 518 395 | 90 000 |
 | › 01-10 | Définition du cadre d’emploi | 120 058 173 | 14 229 290 |  |  | 134 287 463 |  |
@@ -3221,7 +3221,7 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- tableau id=p096-t254 pages=96-97 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 959 576 266 | 109 840 949 | 108 586 311 | 161 264 088 | 1 339 267 614 | 90 000 |
 | › 01-10 | Définition du cadre d’emploi | 120 058 173 | 14 229 290 |  |  | 134 287 463 |  |
@@ -3299,7 +3299,7 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- tableau id=p098-t255 pages=98-99 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 911 396 821 | 114 593 380 | 105 861 880 | 117 226 000 | 1 249 078 081 | 90 000 |
 | › 01-10 | Définition du cadre d’emploi | 110 907 543 | 15 625 423 |  |  | 126 532 966 |  |
@@ -3373,7 +3373,7 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- tableau id=p100-t254 pages=100-101 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 911 396 821 | 114 577 475 | 112 181 953 | 117 226 000 | 1 255 382 249 | 90 000 |
 | › 01-10 | Définition du cadre d’emploi | 110 907 543 | 15 623 482 |  |  | 126 531 025 |  |
@@ -3482,7 +3482,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p103-t342 pages=103 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3511,7 +3511,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p104-t236 pages=104 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 337 518 395 | 1 339 267 614 |
 | 02 | Préparation des forces terrestres | 9 219 646 319 | 8 924 890 745 |
@@ -4222,7 +4222,7 @@ En attendant la mise en place d’une analyse fine des coûts, en cours, un ordr
 <!-- tableau id=p125-t221 pages=125-126 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 959 576 266 | 377 942 129 | 1 337 518 395 | 959 576 266 | 379 691 348 | 1 339 267 614 |
 | › 01-10 | Définition du cadre d’emploi | 120 058 173 | 14 229 290 | 134 287 463 | 120 058 173 | 14 229 290 | 134 287 463 |
@@ -4528,7 +4528,7 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- tableau id=p132-t372 pages=132-133 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 13 915 |
 | › 01-10 | Définition du cadre d’emploi | 985 |
@@ -8514,7 +8514,7 @@ Le SGA conduit également la réorganisation des structures de son administratio
 <!-- tableau id=p228-t254 pages=228 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 264 092 | 14 516 249 |  | 70 000 |  | 66 850 341 |  |
 | 02 | Fonction de contrôle | 27 329 846 | 1 244 622 |  |  |  | 28 574 468 |  |
@@ -8549,7 +8549,7 @@ Le SGA conduit également la réorganisation des structures de son administratio
 <!-- tableau id=p229-t254 pages=229 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 264 092 | 14 516 249 |  | 70 000 |  | 66 850 341 |  |
 | 02 | Fonction de contrôle | 27 329 846 | 1 244 622 |  |  |  | 28 574 468 |  |
@@ -8586,7 +8586,7 @@ Le SGA conduit également la réorganisation des structures de son administratio
 <!-- tableau id=p230-t255 pages=230 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 945 283 | 14 235 726 |  | 70 000 |  | 67 251 009 |  |
 | 02 | Fonction de contrôle | 26 906 028 | 1 374 133 |  |  |  | 28 280 161 |  |
@@ -8620,7 +8620,7 @@ Le SGA conduit également la réorganisation des structures de son administratio
 <!-- tableau id=p231-t254 pages=231 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 945 283 | 14 635 726 |  | 70 000 |  | 67 651 009 |  |
 | 02 | Fonction de contrôle | 26 906 028 | 1 374 133 |  |  |  | 28 280 161 |  |
@@ -8690,7 +8690,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p233-t342 pages=233 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 220103 | Exonération du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense | - | - | 5 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -8718,7 +8718,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p234-t137 pages=234 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 080208 | Crédit d’impôt pour les micro entreprises implantées en zone de restructuration de la défense | - | 2 | 5 |
 | › | Taxe professionnelle |  |  |  |
@@ -8738,7 +8738,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p235-t236 pages=235 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 66 850 341 | 66 850 341 |
 | 02 | Fonction de contrôle | 28 574 468 | 28 574 468 |
@@ -9144,7 +9144,7 @@ Commentaires techniques : Nouvel indicateur au PLF 2010 Source des données : Le
 <!-- tableau id=p250-t221 pages=250 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 264 092 | 14 586 249 | 66 850 341 | 52 264 092 | 14 586 249 | 66 850 341 |
 | 02 | Fonction de contrôle | 27 329 846 | 1 244 622 | 28 574 468 | 27 329 846 | 1 244 622 | 28 574 468 |
@@ -9334,7 +9334,7 @@ OS OP OB Activité Crédits
 Masse salariale hors pensions 355 927
 
 <!-- tableau id=p255-t154 pages=255 -->
-| RCS des réservistes | RCS des réservistes |  |
+| RCS des réservistes | + |  |
 | --- | --- | --- |
 | RCS métropole hors pensions | RCS métropole hors pensions des civils |  |
 | › RCS métropole hors pensions | RCS métropole hors pensions des militaires |  |
@@ -9483,7 +9483,7 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- tableau id=p256-t541 pages=256 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Direction et pilotage | 888 |
 | 02 | Fonction de contrôle | 207 |
@@ -12881,7 +12881,7 @@ Le programme 146 est un acteur du plan de relance de l’économie. Dans ce cadr
 <!-- tableau id=p349-t254 pages=349-351 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 817 165 525 | 2 257 656 462 |  | 3 074 821 987 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  |  | 32 300 000 |  | 32 300 000 |  |
@@ -12966,7 +12966,7 @@ Le programme 146 est un acteur du plan de relance de l’économie. Dans ce cadr
 <!-- tableau id=p352-t254 pages=352-354 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 542 041 384 | 2 511 122 364 |  | 3 053 163 748 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  |  | 117 226 181 |  | 117 226 181 |  |
@@ -13053,7 +13053,7 @@ Le programme 146 est un acteur du plan de relance de l’économie. Dans ce cadr
 <!-- tableau id=p355-t255 pages=355-357 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 270 184 122 | 2 647 426 116 |  | 2 917 610 238 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  |  | 99 350 000 |  | 99 350 000 |  |
@@ -13138,7 +13138,7 @@ Le programme 146 est un acteur du plan de relance de l’économie. Dans ce cadr
 <!-- tableau id=p358-t254 pages=358-360 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 521 221 866 | 2 775 781 566 |  | 3 297 003 432 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  |  | 285 690 000 |  | 285 690 000 |  |
@@ -13250,7 +13250,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p362-t236 pages=362 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 06 | Dissuasion | 3 074 821 987 | 3 053 163 748 |
 | 07 | Commandement et maîtrise de l’information | 1 345 290 136 | 773 923 370 |
@@ -13656,7 +13656,7 @@ Explications sur la construction de l'indicateur : l’indicateur permet d'ident
 <!-- tableau id=p375-t221 pages=375-377 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 3 074 821 987 | 3 074 821 987 |  | 3 053 163 748 | 3 053 163 748 |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  | 32 300 000 | 32 300 000 |  | 117 226 181 | 117 226 181 |
@@ -13955,7 +13955,7 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- tableau id=p382-t393 pages=382 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 11 | Préparation et conduite des opérations d’armement | 13 196 |
 | › 11-89 | Soutien DGA et subvention au FSPOEIE | 11 544 |
@@ -14031,7 +14031,7 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p383-t518 pages=383 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| Catégorie ou intitulé de la mesure | + | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  | 5 849 218 | 5 849 218 |
 | › | Mesures pour le personnel militaire | 01 | 5 849 218 | 5 849 218 |

@@ -195,7 +195,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p012-t242 pages=12 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 | Immigration et asile (LFI 2008 retraitée) | 431 563 960 | 433 238 836 | 8 728 000 | 422 863 960 | 436 038 836 | 8 728 000 |
 | › 01 | Circulation des étrangers et politique des visas (libellé modifié) | 148 500 | 2 600 000 |  | 148 500 | 2 600 000 |  |
@@ -324,7 +324,7 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- tableau id=p018-t254 pages=18 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas (libellé modifié) |  | 1 600 000 | 1 000 000 |  | 2 600 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile |  | 29 000 000 |  | 258 600 000 | 287 600 000 |  |
@@ -338,7 +338,7 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- tableau id=p018-t434 pages=18 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas (libellé modifié) |  | 1 600 000 | 1 000 000 |  | 2 600 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile |  | 29 000 000 |  | 258 600 000 | 287 600 000 |  |
@@ -357,7 +357,7 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- tableau id=p019-t255 pages=19 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas (libellé modifié) |  | 148 500 |  |  | 148 500 |  |
 | 02 | Garantie de l’exercice du droit d’asile |  | 40 420 000 |  | 259 444 624 | 299 864 624 | 3 540 000 |
@@ -371,7 +371,7 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- tableau id=p019-t434 pages=19 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas (libellé modifié) |  | 148 500 |  |  | 148 500 |  |
 | 02 | Garantie de l’exercice du droit d’asile |  | 40 420 000 |  | 259 444 624 | 299 864 624 | 3 540 000 |
@@ -418,7 +418,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas (libellé modifié) | 2 600 000 | 2 600 000 |
 | 02 | Garantie de l’exercice du droit d’asile | 287 600 000 | 287 600 000 |
@@ -801,7 +801,7 @@ Précisions méthodologiques : Indicateur construit par le coût complet de la b
 <!-- tableau id=p037-t221 pages=37 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas (libellé modifié) |  | 2 600 000 | 2 600 000 |  | 2 600 000 | 2 600 000 |
 | 02 | Garantie de l’exercice du droit d’asile |  | 287 600 000 | 287 600 000 |  | 287 600 000 | 287 600 000 |
@@ -885,7 +885,7 @@ Les 299 ETPT affichés au titre des entrées comprennent le mouvement des 239 ET
 <!-- tableau id=p038-t759 pages=38 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 04 | Soutien (libellé modifié) | 613 |
 | Total |  | 613 |
@@ -1718,7 +1718,7 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- tableau id=p068-t254 pages=68 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 15 000 000 |  | 15 000 000 | 5 370 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière | 3 000 000 | 56 500 000 | 59 500 000 | 5 467 500 |
@@ -1733,7 +1733,7 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- tableau id=p068-t450 pages=68 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 15 000 000 |  | 15 000 000 | 5 370 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière | 3 000 000 | 56 500 000 | 59 500 000 | 5 467 500 |
@@ -1753,7 +1753,7 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- tableau id=p069-t255 pages=69 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 43 473 800 | 0 | 43 473 800 | 5 555 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière | 10 042 000 | 121 335 569 | 131 377 569 | 1 910 000 |
@@ -1768,7 +1768,7 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- tableau id=p069-t450 pages=69 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 43 473 800 | 0 | 43 473 800 | 5 555 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière | 10 042 000 | 121 335 569 | 131 377 569 | 1 910 000 |
@@ -1815,7 +1815,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p071-t342 pages=71 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 120208 | Exonération d’impôt sur le revenu de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine | - | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -1837,7 +1837,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p072-t236 pages=72 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 15 000 000 | 15 000 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière (libellé modifié) | 59 500 000 | 59 500 000 |
@@ -2030,7 +2030,7 @@ Précisions méthodologiques : Le nombre de dossiers traités annuellement (déc
 <!-- tableau id=p081-t221 pages=81 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière (libellé modifié) |  | 59 500 000 | 59 500 000 |  | 59 500 000 | 59 500 000 |

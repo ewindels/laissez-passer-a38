@@ -669,7 +669,7 @@ Recommandation n°2 : Regrouper les crédits de fonctionnement et d’investisse
 <!-- tableau id=p034-t237 pages=34 -->
 Tableau n° 7 : Répartition des dépenses de la mission RCT en 2018 et 2019
 
-| en M€ | en M€ | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
+| en M€ | + | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dépenses de guichet | 2 051,6 | 2 020,3 | 2 051,6 | 2 020,3 | 1 744,5 | 1 708,4 |
 | Programme | Dépenses discrétionnaires | 1 129,8 | 1 284,5 | 1 129,8 | 1 284,5 | 1 319,0 | 1 394,9 |
@@ -1071,7 +1071,7 @@ PROGRAMME N° 122 : CONCOURS SPECIFIQUES ET ADMINISTRATION
 <!-- tableau id=p055-t177 pages=55 -->
 MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 55
 
-| 122-04 Dotation Outre-mer | 122-04 Dotation Outre-mer | LFI 2019 | Crédits consommés au 31/12/2019 |
+| 122-04 Dotation Outre-mer | + | LFI 2019 | Crédits consommés au 31/12/2019 |
 | --- | --- | --- | --- |
 |  | 122-04-01 Dotation globale de fonction des provinces de Nouvelle Calédonie | 82 747 941,00 | 82 747 940,99 |
 |  | 122-04-02 Dotation globale de compensation Nouvelle Calédonie | 53 031 679,00 | 53 025 890,00 |

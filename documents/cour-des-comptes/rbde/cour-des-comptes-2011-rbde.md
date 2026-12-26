@@ -5802,7 +5802,7 @@ Annexe 3 – Les prévisions de croissance du gouvernement et des autres organis
 <!-- tableau id=p262-t164 pages=262 -->
 Annexe 4 – Les dispositifs fiscaux des projets de lois de finances rectificatives
 
-| LFR | LFR | Dispositifs fiscaux supérieurs à 200 M€ | Dispositifs fiscaux supérieurs à 200 M€ |  | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) |
+| LFR | + | Dispositifs fiscaux supérieurs à 200 M€ | Dispositifs fiscaux supérieurs à 200 M€ |  | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2008 |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | 2008 |  | 2009 |  | 2010 |

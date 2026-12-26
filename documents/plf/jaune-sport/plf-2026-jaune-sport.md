@@ -521,7 +521,7 @@ Les initiatives/projets financés dans le domaine du sport sur l’enveloppe du 
 <!-- tableau id=p032-t122 pages=32 -->
 Chapitre 6 : Ministère de la Justice (administration pénitentiaire et PJJ)
 
-| En M€ | En M€ | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
+| En M€ | + | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère de la Justice | 51,8 | 51,7 | 54,2 | 54,2 | 54,3 | 54,2 |
 | Programme 182 « Protection judiciaire de la jeunesse » |  | 34,0 | 34,0 | 36,5 | 36,5 | 36,5 | 36,5 |
@@ -1027,7 +1027,7 @@ Enfin, il convient de noter que dans le cadre des JOP de Paris 2024, la DGAFP a 
 <!-- tableau id=p059-t129 pages=59 -->
 Chapitre 9 : Ministère des Sports, de la jeunesse et de la vie associative
 
-| En M€ | En M€ | Exécution 2024 › AE | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP |
+| En M€ | + | Exécution 2024 › AE | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère des Sports, de la jeunesse et de la vie associative | 878,5 |  | 940,1 |  | 973,0 |  | 905,7 |  | 1 223,7 |  | 864,3 |  |
 | P219 "Sport" action 1 - Promotion du sport pour le plus grand nombre |  |  | 668,1 |  | 639,0 |  | 694,7 |  | 593,1 |  | 567,9 |  | 554,4 |
@@ -1530,7 +1530,7 @@ Il s’adresse, après la classe de 3e, aux jeunes filles et garçons âgés de 
 <!-- tableau id=p090-t090 pages=90-91 -->
 Chapitre 10 : Récapitulatif des crédits
 
-| En M€ | En M€ | Exécution 2024 › AE | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP |
+| En M€ | + | Exécution 2024 › AE | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère des outre-mer |  | 8,2 |  | 10,7 |  | 7,7 |  | 2,5 |  | 0,7 |  | 6,1 |
 | Programme 123 - Conditions de vie outre-mer |  |  | 8,2 |  | 10,7 |  | 7,7 |  | 2,5 |  | 0,7 |  | 6,1 |

@@ -2209,7 +2209,7 @@ D. STATISTIQUES SUR LA DÉMOGRAPHIE D’ENTREPRISE
 <!-- tableau id=p066-t450 pages=66 -->
 a) Entreprises avec salariés
 
-| activité | activité | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
+| activité | + | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 553A | Restauration de type traditionnel | 64 774 | 64 920 | 65 185 | 66 800 | 69 420 | 71 804 | 73 928 | 75 272 | 76 486 |
 | 553B | Restauration de type rapide | 14 785 | 15 841 | 16 698 | 18 159 | 19 275 | 19 920 | 20 843 | 21 759 | 23 922 |
@@ -2231,7 +2231,7 @@ Remarque : changement de nomenclature en 2008. Le tableau ci-dessus opère des r
 <!-- tableau id=p067-t121 pages=67 -->
 b) Entreprises avec ou sans salariés
 
-| Année 2006 (au 31/12) | Année 2006 (au 31/12) | O salarié | 1 à 9 salariés | Plus de 10 salariés | ensemble |
+| Année 2006 (au 31/12) | + | O salarié | 1 à 9 salariés | Plus de 10 salariés | ensemble |
 | --- | --- | --- | --- | --- | --- |
 | Restauration traditionnelle | Nombre d'entreprises | 12832 | 62829 | 8427 | 84088 |
 | › | Effectif salarié | 0 | 203734 | 165407 | 369141 |

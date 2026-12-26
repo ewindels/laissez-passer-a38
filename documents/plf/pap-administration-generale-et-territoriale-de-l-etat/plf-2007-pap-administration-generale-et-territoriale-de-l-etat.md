@@ -93,7 +93,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| Programme | + | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration territoriale |  | Ministre de l’intérieur et de l’aménagement du territoire | 1 655 548 199 |  | 1 615 349 269 |  | 30 228 |  |
 | › Vie politique, cultuelle et associative |  | Ministre de l’intérieur et de l’aménagement du territoire | 547 579 048 |  | 381 087 481 |  | 1 485 |  |
@@ -108,7 +108,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 108 | Administration territoriale | 1 742 278 870 | 1 655 548 199 | 23 258 287 | 1 588 515 255 | 1 615 349 269 | 23 258 287 |
 | › 01 | Coordination de la sécurité des personnes et des biens | 245 252 978 | 214 191 789 |  | 234 809 869 | 213 159 923 |  |
@@ -252,7 +252,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 205 481 997 | 8 359 792 | 350 000 | 214 191 789 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 544 086 930 | 86 113 391 | 18 572 000 | 648 772 321 | 257 000 |
@@ -267,7 +267,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p016-t468 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 205 481 997 | 7 377 926 | 300 000 | 213 159 923 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 544 086 930 | 72 888 391 | 14 522 000 | 631 497 321 | 257 000 |
@@ -287,7 +287,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 199 618 386 | 45 634 592 |  | 245 252 978 | 4 042 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 528 489 075 | 108 721 404 | 73 580 000 | 710 790 479 | 281 704 |
@@ -302,7 +302,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p017-t468 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 199 618 386 | 35 191 483 |  | 234 809 869 | 4 042 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 528 489 075 | 84 111 032 | 6 016 000 | 618 616 107 | 281 704 |
@@ -347,7 +347,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 214 191 789 | 213 159 923 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 648 772 321 | 631 497 321 |
@@ -749,7 +749,7 @@ Source de données : Préfectures / SDAT Le résultat national est une moyenne d
 <!-- tableau id=p032-t221 pages=32 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 205 481 997 | 8 709 792 | 214 191 789 | 205 481 997 | 7 677 926 | 213 159 923 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 544 086 930 | 104 685 391 | 648 772 321 | 544 086 930 | 87 410 391 | 631 497 321 |
@@ -946,7 +946,7 @@ Une enveloppe globale de 18,17 M€ est prévue pour le programme au titre des m
 <!-- tableau id=p035-t334 pages=35 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 4 761 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 12 609 |
@@ -1536,7 +1536,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p053-t255 pages=53 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 |  |
 | 02 | Organisation des élections | 45 440 000 | 333 826 000 |  | 24 450 000 | 403 716 000 |  |
@@ -1551,7 +1551,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p053-t444 pages=53 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 73 283 613 | 73 283 613 |  |
 | 02 | Organisation des élections | 45 440 000 | 174 376 000 |  | 24 450 000 | 244 266 000 |  |
@@ -1571,7 +1571,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p054-t255 pages=54 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 73 479 408 | 73 479 408 |  |
 | 02 | Organisation des élections | 1 550 000 | 13 892 197 | 100 000 | 2 450 000 | 17 992 197 |  |
@@ -1586,7 +1586,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p054-t443 pages=54 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 73 479 408 | 73 479 408 |  |
 | 02 | Organisation des élections | 1 550 000 | 12 066 005 | 100 000 | 2 450 000 | 16 166 005 |  |
@@ -1630,7 +1630,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p056-t236 pages=56 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Financement des partis | 80 264 408 | 73 283 613 |
 | 02 | Organisation des élections | 403 716 000 | 244 266 000 |
@@ -1824,7 +1824,7 @@ Précisions méthodologiques : Source des données : ministère de l’intérieu
 <!-- tableau id=p063-t221 pages=63 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  | 80 264 408 | 80 264 408 |  | 73 283 613 | 73 283 613 |
 | 02 | Organisation des élections | 45 440 000 | 358 276 000 | 403 716 000 | 45 440 000 | 198 826 000 | 244 266 000 |
@@ -2364,7 +2364,7 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 <!-- tableau id=p080-t255 pages=80 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 19 112 346 | 8 346 446 |  | 160 071 | 27 618 863 | 192 140 |
 | 02 | Expertise, audit, prévision, études | 11 217 292 | 6 676 154 | 200 000 |  | 18 093 446 | 134 000 |
@@ -2381,7 +2381,7 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 <!-- tableau id=p080-t477 pages=80 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 19 112 346 | 8 346 446 |  | 160 071 | 27 618 863 | 192 140 |
 | 02 | Expertise, audit, prévision, études | 11 217 292 | 6 676 154 | 200 000 |  | 18 093 446 | 134 000 |
@@ -2403,7 +2403,7 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 <!-- tableau id=p081-t255 pages=81 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 13 485 123 | 7 897 448 |  | 160 071 | 21 542 642 | 192 140 |
 | 02 | Expertise, audit, prévision, études | 10 535 584 | 6 409 330 | 305 000 |  | 17 249 914 | 134 000 |
@@ -2420,7 +2420,7 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 <!-- tableau id=p081-t476 pages=81 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 13 485 123 | 7 897 448 |  | 160 071 | 21 542 642 | 192 140 |
 | 02 | Expertise, audit, prévision, études | 10 535 584 | 6 409 330 | 200 000 |  | 17 144 914 | 134 000 |
@@ -2470,7 +2470,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p083-t236 pages=83 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | État-major | 27 618 863 | 27 618 863 |
 | 02 | Expertise, audit, prévision, études | 18 093 446 | 18 093 446 |
@@ -2751,7 +2751,7 @@ Précisions méthodologiques : Cet indicateur mesure la part des règlements ami
 <!-- tableau id=p092-t221 pages=92 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 19 112 346 | 8 506 517 | 27 618 863 | 19 112 346 | 8 506 517 | 27 618 863 |
 | 02 | Expertise, audit, prévision, études | 11 217 292 | 6 876 154 | 18 093 446 | 11 217 292 | 6 876 154 | 18 093 446 |
@@ -2969,7 +2969,7 @@ Une enveloppe globale de 3,270 M€ est prévue pour le programme au titre des m
 <!-- tableau id=p097-t137 pages=97 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | État-major | 273 |
 | 02 | Expertise, audit, prévision, études | 124 |

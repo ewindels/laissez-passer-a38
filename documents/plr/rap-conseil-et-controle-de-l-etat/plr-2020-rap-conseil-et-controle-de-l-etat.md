@@ -3755,7 +3755,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 <!-- tableau id=p099-t114 pages=99 -->
-| Effectifs inclus dans le plafond d’emplois | Effectifs inclus dans le plafond d’emplois | Effectifs hors plafond d’emplois | Effectifs hors plafond d’emplois |
+| Effectifs inclus dans le plafond d’emplois | + | Effectifs hors plafond d’emplois | Effectifs hors plafond d’emplois |
 | --- | --- | --- | --- |
 | intégralement gérés | partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) | partiellement gérés (agents en détachement sortant et en MAD entrante) |
 | › 63,92 % (1 313 effectifs physiques) | 23,13 % (475 effectifs physiques) | 3,46 % (71 effectifs physiques) | 9,49 % (195 effectifs physiques) |

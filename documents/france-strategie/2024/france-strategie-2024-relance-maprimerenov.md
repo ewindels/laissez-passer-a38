@@ -817,7 +817,7 @@ Pour résumer, les principaux dispositifs d’aides à la rénovation sont prés
 <!-- tableau id=p029-t176 pages=29-30 -->
 Tableau 5 – Comparaison des différentes aides à la rénovation en 2022 (hors aides locales)
 
-| Dispositif | Dispositif | Revenus | Conditions | Travaux | Montant |
+| Dispositif | + | Revenus | Conditions | Travaux | Montant |
 | --- | --- | --- | --- | --- | --- |
 |  | MaPrimeRénov’ Sérénité | Très modestes Modestes | Propriétaire occupant, bailleur Logement > quinze ans qui seront occupés encore trois ans Gain énergétique d’au moins 35 % Résidence principale | Tous travaux | 50 % du coût (très modestes) 35 % du coût (modestes) 10 % du montant hors taxe des travaux (prime) Primes SPE et/ou BBC |
 | › Aides publiques | MaPrimeRénov’ Copropriétés | Sans conditions | Syndicat des copropriétaires 75 % des lots à l’usage d’habitation principale Gain énergétique d’au moins 35 % Être immatriculée et actualisée au registre national des copropriétés | Travaux effectués sur les parties communes de la copropriété et aux travaux sur les parties privatives déclarés d’intérêt collectif | 25 % du coût (plafonné à 25 000 € par logement) Prime de 3 000 € par logement si taux d’impayés est supérieur ou égale à 8 % ou si elle est située dans un quartier NPNRU |

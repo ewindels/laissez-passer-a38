@@ -3091,7 +3091,7 @@ PRIX COURANT DES PRINCIPAUX PRODUITS STUPÉFIANTS SUR LES MARCHÉS DE DÉTAIL
 <!-- tableau id=p141-t280 pages=141 -->
 EN FRANCE EN 2023 (EN EUROS PAR GRAMME)
 
-| Produit | Produit |  | Prix en euros en 2023 par |
+| Produit | + |  | Prix en euros en 2023 par |
 | --- | --- | --- | --- |
 |  |  |  | gramme |
 | › Cannabis | Herbe | Prix courant : 8-10 Prix bas : 5-6 Prix haut : 15-20 |  |

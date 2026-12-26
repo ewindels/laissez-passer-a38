@@ -612,7 +612,7 @@ Il convient également de noter que le programme 109 a bénéficié de l’arrê
 <!-- tableau id=p035-t210 pages=35 -->
 Tableau n° 7 : Le financement des aides personnelles au logement 2017, 2018 et prévisions pour 2019
 
-| En M€ | En M€ | Exécution 2017 | Exécution provisoire 2018 au 28/12/18 | PAP 2019 |
+| En M€ | + | Exécution 2017 | Exécution provisoire 2018 au 28/12/18 | PAP 2019 |
 | --- | --- | --- | --- | --- |
 | Revalorisation d'octobre |  | 0,75 % | 0,0 % (gel) 55 | 0,3 % (sous indexation) 56 |
 | Prévisions sur les prestations | APL | 8 430 | 7 639 | 7 227 |

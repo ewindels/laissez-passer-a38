@@ -3364,7 +3364,7 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p104-t235 pages=104-107 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d'impôt pour la transition énergétique Bénéficiaires 2019 : 911000 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1999 - Dernière modification : 2019 - Dernière incidence budgétaire : 2021 - Fin du fait générateur : 2020 - code général des impôts : 200 quater, 18 bis de l'annexe IV | 1 132 | 1 080 | 390 |
 | 110228 | Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) Bénéficiaires 2019 : 13782 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2003 - Dernière modification : 2019 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 terdecies-0 A VI | 16 | 12 | 11 |

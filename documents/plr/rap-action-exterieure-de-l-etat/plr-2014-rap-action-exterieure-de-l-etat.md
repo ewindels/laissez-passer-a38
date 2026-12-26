@@ -2004,7 +2004,7 @@ Cette diminution de 195 ETPT se répartit par catégorie, comme suit :
 La consommation en ETPT, qui reflète une moyenne annuelle, ne prend en compte qu’à raison d’un tiers environ l’effet des suppressions d’ETP qui interviennent principalement à l’automne, au moment des mouvements entre administration centrale et étranger. Le schéma d’emplois réalisé en 2014, toutes catégories et tous programmes confondus, s’établit à -201 ETP, contre -196 ETP prévus en PAP 2014, comme l’indique le tableau ci-après.
 
 <!-- tableau id=p061-t426 pages=61 -->
-| Catégories d'emplois | Catégories d'emplois | Schéma d'emplois initial | Schéma d'emplois réalisé |
+| Catégories d'emplois | + | Schéma d'emplois initial | Schéma d'emplois réalisé |
 | --- | --- | --- | --- |
 | G1 | Titulaires/CDI Centrale | -25 | -38 |
 | G2 | Titulaires/CDI étranger | -13 | -12 |
@@ -2728,7 +2728,7 @@ Consommation : 349,5 M€ (AE=CP) L’exécution des OMP, inférieure à la dota
 - des renforcements des budgets de plusieurs missions dus à une augmentation des plafonds d’effectifs décidée par le Conseil de sécurité, étant donnée la détérioration de la situation sécuritaire et politique sur le terrain (MINUSS au Sud Soudan, FNUOD dans le Golan, AMISOM en Somalie et FISNUA au Soudan, à Abiyé) La contribution de la France aux budgets des principales opérations de maintien de la paix s’établit comme suit pour 2014 :
 
 <!-- tableau id=p079-t302 pages=79 -->
-| Opérations de maintien de la paix | Opérations de maintien de la paix | LFI 2014 AE=CP | Exécution 2014 AE=CP | Taux |
+| Opérations de maintien de la paix | + | LFI 2014 AE=CP | Exécution 2014 AE=CP | Taux |
 | --- | --- | --- | --- | --- |
 | AMISOM | Mission de l'Union africaine en Somalie | 25,18 | 27,12 | 108 % |
 | FINUL | Forces intérimaires des Nations unies au Liban | 27,36 | 27,99 | 102 % |
@@ -2759,7 +2759,7 @@ Consommation (AE=CP) : 169,75 M€ Le montant exécuté est supérieur à la LFI
 <!-- tableau id=p080-t140 pages=80 -->
 La contribution française aux budgets des principales organisations s’établit comme suit pour 2014 :
 
-| Contributions internationales payables en euros | Contributions internationales payables en euros | LFI 2014 AE=CP | Exécution 2014 AE=CP | Taux |
+| Contributions internationales payables en euros | + | LFI 2014 AE=CP | Exécution 2014 AE=CP | Taux |
 | --- | --- | --- | --- | --- |
 | OTAN | Organisation du Traité de l'Atlantique Nord | 33,38 | 33,86 | 101 % |
 | OCDE | Organisation de Coopération et de Développement Économique | 21,47 | 20,45 | 95 % |
@@ -2780,7 +2780,7 @@ La contribution française aux budgets des principales organisations s’établi
 Consommation (AE=CP) : 197,88 M€ Le montant exécuté est inférieur à la LFI 2014 (216,08 M€) grâce à la politique active menée par le MAEDI au sein des enceintes de négociation des organisations internationales en faveur d’une politique de rigueur budgétaire. Le niveau du taux d’exécution s’explique également par l’annulation des crédits programmés pour le plan cadre d’équipement de l’ONU (12 M€ annulés en LFR). En revanche, l’appréciation du franc suisse a entraîné une augmentation mécanique des contributions concernées (dont l’OIT et l’OMC). La consommation totale des crédits a représenté 92 % du total des crédits de la LFI. Les appels reçus en 2014 ont été payés en totalité. La contribution française aux budgets des principales organisations s’établit comme suit pour 2014 :
 
 <!-- tableau id=p080-t512 pages=80 -->
-| Contributions internationales payables en devises | Contributions internationales payables en devises | LFI 2014 AE=CP | Exécution 2014 AE=CP | Taux |
+| Contributions internationales payables en devises | + | LFI 2014 AE=CP | Exécution 2014 AE=CP | Taux |
 | --- | --- | --- | --- | --- |
 | ONU | Organisation des Nations unies | 108,80 | 104,38 | 96 % |
 | OMS | Organisation mondiale de la santé | 21,56 | 20,95 | 97 % |

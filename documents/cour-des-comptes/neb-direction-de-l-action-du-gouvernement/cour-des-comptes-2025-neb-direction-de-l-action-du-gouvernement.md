@@ -846,7 +846,7 @@ La sous-consommation du plafond d’emplois du programme 308 est liée principal
 <!-- tableau id=p034-t136 pages=34 -->
 Tableau n° 9 :  schéma d’emploi 2025 de la mission (périmètre courant, en ETP)
 
-| En ETP | En ETP | Exécution 2023 | Exécution 2024 | LFI 2025 | Exécution 2025 |
+| En ETP | + | Exécution 2023 | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- |
 |  | Sorties totales | 1 108 | 1 152 | 1 201 | 1 020 |
 |  | dont sorties pour retraite | 51 | 66 | 45 | 38 |

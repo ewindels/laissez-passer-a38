@@ -350,7 +350,7 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p016-t210 pages=16 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits et de certaines prestations versées aux orphelins de guerre Bénéficiaires 2022 : 1318365 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1934 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-4° (a, b, c, d et e), 81-12° | 105 | 105 | 99 |
 | 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat Bénéficiaires 2022 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2000 - Dernière modification : 2010 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-17°, DM | 80 | 93 | 93 |
@@ -3780,7 +3780,7 @@ Cette action concerne les activités de sécurité publique et civile exercées 
 <!-- tableau id=p134-t634 pages=134 -->
 Moyens consacrés par le ministère de l’Intérieur au titre du programme « Administration territoriale de l’État » :
 
-| Programme 354 « Administration territoriale de l’État » | Programme 354 « Administration territoriale de l’État » | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
+| Programme 354 « Administration territoriale de l’État » | + | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 354 | Administration territoriale de l’État | 97 426 983 | 97 426 983 | 99 252 086 | 99 252 086 | 101 033 551 | 101 033 551 |
 | › Action 1 | Coordination de la sécurité des personnes et des biens | 92 304 853 | 92 304 853 | 94 043 542 | 94 043 542 | 95 825 007 | 95 825 007 |

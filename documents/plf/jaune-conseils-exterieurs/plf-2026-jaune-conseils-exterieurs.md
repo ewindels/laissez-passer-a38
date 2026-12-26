@@ -1407,7 +1407,7 @@ Consommation des crédits
 <!-- tableau id=p043-t292 pages=43 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2023 | AE 2024 |
+| Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 143 | Enseignement technique agricole | 22 412 € | 4 150 € |
 | › 149 | Compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt | 51 674 € | 353 622 € |
@@ -1422,7 +1422,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p043-t484 pages=43 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 20 760 € | 85 560 € |
 | › 40.01.01 | Audit comptable et financier | / | 111 360 € |
@@ -1671,7 +1671,7 @@ Consommation des crédits
 <!-- tableau id=p049-t679 pages=49-50 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2023 | AE 2024 |
+| Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique de défense | 2 628 066 € | 3 036 572 € |
 | › 146 | Equipement des forces | 7 730 585 € | 12 411 226 € |
@@ -1691,7 +1691,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p050-t218 pages=50 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 804 240 € | 515 341 € |
 | › 40.01.01 | Audit comptable et financier | 228 607 € | 347 748 € |
@@ -1877,7 +1877,7 @@ Consommation des crédits
 <!-- tableau id=p054-t300 pages=54 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2023 | AE 2024 |
+| Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 131 | Créations | 6 240 € | 169 062 € |
 | › 175 | Patrimoines | 1 209 274 € | 1 874 262 € |
@@ -1893,7 +1893,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p054-t506 pages=54 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 287 695 € | 493 854 € |
 | › 40.01.01 | Audit comptable et financier | 8 220 € | 183 077 € |
@@ -2136,7 +2136,7 @@ Consommation des crédits
 <!-- tableau id=p060-t473 pages=60 -->
 Détail des AE consommées par programme budgétaire
 
-| MEFSIN : programmes | MEFSIN : programmes | AE 2023 | AE 2024 |
+| MEFSIN : programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 134 | Développement des entreprises et régulations | 1 261 585 € | 609 490 € |
 | › 156 | Gestion fiscale et financière de l’Etat et du secteur public local | 1 500 260 € | 1 131 566 € |
@@ -2148,7 +2148,7 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- tableau id=p060-t634 pages=60 -->
-| MTFP : programmes | MTFP : programmes | AE 2023 | AE 2024 |
+| MTFP : programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 148 | Fonction publique | 423 144 € | 299 331 € |
 | › 352 | Innovation et transformation numériques | 261 891 € | 9 702 € |
@@ -2163,7 +2163,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p061-t138 pages=61 -->
 Détail des AE consommées par nature d’achat
 
-| MEFSIN : natures d’achat | MEFSIN : natures d’achat | AE 2023 | AE 2024 |
+| MEFSIN : natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 871 695 € | 499 816 € |
 | › 40.01.01 | Audit comptable et financier | 1 161 718 € | 765 635 € |
@@ -2177,7 +2177,7 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- tableau id=p061-t333 pages=61 -->
-| MTFP : natures d’achat | MTFP : natures d’achat | AE 2023 | AE 2024 |
+| MTFP : natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 131 379 € | 62 146 € |
 | › 40.01.01 | Audit comptable et financier | / | / |
@@ -2497,7 +2497,7 @@ Consommation des crédits
 <!-- tableau id=p070-t441 pages=70 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes MENJ | Programmes MENJ | AE 2023 | AE 2024 |
+| Programmes MENJ | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 139 | Enseignement privé des premier et second degrés | / | 1 008 € |
 | › 140 | Enseignement scolaire public du 1er degré | 22 216 € | / |
@@ -2916,7 +2916,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p081-t297 pages=81 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 800 € | / |
 | › 40.01.01 | Audit comptable et financier | / | 1 450 € |
@@ -3122,7 +3122,7 @@ Consommation des crédits
 <!-- tableau id=p086-t509 pages=86 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2023 | AE 2024 |
+| Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 104 | Intégration et accès à la nationalité française | 380 558 € | 63 854 € |
 | › 123 | Conditions de vie outre-mer | 111 968 € | 436 251 € |
@@ -3147,7 +3147,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p087-t142 pages=87 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 726 062 € | 706 519 € |
 | › 40.01.01 | Audit comptable et financier | 285 096 € | 380 199 € |
@@ -3471,7 +3471,7 @@ Consommation des crédits
 <!-- tableau id=p094-t600 pages=94 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2023 | AE 2024 |
+| Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 107 | Administration pénitentiaire | 1 531 536 € | 892 005 € |
 | › 166 | Justice judiciaire | 109 225 € | 118 998 € |
@@ -3488,7 +3488,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p095-t143 pages=95 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 79 972 € | 90 216 € |
 | › 40.01.01 | Audit comptable et financier | 14 280 € | 11 266 € |
@@ -3705,7 +3705,7 @@ Consommation des crédits
 <!-- tableau id=p099-t443 pages=99 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2023 | AE 2024 |
+| Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 129 | Coordination du travail gouvernemental | 2 469 254 € | 1 873 036 € |
 | › 137 | Egalité entre les femmes et les hommes | 75 380 € | 25 021 € |
@@ -3725,7 +3725,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p099-t721 pages=99-100 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 745 708 € | 838 985 € |
 | › 40.01.01 | Audit comptable et financier | 6 405 € | 116 520 € |
@@ -3945,7 +3945,7 @@ Consommation des crédits
 <!-- tableau id=p105-t707 pages=105-106 -->
 204 Prévention, sécurité sanitaire et offre de soins 65 185 € 204 160 €
 
-| Programmes Travail, Plein Emploi et insertion | Programmes Travail, Plein Emploi et insertion | AE 2023 | AE 2024 |
+| Programmes Travail, Plein Emploi et insertion | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 102 | Accès et retour à l’emploi | 360 074 € | 584 961 € |
 | › 103 | Accompagnement des mutations économiques et développement de l’emploi | 723 167 € | -348 208 € |
@@ -3958,7 +3958,7 @@ Consommation des crédits
 <!-- entete-page: 104 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p106-t171 pages=106 -->
-| Programmes Solidarités, Autonomie et Personnes Handicapées | Programmes Solidarités, Autonomie et Personnes Handicapées | AE 2023 | AE 2024 |
+| Programmes Solidarités, Autonomie et Personnes Handicapées | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 124 | Conduite et soutien des politiques sanitaires et sociales | 3 414 134 € | 5 856 425 € |
 | › 157 | Handicap et dépendance | / | 3 421 € |
@@ -3971,7 +3971,7 @@ Consommation des crédits
 <!-- tableau id=p106-t318 pages=106 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 97 446 € | 94 584 € |
 | › 40.01.01 | Audit comptable et financier | 334 280 € | -223 992 € |
@@ -4355,7 +4355,7 @@ Consommation des crédits
 <!-- tableau id=p116-t648 pages=116-117 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2023 | AE 2024 |
+| Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 112 | Impulsion et coordination de la politique d’aménagement du territoire | 89 305 € | 52 272 € |
 | › 113 | Paysage, eau et biodiversité | 815 730 € | 2 173 680 € |
@@ -4380,7 +4380,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p117-t282 pages=117 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2023 | AE 2024 |
+| Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 510 280 € | 548 448 € |
 | › 40.01.01 | Audit comptable et financier | 388 041 € | 502 520 € |

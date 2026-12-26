@@ -224,7 +224,7 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 <!-- tableau id=p015-t254 pages=15-17 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | Prévision LFI 2009 |  | 3 400 000 000 | 3 400 000 000 | 3 400 000 000 |
 | + |  | Consommation 2009 |  | 4 021 017 260 | 4 021 017 260 |  |
@@ -330,7 +330,7 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 <!-- tableau id=p018-t255 pages=18-20 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | Prévision LFI 2008 |  | 3 100 000 000 | 3 100 000 000 | 3 100 000 000 |
 | + |  | Consommation 2008 |  | 4 095 179 892 |  | 4 095 179 892 |
@@ -481,7 +481,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 4 021 017 260 | 4 021 017 260 | 4 021 017 260 |  |  |
 | 02 | Impôt sur le revenu | 4 379 821 640 | 4 379 821 640 | 4 379 821 640 |  |  |
@@ -640,7 +640,7 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 <!-- tableau id=p029-t221 pages=29-30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | Prévision LFI |  | 3 400 000 000 | 3 400 000 000 |  | 3 400 000 000 | 3 400 000 000 |
 | + |  | Consommation |  | 4 021 017 260 | 4 021 017 260 |  | 4 021 017 260 | 4 021 017 260 |
@@ -994,7 +994,7 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- tableau id=p042-t255 pages=42 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | Prévision LFI 2008 | 11 700 000 000 | 11 700 000 000 |
 | + |  | Consommation 2008 | 11 908 573 507 | 11 908 573 507 |
@@ -1063,7 +1063,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p045-t236 pages=45 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 13 471 993 706 | 13 471 993 706 | 13 471 993 706 |  |  |
 | 02 | Taxes foncières | 663 435 641 | 663 435 641 | 663 435 641 |  |  |

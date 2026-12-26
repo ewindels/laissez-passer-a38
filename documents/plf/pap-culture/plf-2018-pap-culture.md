@@ -2205,7 +2205,7 @@ Les dépenses d’intervention, prévues à hauteur de 3,93 M€ en AE=CP, perme
 <!-- tableau id=p067-t568 pages=67 -->
 Les dotations en fonds propres des établissements publics au titre de l’enrichissement des collections s’élèvent à 2,97 M€ en AE=CP et se répartissent de la façon suivante :
 
-| Bénéficiaires/projet (en M€) | Bénéficiaires/projet (en M€) | AE=CP |
+| Bénéficiaires/projet (en M€) | + | AE=CP |
 | --- | --- | --- |
 | Patrimoine monumental | Centre des monuments nationaux (CMN) | 0,21 |
 | Architecture | Cité de l'architecture et de patrimoine (CAPA) | 0,13 |

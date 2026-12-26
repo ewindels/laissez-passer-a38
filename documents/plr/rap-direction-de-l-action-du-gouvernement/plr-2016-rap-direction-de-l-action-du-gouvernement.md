@@ -8233,7 +8233,7 @@ Sous réserve de la fiabilité des informations déclarées en termes de surface
 <!-- tableau id=p197-t501 pages=197 -->
 Durées et engagements des baux pluriannuels portés par le programme 333 au 31/12/2016
 
-| En nombre de baux (1) | En nombre de baux (1) | Durées des baux › Moins de 3 ans | Durées des baux › 3 ans | Durées des baux › de 3 ans à moins de 6 ans | Durées des baux › 6 ans | Durées des baux › de 6 ans à moins de 9 ans | Durées des baux › 9 ans | Durées des baux › au-delà de 9 ans | Durées des baux › Total |
+| En nombre de baux (1) | + | Durées des baux › Moins de 3 ans | Durées des baux › 3 ans | Durées des baux › de 3 ans à moins de 6 ans | Durées des baux › 6 ans | Durées des baux › de 6 ans à moins de 9 ans | Durées des baux › 9 ans | Durées des baux › au-delà de 9 ans | Durées des baux › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ux | Moins de 3 ans | 13 |  |  |  |  | 1 |  | 14 |
 | es ba | 3 ans |  | 56 |  | 2 |  | 7 | 2 | 67 |

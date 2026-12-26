@@ -1439,7 +1439,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: 50 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p050-t140 pages=50 -->
-| A C T I F 2017 | A C T I F 2017 | A C T I F 2017 › BRUT | A C T I F 2017 › AMORT. ET PROV. | A C T I F 2017 › NET | 2016 › NET |
+| A C T I F 2017 | + | A C T I F 2017 › BRUT | A C T I F 2017 › AMORT. ET PROV. | A C T I F 2017 › NET | 2016 › NET |
 | --- | --- | --- | --- | --- | --- |
 |  | IMMOBILISATIONS INCORPORELLES | 25 912 832 | 19 961 153 | 5 951 679 | 4 641 122 |
 | › | Frais d'établissement | - | - |  |  |
@@ -1505,7 +1505,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 51 -->
 
 <!-- tableau id=p051-t138 pages=51 -->
-| P A S S I F | P A S S I F | 2017 | 2016 |
+| P A S S I F | + | 2017 | 2016 |
 | --- | --- | --- | --- |
 |  | CAPITAUX PROPRES | 170 581 484 | 161 252 745 |
 | › C | Capital social (dont versé : 9 147 315 Euros) | 8 687 669 | 9 147 315 |
@@ -1547,7 +1547,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: 52 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p052-t113 pages=52 -->
-| C O M P T E D E R E S U L T A T | C O M P T E D E R E S U L T A T | EXERCICE 2017 › FRANCE | EXPORT | EXERCICE 2017 › TOTAL | 2016 › TOTAL |
+| C O M P T E D E R E S U L T A T | + | EXERCICE 2017 › FRANCE | EXPORT | EXERCICE 2017 › TOTAL | 2016 › TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |  | Redevance d'exploitation | 138 275 831 | - | 138 275 831 | 142 277 093 |
 |  | Ventes de programmes | 1 497 856 | 3 410 789 | 4 908 645 | 5 048 325 |
@@ -1605,7 +1605,7 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 <!-- tableau id=p053-t113 pages=53 -->
-| COMPTE DE RESULTAT ( SUITE ) | COMPTE DE RESULTAT ( SUITE ) | 2017 | 2016 |
+| COMPTE DE RESULTAT ( SUITE ) | + | 2017 | 2016 |
 | --- | --- | --- | --- |
 | E | Produits exceptionnels sur opérations de gestion | 30 385 | 43 547 |
 | X | Produits exceptionnels sur opérations en capital | 5 680 511 | - 2 284 058 |

@@ -2239,7 +2239,7 @@ Enfin, les autres dépenses de fonctionnement (173 M€), qui couvrent les dépe
 <!-- tableau id=p104-t382 pages=104 -->
 TABLEAU 5. REPARTITION PAR TYPE DE FORMATION DES DEPENSES DE FONCTIONNEMENT POUR LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNES EN RECHERCHE D’EMPLOI EN 2024
 
-| Région | Région | Montant (en M€) | Montant (en M€) |  | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) | Répartition par type de formation (en %) › Formation s certifiante s | Répartition par type de formation (en %) › Ensembl e | Répartition par type de formation (en %) › Ensembl e |
+| Région | + | Montant (en M€) | Montant (en M€) |  | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) | Répartition par type de formation (en %) › Formation s certifiante s | Répartition par type de formation (en %) › Ensembl e | Répartition par type de formation (en %) › Ensembl e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  |  | 80,5 |  | 42,4 |  | 7,1 |  | 50,5 |  | 100,0 |
 | + |  | 82,4 |  | 42,7 |  | 1,7 |  | 55,6 |  | 100,0 |  |

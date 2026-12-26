@@ -542,7 +542,7 @@ P425 Financement structurel des écosystèmes d'innovation
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p020-t215 pages=20-22 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 110259 | Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER Bénéficiaires 2021 : 548 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2012 - Dernière incidence budgétaire : 2030 - Fin du fait générateur : 2013 - code général des impôts : 199 septvicies XI | 1 | 1 | 1 |
 | 500102 | Réduction de 50 % des tarifs des droits d'enregistrement et de timbre en Guyane Bénéficiaires 2021 : (nombre non déterminé) Entreprises et ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 1998 - Dernière modification : 1999 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1043 A | 6 | 8 | 8 |
@@ -7174,7 +7174,7 @@ Selon les situations (article 41 du décret n° 98-844 du 22 septembre 1998), n
 <!-- tableau id=p225-t140 pages=225-226 -->
 Tableau A – Compléments de rémunération 2021 dans les DOM par programmes
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | Guadeloupe | Guyane | Martinique | Mayotte | La Réunion | Total DOM |
+| Numéro et intitulé du programme | + | Guadeloupe | Guyane | Martinique | Mayotte | La Réunion | Total DOM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde |  |  |  |  |  | - |
 | › 151 | Français à l’étranger et affaires consulaires |  |  |  |  |  | - |
@@ -7226,7 +7226,7 @@ Tableau A – Compléments de rémunération 2021 dans les DOM par programmes
 <!-- tableau id=p226-t262 pages=226-227 -->
 Tableau B – Compléments de rémunération 2021 dans les COM par programmes
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | Nouvelle-Calédonie | Polynésie française | Saint-Pierre-Et-Miquelon | Wallis-et-Futuna | Total COM |
+| Numéro et intitulé du programme | + | Nouvelle-Calédonie | Polynésie française | Saint-Pierre-Et-Miquelon | Wallis-et-Futuna | Total COM |
 | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 38 938 |  |  |  | 38 938 |
 | 354 | Administration territoriale de l’État | 3 601 408 | 4 048 513 | 879 449 | 2 048 745 | 10 578 116 |

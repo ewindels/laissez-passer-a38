@@ -416,7 +416,7 @@ Source : Commission européenne.
 <!-- tableau id=p018-t334 pages=18 -->
 Source : Commission européenne.
 
-| En M€courants | En M€courants | CFP 2014-2020 (UE27) | CFP 2021-2027 post révision | Ecart (%) |
+| En M€courants | + | CFP 2014-2020 (UE27) | CFP 2021-2027 post révision | Ecart (%) |
 | --- | --- | --- | --- | --- |
 | 1. Marché unique, innovation et digital |  | 114 511 | 150 919 | 32% |
 |  | 1. Recherche et innovation | 69 576 94 016 35% 31 301 33 288 6% 4 989 6 666 34% 11 286 15 295 36% -2 642 1 654 |  |  |
@@ -4088,7 +4088,7 @@ Le montant de la contribution française au profit de l’Union européenne, con
 <!-- tableau id=p149-t111 pages=149 -->
 La contribution de la France au budget de l’UE de 2014 à 2026
 
-| en M€ | en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+| en M€ | + | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  |  |  |  |  |  |  |  |
 | › | PSR-UE | 20 224 | 20 742 | 20 169 | 18 690 | 19 912 | 21 443 | 21 480 |

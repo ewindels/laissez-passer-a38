@@ -4531,7 +4531,7 @@ dans l’aire d’attraction d’une ville », Insee Focus, 211. https://www.ins
 <!-- tableau id=p059-t389 pages=59 -->
 Indicateurs typologiques des accidents du réseau routier national de la France métropolitaine en 2025
 
-| Part des accidents… › … à un seul véhicule (sans piéton) … à 2 véhicules (sans piéton) … à 3 véhicules ou plus (sans piéton) … piéton … vélo … 2RM léger … avec au moins un… … 2RM lourd | Part des accidents… › … à un seul véhicule (sans piéton) … à 2 véhicules (sans piéton) … à 3 véhicules ou plus (sans piéton) … piéton … vélo … 2RM léger … avec au moins un… … 2RM lourd | RN hors agglomération › Chaussées séparées › 30% 45% 21% 4% 0% 3% 17% | RN hors agglomération › Bi-directionnelle › 25% 59% 14% 2% 2% 4% 20% | RN en agglomération › ≤ 5000 hab. › 32% 46% 5% 17% 3% 14% 8% | RN en agglomération › > 5000 hab. › 13% 63% 11% 12% 6% 10% 23% | Autoroutes › 24% 52% 21% 2% 0% 6% 24% |
+| Part des accidents… › … à un seul véhicule (sans piéton) … à 2 véhicules (sans piéton) … à 3 véhicules ou plus (sans piéton) … piéton … vélo … 2RM léger … avec au moins un… … 2RM lourd | + | RN hors agglomération › Chaussées séparées › 30% 45% 21% 4% 0% 3% 17% | RN hors agglomération › Bi-directionnelle › 25% 59% 14% 2% 2% 4% 20% | RN en agglomération › ≤ 5000 hab. › 32% 46% 5% 17% 3% 14% 8% | RN en agglomération › > 5000 hab. › 13% 63% 11% 12% 6% 10% 23% | Autoroutes › 24% 52% 21% 2% 0% 6% 24% |
 | --- | --- | --- | --- | --- | --- | --- |
 | … avec au mons un… |  |  |  |  |  |  |
 | › | ... VT | 85% | 84% | 79% | 81% | 84% |

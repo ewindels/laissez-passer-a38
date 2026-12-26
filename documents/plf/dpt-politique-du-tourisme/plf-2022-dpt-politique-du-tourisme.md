@@ -3034,7 +3034,7 @@ Les crédits du programme 751 consacrés à la politique transversale « Tourism
 ## PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p097-t235 pages=97-98 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 730206 | Taux de 10% applicable à la fourniture de logements dans les terrains de camping classés Bénéficiaires 2020 : 8000 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1995 - Dernière modification : 2012 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-a 3ème alinéa | 211 | 233 | 246 |
 | 210306 | Réduction de l'impôt au titre des sommes consacrées par les entreprises à l'achat d'un trésor national Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2002 - Dernière modification : 2019 - Dernière incidence budgétaire : 2020 - Fin du fait générateur : 2019 - code général des impôts : 238 bis-0 AB | 0 | - | - |

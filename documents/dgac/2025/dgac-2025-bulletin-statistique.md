@@ -242,7 +242,7 @@ n.c. Donnée(s) non connue(s)
 <!-- tableau id=p007-t130 pages=7 -->
 1.2.1 Métropole : liaisons radiales
 
-| Trafic 2025 ville à ville (dans les 2 sens) | Trafic 2025 ville à ville (dans les 2 sens) | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
+| Trafic 2025 ville à ville (dans les 2 sens) | + | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
 | PARIS | NICE | 2 704 212 | 0,0% | -14,9% | 453 | 19 618 |
 | PARIS | TOULOUSE | 2 099 759 | 1,9% | -34,7% | 7 345 | 16 352 |
@@ -280,7 +280,7 @@ n.c. Donnée(s) non connue(s)
 <!-- tableau id=p008-t086 pages=8-9 -->
 1.2.2 Métropole : liaisons transversales
 
-| Trafic 2025 ville à ville (dans les 2 sens) | Trafic 2025 ville à ville (dans les 2 sens) | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
+| Trafic 2025 ville à ville (dans les 2 sens) | + | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
 | MARSEILLE | NANTES | 382 621 | -5,2% | 5,6% | 1 | 2 394 |
 | BORDEAUX | LYON | 377 447 | 2,2% | -35,2% | 8 | 3 387 |
@@ -395,7 +395,7 @@ n.c. Donnée(s) non connue(s)
 <!-- tableau id=p010-t094 pages=10 -->
 1.2.3 Liaisons Métropole - Outre-Mer
 
-| Trafic 2025 ville à ville (dans les 2 sens) | Trafic 2025 ville à ville (dans les 2 sens) | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
+| Trafic 2025 ville à ville (dans les 2 sens) | + | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
 | PARIS | ST-DENIS DE LA REUNION | 1 581 787 | 3,9% | 15,4% | 27 530 | 4 083 |
 | PARIS | POINTE A PITRE | 1 374 825 | 1,3% | -8,1% | 14 923 | 3 718 |
@@ -420,7 +420,7 @@ n.c. Donnée(s) non connue(s)
 <!-- tableau id=p011-t090 pages=11 -->
 1.2.4 Outre-Mer : liaisons intérieures
 
-| Trafic 2025 ville à ville (dans les 2 sens) | Trafic 2025 ville à ville (dans les 2 sens) | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
+| Trafic 2025 ville à ville (dans les 2 sens) | + | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
 | FORT DE FRANCE | POINTE A PITRE | 327 034 | 6,7% | -15,2% | 485 | 7 241 |
 | BORA-BORA | PAPEETE | 267 213 | 4,8% | 20,4% | 164 | 10 180 |

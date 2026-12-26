@@ -168,7 +168,7 @@ Avec 847,7 M€ en AE et 547,7 M€ en CP en LFI, le montant des crédits de la 
 <!-- tableau id=p013-t402 pages=13 -->
 Tableau n° 1 :  mission Crédits non répartis – programmation 2021 et 2022
 
-| En M€ | En M€ | PLF 2021 | LFI 2021 | PLF 2022 | LFI 2022 | Variation LFI 2021 – 2022 |
+| En M€ | + | PLF 2021 | LFI 2021 | PLF 2022 | LFI 2022 | Variation LFI 2021 – 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 198,5 | 198,5 | 323,7 | 423,7 | \+113 % |
 | › Prog. 551 | CP | 198,5 | 198,5 | 323,7 | 423,7 | \+113 % |

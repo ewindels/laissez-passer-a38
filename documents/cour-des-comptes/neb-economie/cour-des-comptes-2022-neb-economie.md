@@ -1177,7 +1177,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SOUTIEN AUX ENTREPRISES ET À
 <!-- tableau id=p053-t152 pages=53 -->
 Tableau n° 8 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation
 
-| (en M€) | (en M€) | LFI | 2021 › LFI | 2021 › Exéc. | LFI | 2022 › LFI | 2022 › Exéc. | LFI › 2022/ › 2021 | Exécution 2022/ 2021 | Taux d’exécution › 2022 |
+| (en M€) | + | LFI | 2021 › LFI | 2021 › Exéc. | LFI | 2022 › LFI | 2022 › Exéc. | LFI › 2022/ › 2021 | Exécution 2022/ 2021 | Taux d’exécution › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Business France |  |  | 87,6 | 87,2 |  | 85,12 | 85,1 | - 2,83% | - 2,41 % | 99,98 % |
 |  | ANFr |  | 40,1 | 39,2 |  | 40,1 | 39,07 | 0,00 % | - 0,33 % | 97,43 % |

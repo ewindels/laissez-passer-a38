@@ -516,7 +516,7 @@ Les principaux mécanismes pouvant être cités sont les suivants :
 <!-- tableau id=p020-t220 pages=20 -->
 Tableau 4 : Modalités d’application de la décote et du seuil de non-recouvrement applicables aux revenus 2023, à partir de l’impôt dû avant décote (𝑰𝒂𝒅), pour obtenir l’impôt total (𝑰𝒕𝒐𝒕) en euros
 
-| Foyers ne comportant pas de couple soumis à imposition commune | Foyers ne comportant pas de couple soumis à imposition commune | Foyers comportant un couple soumis à imposition commune | Foyers comportant un couple soumis à imposition commune |
+| Foyers ne comportant pas de couple soumis à imposition commune | + | Foyers comportant un couple soumis à imposition commune | Foyers comportant un couple soumis à imposition commune |
 | --- | --- | --- | --- |
 | Avant décote | Après décote | Avant décote | Impôt total |
 | › 𝐼𝑎𝑑< 644 | 𝐼𝑡𝑜𝑡= 0 | 𝐼𝑎𝑑< 1 037 | 𝐼𝑡𝑜𝑡= 0 |
@@ -4160,7 +4160,7 @@ Les hypothèses justifiant les étapes de la détermination du taux d’impositi
 <!-- tableau id=p125-t421 pages=125 -->
 Tableau II.1 : Dividendes au PFU
 
-| Grandeur | Grandeur | Jusqu’à 5 SM | 20 SM |
+| Grandeur | + | Jusqu’à 5 SM | 20 SM |
 | --- | --- | --- | --- |
 | Dividendes bruts distribués | (A) | 100,00 € | 100,00 € |
 | › Prélèvements sociaux | (B) | 17,20 € | 17,20 € |
@@ -4176,7 +4176,7 @@ Source : Rapporteurs.
 <!-- tableau id=p125-t607 pages=125 -->
 Tableau II.2 : Obligations au PFU
 
-| Grandeur | Grandeur | Obligation à 10 ans émise en 2010, taux de 3,5 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2010, taux de 3,5 % › 20 SM | Obligation à 10 ans émise en 2014, taux de 2,25 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2014, taux de 2,25 % › 20 SM |
+| Grandeur | + | Obligation à 10 ans émise en 2010, taux de 3,5 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2010, taux de 3,5 % › 20 SM | Obligation à 10 ans émise en 2014, taux de 2,25 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2014, taux de 2,25 % › 20 SM |
 | --- | --- | --- | --- | --- | --- |
 | Valeur faciale de l’obligation |  | 100,00 € | 100,00 € | 100,00 € | 100,00 € |
 | › Intérêts annuels |  | 3,50 € | 3,50 € | 2,25 € | 2,25 € |
@@ -4223,7 +4223,7 @@ Tableau II.4 : Plus-values au PFU, cas d’opérations immobilières sur appar
 <!-- tableau id=p126-t518 pages=126 -->
 comme le cours moyen de l’immobilier dans le centre de Paris
 
-| Grandeur | Grandeur | Opération sur 2014-2024 › Jusqu’à 5 SM | Opération sur 2014-2024 › 20 SM | Opération sur 2001-2024 › Jusqu’à 5 SM | Opération sur 2001-2024 › 20 SM |
+| Grandeur | + | Opération sur 2014-2024 › Jusqu’à 5 SM | Opération sur 2014-2024 › 20 SM | Opération sur 2001-2024 › Jusqu’à 5 SM | Opération sur 2001-2024 › 20 SM |
 | --- | --- | --- | --- | --- | --- |
 | Valeur d’acquisition | (A) | 100,00 € | 100,00 € | 100,00 € | 100,00 € |
 | › Valeur de cession | (B) | 125,80 € | 125,80 € | 369,30 € | 369,30 € |
@@ -4250,7 +4250,7 @@ Source : Rapporteurs.
 <!-- tableau id=p127-t095 pages=127 -->
 Tableau II.5 : Revenus fonciers au barème
 
-| Grandeur | Grandeur | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
+| Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenus fonciers bruts | (A) | 19 665,00 € | 33 570,00 € | 45 770,00 € | 121 515,00 € | 244 565,00 € | 1 025 765,00 € |
 | › Prélèvements sociaux |  | 3 382,38 € | 5 774,04 € | 7 872,44 € | 20 900,58 € | 42 065,18 € | 176 431,58 € |
@@ -4267,7 +4267,7 @@ Source : Rapporteurs.
 <!-- tableau id=p127-t262 pages=127 -->
 Tableau II.6 : Dividendes au barème
 
-| Grandeur | Grandeur | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
+| Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes bruts | (A) | 19 260,00 € | 29 970,00 € | 38 915,00 € | 93 990,00 € | 174 930,00 € | 673 870,00 € |
 | › Prélèvements sociaux | (B) | 3 312,72 € | 5 154,84 € | 6 693,38 € | 16 166,28 € | 30 087,96 € | 115 905,64 € |
@@ -4286,7 +4286,7 @@ Source : Rapporteurs.
 <!-- tableau id=p127-t441 pages=127-128 -->
 Tableau II.7 : Travail salarié classique
 
-| Grandeur | Grandeur | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
+| Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Salaire brut | (A) | 20 147,40 € | 32 994,00 € | 43 992,00 € | 109 980,00 € | 219 960,00 € | 879 840,00 € |
 | À déduire |  |  |  |  |  |  |  |
@@ -4330,7 +4330,7 @@ Source : Rapporteurs.
 <!-- tableau id=p129-t089 pages=129-130 -->
 Tableau II.8 : Travail salarié avec optimisations
 
-| Grandeur | Grandeur | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
+| Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prime de partage de la valeur | (A) | - | 6 000,00 € | 6 000,00 € | 6 000,00 € | 6 000,00 € | 6 000,00 € |
 | › Intéressement | (B) | - | 4 135,00 € | 5 840,83 € | 18 140,00 € | 30 852,00 € | 30 852,00 € |
@@ -4377,7 +4377,7 @@ Source : Rapporteurs.
 <!-- tableau id=p130-t248 pages=130 -->
 Tableau II.9 : Travail indépendant, régime CIPAV
 
-| Grandeur | Grandeur | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
+| Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéfice brut | (A) | 18 140,00 € | 30 455,00 € | 41 590,00 € | 108 695,00 € | 214 190,00 € | 870 230,00 € |
 | › Cotisations maladie 1 | (B) | 44,80 € | 1 358,73 € | 2 381,86 € | 7 065,18 € | 13 922,35 € | 56 564,95 € |

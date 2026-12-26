@@ -14656,7 +14656,7 @@ La dépense annuelle 2014 au titre du fonds social lycéen s’est élevée à 0
 Le ministère en charge de l’agriculture constate, pour l'année 2014, une augmentation de 25,5 % du nombre de projets personnalisés de scolarisation (PPS) pour les élèves en situation de handicap scolarisés dans les établissements d’enseignement agricole, par rapport à l'année précédente.  Il faut noter que la mise en œuvre de ces plans est décidée, non par les établissements ni les services du ministère mais par les Maisons Départementales pour les Personnes Handicapées (MDPH).
 
 <!-- tableau id=p371-t188 pages=371 -->
-| 143-03-02 Fonds social lycéen | 143-03-02 Fonds social lycéen | Nombre de bénéficiaires | AVS (en ETPt) | Total en euros | Observations › Le fonds social lycéen est destiné à faire face à |
+| 143-03-02 Fonds social lycéen | + | Nombre de bénéficiaires | AVS (en ETPt) | Total en euros | Observations › Le fonds social lycéen est destiné à faire face à |
 | --- | --- | --- | --- | --- | --- |
 | FSL |  | 1 327 |  | 287310 | des situations sociales difficiles que peuvent connaître les lycéens et leur famille pour assumer les dépenses de scolarité et de vie scolaire. |
 | Handicap | Matériel pédagogique | 787 |  | 58 930 | Le matériel pédagogique est destiné aux élèves recensés pour lesquels il y a eu une notification de la MDPH (aide technique). |

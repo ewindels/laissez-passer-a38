@@ -134,7 +134,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| Programme | + | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réseau routier national |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 545 943 011 |  | 499 640 011 |  | 221 |  |
 | Sécurité routière |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 106 161 159 |  | 111 861 159 |  | 195 |  |
@@ -154,7 +154,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t170 pages=11-13 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 203 | Réseau routier national | 891 309 354 | 545 943 011 | 2 222 000 000 | 910 809 354 | 499 640 011 | 2 222 000 000 |
 | › 01 | Développement des infrastructures routières | 242 365 354 |  | 2 200 000 000 | 290 365 354 |  | 2 200 000 000 |
@@ -359,7 +359,7 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 <!-- tableau id=p020-t255 pages=20 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  |  | 2 200 000 000 |
 | 02 | Entretien et exploitation |  | 161 053 000 | 355 431 000 | 1 000 000 | 517 484 000 | 13 000 000 |
@@ -372,7 +372,7 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 <!-- tableau id=p020-t427 pages=20 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  |  | 2 200 000 000 |
 | 02 | Entretien et exploitation |  | 161 053 000 | 309 128 000 | 1 000 000 | 471 181 000 | 13 000 000 |
@@ -390,7 +390,7 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 <!-- tableau id=p021-t255 pages=21 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  | 192 365 354 | 20 000 000 | 30 000 000 | 242 365 354 | 1 900 000 000 |
 | 02 | Entretien et exploitation |  | 172 485 000 | 447 481 000 | 262 000 | 620 228 000 | 43 200 000 |
@@ -403,7 +403,7 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 <!-- tableau id=p021-t426 pages=21 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  | 192 365 354 | 80 000 000 | 18 000 000 | 290 365 354 | 1 900 000 000 |
 | 02 | Entretien et exploitation |  | 172 485 000 | 418 981 000 | 262 000 | 591 728 000 | 38 200 000 |
@@ -449,7 +449,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |
 | 02 | Entretien et exploitation | 517 484 000 | 471 181 000 |
@@ -715,7 +715,7 @@ Précisions méthodologiques : Le libellé complet de cet indicateur est « Etat
 <!-- tableau id=p033-t221 pages=33 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  |  |  |
 | 02 | Entretien et exploitation |  | 517 484 000 | 517 484 000 |  | 471 181 000 | 471 181 000 |
@@ -765,7 +765,7 @@ Les mesures catégorielles prévues au programme comprennent d’une part 0,013 
 <!-- tableau id=p034-t522 pages=34 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |
 | 02 | Entretien et exploitation |  |
@@ -1237,7 +1237,7 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 <!-- tableau id=p052-t255 pages=52 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 12 978 330 | 5 400 000 |  | 1 800 000 | 20 178 330 |  |
 | 02 | Démarches interministérielles et communication |  | 18 480 000 |  | 11 020 000 | 29 500 000 |  |
@@ -1251,7 +1251,7 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 <!-- tableau id=p052-t447 pages=52 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 12 978 330 | 5 400 000 |  | 1 800 000 | 20 178 330 |  |
 | 02 | Démarches interministérielles et communication |  | 18 480 000 |  | 11 020 000 | 29 500 000 |  |
@@ -1270,7 +1270,7 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 <!-- tableau id=p053-t255 pages=53 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 13 124 000 | 2 450 000 | 6 421 377 | 2 250 000 | 24 245 377 |  |
 | 02 | Démarches interministérielles et communication |  | 22 480 000 |  | 12 034 000 | 34 514 000 |  |
@@ -1285,7 +1285,7 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 <!-- tableau id=p053-t459 pages=53 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 13 124 000 | 2 350 000 | 6 171 377 | 1 900 000 | 23 545 377 |  |
 | 02 | Démarches interministérielles et communication |  | 22 480 000 |  | 12 034 000 | 34 514 000 |  |
@@ -1335,7 +1335,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p055-t236 pages=55 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 20 178 330 | 20 178 330 |
 | 02 | Démarches interministérielles et communication | 29 500 000 | 29 500 000 |
@@ -1685,7 +1685,7 @@ Précisions méthodologiques : Les usagers expriment une attente pour des servic
 <!-- tableau id=p068-t221 pages=68 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 12 978 330 | 7 200 000 | 20 178 330 | 12 978 330 | 7 200 000 | 20 178 330 |
 | 02 | Démarches interministérielles et communication |  | 29 500 000 | 29 500 000 |  | 29 500 000 | 29 500 000 |
@@ -1734,7 +1734,7 @@ Les mesures catégorielles prévues au programme comprennent d’une part 0,014 
 <!-- tableau id=p069-t572 pages=69 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 195 |
 | 02 | Démarches interministérielles et communication |  |
@@ -2300,7 +2300,7 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 <!-- tableau id=p088-t255 pages=88 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires |  |  |  | 2 096 500 000 | 2 096 500 000 | 434 200 000 |
 | 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  | 4 043 000 | 3 108 000 | 113 831 000 | 120 982 000 |  |
@@ -2316,7 +2316,7 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 <!-- tableau id=p088-t497 pages=88 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires |  |  |  | 2 097 000 000 | 2 097 000 000 | 429 200 000 |
 | 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  | 3 423 000 | 3 108 000 | 111 626 067 | 118 157 067 | 2 000 000 |
@@ -2337,7 +2337,7 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 <!-- tableau id=p089-t255 pages=89 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires |  | 153 090 707 |  | 2 156 254 000 | 2 309 344 707 | 311 060 000 |
 | 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  | 3 867 000 | 3 108 000 | 138 090 000 | 145 065 000 | 4 740 000 |
@@ -2353,7 +2353,7 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 <!-- tableau id=p089-t496 pages=89 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires |  | 153 090 707 |  | 2 229 604 000 | 2 382 694 707 | 239 700 000 |
 | 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  | 3 347 000 | 2 953 000 | 135 985 000 | 142 285 000 | 4 740 000 |
@@ -2405,7 +2405,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p091-t254 pages=91 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 300104 | Exonération des chambres de commerce maritime | nc | nc | nc |
 | 700104 | Exonération de TVA sur les produits pétroliers utilisés par certains bateaux | ε | ε | ε |
@@ -2419,7 +2419,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p091-t444 pages=91 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 080201 | Dégrèvement en faveur des entreprises disposant de véhicules routiers ou de bateaux | 111 | 241 | 241 |
 <!-- /tableau -->
@@ -2429,7 +2429,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p091-t557 pages=91 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120113 | Exonération d’une partie des primes de transport versées par les employeurs à leurs salariés | 55 | 60 | 60 |
 <!-- /tableau -->
@@ -2446,7 +2446,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p092-t236 pages=92 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires | 2 096 500 000 | 2 097 000 000 |
 | 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres | 120 982 000 | 118 157 067 |
@@ -2957,7 +2957,7 @@ Précisions méthodologiques : Sources des données : Les données proviennent d
 <!-- tableau id=p113-t221 pages=113 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires |  | 2 096 500 000 | 2 096 500 000 |  | 2 097 000 000 | 2 097 000 000 |
 | 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  | 120 982 000 | 120 982 000 |  | 118 157 067 | 118 157 067 |
@@ -3011,7 +3011,7 @@ Les mesures catégorielles prévues au programme comprennent d’une part 0,02 M
 <!-- tableau id=p114-t633 pages=114 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires |  |
 | 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  |
@@ -4010,7 +4010,7 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 <!-- tableau id=p147-t255 pages=147 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de RFF | 730 000 000 |  |
 | 02 | Désendettement de la SNCF | 627 200 000 |  |
@@ -4022,7 +4022,7 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 <!-- tableau id=p147-t390 pages=147 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de RFF | 730 000 000 |  |
 | 02 | Désendettement de la SNCF | 627 200 000 |  |
@@ -4039,7 +4039,7 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 <!-- tableau id=p148-t255 pages=148 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de RFF | 730 000 000 |  |
 | 02 | Désendettement de la SNCF | 627 200 000 |  |
@@ -4051,7 +4051,7 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 <!-- tableau id=p148-t390 pages=148 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de RFF | 730 000 000 |  |
 | 02 | Désendettement de la SNCF | 627 200 000 |  |
@@ -4083,7 +4083,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p150-t236 pages=150 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Désendettement de RFF | 730 000 000 | 730 000 000 |
 | 02 | Désendettement de la SNCF | 627 200 000 | 627 200 000 |
@@ -4171,7 +4171,7 @@ Précisions méthodologiques RFF : L’indicateur est la moyenne du taux de chaq
 <!-- tableau id=p154-t221 pages=154 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Désendettement de RFF |  | 730 000 000 | 730 000 000 |  | 730 000 000 | 730 000 000 |
 | 02 | Désendettement de la SNCF |  | 627 200 000 | 627 200 000 |  | 627 200 000 | 627 200 000 |
@@ -4352,7 +4352,7 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 <!-- tableau id=p162-t255 pages=162 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 12 604 416 | 15 650 000 | 2 173 000 | 30 427 416 | 2 468 345 |
 | 02 | Gens de mer et enseignement maritime |  | 4 331 820 |  | 6 653 680 | 10 985 500 |  |
@@ -4367,7 +4367,7 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 <!-- tableau id=p162-t436 pages=162 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 12 604 416 | 12 430 000 | 2 173 000 | 27 207 416 | 3 040 045 |
 | 02 | Gens de mer et enseignement maritime |  | 4 331 820 |  | 6 653 680 | 10 985 500 |  |
@@ -4387,7 +4387,7 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 <!-- tableau id=p163-t255 pages=163 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 6 424 400 | 13 561 000 | 2 174 500 | 22 159 900 | 3 621 756 |
 | 02 | Gens de mer et enseignement maritime |  | 3 686 000 | 914 000 | 5 903 000 | 10 503 000 | 543 168 |
@@ -4402,7 +4402,7 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 <!-- tableau id=p163-t435 pages=163 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 6 424 400 | 15 345 000 | 2 174 500 | 23 943 900 | 3 621 701 |
 | 02 | Gens de mer et enseignement maritime |  | 3 686 000 | 910 000 | 5 903 000 | 10 499 000 | 228 674 |
@@ -4451,7 +4451,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p165-t254 pages=165 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 320119 | Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires | 115 | 155 | 155 |
 <!-- /tableau -->
@@ -4461,7 +4461,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p165-t378 pages=165 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 080203 | Dégrèvement en faveur des entreprises d’armement au commerce | 19 | 21 | 23 |
 <!-- /tableau -->
@@ -4478,7 +4478,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p166-t236 pages=166 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 30 427 416 | 27 207 416 |
 | 02 | Gens de mer et enseignement maritime | 10 985 500 | 10 985 500 |
@@ -4870,7 +4870,7 @@ Précisions méthodologiques Source des données : direction des affaires mariti
 <!-- tableau id=p181-t221 pages=181 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 30 427 416 | 30 427 416 |  | 27 207 416 | 27 207 416 |
 | 02 | Gens de mer et enseignement maritime |  | 10 985 500 | 10 985 500 |  | 10 985 500 | 10 985 500 |
@@ -4924,7 +4924,7 @@ Les mesures catégorielles prévues au programme comprennent d’une part 0,015 
 <!-- tableau id=p182-t562 pages=182 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  |
 | 02 | Gens de mer et enseignement maritime |  |
@@ -5612,7 +5612,7 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 <!-- tableau id=p202-t255 pages=202 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Affaires techniques, prospective et soutien au programme | 27 487 468 | 18 550 000 | 7 950 000 | 1 122 500 | 55 109 968 |  |
 | 02 | Régulation du transport aérien | 5 668 630 | 1 830 000 | 520 000 | 38 820 000 | 46 838 630 |  |
@@ -5627,7 +5627,7 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 <!-- tableau id=p202-t444 pages=202 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Affaires techniques, prospective et soutien au programme | 27 487 468 | 18 550 000 | 8 850 000 | 1 122 500 | 56 009 968 |  |
 | 02 | Régulation du transport aérien | 5 668 630 | 1 830 000 | 920 000 | 19 650 000 | 28 068 630 |  |
@@ -5647,7 +5647,7 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 <!-- tableau id=p203-t255 pages=203 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Affaires techniques, prospective et soutien au programme | 25 608 269 | 17 680 000 | 8 340 000 | 1 642 500 | 53 270 769 |  |
 | 02 | Régulation du transport aérien | 5 281 090 | 1 880 000 | 520 000 | 10 000 | 7 691 090 |  |
@@ -5662,7 +5662,7 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 <!-- tableau id=p203-t443 pages=203 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Affaires techniques, prospective et soutien au programme | 25 608 269 | 17 680 000 | 9 240 000 | 1 642 500 | 54 170 769 |  |
 | 02 | Régulation du transport aérien | 5 281 090 | 1 880 000 | 1 170 000 | 19 610 000 | 27 941 090 |  |
@@ -5711,7 +5711,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p205-t254 pages=205 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 800109 | Exonération de TIPP pour les carburéacteurs utilisés à bord des aéronefs | 1350 | 1400 | 1430 |
 | 800204 | Taux réduit de TIPP applicable aux carburéacteurs utilisés sous condition d’emploi | ε | ε | ε |
@@ -5729,7 +5729,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p206-t236 pages=206 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Affaires techniques, prospective et soutien au programme | 55 109 968 | 56 009 968 |
 | 02 | Régulation du transport aérien | 46 838 630 | 28 068 630 |
@@ -5997,7 +5997,7 @@ Précisions méthodologiques : Sources des données : personnes morales ou physi
 <!-- tableau id=p217-t221 pages=217 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Affaires techniques, prospective et soutien au programme | 27 487 468 | 27 622 500 | 55 109 968 | 27 487 468 | 28 522 500 | 56 009 968 |
 | 02 | Régulation du transport aérien | 5 668 630 | 41 170 000 | 46 838 630 | 5 668 630 | 22 400 000 | 28 068 630 |
@@ -6066,7 +6066,7 @@ Une enveloppe pour les mesures catégorielles de 0,4 M€, hors contribution au 
 <!-- tableau id=p219-t137 pages=219 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Affaires techniques, prospective et soutien au programme | 369 |
 | 02 | Régulation du transport aérien | 77 |
@@ -6790,7 +6790,7 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 <!-- tableau id=p240-t255 pages=240 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 147 569 746 |  |
 | 02 | Recherche dans le domaine météorologique | 18 714 147 |  |
@@ -6802,7 +6802,7 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 <!-- tableau id=p240-t406 pages=240 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 147 569 746 |  |
 | 02 | Recherche dans le domaine météorologique | 18 714 147 |  |
@@ -6819,7 +6819,7 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 <!-- tableau id=p241-t255 pages=241 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 137 610 947 |  |
 | 02 | Recherche dans le domaine météorologique | 17 772 580 |  |
@@ -6831,7 +6831,7 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 <!-- tableau id=p241-t406 pages=241 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 137 610 947 |  |
 | 02 | Recherche dans le domaine météorologique | 17 772 580 |  |
@@ -6863,7 +6863,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p243-t236 pages=243 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 147 569 746 | 147 569 746 |
 | 02 | Recherche dans le domaine météorologique | 18 714 147 | 18 714 147 |
@@ -7121,7 +7121,7 @@ Précisions méthodologiques : Le nombre de contrats correspond au nombre de con
 <!-- tableau id=p254-t221 pages=254 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques |  | 147 569 746 | 147 569 746 |  | 147 569 746 | 147 569 746 |
 | 02 | Recherche dans le domaine météorologique |  | 18 714 147 | 18 714 147 |  | 18 714 147 | 18 714 147 |
@@ -7511,7 +7511,7 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- tableau id=p268-t255 pages=268-269 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 10 192 000 | 1 000 000 | 840 000 | 12 032 000 | 1 670 000 |
 | 02 | Fonction juridique |  | 3 900 000 |  |  | 3 900 000 |  |
@@ -7548,7 +7548,7 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- tableau id=p270-t131 pages=270-271 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 9 847 000 | 810 000 | 1 040 000 | 11 697 000 | 1 670 000 |
 | 02 | Fonction juridique |  | 3 900 000 |  |  | 3 900 000 |  |
@@ -7587,7 +7587,7 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- tableau id=p272-t255 pages=272-273 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Programmation économique et financière |  | 3 100 000 |  |  | 3 100 000 |  |
 | 02 | Fonction juridique |  | 2 600 000 |  |  | 2 600 000 |  |
@@ -7624,7 +7624,7 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- tableau id=p274-t131 pages=274-275 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Programmation économique et financière |  | 3 100 000 |  |  | 3 100 000 |  |
 | 02 | Fonction juridique |  | 2 600 000 |  |  | 2 600 000 |  |
@@ -7693,7 +7693,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p277-t236 pages=277 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Stratégie et fonctions d’état-major (libellé modifié) | 12 032 000 | 11 697 000 |
 | 02 | Fonction juridique | 3 900 000 | 3 900 000 |
@@ -8307,7 +8307,7 @@ Secrétariat général, DAEI, Service économie, statistiques et prospective.
 <!-- tableau id=p297-t221 pages=297-298 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 12 032 000 | 12 032 000 |  | 11 697 000 | 11 697 000 |
 | 02 | Fonction juridique |  | 3 900 000 | 3 900 000 |  | 3 900 000 | 3 900 000 |

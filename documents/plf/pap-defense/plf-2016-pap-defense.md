@@ -8988,7 +8988,7 @@ Tableau des engagements et des paiements (M€)
 <!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p254-t126 pages=254 -->
-| Niveau Description | Niveau Description | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
+| Niveau Description | + | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 46,68 |  |  | 10,31 | 12,15 | 14,64 | 4,98 | 4,60 | 46,68 |
 | › OP | Réalisation de logements familiaux |  | 16,62 |  | 4,66 | 4,87 | 3,98 | 3,11 | - | 16,62 |
@@ -10149,7 +10149,7 @@ Le financement de cette action par l’opération stratégique EAC est subdivis�
 <!-- tableau id=p279-t338 pages=279 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Niveau Description | Niveau Description | Prévisions de crédits 2016 › AE HTF | Prévisions de crédits 2016 › AE affectées sur TF | Prévisions de crédits 2016 › Total AE | Prévisions de crédits 2016 › CP | Unité d'œuvre Volume (eR na Ctio P) | Unité d'œuvre Volume (eR na Ctio P) | Unité d'œuvre Volume (eR na Ctio P) |
+| Niveau Description | + | Prévisions de crédits 2016 › AE HTF | Prévisions de crédits 2016 › AE affectées sur TF | Prévisions de crédits 2016 › Total AE | Prévisions de crédits 2016 › CP | Unité d'œuvre Volume (eR na Ctio P) | Unité d'œuvre Volume (eR na Ctio P) | Unité d'œuvre Volume (eR na Ctio P) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Achat public | 2 703 000 |  | 2 703 000 | 3 488 000 | - | - | ND |
 | ACT | Archives, bibliothèques, documentation, musées | 5 373 000 |  | 5 373 000 | 3 749 000 | - | - | ND |

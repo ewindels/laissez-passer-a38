@@ -177,7 +177,7 @@ A/ Présentation budgétaire des programmes de la mission Anciens combattants, m
 <!-- tableau id=p010-t298 pages=10 -->
 Tableau n° 1 : Présentation budgétaire
 
-| Intitulé du programme | Intitulé du programme | AE | CP | % |
+| Intitulé du programme | + | AE | CP | % |
 | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée | 38,1 | 38,3 | 1 % |
 | 169 | Reconnaissance et réparation en faveur du monde combattant | 2 403,4 | 2 398,4 | 95 % |
@@ -645,7 +645,7 @@ Les dépenses d’intervention du P169 sont très majoritairement constituées d
 <!-- tableau id=p033-t205 pages=33 -->
 Tableau n° 12 : Les dépenses de guichet du P169
 
-| P 169 - CP en M€ | P 169 - CP en M€ | LFI 2016 | LFI 2016 |  | Exécution › 2016 |  | LFI › 2017 |  | Exécution › 2017 |  | LFI › 2018 |
+| P 169 - CP en M€ | + | LFI 2016 | LFI 2016 |  | Exécution › 2016 |  | LFI › 2017 |  | Exécution › 2017 |  | LFI › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet |  |  | 2 371,8 |  | 2 348,5 |  | 2 295,5 |  | 2 275,2 |  | 2 217,5 |
 | Dépenses sociales ONACVG |  |  | 25,4 |  | 25,4 |  | 26,4 |  | 26,4 |  | 26,4 |

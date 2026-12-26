@@ -2945,7 +2945,7 @@ Le montant des retraits effectués en 2016 sur les AE engagées sur les années 
 <!-- tableau id=p089-t136 pages=89 -->
 Le résultat du retraitement des données, tant en imputation qu’en montant, est recensé dans le tableau ci-après :
 
-| Numéro et intitulé de l'action | Numéro et intitulé de l'action | Catégories | LFI 2016 › AE | LFI 2016 › CP | Exécution 2016 (Chorus retraité) › AE | Exécution 2016 (Chorus retraité) › CP | Exécution 2016 (farandole) › AE | Exécution 2016 (farandole) › CP |
+| Numéro et intitulé de l'action | + | Catégories | LFI 2016 › AE | LFI 2016 › CP | Exécution 2016 (Chorus retraité) › AE | Exécution 2016 (Chorus retraité) › CP | Exécution 2016 (farandole) › AE | Exécution 2016 (farandole) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Dépense de fonctionnement | 900 000,0 | 900 000,0 | 0,0 | 0,0 | 405 690,0 | 290 851,0 |
 | › |  | Dépenses d'investissement | 0,0 | 0,0 | 0,0 | 0,0 | -569,0 | 0,0 |

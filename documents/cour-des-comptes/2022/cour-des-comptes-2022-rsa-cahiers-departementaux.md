@@ -195,7 +195,7 @@ La part relative des allocataires du RSA dans la population totale est en grande
 <!-- tableau id=p010-t454 pages=10 -->
 Tableau n° 2 : profil des allocataires RSA (moyenne 2016-2019)
 
-| Caractéristiques | Caractéristiques | Allier | Bas-Rhin | Seine-Saint-Denis | Martinique |
+| Caractéristiques | + | Allier | Bas-Rhin | Seine-Saint-Denis | Martinique |
 | --- | --- | --- | --- | --- | --- |
 |  | Femme | 53 % | 54 % | 54 % | 60 % |
 | › Genre | Homme | 47 % | 46 % | 46 % | 40 % |

@@ -1120,7 +1120,7 @@ Un taux élevé de retenue des droits de douane au titre des frais de perception
 <!-- tableau id=p040-t268 pages=40 -->
 Tableau comparatif des rabais accordés selon la DRP 2014-2020 et la DRP 2021-2027
 
-| Correction britannique et "rabais sur le rabais" | Correction britannique et "rabais sur le rabais" |  | DRP 2014-2020 › Correction britannique : remboursement au Royaume-Uni de 2/3 de l’écart entre sa contribution théorique et ses retours | Départ du Royaume-Uni : disparition du mécanisme | DRP 2021-2027 › Départ du Royaume-Uni : disparition du mécanisme |
+| Correction britannique et "rabais sur le rabais" | + |  | DRP 2014-2020 › Correction britannique : remboursement au Royaume-Uni de 2/3 de l’écart entre sa contribution théorique et ses retours | Départ du Royaume-Uni : disparition du mécanisme | DRP 2021-2027 › Départ du Royaume-Uni : disparition du mécanisme |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | Rabais sur le rabais : l’Autriche, l’Allemagne, les Pays-Bas et la Suède ne contribuent qu’à hauteur d’1/4 de leur contribution théorique à la correction britannique |  |  |
 | › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) |  |  | Pays-Bas et Suède gardent leurs rabais : |  | Simplification/fusion des mécanismes : |
@@ -3808,7 +3808,7 @@ o Le financement d’investissements dans les pays d’Afrique et du voisinage e
 <!-- tableau id=p129-t166 pages=129 -->
 (hors NextGenerationEU)
 
-| En millions d'euros | En millions d'euros | Au 31.12.2024 Au 31.12.2025 | Au 31.12.2024 Au 31.12.2025 |
+| En millions d'euros | + | Au 31.12.2024 Au 31.12.2025 | Au 31.12.2024 Au 31.12.2025 |
 | --- | --- | --- | --- |
 | Garanties accordées au titre des programmes de garantie budgétaire de l'UE (1) |  | 72606 | 77581 |
 | › Fonds Européene pour les investissements stratégiques (FESI) |  | 22998 | 21449 |
@@ -4353,7 +4353,7 @@ Le montant de la contribution française au profit de l’Union européenne, con
 <!-- tableau id=p149-t369 pages=149 -->
 La contribution de la France au budget de l’UE de 2014 à 2027
 
-| en M€ | en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+| en M€ | + | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  |  |  |  |  |  |  |  |
 | › | PSR-UE | 20 224 | 20 742 | 20 169 | 18 690 | 19 912 | 21 443 | 21 480 |

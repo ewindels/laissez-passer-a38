@@ -228,7 +228,7 @@ Globalement, les recettes 2013 ne se sont pas maintenues, comme en 2012, avec un
 <!-- tableau id=p011-t186 pages=11 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 218 550 000 | 200 311 682 | -18 238 318 |
 | 7100 | Variation des stocks (production stockée) | 0 |  | 0 |
@@ -247,7 +247,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p011-t400 pages=11 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 9800 | Dotations aux amortissements | 0 |  | 0 |
 | 9300 | Diminution de stocks constatée en fin de gestion | 0 |  | 0 |
@@ -733,7 +733,7 @@ Le second objectif de performance du programme 623 vise à « Optimiser la produ
 <!-- tableau id=p028-t254 pages=28 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 645 172 | 3 165 419 | 38 810 591 | 0 |
 | 02 | Edition et information administrative | 59 400 125 | 8 835 000 | 68 235 125 |  |
@@ -753,7 +753,7 @@ Le second objectif de performance du programme 623 vise à « Optimiser la produ
 <!-- tableau id=p028-t473 pages=28 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 902 711 | 3 391 418 | 39 294 129 | 0 |
 | 02 | Edition et information administrative | 59 931 807 | 8 819 780 | 68 751 587 |  |
@@ -778,7 +778,7 @@ Le second objectif de performance du programme 623 vise à « Optimiser la produ
 <!-- tableau id=p029-t255 pages=29 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 34 564 679 | 180 142 | 34 744 821 |
 | 02 | Edition et information administrative | 54 856 298 | 1 337 570 | 56 193 868 |
@@ -790,7 +790,7 @@ Le second objectif de performance du programme 623 vise à « Optimiser la produ
 <!-- tableau id=p029-t387 pages=29 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 33 793 669 | 192 188 | 33 985 857 |
 | 02 | Edition et information administrative | 53 747 395 | 2 492 215 | 56 239 610 |
@@ -807,7 +807,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p030-t377 pages=30 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Diffusion légale | 34 170 219 |
 | 02 | Edition et information administrative | 58 432 682 |
@@ -824,7 +824,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p031-t255 pages=31 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 057 315 | 654 140 | 35 711 455 |
 | 02 | Edition et information administrative | 55 222 907 | 3 266 139 | 58 489 046 |
@@ -836,7 +836,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p031-t387 pages=31 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 33 817 264 | 541 098 | 34 358 362 |
 | 02 | Edition et information administrative | 52 843 010 | 5 106 759 | 57 949 769 |
@@ -988,7 +988,7 @@ L’intégralité des emplois de la DILA est constituée d’emplois d’adminis
 <!-- tableau id=p035-t471 pages=35 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Diffusion légale | 105 | 78 |
 | 02 | Edition et information administrative | 349 | 332 |
@@ -1756,7 +1756,7 @@ A fin 2013, la DILA est implantée sur 4 sites (contre 13 en 2008), mais occupe 
 <!-- tableau id=p055-t254 pages=55 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 74 199 722 | 19 343 000 | 93 542 722 |  |
 | 02 | Promotion et distribution des publications | 9 387 953 |  | 9 387 953 |  |
@@ -1776,7 +1776,7 @@ A fin 2013, la DILA est implantée sur 4 sites (contre 13 en 2008), mais occupe 
 <!-- tableau id=p055-t481 pages=55 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 74 641 729 | 20 500 993 | 95 142 722 |  |
 | 02 | Promotion et distribution des publications | 9 387 953 |  | 9 387 953 |  |
@@ -1801,7 +1801,7 @@ A fin 2013, la DILA est implantée sur 4 sites (contre 13 en 2008), mais occupe 
 <!-- tableau id=p056-t255 pages=56 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 77 539 129 | 8 416 668 | 85 955 797 |
 | 02 | Promotion et distribution des publications | 7 801 407 |  | 7 801 407 |
@@ -1813,7 +1813,7 @@ A fin 2013, la DILA est implantée sur 4 sites (contre 13 en 2008), mais occupe 
 <!-- tableau id=p056-t395 pages=56 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 71 093 936 | 6 068 157 | 77 162 093 |
 | 02 | Promotion et distribution des publications | 7 521 935 |  | 7 521 935 |
@@ -1830,7 +1830,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2014 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p057-t377 pages=57 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 74 182 496 |
 | 02 | Promotion et distribution des publications | 7 680 525 |
@@ -1847,7 +1847,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p058-t255 pages=58 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 67 974 619 | 5 641 089 | 73 615 708 |
 | 02 | Promotion et distribution des publications | 9 039 569 |  | 9 039 569 |
@@ -1859,7 +1859,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p058-t395 pages=58 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 66 251 193 | 6 251 519 | 72 502 712 |
 | 02 | Promotion et distribution des publications | 8 768 980 |  | 8 768 980 |
@@ -2027,7 +2027,7 @@ L’intégralité des emplois de la DILA est constituée d’emplois d’adminis
 <!-- tableau id=p062-t688 pages=62 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2013 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 277 | 251 |
 | 02 | Promotion et distribution des publications | 104 | 74 |

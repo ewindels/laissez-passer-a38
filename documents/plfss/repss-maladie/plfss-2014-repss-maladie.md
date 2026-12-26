@@ -361,7 +361,7 @@ intérim du Fonds de financement de la protection complémentaire de la couvertu
 <!-- tableau id=p017-t148 pages=17 -->
 LISTE DES INDICATEURS DE CADRAGE ET DES PRODUCTEURS TECHNIQUES
 
-| Indicateurs | Indicateurs | Producteurs techniques | Producteurs techniques |
+| Indicateurs | + | Producteurs techniques | Producteurs techniques |
 | --- | --- | --- | --- |
 |  | 1 - Part de la dépense totale de santé dans le PIB |  | DREES |
 |  | 2 - Montant des dépenses de santé par habitant |  | DREES |

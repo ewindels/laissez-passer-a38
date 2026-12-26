@@ -3181,7 +3181,7 @@ Le montant des retraits effectués en 2017 sur les AE engagées sur les années 
 <!-- tableau id=p099-t133 pages=99 -->
 Le résultat du retraitement des données, tant en imputation qu’en montant, est recensé dans le tableau ci-après :
 
-| Numéro et intitulé de l'action | Numéro et intitulé de l'action | Catégories | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 (farandole) › AE | Exécution 2017 (farandole) › CP | Exécution 2017 (Chorus retraité) au 27/03/2018 › AE | Exécution 2017 (Chorus retraité) au 27/03/2018 › CP |
+| Numéro et intitulé de l'action | + | Catégories | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 (farandole) › AE | Exécution 2017 (farandole) › CP | Exécution 2017 (Chorus retraité) au 27/03/2018 › AE | Exécution 2017 (Chorus retraité) au 27/03/2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Dépense de fonctionnement (T3) | 0 | 0 | 743 744 | 540 824 | 0 | 0 |
 | › |  | Subvention pour charge de service public (T3) | 0 | 0 | -249 597 | 96 842 | 0 | 0 |

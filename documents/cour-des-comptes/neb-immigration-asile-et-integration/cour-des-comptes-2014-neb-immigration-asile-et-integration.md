@@ -41,7 +41,7 @@ errata: []
 ### Programme 303 – Immigration et asile
 
 <!-- tableau id=p002-t361 pages=2 -->
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 0,647 Md€ 0,658 Md€ | 0,719 Md€ 0,738 Md€ | 0,711 Md€ 0,727 Md€ |
 <!-- /tableau -->

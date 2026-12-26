@@ -251,7 +251,7 @@ La maîtrise des délais de traitement des procédures civiles constitue un enje
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11-12 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 3 182 154 109 | 3 008 804 484 | 3 540 000 | 3 110 355 756 | 3 078 894 732 | 3 540 000 |
 | › 01 | Traitement et jugement des contentieux civils | 949 993 595 | 928 054 748 |  | 949 969 018 | 928 054 748 |  |
@@ -840,7 +840,7 @@ Pour le PLF 2017, le périmètre des échanges inter-applicatifs sera donc total
 <!-- tableau id=p037-t254 pages=37 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 873 384 748 | 54 670 000 |  |  | 928 054 748 |  |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 713 252 759 | 248 300 000 |  |  | 961 552 759 | 10 000 |
@@ -857,7 +857,7 @@ Pour le PLF 2017, le périmètre des échanges inter-applicatifs sera donc total
 <!-- tableau id=p037-t479 pages=37 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 873 384 748 | 54 670 000 |  |  | 928 054 748 |  |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 713 252 759 | 248 300 000 |  |  | 961 552 759 | 10 000 |
@@ -879,7 +879,7 @@ Pour le PLF 2017, le périmètre des échanges inter-applicatifs sera donc total
 <!-- tableau id=p038-t255 pages=38 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 885 321 703 | 64 671 892 |  |  | 949 993 595 |  |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 742 120 564 | 260 518 563 |  |  | 1 002 639 127 |  |
@@ -896,7 +896,7 @@ Pour le PLF 2017, le périmètre des échanges inter-applicatifs sera donc total
 <!-- tableau id=p038-t480 pages=38 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 885 321 703 | 64 647 315 |  |  | 949 969 018 |  |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 742 120 564 | 260 419 556 |  |  | 1 002 540 120 |  |
@@ -944,7 +944,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 873 384 748 | 54 670 000 | 928 054 748 | 873 384 748 | 54 670 000 | 928 054 748 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 713 252 759 | 248 300 000 | 961 552 759 | 713 252 759 | 248 300 000 | 961 552 759 |
@@ -1110,7 +1110,7 @@ La catégorie « autres » inclut les personnels du casier judiciaire national (
 <!-- tableau id=p043-t595 pages=43 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 12 070 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 10 192 |
@@ -2512,7 +2512,7 @@ Cet indicateur est l’un des éléments permettant d’apprécier le climat de 
 <!-- tableau id=p091-t254 pages=91 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 523 364 824 | 155 300 000 | 431 900 000 | 5 800 000 | 2 116 364 824 | 0 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 410 148 155 | 1 820 278 296 |  | 105 140 000 | 2 335 566 451 | 300 000 |
@@ -2525,7 +2525,7 @@ Cet indicateur est l’un des éléments permettant d’apprécier le climat de 
 <!-- tableau id=p091-t421 pages=91 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 523 364 824 | 158 200 000 | 373 500 000 | 5 800 000 | 2 060 864 824 | 0 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 410 148 155 | 553 220 000 |  | 105 140 000 | 1 068 508 155 | 300 000 |
@@ -2543,7 +2543,7 @@ Cet indicateur est l’un des éléments permettant d’apprécier le climat de 
 <!-- tableau id=p092-t255 pages=92 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 446 808 886 | 147 400 000 | 165 900 000 | 390 000 | 1 760 498 886 | 200 000 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 391 612 484 | 329 100 000 |  | 98 992 100 | 819 704 584 | 200 000 |
@@ -2556,7 +2556,7 @@ Cet indicateur est l’un des éléments permettant d’apprécier le climat de 
 <!-- tableau id=p092-t421 pages=92 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 446 808 886 | 150 400 000 | 353 510 000 | 490 000 | 1 951 208 886 | 200 000 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 391 612 484 | 532 500 000 |  | 98 992 100 | 1 023 104 584 | 200 000 |
@@ -2601,7 +2601,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p094-t221 pages=94 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 523 364 824 | 593 000 000 | 2 116 364 824 | 1 523 364 824 | 537 500 000 | 2 060 864 824 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 410 148 155 | 1 925 418 296 | 2 335 566 451 | 410 148 155 | 658 360 000 | 1 068 508 155 |
@@ -2740,7 +2740,7 @@ Les « services régionaux » regroupent les sièges des directions interrégion
 <!-- tableau id=p097-t187 pages=97 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 26 556 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 6 957 |
@@ -3929,7 +3929,7 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 <!-- tableau id=p137-t254 pages=137 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires | 362 984 004 | 276 896 489 | 10 728 000 | 1 700 000 | 652 308 493 |  |
 | 03 | Soutien | 78 510 581 | 18 029 900 | 1 472 000 |  | 98 012 481 |  |
@@ -3942,7 +3942,7 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 <!-- tableau id=p137-t405 pages=137 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires | 362 984 004 | 275 712 587 | 12 428 000 | 1 700 000 | 652 824 591 |  |
 | 03 | Soutien | 78 510 581 | 17 613 802 | 1 472 000 |  | 97 596 383 |  |
@@ -3960,7 +3960,7 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 <!-- tableau id=p138-t255 pages=138 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires | 355 264 687 | 281 684 057 | 11 400 000 | 2 430 593 | 650 779 337 |  |
 | 03 | Soutien | 79 321 805 | 18 259 388 | 1 800 000 |  | 99 381 193 |  |
@@ -3973,7 +3973,7 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 <!-- tableau id=p138-t405 pages=138 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires | 355 264 687 | 279 329 644 | 18 400 000 | 2 430 593 | 655 424 924 |  |
 | 03 | Soutien | 79 321 805 | 17 613 801 | 1 800 000 |  | 98 735 606 |  |
@@ -4015,7 +4015,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p140-t221 pages=140 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires | 362 984 004 | 289 324 489 | 652 308 493 | 362 984 004 | 289 840 587 | 652 824 591 |
 | 03 | Soutien | 78 510 581 | 19 501 900 | 98 012 481 | 78 510 581 | 19 085 802 | 97 596 383 |
@@ -4109,7 +4109,7 @@ Les effectifs des services régionaux comprennent, outre ceux des services éduc
 <!-- tableau id=p142-t368 pages=142 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires | 6 976 |
 | 03 | Soutien | 1 225 |
@@ -4978,7 +4978,7 @@ La prévision pour 2015 et la cible pour 2017 se situent au niveau attendu pour 
 <!-- tableau id=p167-t254 pages=167 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 336 265 104 | 336 265 104 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 168 000 | 4 832 000 | 5 000 000 |  |
@@ -4993,7 +4993,7 @@ La prévision pour 2015 et la cible pour 2017 se situent au niveau attendu pour 
 <!-- tableau id=p167-t446 pages=167 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 336 265 104 | 336 265 104 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 168 000 | 4 832 000 | 5 000 000 |  |
@@ -5013,7 +5013,7 @@ La prévision pour 2015 et la cible pour 2017 se situent au niveau attendu pour 
 <!-- tableau id=p168-t255 pages=168 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 345 406 000 | 345 406 000 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 332 000 | 5 166 500 | 5 498 500 |  |
@@ -5027,7 +5027,7 @@ La prévision pour 2015 et la cible pour 2017 se situent au niveau attendu pour 
 <!-- tableau id=p168-t426 pages=168 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 345 406 000 | 345 406 000 |  |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 332 000 | 5 166 500 | 5 498 500 |  |
@@ -5069,7 +5069,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p170-t342 pages=170 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 740102 | Franchise en base pour les avocats et les avocats au Conseil d’Etat et à la Cour de cassation | 28 | 30 | 30 |
 |  | dont le chiffre d’affaires n’excède pas la limite fixée au III de l’article 293 B du CGI |  |  |  |
@@ -5092,7 +5092,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p171-t221 pages=171 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle |  | 336 265 104 | 336 265 104 |  | 336 265 104 | 336 265 104 |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
@@ -6045,7 +6045,7 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 <!-- tableau id=p199-t254 pages=199 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 8 400 000 | 780 000 |  | 625 000 | 9 805 000 |  |
 | 02 | Activité normative | 22 500 000 |  |  |  | 22 500 000 |  |
@@ -6061,7 +6061,7 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 <!-- tableau id=p199-t442 pages=199 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 8 400 000 | 780 000 |  | 625 000 | 9 805 000 |  |
 | 02 | Activité normative | 22 500 000 |  |  |  | 22 500 000 |  |
@@ -6082,7 +6082,7 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 <!-- tableau id=p200-t255 pages=200 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 8 259 299 | 780 000 |  | 625 000 | 9 664 299 |  |
 | 02 | Activité normative | 22 786 373 |  |  | 1 000 | 22 787 373 |  |
@@ -6098,7 +6098,7 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 <!-- tableau id=p200-t443 pages=200 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 8 259 299 | 780 000 |  | 625 000 | 9 664 299 |  |
 | 02 | Activité normative | 22 786 373 |  |  | 1 000 | 22 787 373 |  |
@@ -6145,7 +6145,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p202-t221 pages=202 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 8 400 000 | 1 405 000 | 9 805 000 | 8 400 000 | 1 405 000 | 9 805 000 |
 | 02 | Activité normative | 22 500 000 | 0 | 22 500 000 | 22 500 000 | 0 | 22 500 000 |
@@ -6278,7 +6278,7 @@ Les effectifs des unités opérationnelles délocalisées (les départements des
 <!-- tableau id=p204-t608 pages=204 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | État major | 130 |
 | 02 | Activité normative | 300 |
@@ -7635,7 +7635,7 @@ En conséquence, la prévision pour 2015 constitue aussi la cible 2017. Il y a l
 <!-- tableau id=p248-t254 pages=248 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil supérieur de la magistrature | 2 657 111 | 992 810 | 3 649 921 |  |
 | Total |  | 2 657 111 | 992 810 | 3 649 921 |  |
@@ -7646,7 +7646,7 @@ En conséquence, la prévision pour 2015 constitue aussi la cible 2017. Il y a l
 <!-- tableau id=p248-t380 pages=248 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil supérieur de la magistrature | 2 657 111 | 1 708 731 | 4 365 842 |  |
 | Total |  | 2 657 111 | 1 708 731 | 4 365 842 |  |
@@ -7662,7 +7662,7 @@ En conséquence, la prévision pour 2015 constitue aussi la cible 2017. Il y a l
 <!-- tableau id=p249-t255 pages=249 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil supérieur de la magistrature | 2 790 782 | 1 003 784 | 3 794 566 |  |
 | Total |  | 2 790 782 | 1 003 784 | 3 794 566 |  |
@@ -7673,7 +7673,7 @@ En conséquence, la prévision pour 2015 constitue aussi la cible 2017. Il y a l
 <!-- tableau id=p249-t380 pages=249 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil supérieur de la magistrature | 2 790 782 | 1 392 925 | 4 183 707 |  |
 | Total |  | 2 790 782 | 1 392 925 | 4 183 707 |  |
@@ -7708,7 +7708,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p251-t221 pages=251 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil supérieur de la magistrature | 2 657 111 | 992 810 | 3 649 921 | 2 657 111 | 1 708 731 | 4 365 842 |
 | Total |  | 2 657 111 | 992 810 | 3 649 921 | 2 657 111 | 1 708 731 | 4 365 842 |
@@ -7777,7 +7777,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p252-t430 pages=252 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Conseil supérieur de la magistrature | 22 |
 | Total |  | 22 |

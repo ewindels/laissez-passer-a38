@@ -250,7 +250,7 @@ Autorisations de découvert des comptes spéciaux
 <!-- tableau id=p009-t157 pages=9 -->
 Recettes et crédits des comptes spéciaux pour 2006 ayant leur contrepartie au budget général
 
-| Désignation des comptes | Désignation des comptes | Recettes1 | Autorisations d’engagement2 |  | Crédits |
+| Désignation des comptes | + | Recettes1 | Autorisations d’engagement2 |  | Crédits |
 | --- | --- | --- | --- | --- | --- |
 | de paiement |  |  |  |  |  |
 | › (ou dépenses)2 |  |  |  |  |  |
@@ -470,7 +470,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p020-t244 pages=20 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 116.750.000 | 116.750.000 |  |
 | 02 | Distribution et promotion |  | 40.828.000 | 40.828.000 |  |
@@ -484,7 +484,7 @@ Autorisations d’engagement
 <!-- tableau id=p020-t392 pages=20 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 116.750.000 | 116.750.000 |  |
 | 02 | Distribution et promotion |  | 40.828.000 | 40.828.000 |  |
@@ -1177,7 +1177,7 @@ Les crédits de fonctionnement courant couvrent les charges de gestion relatives
 <!-- tableau id=p040-t244 pages=40 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 215.329.000 | 215.329.000 |  |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les |  |  |  |  |
@@ -1192,7 +1192,7 @@ Autorisations d’engagement
 <!-- tableau id=p040-t408 pages=40 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 215.329.000 | 215.329.000 |  |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les |  |  |  |  |
@@ -1687,7 +1687,7 @@ Les crédits de fonctionnement courant de l’action couvrent les charges de ges
 <!-- tableau id=p056-t244 pages=56 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique |  |  |  |  |
 |  | locale |  | 23.655.000 | 23.655.000 |  |
@@ -1700,7 +1700,7 @@ Autorisations d’engagement
 <!-- tableau id=p056-t374 pages=56 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique |  |  |  |  |
 |  | locale |  | 23.655.000 | 23.655.000 |  |
@@ -2008,7 +2008,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p072-t244 pages=72 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | 50.000.000 | 70.000.000 |  | 120.000.000 |  |
 | 02 | Aide au financement du permis de |  |  |  |  |  |
@@ -2022,7 +2022,7 @@ Autorisations d’engagement
 <!-- tableau id=p072-t387 pages=72 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | 50.000.000 | 70.000.000 |  | 120.000.000 |  |
 | 02 | Aide au financement du permis de |  |  |  |  |  |
@@ -2405,7 +2405,7 @@ Justifications des recettes affectées à la section : La taxe due par les agric
 <!-- tableau id=p086-t136 pages=86 -->
 Récapitulation des crédits par programme et action
 
-| Numéros et intitulés du programme et de l’action | Numéros et intitulés du programme et de l’action | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| Numéros et intitulés du programme et de l’action | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 775 | Développement agricole et rural |  |  | 135.460.000 |  |  | 110.900.000 |  |
 | 01 | Développement agricole et rural |  |  | 134.960.000 |  |  | 110.400.000 |  |
@@ -2421,7 +2421,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p087-t136 pages=87 -->
 Récapitulation des crédits par programme et titre
 
-| Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| Numéro et intitulé du programme / Titre | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 775 | Développement agricole et rural |  |  | 135.460.000 |  |  |  | 110.900.000 |  |
 |  | Titre 3. Dépenses de fonctionnement |  |  | 500.000 |  |  |  | 500.000 |  |
@@ -2449,7 +2449,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p090-t244 pages=90 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 134.960.000 | 134.960.000 |  |
 | › 01-01 Développement agricole et rural, hors engagements de l’Agence de développement agricole et rural |  |  | 95.500.000 | 95.500.000 |  |
@@ -2463,7 +2463,7 @@ Autorisations d’engagement
 <!-- tableau id=p090-t424 pages=90 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 110.400.000 | 110.400.000 |  |
 | › 01-01 Développement agricole et rural, hors engagements de l’Agence de développement agricole et rural |  |  | 76.400.000 | 76.400.000 |  |
@@ -2890,7 +2890,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p106-t244 pages=106 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de |  |  |  |  |
 |  | l’État | 60.000.000 |  | 60.000.000 |  |
@@ -2903,7 +2903,7 @@ Autorisations d’engagement
 <!-- tableau id=p106-t374 pages=106 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de |  |  |  |  |
 |  | l’État | 60.000.000 |  | 60.000.000 |  |
@@ -3190,7 +3190,7 @@ Observation relative aux recettes et dépenses votées au profit de l'agence nat
 <!-- tableau id=p118-t136 pages=118 -->
 Récapitulation des crédits par programme et action
 
-| Numéros et intitulés du programme et de l’action | Numéros et intitulés du programme et de l’action | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| Numéros et intitulés du programme et de l’action | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 731 | Participations financières de l’État |  | 4.517.000.000 | 14.000.000.000 |  | 4.517.000.000 | 14.000.000.000 |  |
 | 01 02 03 04 05 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 3.614.000.000 | 1.900.000.000 |  | 3.614.000.000 | 1.900.000.000 |  |
@@ -3236,7 +3236,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p122-t244 pages=122 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire |  |  |
 |  | et prêts assimilés | 1.900.000.000 |  |
@@ -3254,7 +3254,7 @@ Autorisations d’engagement
 <!-- tableau id=p122-t477 pages=122 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire |  |  |
 |  | et prêts assimilés | 1.900.000.000 |  |
@@ -4121,7 +4121,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p150-t244 pages=150 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de |  |  |  |  |
 |  | retraite | 29.616.200.000 | 2.508.100.000 | 32.124.300.000 |  |
@@ -4136,7 +4136,7 @@ Autorisations d’engagement
 <!-- tableau id=p150-t403 pages=150 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de |  |  |  |  |
 |  | retraite | 29.616.200.000 | 2.508.100.000 | 32.124.300.000 |  |
@@ -4583,7 +4583,7 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- tableau id=p164-t244 pages=164 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1.508.300.000 |  |  | 1.508.300.000 |  |
 | 02 | Cessations anticipées d’activité | 127.900.000 |  |  | 127.900.000 |  |
@@ -4599,7 +4599,7 @@ Autorisations d’engagement
 <!-- tableau id=p164-t421 pages=164 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1.508.300.000 |  |  | 1.508.300.000 |  |
 | 02 | Cessations anticipées d’activité | 127.900.000 |  |  | 127.900.000 |  |
@@ -5096,7 +5096,7 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- tableau id=p178-t244 pages=178 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 641.798.287 | 641.798.287 |  |
 | 02 | Réparation |  | 2.143.030.000 | 2.143.030.000 |  |
@@ -5116,7 +5116,7 @@ Autorisations d’engagement
 <!-- tableau id=p178-t464 pages=178 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 641.798.287 | 641.798.287 |  |
 | 02 | Réparation |  | 2.143.030.000 | 2.143.030.000 |  |
@@ -5682,7 +5682,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p200-t244 pages=200 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Relations avec les banques centrales liées à la France par un accord |  |  |
 |  | international | 0 |  |
@@ -5694,7 +5694,7 @@ Autorisations d’engagement
 <!-- tableau id=p200-t369 pages=200 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Relations avec les banques centrales liées à la France par un accord |  |  |
 |  | international | 0 |  |
@@ -6009,7 +6009,7 @@ Totaux 13.600.000.000
 <!-- tableau id=p216-t405 pages=216 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Avances du Trésor à l’Agence centrale des organismes d’intervention dans le |  |  |
 |  | secteur agricole (ACOFA) | 13.500.000.000 |  |
@@ -6369,7 +6369,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p232-t244 pages=232 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1.872.190.000 |  |
 | 02 | Arte France | 208.490.000 |  |
@@ -6384,7 +6384,7 @@ Autorisations d’engagement
 <!-- tableau id=p232-t412 pages=232 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1.872.190.000 |  |
 | 02 | Arte France | 208.490.000 |  |
@@ -7113,7 +7113,7 @@ La prévision 2006 intègre une progression des émissions et recouvrements d’
 <!-- tableau id=p254-t136 pages=254 -->
 Récapitulation des crédits par programme et action
 
-| Section Numéros et intitulés du programme et de l’action | Section Numéros et intitulés du programme et de l’action | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| Section Numéros et intitulés du programme et de l’action | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SECTION 1. AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIRES, ÉTABLISSEMENTS ET ÉTATS D’OUTRE-MER |  |  |  |  |  |  |  |  |
 | › 832 | Avances aux collectivités et ét bli t bli t it i a ssemens pu cs, err ores, établissements et États d’outre-mer | 6.800.000 |  | 6.800.000 |  | 6.800.000 | 6.800.000 |  |
@@ -7133,7 +7133,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p255-t136 pages=255 -->
 Récapitulation des crédits par programme et titre
 
-| Section Numéro et intitulé du programme / Titre | Section Numéro et intitulé du programme / Titre | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| Section Numéro et intitulé du programme / Titre | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SECTION 1. AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIRES, ÉTABLISSEMENTS ET ÉTATS D’OUTRE-MER |  |  |  |  |  |  |  |  |  |
 | › 832 | Avances aux collectivités et ét bli t bli t it i a ssemens pu cs, err ores, établissements et États d’outre-mer | 6.800.000 |  | 6.800.000 |  | 6.800.000 |  | 6.800.000 |  |
@@ -7503,7 +7503,7 @@ Crédits demandés pour 2006
 <!-- tableau id=p268-t255 pages=268 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, |  |  |
 |  | établissements et divers organismes | 70.110.000.000 |  |
@@ -7515,7 +7515,7 @@ Autorisations d’engagement
 <!-- tableau id=p268-t394 pages=268 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, |  |  |
 |  | établissements et divers organismes | 70.110.000.000 |  |
@@ -7533,7 +7533,7 @@ Crédits de paiement
 <!-- tableau id=p269-t185 pages=269 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, |  |  |
 |  | établissements et divers organismes | 63.901.000.000 |  |
@@ -7545,7 +7545,7 @@ Autorisations d’engagement
 <!-- tableau id=p269-t324 pages=269 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, |  |  |
 |  | établissements et divers organismes | 63.901.000.000 |  |
@@ -7840,7 +7840,7 @@ Justification des prévisions de recettes de la section n° 1 : Chaque protocole
 <!-- tableau id=p280-t136 pages=280 -->
 Récapitulation des crédits par programme et action
 
-| Section Numéros et intitulés du programme et de l’action | Section Numéros et intitulés du programme et de l’action | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| Section Numéros et intitulés du programme et de l’action | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SECTION 1. PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE |  |  |  |  |  |  |  |  |
 | › 851 | Prêts à des États étrangers, de la | 90.000.000 |  | 300.000.000 |  | 105.000.000 | 150.000.000 |  |
@@ -7863,7 +7863,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p281-t136 pages=281 -->
 Récapitulation des crédits par programme et titre
 
-| Section Numéro et intitulé du programme / Titre | Section Numéro et intitulé du programme / Titre | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| Section Numéro et intitulé du programme / Titre | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SECTION 1. PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE |  |  |  |  |  |  |  |  |  |
 | › 851 | Prêts à des États étrangers, de la | 90.000.000 |  | 300.000.000 |  | 105.000.000 |  | 150.000.000 |  |
@@ -7900,7 +7900,7 @@ Récapitulation des crédits par programme et titre
 <!-- tableau id=p284-t255 pages=284 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la |  |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 300.000.000 |  |
@@ -7912,7 +7912,7 @@ Autorisations d’engagement
 <!-- tableau id=p284-t394 pages=284 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la |  |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 150.000.000 |  |
@@ -7930,7 +7930,7 @@ Crédits de paiement
 <!-- tableau id=p285-t185 pages=285 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la |  |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 90.000.000 |  |
@@ -7942,7 +7942,7 @@ Autorisations d’engagement
 <!-- tableau id=p285-t324 pages=285 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la |  |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 105.000.000 |  |
@@ -8113,7 +8113,7 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 <!-- tableau id=p292-t244 pages=292 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des |  |  |
 |  | dettes de leur pays envers la France | 314.060.000 |  |
@@ -8125,7 +8125,7 @@ Autorisations d’engagement
 <!-- tableau id=p292-t384 pages=292 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des |  |  |
 |  | dettes de leur pays envers la France | 314.060.000 |  |
@@ -8157,7 +8157,7 @@ Totaux 618.660.000
 <!-- tableau id=p293-t314 pages=293 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des |  |  |
 |  | dettes de leur pays envers la France | 618.660.000 |  |
@@ -8311,7 +8311,7 @@ La France met en œuvre des traitements de dette, en faveur des pays les moins a
 <!-- tableau id=p300-t255 pages=300 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social |  |  |
 |  | dans des États étrangers | 474.600.000 |  |
@@ -8323,7 +8323,7 @@ Autorisations d’engagement
 <!-- tableau id=p300-t394 pages=300 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social |  |  |
 |  | dans des États étrangers | 103.200.000 |  |
@@ -8355,7 +8355,7 @@ Totaux 100.000.000
 <!-- tableau id=p301-t324 pages=301 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social |  |  |
 |  | dans des États étrangers | 100.000.000 |  |
@@ -8687,7 +8687,7 @@ Totaux 9.400.000
 <!-- tableau id=p315-t398 pages=315 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de |  |  |
 |  | transport | 1.200.000 |  |
@@ -9159,7 +9159,7 @@ La loi de finances pour 2005 (article 76) a porté le découvert autorisé à 75
 <!-- tableau id=p330-t381 pages=330 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 11 | Cessions de produits aux clients relevant du ministère de la défense | 400.000.000 | 480.000.000 |
 | 12 | Cessions de produits aux autres clients | 55.500.000 | 67.000.000 |
@@ -9175,7 +9175,7 @@ Ligne 11 : la prévision de recettes est portée à 480 millions € en raison d
 <!-- tableau id=p330-t602 pages=330 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 31 | Approvisionnement en produits pétroliers | 442.000.000 | 530.500.000 |
 | › 32 | Utilisation du système d’oléoduc Donges-Metz (dépenses de fonctionnement) |  |  |
@@ -9256,7 +9256,7 @@ Le montant du découvert proposé pour 2006 s’élève à 433 millions €, qui
 <!-- tableau id=p334-t572 pages=334 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 11 | Versements en provenance des programmes ou comptes bénéficiaires, au titre de l’acquisition des instruments de couverture |  |  |
 |  | des risques |  | 390.000.000 |
@@ -9275,7 +9275,7 @@ Recettes
 <!-- tableau id=p335-t093 pages=335 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 31 | Versements aux contreparties financières, pour l’acquisition des |  |  |
 |  | instruments de couverture des risques |  | 390.000.000 |
@@ -9352,7 +9352,7 @@ Les prévisions de recettes et de dépenses pour 2006 reposent sur :
 <!-- tableau id=p338-t521 pages=338 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 11 | Cessions à des départements ministériels | 188.900.000 | 308.800.000 |
 | 12 | Vente à des clients | 96.300.000 | 9.200.000 |
@@ -9402,7 +9402,7 @@ Autres lignes : Les autres recettes, estimées à 3,5 millions € comprennent n
 <!-- tableau id=p339-t368 pages=339 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 31 | Achats de matières premières, fournitures, rechanges et sous- |  |  |
 |  | traitances | 113.200.000 | 119.100.000 |
@@ -9522,7 +9522,7 @@ Pour l’année 2006, une autorisation de 15 milliards € est proposée. Ce mon
 <!-- tableau id=p344-t344 pages=344 -->
 Recettes
 
-| Section / Numéro et intitulé de ligne | Section / Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Section / Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | SECTION 1. OPÉRATIONS RELATIVES À LA DETTE PRIMAIRE ET GESTION DE |  |  |  |
 | › LA TRÉSORERIE |  |  | 41.913.100.000 |
@@ -9559,7 +9559,7 @@ Section n° 2 : Le compte de commerce retrace enfin les recettes perçues au tit
 <!-- tableau id=p345-t234 pages=345 -->
 Dépenses
 
-| Section / Numéro et intitulé de ligne | Section / Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Section / Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | SECTION 1. OPÉRATIONS RELATIVES À LA DETTE PRIMAIRE ET GESTION DE |  |  |  |
 | LA TRÉSORERIE |  |  | 41.913.100.000 |
@@ -9669,7 +9669,7 @@ Critères d’éligibilité : Toute entreprise du secteur ayant un projet de dé
 <!-- tableau id=p348-t534 pages=348 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 10 | Recettes |  |  |
 | Totaux |  |  |  |
@@ -9688,7 +9688,7 @@ Les demandes de constat d’insuccès acceptées en 2004 par la commission conce
 <!-- tableau id=p349-t136 pages=349 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 30 | Dépenses |  |  |
 | Totaux |  |  |  |
@@ -9754,7 +9754,7 @@ L’objet du compte a été défini à la page précédente ; actuellement, il n
 <!-- tableau id=p352-t258 pages=352 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 11 | Liquidation d’établissements publics |  |  |
 | › 12 | Liquidation d’organismes para-administratifs ou professionnels |  |  |
@@ -9771,7 +9771,7 @@ Les recettes encore constatées sur le compte, qui correspondent au recouvrement
 <!-- tableau id=p352-t482 pages=352 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 31 | Liquidation d’établissements publics |  |  |
 | 32 | Liquidation d’organismes para-administratifs ou professionnels |  |  |
@@ -9845,7 +9845,7 @@ L’autorisation de découvert sur le compte a été portée à 3 millions € e
 <!-- tableau id=p354-t543 pages=354 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 11 | Produit des opérations d’édition et de diffusion des études, documents |  |  |
 |  | et publications | 12.969.000 | 13.000.000 |
@@ -9866,7 +9866,7 @@ Les recettes commerciales pour 2006 seraient en légère baisse ; cette prévisi
 <!-- tableau id=p355-t148 pages=355 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 31 | Dépenses liées à l’activité industrielle et commerciale de la |  |  |
 |  | Documentation française | 7.820.000 | 7.700.000 |
@@ -9957,7 +9957,7 @@ Ces subdivisions ont été décrites plus haut, sous la rubrique « Objet ».
 <!-- tableau id=p359-t285 pages=359 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 11 | Ventes mobilières | 12.000.000 | 14.000.000 |
 | 12 | Exercice du droit de préemption |  |  |
@@ -10022,7 +10022,7 @@ Ces recettes sont essentiellement constituées par le prix de cession des biens 
 <!-- tableau id=p361-t093 pages=361 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 31 | Ventes mobilières | 10.000.000 | 13.500.000 |
 | 32 | Exercice du droit de préemption |  |  |
@@ -10156,7 +10156,7 @@ L’évaluation de 2005 est reconduite en 2006 en raison de l’hypothèse de st
 <!-- tableau id=p366-t093 pages=366 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 31 | Équipement | 18.000.000 | 18.000.000 |
 | 32 | Achats de matières premières | 322.500.000 | 320.000.000 |
@@ -10249,7 +10249,7 @@ L’autorisation de découvert est fixée à 609.800 €, comme en loi de financ
 <!-- tableau id=p368-t388 pages=368 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 11 | Versements des services du ministère de la justice | 10.800.000 | 10.800.000 |
 | 12 | Versements d’autres administrations, collectivités, organismes et |  |  |
@@ -10278,7 +10278,7 @@ Ligne n° 13 : Le SEP-RIEP a initié fin 2004 une phase d'analyse de la clientè
 <!-- tableau id=p369-t276 pages=369 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 31 | Achats | 7.375.000 | 7.158.500 |
 | 32 | Entretien et fonctionnement des ateliers | 2.800.000 | 2.811.000 |
@@ -10407,7 +10407,7 @@ La création du compte d'émission des monnaies métalliques, par la loi de fina
 <!-- tableau id=p374-t304 pages=374 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 10 | Recettes | 1.098.000.000 | 847.300.000 |
 | Totaux |  | 1.098.000.000 | 847.300.000 |
@@ -10428,7 +10428,7 @@ Le compte recevait également jusqu'en 2005 le produit des ventes, au poids du m
 <!-- tableau id=p374-t584 pages=374 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 30 | Dépenses | 993.000.000 | 800.100.000 |
 | Totaux |  | 993.000.000 | 800.100.000 |
@@ -10553,7 +10553,7 @@ Le solde consolidé des deux sections du compte présente l'évolution de la cr�
 <!-- tableau id=p378-t482 pages=378 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 10 | Recettes |  |  |
 | Totaux |  |  |  |
@@ -10564,7 +10564,7 @@ Recettes
 <!-- tableau id=p378-t613 pages=378 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 30 | Dépenses |  |  |
 | Totaux |  |  |  |
@@ -10635,7 +10635,7 @@ En revanche, notamment en cas de dépréciation de l'euro contre DTS, il est né
 <!-- tableau id=p380-t456 pages=380 -->
 Recettes
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 10 | Recettes |  | 30.000.000 |
 | Totaux |  |  | 30.000.000 |
@@ -10648,7 +10648,7 @@ Le compte retrace les recettes liées à des bénéfices constatés dans les éc
 <!-- tableau id=p380-t631 pages=380 -->
 Dépenses
 
-| Numéro et intitulé de ligne | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
+| Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
 | 30 | Dépenses |  | 30.000.000 |
 | Totaux |  |  | 30.000.000 |

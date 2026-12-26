@@ -5320,7 +5320,7 @@ En 2010, le PIB est estimé à 1 937,261 Md€, une DIRDE atteignant la cible de
 <!-- entete-page: 226 COUR DES COMPTES -->
 
 <!-- tableau id=p226-t173 pages=226 -->
-| À partir des données 2010 SD En milliards d’euros | À partir des données 2010 SD En milliards d’euros | Total | entreprises ayant des dépenses éligibles au CIR* < 100M€ | entreprises ayant des dépenses éligibles au CIR* > 100M€ |
+| À partir des données 2010 SD En milliards d’euros | + | Total | entreprises ayant des dépenses éligibles au CIR* < 100M€ | entreprises ayant des dépenses éligibles au CIR* > 100M€ |
 | --- | --- | --- | --- | --- |
 | Estimations à partir du PIB 2010, sous | DIRDE cible 1,6% | 31,0 | 18,2 | 12,8 |
 |  | Créance de |  |  |  |

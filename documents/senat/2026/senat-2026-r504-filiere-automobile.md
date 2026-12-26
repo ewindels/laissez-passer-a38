@@ -2072,7 +2072,7 @@ La stratégie de l’État vis-à-vis de la filière automobile pâtit d’un ma
 <!-- tableau id=p132-t150 pages=132 -->
 Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur la période 2018-2024 (en Md€)
 
-| Dispositif | Dispositif | Montant |
+| Dispositif | + | Montant |
 | --- | --- | --- |
 |  | Prime à la conversion | 2,97 |
 |  | Bonus écologique | 6,15 |
@@ -2231,7 +2231,7 @@ UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 <!-- tableau id=p139-t212 pages=139 -->
 Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leasing social et la prime à la conversion et recettes liées au malus de 2018 à 2024 (M€)
 
-| Total 2018-2024 (en M€) | Total 2018-2024 (en M€) | LFI | Exécution | Différence |
+| Total 2018-2024 (en M€) | + | LFI | Exécution | Différence |
 | --- | --- | --- | --- | --- |
 |  | Prime à la conversion | 2319 | 2 970 | 651 |
 | › Dépenses | Bonus | 4555 | 6 150 | 1 595 |

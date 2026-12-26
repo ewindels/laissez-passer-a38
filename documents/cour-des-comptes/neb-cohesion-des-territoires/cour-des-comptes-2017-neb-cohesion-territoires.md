@@ -423,7 +423,7 @@ Malgré une sous-budgétisation initiale, la LFR n’ouvre donc qu’un montant 
 <!-- tableau id=p025-t125 pages=25 -->
 Tableau n° 3 : Le financement des aides au logement en 2017
 
-| Exécution provisoire 201754 | Exécution provisoire 201754 | En M€ |
+| Exécution provisoire 201754 | + | En M€ |
 | --- | --- | --- |
 | Prévisions sur les prestations | APL | 8 430 |
 |  | ALS | 5 220 |

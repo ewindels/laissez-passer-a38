@@ -131,7 +131,7 @@ L’année 2011 se traduira par la poursuite des efforts de rationalisation et d
 <!-- tableau id=p009-t137 pages=9 -->
 ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
+| Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 307 | Administration territoriale | 1 680 257 858 | 1 654 089 918 | 1 673 208 410 | 1 650 645 831 | 1 673 649 438 | 1 654 345 459 |
 | 232 | Vie politique, cultuelle et associative | 190 913 336 | 184 619 928 | 438 076 030 | 436 051 622 | 158 649 620 | 158 649 620 |
@@ -185,7 +185,7 @@ Indicateur 307-2.2 : Délais moyens de délivrance des titres
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 307 | Administration territoriale | 1 733 058 454 | 1 680 257 858 | 58 614 560 | 1 733 527 409 | 1 654 089 918 | 58 614 560 |
 | › 01 | Coordination de la sécurité des personnes et des biens | 256 500 799 | 256 777 668 |  | 256 566 899 | 252 716 401 |  |
@@ -430,7 +430,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 256 777 668 | 252 716 401 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 651 202 929 | 640 338 394 |
@@ -795,7 +795,7 @@ Source de données : Préfectures / SDAT Cet indicateur mesure le nombre total d
 <!-- tableau id=p032-t221 pages=32 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 228 851 672 | 27 925 996 | 256 777 668 | 228 851 672 | 23 864 729 | 252 716 401 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 571 348 712 | 79 854 217 | 651 202 929 | 571 348 712 | 68 989 682 | 640 338 394 |
@@ -1035,7 +1035,7 @@ Au sein des préfectures chef-lieu de région, y compris l’Île-de-France, 918
 <!-- tableau id=p035-t199 pages=35 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 4 531 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 11 319 |
@@ -1923,7 +1923,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p059-t254 pages=59 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 |  |
 | 02 | Organisation des élections | 15 097 700 | 76 267 400 | 4 040 000 | 8 031 000 | 103 436 100 |  |
@@ -1938,7 +1938,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p059-t438 pages=59 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 76 000 000 | 76 000 000 |  |
 | 02 | Organisation des élections | 15 097 700 | 76 267 400 | 1 921 000 | 8 031 000 | 101 317 100 |  |
@@ -1958,7 +1958,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p060-t255 pages=60 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 |  |
 | 02 | Organisation des élections | 32 800 000 | 133 769 131 | 1 000 000 | 16 000 000 | 183 569 131 |  |
@@ -1973,7 +1973,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p060-t438 pages=60 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 76 000 000 | 76 000 000 |  |
 | 02 | Organisation des élections | 32 800 000 | 134 157 115 | 2 500 000 | 16 000 000 | 185 457 115 |  |
@@ -2018,7 +2018,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p062-t236 pages=62 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Financement des partis | 80 264 408 | 76 000 000 |
 | 02 | Organisation des élections | 103 436 100 | 101 317 100 |
@@ -2227,7 +2227,7 @@ Commentaires : Les demandes d’approbation ministérielle de modifications appo
 <!-- tableau id=p069-t221 pages=69 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  | 80 264 408 | 80 264 408 |  | 76 000 000 | 76 000 000 |
 | 02 | Organisation des élections | 15 097 700 | 88 338 400 | 103 436 100 | 15 097 700 | 86 219 400 | 101 317 100 |
@@ -2301,7 +2301,7 @@ Leur nombre varie en fonction du surcroît d’activité de la commission, essen
 <!-- tableau id=p070-t661 pages=70 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 03 | Commission nationale des comptes de campagne et des financements politiques | 41 |
 | Total |  | 41 |
@@ -2842,7 +2842,7 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 <!-- tableau id=p087-t254 pages=87 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 25 666 445 | 10 024 700 |  | 35 691 145 | 105 000 |
 | 02 | Expertise, audit, prévision, études | 10 812 716 | 2 760 000 |  | 13 572 716 |  |
@@ -2858,7 +2858,7 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 <!-- tableau id=p087-t450 pages=87 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 25 666 445 | 10 024 700 |  | 35 691 145 | 105 000 |
 | 02 | Expertise, audit, prévision, études | 10 812 716 | 2 760 000 |  | 13 572 716 |  |
@@ -2879,7 +2879,7 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 <!-- tableau id=p088-t255 pages=88 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 21 811 913 | 10 369 485 |  |  | 32 181 398 | 155 000 |
 | 02 | Expertise, audit, prévision, études | 9 735 125 | 2 908 809 |  |  | 12 643 934 |  |
@@ -2895,7 +2895,7 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 <!-- tableau id=p088-t451 pages=88 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 21 811 913 | 10 385 920 |  |  | 32 197 833 | 155 000 |
 | 02 | Expertise, audit, prévision, études | 9 735 125 | 2 913 419 |  |  | 12 648 544 |  |
@@ -2942,7 +2942,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p090-t236 pages=90 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | État-major | 35 691 145 | 35 691 145 |
 | 02 | Expertise, audit, prévision, études | 13 572 716 | 13 572 716 |
@@ -3186,7 +3186,7 @@ Source des données : MIOMCT / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC, BAIGN) et le 
 <!-- tableau id=p099-t221 pages=99 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 25 666 445 | 10 024 700 | 35 691 145 | 25 666 445 | 10 024 700 | 35 691 145 |
 | 02 | Expertise, audit, prévision, études | 10 812 716 | 2 760 000 | 13 572 716 | 10 812 716 | 2 760 000 | 13 572 716 |
@@ -3288,7 +3288,7 @@ Les effectifs mentionnés dans la rubrique « services régionaux » corresponde
 <!-- tableau id=p101-t225 pages=101 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | État-major | 357 |
 | 02 | Expertise, audit, prévision, études | 75 |

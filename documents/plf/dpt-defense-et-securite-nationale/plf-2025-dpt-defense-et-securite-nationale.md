@@ -320,7 +320,7 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p016-t189 pages=16 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits et de certaines prestations versées aux orphelins de guerre Bénéficiaires 2023 : 1178316 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1934 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-4° (a, b, c, d et e), 81-12° | 93 | 92 | 90 |
 | 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat Bénéficiaires 2023 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2000 - Dernière modification : 2010 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-17°, DM | 98 | 105 | 105 |
@@ -3023,7 +3023,7 @@ Dans un contexte d’accroissement des menaces sur les systèmes d’information
 <!-- tableau id=p107-t756 pages=107 -->
 Les dépenses de Tracfin sont imputées sur l’action n° 2 « Expertise, audit, évaluation et contrôle ».
 
-| Exécution 2023 | Exécution 2023 | LFI + LFR 2024 | LFI + LFR 2024 | PLF 2025 | PLF 2025 |
+| Exécution 2023 | + | LFI + LFR 2024 | LFI + LFR 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | Crédits de paiement |
 <!-- /tableau -->

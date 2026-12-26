@@ -12216,7 +12216,7 @@ A. AUDITIONS RÉALISÉES
 Ces entités et personnes ont été entendues au cours de 94 auditions. Les captations audio ou vidéo et les synthèses de chaque audition ont été publiées, avec l’accord des auditionnés, sur le site culture-acte2.fr.
 
 <!-- tableau id=p497-t344 pages=497 -->
-| Entité ou personnalité auditionnée | Entité ou personnalité auditionnée | Date | Format |
+| Entité ou personnalité auditionnée | + | Date | Format |
 | --- | --- | --- | --- |
 | ACCEN (Assemblée pour la culture et la création à l’ère du numérique) | - Patrick BÉZIER, directeur général du groupe Audiens - Léonidas KALOGEROPOULOS, fondateur et directeur du cabinet de lobbying Médiation & Arguments, conseil du groupe Audiens | 05/10/2012 | audio |
 | › ADAGP (Société des auteurs dans les arts graphiques et plastiques) | - Meret MEYER, vice-présidente du conseil d'administration et présidente du Comité Marc Chagall - Marie-Anne FERRY-FALL, directrice générale - Thierry MAILLARD, directeur juridique | 07/12/2012 | audio |

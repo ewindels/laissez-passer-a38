@@ -2756,7 +2756,7 @@ Les dépenses d’investissement s’élèvent à 3,07 M€ en AE et 3,17 M€ e
 - Crédits centraux : 3,06 M€ en AE et 3,16 M€ en CP
 
 <!-- tableau id=p083-t166 pages=83 -->
-| Bénéficiaires / projet (en €) | Bénéficiaires / projet (en €) | PAP 2016 › AE=CP | RAP 2016 › AE | RAP 2016 › CP |
+| Bénéficiaires / projet (en €) | + | PAP 2016 › AE=CP | RAP 2016 › AE | RAP 2016 › CP |
 | --- | --- | --- | --- | --- |
 | Patrimoine monumental | Direction générale des patrimoines (service du patrimoine) | 158 625 | 665 000 | 665 000 |
 | Musées | Réunion des musées nationaux (pour le compte des musées nationaux et SCN) | 1 207 965 | 1 140 213 | 1 140 213 |
@@ -2824,7 +2824,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- tableau id=p084-t453 pages=84 -->
 Les dotations en fonds propres s'élèvent à 3,05 M€ en AE=CP.
 
-| Bénéficiaires / projets (en €) | Bénéficiaires / projets (en €) | PAP 2016 › AE=CP | RAP 2016 › AE=CP |
+| Bénéficiaires / projets (en €) | + | PAP 2016 › AE=CP | RAP 2016 › AE=CP |
 | --- | --- | --- | --- |
 | Patrimoine monumental | Centre des monuments nationaux (CMN) | 205 000 | 340 962 |
 | Architecture | Cité de l'architecture et du patrimoine (CAPA) | 125 000 | 137 001 |

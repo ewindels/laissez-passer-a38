@@ -121,7 +121,7 @@ sociale est la simplification des procédures en la matière. La convention d’
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FINANCEMENT »
 
 <!-- tableau id=p009-t170 pages=9-11 -->
-| Partie II - Objectifs / résultats | Partie II - Objectifs / résultats | Cibles | Producteurs techniques | Responsables administratifs portantles politiques à | Page |
+| Partie II - Objectifs / résultats | + | Cibles | Producteurs techniques | Responsables administratifs portantles politiques à | Page |
 | --- | --- | --- | --- | --- | --- |
 | Objectif | Indicateurs |  |  |  |  |
 | › |  |  |  | titre principal |  |
@@ -1258,7 +1258,7 @@ Finalité : le suivi du montant de la dette sociale portée par la CADES permet 
 <!-- tableau id=p058-t275 pages=58 -->
 Résultats :
 
-| Année | Année | 2004 | 2005 | 2006 | 2007 | 2008 (p) |  | Objectif |
+| Année | + | 2004 | 2005 | 2006 | 2007 | 2008 (p) |  | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dette portée par la CADES | en Md d'euros | 92,4 | 102,0 | 107,7 | 107,6 | 107,6 |  |  |
 | › | en pts de PIB | 5,6 | 6,0 | 6,0 | 5,7 | 5,5 |  |  |
@@ -1284,7 +1284,7 @@ Finalité : les ressources propres de la CADES, et en tout premier lieu la CRDS 
 <!-- tableau id=p059-t276 pages=59 -->
 Résultats :
 
-| Année | Année | 2004 | 2005 | 2006 | 2007 | 2008 (p) | Objectif |
+| Année | + | 2004 | 2005 | 2006 | 2007 | 2008 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rendement de la CRDS | en Md€ | 4,9 | 5,2 | 5,5 | 5,7 | 6,0 |  |
 | Intérêts |  |  |  |  |  |  |  |

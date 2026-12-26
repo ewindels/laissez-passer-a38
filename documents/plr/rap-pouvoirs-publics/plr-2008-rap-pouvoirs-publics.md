@@ -224,7 +224,7 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 L'utilisation de la dotation de la chaîne parlementaire et les résultats des sociétés de programme La Chaîne Parlementaire - Assemblée nationale et Public Sénat pour l'année 2008 sont développés, respectivement, dans les rapports d'information des commissions spéciales chargées de vérifier et d'apurer les comptes de l'Assemblée nationale et du Sénat.
 
 <!-- tableau id=p020-t265 pages=20 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Dotation 2008 | Crédits ouverts | Dépenses constatées |
+| Numéro et intitulé de l’action | + | Dotation 2008 | Crédits ouverts | Dépenses constatées |
 | --- | --- | --- | --- | --- |
 | 01 | La Chaîne Parlementaire – Assemblée nationale | 14 000 000 | 14 000 000 | 14 000 000 |
 | 02 | Public Sénat | 14 595 000 | 14 595 000 | 14 595 000 |

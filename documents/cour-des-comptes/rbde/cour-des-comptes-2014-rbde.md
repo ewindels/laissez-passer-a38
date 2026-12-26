@@ -3411,7 +3411,7 @@ LES DEPENSES DE L’ETAT EN 2014 135
 <!-- tableau id=p135-t203 pages=135 -->
 schémas d’emplois
 
-| Exemples de mission* | Exemples de mission* | Schémas d’emplois › LFI | Schémas d’emplois › Exécution | Schémas d’emplois › Écart |
+| Exemples de mission* | + | Schémas d’emplois › LFI | Schémas d’emplois › Exécution | Schémas d’emplois › Écart |
 | --- | --- | --- | --- | --- |
 |  | Enseignement scolaire | 8 804 | 8 720 | -84 |
 |  | Justice | 555 | 744 | \+189 |
@@ -3979,7 +3979,7 @@ En 2014, l’abaissement des plafonds, s’il a respecté l’objectif de la LPF
 <!-- tableau id=p152-t626 pages=152 -->
 Tableau n° 49 :  évolution triennale des plafonds des taxes affectées
 
-| En M€ | En M€ | 2013 | 2014 | 2015 |
+| En M€ | + | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 | LPFP | Cible de baisse des plafonds depuis 2012 | 191 | 265 | 465 |
 |  | Cible de baisse des plafonds d’une année sur l’autre | n.c | 74 | 200 |
@@ -5665,7 +5665,7 @@ montant total de 1,5 M€ :
 <!-- tableau id=p234-t196 pages=234 -->
 Annexe n° 7 : les principales dépenses d’intervention
 
-| Programmes | Programmes |  | Principal dispositif | Mission | Mission |  | Exéc. › 2013 |  | Exéc. › 2014 |  | 2014/2013 en % |
+| Programmes | + |  | Principal dispositif | Mission | Mission |  | Exéc. › 2013 |  | Exéc. › 2014 |  | 2014/2013 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Handicap et dépendance |  | AAH |  |  | Solidarité, insertion et égalité des chances | 8,16 |  | 8,48 |  | \+3,9 % |  |
 | Aide à l’accès au logement – Prévention de l’exclusion |  | APL |  |  | Égalité des territoires, ville et logement | 6,03 |  | 6,11 |  | \+1,2 % |  |

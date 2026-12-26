@@ -107,7 +107,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 | Charge de la dette et trésorerie de l’État (crédits évaluatifs) | 39 191 000 000 | 40 796 000 000 |  | 39 191 000 000 | 40 796 000 000 |  |
 | › 01 | Dette négociable | 39 185 000 000 | 40 790 000 000 |  | 39 185 000 000 | 40 790 000 000 |  |
@@ -238,7 +238,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p014-t254 pages=14 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 40 790 000 000 |  |
 | 02 | Dette non négociable | 6 000 000 |  |
@@ -251,7 +251,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p014-t397 pages=14 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 40 790 000 000 |  |
 | 02 | Dette non négociable | 6 000 000 |  |
@@ -269,7 +269,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p015-t255 pages=15 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 39 185 000 000 |  |
 | 02 | Dette non négociable | 6 000 000 |  |
@@ -282,7 +282,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p015-t397 pages=15 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 39 185 000 000 |  |
 | 02 | Dette non négociable | 6 000 000 |  |
@@ -300,7 +300,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 38 936 580 280 | 38 936 580 280 |
 | 02 | Dette non négociable | 9 235 925 | 9 235 925 |
@@ -313,7 +313,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- tableau id=p016-t397 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 38 936 580 280 | 38 936 580 280 |
 | 02 | Dette non négociable | 9 235 925 | 9 235 925 |
@@ -348,7 +348,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t236 pages=18 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 40 790 000 000 | 40 790 000 000 |
 | 02 | Dette non négociable | 6 000 000 | 6 000 000 |
@@ -957,7 +957,7 @@ Système de documentation et d’information
 <!-- tableau id=p048-t221 pages=48 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dette négociable |  | 40 790 000 000 | 40 790 000 000 |  | 40 790 000 000 | 40 790 000 000 |
 | 02 | Dette non négociable |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
@@ -1674,7 +1674,7 @@ La concurrence internationale se manifeste directement entre entreprises, mais �
 <!-- tableau id=p066-t254 pages=66 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 2 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 24 350 000 |  |
@@ -1695,7 +1695,7 @@ La concurrence internationale se manifeste directement entre entreprises, mais �
 <!-- tableau id=p066-t537 pages=66 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 2 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 24 350 000 |  |
@@ -1721,7 +1721,7 @@ La concurrence internationale se manifeste directement entre entreprises, mais �
 <!-- tableau id=p067-t255 pages=67 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 5 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 24 000 000 |  |
@@ -1741,7 +1741,7 @@ La concurrence internationale se manifeste directement entre entreprises, mais �
 <!-- tableau id=p067-t517 pages=67 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 5 500 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 24 000 000 |  |
@@ -1766,7 +1766,7 @@ La concurrence internationale se manifeste directement entre entreprises, mais �
 <!-- tableau id=p068-t255 pages=68 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  |  |
 | 02 | Soutien au domaine social, logement, santé | 1 168 200 | 1 168 200 |
@@ -1786,7 +1786,7 @@ La concurrence internationale se manifeste directement entre entreprises, mais �
 <!-- tableau id=p068-t517 pages=68 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  |  |
 | 02 | Soutien au domaine social, logement, santé | 1 168 200 | 1 168 200 |
@@ -1826,7 +1826,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p070-t236 pages=70 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 2 500 000 | 2 500 000 |
 | 02 | Soutien au domaine social, logement, santé | 24 350 000 | 24 350 000 |
@@ -2082,7 +2082,7 @@ Précisions méthodologiques : Rapport entre la somme des chiffres d’affaires 
 <!-- tableau id=p081-t221 pages=81 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 2 500 000 | 2 500 000 |  | 2 500 000 | 2 500 000 |
 | 02 | Soutien au domaine social, logement, santé |  | 24 350 000 | 24 350 000 |  | 24 350 000 | 24 350 000 |
@@ -2498,7 +2498,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p095-t254 pages=95 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement |  | 1 122 000 000 | 1 122 000 000 |  |
 | 02 | Instruments de financement du logement | 1 971 000 | 4 829 000 | 6 800 000 |  |
@@ -2510,7 +2510,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p095-t392 pages=95 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement |  | 1 122 000 000 | 1 122 000 000 |  |
 | 02 | Instruments de financement du logement | 1 971 000 | 4 829 000 | 6 800 000 |  |
@@ -2527,7 +2527,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p096-t255 pages=96 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 143 231 000 |  |
 | 02 | Instruments de financement du logement | 5 769 000 |  |
@@ -2539,7 +2539,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p096-t393 pages=96 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 143 231 000 |  |
 | 02 | Instruments de financement du logement | 5 769 000 |  |
@@ -2556,7 +2556,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p097-t255 pages=97 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 641 346 | 1 410 352 695 | 1 410 994 041 |
 | 02 | Instruments de financement du logement | 215 928 | 8 790 032 | 9 005 960 |
@@ -2568,7 +2568,7 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- tableau id=p097-t393 pages=97 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 641 346 | 1 410 352 695 | 1 410 994 041 |
 | 02 | Instruments de financement du logement | 215 928 | 8 790 032 | 9 005 960 |
@@ -2604,7 +2604,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p099-t321 pages=99-102 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 100112 | Déduction des cotisations versées au titre de l’épargne individuelle et facultative : PERP et produits assimilés (PREFON, COREM et CGOS) (Impôt sur le revenu) | 490 | 380 | 400 |
@@ -2723,7 +2723,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p102-t321 pages=102 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 120508 | Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire | _ | ε | ε |
@@ -2743,7 +2743,7 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 <!-- tableau id=p103-t236 pages=103 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 122 000 000 | 1 122 000 000 |
 | 02 | Instruments de financement du logement | 6 800 000 | 6 800 000 |
@@ -2960,7 +2960,7 @@ Précisions méthodologiques : Source des données : Rapport annuel de la CDC. M
 <!-- tableau id=p112-t221 pages=112 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement |  | 1 122 000 000 | 1 122 000 000 |  | 1 122 000 000 | 1 122 000 000 |
 | 02 | Instruments de financement du logement |  | 6 800 000 | 6 800 000 |  | 6 800 000 | 6 800 000 |
@@ -3347,7 +3347,7 @@ La participation de l’État au financement de majoration de rentes viagères e
 <!-- tableau id=p125-t254 pages=125 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 227 000 000 |  |
 | Totaux |  | 227 000 000 |  |
@@ -3358,7 +3358,7 @@ La participation de l’État au financement de majoration de rentes viagères e
 <!-- tableau id=p125-t380 pages=125 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 227 000 000 |  |
 | Totaux |  | 227 000 000 |  |
@@ -3374,7 +3374,7 @@ La participation de l’État au financement de majoration de rentes viagères e
 <!-- tableau id=p126-t255 pages=126 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 230 000 000 |  |
 | Totaux |  | 230 000 000 |  |
@@ -3385,7 +3385,7 @@ La participation de l’État au financement de majoration de rentes viagères e
 <!-- tableau id=p126-t380 pages=126 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 230 000 000 |  |
 | Totaux |  | 230 000 000 |  |
@@ -3401,7 +3401,7 @@ La participation de l’État au financement de majoration de rentes viagères e
 <!-- tableau id=p127-t255 pages=127 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 233 297 509 | 233 297 509 |
 | Totaux |  | 233 297 509 | 233 297 509 |
@@ -3412,7 +3412,7 @@ La participation de l’État au financement de majoration de rentes viagères e
 <!-- tableau id=p127-t380 pages=127 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 233 297 509 | 233 297 509 |
 | Totaux |  | 233 297 509 | 233 297 509 |
@@ -3444,7 +3444,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p129-t236 pages=129 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 227 000 000 | 227 000 000 |
 | Totaux |  | 227 000 000 | 227 000 000 |
@@ -3484,7 +3484,7 @@ Caisse Nationale de Prévoyance (CNP) et les caisses mutualistes et 80 % pour le
 <!-- tableau id=p132-t221 pages=132 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères |  | 227 000 000 | 227 000 000 |  | 227 000 000 | 227 000 000 |
 | Totaux |  |  | 227 000 000 | 227 000 000 |  | 227 000 000 | 227 000 000 |

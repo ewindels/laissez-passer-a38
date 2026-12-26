@@ -4376,7 +4376,7 @@ Les dépenses de personnel forment, logiquement pour un secteur de service, 74% 
 <!-- tableau id=p107-t067 pages=107 -->
 Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des branches du régime général
 
-| Les délais de traitement | Les délais de traitement | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
+| Les délais de traitement | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maladie | Délais de remboursement aux assurés (en jours calendaires) de 90% des feuilles de soins électroniques | 6,5 | 6,6 | 6,7 | 6,5 | 6,5 | 6,4 | 6,4 |
 | Famille | Délai de traitement des pièces relatives aux minima sociaux traitées dans un délai inférieur à 10 jours ouvrés (en %) | 93,2 | 96,6 | 95,2 | 92 | 94 | 95 | 93,1 |
@@ -11576,7 +11576,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
 <!-- tableau id=p281-t457 pages=281 -->
 Tableau 5● Taux de cotisations applicables avant et après la fusion des deux régimes
 
-| Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | Taux des cotisations |
+| Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | + | Taux des cotisations |
 | --- | --- | --- |
 | Régime ARRCO - salarié non cadre et cadre Régime ARRCO - salarié non cadre | Revenu dans la limite de 1 PSS Revenu compris entre 1 et 3 PSS | 4,65%* 3,10%* 12,15%** 8,10%** |
 | › Régime AGIRC - salarié cadre | Revenu compris entre 1 et 4 PSS Revenu compris entre 4 et 8 PSS | 12,75%* 7,80%* 12,75%* 7,80%* |

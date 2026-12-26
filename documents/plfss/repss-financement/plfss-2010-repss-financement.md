@@ -209,7 +209,7 @@ Le dernier axe majeur structurant le programme est l’amélioration de l’effi
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FINANCEMENT »
 
 <!-- tableau id=p010-t170 pages=10-12 -->
-| Partie II - Objectifs / résultats | Partie II - Objectifs / résultats | Cibles | Producteurs techniques | Responsables administratifs portantles politiques à | Page |
+| Partie II - Objectifs / résultats | + | Cibles | Producteurs techniques | Responsables administratifs portantles politiques à | Page |
 | --- | --- | --- | --- | --- | --- |
 | Objectif | Indicateurs |  |  |  |  |
 | › |  |  |  | titre principal |  |
@@ -1640,7 +1640,7 @@ Source : DSS. (p) : montant prévisionnel. Fin 2008, la dette sociale s’éleva
 En application de la loi organique du 2 août 2005, toute nouvelle opération de reprise de dette par la CADES doit être accompagnée par une augmentation des recettes de cette caisse permettant de ne pas accroître la durée d’amortissement de la dette sociale. Pour satisfaire à cette exigence, une recette complémentaire correspondant à une fraction de 0,2 point de CSG attribuée au Fonds de solidarité vieillesse (FSV) a été affectée à la CADES pour financer la nouvelle reprise de dettes de 27 Md€ votée en LFSS pour 2009 (article 10). En conséquence, la dette restant à amortir s’élèverait désormais à 91,9 Md€ à fin 2009 (sous-indicateur n° 1), sans pour autant déstabiliser le ratio dette amortie/ressources affectées (sous-indicateur n° 2). Les perspectives d’extinction de la dette restent stables autour de 2021 (sous-indicateur n° 3). 1er sous-indicateur : Montant de la dette reprise par la CADES et montant restant à amortir (en Md€ et en points de PIB). Finalité : le suivi du montant de la dette sociale portée par la CADES permet d’apprécier l’évolution du niveau d’endettement de la sécurité sociale, pour la part de la dette sociale dont le financement est assuré en recourant à des emprunts à moyen et long termes. Résultats :
 
 <!-- tableau id=p069-t387 pages=69 -->
-| Année | Année | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 (p) | Objectif |
+| Année | + | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dette portée par | en Md d'euros | 92,4 | 102,0 | 107,7 | 107,6* | 117,6 | 134,6 |  |
 | la CADES | en pts de PIB | 5,6 | 6,0 | 6,0 | 5,7 | 6,0 | 6,7 |  |
@@ -1659,7 +1659,7 @@ En application de la loi organique du 2 août 2005, toute nouvelle opération de
 2ème sous-indicateur : Amortissements annuels et intérêts versés par la CADES. Finalité : les ressources propres de la CADES, à savoir la CRDS qui lui est intégralement affectée et, depuis 2009, 0,2 point de CSG, lui permettent d’une part de payer les intérêts dus sur la dette reprise et, d’autre part, d’amortir progressivement le principal. Cet indicateur a pour objet d’apprécier l’effectivité de l’amortissement de la dette sociale, en rapprochant les montants amortis au cours d’un exercice et le montant des intérêts versés par la CADES au cours du même exercice. Résultats :
 
 <!-- tableau id=p070-t274 pages=70 -->
-| Année | Année | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 (p) | Objectif |
+| Année | + | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des ressources affectées | en Md€ | 4,9 | 5,2 | 5,5 | 5,7 | 6,0 | 8,0 |  |
 | Intérêts versés par la CADES | en Md€ | 1,6 | 2,5 | 2,7 | 3,1 | 3,1 | 3,0 |  |

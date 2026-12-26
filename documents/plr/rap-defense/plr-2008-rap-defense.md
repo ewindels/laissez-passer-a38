@@ -401,7 +401,7 @@ Le programme 144 contribue directement aux quatre premiers, la maîtrise de l'in
 <!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI 2008 |  | 5 098 593 |  |  |  | 5 098 593 | 5 098 593 |
 | + |  | Consommation 2008 |  | 3 248 407 | 297 549 |  |  | 3 545 956 |  |
@@ -442,7 +442,7 @@ Le programme 144 contribue directement aux quatre premiers, la maîtrise de l'in
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI 2008 |  | 3 700 000 |  |  |  | 3 700 000 | 3 700 000 |
 | + |  | Consommation 2008 |  | 3 154 972 | 0 |  |  | 3 154 972 |  |
@@ -485,7 +485,7 @@ Le programme 144 contribue directement aux quatre premiers, la maîtrise de l'in
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI 2007 |  | 3 842 379 |  |  |  | 3 842 379 | 3 842 379 |
 | + |  | Consommation 2007 |  | 3 497 599 |  |  |  |  | 3 497 599 |
@@ -523,7 +523,7 @@ Le programme 144 contribue directement aux quatre premiers, la maîtrise de l'in
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI 2007 |  | 3 742 379 |  |  |  | 3 742 379 | 3 742 379 |
 | + |  | Consommation 2007 |  | 3 242 332 |  |  |  |  | 3 242 332 |
@@ -563,7 +563,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p020-t377 pages=20 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Analyse stratégique | 3 708 969 |
 | 02 | Prospective des systèmes de forces | 40 358 318 |
@@ -745,7 +745,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 3 545 956 | 3 154 972 | 35 353 205 | 3 708 969 | 39 143 617 |
 | 02 | Prospective des systèmes de forces | 38 702 279 | 39 300 410 | 44 098 281 | 40 358 318 | 47 391 026 |
@@ -1013,7 +1013,7 @@ Le contrôle des transferts des biens et des technologies est un enjeu essentiel
 <!-- tableau id=p032-t221 pages=32 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI |  | 5 098 593 | 5 098 593 |  | 3 700 000 | 3 700 000 |
 | + |  | Consommation |  | 3 545 956 | 3 545 956 |  | 3 154 972 | 3 154 972 |
@@ -1271,7 +1271,7 @@ Le calcul du glissement-vieillesse-technicité (GVT) fait actuellement l’objet
 <!-- tableau id=p037-t281 pages=37 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 02 | Prospective des systèmes de forces | 240 | 213 |
@@ -1460,7 +1460,7 @@ H LPM
 <!-- tableau id=p041-t560 pages=41 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PAP 2008 (a) | 1 481,0 | 956,0 | 2 437,0 |
 | › | RAP 2008 (b) | 1 508,2 | 904,1 | 2 412,3 |
@@ -1888,7 +1888,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p050-t553 pages=50 -->
 BILAN FIN 2008   (en M€)
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement | 2008 | Total |  |  |  |  |  |
+| Engagements | + | Reste à payer fin 2007* | Engagement | 2008 | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP 2008 (a) | 71,7 |  | 116,7 |  | 188,4 |  |  |  |  |
 | › LPM | RAP 2008 (b) | 41,4 |  | 160,5 |  | 201,9 |  |  |  |  |
@@ -2258,7 +2258,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- tableau id=p058-t722 pages=58 -->
 BILAN FIN 2008  (En M€)
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PAP 2008 (a) | 1 374,5 | 815,4 | 2 189,9 |
 | › | RAP 2008 (b) | 1 427,4 | 721,2 | 2 148,6 |
@@ -3398,7 +3398,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p088-t254 pages=88-90 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | Prévision LFI 2008 | 652 734 899 | 99 876 106 | 51 150 000 | 103 336 492 |  | 907 097 497 | 907 097 497 |
 | + |  | Consommation 2008 | 691 208 689 | 124 926 820 | 86 457 646 | 104 462 517 |  | 1 007 055 672 |  |
@@ -3523,7 +3523,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p091-t254 pages=91-93 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | Prévision LFI 2008 | 652 734 899 | 99 874 212 | 106 613 948 | 103 476 198 |  | 962 699 257 | 962 699 257 |
 | + |  | Consommation 2008 | 691 208 689 | 133 746 651 | 57 330 877 | 104 213 382 |  | 986 499 599 |  |
@@ -3650,7 +3650,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p094-t255 pages=94-96 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | Prévision LFI 2007 | 688 020 717 | 85 080 696 | 48 820 000 | 113 512 595 |  | 935 434 008 | 935 434 008 |
 | + |  | Consommation 2007 | 599 426 434 | 143 820 417 | 45 207 866 | 161 234 797 |  |  | 949 689 514 |
@@ -3771,7 +3771,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p097-t254 pages=97-99 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | Prévision LFI 2007 | 688 020 717 | 81 270 136 | 47 930 000 | 113 512 595 |  | 930 733 448 | 930 733 448 |
 | + |  | Consommation 2007 | 599 426 434 | 139 093 008 | 24 255 977 | 161 095 956 |  |  | 923 871 375 |
@@ -3894,7 +3894,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p100-t377 pages=100 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 017 938 324 |
 | 02 | Préparation des forces terrestres | 10 106 801 817 |
@@ -4121,7 +4121,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p105-t342 pages=105 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 800112 | Exonération de TIPP pour le ministère de la défense | 30 | 38 | 33 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -4151,7 +4151,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p106-t236 pages=106 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 007 055 672 | 986 499 599 | 1 031 487 665 | 1 017 938 324 | 1 077 215 951 |
 | 02 | Préparation des forces terrestres | 9 183 445 462 | 9 093 458 435 | 10 541 725 002 | 10 106 801 817 | 11 483 351 281 |
@@ -4869,7 +4869,7 @@ Les objectifs liés au soutien pétrolier sont atteints grâce à la mise en œu
 <!-- tableau id=p125-t221 pages=125-127 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 652 734 899 | 254 362 598 | 907 097 497 | 652 734 899 | 309 964 358 | 962 699 257 |
 | + |  | 691 208 689 | 315 846 983 | 1 007 055 672 | 691 208 689 | 295 290 910 | 986 499 599 |
@@ -5231,7 +5231,7 @@ Le calcul du glissement-vieillesse-technicité (GVT) fait actuellement l’objet
 <!-- tableau id=p131-t582 pages=131-132 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Planification des moyens et conduite des opérations | 9 947 | 8 363 |
@@ -5544,7 +5544,7 @@ HLPM
 <!-- tableau id=p138-t163 pages=138 -->
 BILAN FIN 2008  (Les données d’exécution sont arrêtées à la date  9 mars 2009)
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 6 192,1 | 3 970,3 | 10 162,4 |
 | › | PLR (b) | 6 322,9 | 3 796,0 | 10 118,9 |
@@ -5759,7 +5759,7 @@ AE CP
 <!-- tableau id=p142-t155 pages=142 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 133,2 | 122,7 | 255,9 |
 | › | PLR (b) | 136,2 | 145,8 | 282,0 |
@@ -6882,7 +6882,7 @@ SYNTHESE LPM / HLPM ACTION 2
 <!-- tableau id=p168-t307 pages=168 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 538,3 | 1 057,5 | 2 595,8 |
 | › | PLR (b) | 1 533,6 | 1 023,2 | 2 556,9 |
@@ -7337,7 +7337,7 @@ SYNTHÈSE LPM / HLPM ACTION 3
 <!-- tableau id=p177-t605 pages=177 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 2 082,0 | 1 378,5 | 3 460,5 |
 | › | PLR (b) | 2 147,0 | 1 275,6 | 3 422,6 |
@@ -7818,7 +7818,7 @@ SYNTHESE LPM / HLPM ACTION 4
 <!-- tableau id=p187-t286 pages=187 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 2 082,0 | 1 378,5 | 3 460,5 |
 | › | PLR (b) | 2 147,0 | 1 275,6 | 3 422,6 |
@@ -7925,7 +7925,7 @@ AE CP
 <!-- tableau id=p189-t155 pages=189 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) PLR (b) Écart (b) – (a) | 75,3 | 57,9 | 133,2 |
 | › |  | 72,4 | 67,0 | 139,4 |
@@ -9532,7 +9532,7 @@ Enfin, pour l’action sociale, la nouvelle dynamique impulsée en 2007 s’est 
 <!-- tableau id=p226-t254 pages=226 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI 2008 | 45 718 152 | 13 236 206 |  | 265 000 |  | 59 219 358 | 59 219 358 |
 | + |  | Consommation 2008 | 49 806 034 | 10 792 881 | 129 963 | 3 384 000 |  | 64 112 878 |  |
@@ -9573,7 +9573,7 @@ Enfin, pour l’action sociale, la nouvelle dynamique impulsée en 2007 s’est 
 <!-- tableau id=p227-t254 pages=227 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI 2008 | 45 718 152 | 13 636 206 |  | 265 000 |  | 59 619 358 | 59 619 358 |
 | + |  | Consommation 2008 | 49 806 034 | 9 275 583 | 26 352 | 3 384 000 |  | 62 491 969 |  |
@@ -9616,7 +9616,7 @@ Enfin, pour l’action sociale, la nouvelle dynamique impulsée en 2007 s’est 
 <!-- tableau id=p228-t255 pages=228 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI 2007 | 38 281 932 | 13 692 683 |  | 265 000 |  | 52 239 615 | 52 239 615 |
 | + |  | Consommation 2007 | 44 268 358 | 9 922 558 | 54 506 | 5 638 535 |  |  | 59 883 957 |
@@ -9654,7 +9654,7 @@ Enfin, pour l’action sociale, la nouvelle dynamique impulsée en 2007 s’est 
 <!-- tableau id=p229-t254 pages=229 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI 2007 | 38 281 932 | 13 013 625 |  | 265 000 |  | 51 560 557 | 51 560 557 |
 | + |  | Consommation 2007 | 44 268 358 | 9 723 764 | 48 596 | 3 396 050 |  |  | 57 436 768 |
@@ -9694,7 +9694,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p230-t377 pages=230 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Direction et pilotage | 63 013 179 |
 | 02 | Fonction de contrôle | 22 159 825 |
@@ -9883,7 +9883,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p234-t236 pages=234 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 64 112 878 | 62 491 969 | 62 491 969 | 63 013 179 | 63 013 179 |
 | 02 | Fonction de contrôle | 22 113 922 | 21 980 677 | 21 980 677 | 22 159 825 | 22 159 825 |
@@ -10202,7 +10202,7 @@ Le respect de cet objectif s'apprécie au moyen de deux indicateurs qui mesurent
 <!-- tableau id=p244-t221 pages=244 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI | 45 718 152 | 13 501 206 | 59 219 358 | 45 718 152 | 13 901 206 | 59 619 358 |
 | + |  | Consommation | 49 806 034 | 14 306 844 | 64 112 878 | 49 806 034 | 12 685 935 | 62 491 969 |
@@ -10466,7 +10466,7 @@ Le calcul du glissement-vieillesse-technicité (GVT) fait actuellement l’objet
 <!-- tableau id=p249-t318 pages=249 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Direction et pilotage | 867 | 731 |
@@ -10688,7 +10688,7 @@ LPM HLPM
 <!-- tableau id=p254-t155 pages=254 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 313,5 | 1 348,9 | 2 662,3 |
 | › | PLR (b) | 1 204,7 | 1 060,3 | 2 264,9 |
@@ -10936,7 +10936,7 @@ AE CP
 <!-- tableau id=p259-t397 pages=259 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,0 | 3,6 | 3,6 |
 | › | PLR (b) | 0,4 | 3,4 | 3,8 |
@@ -11118,7 +11118,7 @@ AE CP
 <!-- tableau id=p263-t155 pages=263 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | HLPM | PLF (a) | 0,0 | 0,0 | 0,0 |
 | › | PLR (b) | 0,01 | 1,13 | 1,14 |
@@ -11476,7 +11476,7 @@ AE CP
 <!-- tableau id=p271-t155 pages=271 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 54,9 | 25,5 | 80,4 |
 | › | PLR (b) | 45,7 | 13,1 | 58,9 |
@@ -12353,7 +12353,7 @@ AE CP
 <!-- tableau id=p290-t686 pages=290 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 173,9 | 1 104,7 | 2 278,6 |
 | › | PLR (b) | 1 060,4 | 862,3 | 1 922,6 |
@@ -12544,7 +12544,7 @@ AE CP
 <!-- tableau id=p295-t457 pages=295 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 84,6 | 152,5 | 237,1 |
 | › | PLR (b) | 98,0 | 103,4 | 201,4 |
@@ -12910,7 +12910,7 @@ AE CP
 <!-- tableau id=p302-t588 pages=302 -->
 BILAN FIN 2008
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,0 | 62,5 | 62,5 |
 | › | PLR (b) | 0,0 | 78,1 | 78,1 |
@@ -13365,7 +13365,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 <!-- tableau id=p317-t254 pages=317-319 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion (nouveau) | Prévision LFI 2008 |  | 226 637 350 | 1 587 590 923 |  |  | 1 814 228 273 | 1 814 228 273 |
 | + |  | Consommation 2008 |  | 51 276 770 | 1 082 843 900 |  |  | 1 134 120 670 |  |
@@ -13511,7 +13511,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 <!-- tableau id=p320-t254 pages=320-322 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion (nouveau) | Prévision LFI 2008 |  | 354 000 100 | 2 539 350 335 |  |  | 2 893 350 435 | 2 893 350 435 |
 | + |  | Consommation 2008 |  | 105 000 237 | 2 670 322 268 |  |  | 2 775 322 505 |  |
@@ -13665,7 +13665,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 <!-- tableau id=p323-t255 pages=323-328 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  |  |  |  |  |  |  |  |
 | › 01-11 | Dissuasion - ASMP/A |  |  |  |  |  |  |  |  |
@@ -13895,7 +13895,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 <!-- tableau id=p329-t254 pages=329-334 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  |  |  |  |  |  |  |  |
 | › 01-11 | Dissuasion - ASMP/A |  |  |  |  |  |  |  |  |
@@ -14125,7 +14125,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p335-t377 pages=335 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 06 | Dissuasion (nouveau) | 271 560 497 |
 | 07 | Commandement et maîtrise de l’information (nouveau) | 591 210 282 |
@@ -14342,7 +14342,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p340-t236 pages=340 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion (nouveau) | 1 134 120 670 | 2 775 322 505 | 3 180 741 762 | 271 560 497 | 715 024 454 |
 | 07 | Commandement et maîtrise de l’information (nouveau) | 1 003 740 298 | 1 193 908 778 | 1 379 558 650 | 591 210 282 | 833 927 684 |
@@ -14607,7 +14607,7 @@ Les indicateurs présentent pour l'essentiel des niveaux très satisfaisants. Le
 <!-- tableau id=p348-t221 pages=348-350 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion (nouveau) | Prévision LFI |  | 1 814 228 273 | 1 814 228 273 |  | 2 893 350 435 | 2 893 350 435 |
 | + |  | Consommation |  | 1 134 120 670 | 1 134 120 670 |  | 2 775 322 505 | 2 775 322 505 |
@@ -14978,7 +14978,7 @@ Le calcul du glissement-vieillesse-technicité (GVT) fait actuellement l’objet
 <!-- tableau id=p355-t319 pages=355 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 11 | Préparation et conduite des opérations d’armement (nouveau) | 14 813 | 14 931 |
@@ -15164,7 +15164,7 @@ HLPM
 <!-- tableau id=p358-t455 pages=358 -->
 BILAN FIN 2008  (Les données d’exécution ont été arrêtées selon les informations connues à la date du 30 janvier 2009)
 
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 32 444,8 | 11 643,9 | 44 088,7 |
 | › | PLR (b) | 33 830,4 | 8 519,7 | 42 350,1 |
@@ -15418,7 +15418,7 @@ En AE, l’écart résulte principalement de l’engagement d’AE reportées de
 L’engagement comprend essentiellement une tranche conditionnelle du marché de réalisation du SNLE NG n°4 « Le Terrible ». Par ailleurs, jusqu’en 2006, la ressource destinée au CEA faisait l’objet d’une procédure particulière de transferts et les AE n’étaient pas pris en compte dans les outils comptables (reste à payer). Les engagements 2008 au profit du CEA comprennent, d’une part, les versements en AE 2008 et, d’autre part, l’achèvement de la régularisation comptable, amorcée en 2007, grâce à des AE ouvertes par la LFR 2008. Cette régularisation ne génère pas de dette supplémentaire pour l’État. En CP, l’augmentation des paiements 2008 est principalement due au paiement de reports de charges en raison de la limitation des paiements imposée fin 2007 au P146. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p363-t289 pages=363 -->
-| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
+| Engagements | + | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PAP 2008 (a) | 615,5 | 109,2 | 724,7 |
 | › | RAP 2008 (b) | 554,8 | 126,4 | 681,2 |
@@ -16670,7 +16670,7 @@ Une partie des commandes 2008 du déploiement SIC 21 a été repoussée afin de 
 42 sites ont été commandés et 11 livrés. En AE, l’écart résulte de l’engagement d’AE reportées de 2007 à 2008. En CP, l’écart est lié au retard du planning des livraisons. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p389-t521 pages=389 -->
-| Reste à payer Engagements fin 2007* | Reste à payer Engagements fin 2007* | Engagement 2008 |  |  |  | Total |
+| Reste à payer Engagements fin 2007* | + | Engagement 2008 |  |  |  | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | PLF(a) 24,9 |  | 13,0 |  |  |  | 37,9 |
 | PLR (b) 33,3 |  | 12,4 |  |  |  | 45,7 |

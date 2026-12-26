@@ -320,7 +320,7 @@ Ce taux de consommation est en hausse par rapport à 2024 pour les AE (91,4 %) e
 <!-- tableau id=p014-t413 pages=14 -->
 Tableau n° 3 :  consommation des crédits par rapport aux crédits votés et disponibles en LFI, en M€
 
-| en M€ | en M€ | Crédits votés LFI 2025 | Crédits ouverts | Crédits consommés | Taux exé. conso/LFI | Taux exé. conso/ouverts |
+| en M€ | + | Crédits votés LFI 2025 | Crédits ouverts | Crédits consommés | Taux exé. conso/LFI | Taux exé. conso/ouverts |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 4 659,8 | 4 791,1 | 4 589,3 | 98,5 % | 95,8 % |
 | P166 | CP | 4 642,3 | 4 594,8 | 4 584,1 | 98,7 % | 99,8 % |

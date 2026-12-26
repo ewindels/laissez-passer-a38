@@ -831,7 +831,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p030-t254 pages=30 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2011 | 289 792 768 | 2 410 386 500 |  |  |  | 2 700 179 268 | 2 700 179 268 |
 | + |  | Consommation 2011 | 275 672 855 | 2 454 552 452 | -24 137 | 126 541 | 0 | 2 730 327 711 |  |
@@ -878,7 +878,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2011 | 289 792 768 | 2 410 386 500 |  |  |  | 2 700 179 268 | 2 700 179 268 |
 | + |  | Consommation 2011 | 275 672 855 | 2 454 557 290 | 65 816 | 130 919 | 2 053 303 | 2 732 480 183 |  |
@@ -927,7 +927,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p032-t255 pages=32 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2010 | 745 194 484 | 2 006 444 762 |  |  |  | 2 751 639 246 | 2 752 499 246 |
 | + |  | Consommation 2010 | 828 440 994 | 1 862 185 572 | -10 140 310 | 188 032 | 5 508 194 |  | 2 686 182 482 |
@@ -973,7 +973,7 @@ Consommations sur le titre 1 : -39 773
 <!-- tableau id=p033-t254 pages=33 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2010 | 745 194 484 | 2 006 444 762 |  |  |  | 2 751 639 246 | 2 752 499 246 |
 | + |  | Consommation 2010 | 828 440 994 | 1 875 684 777 | 46 104 | 183 612 | 1 584 036 |  | 2 705 939 523 |
@@ -1019,7 +1019,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p034-t377 pages=34 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 2 727 782 298 |
 | 02 | Formation initiale et continue de niveau master | 2 278 150 073 |
@@ -1258,7 +1258,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p040-t342 pages=40 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 1 000 | 1 000 | 1 080 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1295,7 +1295,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p041-t236 pages=41 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 2 730 327 711 | 2 732 480 183 | 5 603 297 391 | 2 727 782 298 | 5 485 070 975 |
 | 02 | Formation initiale et continue de niveau master | 2 276 763 839 | 2 276 751 273 | 3 074 963 594 | 2 278 150 073 | 2 981 374 645 |
@@ -3465,7 +3465,7 @@ Les effectifs de la rubrique « autres » correspondent :
 <!-- tableau id=p085-t601 pages=85-86 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2011 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 3 999 | 3 608 |
 | 02 | Formation initiale et continue de niveau master | 5 399 | 4 019 |
@@ -5867,7 +5867,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p135-t499 pages=135 -->
 (1) cf. commentaires ci-après Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 1 018 | 0 | 1 018 |
 |  | Autres ministères | 1 809 | 0 | 1 809 |
@@ -6116,7 +6116,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p138-t499 pages=138 -->
 (1) cf. commentaires ci-après Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 344 | 0 | 344 |
 |  | Autres ministères | 29 | 0 | 29 |
@@ -6360,7 +6360,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p141-t499 pages=141 -->
 (1) cf. commentaires ci-après Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 327 | 0 | 327 |
 |  | Autres ministères | 0 | 0 | 0 |
@@ -6917,7 +6917,7 @@ Tableau de financement abrégé des AEVESR RCE (en milliers d'euros)
 <!-- tableau id=p149-t132 pages=149 -->
 Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 119 060 | 6 106 | 125 166 |
 |  | Autres ministères | 1 363 | 0 | 1 363 |
@@ -6950,7 +6950,7 @@ Recettes
 <!-- tableau id=p149-t483 pages=149 -->
 Recettes RCE – Université de technologie de Paris Dauphine
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 55 771 | 300 | 56 071 |
 |  | Autres ministères | 71 | 0 | 71 |
@@ -7326,7 +7326,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p155-t132 pages=155 -->
 Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 57 504 | 20 387 | 77 891 |
 |  | Autres ministères | 7 398 | 116 | 7 514 |
@@ -7586,7 +7586,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p158-t499 pages=158 -->
 (1) cf. commentaires ci-après Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 3 013 | 0 | 3 013 |
 |  | Autres ministères | 0 | 0 | 0 |
@@ -7867,7 +7867,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p162-t284 pages=162 -->
 (1) cf. commentaires ci-après Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 3 050 | 6 032 | 9 082 |
 |  | Autres ministères | 351 | 0 | 351 |
@@ -8141,7 +8141,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p166-t132 pages=166 -->
 Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 8 683 | 0 | 8 683 |
 |  | Autres ministères | 0 | 0 | 0 |
@@ -8474,7 +8474,7 @@ Compte de résultat des écoles et formations d'ingénieurs RCE (en milliers d'e
 <!-- tableau id=p171-t132 pages=171 -->
 Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 496 645 | 16 103 | 512 748 |
 |  | Autres ministères | 17 961 | 1 297 | 19 258 |
@@ -8505,7 +8505,7 @@ Recettes
 <!-- tableau id=p171-t471 pages=171 -->
 Recettes RCE
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 377 723 | 5 470 | 383 193 |
 |  | Autres ministères | 4 651 | 394 | 5 045 |
@@ -8846,7 +8846,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p176-t284 pages=176 -->
 (1) cf. commentaires ci-après Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 30 510 | 1 427 | 31 937 |
 |  | Autres ministères | 33 | 0 | 33 |
@@ -9122,7 +9122,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p180-t284 pages=180 -->
 (1) cf. commentaires ci-après Recettes (RCE)
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 258 055 | 2 250 | 260 305 |
 |  | Autres ministères | 569 | 0 | 569 |
@@ -9432,7 +9432,7 @@ Tableau de financement abrégé (en milliers d’euros)
 En prévision, l’écart entre le montant de financement de l’État et la subvention inscrite au compte de résultat s’explique à la fois par l’application dans les comptes de l’opérateur de la réserve de précaution et par la répartition des dotations de l’État dans les comptes de l’établissement entre fonctionnement et dotations en fonds propres. La différence entre le BP et le CF résulte des conventions Lourcine (1,8 M€), CTLES (2,9M€), Poliveau (2,7 M€) et FMSH (0,3 M€). A ceci s’ajoute un abondement au titre de l’IPGP (0,8 M€). Recettes
 
 <!-- tableau id=p184-t186 pages=184 -->
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 47 333 | 72 811 | 120 144 |
 |  | Autres ministères | 0 | 0 | 0 |
@@ -9716,7 +9716,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p188-t132 pages=188 -->
 Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 78 807 | 548 | 79 355 |
 |  | Autres ministères | 1 034 | 0 | 1 034 |
@@ -10016,7 +10016,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p192-t298 pages=192 -->
 Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 4 495 | 0 | 4 495 |
 |  | Autres ministères | 866 | 0 | 866 |
@@ -10317,7 +10317,7 @@ Tableau de financement abrégé des universités RCE (en milliers d'euros)
 <!-- tableau id=p196-t469 pages=196 -->
 Recettes
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 9 212 714 | 138 543 | 9 351 257 |
 |  | Autres ministères | 31 147 | 14 625 | 45 772 |
@@ -10351,7 +10351,7 @@ Recettes
 <!-- tableau id=p197-t132 pages=197 -->
 Recettes RCE
 
-| Budget Réalisé 2011 (Provisoire) | Budget Réalisé 2011 (Provisoire) | Fonctionnement | Investissement | Total |
+| Budget Réalisé 2011 (Provisoire) | + | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 |  | Ministère de l'enseignement supérieur et de la recherche | 9 008 983 | 98 590 | 9 107 573 |
 |  | Autres ministères | 28 937 | 14 613 | 43 550 |
@@ -11018,7 +11018,7 @@ A la rentrée 2011 le parc de logements géré par le réseau des œuvres univer
 <!-- tableau id=p215-t255 pages=215 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | Prévision LFI 2010 | 17 485 145 |  | 1 551 012 203 |  | 1 568 497 348 | 1 572 497 348 |
 | + |  | Consommation 2010 | 19 607 258 |  | 1 691 620 261 |  |  | 1 711 227 519 |
@@ -11037,7 +11037,7 @@ A la rentrée 2011 le parc de logements géré par le réseau des œuvres univer
 <!-- tableau id=p215-t477 pages=215 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | Prévision LFI 2010 | 17 485 145 |  | 1 551 012 203 |  | 1 568 497 348 | 1 572 497 348 |
 | + |  | Consommation 2010 | 17 506 486 |  | 1 692 933 609 |  |  | 1 710 440 095 |
@@ -11061,7 +11061,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p216-t377 pages=216 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Aides directes | 1 869 564 026 |
 | 02 | Aides indirectes | 218 876 580 |
@@ -11282,7 +11282,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p221-t342 pages=221 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 120132 | Exonération d’impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires | 200 | 50 | 200 |
 |  | Impôt sur le revenu |  |  |  |
@@ -11312,7 +11312,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p222-t137 pages=222 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 980 | 900 | 1 015 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -11339,7 +11339,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p223-t236 pages=223 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | 1 790 079 374 | 1 791 407 427 | 2 016 914 245 | 1 869 564 026 | 2 095 333 654 |
 | 02 | Aides indirectes | 228 441 159 | 233 780 508 | 384 663 635 | 218 876 580 | 360 968 065 |
@@ -12682,7 +12682,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p262-t254 pages=262 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | Prévision LFI 2011 | 31 889 000 |  | 149 235 416 | 181 124 416 | 181 124 416 |
 | + |  | Consommation 2011 | 23 828 048 | 0 | 164 974 550 | 188 802 598 |  |
@@ -12723,7 +12723,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p263-t254 pages=263 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | Prévision LFI 2011 | 31 889 000 |  | 149 235 416 | 181 124 416 | 181 124 416 |
 | + |  | Consommation 2011 | 24 124 638 | 46 584 | 162 525 024 | 186 696 246 |  |
@@ -12766,7 +12766,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p264-t255 pages=264 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | Prévision LFI 2010 | 77 682 144 |  | 172 670 163 | 250 352 307 | 250 352 307 |
 | + |  | Consommation 2010 | 4 644 632 | -3 421 780 | 194 980 206 |  | 196 203 058 |
@@ -12804,7 +12804,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p265-t254 pages=265 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | Prévision LFI 2010 | 48 682 144 |  | 172 670 163 | 221 352 307 | 221 352 307 |
 | + |  | Consommation 2010 | 29 542 199 | 15 131 | 213 382 867 |  | 242 940 197 |
@@ -12844,7 +12844,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p266-t377 pages=266 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Pilotage et animation | 179 189 320 |
 | 02 | Agence nationale de la recherche | 686 659 755 |
@@ -12998,7 +12998,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p270-t342 pages=270 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 200302 | Crédit d’impôt en faveur de la recherche | 4 900 | 2 100 | 2 275 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -13022,7 +13022,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p271-t137 pages=271 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 200308 | Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement | 3 | 3 | 3 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -13042,7 +13042,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p272-t236 pages=272 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | 188 802 598 | 186 696 246 | 0 | 179 189 320 | 0 |
 | 02 | Agence nationale de la recherche | 686 659 755 | 686 659 755 | 0 | 686 659 755 | 0 |
@@ -13498,7 +13498,7 @@ Le passage du PLF à la LFI se décompose de la manière suivante :
 <!-- tableau id=p288-t541 pages=288 -->
 Les mouvements réglementaires et législatifs intervenus au cours de la gestion 2011 se décomposent de la manière suivante.
 
-| Objet | Objet | Type de mouvement | Date | N° JORF | Montant › AE | Montant › CP |
+| Objet | + | Type de mouvement | Date | N° JORF | Montant › AE | Montant › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Report de crédits | Report | 30/03/11 | - | 3.648.266 | 1.732.875 |
 |  | Taxation interministérielle (emploi) | LFR | 29/07/11 | 2011-900 | -10.505.000 | -10.505.000 |
@@ -17090,7 +17090,7 @@ Au niveau international, la création auprès de l’ONU de la plate-forme inter
 <!-- tableau id=p372-t254 pages=372 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2011 | 271 989 993 | 271 989 993 |
 | + |  | Consommation 2011 | 271 989 993 |  |
@@ -17123,7 +17123,7 @@ Au niveau international, la création auprès de l’ONU de la plate-forme inter
 <!-- tableau id=p373-t254 pages=373 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2011 | 271 989 993 | 271 989 993 |
 | + |  | Consommation 2011 | 271 989 993 |  |
@@ -17158,7 +17158,7 @@ Au niveau international, la création auprès de l’ONU de la plate-forme inter
 <!-- tableau id=p374-t255 pages=374 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2010 | 276 571 820 | 276 571 820 |
 | + |  | Consommation 2010 | 276 571 820 | 276 571 820 |
@@ -17188,7 +17188,7 @@ Au niveau international, la création auprès de l’ONU de la plate-forme inter
 <!-- tableau id=p375-t254 pages=375 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2010 | 276 571 820 | 276 571 820 |
 | + |  | Consommation 2010 | 276 571 820 | 276 571 820 |
@@ -17220,7 +17220,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p376-t377 pages=376 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 271 989 993 |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 272 865 873 |
@@ -17299,7 +17299,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p379-t236 pages=379 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 271 989 993 | 271 989 993 | 382 571 137 | 271 989 993 | 382 514 063 |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 272 865 873 | 272 865 873 | 369 860 969 | 272 865 873 | 369 803 714 |
@@ -19516,7 +19516,7 @@ Le CNES a renégocié l’ensemble des contrats industriels du centre spatial gu
 <!-- tableau id=p434-t254 pages=434 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | Prévision LFI 2011 | 73 353 004 | 101 588 550 | 174 941 554 | 174 941 554 |
 | + |  | Consommation 2011 | 73 353 004 | 101 588 550 | 174 941 554 |  |
@@ -19547,7 +19547,7 @@ Le CNES a renégocié l’ensemble des contrats industriels du centre spatial gu
 <!-- tableau id=p435-t254 pages=435 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | Prévision LFI 2011 | 73 353 004 | 101 588 550 | 174 941 554 | 174 941 554 |
 | + |  | Consommation 2011 | 73 353 004 | 101 588 550 | 174 941 554 |  |
@@ -19580,7 +19580,7 @@ Le CNES a renégocié l’ensemble des contrats industriels du centre spatial gu
 <!-- tableau id=p436-t255 pages=436 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | Prévision LFI 2010 | 67 163 818 | 65 077 500 | 132 241 318 | 132 241 318 |
 | + |  | Consommation 2010 | 67 163 818 | 65 075 000 |  | 132 238 818 |
@@ -19605,7 +19605,7 @@ Le CNES a renégocié l’ensemble des contrats industriels du centre spatial gu
 <!-- tableau id=p436-t530 pages=436 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | Prévision LFI 2010 | 67 163 818 | 65 077 500 | 132 241 318 | 132 241 318 |
 | + |  | Consommation 2010 | 67 163 818 | 65 075 000 |  | 132 238 818 |
@@ -19635,7 +19635,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p437-t377 pages=437 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | -149 794 561 |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 312 991 770 |
@@ -19725,7 +19725,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p440-t236 pages=440 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 174 941 554 | 174 941 554 | 189 147 184 | -149 794 561 | -134 184 869 |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 269 851 861 | 269 851 861 | 295 875 920 | 312 991 770 | 341 693 738 |
@@ -21036,7 +21036,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p476-t254 pages=476-477 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | Prévision LFI 2011 | 660 052 130 | 1 494 233 |  | 661 546 363 | 661 546 363 |
 | + |  | Consommation 2011 | 647 143 598 | 670 423 |  | 647 814 021 |  |
@@ -21113,7 +21113,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p478-t254 pages=478-479 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | Prévision LFI 2011 | 660 002 826 | 1 494 121 |  | 661 496 947 | 661 496 947 |
 | + |  | Consommation 2011 | 647 143 598 | 670 423 |  | 647 814 021 |  |
@@ -21192,7 +21192,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p480-t255 pages=480-481 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | Prévision LFI 2010 | 664 344 743 |  | 1 489 155 |  | 665 833 898 | 665 833 898 |
 | + |  | Consommation 2010 | 654 162 707 | -10 134 524 | -7 236 857 | -4 411 252 |  | 632 380 074 |
@@ -21267,7 +21267,7 @@ Consommations sur le titre 1 : -7 592
 <!-- tableau id=p482-t254 pages=482-483 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | Prévision LFI 2010 | 665 397 670 |  | 1 491 516 |  | 666 889 186 | 666 889 186 |
 | + |  | Consommation 2010 | 654 162 707 | 0 | 475 142 | 0 |  | 654 637 849 |
@@ -21342,7 +21342,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p484-t377 pages=484 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | 647 814 020 |
 | 11 | Recherche dans le domaine des risques | 218 823 399 |
@@ -21483,7 +21483,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p488-t342 pages=488 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 230404 | Provision pour reconstitution des gisements d’hydrocarbures | 0 | nc | - |
 | › | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -21505,7 +21505,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p489-t236 pages=489 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | 647 814 021 | 647 814 021 | 657 209 208 | 647 814 020 | 657 194 494 |
 | 11 | Recherche dans le domaine des risques | 218 823 399 | 218 823 399 | 222 003 974 | 218 823 399 | 221 997 458 |
@@ -21946,7 +21946,7 @@ Les remboursements globaux par l'industrie aéronautique s'élèvent à 256 M€
 <!-- tableau id=p501-t221 pages=501-502 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie |  | 661 546 363 | 661 546 363 |  | 661 496 947 | 661 496 947 |
 | + |  |  | 647 814 021 | 647 814 021 |  | 647 814 021 | 647 814 021 |
@@ -23788,7 +23788,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p553-t255 pages=553 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Organismes de formation supérieure et de recherche | Prévision LFI 2010 | 98 363 363 | 198 664 254 | 0 | 3 173 704 | 40 000 000 | 340 201 321 | 341 461 321 |
 | + |  | Consommation 2010 | 98 225 859 | 191 627 620 | 226 944 | 3 101 423 | 0 |  | 293 181 846 |
@@ -23805,7 +23805,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p553-t444 pages=553 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Organismes de formation supérieure et de recherche | Prévision LFI 2010 | 98 363 363 | 198 664 254 | 0 | 3 173 704 | 1 000 000 | 301 201 321 | 302 461 321 |
 | + |  | Consommation 2010 | 98 225 859 | 191 586 099 | 196 403 | 3 101 409 | 950 000 |  | 294 059 770 |
@@ -23827,7 +23827,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p554-t377 pages=554 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Organismes de formation supérieure et de recherche | 299 304 677 |
 | 02 | Soutien et diffusion de l’innovation technologique | 429 849 967 |
@@ -23969,7 +23969,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p558-t342 pages=558-559 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 320139 | Taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets | 810 | 800 | 850 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -24046,7 +24046,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
 <!-- tableau id=p560-t236 pages=560 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Organismes de formation supérieure et de recherche | 299 266 279 | 300 266 037 | 325 934 713 | 299 304 677 | 325 019 567 |
 | 02 | Soutien et diffusion de l’innovation technologique | 429 445 458 | 424 414 687 | 480 227 261 | 429 849 967 | 485 674 530 |
@@ -24560,7 +24560,7 @@ La ligne « Opérateurs » correspond aux Écoles des Mines. La ligne « Autres 
 <!-- tableau id=p572-t710 pages=572 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2011 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Organismes de formation supérieure et de recherche | 1 334 | 1 301 |
 | Total |  | 1 334 | 1 301 |
@@ -25851,7 +25851,7 @@ Guyane : les premières images, prises dès le 22 décembre, sont de très bonne
 <!-- tableau id=p606-t255 pages=606 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | Prévision LFI 2010 | 12 088 074 | 12 088 074 |
 | + |  | Consommation 2010 | 11 800 000 | 11 800 000 |
@@ -25870,7 +25870,7 @@ Guyane : les premières images, prises dès le 22 décembre, sont de très bonne
 <!-- tableau id=p606-t476 pages=606 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | Prévision LFI 2010 | 12 107 428 | 12 107 428 |
 | + |  | Consommation 2010 | 11 800 000 | 11 800 000 |
@@ -25894,7 +25894,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p607-t377 pages=607 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 11 531 706 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 3 636 015 |
@@ -25969,7 +25969,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p610-t236 pages=610 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 11 531 706 | 11 531 706 | 11 581 310 | 11 531 706 | 11 581 004 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 3 636 015 | 3 636 015 | 3 652 010 | 3 636 015 | 3 651 913 |
@@ -26960,7 +26960,7 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- tableau id=p638-t255 pages=638 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | Prévision LFI 2010 |  | 4 409 141 | 485 067 | 4 457 826 | 9 352 034 | 9 486 034 |
 | + |  | Consommation 2010 |  | 2 958 469 | 319 300 | 2 797 206 |  | 6 074 975 |
@@ -26979,7 +26979,7 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- tableau id=p638-t464 pages=638 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | Prévision LFI 2010 |  | 4 409 141 | 485 067 | 4 457 826 | 9 352 034 | 9 486 034 |
 | + |  | Consommation 2010 |  | 3 016 983 | 295 182 | 2 769 046 |  | 6 081 211 |
@@ -27003,7 +27003,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p639-t377 pages=639 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | 11 954 756 |
 | 03 | Culture scientifique et technique (libellé modifié) | 114 589 294 |
@@ -27125,7 +27125,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p643-t236 pages=643 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | 8 606 278 | 8 999 617 | 21 226 616 | 11 954 756 | 24 893 007 |
 | 03 | Culture scientifique et technique (libellé modifié) | 114 878 950 | 114 589 294 | 116 733 466 | 114 589 294 | 116 304 558 |
@@ -28151,7 +28151,7 @@ Un axe stratégique du pilotage de la recherche consiste également à assurer u
 <!-- tableau id=p671-t255 pages=671 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | Prévision LFI 2010 | 167 165 737 | 51 214 556 | 38 356 820 | 256 737 113 | 256 737 113 |
 | + |  | Consommation 2010 | 171 693 835 | 48 452 133 | 37 261 684 |  | 257 407 652 |
@@ -28166,7 +28166,7 @@ Un axe stratégique du pilotage de la recherche consiste également à assurer u
 <!-- tableau id=p671-t418 pages=671 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | Prévision LFI 2010 | 167 165 737 | 54 654 557 | 38 356 820 | 260 177 114 | 260 177 114 |
 | + |  | Consommation 2010 | 171 693 835 | 51 835 158 | 38 030 655 |  | 261 559 648 |
@@ -28186,7 +28186,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p672-t377 pages=672 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Enseignement supérieur | 237 293 006 |
 | 02 | Recherche, développement et transfert de technologie | 31 393 651 |
@@ -28273,7 +28273,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p675-t342 pages=675 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 300201 | Exonération des revenus patrimoniaux des établissements publics scientifiques, d’enseignement et d’assistance pour leurs revenus fonciers agricoles et mobiliers | nc | nc | nc |
 | › | Impôt sur les sociétés |  |  |  |
@@ -28288,7 +28288,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p675-t518 pages=675 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110242 | Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur | 195 | 200 | 195 |
 |  | Impôt sur le revenu |  |  |  |
@@ -28310,7 +28310,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p676-t236 pages=676 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 259 326 437 | 261 757 195 | 251 927 473 | 237 293 006 | 227 049 662 |
 | 02 | Recherche, développement et transfert de technologie | 36 171 656 | 36 171 656 | 39 528 092 | 31 393 651 | 34 708 374 |
@@ -28571,7 +28571,7 @@ Les 2 681 ETPT du secteur « opérateurs » correspondent à des agents travaill
 <!-- tableau id=p683-t435 pages=683 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2011 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 2 628 | 2 643 |
 | 02 | Recherche, développement et transfert de technologie | 48 | 38 |

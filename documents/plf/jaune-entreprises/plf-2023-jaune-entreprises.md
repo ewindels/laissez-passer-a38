@@ -215,7 +215,7 @@ Les partenariats avec Bpifrance sont traités directement par l'échelon central
 ### TRANSITION ECOLOGIQUE ET COHESION DES TERRITOIRES
 
 <!-- tableau id=p011-t181 pages=11 -->
-| En M€ | En M€ |  | Exécution 2021 › AE | Exécution 2021 | Exécution 2021 › CP |  | LFI 2022 › AE | LFI 2022 | LFI 2022 › CP |  | PLF 2023 › AE | PLF 2023 | PLF 2023 › CP |
+| En M€ | + |  | Exécution 2021 › AE | Exécution 2021 | Exécution 2021 › CP |  | LFI 2022 › AE | LFI 2022 | LFI 2022 › CP |  | PLF 2023 › AE | PLF 2023 | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MINISTERE DE LA TRANSITION ECOLOGIQUE ET DE LA COHESION DES TERRITOIRES |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 112 – Aménagement du territoire |  | 3,11 |  | 7,26 |  | 1,61 |  | 10,19 |  | 1,61 |  | 8,40 |
@@ -321,7 +321,7 @@ En 2022, le GIE Réseau des CERC et les CERC se sont fortement mobilisés sur de
 Les crédits budgétaires consacrés au développement des PME par le ministère de l’Economie, des Finances et de la Souveraineté Industrielle et Numérique (MEFSIN) sont inscrits sur le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission interministérielle « Recherche et enseignement supérieur » et sur le programme 134 « Développement des entreprises et régulations » de la mission « Économie ».
 
 <!-- tableau id=p015-t213 pages=15 -->
-| Exécution 2021 | Exécution 2021 | LFI 2022 | LFI 2022 | PLF 2023 | PLF 2023 |
+| Exécution 2021 | + | LFI 2022 | LFI 2022 | PLF 2023 | PLF 2023 |
 | --- | --- | --- | --- | --- | --- |
 | AE | CP | AE | CP | AE | CP |
 <!-- /tableau -->
@@ -963,7 +963,7 @@ la  stratégie des PME. Par ailleurs, une enveloppe spécifique « Covid 19 : Ac
 <!-- tableau id=p039-t153 pages=39 -->
 SANTE ET PREVENTION
 
-| En M€ | En M€ | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
+| En M€ | + | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SANTE ET PREVENTION |  |  |  |  |  |  |  |
 | Mission Solidarité, insertion et égalité des chances |  |  |  |  |  |  |  |

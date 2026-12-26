@@ -1507,7 +1507,7 @@ A - RÉSULTATS DU CONTRÔLE FISCAL
 <!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p074-t114 pages=74 -->
-| Récapitulation des résultats du contrôle sur place : | Récapitulation des résultats du contrôle sur place : |  |  |  |  |  |  |  |  |  |  |  |
+| Récapitulation des résultats du contrôle sur place : | + |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | – Nombre d’opérations (ligne 3 + ligne 12) |  | 15 | 48 871 | 47 900 | 48 464 | 45 114 | 22 231 | 39 324 | 40 711 | 40 233 | 39 696 | -1,33 % |
 | – Droits simples rappelés (ligne 10 + ligne 13) |  | 16 | 7 695 | 7 363 | 6 928 | 5 636 | 3 179 | 5 933 | 6 598 | 6 254 | 7 168 | 14,61 % |

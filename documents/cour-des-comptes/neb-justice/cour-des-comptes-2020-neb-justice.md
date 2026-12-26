@@ -233,7 +233,7 @@ La crise sanitaire a également imposé de nouvelles dépenses pour l’achat de
 <!-- tableau id=p016-t483 pages=16 -->
 Tableau n° 3 : Impact de la crise sanitaire sur le HT2 en CP (en M€)
 
-| HT2 CP (en M€) | HT2 CP (en M€) | Économies › Covid | Surcoûts › Covid | TOTAL › Impact Covid |
+| HT2 CP (en M€) | + | Économies › Covid | Surcoûts › Covid | TOTAL › Impact Covid |
 | --- | --- | --- | --- | --- |
 | 101 107 166 182 310 |  | -80,33 | 12,50 | -67,83 |
 |  |  | -93,28 | 31,43 | -61,85 |

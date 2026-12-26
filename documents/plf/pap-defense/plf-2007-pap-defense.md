@@ -117,7 +117,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique de défense | 1 792 532 537 | 1 699 356 440 | 12 525 000 | 1 640 824 537 | 1 664 325 790 | 12 525 000 |
 | › 01 | Analyse stratégique | 5 784 102 | 3 842 379 |  | 4 570 379 | 3 742 379 |  |
@@ -262,7 +262,7 @@ Le programme 144 comprend des entités très diverses qui concourent à l'analys
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 3 842 379 |  |  | 3 842 379 |  |
 | 02 | Prospective des systèmes de forces | 16 134 508 | 16 243 999 |  | 4 249 500 | 36 628 007 |  |
@@ -284,7 +284,7 @@ Le programme 144 comprend des entités très diverses qui concourent à l'analys
 <!-- tableau id=p016-t530 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 3 742 379 |  |  | 3 742 379 |  |
 | 02 | Prospective des systèmes de forces | 16 134 508 | 19 634 999 |  | 4 249 500 | 40 019 007 |  |
@@ -311,7 +311,7 @@ Le programme 144 comprend des entités très diverses qui concourent à l'analys
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 5 784 102 |  |  | 5 784 102 | 0 |
 | 02 | Prospective des systèmes de forces | 16 931 251 | 24 610 465 |  | 4 585 500 | 46 127 216 | 105 600 |
@@ -333,7 +333,7 @@ Le programme 144 comprend des entités très diverses qui concourent à l'analys
 <!-- tableau id=p017-t529 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 4 570 379 |  |  | 4 570 379 | 0 |
 | 02 | Prospective des systèmes de forces | 16 931 251 | 17 151 886 |  | 4 582 500 | 38 665 637 | 105 600 |
@@ -389,7 +389,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 3 842 379 | 3 742 379 |
 | 02 | Prospective des systèmes de forces | 36 628 007 | 40 019 007 |
@@ -726,7 +726,7 @@ L'indicateur mesure les délais moyens de traitement des demandes d'agrément pr
 <!-- tableau id=p032-t221 pages=32 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 3 842 379 | 3 842 379 |  | 3 742 379 | 3 742 379 |
 | 02 | Prospective des systèmes de forces | 16 134 508 | 20 493 499 | 36 628 007 | 16 134 508 | 23 884 499 | 40 019 007 |
@@ -1026,7 +1026,7 @@ La revalorisation des indemnités du personnel civil participe à l'amélioratio
 <!-- tableau id=p039-t365 pages=39 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Analyse stratégique |  |
 | 02 | Prospective des systèmes de forces | 240 |
@@ -2540,7 +2540,7 @@ OPEX et MISSINT)
 <!-- tableau id=p078-t255 pages=78-79 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 688 615 221 | 85 080 696 | 48 820 000 | 113 512 595 | 936 028 512 |  |
 | › 01-10 | Définition du cadre d’emploi | 70 892 785 | 15 231 348 |  |  | 86 124 133 |  |
@@ -2609,7 +2609,7 @@ OPEX et MISSINT)
 <!-- tableau id=p080-t131 pages=80-81 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 688 615 221 | 81 270 136 | 47 930 000 | 113 512 595 | 931 327 952 |  |
 | › 01-10 | Définition du cadre d’emploi | 70 892 785 | 14 627 526 |  |  | 85 520 311 |  |
@@ -2680,7 +2680,7 @@ OPEX et MISSINT)
 <!-- tableau id=p082-t255 pages=82-83 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 628 476 114 | 66 739 868 | 55 694 000 | 114 641 595 | 865 551 577 |  |
 | › 01-10 | Définition du cadre d’emploi | 65 438 450 | 15 198 222 |  |  | 80 636 672 |  |
@@ -2749,7 +2749,7 @@ OPEX et MISSINT)
 <!-- tableau id=p084-t131 pages=84-85 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 628 476 114 | 64 028 482 | 48 955 000 | 114 493 595 | 855 953 191 |  |
 | › 01-10 | Définition du cadre d’emploi | 65 438 450 | 14 580 776 |  |  | 80 019 226 |  |
@@ -2848,7 +2848,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p087-t254 pages=87 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 | 210317 | Crédit d’impôt en faveur des employeurs du secteur privé favorisant l’activité des réservistes | _ | _ | 2 |
@@ -2866,7 +2866,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p088-t236 pages=88 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 936 028 512 | 931 327 952 |
 | 02 | Préparation des forces terrestres | 9 082 766 648 | 9 029 454 318 |
@@ -3592,7 +3592,7 @@ Cet indicateur de qualité de service concerne la participation de la DIRISI à 
 <!-- tableau id=p111-t221 pages=111-112 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 688 615 221 | 247 413 291 | 936 028 512 | 688 615 221 | 242 712 731 | 931 327 952 |
 | › 01-10 | Définition du cadre d’emploi | 70 892 785 | 15 231 348 | 86 124 133 | 70 892 785 | 14 627 526 | 85 520 311 |
@@ -3953,7 +3953,7 @@ La revalorisation des indemnités du personnel civil participe à l'amélioratio
 <!-- tableau id=p120-t349 pages=120-121 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 10 174 |
 | › 01-10 | Définition du cadre d’emploi | 987 |
@@ -6835,7 +6835,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p182-t143 pages=182 -->
 COÛTS SYNTHÉTIQUES
 
-| Périmètre Attributs | Périmètre Attributs | Titre 3 | Titre 5 | Total |
+| Périmètre Attributs | + | Titre 3 | Titre 5 | Total |
 | --- | --- | --- | --- | --- |
 | HLPM | Homme | 182 583 249 | - | 182 583 249 |
 | › | Structure | 76 968 743 | - | 76 968 743 |
@@ -7608,7 +7608,7 @@ L’objectif du programme est d'assurer le plus efficacement possible et au meil
 <!-- tableau id=p203-t255 pages=203 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 38 529 050 | 13 692 682 |  | 265 000 | 52 486 732 |  |
 | 02 | Fonction de contrôle | 24 643 527 | 1 312 454 |  |  | 25 955 981 |  |
@@ -7628,7 +7628,7 @@ L’objectif du programme est d'assurer le plus efficacement possible et au meil
 <!-- tableau id=p203-t506 pages=203 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 38 529 050 | 13 013 625 |  | 265 000 | 51 807 675 |  |
 | 02 | Fonction de contrôle | 24 643 527 | 1 312 181 |  |  | 25 955 708 |  |
@@ -7653,7 +7653,7 @@ L’objectif du programme est d'assurer le plus efficacement possible et au meil
 <!-- tableau id=p204-t255 pages=204 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144 380 785 | 12 234 645 |  | 265 000 | 156 880 430 | 19 400 000 |
 | 02 | Fonction de contrôle | 31 241 058 | 1 394 534 |  |  | 32 635 592 | 2 350 000 |
@@ -7673,7 +7673,7 @@ L’objectif du programme est d'assurer le plus efficacement possible et au meil
 <!-- tableau id=p204-t506 pages=204 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144 380 785 | 11 262 753 |  | 265 000 | 155 908 538 | 19 400 000 |
 | 02 | Fonction de contrôle | 31 241 058 | 1 314 546 |  |  | 32 555 604 | 2 350 000 |
@@ -7727,7 +7727,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p206-t236 pages=206 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 486 732 | 51 807 675 |
 | 02 | Fonction de contrôle | 25 955 981 | 25 955 708 |
@@ -7985,7 +7985,7 @@ Précisions méthodologiques : Cet indicateur a pour but de mettre en évidence 
 <!-- tableau id=p216-t221 pages=216 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 38 529 050 | 13 957 682 | 52 486 732 | 38 529 050 | 13 278 625 | 51 807 675 |
 | 02 | Fonction de contrôle | 24 643 527 | 1 312 454 | 25 955 981 | 24 643 527 | 1 312 181 | 25 955 708 |
@@ -8228,7 +8228,7 @@ La revalorisation des indemnités du personnel civil participe à l'amélioratio
 <!-- tableau id=p222-t343 pages=222 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Direction et pilotage | 897 |
 | 02 | Fonction de contrôle | 245 |
@@ -10139,7 +10139,7 @@ Dans le domaine industriel, la stratégie du programme 146 vise à:
 <!-- tableau id=p271-t255 pages=271-273 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  | 1 012 819 040 | 1 142 430 040 | 2 155 249 080 | 1 017 000 |
 | › 01-11 | Dissuasion - ASMP/A |  | 1 036 320 | 287 731 200 | 288 767 520 |  |
@@ -10240,7 +10240,7 @@ Dans le domaine industriel, la stratégie du programme 146 vise à:
 <!-- tableau id=p274-t131 pages=274-276 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  | 345 200 000 | 1 500 780 000 | 1 845 980 000 | 1 017 000 |
 | › 01-11 | Dissuasion - ASMP/A |  | 1 040 000 | 189 380 000 | 190 420 000 |  |
@@ -10343,7 +10343,7 @@ Dans le domaine industriel, la stratégie du programme 146 vise à:
 <!-- tableau id=p277-t255 pages=277-279 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 0 | 392 007 606 | 1 866 404 629 | 2 258 412 235 | 1 000 000 |
 | › 01-11 | Dissuasion - ASMP/A |  | 627 000 | 290 228 000 | 290 855 000 |  |
@@ -10444,7 +10444,7 @@ Dans le domaine industriel, la stratégie du programme 146 vise à:
 <!-- tableau id=p280-t131 pages=280-282 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 0 | 470 596 132 | 1 424 130 629 | 1 894 726 761 | 1 000 000 |
 | › 01-11 | Dissuasion - ASMP/A |  | 20 000 | 187 049 000 | 187 069 000 |  |
@@ -10570,7 +10570,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p284-t236 pages=284 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 2 155 249 080 | 1 845 980 000 |
 | 02 | Équipement des forces terrestres | 2 248 952 124 | 1 869 183 564 |
@@ -11047,7 +11047,7 @@ Précisions méthodologiques : Sources des données : Cet indicateur est établi
 <!-- tableau id=p301-t221 pages=301-303 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  | 2 155 249 080 | 2 155 249 080 |  | 1 845 980 000 | 1 845 980 000 |
 | › 01-11 | Dissuasion - ASMP/A |  | 288 767 520 | 288 767 520 |  | 190 420 000 | 190 420 000 |
@@ -11368,7 +11368,7 @@ La revalorisation des indemnités du personnel civil participe à l'amélioratio
 <!-- tableau id=p310-t200 pages=310-311 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  |
 | 01-11 | Dissuasion - ASMP/A |  |
@@ -13218,7 +13218,7 @@ V - ASPECTS FINANCIERS
 <!-- tableau id=p347-t238 pages=347 -->
 Les montants d'AE 2007 ne tiennent pas compte des reports qui interviendront en début de gestion 2007. 5.2 – Utilisation des crédits de paiement au titre de l’année 2007
 
-| Programme | Programme |  | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 | Total |  | Engagements envisagés en2007 › Total | Engagements envisagés en2007 | Total engagements fin 2007 | Total engagements fin 2007 › Total |  |
+| Programme | + |  | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 | Total |  | Engagements envisagés en2007 › Total | Engagements envisagés en2007 | Total engagements fin 2007 | Total engagements fin 2007 › Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | FSAF |  |  | 1382,56 |  | 4,95 |  | 1387,51 |  | 95,24 |  | 1482,75 |  |
 | Programme |  | Paiements sur engagements |  | antérieurs à 2007 |  | Paiements sur engagements envisagés en 2007 |  |  |  | Paiements restants |  |  |
@@ -15383,7 +15383,7 @@ Commandes 8 9 17 Livraisons 17 17 V - ASPECTS FINANCIERS 5.1 - Autorisations d'e
 Les montants d’AE 2007 ne tiennent pas compte des reports qui interviendront en début de gestion 2007. Le cas échéant, les crédits supplémentaires nécessaires aux besoins à couvrir en gestion 2007 seront ouverts en sus des crédits de la LPM. 5.2 – Utilisation des crédits de paiement au titre de l’année 2007
 
 <!-- tableau id=p391-t340 pages=391 -->
-| Programme | Programme |  | Avant 2006 | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 | Engagements antérieurs à 2007 | Total | Total | Engagements envisagés en2007 › Total | Engagements envisagés en2007 | Total engagements fin 2007 | Total engagements fin 2007 › Total | Total engagements fin 2007 |
+| Programme | + |  | Avant 2006 | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 | Engagements antérieurs à 2007 | Total | Total | Engagements envisagés en2007 › Total | Engagements envisagés en2007 | Total engagements fin 2007 | Total engagements fin 2007 › Total | Total engagements fin 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | FREMM |  |  |  | 4 601,17 |  | 23,30 |  |  | 4 624,47 |  | 315,80 |  | 4 940,27 |  |
 | Programme |  | Paiements sur engagements |  |  | antérieurs à 2007 |  |  | Paiements sur engagements envisagés en 2007 |  |  |  | Paiements restants |  |  |
@@ -17806,7 +17806,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p441-t141 pages=441 -->
 DÉPENSES D’INVESTISSEMENT
 
-| Catégorie | Catégorie |  |  | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |
+| Catégorie | + |  |  | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat |  |  |  | 995 006 | 240 | 1 053 220 000 |
 | COÛTS SYNTHÉTIQUES |  |  |  |  |  |  |

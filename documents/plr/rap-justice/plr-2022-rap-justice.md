@@ -9635,7 +9635,7 @@ Pour la même raison, la loi de finances rectificative n° 2022-1499 du 1er dé
 <!-- tableau id=p243-t604 pages=243-244 -->
 La décomposition des ouvertures et des annulations, fonds de concours inclus, entre les actions est la suivante :
 
-| AE | AE | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
+| AE | + | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | rattachement d’un fonds de concours |  |  | 24 358 |  | 24 358 |
 |  | report général | 254 006 |  |  |  | 254 006 |

@@ -144,7 +144,7 @@ Il importe, enfin, de souligner le maintien des efforts de l’ensemble des acte
 <!-- tableau id=p007-t248 pages=7 -->
 Tableau 1. Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
-| en M€ | en M€ | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP | Mission › AE | Mission › CP |
+| en M€ | + | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 554,4 | 559,6 | 80,3 | 91,7 | 618,4 | 558,3 | 1 253,1 | 1 209,6 |
 | LFR |  | - 31,3 | - 31,6 | - 2,8 | - 3,5 | - 72,5 | - 12,4 | - 106,6 | - 47,5 |
@@ -193,7 +193,7 @@ Pour ce qui est des dépenses hors titre 2, la quasi-totalité des crédits disp
 <!-- tableau id=p009-t215 pages=9 -->
 Tableau 2. Evolution des crédits consommés entre 2013 et 2012
 
-| en € | en € | Gestion 2012 › AE | Gestion 2012 › CP | Gestion 2013 › AE | Gestion 2013 › CP | Ecart › AE | Ecart › CP |
+| en € | + | Gestion 2012 › AE | Gestion 2012 › CP | Gestion 2013 › AE | Gestion 2013 › CP | Ecart › AE | Ecart › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 129 | Titre 2 | 239,61 | 239,61 | 162,78 | 162,78 | -76,83 | -76,83 |
 | › | Titre 3 | 280,91 | 242,71 | 635,83 | 281,00 | 354,92 | 38,29 |

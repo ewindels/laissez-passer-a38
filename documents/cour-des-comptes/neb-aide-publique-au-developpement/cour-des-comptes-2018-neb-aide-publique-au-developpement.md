@@ -1243,7 +1243,7 @@ Rapport Public Annuel (RPA), chapitre sur le groupe AFD.
 <!-- tableau id=p061-t233 pages=61 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 840,5 | 961,4 | 1 843,4 | 1 739,1 | 2 683,9 | 2 700,5 |
 | LFR | Ouverture | 423,8 |  |  |  | 393,6 |  |

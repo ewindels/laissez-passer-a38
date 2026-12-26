@@ -1144,7 +1144,7 @@ FISCALITÉ À L’ENTRÉE DES VERSEMENTS CORRESPONDANT
 <!-- tableau id=p059-t096 pages=59 -->
 AUX GARANTIES COMPLÉMENTAIRES RELATIVES AU PER
 
-| Garanties complémentaires | Garanties complémentaires | Public visé | Revenu net global, BIC, BNC et BA › Régime de déductibilité | Revenu net global, BIC, BNC et BA › Enveloppe de déduction maximum |
+| Garanties complémentaires | + | Public visé | Revenu net global, BIC, BNC et BA › Régime de déductibilité | Revenu net global, BIC, BNC et BA › Enveloppe de déduction maximum |
 | --- | --- | --- | --- | --- |
 | 1 | Décès avant ou après échéance retraite | Salariés et travailleurs non-salariés | Déduction du revenu net global (article 163 quatervicies I -1. D du CGI), du bénéfice imposable (article 154 bis I al. 3 du CGI) et du revenu professionnel imposable (articles 154-bis I al.3 et 154 bis-O A al. 2 du CGI) sauf exercice de l’option contraire (article L. 224-20 al.2 du CMF) | Pour le revenu net global, montant le plus élevé entre (article 163 quatervicies I-2 du CGI) : 10 % des revenus d’activité professionnelle N-1 (dans la limite de 8 PASS) et 10 % du montant annuel du PASS, sous déduction des versements prévus par les articles 83, 154 bis, 154 bis-0 A, 156 du CGI et de l’épargne salariale exonérée (y compris l’abondement de l’employeur, les sommes issues des droits inscrits au CET et aux jours de repos non pris) Pour le revenu catégoriel (articles 154 bis II 1, et 154 bis-O A al. 3 du CGI) : montant le plus élevé entre : 10 % de la fraction du revenu imposable (qui n’excède pas 8 PASS), auxquels s’ajoutent 15 % supplémentaires sur la fraction de ce revenu / bénéfice comprise entre une et 8 fois le montant du PASS et 10 % du montant annuel du PASS. |
 | 2 | Invalidité de l’assuré | Salariés et travailleurs non-salariés |  |  |
@@ -1522,7 +1522,7 @@ décès de l’assuré par le bénéficiaire à titre gratuit pour le service d�
 <!-- tableau id=p076-t148 pages=76 -->
 LA FISCALITÉ DU PER À LA TRANSMISSION
 
-| Fiscalité du PER en cas de décès | Fiscalité du PER en cas de décès | Conjoint survivant, partenaire de Pacs ou, sous certaines conditions, les frères et sœurs vivant ensemble | Parents en ligne directe | Autres bénéficiaires |
+| Fiscalité du PER en cas de décès | + | Conjoint survivant, partenaire de Pacs ou, sous certaines conditions, les frères et sœurs vivant ensemble | Parents en ligne directe | Autres bénéficiaires |
 | --- | --- | --- | --- | --- |
 | PER compte-titres |  |  |  |  |
 | › En phase d’épargne |  | Exonération (article 796-0 bis du CGI et article 796-0 ter du CGI) ou abattement selon le degré de parenté (articles 779 et 788 du CGI). |  | Soumis aux droits de succession selon les règles de droit commun (application des barèmes prévus à l’article 777 du CGI) |
@@ -1631,7 +1631,7 @@ TABLEAU COMPARATIF DE LA FISCALITÉ DE L’ASSURANCE VIE
 <!-- tableau id=p081-t096 pages=81 -->
 ET DU PER À LA TRANSMISSION
 
-| Fiscalité à la transmission | Fiscalité à la transmission | Assurance vie (contrats souscrits à partir du 20 novembre 1991 et pour les primes versées à partir du 13 octobre 1998) (1) | Assurance vie (contrats souscrits à partir du 20 novembre 1991 et pour les primes versées à partir du 13 octobre 1998) (1) | PER compte-titres | PER compte-titres | PER assurantiel | PER assurantiel |
+| Fiscalité à la transmission | + | Assurance vie (contrats souscrits à partir du 20 novembre 1991 et pour les primes versées à partir du 13 octobre 1998) (1) | Assurance vie (contrats souscrits à partir du 20 novembre 1991 et pour les primes versées à partir du 13 octobre 1998) (1) | PER compte-titres | PER compte-titres | PER assurantiel | PER assurantiel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Primes versées avant les 70 ans de l’assuré | Primes versées après les 70 ans de l’assuré | Décès avant 70 ans | Décès après 70 ans | Décès avant 70 ans | Décès après 70 ans |
 | › Phase d’épargne | Conjoint, partenaire Pacs, frères et sœurs vivant ensemble | Prélèvement de 20 % jusqu’à 700 000 euros puis 31,25 %, après application de l’abattement de 152 500 euros (et éventuellement de l’abattement proportionnel de 20 % pour les contrats « vie génération ») (article 990 I du CGI) | Droits de succession sur la fraction des primes excédant 30 500 euros (article 757 B du CGI) | Exonérations (article 796-0 bis du CGI et article 796-0 ter du CGI) et abattement selon le degré de parenté (articles 779 et 788 du CGI) |  | Exonération (article 796-0 bis du CGI et article 796-0 ter du CGI) |  |
@@ -1700,7 +1700,7 @@ L’APPLICATION DU FORFAIT SOCIAL AUX VERSEMENTS VOLONTAIRES DES
 <!-- tableau id=p084-t261 pages=84 -->
 EMPLOYEURS
 
-| Forfait social au 1er janvier 2024 | Forfait social au 1er janvier 2024 | Entreprise de moins de 50 salariés | Entreprise de 50 à 250 salariés | Entreprise de 250 salariés et plus |
+| Forfait social au 1er janvier 2024 | + | Entreprise de moins de 50 salariés | Entreprise de 50 à 250 salariés | Entreprise de 250 salariés et plus |
 | --- | --- | --- | --- | --- |
 | Participation | Règlement | Exonération (3) | 20 % |  |
 | › | Investissement |  | 16 ou 20 % |  |

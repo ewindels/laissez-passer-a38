@@ -1768,7 +1768,7 @@ La variation nette de la dette négociable de l’État d’une durée supérieu
 I. – Le compte de résultat de l’exercice 2024 est approuvé tel que présenté dans le tableau ci-après. Le résultat comptable de l’exercice 2024 s’établit à - 123 703 947 751,28 € : Tableau des charges nettes :
 
 <!-- tableau id=p071-t180 pages=71 -->
-| !"#$%&&%'"E#) | !"#$%&&%'"E#) | !"!# |
+| !"#$%&&%'"E#) | + | !"!# |
 | --- | --- | --- |
 | FFFFFFFFFFFFFFNlfmniMFhiFoepNASeppisipAFpiAAiM | !"#A%CD()C(GCAD+IIC-P4"#RDS(T#A8#R8+ID()C(DR+4VD(CR(GACDR#R8+ID(C:RCAICD >+R#R8+ID(#?:(#@+AR8DDC@CIRDS(#?:(GA+T8D8+ID(CR(#?:()AGAA48#R8+ID P?RACD(4"#A%CD()C(B+I4R8+IIC@CIR a+R#-()CD(4"#A%CD()C(B+I4R8+IIC@CIR()8AC4R(bcd f?gTCIR8+ID(G+?A(4"#A%CD()C(DCAT84C(G?g-84 >+R#R8+ID(#?:(GA+T8D8+ID( P?RACD(4"#A%CD()C(B+I4R8+IIC@CIR(8I)8AC4R a+R#-()CD(4"#A%CD()C(B+I4R8+IIC@CIR(8I)8AC4R(bccd | ./0(120 ;<(=1< 2/(=11 1(C2/ <C=(e<< ;2(=1= e 22< ;/(<=/ |
 | › | A%CDEFGHIF-.DLMHIFGHFN%O-C3%OOH4HOCFRSSSFTFSF8FSSV | :!!F!X" |

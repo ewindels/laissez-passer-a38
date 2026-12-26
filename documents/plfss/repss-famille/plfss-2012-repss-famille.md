@@ -1153,7 +1153,7 @@ Objectif n°3 : concilier vie familiale et vie professionnelle Indicateur n° 3-
 <!-- tableau id=p067-t264 pages=67 -->
 Pour un couple
 
-| garde effectuée en… | garde effectuée en… | 2007 | 2008 | 2009 | 2010 | 2011 | Objectif |
+| garde effectuée en… | + | 2007 | 2008 | 2009 | 2010 | 2011 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Assistant maternel à 3 € net de l’heure (coût total mensuel : 1008 € en 2011) |  |  |  |  |  |  |  |
 | › 2 SMIC | taux d'effort | 7,4% | 8,0% | 8,5% | 9,3% | 9,8% |  |

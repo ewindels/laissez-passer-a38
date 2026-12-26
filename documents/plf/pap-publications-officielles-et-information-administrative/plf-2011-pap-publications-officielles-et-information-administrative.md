@@ -115,7 +115,7 @@ Les deux directions des Journaux officiels et de la Documentation française ont
 <!-- tableau id=p008-t630 pages=8 -->
 ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
+| Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 623 | Edition et diffusion | 98 518 264 | 108 786 903 | 95 871 089 | 98 849 208 | 94 704 455 | 98 853 406 |
 | 624 | Pilotage et activités de développement des publications | 84 328 786 | 84 406 932 | 78 840 504 | 84 798 950 | 78 200 527 | 83 093 673 |
@@ -217,7 +217,7 @@ Malgré l’assujettissement à la TVA en 2012 d’une partie de ses produits, c
 <!-- tableau id=p012-t186 pages=12 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2010 | 2011 | Différence entre 2010 et 2011 |
+| Numéro des lignes et désignation des recettes | + | 2010 | 2011 | Différence entre 2010 et 2011 |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 191 935 124 | 201 000 000 | \+9 064 876 |
 | 7100 | Variation des stocks (production stockée) |  | 0 | 0 |
@@ -236,7 +236,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p012-t400 pages=12 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2010 | 2011 | Différence entre 2010 et 2011 |
+| Numéro des lignes et désignation des recettes | + | 2010 | 2011 | Différence entre 2010 et 2011 |
 | --- | --- | --- | --- | --- |
 | Reprise du résultat d’exploitation |  | 16 570 919 | 27 964 465 | \+11 393 546 |
 | 9800 | Dotations aux amortissements |  | 0 | 0 |
@@ -477,7 +477,7 @@ Regroupant les services chargés des publications légales, de l’édition et d
 <!-- tableau id=p021-t254 pages=21 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 025 857 |  | 35 025 857 |  |
 | 02 | Edition et information administratives | 60 132 407 | 3 360 000 | 63 492 407 |  |
@@ -489,7 +489,7 @@ Regroupant les services chargés des publications légales, de l’édition et d
 <!-- tableau id=p021-t387 pages=21 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 025 857 |  | 35 025 857 |  |
 | 02 | Edition et information administratives | 59 786 046 | 13 975 000 | 73 761 046 |  |
@@ -604,7 +604,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Diffusion légale | 35 025 857 | 35 025 857 |
 | 02 | Edition et information administratives | 63 492 407 | 73 761 046 |
@@ -845,7 +845,7 @@ L’indicateur mesure l’attractivité commerciale à partir du chiffre d’aff
 <!-- tableau id=p034-t221 pages=34 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 6 928 957 | 28 096 900 | 35 025 857 | 6 928 957 | 28 096 900 | 35 025 857 |
 | 02 | Edition et information administratives | 25 408 775 | 38 083 632 | 63 492 407 | 25 408 775 | 48 352 271 | 73 761 046 |
@@ -930,7 +930,7 @@ L’évolution 2010/2011 de la répartition par catégorie des emplois met en é
 <!-- tableau id=p036-t135 pages=36 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Diffusion légale | 107 |
 | 02 | Edition et information administratives | 341 |
@@ -1311,7 +1311,7 @@ Il regroupe donc les dépenses de la direction, des structures et départements 
 <!-- tableau id=p047-t254 pages=47 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 67 180 133 | 7 063 300 | 74 243 433 |  |
 | 02 | Promotion et distribution des publications | 10 085 353 |  | 10 085 353 |  |
@@ -1323,7 +1323,7 @@ Il regroupe donc les dépenses de la direction, des structures et départements 
 <!-- tableau id=p047-t395 pages=47 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 70 638 279 | 3 683 300 | 74 321 579 |  |
 | 02 | Promotion et distribution des publications | 10 085 353 |  | 10 085 353 |  |
@@ -1438,7 +1438,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p051-t236 pages=51 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 74 243 433 | 74 321 579 |
 | 02 | Promotion et distribution des publications | 10 085 353 | 10 085 353 |
@@ -1608,7 +1608,7 @@ Le chantier engagé par la DJO et la DDF, suite à la fusion des deux entités, 
 <!-- tableau id=p057-t221 pages=57 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 35 875 923 | 38 367 510 | 74 243 433 | 35 875 923 | 38 445 656 | 74 321 579 |
 | 02 | Promotion et distribution des publications | 5 979 545 | 4 105 808 | 10 085 353 | 5 979 545 | 4 105 808 | 10 085 353 |
@@ -1687,7 +1687,7 @@ La DILA poursuivra en 2011 la politique de réduction d’effectifs engagée pr�
 <!-- tableau id=p059-t135 pages=59 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 288 |
 | 02 | Promotion et distribution des publications | 114 |

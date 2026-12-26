@@ -5111,7 +5111,7 @@ Source : rapport annuel de contrôle de la CICC
 <!-- tableau id=p162-t243 pages=162 -->
 28 irrégularités ont été relevées pour 17 opérations. Le montant des dépenses irrégulières s’élève à 753.034,65 euros soit 0,67% des dépenses auditées. Les erreurs observées sont les suivantes :
 
-| Type d'irrégularité | Type d'irrégularité | Nombre total Irrégularités | Montant total Irrégularités | % type irrégularité sur montant total général | % Typologie d'irrégularité sur montant total général. |
+| Type d'irrégularité | + | Nombre total Irrégularités | Montant total Irrégularités | % type irrégularité sur montant total général | % Typologie d'irrégularité sur montant total général. |
 | --- | --- | --- | --- | --- | --- |
 |  | Dépenses non rattachables à l'opération | 15 | 525 803,42 | 69,82% |  |
 | › Non-respect des règles d'éligibilité des dépenses | Justificatifs de la dépense non probants | 4 | 37 721,27 | 5,01% |  |

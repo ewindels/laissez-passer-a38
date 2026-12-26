@@ -944,7 +944,7 @@ Au total en 2022, 1,35 Md€ ont été dépensés en CP pour répondre à la cri
 <!-- tableau id=p037-t227 pages=37 -->
 Tableau n° 7 : dispositifs de crise hors COVID en 2021 et 2022 (en M€)
 
-| Type de crise | Type de crise | Enveloppe | CP exécutés › 2021 | CP exécutés › 2022 |
+| Type de crise | + | Enveloppe | CP exécutés › 2021 | CP exécutés › 2022 |
 | --- | --- | --- | --- | --- |
 |  | Crises de la grippe aviaire | 1 100 | 52 | 378 |
 | › | Crise 2020/2021 | 178 | 52 | 67 |

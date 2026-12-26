@@ -1662,7 +1662,7 @@ Pour sept de ces programmes, les ouvertures en fin de gestion ont même été su
 <!-- tableau id=p087-t452 pages=87 -->
 Tableau n° 17 : montants annulés, gelés et réouverts en 2024 pour sept programmes en tension budgétaire, M€
 
-| Programme | Programme | Crédits annulés en février | Surgels (février et juillet) | Crédits ouverts en LFG |
+| Programme | + | Crédits annulés en février | Surgels (février et juillet) | Crédits ouverts en LFG |
 | --- | --- | --- | --- | --- |
 | 176 | Police nationale | - 134,5 | - 179,2 | 443,5 |
 | 152 | Gendarmerie nationale | - 20,3 | - 39,2 | 363,8 |

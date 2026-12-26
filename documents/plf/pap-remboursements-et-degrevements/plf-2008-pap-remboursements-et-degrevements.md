@@ -87,7 +87,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | 62 372 000 000 | 67 132 000 000 |  | 62 372 000 000 | 67 132 000 000 |  |
 | › 01 | Prime pour l’emploi | 3 283 000 000 | 3 100 000 000 |  | 3 283 000 000 | 3 100 000 000 |  |
@@ -167,7 +167,7 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- tableau id=p013-t254 pages=13-15 -->
 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi |  | 3 100 000 000 | 3 100 000 000 |  |
 | 02 | Impôt sur le revenu |  | 3 607 000 000 | 3 607 000 000 |  |
@@ -233,7 +233,7 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- tableau id=p016-t255 pages=16-18 -->
 2007/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 3 283 000 000 |  |
 | 02 | Impôt sur le revenu | 2 200 000 000 |  |
@@ -299,7 +299,7 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- tableau id=p019-t255 pages=19-21 -->
 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi |  | 2 682 600 214 | 2 682 600 214 |
 | 02 | Impôt sur le revenu |  | 2 177 781 129 | 2 177 781 129 |
@@ -383,7 +383,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi | 3 100 000 000 | 3 100 000 000 |
 | 02 | Impôt sur le revenu | 3 607 000 000 | 3 607 000 000 |
@@ -557,7 +557,7 @@ Précisions méthodologiques : Exprimé en jours, cet indicateur mesure l’anci
 <!-- tableau id=p030-t221 pages=30-31 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi |  | 3 100 000 000 | 3 100 000 000 |  | 3 100 000 000 | 3 100 000 000 |
 | 02 | Impôt sur le revenu |  | 3 607 000 000 | 3 607 000 000 |  | 3 607 000 000 | 3 607 000 000 |
@@ -931,7 +931,7 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- tableau id=p041-t254 pages=41 -->
 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 11 700 000 000 |  |
 | 02 | Taxes foncières | 640 000 000 |  |
@@ -950,7 +950,7 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- tableau id=p042-t255 pages=42 -->
 2007/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 9 800 000 000 |  |
 | 02 | Taxes foncières | 588 000 000 |  |
@@ -969,7 +969,7 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- tableau id=p043-t255 pages=43 -->
 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 8 715 149 917 | 8 715 149 917 |
 | 02 | Taxes foncières | 573 819 715 | 573 819 715 |
@@ -1005,7 +1005,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p045-t236 pages=45 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Taxe professionnelle | 11 700 000 000 | 11 700 000 000 |
 | 02 | Taxes foncières | 640 000 000 | 640 000 000 |
@@ -1171,7 +1171,7 @@ L’objectif est d’améliorer le service à l’usager en réduisant le délai
 <!-- tableau id=p053-t221 pages=53 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle |  | 11 700 000 000 | 11 700 000 000 |  | 11 700 000 000 | 11 700 000 000 |
 | 02 | Taxes foncières |  | 640 000 000 | 640 000 000 |  | 640 000 000 | 640 000 000 |

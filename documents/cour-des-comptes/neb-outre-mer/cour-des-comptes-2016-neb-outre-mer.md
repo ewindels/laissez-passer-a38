@@ -757,7 +757,7 @@ S’agissant du programme 123 – Conditions de vie outre-mer, il ressort que, p
 <!-- tableau id=p039-t253 pages=39 -->
 Tableau n° 10 : Évolution des dépenses de fonctionnement de la mission Outre-mer
 
-| En M€ | En M€ | Exécution 2014 | Exécution 2015 | LFI 2016 et FDC | Exécution 2016 | Var. 2016/2015 | Var. LFI/Exéc |
+| En M€ | + | Exécution 2014 | Exécution 2015 | LFI 2016 et FDC | Exécution 2016 | Var. 2016/2015 | Var. LFI/Exéc |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 138 - Emploi outre-mer | AE | 58,86 | 64,28 | 61,73 | 60,57 | -6% | -2% |
 | › | CP | 55,10 | 69,30 | 61,73 | 60,23 | -13% | -2% |
@@ -789,7 +789,7 @@ S’agissant du programme 123 – Conditions de vie outre-mer, il intègre doré
 <!-- tableau id=p040-t211 pages=40 -->
 Tableau n° 11 : Évolution des crédits de titre 6 de la mission
 
-| En M€ | En M€ | Exécution 2014 | Exécution 2015 | LFI 2016 | Exéc. 2016 | Var 2016/2015 | Var LFI/Exéc. |
+| En M€ | + | Exécution 2014 | Exécution 2015 | LFI 2016 | Exéc. 2016 | Var 2016/2015 | Var LFI/Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 123 - Conditions de vie outre-mer | AE | 711,6 | 648,5 | 716,2 | 683,4 | 5,4% | -4,6% |
 | › | CP | 666,8 | 618,8 | 699,6 | 651,7 | 5,3% | -6,9% |
@@ -897,7 +897,7 @@ En effet, le dispositif d’allègement de charges, créé en 1994 et codifié a
 <!-- tableau id=p043-t374 pages=43 -->
 Tableau n° 14 : Évolution des dépenses d’exonération des charges sociales sur la période 2014-2016
 
-| En M€ | En M€ | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 | Var 2016/2015 | Var Exéc./LFI |
+| En M€ | + | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 | Var 2016/2015 | Var Exéc./LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compensation des exonérations | AE | 1 124,75 | 1 090,64 | 1 101,56 | 982,75 | -9,9% | -10,8% |
 | › | CP | 1 124,75 | 1 090,64 | 1 101,56 | 982,75 | -9,9% | -10,8% |
@@ -954,7 +954,7 @@ En comparaison avec l’exercice 2015, les crédits d’investissement consommé
 <!-- tableau id=p045-t473 pages=45 -->
 Tableau n° 15 :  Évolution des dépenses d’investissement de la mission Outre-mer
 
-| En M€ | En M€ | Exécution 2014 | Exécution 2015 | LFI 2016 et FDC | Exécution 2016 | Exé. LFI/2016 | Exé. 2016/2025 |
+| En M€ | + | Exécution 2014 | Exécution 2015 | LFI 2016 et FDC | Exécution 2016 | Exé. LFI/2016 | Exé. 2016/2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses pour immo. corporelles | AE | 24,39 | 21,79 | 33,50 | 22,52 | -32,8% | 3,4% |
 | › | CP | 21,33 | 24,71 | 25,00 | 20,47 | -18,1% | -17,2% |

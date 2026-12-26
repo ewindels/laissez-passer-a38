@@ -3177,7 +3177,7 @@ Alinéa sans modification
 <!-- entete-page: — 128 — -->
 
 <!-- tableau id=p128-t082 pages=128 -->
-| Texte du projet de loi | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
+| Texte du projet de loi | + | Texte adopté | Texte adopté par | Propositions |
 | --- | --- | --- | --- | --- |
 |  | ___ | par le Sénat | l’Assemblée nationale | de la Commission |
 | › |  | en première lecture | en première lecture |  |
@@ -3288,7 +3288,7 @@ Alinéa sans modification
 <!-- entete-page: — 132 — -->
 
 <!-- tableau id=p132-t082 pages=132 -->
-| Texte du projet de loi | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
+| Texte du projet de loi | + | Texte adopté | Texte adopté par | Propositions |
 | --- | --- | --- | --- | --- |
 | ___ |  | par le Sénat | l’Assemblée nationale | de la Commission |
 | › |  | en première lecture | en première lecture |  |
@@ -3356,7 +3356,7 @@ Alinéa sans modification
 <!-- entete-page: — 134 — -->
 
 <!-- tableau id=p134-t082 pages=134 -->
-| Texte du projet de loi | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
+| Texte du projet de loi | + | Texte adopté | Texte adopté par | Propositions |
 | --- | --- | --- | --- | --- |
 | ___ |  | par le Sénat | l’Assemblée nationale | de la Commission |
 | › |  | en première lecture | en première lecture |  |
@@ -3609,7 +3609,7 @@ Alinéa sans modification
 <!-- entete-page: — 143 — -->
 
 <!-- tableau id=p143-t082 pages=143 -->
-| Texte du projet de loi | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
+| Texte du projet de loi | + | Texte adopté | Texte adopté par | Propositions |
 | --- | --- | --- | --- | --- |
 |  | ___ | par le Sénat | l’Assemblée nationale | de la Commission |
 | › |  | en première lecture | en première lecture |  |
@@ -4002,7 +4002,7 @@ Alinéa sans modification
 <!-- entete-page: — 163 — -->
 
 <!-- tableau id=p163-t082 pages=163 -->
-| Texte du projet de loi | Texte du projet de loi |  | Texte adopté | Texte adopté par | Propositions |
+| Texte du projet de loi | + |  | Texte adopté | Texte adopté par | Propositions |
 | --- | --- | --- | --- | --- | --- |
 | ___ |  |  | par le Sénat en première lecture | l’Assemblée nationale en première lecture | de la Commission |
 | › |  |  | ___ | ___ | ___ |

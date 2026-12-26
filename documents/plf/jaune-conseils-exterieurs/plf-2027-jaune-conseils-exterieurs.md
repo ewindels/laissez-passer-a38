@@ -996,7 +996,7 @@ assurance
 <!-- tableau id=p033-t507 pages=33 -->
 2021 2022 2023 2024 2025
 
-| Natures d'achat - Groupes de marchan-dises | Natures d'achat - Groupes de marchan-dises | 2021 | 2022 | 2023 | 2024 | 2025 |
+| Natures d'achat - Groupes de marchan-dises | + | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 5,28 M€ | 4,67 M€ | 5,44 M€ | 4,27 M€ | 2,96 M€ |
 | › 40.01.01 | Audit comptable et financier | 7,22 M€ | 9,67 M€ | 2,55 M€ | 2,42 M€ | 1,51 M€ |
@@ -1534,7 +1534,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p049-t332 pages=49 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d'achat - Groupes de marchandises | Natures d'achat - Groupes de marchandises | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
+| Natures d'achat - Groupes de marchandises | + | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 38.02.04 - Conseil en communication |  | 364 397 € |  | 287 695 € |  | 493 854 € | 28 712 € |
 | › 40.01.01 - Audit comptable et financier |  |  | 0 € |  | 8 220 € |  | 183 077 € | 11 536 € |
@@ -2052,7 +2052,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p065-t620 pages=65 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d'achat - Groupes de marchandises | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
+| Natures d'achat - Groupes de marchandises | + | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
 |  | 38.02.04 - Conseil en communication | 2 250 € | 800 € | 0 € | 1 284 € |
 | 40.01.01 - Audit comptable et financier |  | 0 € | 0 € | 1 450 € | 105 615 € |
@@ -2236,7 +2236,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p071-t144 pages=71 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d'achat - Groupes de marchandises | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2023 | 2024 | 2025 |
+| Natures d'achat - Groupes de marchandises | + | 2022 | 2023 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 38.02.04 - Conseil en communication | 223 165 € |  | 726 062 € | 706 519 € | 309 004 € |
 | 40.01.01 - Audit comptable et financier |  | 303 936 € |  | 285 095 € | 380 199 € | 143 027 € |

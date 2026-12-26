@@ -1894,7 +1894,7 @@ En 2014, la consommation totale des crédits de paiement hors titre 2 du program
 - 274,4 M€ ont porté sur des engagements de l'année 2014.
 
 <!-- tableau id=p052-t228 pages=52 -->
-| Actions | Actions | Consommation totale en CP hors titre 2 | Dont couverture des engagements antérieurs à 2014 | Dont couverture des engagements 2014 |
+| Actions | + | Consommation totale en CP hors titre 2 | Dont couverture des engagements antérieurs à 2014 | Dont couverture des engagements 2014 |
 | --- | --- | --- | --- | --- |
 | 1 | Coordination du travail gouvernemental | 52,7 | 12,9 | 39,8 |
 | 2 | Coordination de la sécurité et de la défense | 136,5 | 5,9 | 130,5 |

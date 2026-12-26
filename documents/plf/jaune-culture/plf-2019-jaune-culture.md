@@ -1265,7 +1265,7 @@ La subvention pour charges de service public annuelle allouée par le ministère
 <!-- tableau id=p041-t148 pages=41 -->
 Chapitre 7. Le ministère de l'Éducation nationale
 
-| (en millions d'euros) | (en millions d'euros) | 2017 (crédits exécutés) › AE | 2017 (crédits exécutés) › CP | 2018 (crédits ouverts en LFI) › AE | 2018 (crédits ouverts en LFI) › CP | 2019 (prévision PLF) › AE | 2019 (prévision PLF) › CP |
+| (en millions d'euros) | + | 2017 (crédits exécutés) › AE | 2017 (crédits exécutés) › CP | 2018 (crédits ouverts en LFI) › AE | 2018 (crédits ouverts en LFI) › CP | 2019 (prévision PLF) › AE | 2019 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de | l’Education nationale | 2 571,37 | 2 571,37 | 2 580,94 | 2 580,94 | 2 600,61 | 2 600,61 |
 |  | Patrimoines |  |  |  |  |  |  |

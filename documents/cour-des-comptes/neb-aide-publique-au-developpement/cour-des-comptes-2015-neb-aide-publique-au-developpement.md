@@ -668,7 +668,7 @@ Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture b
 <!-- tableau id=p033-t231 pages=33 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 687,04 | 1 026,58 | 1 793,45 | 1 771,77 | 2 480,49 | 2 798,35 |
 | LFR | Ouverture Annulations |  |  | 30,61 | 30,61 | 30,61 | 30,61 |
@@ -711,7 +711,7 @@ Source : MAEDI, DG Trésor, Chorus présentation Cour.
 <!-- tableau id=p034-t194 pages=34 -->
 \3. Exécution par action et sous-action
 
-| Programme 110 (en M€) | Programme 110 (en M€) | AE en € | CP en € |
+| Programme 110 (en M€) | + | AE en € | CP en € |
 | --- | --- | --- | --- |
 | Action 1 | Aide économique et financière multilatérale | 288,88 | 639,90 |
 | Sous-action 1.1 | Groupe Banque mondiale | 22,44 | 345,21 |
@@ -730,7 +730,7 @@ Source : MAEDI, DG Trésor, Chorus présentation Cour.
 <!-- /tableau -->
 
 <!-- tableau id=p034-t528 pages=34 -->
-| Programme 209 (en M€) – HT2 | Programme 209 (en M€) – HT2 | AE en € | CP en € |
+| Programme 209 (en M€) – HT2 | + | AE en € | CP en € |
 | --- | --- | --- | --- |
 | Action 02-01 | Coopération gouvernance | 34,01 | 40,39 |
 | Action 02-02 | Coopération hors gouvernance | 496,84 | 493,43 |

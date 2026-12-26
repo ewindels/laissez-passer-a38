@@ -2227,7 +2227,7 @@ La dotation en faveur du Conseil de l'Europe a été revue à la hausse afin de 
 Par ailleurs, des crédits supplémentaires ont été alloués à hauteur de 0,7M€ afin de renforcer le dispositif des experts nationaux détachés mis en place par le MEAE, à travers l’opérateur Expertise France.
 
 <!-- tableau id=p060-t717 pages=60-61 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE = CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE = CP |
 | --- | --- | --- |
 | CE | Conseil de l'Europe | 42 964 783 |
 | AFETI | Expertise France (Agence Française d’Expertise Technique Internationale) | 2 300 000 |
@@ -2277,7 +2277,7 @@ Les contributions additionnelles octroyées en PLF 2021 dans les domaines de la 
 <!-- tableau id=p062-t190 pages=62 -->
 Les taux de change retenus pour l’élaboration du PLF 2022 sont les suivants :
 
-| Taux de change retenus pour l’élaboration du PLF 2022 | Taux de change retenus pour l’élaboration du PLF 2022 | €/1 DEV |
+| Taux de change retenus pour l’élaboration du PLF 2022 | + | €/1 DEV |
 | --- | --- | --- |
 | Couronnes danoises | DKK | 1,449 1,21 1,647 1,059 1,12 0,840 40,650 |
 | › Dollars américains | USD |  |
@@ -2305,7 +2305,7 @@ Les tableaux ci-dessous présentent l’ensemble des contributions par unité de
 Toutes les contributions payables en devises ont été valorisées en euros aux taux indiqués ci-dessus. Les contributions internationales en devises hors OMP représentent 28% de la totalité des crédits CIOMP (incluant les contributions européennes). Les OMP représentent 41% de l’action 4.
 
 <!-- tableau id=p062-t584 pages=62 -->
-| (1) Opérations de maintien de la paix (OMP) | (1) Opérations de maintien de la paix (OMP) |  |
+| (1) Opérations de maintien de la paix (OMP) | + |  |
 | --- | --- | --- |
 |  |  | 269 511 087 AE = CP 47 742 937 51 605 285 54 195 787 374 761 48 409 974 24 055 583 21 588 044 12 119 273 2 785 101 2 374 406 2 529 369 1 730 567 |
 | Crédits affectés aux différentes catégories de contributions, en € |  |  |

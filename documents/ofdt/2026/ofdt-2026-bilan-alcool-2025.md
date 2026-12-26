@@ -182,7 +182,7 @@ Les API dans le mois diminuent en 2024 comparativement à 2022 (28,3 % contre 3
 <!-- tableau id=p005-t319 pages=5 -->
 Tableau 5. Alcoolisations ponctuelles importantes et ivresses parmi les lycéens en fonction du sexe en 2024 et comparaison entre 2022 et 2024 (en %)
 
-| A déjà connu au moins une ivresse 36,8 | A déjà connu au moins une ivresse 36,8 | Ensemble des lycéens › 2022 › A déjà connu au moins une ivresse 36,8 | Ensemble des lycéens › 2024 › 31,7 ↘ | 31,7 ↘ | Lycéens 2024 › 30,1 < 33,3 | 30,1 < 33,3 | Lycéennes 2024 › 30,1 < 33,3 |
+| A déjà connu au moins une ivresse 36,8 | + | Ensemble des lycéens › 2022 › A déjà connu au moins une ivresse 36,8 | Ensemble des lycéens › 2024 › 31,7 ↘ | 31,7 ↘ | Lycéens 2024 › 30,1 < 33,3 | 30,1 < 33,3 | Lycéennes 2024 › 30,1 < 33,3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Alcoolisations ponctuelles importantes (API) | Dans le mois | 34,5 | 28,3 | ↘ | 28,1 | = | 28,6 |
 | › | Répétées dans le mois | 15,2 | 13,0 | → | 14,6 | > | 11,5 |

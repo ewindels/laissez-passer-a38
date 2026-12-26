@@ -2942,7 +2942,7 @@ L’augmentation initiale du taux de mise en réserve et l’ajustement continu 
 <!-- tableau id=p123-t319 pages=123 -->
 Mouvements de crédits sur le budget général98
 
-| En millions d'euros | En millions d'euros | Ouvertures › AE | Ouvertures › CP | Annulations › AE | Annulations › CP | Impact sur le solde99 |
+| En millions d'euros | + | Ouvertures › AE | Ouvertures › CP | Annulations › AE | Annulations › CP | Impact sur le solde99 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 1ère LFR (mars) | 16 647 | 6 861 | 2 087 | 2 087 | -4 773 |
 |  | Crédits nets du BG hors MES et charge de la dette | 0 | 0 | 1 187 | 1 187 | \+1 187 |
@@ -3514,7 +3514,7 @@ Le programme 157- Handicap et dépendance, qui porte à titre principal l’allo
 <!-- tableau id=p152-t191 pages=152 -->
 Les 15 programmes de plus de 1 Md€ (exécution en CP et en M€)
 
-| Programmes | Programmes | Exécution 2011 | Exécution 2012 | 2012/ 2011 | Poids/ T6-R&D |
+| Programmes | + | Exécution 2011 | Exécution 2012 | 2012/ 2011 | Poids/ T6-R&D |
 | --- | --- | --- | --- | --- | --- |
 | 157 | Handicap et dépendance | 10 044 | 10 802 | 7,5% | 15,2% |
 | 109 | Aide accès logement | 5 544 | 5 750 | 3,7% | 8,1% |

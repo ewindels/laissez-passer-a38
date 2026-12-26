@@ -6540,7 +6540,7 @@ Les praticiens hospitaliers (PH) ne relèvent pas de la fonction publique hospit
 <!-- tableau id=p191-t287 pages=191 -->
 Peu fréquent Situation majoritaire Situation impossible
 
-| Statuts | Statuts | Lieux d’exercice et types d’établissements | Lieux d’exercice et types d’établissements | Lieux d’exercice et types d’établissements |
+| Statuts | + | Lieux d’exercice et types d’établissements | Lieux d’exercice et types d’établissements | Lieux d’exercice et types d’établissements |
 | --- | --- | --- | --- | --- |
 |  |  | Établissements publics | Établissements de santé privés d’intérêt collectif (Espic), dont CLCC | Autres établissements privés |
 | › Salarié | Fonctionnaire (PU-PH et MCU-PH), personnel temporaire (PHU), personnel non titulaire (CCU-AH et AHU) | Article L. 952-21 du Code de l’éducation. Article 1er du décret n° 2021-1645 du 13 décembre 2021 relatif au personnel enseignant et hospitalier des centres hospitaliers et universitaires | Affectation dans le cadre d’une convention d’association (article L. 6142-5 du Code de la santé publique) | Affectation dans le cadre d’une convention d’association (article L. 6142-5 du Code de la santé publique) |

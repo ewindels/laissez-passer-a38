@@ -128,7 +128,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p008-t187 pages=8 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 169 622 304 | 154 123 811 | -15 498 493 |
 | 7100 | Variation des stocks (production stockée) |  |  |  |
@@ -147,7 +147,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p008-t400 pages=8 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 9800 | Amortissements |  |  |  |
 | 9300 | Diminution de stocks constatée en fin de gestion |  |  |  |
@@ -368,7 +368,7 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- tableau id=p018-t254 pages=18 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 59 219 548 | 3 205 358 | 62 424 906 |  |
 | 02 | Diffusion des données | 54 650 438 | 5 675 000 | 60 325 438 |  |
@@ -389,7 +389,7 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- tableau id=p018-t520 pages=18 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 59 219 548 | 2 585 358 | 61 804 906 |  |
 | 02 | Diffusion des données | 54 650 438 | 5 055 000 | 59 705 438 |  |
@@ -415,7 +415,7 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- tableau id=p019-t255 pages=19 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 55 649 970 | 4 695 613 | 60 345 583 |
 | 02 | Diffusion des données | 48 745 551 | 482 959 | 49 228 510 |
@@ -428,7 +428,7 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- tableau id=p019-t434 pages=19 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 54 120 403 | 1 822 930 | 55 943 333 |
 | 02 | Diffusion des données | 46 690 535 | 2 538 343 | 49 228 878 |
@@ -512,7 +512,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 60 345 583 | 55 943 333 |
 | 02 | Diffusion des données | 49 228 510 | 49 228 878 |
@@ -709,7 +709,7 @@ A fin 2006, les effectifs réalisés à la Direction des Journaux officiels s’
 <!-- tableau id=p028-t509 pages=28 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 133 |  | 147 |
 | 02 | Diffusion des données | 294 |  | 256 |

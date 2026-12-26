@@ -319,7 +319,7 @@ Ce schéma de financement est présenté dans le tableau n° 1 ci-après.
 <!-- tableau id=p018-t218 pages=18 -->
 Tableau n° 1 : Origine des financements ayant permis de couvrir les besoins de financements additionnels OPEX-MISSINT en 2018
 
-| Nature des redéploiements ou ouvertures de crédits | Nature des redéploiements ou ouvertures de crédits |  | Montant (M€ de CP) |
+| Nature des redéploiements ou ouvertures de crédits | + |  | Montant (M€ de CP) |
 | --- | --- | --- | --- |
 | Redéploiements de crédits de titre 2 | Virement de crédits de titre 2 (P212) au profit du P178 (HT2) | 111 |  |
 |  | Redéploiement interne de crédits de titre 2 (P212) pour couvrir les surcoûts OPEX en matière de dépenses de personnel | 37 |  |
@@ -526,7 +526,7 @@ Le tableau ci-dessous présente le bilan d’exécution de l’ensemble des ress
 <!-- tableau id=p026-t245 pages=26 -->
 Tableau n° 3 : Prévision et exécution des ressources exceptionnelles
 
-| En M€ | En M€ | 2016 | 2017 | 2018 | 2019 |
+| En M€ | + | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 |  | Prévision | 200 | 200 | 160 (140) | 50 |
 | › CAS Immobilier | Exécution | 124 | 112 | 134 |  |

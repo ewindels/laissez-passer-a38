@@ -7659,7 +7659,7 @@ M. Jacques BUISSON Administrateur de l’Union nationale des associations famili
 <!-- tableau id=p203-t090 pages=203 -->
 V - ORGANISMES DE SÉCURITÉ SOCIALE
 
-| M. Thibault LANXADE | M. Thibault LANXADE | Président du conseil d’administration de l’Agence centrale des | Président du conseil d’administration de l’Agence centrale des |
+| M. Thibault LANXADE | + | Président du conseil d’administration de l’Agence centrale des | Président du conseil d’administration de l’Agence centrale des |
 | --- | --- | --- | --- |
 |  |  | organismes de Sécurité sociale (ACOSS) |  |
 | › M. | Fabrice GOMBERT | Président du conseil d’administration de la Caisse nationale de l’assurance maladie (CNAM) |  |

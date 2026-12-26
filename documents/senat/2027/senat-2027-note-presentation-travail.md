@@ -152,7 +152,7 @@ Le poids budgétaire des deux principaux programmes de la mission – « Accès 
 <!-- tableau id=p009-t150 pages=9 unite="(en millions d’euros)" -->
 entre la LFI pour 2026 et le PLF pour 2027
 
-| N° et intitulé du programme | N° et intitulé du programme | LFI 2026 | PLF 2027 | Évolution PLF 2027 / LFI 2026 (volume) | Évolution PLF 2027 / LFI 2026 ( %) |
+| N° et intitulé du programme | + | LFI 2026 | PLF 2027 | Évolution PLF 2027 / LFI 2026 (volume) | Évolution PLF 2027 / LFI 2026 ( %) |
 | --- | --- | --- | --- | --- | --- |
 |  | AE | 6 807,4 | 6 456,7 | - 350,6 | - 5,2 % |
 | › 102 - Accès et retour à l’emploi | CP | 6 886,6 | 6 479,1 | - 407,4 | - 5,9 % |

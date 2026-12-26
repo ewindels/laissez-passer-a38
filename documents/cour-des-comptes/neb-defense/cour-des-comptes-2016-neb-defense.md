@@ -860,7 +860,7 @@ Les opérations stratégiques dont l’exécution est supérieure à la programm
 <!-- tableau id=p038-t282 pages=38 -->
 Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mission Défense entre 2014 et 2016
 
-| (CP en M€) | (CP en M€) | 2014 | 2015 | 2016 |
+| (CP en M€) | + | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
 | Programmes à effet majeur (PEM) | LFI | 4 979,9 | 4 001,5 | 5620,7 |
 |  | exécution | 5 295,3 | 5 362,2 | 5501 |
