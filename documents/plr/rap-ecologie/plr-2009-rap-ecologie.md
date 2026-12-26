@@ -8709,9 +8709,9 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 Pour alléger le poids des charges induites par une urbanisation rapide sur leur budget, les villes nouvelles de Marne la vallée et de Sénart bénéficient de la part de l’Etat d’un différé d’amortissement. Il prend la forme d’une avance remboursable permettant aux collectivités bénéficiaires de pré-financer les intérêts des emprunts qu’elles souscrivent en vue de réaliser les investissements liés à leur urbanisation. Les CP inscrits à ce titre en LFI 2009 sont entièrement consommés (2 566 920 €).
 
 <!-- tableau id=p252-t557 pages=252 -->
-| Catégorie | Autorisations d’engagement › Prévisions LFI | Autorisations d’engagement › Prévisions LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévisions LFI | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- |
-| Prêts et avances COÛTS SYNTHÉTIQUES | 0 |  | 0 | 2 570 000 | 2 566 920 |
+| Catégorie | Autorisations d’engagement › Prévisions LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévisions LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Prêts et avances COÛTS SYNTHÉTIQUES | 0 | 0 | 2 570 000 | 2 566 920 |
 <!-- /tableau -->
 
 ##### EMPLOIS UPEB et Grenelle de l'environnement
@@ -12118,20 +12118,20 @@ Le respect des coûts et des délais des chantiers de mise en sécurité permet 
 <!-- tableau id=p350-t558 pages=350 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 10 394 808 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT | 2009 | LFI › 2009 | LFI › 2009 | LFI › 2009 | Transferts de gestion › 2009 | Réalisation › 2009 | Écart à la LFI › 2009 (après transferts) | Évolution des effectifs entre › 2008 et 2009 (périmètre | Dépenses › Réalisation › 2009 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  | constant 2009) |  |
-|  | 1 | 2 |  |  |  | 3 |  | 4 | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
-| Catégorie A |  | 250 |  |  |  |  | 263 |  | 265 | \+2 | \+15 | 21 537 454 |
-| Catégorie B |  | 29 |  |  |  |  | 29 |  | 28 | -1 | -1 | 1 370 863 |
-| Catégorie C |  | 48 |  |  |  |  | 47 |  | 44 | -3 | -4 | 2 048 327 |
-| Total |  | 327 |  |  |  |  | 339 |  | 337 | -2 | \+10 | 24 956 644 |
-| Catégorie |  | Prévision | LFI |  |  |  | Consommation |  |  |  |  |  |
-|  |  | (AE = CP) |  |  |  |  | (AE = CP) |  |  |  |  |  |
-| › Rémunérations d’activité |  | 29 093 057 |  |  |  |  |  | 17 700 268 |  |  |  |  |
-| › Cotisations et contributions sociales |  | 7 142 918 |  |  |  |  |  | 7 149 845 |  |  |  |  |
-| › dont contributions au CAS Pensions |  | 4 975 912 |  |  |  |  |  | 4 931 975 |  |  |  |  |
-| › Prestations sociales et allocations diverses |  | 72 555 |  |  |  |  |  | 106 531 |  |  |  |  |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT | 2009 | LFI › 2009 | LFI › 2009 | Transferts de gestion › 2009 | Réalisation › 2009 | Écart à la LFI › 2009 (après transferts) | Évolution des effectifs entre › 2008 et 2009 (périmètre | Dépenses › Réalisation › 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  | constant 2009) |  |
+|  | 1 | 2 |  |  | 3 |  | 4 | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
+| Catégorie A |  | 250 |  |  |  | 263 |  | 265 | \+2 | \+15 | 21 537 454 |
+| Catégorie B |  | 29 |  |  |  | 29 |  | 28 | -1 | -1 | 1 370 863 |
+| Catégorie C |  | 48 |  |  |  | 47 |  | 44 | -3 | -4 | 2 048 327 |
+| Total |  | 327 |  |  |  | 339 |  | 337 | -2 | \+10 | 24 956 644 |
+| Catégorie |  | Prévision | LFI |  |  | Consommation |  |  |  |  |  |
+|  |  | (AE = CP) |  |  |  | (AE = CP) |  |  |  |  |  |
+| › Rémunérations d’activité |  | 29 093 057 |  |  |  |  | 17 700 268 |  |  |  |  |
+| › Cotisations et contributions sociales |  | 7 142 918 |  |  |  |  | 7 149 845 |  |  |  |  |
+| › dont contributions au CAS Pensions |  | 4 975 912 |  |  |  |  | 4 931 975 |  |  |  |  |
+| › Prestations sociales et allocations diverses |  | 72 555 |  |  |  |  | 106 531 |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 351 -->

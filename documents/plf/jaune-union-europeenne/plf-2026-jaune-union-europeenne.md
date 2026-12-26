@@ -265,16 +265,16 @@ Le compromis trouvé lors du Conseil européen du 10 décembre 2020 sur le méca
 <!-- pied-page: 12 -->
 
 <!-- tableau id=p012-t242 pages=12 -->
-| CFP 2021-2027 et plan de relance adoptés › En M€courants | CFP 2021-2027 et plan de relance adoptés › CFP 2014-2020 (UE27) | CFP 2021-2027 et plan de relance adoptés › CFP 2021-2027 | CFP 2021-2027 et plan de relance adoptés › CFP 2021-2027 | Next Generation EU | Total 2021-2027 |
-| --- | --- | --- | --- | --- | --- |
-| 1. Marché unique, innovation et digital | 114 511 |  | 151 318 | 11 486 | 162 804 |
-| 2. Cohésion, résilience et valeurs | 386 065 |  | 429 408 | 776 500 | 1 205 908 |
-| 3. Ressources naturelles et environnement | 391 836 |  | 400 997 | 18 939 | 419 936 |
-| 4. Migration et gestion des frontières | 3 607 |  | 26 152 | - | 26 152 |
-| 5. Sécurité et défense | 4 080 |  | 14 925 | - | 14 925 |
-| 6. Voisinnage et le monde | 94 365 |  | 110 597 | - | 110 597 |
-| 7. Administration publique européenne | 69 584 |  | 82 474 | - | 82 474 |
-| TOTAL | 1 064 049 |  | 1 215 871 | 806 925 | 2 022 796 |
+| CFP 2021-2027 et plan de relance adoptés › En M€courants | CFP 2021-2027 et plan de relance adoptés › CFP 2014-2020 (UE27) | CFP 2021-2027 et plan de relance adoptés › CFP 2021-2027 | Next Generation EU | Total 2021-2027 |
+| --- | --- | --- | --- | --- |
+| 1. Marché unique, innovation et digital | 114 511 | 151 318 | 11 486 | 162 804 |
+| 2. Cohésion, résilience et valeurs | 386 065 | 429 408 | 776 500 | 1 205 908 |
+| 3. Ressources naturelles et environnement | 391 836 | 400 997 | 18 939 | 419 936 |
+| 4. Migration et gestion des frontières | 3 607 | 26 152 | - | 26 152 |
+| 5. Sécurité et défense | 4 080 | 14 925 | - | 14 925 |
+| 6. Voisinnage et le monde | 94 365 | 110 597 | - | 110 597 |
+| 7. Administration publique européenne | 69 584 | 82 474 | - | 82 474 |
+| TOTAL | 1 064 049 | 1 215 871 | 806 925 | 2 022 796 |
 <!-- /tableau -->
 
 Source : Commission européenne. Note : Les montants du CFP 2021-2027 présentés dans ce tableau ne tiennent pas compte de la révision à mi-parcours du CFP adoptée en février 2024 et des ajustements techniques ultérieurs.
@@ -4337,22 +4337,22 @@ Les soldes présentés ci-dessous tiennent désormais compte de la méthode comp
 <!-- tableau id=p157-t257 pages=157 unite="(En M€ et en pourcentage du RNB)" -->
 Solde net français de 2000 à 2024
 
-| en M€ | 2000 12 378 14 511 -2 133 | 2001 11 675 14 471 -2 797 | 2002 12 156 14 152 -1 997 |  | 2003 13 359 15 154 -1 795 | 2004 12 945 16 014 -3 069 | 2005 13 621 16 854 -3 234 | 2006 13 496 16 636 -3 140 | 2006 13 496 16 636 -3 140 | 2007 13 897 17 463 -3 566 | 2007 13 897 17 463 -3 566 | 2008 13 722 18 647 -4 925 | 2008 13 722 18 647 -4 925 | 2009 13 632 18 997 -5 365 | 2009 13 632 18 997 -5 365 | 2010 13 105 19 581 -6 476 |  | 2011 13 162 19 617 -6 455 | 2012 12 890 21 296 -8 406 | 2013 14 239 23 292 -9 052 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Paiements en France |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Ressources propres versées par la France |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Solde net méthode comptable (différence) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › en % du PNB/RNB | -0,15% | -0,18% | -0,13% |  | -0,11% | -0,19% | -0,19% |  | -0,17% |  | -0,19% |  | -0,25% |  | -0,28% | -0,33% |  | -0,32% | -0,41% | -0,43% |
-| › Solde net selon la |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › méthode dite de la « Commission » | - 677 | -2 043 | -2 218 |  | -1 976 | -3 051 | -3 012 |  | -3 012 |  | -4 127 |  | -3 843 |  | -5 873 | -5 535 |  | -6 406 | -8 298 | -8 446 |
-| › en % du PNB/RNB | -0,05% | -0,13% | -0,14% |  | -0,12% | -0,18% | -0,17% |  | -0,17% |  | -0,22% |  | -0,20% |  | -0,31% | -0,28% |  | -0,31% | -0,40% | -0,40% |
-| › en M€ | 2014 | 2015 | 2016 | 2017 |  | 2018 | 2019 |  | 2020 |  | 2021 |  | 2022 |  | 2023 |  | 2024 |  |  |  |
-| Paiements en France | 13 479 | 14 468 | 11 275 |  | 13 505 | 15 036 | 15 086 |  | 15 849 |  | 15 729 |  | 16 892 |  | 16 498 |  | 16 456 |  |  |  |
-| › Ressources propres versées par la France | 21 465 | 21 173 | 21 113 |  | 17 903 | 22 221 | 22 784 |  | 25 342 |  | 28 109 |  | 26 476 |  | 25 831 |  | 24 330 |  |  |  |
-| › Solde net méthode comptable (différence) | -7 986 | -6 704 | -9 838 |  | -4 398 | -7 184 | -7 698 |  | -9 493 |  | -12 380 |  | -9 584 |  | -9 333 |  | -7 874 |  |  |  |
-| › en % du PNB/RNB | -0,37% | -0,30% | -0,44% |  | -0,19% | -0,30% | -0,31% |  | -0,41% |  | -0,49% |  | -0,36% |  | -0,33% |  | -0,27% |  |  |  |
-| › Solde net selon la méthode dite de la « Commission » | -7 763 | -6 210 | -8 174 |  | -4 569 | -4 672 | -5 394 |  | -6 976 |  | -9 718 |  | -6 484 |  | -6 410 |  | -4 999 |  |  |  |
-| › en % du PNB/RNB | -0,36% | -0,28% | -0,36% |  | -0,20% | -0,19% | -0,22% |  | -0,30% |  | -0,39% |  | -0,25% |  | -0,22% |  | -0,17% |  |  |  |
+| en M€ | 2000 12 378 14 511 -2 133 | 2001 11 675 14 471 -2 797 | 2002 12 156 14 152 -1 997 |  | 2003 13 359 15 154 -1 795 | 2004 12 945 16 014 -3 069 | 2005 13 621 16 854 -3 234 | 2006 13 496 16 636 -3 140 | 2007 13 897 17 463 -3 566 | 2008 13 722 18 647 -4 925 | 2009 13 632 18 997 -5 365 | 2010 13 105 19 581 -6 476 |  | 2011 13 162 19 617 -6 455 | 2012 12 890 21 296 -8 406 | 2013 14 239 23 292 -9 052 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Paiements en France |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Ressources propres versées par la France |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Solde net méthode comptable (différence) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › en % du PNB/RNB | -0,15% | -0,18% | -0,13% |  | -0,11% | -0,19% | -0,19% | -0,17% | -0,19% | -0,25% | -0,28% | -0,33% |  | -0,32% | -0,41% | -0,43% |
+| › Solde net selon la |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › méthode dite de la « Commission » | - 677 | -2 043 | -2 218 |  | -1 976 | -3 051 | -3 012 | -3 012 | -4 127 | -3 843 | -5 873 | -5 535 |  | -6 406 | -8 298 | -8 446 |
+| › en % du PNB/RNB | -0,05% | -0,13% | -0,14% |  | -0,12% | -0,18% | -0,17% | -0,17% | -0,22% | -0,20% | -0,31% | -0,28% |  | -0,31% | -0,40% | -0,40% |
+| › en M€ | 2014 | 2015 | 2016 | 2017 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |  | 2024 |  |  |  |
+| Paiements en France | 13 479 | 14 468 | 11 275 |  | 13 505 | 15 036 | 15 086 | 15 849 | 15 729 | 16 892 | 16 498 |  | 16 456 |  |  |  |
+| › Ressources propres versées par la France | 21 465 | 21 173 | 21 113 |  | 17 903 | 22 221 | 22 784 | 25 342 | 28 109 | 26 476 | 25 831 |  | 24 330 |  |  |  |
+| › Solde net méthode comptable (différence) | -7 986 | -6 704 | -9 838 |  | -4 398 | -7 184 | -7 698 | -9 493 | -12 380 | -9 584 | -9 333 |  | -7 874 |  |  |  |
+| › en % du PNB/RNB | -0,37% | -0,30% | -0,44% |  | -0,19% | -0,30% | -0,31% | -0,41% | -0,49% | -0,36% | -0,33% |  | -0,27% |  |  |  |
+| › Solde net selon la méthode dite de la « Commission » | -7 763 | -6 210 | -8 174 |  | -4 569 | -4 672 | -5 394 | -6 976 | -9 718 | -6 484 | -6 410 |  | -4 999 |  |  |  |
+| › en % du PNB/RNB | -0,36% | -0,28% | -0,36% |  | -0,20% | -0,19% | -0,22% | -0,30% | -0,39% | -0,25% | -0,22% |  | -0,17% |  |  |  |
 <!-- /tableau -->
 
 [^98]: 98 Contribution théorique = (Contribution réelle hors RPT et hors correction britannique) / (Total contributions réelles hors RPT et hors correction britannique) * (Dépenses réparties) + Contribution française aux rabais forfaitaires (avant correction britannique).

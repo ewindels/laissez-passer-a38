@@ -3169,23 +3169,23 @@ Les hausses de la valeur du point fonction publique intervenues au 1er mars 2008
 <!-- tableau id=p089-t419 pages=89 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Mois | Coût 2008 | Coût 2008 |  | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2007 |  |  |  |  | 10 770 000 |  |  |
-|  | Mesures statutaires |  |  |  |  | 4 780 000 |  | 11 040 000 |
-|  | Avancement de grade : modification du taux promus-promouvables au titre des personnels non enseignants |  | 12 |  | 620 000 |  | 620 000 |  |
-|  | Avancement de grade : modification du taux promus-promouvables au titre des personnels enseignants |  | 04 |  | 1 930 000 |  | 5 790 000 |  |
-|  | Grilles / réformes statutaires : revalorisation de la filière laboratoire |  | 12 |  | 1 030 000 |  | 1 030 000 |  |
-|  | Grilles / réformes statutaires : revalorisation de la rémunération des agents non titulaires de Guyane |  | 04 |  | 600 000 |  | 1 800 000 |  |
-|  | Grilles / réformes statutaires : promotion de CASU en administrateurs de l’Education Nationale |  | 04 |  | 160 000 |  | 480 000 |  |
-|  | Grilles / réformes statutaires : personnels de direction |  | 04 |  | 440 000 |  | 1 320 000 |  |
-|  | (classement des EPLE) |  |  |  |  |  |  |  |
-|  | Mesures indemnitaires |  |  |  |  | 25 540 000 |  | 38 000 000 |
-|  | Prime spéciale pour les personnels enseignants effectuant au moins 3 HSA dans le second degré |  | 12 |  | 13 130 000 |  | 13 130 000 |  |
-|  | Prime des néo-titulaires |  |  | 06 |  | 6 560 000 |  | 13 120 000 |
-|  | Revalorisation des IAT / IFTS et de l’indemnité de gestion |  |  | 06 |  | 5 800 000 |  | 11 600 000 |
-|  | Indemnité de suivi et d’orientation des élèves pour les professeurs de lycée professionnel |  | 04 |  | 50 000 |  | 150 000 |  |
-|  | Total |  |  |  |  | 41 090 000 |  | 49 040 000 |
+| Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Mois | Coût 2008 | Coût 2008 |  | Coût en année pleine |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Effets extension année pleine mesures 2007 |  |  |  |  | 10 770 000 |  |  |
+| Mesures statutaires |  |  |  |  | 4 780 000 |  | 11 040 000 |
+| Avancement de grade : modification du taux promus-promouvables au titre des personnels non enseignants |  | 12 |  | 620 000 |  | 620 000 |  |
+| Avancement de grade : modification du taux promus-promouvables au titre des personnels enseignants |  | 04 |  | 1 930 000 |  | 5 790 000 |  |
+| Grilles / réformes statutaires : revalorisation de la filière laboratoire |  | 12 |  | 1 030 000 |  | 1 030 000 |  |
+| Grilles / réformes statutaires : revalorisation de la rémunération des agents non titulaires de Guyane |  | 04 |  | 600 000 |  | 1 800 000 |  |
+| Grilles / réformes statutaires : promotion de CASU en administrateurs de l’Education Nationale |  | 04 |  | 160 000 |  | 480 000 |  |
+| Grilles / réformes statutaires : personnels de direction |  | 04 |  | 440 000 |  | 1 320 000 |  |
+| (classement des EPLE) |  |  |  |  |  |  |  |
+| Mesures indemnitaires |  |  |  |  | 25 540 000 |  | 38 000 000 |
+| Prime spéciale pour les personnels enseignants effectuant au moins 3 HSA dans le second degré |  | 12 |  | 13 130 000 |  | 13 130 000 |  |
+| Prime des néo-titulaires |  |  | 06 |  | 6 560 000 |  | 13 120 000 |
+| Revalorisation des IAT / IFTS et de l’indemnité de gestion |  |  | 06 |  | 5 800 000 |  | 11 600 000 |
+| Indemnité de suivi et d’orientation des élèves pour les professeurs de lycée professionnel |  | 04 |  | 50 000 |  | 150 000 |  |
+| Total |  |  |  |  | 41 090 000 |  | 49 040 000 |
 <!-- /tableau -->
 
 Les coûts des mesures catégorielles figurant dans le tableau s’entendent hors CAS pensions. L’extension en année pleine sur 2008 des mesures catégorielles intervenues à la rentrée 2007, soit 10,77 M€, concerne l’amélioration des taux de promotion des personnels enseignants ainsi que la promotion de CASU en administrateurs de l’Education Nationale.
@@ -6508,18 +6508,18 @@ Les hausses de la valeur du point fonction publique intervenues au 1er mars  200
 <!-- tableau id=p181-t135 pages=181 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Coût 2008 | Coût 2008 |  | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2007 |  |  |  | 8 310 000 |  |  |
-|  | Mesures statutaires |  |  |  | 4 550 000 |  | 13 650 000 |
-|  | Avancement de grade : modification du taux promus-promouvables au titre des personnels enseignants |  | 04 | 2 100 000 |  | 6 300 000 |  |
-|  | Grilles / réformes statutaires : intégration des instituteurs en professeurs des écoles |  | 04 | 1 250 000 |  | 3 750 000 |  |
-|  | Grilles / réformes statutaires : mesures spécifiques |  |  |  | 1 200 000 |  | 3 600 000 |
-|  | Mesures indemnitaires |  |  |  | 6 120 000 |  | 9 590 000 |
-|  | Prime spéciale pour les personnels enseignants effectuant au moins 3 HSA dans le second degré |  | 12 | 2 690 000 |  | 2 690 000 |  |
-|  | Prime des néo-titulaires |  | 06 |  | 3 390 000 |  | 6 780 000 |
-|  | Indemnité de suivi et d’orientation des élèves pour les professeurs de lycée professionnel |  | 04 | 40 000 |  | 120 000 |  |
-|  | Total |  |  |  | 18 980 000 |  | 23 240 000 |
+| Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Coût 2008 | Coût 2008 |  | Coût en année pleine |
+| --- | --- | --- | --- | --- | --- | --- |
+| Effets extension année pleine mesures 2007 |  |  |  | 8 310 000 |  |  |
+| Mesures statutaires |  |  |  | 4 550 000 |  | 13 650 000 |
+| Avancement de grade : modification du taux promus-promouvables au titre des personnels enseignants |  | 04 | 2 100 000 |  | 6 300 000 |  |
+| Grilles / réformes statutaires : intégration des instituteurs en professeurs des écoles |  | 04 | 1 250 000 |  | 3 750 000 |  |
+| Grilles / réformes statutaires : mesures spécifiques |  |  |  | 1 200 000 |  | 3 600 000 |
+| Mesures indemnitaires |  |  |  | 6 120 000 |  | 9 590 000 |
+| Prime spéciale pour les personnels enseignants effectuant au moins 3 HSA dans le second degré |  | 12 | 2 690 000 |  | 2 690 000 |  |
+| Prime des néo-titulaires |  | 06 |  | 3 390 000 |  | 6 780 000 |
+| Indemnité de suivi et d’orientation des élèves pour les professeurs de lycée professionnel |  | 04 | 40 000 |  | 120 000 |  |
+| Total |  |  |  | 18 980 000 |  | 23 240 000 |
 <!-- /tableau -->
 
 Les coûts des mesures catégorielles figurant dans le tableau s’entendent hors CAS pensions et comprennent les cotisations d’assurance vieillesse des personnels non titulaires du programme. L’extension en année pleine sur 2008 des mesures catégorielles intervenues à la rentrée 2007, soit 8,31 M€, concerne l’intégration des instituteurs en professeurs des écoles, l’amélioration des taux de promotion ainsi que l’accès aux échelles de rémunération supérieure.
@@ -9570,18 +9570,18 @@ Le budget prévisionnel reprend ici les prévisions issues du budget primitif de
 <!-- tableau id=p259-t174 pages=259 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Intervention |  | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 102 214 | 32 154 |  |  |  |  |  | 2 678 | 137 046 |
-|  | CONSOLIDATION DES EMPLOIS | 100 847 26 517 DE L’OPÉRATEUR |  |  |  |  |  |  |  | 2 254 | 129 618 |
-|  |  |  |  | Réalisation 2007 |  |  | Prévision 2008 * |  |  | Réalisation 2008 |  |
-|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  |  | (Compte | financier) |
-| Emplois rémunérés par l’opérateur |  |  |  | 1 530 |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 2 043 |  |  |  | 1 905 |
-| › - sous plafond opérateurs |  |  |  |  |  |  | 1 961 |  |  |  | 1 847 |
-| › - hors plafond opérateurs |  |  |  |  |  |  |  | 82 |  |  | 58 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  |  |  | 834 |  |  |  | 670 |
-| › - rémunérés par l'État par ce programme |  |  |  |  |  |  | 834 |  |  |  | 670 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention |  | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 102 214 | 32 154 |  |  |  | 2 678 | 137 046 |
+|  | CONSOLIDATION DES EMPLOIS | 100 847 26 517 DE L’OPÉRATEUR |  |  |  |  |  | 2 254 | 129 618 |
+|  |  |  |  | Réalisation 2007 |  | Prévision 2008 * |  | Réalisation 2008 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  |  | (Compte | financier) |
+| Emplois rémunérés par l’opérateur |  |  |  | 1 530 |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 2 043 |  |  | 1 905 |
+| › - sous plafond opérateurs |  |  |  |  |  | 1 961 |  |  | 1 847 |
+| › - hors plafond opérateurs |  |  |  |  |  |  | 82 |  | 58 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  |  | 834 |  |  | 670 |
+| › - rémunérés par l'État par ce programme |  |  |  |  |  | 834 |  |  | 670 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
@@ -9653,18 +9653,18 @@ Le budget prévisionnel reprend ici les prévisions issues du budget primitif de
 <!-- tableau id=p261-t174 pages=261 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Intervention |  | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 12 047 | 2 820 |  |  |  |  |  | 672 | 15 539 |
-|  | CONSOLIDATION DES EMPLOIS | 11 784 2 836 DE L’OPÉRATEUR |  |  |  |  |  |  |  | 190 | 14 810 |
-|  |  |  |  | Réalisation 2007 |  |  | Prévision 2008 * |  |  | Réalisation 2008 |  |
-|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  |  | (Compte | financier) |
-| Emplois rémunérés par l’opérateur |  |  |  |  |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 256 |  |  |  | 233 |
-| › - sous plafond opérateurs |  |  |  |  |  |  | 254 |  |  |  | 228 |
-| › - hors plafond opérateurs |  |  |  |  |  |  |  |  | 2 |  | 5 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  |  |  |  | 18 |  |  | 16 |
-| › - rémunérés par l'État par les autres programmes |  | de rattachement |  |  |  |  |  | 18 |  |  | 16 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention |  | Investissement | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 12 047 | 2 820 |  |  |  |  | 672 | 15 539 |
+|  | CONSOLIDATION DES EMPLOIS | 11 784 2 836 DE L’OPÉRATEUR |  |  |  |  |  |  | 190 | 14 810 |
+|  |  |  |  | Réalisation 2007 |  | Prévision 2008 * |  |  | Réalisation 2008 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  |  |  | (Compte | financier) |
+| Emplois rémunérés par l’opérateur |  |  |  |  |  |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 256 |  |  |  | 233 |
+| › - sous plafond opérateurs |  |  |  |  |  | 254 |  |  |  | 228 |
+| › - hors plafond opérateurs |  |  |  |  |  |  |  | 2 |  | 5 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  |  |  | 18 |  |  | 16 |
+| › - rémunérés par l'État par les autres programmes |  | de rattachement |  |  |  |  | 18 |  |  | 16 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
@@ -9815,18 +9815,18 @@ Le budget prévisionnel reprend ici les prévisions issues du budget primitif de
 <!-- tableau id=p265-t174 pages=265 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Intervention | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 105 692 | 38 037 |  |  |  |  | 2 996 | 146 725 |
-|  | CONSOLIDATION DES EMPLOIS | 103 484 49 324 DE L’OPÉRATEUR |  |  |  |  |  |  | 9 359 | 162 167 |
-|  |  |  |  | Réalisation 2007 |  |  | Prévision 2008 * |  | Réalisation 2008 |  |
-|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  | (Compte | financier) |
-| Emplois rémunérés par l’opérateur |  |  |  | 2 145 |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 2 163 |  |  | 1 913 |
-| › - sous plafond opérateurs |  |  |  |  |  |  | 2 001 |  |  | 1 832 |
-| › - hors plafond opérateurs |  |  |  |  |  |  | 162 |  |  | 81 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  |  |  | 356 |  |  | 265 |
-| › - rémunérés par l'État par ce programme |  |  |  |  |  |  | 356 |  |  | 265 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 105 692 | 38 037 |  |  | 2 996 | 146 725 |
+|  | CONSOLIDATION DES EMPLOIS | 103 484 49 324 DE L’OPÉRATEUR |  |  |  |  | 9 359 | 162 167 |
+|  |  |  |  | Réalisation 2007 |  | Prévision 2008 * | Réalisation 2008 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  | (Compte | financier) |
+| Emplois rémunérés par l’opérateur |  |  |  | 2 145 |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 2 163 |  | 1 913 |
+| › - sous plafond opérateurs |  |  |  |  |  | 2 001 |  | 1 832 |
+| › - hors plafond opérateurs |  |  |  |  |  | 162 |  | 81 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  |  | 356 |  | 265 |
+| › - rémunérés par l'État par ce programme |  |  |  |  |  | 356 |  | 265 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->

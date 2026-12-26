@@ -4932,9 +4932,9 @@ Les crédits d’intervention, 8,4 M€ en AE et 6,57 M€ en CP, de cette actio
 Fonds pour l’amélioration des conditions de travail : 1,56 M€ d’autorisations d’engagement sont prévus en PLF 2008. En 2008, le FACT, réformé par arrêté du 24 octobre 2005, doit contribuer, via le versement de subventions, au financement d’actions mises en œuvre par les entreprises et organismes professionnels en vue d’améliorer les conditions de travail des salariés. Les crédits affectés au FACT seront en 2008 réorientés principalement vers les services déconcentrés en vue de couvrir prioritairement les besoins des TPE-PME dans le cadre de coopérations entre les opérateurs en santé et sécurité au travail (CRAM, ARACT…) et l’État.
 
 <!-- tableau id=p162-t431 pages=162 -->
-| M€ TOTAL M€ | AE 2008 1,56 CP 2008 | CP 2008 1,3 CP pour opérations nouvelles issues CP sur les opérations déjà engagées issues des AE 2008 d’AE antérieures | CP 2008 1,3 CP pour opérations nouvelles issues CP sur les opérations déjà engagées issues des AE 2008 d’AE antérieures |
-| --- | --- | --- | --- |
-| TOTAL | 1,3 | 1,3 |  |
+| M€ TOTAL M€ | AE 2008 1,56 CP 2008 | CP 2008 1,3 CP pour opérations nouvelles issues CP sur les opérations déjà engagées issues des AE 2008 d’AE antérieures |
+| --- | --- | --- |
+| TOTAL | 1,3 | 1,3 |
 <!-- /tableau -->
 
 ### ACTION n° 02 : Qualité et effectivité du droit

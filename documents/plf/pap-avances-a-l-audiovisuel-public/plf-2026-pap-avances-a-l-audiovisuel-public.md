@@ -3813,9 +3813,9 @@ ACTION 01 – France Télévisions
 <!-- tableau id=p123-t352 pages=123 -->
 ACTION 02 – ARTE France
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION 03 – Radio France

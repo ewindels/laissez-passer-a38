@@ -4613,18 +4613,18 @@ S’agissant des crédits du titre 2, l’intégralité du montant de la réserv
 <!-- tableau id=p123-t173 pages=123 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2014 1 | Emplois (ETPT) | Emplois (ETPT) › Réalisation LFI + LFR 2014 2015 2 3 | Emplois (ETPT) › Réalisation LFI + LFR 2014 2015 2 3 | Emplois (ETPT) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) |  | Dépenses › Réalisation 2015 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A+ |  |  |  | 823 | 954 |  | 801 | -153 |  | 121 702 896 |
-| Catégorie A | -4 |  |  | 1 876 | 1 802 |  | 1 847 | \+45 |  | 163 697 821 |
-| Catégorie B |  |  |  | 1 865 | 1 717 |  | 1 847 | \+130 |  | 121 860 939 |
-| Catégorie C |  |  |  | 1 064 | 1 267 |  | 962 | -305 |  | 54 955 054 |
-| Total Catégorie d’emplois |  | -4 Mesures de périmètre en LFI 6 |  | 5 628 5 Mesures de transfert en LFI 7 | 740 Corrections techniques 8 |  | 5 457 Impact des schémas d’emplois pour 2015 (5-4)-(2-1)-(6+7+8) | -283 dont extension en année pleine des schémas d’emplois 2014 sur 2015 (9) | 462 216 710 dont impact des schémas d’emplois 2015 sur 2015 (10) |  |
-| Catégorie A+ |  |  |  | -1 |  | \+21 | -42 | -22 |  | -20 |
-| Catégorie A |  |  |  | \+7 |  | -6 | -34 | -13 |  | -21 |
-| Catégorie B |  |  |  | \+3 |  | \+43 | -64 | -37 |  | -27 |
-| Catégorie C |  |  |  |  |  | -65 | -37 | -16 |  | -21 |
-| Total |  |  |  | \+9 |  | -7 | -177 | -88 |  | -89 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2014 1 | Emplois (ETPT) | Emplois (ETPT) › Réalisation LFI + LFR 2014 2015 2 3 | Emplois (ETPT) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) |  | Dépenses › Réalisation 2015 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  |  | 823 | 954 |  | 801 | -153 |  | 121 702 896 |
+| Catégorie A | -4 |  | 1 876 | 1 802 |  | 1 847 | \+45 |  | 163 697 821 |
+| Catégorie B |  |  | 1 865 | 1 717 |  | 1 847 | \+130 |  | 121 860 939 |
+| Catégorie C |  |  | 1 064 | 1 267 |  | 962 | -305 |  | 54 955 054 |
+| Total Catégorie d’emplois |  | -4 Mesures de périmètre en LFI 6 | 5 628 5 Mesures de transfert en LFI 7 | 740 Corrections techniques 8 |  | 5 457 Impact des schémas d’emplois pour 2015 (5-4)-(2-1)-(6+7+8) | -283 dont extension en année pleine des schémas d’emplois 2014 sur 2015 (9) | 462 216 710 dont impact des schémas d’emplois 2015 sur 2015 (10) |  |
+| Catégorie A+ |  |  | -1 |  | \+21 | -42 | -22 |  | -20 |
+| Catégorie A |  |  | \+7 |  | -6 | -34 | -13 |  | -21 |
+| Catégorie B |  |  | \+3 |  | \+43 | -64 | -37 |  | -27 |
+| Catégorie C |  |  |  |  | -65 | -37 | -16 |  | -21 |
+| Total |  |  | \+9 |  | -7 | -177 | -88 |  | -89 |
 <!-- /tableau -->
 
 Les dépenses de personnel identifiées sur le titre 2 présentent un écart de 44,8 M€ par rapport au montant des crédits consommés figurant dans le tableau ci-dessus, qui correspond aux versements relatifs à la subvention d’équilibre du FSPOEIE (36,3 M€), aux dépenses de secours (2,8 M€), aux allocations de retour à l’emploi (1,9 M€) et à diverses autres mesures (dont vacations IGPDE, indemnités de jury et de concours, remboursements de mises à disposition entrantes et sortantes) à hauteur de 3,8 M€.

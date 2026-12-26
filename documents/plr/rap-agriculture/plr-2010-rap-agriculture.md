@@ -2308,10 +2308,10 @@ ACTION n° 15 : Moyens de mise en oeuvre des politiques publiques et gestion des
 <!-- tableau id=p072-t627 pages=72 -->
 DÉPENSES DE FONCTIONNEMENT
 
-| Catégorie | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation |  | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de fonctionnement autres que celles de personnel |  |  |  |  | 172 456 743 |  |  | 172 456 743 |
-| Subventions pour charges de service public DEPENSES DE FONCTIONNEMENT Refus d’apurement communautaire : |  |  | 260 631 239 |  | 260 013 616 260 631 239 263 338 616 AE = 432 470 359 € CP = 435 795 359 € AE = 172 456 743 € CP = 172 456 743 € |  |  |  |
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation |  | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de fonctionnement autres que celles de personnel |  |  | 172 456 743 |  |  | 172 456 743 |
+| Subventions pour charges de service public DEPENSES DE FONCTIONNEMENT Refus d’apurement communautaire : | 260 631 239 |  | 260 013 616 260 631 239 263 338 616 AE = 432 470 359 € CP = 435 795 359 € AE = 172 456 743 € CP = 172 456 743 € |  |  |  |
 <!-- /tableau -->
 
 Les dépenses effectuées sur cette ligne ont concerné :

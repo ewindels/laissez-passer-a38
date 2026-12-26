@@ -2282,53 +2282,53 @@ ANNEXE
 81
 
 <!-- tableau id=p081-t114 pages=81-82 -->
-| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2024 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement (quotepart théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |
-|  |  |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |
-|  |  |  |  | les dépenses liées au carburant sont cotées défavorablement (part carburant/total titre 3 de la brique fonctionnement moyens mobiles) |  |  |
-|  |  |  |  | En revanche, comme le P 176, le P 152 est toujours dans l’attente de la méthodologie pour la prise en compte des dépenses favorables relevant de l’immobilier mais aussi celles relevant du verdissement du parc automobile. Les systèmes d’information immobiliers actuels ne permettent pas d’isoler, à l’échelle nationale, la part des opérations correspondant strictement à une amélioration de la performance énergétique (dans les cas de maintien en condition et/ou de remise à niveau ). |  |  |
-|  |  |  |  | De manière générale et notamment sur les équipements, il convient cependant de prendre en compte les contraintes spécifiques des missions d’utilité publique dont les besoins opérationnels, en l’absence d’alternatives, viennent réduire l’effort en matière de transition écologique : recours au parc de véhicules thermiques pour les véhicules d’intervention (autonomie de la gamme électrique insuffisante en raison du kilométrage à parcourir et l'utilisation de l'équipement radio) et absence d'alternatives aux véhicules blindés et de transport de troupes. |  |  |
-| 4 | (DGPN, DGGN, DB) : Réviser les modalités de calcul des entrées et sorties des programmes 152 – Gendarmerie nationale et 176 – Police nationale afin de les mettre en conformité avec la méthodologie de droit commun (recommandation réitérée). |  |  | La DGPN est toujours défavorable à cette recommandation. Elle rappelle que la comptabilisation dans le schéma d'emploi du P176 des mouvements de policiers adjoints réussissant le concours de gardiens de la paix a toujours été mise en œuvre, n’est pas contestée par la direction du budget et est précisée en toute transparence dans les documents budgétaires (PAP, RAP). | Le refus des RPROG de suivre cette recommandation s’appuie sur une volonté de statu quo qui est précisément ce que conteste la Cour. | Recommandation non-mise en œuvre |
-| › |  |  |  | Le schéma d’emploi, non prévu par la LOLF, doit traduire la mise en œuvre des priorités du programme. Ces modalités de décompte répondent justement à un objectif de lisibilité sur la population des actifs et sur les capacités de formation. Exclure ces mouvements du schéma d’emplois engendrerait au contraire une rupture de série rendant inopérante l’analyse des flux depuis 2007 et une image faussée des capacités opérationnelles. |  |  |
-| › |  |  |  | Par ailleurs, la DGPN considère que, du point de vue budgétaire, son impact est neutre sur la masse salariale et conforme dans la mesure où lespoliciersadjointssontdesagentscontractuelsnonindiciésetque cesmouvementsnesontpasprisencomptedanslecalculduGVT positif. |  |  |
-| › |  |  |  | Les mouvements de policiers adjoints réussissant le concours de gardiens de la paix ne sont pas des mouvements internes proprement dit. Il est mis fin à leur contrat constituant une sortie de cette catégorie d’emplois et une prise en charge en tant qu’élève stagiaire indicié constituant une entrée dans un corps de titulaire. |  |  |
-| › |  |  |  | Enfin, il convient de souligner que les autres mouvements internes au sein du programme ne sont pas comptabilisés dans les flux du schéma d’emplois. |  |  |
-| › |  |  |  | La DGPN conclut en disant que cette méthodologie n’a jamais appelé d’observations de la part de la DB ou de la CBCM. |  |  |
-| › |  |  |  | La DGGN applique les règles de la direction du Budget, selon laquelle la fin de contrat forme un motif de sortie du schéma d’emploi et la réussite à un concours aboutissant à la création d’un nouveau fonctionnaire constitue un motif d’entrée. Seules les promotions internes ne sont pas prises en compte. La DGGN précise que les Gendarmes Adjoints Volontaires (GAV) |  |  |
-| › |  |  |  | sont des contractuelspour lesquels l’admission à l’état de militaire de carrière entraîne la rupture d’office des contrats. L’incorporation des |  |  |
-| › |  |  |  | GAV à la catégorie des Sous-Officiers de Gendarmerie (SOG) n’est donc pas liée à une promotion interne, ce qui implique d’être comptabilisé comme une sortie et une entrée. |  |  |
-| › |  |  |  | Le P152 décompte pour la budgétisation (conférence budgétaire, PAP) |  |  |
-| › |  |  |  | et la gestion (DPGECP) l’ensemble de ses flux d’effectifs hors de son schéma d’emploi exceptés les flux de GAV incorporant le corps des |  |  |
-| › |  |  |  | SOG. Cette méthode doit être appliquée également dans les RAP. |  |  |
-| › |  |  |  | . |  |  |
-| 5 | (DGPN, DGGN) : Etablir et publier en 2025 une programmation pluriannuelle des investissements de la police et de la gendarmerie nationales (Recommandation réitérée). |  |  | La DGPN indique que les documents de programmation pluriannuelle des investissements numériques et immobiliers de la police nationale sont établis et présentés annuellement aux instances de gouvernance ministérielle compétentes (comité stratégique du numérique et conseil d'administration de l'immobilier). Ils suivent le format arrêté par le | Si ces documents sont établis, la Cour n’en a pas eu connaissance. | Recommandation non mise en œuvre. |
-| › |  |  |  | RFFiM. |  |  |
-| › |  |  |  | Concernant le numérique, la programmation pluriannuelle est établie sur 3 ans et présente l'échéancier de consommation des AE et CP des crédits numériques de la PN (projets d'investissements, licences, matériel informatique). |  |  |
-| › |  |  |  | Concernant l'immobilier, la programmation est établie sur 4 années et retrace l'échéancier de consommation des AE et CP pour l'ensemble des investissements immobilier de la PN (projets structurants et enveloppes de maintenance lourde), en cours ou dont le lancement a été validé. |  |  |
-| › |  |  |  | La DGGN indique qu’une programmation pluriannuelle est réalisée pour l’immobilier et les SIC. Ainsi dans le cadre de la programmation budgétaire, la gendarmerie formalise ses investissements immobiliers au moyen de maquettes qui retracent l’ensemble des opérations et projets d’investissement sur la période 2022-2027. Sur la base des données actualisées du référentiel MTE, le programme 152 a retenu, à l’horizon 2027, une trajectoire immobilière LOPMI annuelle fixée à |  |  |
-| › |  |  |  | 100 M€ pour l’entretien courant et à 400 M€ pour l’investissement. |  |  |
-| › |  |  |  | Dans le cadre de la LOPMI, une déclinaison a également été mise en place pour le champ numérique. |  |  |
-| › |  |  |  | L’exécuté 2025 fait apparaître des investissements immobiliers à |  |  |
-| › |  |  |  | hauteur de 295,3 M€ en AE et de 143,6M€ en CP, ainsi que 16,1 M€ en AE et 13 M€ en CP au titre des SIC. |  |  |
-| › 6 |  | (DGPN, DGGN et |  | Le responsable du programme P176 rappelle qu’il ne dispose pas des | Compte tenu du refus de la DLF quant à la régularisation de la législation et son choix de préférer le statu quo, cette dépense fiscale reste sans base légale. | Recommandation non mise en œuvre. |
-|  |  | DB) Donner une |  | moyens de recenser et d’estimer précisément les dépenses fiscales |  |  |
-|  |  | base légale à la |  | relatives à l’exonération d’impôt sur les revenus des indemnités |  |  |
-|  |  | dépense fiscale |  | versées aux réservistes. A ce titre, les données de dépenses fiscales |  |  |
-|  |  | n°120-127 relative à |  | publiées dans les PAP et les RAP sont renseignées par la DB. Comme |  |  |
-|  |  | l’exonération |  | l’an passé, il indique que toute évolution devra être mise en œuvre en |  |  |
-|  |  | d’impôt sur les |  | conservant une équité de traitement entre les différentes réserves. |  |  |
-|  |  | revenus des |  | La DGGN rappelle que la solde et les indemnités versées aux |  |  |
-|  |  | indemnités versées |  | réservistes militaires sont fixées par le code de la défense ainsi, pour |  |  |
-|  |  | aux réservistes de la police et de la |  | la gendarmerie nationale, le cadre légal relève du ministère des Armées. Au cours de la conférence fiscale du PLF 2024 de la mission |  |  |
-|  |  | gendarmerie nationales, et |  | Défense, le sujet avait été présenté par le ministère des Armées pour donnersuiteàlarecommandationformuléeparlaCourdesComptes |  |  |
-|  |  | compléter les |  | , impulser une dynamique de reconnaissance de l’engagement de ses |  |  |
-|  |  | documents |  | militaires réservistes et maintenir l’attractivité d’un tel dispositif dans |  |  |
-|  |  | budgétaires des |  | un contexte de montée en puissance de la réserve opérationnelle. Les |  |  |
-|  |  | programmes |  | discussions menées avec la Direction de la Législation Fiscale sur cette |  |  |
-|  |  | concernés. |  | réforme n'ont toutefois pas encore abouti à ce jour. Dans l’attente, le |  |  |
-|  |  | (recommandation |  | ministère des Armées a donc engagé les démarches nécessaires pour |  |  |
-|  |  | réitérée) |  | s'assurer que l'exonération concernant la solde et les indemnités |  |  |
+| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement (quotepart théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |
+|  |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |
+|  |  |  | les dépenses liées au carburant sont cotées défavorablement (part carburant/total titre 3 de la brique fonctionnement moyens mobiles) |  |  |
+|  |  |  | En revanche, comme le P 176, le P 152 est toujours dans l’attente de la méthodologie pour la prise en compte des dépenses favorables relevant de l’immobilier mais aussi celles relevant du verdissement du parc automobile. Les systèmes d’information immobiliers actuels ne permettent pas d’isoler, à l’échelle nationale, la part des opérations correspondant strictement à une amélioration de la performance énergétique (dans les cas de maintien en condition et/ou de remise à niveau ). |  |  |
+|  |  |  | De manière générale et notamment sur les équipements, il convient cependant de prendre en compte les contraintes spécifiques des missions d’utilité publique dont les besoins opérationnels, en l’absence d’alternatives, viennent réduire l’effort en matière de transition écologique : recours au parc de véhicules thermiques pour les véhicules d’intervention (autonomie de la gamme électrique insuffisante en raison du kilométrage à parcourir et l'utilisation de l'équipement radio) et absence d'alternatives aux véhicules blindés et de transport de troupes. |  |  |
+| 4 | (DGPN, DGGN, DB) : Réviser les modalités de calcul des entrées et sorties des programmes 152 – Gendarmerie nationale et 176 – Police nationale afin de les mettre en conformité avec la méthodologie de droit commun (recommandation réitérée). |  | La DGPN est toujours défavorable à cette recommandation. Elle rappelle que la comptabilisation dans le schéma d'emploi du P176 des mouvements de policiers adjoints réussissant le concours de gardiens de la paix a toujours été mise en œuvre, n’est pas contestée par la direction du budget et est précisée en toute transparence dans les documents budgétaires (PAP, RAP). | Le refus des RPROG de suivre cette recommandation s’appuie sur une volonté de statu quo qui est précisément ce que conteste la Cour. | Recommandation non-mise en œuvre |
+| › |  |  | Le schéma d’emploi, non prévu par la LOLF, doit traduire la mise en œuvre des priorités du programme. Ces modalités de décompte répondent justement à un objectif de lisibilité sur la population des actifs et sur les capacités de formation. Exclure ces mouvements du schéma d’emplois engendrerait au contraire une rupture de série rendant inopérante l’analyse des flux depuis 2007 et une image faussée des capacités opérationnelles. |  |  |
+| › |  |  | Par ailleurs, la DGPN considère que, du point de vue budgétaire, son impact est neutre sur la masse salariale et conforme dans la mesure où lespoliciersadjointssontdesagentscontractuelsnonindiciésetque cesmouvementsnesontpasprisencomptedanslecalculduGVT positif. |  |  |
+| › |  |  | Les mouvements de policiers adjoints réussissant le concours de gardiens de la paix ne sont pas des mouvements internes proprement dit. Il est mis fin à leur contrat constituant une sortie de cette catégorie d’emplois et une prise en charge en tant qu’élève stagiaire indicié constituant une entrée dans un corps de titulaire. |  |  |
+| › |  |  | Enfin, il convient de souligner que les autres mouvements internes au sein du programme ne sont pas comptabilisés dans les flux du schéma d’emplois. |  |  |
+| › |  |  | La DGPN conclut en disant que cette méthodologie n’a jamais appelé d’observations de la part de la DB ou de la CBCM. |  |  |
+| › |  |  | La DGGN applique les règles de la direction du Budget, selon laquelle la fin de contrat forme un motif de sortie du schéma d’emploi et la réussite à un concours aboutissant à la création d’un nouveau fonctionnaire constitue un motif d’entrée. Seules les promotions internes ne sont pas prises en compte. La DGGN précise que les Gendarmes Adjoints Volontaires (GAV) |  |  |
+| › |  |  | sont des contractuelspour lesquels l’admission à l’état de militaire de carrière entraîne la rupture d’office des contrats. L’incorporation des |  |  |
+| › |  |  | GAV à la catégorie des Sous-Officiers de Gendarmerie (SOG) n’est donc pas liée à une promotion interne, ce qui implique d’être comptabilisé comme une sortie et une entrée. |  |  |
+| › |  |  | Le P152 décompte pour la budgétisation (conférence budgétaire, PAP) |  |  |
+| › |  |  | et la gestion (DPGECP) l’ensemble de ses flux d’effectifs hors de son schéma d’emploi exceptés les flux de GAV incorporant le corps des |  |  |
+| › |  |  | SOG. Cette méthode doit être appliquée également dans les RAP. |  |  |
+| › |  |  | . |  |  |
+| 5 | (DGPN, DGGN) : Etablir et publier en 2025 une programmation pluriannuelle des investissements de la police et de la gendarmerie nationales (Recommandation réitérée). |  | La DGPN indique que les documents de programmation pluriannuelle des investissements numériques et immobiliers de la police nationale sont établis et présentés annuellement aux instances de gouvernance ministérielle compétentes (comité stratégique du numérique et conseil d'administration de l'immobilier). Ils suivent le format arrêté par le | Si ces documents sont établis, la Cour n’en a pas eu connaissance. | Recommandation non mise en œuvre. |
+| › |  |  | RFFiM. |  |  |
+| › |  |  | Concernant le numérique, la programmation pluriannuelle est établie sur 3 ans et présente l'échéancier de consommation des AE et CP des crédits numériques de la PN (projets d'investissements, licences, matériel informatique). |  |  |
+| › |  |  | Concernant l'immobilier, la programmation est établie sur 4 années et retrace l'échéancier de consommation des AE et CP pour l'ensemble des investissements immobilier de la PN (projets structurants et enveloppes de maintenance lourde), en cours ou dont le lancement a été validé. |  |  |
+| › |  |  | La DGGN indique qu’une programmation pluriannuelle est réalisée pour l’immobilier et les SIC. Ainsi dans le cadre de la programmation budgétaire, la gendarmerie formalise ses investissements immobiliers au moyen de maquettes qui retracent l’ensemble des opérations et projets d’investissement sur la période 2022-2027. Sur la base des données actualisées du référentiel MTE, le programme 152 a retenu, à l’horizon 2027, une trajectoire immobilière LOPMI annuelle fixée à |  |  |
+| › |  |  | 100 M€ pour l’entretien courant et à 400 M€ pour l’investissement. |  |  |
+| › |  |  | Dans le cadre de la LOPMI, une déclinaison a également été mise en place pour le champ numérique. |  |  |
+| › |  |  | L’exécuté 2025 fait apparaître des investissements immobiliers à |  |  |
+| › |  |  | hauteur de 295,3 M€ en AE et de 143,6M€ en CP, ainsi que 16,1 M€ en AE et 13 M€ en CP au titre des SIC. |  |  |
+| › 6 |  | (DGPN, DGGN et | Le responsable du programme P176 rappelle qu’il ne dispose pas des | Compte tenu du refus de la DLF quant à la régularisation de la législation et son choix de préférer le statu quo, cette dépense fiscale reste sans base légale. | Recommandation non mise en œuvre. |
+|  |  | DB) Donner une | moyens de recenser et d’estimer précisément les dépenses fiscales |  |  |
+|  |  | base légale à la | relatives à l’exonération d’impôt sur les revenus des indemnités |  |  |
+|  |  | dépense fiscale | versées aux réservistes. A ce titre, les données de dépenses fiscales |  |  |
+|  |  | n°120-127 relative à | publiées dans les PAP et les RAP sont renseignées par la DB. Comme |  |  |
+|  |  | l’exonération | l’an passé, il indique que toute évolution devra être mise en œuvre en |  |  |
+|  |  | d’impôt sur les | conservant une équité de traitement entre les différentes réserves. |  |  |
+|  |  | revenus des | La DGGN rappelle que la solde et les indemnités versées aux |  |  |
+|  |  | indemnités versées | réservistes militaires sont fixées par le code de la défense ainsi, pour |  |  |
+|  |  | aux réservistes de la police et de la | la gendarmerie nationale, le cadre légal relève du ministère des Armées. Au cours de la conférence fiscale du PLF 2024 de la mission |  |  |
+|  |  | gendarmerie nationales, et | Défense, le sujet avait été présenté par le ministère des Armées pour donnersuiteàlarecommandationformuléeparlaCourdesComptes |  |  |
+|  |  | compléter les | , impulser une dynamique de reconnaissance de l’engagement de ses |  |  |
+|  |  | documents | militaires réservistes et maintenir l’attractivité d’un tel dispositif dans |  |  |
+|  |  | budgétaires des | un contexte de montée en puissance de la réserve opérationnelle. Les |  |  |
+|  |  | programmes | discussions menées avec la Direction de la Législation Fiscale sur cette |  |  |
+|  |  | concernés. | réforme n'ont toutefois pas encore abouti à ce jour. Dans l’attente, le |  |  |
+|  |  | (recommandation | ministère des Armées a donc engagé les démarches nécessaires pour |  |  |
+|  |  | réitérée) | s'assurer que l'exonération concernant la solde et les indemnités |  |  |
 <!-- /tableau -->
 
 <!-- p. 82 -->

@@ -1135,34 +1135,34 @@ L’exercice 2023 a été marqué par de nouvelles mesures de crise, avec en par
 <!-- tableau id=p038-t105 pages=38 -->
 Tableau n° 7 :  crédits de crise exécutés en 2022 et 2023 sur le programme 149
 
-| Type de crise | Type de crise | Enveloppes | Enveloppes | CP exécutés › 2021 | CP exécutés › 2022 | CP exécutés › 2023 |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Crises de la grippe aviaire |  | 1 514 | 52 | 378 | 643,2 |
-| › Crise 2020/2021 |  |  | 178 | 52 | 67 | 0,2 |
-| › Crise 2021/2022 |  |  | 922 | 0 | 311 | 266 |
-| › Crise 2022/2023 |  |  | 414 | 0 |  | 377 |
-|  | Épisodes de gel de printemps |  | 707 | 69 | 184 | 140 |
-| › Gel 4 au 14 avril 2021 |  |  | 557 | 69 | 143 | 120 |
-| › Gel d’avril 2022 |  |  | 150 | 0 | 41 | 20 |
-|  | Plan de résilience Ukraine |  | 724 | 0 | 682 | 21 |
-| › Plan de résilience alimentation animale |  |  | 553 | 0 | 532 | 0 |
-| › PEC résilience cotisations sociales |  |  | 171 | 0 | 150 | 21 |
-|  | Filière bio |  | 107,5 | 0 | 0 | 107 |
-| › Fond d'urgence |  |  | 10 | 0 | 0 | 9,9 |
-| › CID |  |  | 94 | 0 | 0 | 94 |
-| › Campagne bioréflexe |  |  | 3,5 | 0 | 0 | 3 |
-|  | Autres |  | 691 | 1,5 | 243,5 | 140 |
-| › Crise porcine |  |  | 270 | 0 | 215 | 0 |
-| › Conséquences chlordécone |  |  | 1,5 | 1,5 | 0 | 0 |
-| › Conséquences Brexit |  |  | 120 | 0 | 28,5 | 0 |
-| › Filière pommes de terre féculières 2023 |  |  | 5 | 0 | 0 | 4 |
-| › Crise de la lavande 2022 |  |  | 10 | 0 | 0 | 5 |
-| › Planteurs de canne à sucre 2022/2023 |  |  | 57 | 0 | 0 | 32 |
-| › Filière viticole distillation 2023 |  |  | 200 | 0 | 0 | 80 |
-| › Producteurs de betteraves |  |  | 16,5 | 0 | 0 | 16 |
-| › Producteurs de cerises et/ou de noix |  |  | 10 | 0 | 0 | 2 |
-| › Intempéries mai-juin 2023 - fonds d'urgence Tarn et Garonne |  |  | 1 | 0 | 0 | 1 |
-|  | Total |  | 3 743 | 122,5 | 1 488 | 1 052 |
+| Type de crise | Type de crise | Enveloppes | CP exécutés › 2021 | CP exécutés › 2022 | CP exécutés › 2023 |
+| --- | --- | --- | --- | --- | --- |
+|  | Crises de la grippe aviaire | 1 514 | 52 | 378 | 643,2 |
+| › Crise 2020/2021 |  | 178 | 52 | 67 | 0,2 |
+| › Crise 2021/2022 |  | 922 | 0 | 311 | 266 |
+| › Crise 2022/2023 |  | 414 | 0 |  | 377 |
+|  | Épisodes de gel de printemps | 707 | 69 | 184 | 140 |
+| › Gel 4 au 14 avril 2021 |  | 557 | 69 | 143 | 120 |
+| › Gel d’avril 2022 |  | 150 | 0 | 41 | 20 |
+|  | Plan de résilience Ukraine | 724 | 0 | 682 | 21 |
+| › Plan de résilience alimentation animale |  | 553 | 0 | 532 | 0 |
+| › PEC résilience cotisations sociales |  | 171 | 0 | 150 | 21 |
+|  | Filière bio | 107,5 | 0 | 0 | 107 |
+| › Fond d'urgence |  | 10 | 0 | 0 | 9,9 |
+| › CID |  | 94 | 0 | 0 | 94 |
+| › Campagne bioréflexe |  | 3,5 | 0 | 0 | 3 |
+|  | Autres | 691 | 1,5 | 243,5 | 140 |
+| › Crise porcine |  | 270 | 0 | 215 | 0 |
+| › Conséquences chlordécone |  | 1,5 | 1,5 | 0 | 0 |
+| › Conséquences Brexit |  | 120 | 0 | 28,5 | 0 |
+| › Filière pommes de terre féculières 2023 |  | 5 | 0 | 0 | 4 |
+| › Crise de la lavande 2022 |  | 10 | 0 | 0 | 5 |
+| › Planteurs de canne à sucre 2022/2023 |  | 57 | 0 | 0 | 32 |
+| › Filière viticole distillation 2023 |  | 200 | 0 | 0 | 80 |
+| › Producteurs de betteraves |  | 16,5 | 0 | 0 | 16 |
+| › Producteurs de cerises et/ou de noix |  | 10 | 0 | 0 | 2 |
+| › Intempéries mai-juin 2023 - fonds d'urgence Tarn et Garonne |  | 1 | 0 | 0 | 1 |
+|  | Total | 3 743 | 122,5 | 1 488 | 1 052 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après CBCM

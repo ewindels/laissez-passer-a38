@@ -1061,9 +1061,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p036-t170 pages=36 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-| 1 054 534 702 |  | 8 002 531 440 | 5 883 855 244 |  | 2 445 971 706 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+| 1 054 534 702 |  | 8 002 531 440 | 5 883 855 244 | 2 445 971 706 |
 <!-- /tableau -->
 
 #### ÉCHÉANCIER DES CP À OUVRIR

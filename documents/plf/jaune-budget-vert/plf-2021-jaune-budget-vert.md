@@ -488,11 +488,11 @@ D’autre part, une partie des mesures de soutien de l’État à l’investisse
 <!-- tableau id=p021-t112 pages=21 -->
 \2. Présentation des résultats agrégés par axe environnemental
 
-| En M€ | En M€ | Atténuation climat | Adaptation climat | Eau | Eau | Déchets | Déchets | Pollution | Pollution | Biodiversité | Biodiversité |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Dépenses favorables | 37 030 | 28 317 |  | 17 936 |  | 15 537 |  | 30 154 |  | 11 030 |
-|  | Dépenses neutres | 527 534 | 543 615 |  | 552 837 |  | 553 478 |  | 536 565 |  | 558 214 |
-|  | Dépenses défavorables | 9 644 | 2 276 |  | 3 436 |  | 5 193 |  | 7 488 |  | 4 965 |
+| En M€ | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses favorables | 37 030 | 28 317 | 17 936 | 15 537 | 30 154 | 11 030 |
+| Dépenses neutres | 527 534 | 543 615 | 552 837 | 553 478 | 536 565 | 558 214 |
+| Dépenses défavorables | 9 644 | 2 276 | 3 436 | 5 193 | 7 488 | 4 965 |
 <!-- /tableau -->
 
 Au sein de l’ODETE, 37,0 Md€ de dépenses favorables à l’objectif d’atténuation du changement climatique ont été recensés, dont principalement les dépenses en faveur des énergies renouvelables (6,9 Md€) et les crédits dédiés au plan de relance (6,6 Md€). A l’inverse, plus de 9,6 Md€ de dépenses défavorables à la lutte contre les émissions de gaz à effet de serre ont été comptabilisés, sous l’effet principalement des dépenses de solidarité avec les zones non interconnectés (1,5 Md€) et les exonérations de taxes intérieures de consommation sur les produits énergétiques en Outre-mer (1,7 Md€). Il s’agit en conséquence de l’objectif pour lequel les montants sont les plus importants.

@@ -1421,10 +1421,10 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p042-t555 pages=42 -->
 ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 9 523 900 000 |  | 100 000 |  | 9 524 000 000 |  | 9 495 946 294 |  | 50 820 |  | 9 495 997 114 |
-| Crédits de paiement TITRE 2 | 9 523 900 000 |  | 100 000 |  | 9 524 000 000 |  | 9 495 946 294 |  | 50 820 |  | 9 495 997 114 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 9 523 900 000 | 100 000 | 9 524 000 000 | 9 495 946 294 | 50 820 | 9 495 997 114 |
+| Crédits de paiement TITRE 2 | 9 523 900 000 | 100 000 | 9 524 000 000 | 9 495 946 294 | 50 820 | 9 495 997 114 |
 <!-- /tableau -->
 
 La dépense de pensions militaires en 2011 est inférieure de 36 M€ à la loi de finances initiale. Cet écart tient à la surestimation de l’impact de la décristallisation des pensions des ressortissants des pays ou territoires ayant appartenu à l'Union française ou à la Communauté ou ayant été placés sous le protectorat ou sous la tutelle de la France, prévue par l’article 211 de la loi de finances initiale pour 2011, ainsi qu’à des mécanismes similaires à ce qui a été observé pour les pensions civiles pour les sortants militaires de 2010 comme 2011.

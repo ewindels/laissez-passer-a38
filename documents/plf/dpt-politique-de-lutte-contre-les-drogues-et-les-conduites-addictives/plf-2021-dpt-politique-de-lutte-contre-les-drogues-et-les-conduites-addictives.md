@@ -1666,11 +1666,11 @@ Ces actions de formation sur le dépistage se sont poursuivies en 2019 de la mê
 <!-- tableau id=p054-t198 pages=54 -->
 Exécution 2019 LFI2020 PLF 2021
 
-| Numéro et intitulé du programme ou de l’action | Crédits de paiement | Crédits de paiement | Crédits de paiement |
-| --- | --- | --- | --- |
-| 178 Préparation et emploi des forces | 583 531 | 610 030 |  |
-| 02 Préparation des forces terrestres | 408 000 | 428 000 |  |
-| 04 Préparation des forces aériennes | 9 000 | 12 030 |  |
+| Numéro et intitulé du programme ou de l’action | Crédits de paiement | Crédits de paiement |
+| --- | --- | --- |
+| 178 Préparation et emploi des forces | 583 531 | 610 030 |
+| 02 Préparation des forces terrestres | 408 000 | 428 000 |
+| 04 Préparation des forces aériennes | 9 000 | 12 030 |
 <!-- /tableau -->
 
 05 Logistique et soutien interarmées 166 531 170 000

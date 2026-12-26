@@ -1774,17 +1774,17 @@ TABLEAU DES FDC-ADP
 <!-- tableau id=p049-t172 pages=49 -->
 07 – Prospective de défense
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 640 637 610 | 1 470 000 778 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 530 758 028 | 1 382 004 196 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 210 467 901 | 1 061 714 069 | 0 |  | 0 |
-| › Subventions pour charges de service public | 320 290 127 | 320 290 127 | 0 |  | 0 |
-| › Dépenses d’investissement | 50 085 804 | 50 085 804 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 50 085 804 | 50 085 804 | 0 |  | 0 |
-| › Dépenses d’intervention | 59 793 778 | 37 910 778 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 59 793 778 | 37 910 778 | 0 |  | 0 |
-| Total | 1 640 637 610 | 1 470 000 778 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 640 637 610 | 1 470 000 778 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 530 758 028 | 1 382 004 196 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 210 467 901 | 1 061 714 069 | 0 | 0 |
+| › Subventions pour charges de service public | 320 290 127 | 320 290 127 | 0 | 0 |
+| › Dépenses d’investissement | 50 085 804 | 50 085 804 | 0 | 0 |
+| › Subventions pour charges d'investissement | 50 085 804 | 50 085 804 | 0 | 0 |
+| › Dépenses d’intervention | 59 793 778 | 37 910 778 | 0 | 0 |
+| › Transferts aux autres collectivités | 59 793 778 | 37 910 778 | 0 | 0 |
+| Total | 1 640 637 610 | 1 470 000 778 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION
@@ -2261,15 +2261,15 @@ SYNTHÈSE PAR OS ET PAR TITRE (EN M€)
 <!-- tableau id=p062-t172 pages=62 -->
 08 – Relations internationales et diplomatie de défense
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 98 105 154 | 98 086 435 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 005 154 | 3 670 682 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 005 154 | 3 670 682 | 0 |  | 0 |
-| › Dépenses d’intervention | 94 100 000 | 94 415 753 | 0 |  | 0 |
-| › Transferts aux entreprises | 100 000 | 415 753 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 94 000 000 | 94 000 000 | 0 |  | 0 |
-| Total | 98 105 154 | 98 086 435 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 98 105 154 | 98 086 435 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 005 154 | 3 670 682 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 005 154 | 3 670 682 | 0 | 0 |
+| › Dépenses d’intervention | 94 100 000 | 94 415 753 | 0 | 0 |
+| › Transferts aux entreprises | 100 000 | 415 753 | 0 | 0 |
+| › Transferts aux autres collectivités | 94 000 000 | 94 000 000 | 0 | 0 |
+| Total | 98 105 154 | 98 086 435 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -4138,17 +4138,17 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p111-t213 pages=111 -->
 01 – Planification des moyens et conduite des opérations
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 362 895 429 | 1 287 185 746 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 448 696 949 | 424 393 829 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 448 696 949 | 424 393 829 | 0 |  | 0 |
-| › Dépenses d’investissement | 526 983 958 | 480 823 847 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 519 917 793 | 475 010 847 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 7 066 165 | 5 813 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 387 214 522 | 381 968 070 | 0 |  | 0 |
-| › Transferts aux ménages | 387 214 522 | 381 968 070 | 0 |  | 0 |
-| Total | 1 362 895 429 | 1 287 185 746 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 362 895 429 | 1 287 185 746 | 0 | 0 |
+| › Dépenses de fonctionnement | 448 696 949 | 424 393 829 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 448 696 949 | 424 393 829 | 0 | 0 |
+| › Dépenses d’investissement | 526 983 958 | 480 823 847 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 519 917 793 | 475 010 847 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 7 066 165 | 5 813 000 | 0 | 0 |
+| › Dépenses d’intervention | 387 214 522 | 381 968 070 | 0 | 0 |
+| › Transferts aux ménages | 387 214 522 | 381 968 070 | 0 | 0 |
+| Total | 1 362 895 429 | 1 287 185 746 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION
@@ -7136,14 +7136,14 @@ TABLEAU DES FDC-ADP (EN M€)
 <!-- tableau id=p176-t172 pages=176 -->
 06 – Surcoûts liés aux opérations extérieures
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 570 000 000 | 570 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 540 000 000 | 540 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 540 000 000 | 540 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 30 000 000 | 30 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 30 000 000 | 30 000 000 | 0 |  | 0 |
-| Total | 570 000 000 | 570 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 570 000 000 | 570 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 540 000 000 | 540 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 540 000 000 | 540 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 30 000 000 | 30 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 30 000 000 | 30 000 000 | 0 | 0 |
+| Total | 570 000 000 | 570 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION 6
@@ -7230,12 +7230,12 @@ AUTORISATIONS D’ENGAGEMENT et crédits de paiement par opération stratégique
 <!-- tableau id=p178-t378 pages=178 -->
 07 – Surcoûts liés aux opérations intérieures
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 30 000 000 | 30 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 30 000 000 | 30 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 30 000 000 | 30 000 000 | 0 |  | 0 |
-| Total | 30 000 000 | 30 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 30 000 000 | 30 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 30 000 000 | 30 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 30 000 000 | 30 000 000 | 0 | 0 |
+| Total | 30 000 000 | 30 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Contenu de l’ACTION 7 Les crédits de cette action sont destinés à financer les dépenses supplémentaires liées aux missions intérieures (MISSINT). Ces dépenses sont composées de contrats d’externalisation et de surcoûts de fonctionnement liés directement au déploiement de la mission.
@@ -9573,16 +9573,16 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p237-t213 pages=237 -->
 04 – Politique immobilière
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 669 302 477 | 827 478 761 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 115 583 945 | 104 881 684 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 115 583 945 | 104 881 684 | 0 |  | 0 |
-| › Dépenses d’investissement | 545 718 532 | 710 331 783 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 545 718 532 | 710 331 783 | 0 |  | 0 |
-| › Dépenses d’intervention | 8 000 000 | 12 265 294 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 8 000 000 | 12 265 294 | 0 |  | 0 |
-| Total | 669 302 477 | 827 478 761 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 669 302 477 | 827 478 761 | 0 | 0 |
+| › Dépenses de fonctionnement | 115 583 945 | 104 881 684 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 115 583 945 | 104 881 684 | 0 | 0 |
+| › Dépenses d’investissement | 545 718 532 | 710 331 783 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 545 718 532 | 710 331 783 | 0 | 0 |
+| › Dépenses d’intervention | 8 000 000 | 12 265 294 | 0 | 0 |
+| › Transferts aux autres collectivités | 8 000 000 | 12 265 294 | 0 | 0 |
+| Total | 669 302 477 | 827 478 761 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -9735,14 +9735,14 @@ ECHEANCIERS DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 <!-- tableau id=p241-t172 pages=241 -->
 05 – Systèmes d'information, d'administration et de gestion
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 197 670 386 | 171 860 184 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 121 288 582 | 115 923 004 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 121 288 582 | 115 923 004 | 0 |  | 0 |
-| › Dépenses d’investissement | 76 381 804 | 55 937 180 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 76 381 804 | 55 937 180 | 0 |  | 0 |
-| Total | 197 670 386 | 171 860 184 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 197 670 386 | 171 860 184 | 0 | 0 |
+| › Dépenses de fonctionnement | 121 288 582 | 115 923 004 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 121 288 582 | 115 923 004 | 0 | 0 |
+| › Dépenses d’investissement | 76 381 804 | 55 937 180 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 76 381 804 | 55 937 180 | 0 | 0 |
+| Total | 197 670 386 | 171 860 184 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -9911,14 +9911,14 @@ ECHEANCIERS DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 <!-- tableau id=p245-t172 pages=245 -->
 06 – Politiques des ressources humaines
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 223 173 057 | 209 486 216 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 223 134 618 | 209 447 777 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 223 134 618 | 209 447 777 | 0 |  | 0 |
-| › Dépenses d’intervention | 38 439 | 38 439 | 0 |  | 0 |
-| › Transferts aux ménages | 38 439 | 38 439 | 0 |  | 0 |
-| Total | 223 173 057 | 209 486 216 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 223 173 057 | 209 486 216 | 0 | 0 |
+| › Dépenses de fonctionnement | 223 134 618 | 209 447 777 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 223 134 618 | 209 447 777 | 0 | 0 |
+| › Dépenses d’intervention | 38 439 | 38 439 | 0 | 0 |
+| › Transferts aux ménages | 38 439 | 38 439 | 0 | 0 |
+| Total | 223 173 057 | 209 486 216 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -10388,17 +10388,17 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p255-t166 pages=255 -->
 10 – Restructurations
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 521 656 | 8 948 728 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 795 083 | 795 083 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 795 083 | 795 083 | 0 |  | 0 |
-| › Dépenses d’investissement | 900 000 | 3 261 104 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 900 000 | 3 261 104 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 826 573 | 4 892 541 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 152 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 1 826 573 | 4 740 541 | 0 |  | 0 |
-| Total | 3 521 656 | 8 948 728 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 521 656 | 8 948 728 | 0 | 0 |
+| › Dépenses de fonctionnement | 795 083 | 795 083 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 795 083 | 795 083 | 0 | 0 |
+| › Dépenses d’investissement | 900 000 | 3 261 104 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 900 000 | 3 261 104 | 0 | 0 |
+| › Dépenses d’intervention | 1 826 573 | 4 892 541 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 152 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 1 826 573 | 4 740 541 | 0 | 0 |
+| Total | 3 521 656 | 8 948 728 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -10531,16 +10531,16 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p258-t570 pages=258 -->
 11 – Pilotage, soutien et communication
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 370 780 416 | 400 200 328 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 355 325 358 | 359 502 688 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 258 205 444 | 262 382 774 | 0 |  | 0 |
-| › Subventions pour charges de service public | 97 119 914 | 97 119 914 | 0 |  | 0 |
-| › Dépenses d’investissement | 15 455 058 | 40 697 640 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 8 640 058 | 35 697 040 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 6 815 000 | 5 000 600 | 0 |  | 0 |
-| Total | 370 780 416 | 400 200 328 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 370 780 416 | 400 200 328 | 0 | 0 |
+| › Dépenses de fonctionnement | 355 325 358 | 359 502 688 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 258 205 444 | 262 382 774 | 0 | 0 |
+| › Subventions pour charges de service public | 97 119 914 | 97 119 914 | 0 | 0 |
+| › Dépenses d’investissement | 15 455 058 | 40 697 640 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 8 640 058 | 35 697 040 | 0 | 0 |
+| › Subventions pour charges d'investissement | 6 815 000 | 5 000 600 | 0 | 0 |
+| Total | 370 780 416 | 400 200 328 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -10698,14 +10698,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p263-t186 pages=263 -->
 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 28 795 217 | 28 795 217 | 0 |  | 0 |
-| › Dépenses de personnel | 28 795 217 | 28 795 217 | 0 |  | 0 |
-| › Rémunérations d’activité | 17 394 358 | 17 394 358 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 11 278 771 | 11 278 771 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 122 088 | 122 088 | 0 |  | 0 |
-| Total | 28 795 217 | 28 795 217 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 28 795 217 | 28 795 217 | 0 | 0 |
+| › Dépenses de personnel | 28 795 217 | 28 795 217 | 0 | 0 |
+| › Rémunérations d’activité | 17 394 358 | 17 394 358 | 0 | 0 |
+| › Cotisations et contributions sociales | 11 278 771 | 11 278 771 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 122 088 | 122 088 | 0 | 0 |
+| Total | 28 795 217 | 28 795 217 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (0,3 %)
@@ -10715,14 +10715,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p263-t440 pages=263 -->
 52 – Relations internationales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 79 167 523 | 79 167 523 | 0 |  | 0 |
-| › Dépenses de personnel | 79 167 523 | 79 167 523 | 0 |  | 0 |
-| › Rémunérations d’activité | 55 366 462 | 55 366 462 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 23 626 335 | 23 626 335 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 174 726 | 174 726 | 0 |  | 0 |
-| Total | 79 167 523 | 79 167 523 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 79 167 523 | 79 167 523 | 0 | 0 |
+| › Dépenses de personnel | 79 167 523 | 79 167 523 | 0 | 0 |
+| › Rémunérations d’activité | 55 366 462 | 55 366 462 | 0 | 0 |
+| › Cotisations et contributions sociales | 23 626 335 | 23 626 335 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 174 726 | 174 726 | 0 | 0 |
+| Total | 79 167 523 | 79 167 523 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 264 -->
@@ -10735,14 +10735,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p264-t186 pages=264 -->
 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 2 422 549 057 | 2 422 549 057 | 0 |  | 0 |
-| › Dépenses de personnel | 2 422 549 057 | 2 422 549 057 | 0 |  | 0 |
-| › Rémunérations d’activité | 637 910 203 | 637 910 203 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 779 723 580 | 1 779 723 580 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 4 915 274 | 4 915 274 | 0 |  | 0 |
-| Total | 2 422 549 057 | 2 422 549 057 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 2 422 549 057 | 2 422 549 057 | 0 | 0 |
+| › Dépenses de personnel | 2 422 549 057 | 2 422 549 057 | 0 | 0 |
+| › Rémunérations d’activité | 637 910 203 | 637 910 203 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 779 723 580 | 1 779 723 580 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 4 915 274 | 4 915 274 | 0 | 0 |
+| Total | 2 422 549 057 | 2 422 549 057 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (6,0 %)
@@ -10752,14 +10752,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p264-t454 pages=264 -->
 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 1 478 342 779 | 1 478 342 779 | 0 |  | 0 |
-| › Dépenses de personnel | 1 478 342 779 | 1 478 342 779 | 0 |  | 0 |
-| › Rémunérations d’activité | 865 583 646 | 865 583 646 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 605 900 411 | 605 900 411 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 6 858 722 | 6 858 722 | 0 |  | 0 |
-| Total | 1 478 342 779 | 1 478 342 779 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 1 478 342 779 | 1 478 342 779 | 0 | 0 |
+| › Dépenses de personnel | 1 478 342 779 | 1 478 342 779 | 0 | 0 |
+| › Rémunérations d’activité | 865 583 646 | 865 583 646 | 0 | 0 |
+| › Cotisations et contributions sociales | 605 900 411 | 605 900 411 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 6 858 722 | 6 858 722 | 0 | 0 |
+| Total | 1 478 342 779 | 1 478 342 779 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 265 -->
@@ -10789,14 +10789,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p265-t454 pages=265 -->
 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 2 904 632 437 | 2 904 632 437 | 0 |  | 0 |
-| › Dépenses de personnel | 2 904 632 437 | 2 904 632 437 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 551 904 656 | 1 551 904 656 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 336 386 045 | 1 336 386 045 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 16 341 736 | 16 341 736 | 0 |  | 0 |
-| Total | 2 904 632 437 | 2 904 632 437 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 2 904 632 437 | 2 904 632 437 | 0 | 0 |
+| › Dépenses de personnel | 2 904 632 437 | 2 904 632 437 | 0 | 0 |
+| › Rémunérations d’activité | 1 551 904 656 | 1 551 904 656 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 336 386 045 | 1 336 386 045 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 16 341 736 | 16 341 736 | 0 | 0 |
+| Total | 2 904 632 437 | 2 904 632 437 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 266 -->
@@ -10809,14 +10809,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p266-t186 pages=266 -->
 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 2 865 874 414 | 2 865 874 414 | 0 |  | 0 |
-| › Dépenses de personnel | 2 865 874 414 | 2 865 874 414 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 522 393 662 | 1 522 393 662 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 327 572 243 | 1 327 572 243 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 15 908 509 | 15 908 509 | 0 |  | 0 |
-| Total | 2 865 874 414 | 2 865 874 414 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 2 865 874 414 | 2 865 874 414 | 0 | 0 |
+| › Dépenses de personnel | 2 865 874 414 | 2 865 874 414 | 0 | 0 |
+| › Rémunérations d’activité | 1 522 393 662 | 1 522 393 662 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 327 572 243 | 1 327 572 243 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 15 908 509 | 15 908 509 | 0 | 0 |
+| Total | 2 865 874 414 | 2 865 874 414 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (11,5 %)
@@ -10846,13 +10846,13 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p267-t186 pages=267 -->
 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 150 000 000 | 150 000 000 | 0 |  | 0 |
-| › Dépenses de personnel | 150 000 000 | 150 000 000 | 0 |  | 0 |
-| › Rémunérations d’activité | 149 850 000 | 149 850 000 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 150 000 | 150 000 | 0 |  | 0 |
-| Total | 150 000 000 | 150 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 150 000 000 | 150 000 000 | 0 | 0 |
+| › Dépenses de personnel | 150 000 000 | 150 000 000 | 0 | 0 |
+| › Rémunérations d’activité | 149 850 000 | 149 850 000 | 0 | 0 |
+| › Cotisations et contributions sociales | 150 000 | 150 000 | 0 | 0 |
+| Total | 150 000 000 | 150 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (2,0 %)
@@ -10862,14 +10862,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p267-t430 pages=267 -->
 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 507 157 098 | 507 157 098 | 0 |  | 0 |
-| › Dépenses de personnel | 507 157 098 | 507 157 098 | 0 |  | 0 |
-| › Rémunérations d’activité | 299 910 339 | 299 910 339 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 204 241 196 | 204 241 196 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 3 005 563 | 3 005 563 | 0 |  | 0 |
-| Total | 507 157 098 | 507 157 098 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 507 157 098 | 507 157 098 | 0 | 0 |
+| › Dépenses de personnel | 507 157 098 | 507 157 098 | 0 | 0 |
+| › Rémunérations d’activité | 299 910 339 | 299 910 339 | 0 | 0 |
+| › Cotisations et contributions sociales | 204 241 196 | 204 241 196 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 3 005 563 | 3 005 563 | 0 | 0 |
+| Total | 507 157 098 | 507 157 098 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (1,2 %)
@@ -10879,13 +10879,13 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p267-t672 pages=267 -->
 61 – Action sociale, chômage et pensions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 300 032 382 | 300 032 382 | 0 |  | 0 |
-| › Dépenses de personnel | 300 032 382 | 300 032 382 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 33 000 000 | 33 000 000 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 267 032 382 | 267 032 382 | 0 |  | 0 |
-| Total | 300 032 382 | 300 032 382 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 300 032 382 | 300 032 382 | 0 | 0 |
+| › Dépenses de personnel | 300 032 382 | 300 032 382 | 0 | 0 |
+| › Cotisations et contributions sociales | 33 000 000 | 33 000 000 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 267 032 382 | 267 032 382 | 0 | 0 |
+| Total | 300 032 382 | 300 032 382 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 268 -->
@@ -10898,14 +10898,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p268-t180 pages=268 -->
 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 43 093 544 | 43 093 544 | 0 |  | 0 |
-| › Dépenses de personnel | 43 093 544 | 43 093 544 | 0 |  | 0 |
-| › Rémunérations d’activité | 26 236 878 | 26 236 878 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 16 573 015 | 16 573 015 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 283 651 | 283 651 | 0 |  | 0 |
-| Total | 43 093 544 | 43 093 544 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 43 093 544 | 43 093 544 | 0 | 0 |
+| › Dépenses de personnel | 43 093 544 | 43 093 544 | 0 | 0 |
+| › Rémunérations d’activité | 26 236 878 | 26 236 878 | 0 | 0 |
+| › Cotisations et contributions sociales | 16 573 015 | 16 573 015 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 283 651 | 283 651 | 0 | 0 |
+| Total | 43 093 544 | 43 093 544 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (0,2 %)
@@ -10915,13 +10915,13 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p268-t421 pages=268 -->
 63 – Restructurations - RH
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 37 486 364 | 37 486 364 | 0 |  | 0 |
-| › Dépenses de personnel | 37 486 364 | 37 486 364 | 0 |  | 0 |
-| › Rémunérations d’activité | 34 621 533 | 34 621 533 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 864 831 | 2 864 831 | 0 |  | 0 |
-| Total | 37 486 364 | 37 486 364 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 37 486 364 | 37 486 364 | 0 | 0 |
+| › Dépenses de personnel | 37 486 364 | 37 486 364 | 0 | 0 |
+| › Rémunérations d’activité | 34 621 533 | 34 621 533 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 864 831 | 2 864 831 | 0 | 0 |
+| Total | 37 486 364 | 37 486 364 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (1,6 %)
@@ -10931,14 +10931,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p268-t674 pages=268 -->
 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 407 044 810 | 407 044 810 | 0 |  | 0 |
-| › Dépenses de personnel | 407 044 810 | 407 044 810 | 0 |  | 0 |
-| › Rémunérations d’activité | 250 129 212 | 250 129 212 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 154 501 108 | 154 501 108 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 414 490 | 2 414 490 | 0 |  | 0 |
-| Total | 407 044 810 | 407 044 810 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 407 044 810 | 407 044 810 | 0 | 0 |
+| › Dépenses de personnel | 407 044 810 | 407 044 810 | 0 | 0 |
+| › Rémunérations d’activité | 250 129 212 | 250 129 212 | 0 | 0 |
+| › Cotisations et contributions sociales | 154 501 108 | 154 501 108 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 414 490 | 2 414 490 | 0 | 0 |
+| Total | 407 044 810 | 407 044 810 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 269 -->
@@ -10951,14 +10951,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p269-t180 pages=269 -->
 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 123 069 949 | 123 069 949 | 0 |  | 0 |
-| › Dépenses de personnel | 123 069 949 | 123 069 949 | 0 |  | 0 |
-| › Rémunérations d’activité | 69 265 375 | 69 265 375 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 52 512 189 | 52 512 189 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 292 385 | 1 292 385 | 0 |  | 0 |
-| Total | 123 069 949 | 123 069 949 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 123 069 949 | 123 069 949 | 0 | 0 |
+| › Dépenses de personnel | 123 069 949 | 123 069 949 | 0 | 0 |
+| › Rémunérations d’activité | 69 265 375 | 69 265 375 | 0 | 0 |
+| › Cotisations et contributions sociales | 52 512 189 | 52 512 189 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 292 385 | 1 292 385 | 0 | 0 |
+| Total | 123 069 949 | 123 069 949 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (0,2 %)
@@ -10968,14 +10968,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p269-t421 pages=269 -->
 66 – Rayonnement et contribution extérieure
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 45 153 378 | 45 153 378 | 0 |  | 0 |
-| › Dépenses de personnel | 45 153 378 | 45 153 378 | 0 |  | 0 |
-| › Rémunérations d’activité | 24 380 008 | 24 380 008 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 20 495 433 | 20 495 433 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 277 937 | 277 937 | 0 |  | 0 |
-| Total | 45 153 378 | 45 153 378 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 45 153 378 | 45 153 378 | 0 | 0 |
+| › Dépenses de personnel | 45 153 378 | 45 153 378 | 0 | 0 |
+| › Rémunérations d’activité | 24 380 008 | 24 380 008 | 0 | 0 |
+| › Cotisations et contributions sociales | 20 495 433 | 20 495 433 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 277 937 | 277 937 | 0 | 0 |
+| Total | 45 153 378 | 45 153 378 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 270 -->
@@ -10988,14 +10988,14 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 <!-- tableau id=p270-t186 pages=270 -->
 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 104 696 390 | 104 696 390 | 0 |  | 0 |
-| › Dépenses de personnel | 104 696 390 | 104 696 390 | 0 |  | 0 |
-| › Rémunérations d’activité | 62 379 236 | 62 379 236 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 41 841 417 | 41 841 417 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 475 737 | 475 737 | 0 |  | 0 |
-| Total | 104 696 390 | 104 696 390 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 104 696 390 | 104 696 390 | 0 | 0 |
+| › Dépenses de personnel | 104 696 390 | 104 696 390 | 0 | 0 |
+| › Rémunérations d’activité | 62 379 236 | 62 379 236 | 0 | 0 |
+| › Cotisations et contributions sociales | 41 841 417 | 41 841 417 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 475 737 | 475 737 | 0 | 0 |
+| Total | 104 696 390 | 104 696 390 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 271 -->
@@ -12343,16 +12343,16 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p305-t213 pages=305 -->
 06 – Dissuasion
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 26 075 809 878 | 5 734 237 067 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 021 126 118 | 727 485 254 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 021 126 118 | 727 485 254 | 0 |  | 0 |
-| › Dépenses d’investissement | 24 533 127 565 | 4 892 373 281 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 24 533 127 565 | 4 892 373 281 | 0 |  | 0 |
-| › Dépenses d’intervention | 521 556 195 | 114 378 532 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 521 556 195 | 114 378 532 | 0 |  | 0 |
-| Total | 26 075 809 878 | 5 734 237 067 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 26 075 809 878 | 5 734 237 067 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 021 126 118 | 727 485 254 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 021 126 118 | 727 485 254 | 0 | 0 |
+| › Dépenses d’investissement | 24 533 127 565 | 4 892 373 281 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 24 533 127 565 | 4 892 373 281 | 0 | 0 |
+| › Dépenses d’intervention | 521 556 195 | 114 378 532 | 0 | 0 |
+| › Transferts aux autres collectivités | 521 556 195 | 114 378 532 | 0 | 0 |
+| Total | 26 075 809 878 | 5 734 237 067 | 0 | 0 |
 <!-- /tableau -->
 
 ##### SYNTHÈSE PAR OS ET PAR TITRE

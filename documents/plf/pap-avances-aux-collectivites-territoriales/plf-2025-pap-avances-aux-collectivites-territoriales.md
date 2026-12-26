@@ -472,12 +472,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p021-t213 pages=21 -->
 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 000 000 | 6 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 6 000 000 | 6 000 000 | 0 |  | 0 |
-| › Prêts et avances | 6 000 000 | 6 000 000 | 0 |  | 0 |
-| Total | 6 000 000 | 6 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 000 000 | 6 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 6 000 000 | 6 000 000 | 0 | 0 |
+| › Prêts et avances | 6 000 000 | 6 000 000 | 0 | 0 |
+| Total | 6 000 000 | 6 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Le ministre de l’économie, des finances et de la souveraineté industrielle et numérique peut, en dehors de dispositions législatives spéciales, consentir des avances aux collectivités territoriales auxquelles s’applique l’article L.2337-1 du code général des collectivités territoriales (CGCT), dont les communes et les établissements publics locaux, faisant face à des difficultés momentanées de trésorerie. Les collectivités et établissements publics locaux doivent justifier que leur situation de caisse compromet le règlement des dépenses indispensables et urgentes, et ne trouve pas son origine dans une insuffisance de ressources affectées à la couverture de leurs charges et en particulier à un déséquilibre budgétaire.
@@ -489,9 +489,9 @@ Ces avances peuvent être accordées, selon leur montant, soit par le préfet so
 <!-- tableau id=p021-t561 pages=21 -->
 ACTION 02 – Avances de l'article L. 2337-2 du code général des collectivités territoriales
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 En application de l’article L. 2337-2 du CGCT, le ministre de l’économie, des finances et de la souveraineté industrielle et numérique est autorisé à accorder des avances aux communes, départements, régions, territoires, et à leurs établissements publics, qui décident de contracter un emprunt à moyen ou à long terme.
@@ -506,9 +506,9 @@ Ces avances, qui doivent être remboursées sur le produit de l’emprunt réali
 <!-- tableau id=p022-t186 pages=22 -->
 ACTION 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 L’article 34 de la loi n° 53-1336 du 31 décembre 1953 habilite le ministre chargé des finances à accorder des avances sur recettes budgétaires à la Nouvelle-Calédonie, à la Polynésie française et aux îles Wallis et Futuna, lorsqu’elles sont confrontées à des difficultés de trésorerie liées à une différence de rythme entre le recouvrement des recettes et le paiement des dépenses. Aucun crédit n’est ouvert en 2025 au titre de cette action
@@ -798,12 +798,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p032-t227 pages=32 -->
 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 126 692 420 243 | 126 692 420 243 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 126 692 420 243 | 126 692 420 243 | 0 |  | 0 |
-| › Prêts et avances | 126 692 420 243 | 126 692 420 243 | 0 |  | 0 |
-| Total | 126 692 420 243 | 126 692 420 243 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 126 692 420 243 | 126 692 420 243 | 0 | 0 |
+| › Dépenses d’opérations financières | 126 692 420 243 | 126 692 420 243 | 0 | 0 |
+| › Prêts et avances | 126 692 420 243 | 126 692 420 243 | 0 | 0 |
+| Total | 126 692 420 243 | 126 692 420 243 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits inscrits pour 2025 sur cette action constituent le support budgétaire des versements aux collectivités territoriales et organismes assimilés des douzièmes mensuels relatifs aux :
@@ -840,12 +840,12 @@ Ces prélèvements, représentant un montant global de près de 7 Md€, sont sa
 <!-- tableau id=p033-t180 pages=33 -->
 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 5 083 000 000 | 5 083 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 5 083 000 000 | 5 083 000 000 | 0 |  | 0 |
-| › Prêts et avances | 5 083 000 000 | 5 083 000 000 | 0 |  | 0 |
-| Total | 5 083 000 000 | 5 083 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 5 083 000 000 | 5 083 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 5 083 000 000 | 5 083 000 000 | 0 | 0 |
+| › Prêts et avances | 5 083 000 000 | 5 083 000 000 | 0 | 0 |
+| Total | 5 083 000 000 | 5 083 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action finance la compensation au profit des départements du transfert de la gestion et du paiement du revenu minimum d’insertion (RMI) prévue par l’article 59 de la loi de finances pour 2004, et depuis le 1er juin 2009, du revenu de solidarité active (RSA). Elle finance également la compensation au profit du département de Mayotte des charges nouvelles résultant de sa départementalisation (financement des formations sociales initiales, des aides aux étudiants inscrits dans ces formations, des aides aux personnes âgées et handicapées ainsi qu’à la gestion et financement du fonds de solidarité pour le logement et de la protection juridique des majeurs).
@@ -859,12 +859,12 @@ Cette action finance la compensation au profit des départements du transfert de
 <!-- tableau id=p033-t542 pages=33 -->
 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 198 499 690 | 1 198 499 690 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 1 198 499 690 | 1 198 499 690 | 0 |  | 0 |
-| › Prêts et avances | 1 198 499 690 | 1 198 499 690 | 0 |  | 0 |
-| Total | 1 198 499 690 | 1 198 499 690 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 198 499 690 | 1 198 499 690 | 0 | 0 |
+| › Dépenses d’opérations financières | 1 198 499 690 | 1 198 499 690 | 0 | 0 |
+| › Prêts et avances | 1 198 499 690 | 1 198 499 690 | 0 | 0 |
+| Total | 1 198 499 690 | 1 198 499 690 | 0 | 0 |
 <!-- /tableau -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, la loi de finances pour 2014 a mis en place un dispositif de compensation péréquée (DCP) visant à contribuer au financement par les conseils départementaux des allocations individuelles de solidarité (AIS). Alimenté chaque année par le transfert aux départements du montant correspondant aux frais de gestion de la taxe foncière sur les propriétés bâties (TFPB) perçu l’année précédente par l’État, le DCP comprend une part « compensation » (70 %), répartie en fonction des restes à charges des départements en matière d’allocations individuelles de solidarité (AIS), et une part « péréquation » (30 %), répartie en fonction d’un indice synthétique calculé sur la base de la proportion des bénéficiaires des AIS et du revenu par habitant de chaque département.
@@ -881,12 +881,12 @@ Le montant attribué à chaque département est ajusté proportionnellement au p
 <!-- tableau id=p034-t200 pages=34 -->
 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 113 666 148 | 1 113 666 148 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 1 113 666 148 | 1 113 666 148 | 0 |  | 0 |
-| › Prêts et avances | 1 113 666 148 | 1 113 666 148 | 0 |  | 0 |
-| Total | 1 113 666 148 | 1 113 666 148 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 113 666 148 | 1 113 666 148 | 0 | 0 |
+| › Dépenses d’opérations financières | 1 113 666 148 | 1 113 666 148 | 0 | 0 |
+| › Prêts et avances | 1 113 666 148 | 1 113 666 148 | 0 | 0 |
+| Total | 1 113 666 148 | 1 113 666 148 | 0 | 0 |
 <!-- /tableau -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les régions, la collectivité territoriale de Corse et le département de Mayotte bénéficient de ressources fiscales dynamiques en substitution de la dotation générale de décentralisation relative à la formation professionnelle.
@@ -1100,9 +1100,9 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p042-t213 pages=42 -->
 ACTION 01 – Permettre aux départements de faire face à la baisse momentanée de leurs recettes de DMTO
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Les dépenses de ce programme temporaire ayant fait l’objet d’un versement en 2020 et d’un ajustement en 2021, aucun crédit n’est ouvert pour l’année 2025. Ce programme, dont l’objet est appelé à disparaître, ne constitue qu’un vecteur budgétaire d’enregistrement des avances remboursées par les collectivités bénéficiaires. Par conséquent, il n’enregistre en recettes que le remboursement des crédits.

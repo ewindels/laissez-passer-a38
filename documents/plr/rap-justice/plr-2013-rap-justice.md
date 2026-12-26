@@ -5239,10 +5239,10 @@ Une circulaire interministérielle DAP/DGOS du 13 mars 2006 a prévu la réalisa
 L’actuelle MA de Rodez, située au cœur de la vieille ville, n’était plus adaptée aux exigences fonctionnelles pénitentiaires. La communauté d’agglomération du Grand Rodez a proposé à l’État d’assurer la maîtrise d’ouvrage de la construction d’un nouvel établissement. En contrepartie, le ministère de la justice a convenu de lui céder le site de l’actuelle maison d’arrêt et de participer au financement de cet investissement sous la forme d’une subvention à hauteur de 80 % du montant prévisionnel des travaux. Concernant cette opération, une autorisation d’engagement de 13,5 M€ a été affectée en 2006. En 2013, la participation à la construction du nouvel établissement a donné lieu au versement d’une subvention d’investissement de 2,4 M€ en CP portant le montant total des CP versés à 13,2 M€. Il est prévu en 2014 de verser le solde de l’opération, au titre des retenues de garanties, pour un montant de 0,23 M€. ACTION n° 02 : Accueil et accompagnement des personnes placées sous main de justice
 
 <!-- tableau id=p147-t548 pages=147 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 381 894 513 | 369 106 061 | 751 000 574 |  | 307 021 225 | 402 974 879 | 709 996 104 |
-| Crédits de paiement 381 894 513 611 206 061 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 993 100 574 |  | 307 021 225 | 615 026 744 | 922 047 969 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 381 894 513 | 369 106 061 | 751 000 574 | 307 021 225 | 402 974 879 | 709 996 104 |
+| Crédits de paiement 381 894 513 611 206 061 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 993 100 574 | 307 021 225 | 615 026 744 | 922 047 969 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT

@@ -10746,32 +10746,32 @@ Pour apprécier le coût des actions (dépenses hors titre 2), la DGDDI dispose 
 On peut considérer que le dispositif décrit ci-dessus constitue la première étape de la comptabilité d’analyse des coûts.
 
 <!-- tableau id=p297-t178 pages=297 -->
-|  | LFI y compris FDC et ADP › Titre 2 | LFI y compris FDC et ADP › Hors titre 2 | LFI y compris FDC et ADP › Hors titre 2 | LFI y compris FDC et ADP › Total | LFI y compris FDC et ADP › Total | LFI y compris FDC et ADP › Total avec FDC & ADP | Crédits consommés en 2010 (INDIA LOLF) › T2 | Crédits consommés en 2010 (INDIA LOLF) › Hors titre 2 | Crédits consommés en 2010 (INDIA LOLF) › Total | Exécution retraitée › T2 | Exécution retraitée › Hors titre 2 | Exécution retraitée › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action 1 : Surveillance douanière des flux de personnes et de marchandises |  |  |  |  |  |  |  |  |  |  |  |  |
-| AE | 256 890 608 |  | 23 502 358 |  | 280 392 966 | 280 392 966 |  | 2 946 867 | 2 946 867 | 263 796 599 | 28 435 256 | 292 231 855 |
-| CP | 256 890 608 |  | 23 870 048 |  | 280 760 656 | 280 860 656 |  | 2 201 578 | 2 201 578 | 263 796 599 | 29 059 527 | 292 856 126 |
-| Action 2 : Lutte contre la grande fraude douanière |  |  |  |  |  |  |  |  |  |  |  |  |
-| AE | 133 632 546 |  | 14 730 377 |  | 148 362 923 | 148 402 923 |  | 707 384 | 707 384 | 137 601 185 | 18 926 877 | 156 528 062 |
-| CP | 133 632 546 |  | 14 761 553 |  | 148 394 099 | 148 434 099 |  | 705 340 | 705 340 | 137 601 185 | 18 949 814 | 156 550 999 |
-| Action 3 : Préservation de la sécurité et de la sûreté de l’espace national et européen |  |  |  |  |  |  |  |  |  |  |  |  |
-| AE | 121 385 916 |  | 52 839 043 |  | 174 224 959 | 174 254 959 |  | 13 788 552 | 13 788 552 | 122 577 792 | 38 104 862 | 160 682 654 |
-| CP | 121 385 916 |  | 44 846 154 |  | 166 232 070 | 166 262 070 |  | 22 692 838 | 22 692 838 | 122 577 792 | 34 766 542 | 157 344 334 |
-| Action 4 : Promotion des échanges internationaux et qualité du dédouanement |  |  |  |  |  |  |  |  |  |  |  |  |
-| AE | 217 546 284 |  | 23 318 835 |  | 240 865 119 | 243 705 119 |  | 3 538 005 | 3 538 005 | 222 607 321 | 24 171 619 | 246 778 940 |
-| CP | 217 546 284 |  | 26 050 882 |  | 243 597 166 | 246 437 166 |  | 1 253 977 | 1 253 977 | 222 607 321 | 24 162 555 | 246 769 876 |
-| Action 5 : Encadrement des filières économiques soumises à régulation fiscale |  |  |  |  |  |  |  |  |  |  |  |  |
-| AE | 91 306 307 |  | 335 207 257 |  | 426 513 564 | 426 513 564 |  | 299 321 428 | 299 321 428 | 81 237 218 | 308 603 627 | 389 840 845 |
-| CP | 91 306 307 |  | 336 115 421 |  | 427 421 728 | 427 421 728 |  | 298 787 956 | 298 787 956 | 81 237 218 | 309 801 214 | 391 038 432 |
-| Action 6 : Soutien des services opérationnels |  |  |  |  |  |  |  |  |  |  |  |  |
-| AE | 208 177 265 |  | 68 812 720 |  | 276 989 985 | 277 649 985 |  | 176 623 269 | 176 623 269 | 211 739 497 | 78 683 264 | 290 422 761 |
-| CP | 208 177 265 |  | 69 521 726 |  | 277 698 991 | 278 358 991 |  | 171 093 025 | 171 093 025 | 211 739 497 | 79 995 062 | 291 734 559 |
-| Action 98 : Personnel du programme à re-ventiler |  |  |  |  |  |  |  |  |  |  |  |  |
-| AE |  |  |  |  |  |  | 1 039 559 612 | - | 1 039 559 612 |  | - | - |
-| CP |  |  |  |  |  |  | 1 039 559 612 | - | 1 039 559 612 |  | - | - |
-| Total du programme 302 |  |  |  |  |  |  |  |  |  |  |  |  |
-| AE | 1 028 938 926 |  | 518 410 590 |  | 1 547 349 516 | 1 550 919 516 | 1 039 559 612 | 496 925 505 | 1 536 485 117 | 1 039 559 612 | 496 925 505 | 1 536 485 117 |
-| CP | 1 028 938 926 |  | 515 165 784 |  | 1 544 104 710 | 1 547 774 710 | 1 039 559 612 | 496 734 714 | 1 536 294 326 | 1 039 559 612 | 496 734 714 | 1 536 294 326 |
+|  | LFI y compris FDC et ADP › Titre 2 | LFI y compris FDC et ADP › Hors titre 2 | LFI y compris FDC et ADP › Total | LFI y compris FDC et ADP › Total avec FDC & ADP | Crédits consommés en 2010 (INDIA LOLF) › T2 | Crédits consommés en 2010 (INDIA LOLF) › Hors titre 2 | Crédits consommés en 2010 (INDIA LOLF) › Total | Exécution retraitée › T2 | Exécution retraitée › Hors titre 2 | Exécution retraitée › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action 1 : Surveillance douanière des flux de personnes et de marchandises |  |  |  |  |  |  |  |  |  |  |
+| AE | 256 890 608 | 23 502 358 | 280 392 966 | 280 392 966 |  | 2 946 867 | 2 946 867 | 263 796 599 | 28 435 256 | 292 231 855 |
+| CP | 256 890 608 | 23 870 048 | 280 760 656 | 280 860 656 |  | 2 201 578 | 2 201 578 | 263 796 599 | 29 059 527 | 292 856 126 |
+| Action 2 : Lutte contre la grande fraude douanière |  |  |  |  |  |  |  |  |  |  |
+| AE | 133 632 546 | 14 730 377 | 148 362 923 | 148 402 923 |  | 707 384 | 707 384 | 137 601 185 | 18 926 877 | 156 528 062 |
+| CP | 133 632 546 | 14 761 553 | 148 394 099 | 148 434 099 |  | 705 340 | 705 340 | 137 601 185 | 18 949 814 | 156 550 999 |
+| Action 3 : Préservation de la sécurité et de la sûreté de l’espace national et européen |  |  |  |  |  |  |  |  |  |  |
+| AE | 121 385 916 | 52 839 043 | 174 224 959 | 174 254 959 |  | 13 788 552 | 13 788 552 | 122 577 792 | 38 104 862 | 160 682 654 |
+| CP | 121 385 916 | 44 846 154 | 166 232 070 | 166 262 070 |  | 22 692 838 | 22 692 838 | 122 577 792 | 34 766 542 | 157 344 334 |
+| Action 4 : Promotion des échanges internationaux et qualité du dédouanement |  |  |  |  |  |  |  |  |  |  |
+| AE | 217 546 284 | 23 318 835 | 240 865 119 | 243 705 119 |  | 3 538 005 | 3 538 005 | 222 607 321 | 24 171 619 | 246 778 940 |
+| CP | 217 546 284 | 26 050 882 | 243 597 166 | 246 437 166 |  | 1 253 977 | 1 253 977 | 222 607 321 | 24 162 555 | 246 769 876 |
+| Action 5 : Encadrement des filières économiques soumises à régulation fiscale |  |  |  |  |  |  |  |  |  |  |
+| AE | 91 306 307 | 335 207 257 | 426 513 564 | 426 513 564 |  | 299 321 428 | 299 321 428 | 81 237 218 | 308 603 627 | 389 840 845 |
+| CP | 91 306 307 | 336 115 421 | 427 421 728 | 427 421 728 |  | 298 787 956 | 298 787 956 | 81 237 218 | 309 801 214 | 391 038 432 |
+| Action 6 : Soutien des services opérationnels |  |  |  |  |  |  |  |  |  |  |
+| AE | 208 177 265 | 68 812 720 | 276 989 985 | 277 649 985 |  | 176 623 269 | 176 623 269 | 211 739 497 | 78 683 264 | 290 422 761 |
+| CP | 208 177 265 | 69 521 726 | 277 698 991 | 278 358 991 |  | 171 093 025 | 171 093 025 | 211 739 497 | 79 995 062 | 291 734 559 |
+| Action 98 : Personnel du programme à re-ventiler |  |  |  |  |  |  |  |  |  |  |
+| AE |  |  |  |  | 1 039 559 612 | - | 1 039 559 612 |  | - | - |
+| CP |  |  |  |  | 1 039 559 612 | - | 1 039 559 612 |  | - | - |
+| Total du programme 302 |  |  |  |  |  |  |  |  |  |  |
+| AE | 1 028 938 926 | 518 410 590 | 1 547 349 516 | 1 550 919 516 | 1 039 559 612 | 496 925 505 | 1 536 485 117 | 1 039 559 612 | 496 925 505 | 1 536 485 117 |
+| CP | 1 028 938 926 | 515 165 784 | 1 544 104 710 | 1 547 774 710 | 1 039 559 612 | 496 734 714 | 1 536 294 326 | 1 039 559 612 | 496 734 714 | 1 536 294 326 |
 <!-- /tableau -->
 
 <!-- p. 298 -->

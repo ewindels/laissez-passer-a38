@@ -1723,19 +1723,19 @@ La hausse des dépenses inscrite dans la loi de finances initiale s’est réali
 <!-- tableau id=p090-t293 pages=90 -->
 Tableau n° 18 : dépenses nettes du budget général (Md€)
 
-| En Md€ | Exéc. 2018 | 2018 format 2019 | Exéc. 2019 | 2018-2019 › en Md€ | 2018-2019 › en % | 2018-2019 › en % |
-| --- | --- | --- | --- | --- | --- | --- |
-| Titre 1 : Pouvoirs publics | 1,0 | 1,0 | 1,0 | 0,0 |  | 0,0% |
-| Titre 2 : Personnel | 129,6 | 129,6 | 131,6 | 2,0 |  | 1,6% |
-| Titre 3 : Fonctionnement de l'État | 25,2 | 24,6 | 24,5 | - 0,1 |  | - 0,4% |
-| Titre 3 : Subventions charges de service public | 28,9 | 29,2 | 29,0 | - 0,2 |  | - 0,6% |
-| Titre 4 : Charges de la dette | 41,5 | 41,5 | 40,3 | - 1,2 |  | - 2,9% |
-| Titre 5 : Investissement | 11,8 | 11,8 | 12,4 | 0,6 |  | 5,1% |
-| Titre 6 : Intervention | 90,2 | 89,7 | 95,8 | 6,1 |  | 6,8% |
-| Titre 7 : Opérations financières | 1,5 | 1,5 | 1,5 | 0,0 |  | 0,0% |
-| Total | 329,7 | 328,8 | 336,1 | 7,3 |  | 2,2% |
-| dont fonds de concours et attribution de produits | 4,5 | 4,5 | 5,8 | 1,3 |  | 28,9% |
-| Total hors fonds de concours et attribution de produits | 325,2 | 324,3 | 330,3 | 6,0 |  | 1,8% |
+| En Md€ | Exéc. 2018 | 2018 format 2019 | Exéc. 2019 | 2018-2019 › en Md€ | 2018-2019 › en % |
+| --- | --- | --- | --- | --- | --- |
+| Titre 1 : Pouvoirs publics | 1,0 | 1,0 | 1,0 | 0,0 | 0,0% |
+| Titre 2 : Personnel | 129,6 | 129,6 | 131,6 | 2,0 | 1,6% |
+| Titre 3 : Fonctionnement de l'État | 25,2 | 24,6 | 24,5 | - 0,1 | - 0,4% |
+| Titre 3 : Subventions charges de service public | 28,9 | 29,2 | 29,0 | - 0,2 | - 0,6% |
+| Titre 4 : Charges de la dette | 41,5 | 41,5 | 40,3 | - 1,2 | - 2,9% |
+| Titre 5 : Investissement | 11,8 | 11,8 | 12,4 | 0,6 | 5,1% |
+| Titre 6 : Intervention | 90,2 | 89,7 | 95,8 | 6,1 | 6,8% |
+| Titre 7 : Opérations financières | 1,5 | 1,5 | 1,5 | 0,0 | 0,0% |
+| Total | 329,7 | 328,8 | 336,1 | 7,3 | 2,2% |
+| dont fonds de concours et attribution de produits | 4,5 | 4,5 | 5,8 | 1,3 | 28,9% |
+| Total hors fonds de concours et attribution de produits | 325,2 | 324,3 | 330,3 | 6,0 | 1,8% |
 <!-- /tableau -->
 
 Source : Cour des comptes (données : direction du budget)

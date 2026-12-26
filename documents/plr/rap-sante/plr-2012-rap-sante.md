@@ -3428,24 +3428,24 @@ Les recettes s’élèvent en 2012 à 59,85 M€ pour des recettes prévues en b
 <!-- tableau id=p102-t326 pages=102 -->
 Les recettes de l’État tous programmes confondus se décomposent de la manière suivante :
 
-| En euros | En euros | Recettes perçues 2012 | Recettes perçues 2012 |
-| --- | --- | --- | --- |
-| SCSP |  |  | 51 946 418 |
-| ESTEBAN - DGS |  |  | 640 000 |
-| ELFE - DGS |  |  | 450 000 |
-| KANNARI |  |  | 250 000 |
-| CHLOREDECONE |  |  | 217 157 |
-| DRUTI |  |  | 35 000 |
-| PARKINSON |  |  | 40 000 |
-|  | Programme 204 |  | 53 578 575 |
-| ESTEBAN - DGPR |  |  | 300 000 |
-| ELFE - DGPR |  |  | 700 000 |
-|  | Programme 181 |  | 1 000 000 |
-| PLAN SANTE TRAVAIL |  |  | 970 000 |
-| EXPRO |  |  | 12 500 |
-|  | Programme 111 |  | 982 500 |
-| VICTIME D’INCENDIE |  |  | 5 000 |
-|  | Programme 128 |  | 5 000 |
+| En euros | En euros | Recettes perçues 2012 |
+| --- | --- | --- |
+| SCSP |  | 51 946 418 |
+| ESTEBAN - DGS |  | 640 000 |
+| ELFE - DGS |  | 450 000 |
+| KANNARI |  | 250 000 |
+| CHLOREDECONE |  | 217 157 |
+| DRUTI |  | 35 000 |
+| PARKINSON |  | 40 000 |
+|  | Programme 204 | 53 578 575 |
+| ESTEBAN - DGPR |  | 300 000 |
+| ELFE - DGPR |  | 700 000 |
+|  | Programme 181 | 1 000 000 |
+| PLAN SANTE TRAVAIL |  | 970 000 |
+| EXPRO |  | 12 500 |
+|  | Programme 111 | 982 500 |
+| VICTIME D’INCENDIE |  | 5 000 |
+|  | Programme 128 | 5 000 |
 <!-- /tableau -->
 
 Les recettes autres que celles de l’État s’élèvent à 4,3 M€, dont 2,8 M€ octroyés par l’Institut national du Cancer, pour la prise en charge du fonctionnement des registres du Cancer.

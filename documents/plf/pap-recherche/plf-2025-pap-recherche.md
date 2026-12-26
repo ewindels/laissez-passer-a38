@@ -2926,17 +2926,17 @@ HCPER : Le montant du besoin en CP pour couvrir les engagements relatifs à ces 
 <!-- tableau id=p081-t213 pages=81 -->
 01 – Formation initiale et continue du baccalauréat à la licence
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 893 093 257 | 3 893 093 257 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 893 093 257 | 3 893 093 257 | 0 |  | 0 |
-| › Subventions pour charges de service public | 3 893 093 257 | 3 893 093 257 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 63 256 583 | 63 256 583 | 0 |  | 0 |
-| › Dépenses de personnel | 63 256 583 | 63 256 583 | 0 |  | 0 |
-| › Rémunérations d’activité | 35 804 566 | 35 804 566 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 26 671 147 | 26 671 147 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 780 870 | 780 870 | 0 |  | 0 |
-| Total | 3 956 349 840 | 3 956 349 840 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 893 093 257 | 3 893 093 257 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 893 093 257 | 3 893 093 257 | 0 | 0 |
+| › Subventions pour charges de service public | 3 893 093 257 | 3 893 093 257 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 63 256 583 | 63 256 583 | 0 | 0 |
+| › Dépenses de personnel | 63 256 583 | 63 256 583 | 0 | 0 |
+| › Rémunérations d’activité | 35 804 566 | 35 804 566 | 0 | 0 |
+| › Cotisations et contributions sociales | 26 671 147 | 26 671 147 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 780 870 | 780 870 | 0 | 0 |
+| Total | 3 956 349 840 | 3 956 349 840 | 0 | 0 |
 <!-- /tableau -->
 
 En 2023-2024, les établissements publics d’enseignement supérieur sous tutelle du ministère de l’enseignement supérieur et de la recherche (MESR) comptabilisent 1 038 900 étudiants inscrits en cursus Licence (dont 59 100 inscrits en parallèle en CPGE et à l’université ou dans un grand établissement).
@@ -2983,19 +2983,19 @@ En outre, ces crédits intègrent des mesures de transfert (0,2 M€) au titre d
 <!-- tableau id=p082-t384 pages=82 -->
 02 – Formation initiale et continue de niveau master
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 681 632 840 | 2 681 632 840 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 679 924 266 | 2 679 924 266 | 0 |  | 0 |
-| › Subventions pour charges de service public | 2 679 924 266 | 2 679 924 266 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 708 574 | 1 708 574 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 708 574 | 1 708 574 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 73 919 950 | 73 919 950 | 0 |  | 0 |
-| › Dépenses de personnel | 73 919 950 | 73 919 950 | 0 |  | 0 |
-| › Rémunérations d’activité | 42 723 925 | 42 723 925 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 30 822 255 | 30 822 255 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 373 770 | 373 770 | 0 |  | 0 |
-| Total | 2 755 552 790 | 2 755 552 790 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 681 632 840 | 2 681 632 840 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 679 924 266 | 2 679 924 266 | 0 | 0 |
+| › Subventions pour charges de service public | 2 679 924 266 | 2 679 924 266 | 0 | 0 |
+| › Dépenses d’intervention | 1 708 574 | 1 708 574 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 708 574 | 1 708 574 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 73 919 950 | 73 919 950 | 0 | 0 |
+| › Dépenses de personnel | 73 919 950 | 73 919 950 | 0 | 0 |
+| › Rémunérations d’activité | 42 723 925 | 42 723 925 | 0 | 0 |
+| › Cotisations et contributions sociales | 30 822 255 | 30 822 255 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 373 770 | 373 770 | 0 | 0 |
+| Total | 2 755 552 790 | 2 755 552 790 | 0 | 0 |
 <!-- /tableau -->
 
 Le cursus master assure la formation des cadres supérieurs nécessaires au développement social, économique, scientifique et culturel du pays, en leur dispensant à la fois un enseignement scientifique de haut niveau et une spécialisation professionnelle. Il se traduit par une offre de formation étroitement liée aux mondes de la recherche et de l’entreprise. Qu’elles soient assurées dans les universités ou dans des écoles supérieures, les formations de niveau master se caractérisent ainsi par un adossement à la recherche, une longue période de stage et l’ouverture à l’international qui suppose la maîtrise d’au moins une langue étrangère.
@@ -3035,19 +3035,19 @@ Les dépenses d’intervention s’élèvent à 1,7 M€ en autorisations d’en
 <!-- tableau id=p084-t172 pages=84 -->
 03 – Formation initiale et continue de niveau doctorat
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 507 389 775 | 507 389 775 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 501 526 682 | 501 526 682 | 0 |  | 0 |
-| › Subventions pour charges de service public | 501 526 682 | 501 526 682 | 0 |  | 0 |
-| › Dépenses d’intervention | 5 863 093 | 5 863 093 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 5 863 093 | 5 863 093 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 14 053 651 | 14 053 651 | 0 |  | 0 |
-| › Dépenses de personnel | 14 053 651 | 14 053 651 | 0 |  | 0 |
-| › Rémunérations d’activité | 8 221 525 | 8 221 525 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 5 690 902 | 5 690 902 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 141 224 | 141 224 | 0 |  | 0 |
-| Total | 521 443 426 | 521 443 426 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 507 389 775 | 507 389 775 | 0 | 0 |
+| › Dépenses de fonctionnement | 501 526 682 | 501 526 682 | 0 | 0 |
+| › Subventions pour charges de service public | 501 526 682 | 501 526 682 | 0 | 0 |
+| › Dépenses d’intervention | 5 863 093 | 5 863 093 | 0 | 0 |
+| › Transferts aux autres collectivités | 5 863 093 | 5 863 093 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 14 053 651 | 14 053 651 | 0 | 0 |
+| › Dépenses de personnel | 14 053 651 | 14 053 651 | 0 | 0 |
+| › Rémunérations d’activité | 8 221 525 | 8 221 525 | 0 | 0 |
+| › Cotisations et contributions sociales | 5 690 902 | 5 690 902 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 141 224 | 141 224 | 0 | 0 |
+| Total | 521 443 426 | 521 443 426 | 0 | 0 |
 <!-- /tableau -->
 
 Le cursus doctoral forme des spécialistes et des chercheurs de haut niveau qui rejoignent le service public d’enseignement supérieur et de recherche, les administrations et, de plus en plus, les entreprises. Cette formation repose sur des écoles doctorales accréditées et qui s’insèrent dans des sites et des réseaux d’excellence. La France comptait, en 2023-2024, 69 600 doctorants, pour près de 15 200 thèses soutenues en 2023. Un grand nombre de doctorants bénéficient d’un contrat doctoral qui constitue un contrat de travail et permet à son titulaire de mener à bien sa recherche dans de bonnes conditions.
@@ -3138,19 +3138,19 @@ FORMIRIS tient compte également de la rémunération des tuteurs et des stagiai
 <!-- tableau id=p087-t250 pages=87 -->
 05 – Bibliothèques et documentation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 453 396 335 | 453 396 335 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 451 246 733 | 451 246 733 | 0 |  | 0 |
-| › Subventions pour charges de service public | 451 246 733 | 451 246 733 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 149 602 | 2 149 602 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 149 602 | 2 149 602 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 40 089 615 | 40 089 615 | 0 |  | 0 |
-| › Dépenses de personnel | 40 089 615 | 40 089 615 | 0 |  | 0 |
-| › Rémunérations d’activité | 22 946 833 | 22 946 833 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 16 618 495 | 16 618 495 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 524 287 | 524 287 | 0 |  | 0 |
-| Total | 493 485 950 | 493 485 950 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 453 396 335 | 453 396 335 | 0 | 0 |
+| › Dépenses de fonctionnement | 451 246 733 | 451 246 733 | 0 | 0 |
+| › Subventions pour charges de service public | 451 246 733 | 451 246 733 | 0 | 0 |
+| › Dépenses d’intervention | 2 149 602 | 2 149 602 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 149 602 | 2 149 602 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 40 089 615 | 40 089 615 | 0 | 0 |
+| › Dépenses de personnel | 40 089 615 | 40 089 615 | 0 | 0 |
+| › Rémunérations d’activité | 22 946 833 | 22 946 833 | 0 | 0 |
+| › Cotisations et contributions sociales | 16 618 495 | 16 618 495 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 524 287 | 524 287 | 0 | 0 |
+| Total | 493 485 950 | 493 485 950 | 0 | 0 |
 <!-- /tableau -->
 
 Les politiques documentaires font partie des stratégies de formation et de recherche des établissements et prennent place dans le processus de contractualisation. Parallèlement, le Ministère de l’enseignement supérieur et de la recherche (MESR) accompagne les actions qui visent à améliorer les conditions d’accueil des étudiants dans les bibliothèques, par exemple au travers d’horaires d’ouverture élargis. Il pilote et anime le réseau de bibliothèques de référence dans un cadre national de coordination nommé CollEx-Persée (« Collections d’excellences »), en concertation avec l’Alliance nationale des sciences humaines et sociales (Alliance Athéna), dont l’offre documentaire est destinée aux chercheurs. Il organise la formation initiale des cadres des bibliothèques à travers l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB) et, en lien avec cette école, les réseaux de la formation continue des professionnels des bibliothèques et de l’information scientifique et technique (CRFCB et URFIST). Il soutient le développement des services et des outils mutualisés en s’appuyant sur des opérateurs nationaux comme le Centre technique du livre de l’enseignement supérieur (CTLES) en matière de conservation, ou sur l’Agence bibliographique de l’enseignement supérieur (ABES), pour le signalement des collections et, dans le domaine des ressources électroniques, le portage des groupements de commande et la négociation des licences nationales. Le MESR continue la politique amorcée en 2012 dans le cadre de la bibliothèque scientifique numérique (BSN), en la faisant évoluer en un Comité pour la Science Ouverte, dont les missions sont de coordonner, d’impulser et d’accompagner les mutations vers et pour une Science Ouverte, sur la base d’une stratégie définie : favoriser l’Open Science (et notamment l’Open Access et l’Open Data) en liaison avec le contexte européen et international. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3221,21 +3221,21 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 <!-- tableau id=p090-t172 pages=90 -->
 13 – Diffusion des savoirs et musées
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 109 163 260 | 109 163 260 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 108 363 638 | 108 363 638 | 0 |  | 0 |
-| › Subventions pour charges de service public | 108 363 638 | 108 363 638 | 0 |  | 0 |
-| › Dépenses d’investissement | 300 000 | 300 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 300 000 | 300 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 499 622 | 499 622 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 499 622 | 499 622 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 33 028 918 | 33 028 918 | 0 |  | 0 |
-| › Dépenses de personnel | 33 028 918 | 33 028 918 | 0 |  | 0 |
-| › Rémunérations d’activité | 19 367 371 | 19 367 371 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 12 843 456 | 12 843 456 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 818 091 | 818 091 | 0 |  | 0 |
-| Total | 142 192 178 | 142 192 178 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 109 163 260 | 109 163 260 | 0 | 0 |
+| › Dépenses de fonctionnement | 108 363 638 | 108 363 638 | 0 | 0 |
+| › Subventions pour charges de service public | 108 363 638 | 108 363 638 | 0 | 0 |
+| › Dépenses d’investissement | 300 000 | 300 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 300 000 | 300 000 | 0 | 0 |
+| › Dépenses d’intervention | 499 622 | 499 622 | 0 | 0 |
+| › Transferts aux autres collectivités | 499 622 | 499 622 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 33 028 918 | 33 028 918 | 0 | 0 |
+| › Dépenses de personnel | 33 028 918 | 33 028 918 | 0 | 0 |
+| › Rémunérations d’activité | 19 367 371 | 19 367 371 | 0 | 0 |
+| › Cotisations et contributions sociales | 12 843 456 | 12 843 456 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 818 091 | 818 091 | 0 | 0 |
+| Total | 142 192 178 | 142 192 178 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action comprend essentiellement des moyens consacrés :
@@ -3518,20 +3518,20 @@ La dévolution du patrimoine aux universités est prévue à l’article L. 719-
 <!-- tableau id=p099-t172 pages=99 -->
 15 – Pilotage et support du programme
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 644 757 515 | 1 644 757 515 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 588 516 344 | 1 588 516 344 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 10 146 257 | 10 146 257 | 0 |  | 0 |
-| › Subventions pour charges de service public | 1 578 370 087 | 1 578 370 087 | 0 |  | 0 |
-| › Dépenses d’intervention | 56 241 171 | 56 241 171 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 56 241 171 | 56 241 171 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 144 029 779 | 144 029 779 | 0 |  | 0 |
-| › Dépenses de personnel | 144 029 779 | 144 029 779 | 0 |  | 0 |
-| › Rémunérations d’activité | 92 221 703 | 92 221 703 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 50 492 871 | 50 492 871 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 315 205 | 1 315 205 | 0 |  | 0 |
-| Total | 1 788 787 294 | 1 788 787 294 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 644 757 515 | 1 644 757 515 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 588 516 344 | 1 588 516 344 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 10 146 257 | 10 146 257 | 0 | 0 |
+| › Subventions pour charges de service public | 1 578 370 087 | 1 578 370 087 | 0 | 0 |
+| › Dépenses d’intervention | 56 241 171 | 56 241 171 | 0 | 0 |
+| › Transferts aux autres collectivités | 56 241 171 | 56 241 171 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 144 029 779 | 144 029 779 | 0 | 0 |
+| › Dépenses de personnel | 144 029 779 | 144 029 779 | 0 | 0 |
+| › Rémunérations d’activité | 92 221 703 | 92 221 703 | 0 | 0 |
+| › Cotisations et contributions sociales | 50 492 871 | 50 492 871 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 315 205 | 1 315 205 | 0 | 0 |
+| Total | 1 788 787 294 | 1 788 787 294 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action comprend essentiellement les moyens consacrés :
@@ -3613,20 +3613,20 @@ Ces crédits financent le grand équipement national de calcul intensif (GENCI) 
 <!-- tableau id=p101-t498 pages=101 -->
 17 – Recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 230 869 391 | 4 230 869 391 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 230 348 263 | 4 230 348 263 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 231 980 | 231 980 | 0 |  | 0 |
-| › Subventions pour charges de service public | 4 230 116 283 | 4 230 116 283 | 0 |  | 0 |
-| › Dépenses d’intervention | 521 128 | 521 128 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 521 128 | 521 128 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 47 348 232 | 47 348 232 | 0 |  | 0 |
-| › Dépenses de personnel | 47 348 232 | 47 348 232 | 0 |  | 0 |
-| › Rémunérations d’activité | 26 354 580 | 26 354 580 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 20 625 938 | 20 625 938 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 367 714 | 367 714 | 0 |  | 0 |
-| Total | 4 278 217 623 | 4 278 217 623 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 230 869 391 | 4 230 869 391 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 230 348 263 | 4 230 348 263 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 231 980 | 231 980 | 0 | 0 |
+| › Subventions pour charges de service public | 4 230 116 283 | 4 230 116 283 | 0 | 0 |
+| › Dépenses d’intervention | 521 128 | 521 128 | 0 | 0 |
+| › Transferts aux autres collectivités | 521 128 | 521 128 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 47 348 232 | 47 348 232 | 0 | 0 |
+| › Dépenses de personnel | 47 348 232 | 47 348 232 | 0 | 0 |
+| › Rémunérations d’activité | 26 354 580 | 26 354 580 | 0 | 0 |
+| › Cotisations et contributions sociales | 20 625 938 | 20 625 938 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 367 714 | 367 714 | 0 | 0 |
+| Total | 4 278 217 623 | 4 278 217 623 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits destinés à la recherche universitaire sont alloués aux opérateurs du programme 150 afin de contribuer au développement de la recherche universitaire. Jusqu’en 2024, ces opérateurs fédéraient leurs actions, en lien avec les organismes financés par le programme 172, par le biais de cinq alliances thématiques :
@@ -5208,15 +5208,15 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p147-t213 pages=147 -->
 01 – Aides directes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 538 437 884 | 2 538 437 884 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 38 709 641 | 38 709 641 | 0 |  | 0 |
-| › Subventions pour charges de service public | 38 709 641 | 38 709 641 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 499 728 243 | 2 499 728 243 | 0 |  | 0 |
-| › Transferts aux ménages | 2 495 569 001 | 2 495 569 001 | 0 |  | 0 |
-| › Transferts aux entreprises | 4 159 242 | 4 159 242 | 0 |  | 0 |
-| Total | 2 538 437 884 | 2 538 437 884 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 538 437 884 | 2 538 437 884 | 0 | 0 |
+| › Dépenses de fonctionnement | 38 709 641 | 38 709 641 | 0 | 0 |
+| › Subventions pour charges de service public | 38 709 641 | 38 709 641 | 0 | 0 |
+| › Dépenses d’intervention | 2 499 728 243 | 2 499 728 243 | 0 | 0 |
+| › Transferts aux ménages | 2 495 569 001 | 2 495 569 001 | 0 | 0 |
+| › Transferts aux entreprises | 4 159 242 | 4 159 242 | 0 | 0 |
+| Total | 2 538 437 884 | 2 538 437 884 | 0 | 0 |
 <!-- /tableau -->
 
 Les dispositifs d’aides sociales en faveur des étudiants ont pour objectif d’améliorer les conditions de réussite des étudiants issus de familles les moins favorisées et des classes moyennes tout en réduisant la nécessité pour ces jeunes de travailler concurremment à leurs études.
@@ -5303,17 +5303,17 @@ Financement d’un fonds de garantie géré par BPI France : 4,2 M€ Un systèm
 <!-- tableau id=p150-t505 pages=150 -->
 02 – Aides indirectes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 530 894 116 | 500 126 783 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 365 291 821 | 365 291 821 | 0 |  | 0 |
-| › Subventions pour charges de service public | 365 291 821 | 365 291 821 | 0 |  | 0 |
-| › Dépenses d’investissement | 135 038 539 | 104 271 206 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 17 700 000 | 17 432 500 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 117 338 539 | 86 838 706 | 0 |  | 0 |
-| › Dépenses d’intervention | 30 563 756 | 30 563 756 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 30 563 756 | 30 563 756 | 0 |  | 0 |
-| Total | 530 894 116 | 500 126 783 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 530 894 116 | 500 126 783 | 0 | 0 |
+| › Dépenses de fonctionnement | 365 291 821 | 365 291 821 | 0 | 0 |
+| › Subventions pour charges de service public | 365 291 821 | 365 291 821 | 0 | 0 |
+| › Dépenses d’investissement | 135 038 539 | 104 271 206 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 17 700 000 | 17 432 500 | 0 | 0 |
+| › Subventions pour charges d'investissement | 117 338 539 | 86 838 706 | 0 | 0 |
+| › Dépenses d’intervention | 30 563 756 | 30 563 756 | 0 | 0 |
+| › Transferts aux autres collectivités | 30 563 756 | 30 563 756 | 0 | 0 |
+| Total | 530 894 116 | 500 126 783 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne essentiellement le logement étudiant et la restauration universitaire, missions qui sont gérés par le réseau des œuvres universitaires :
@@ -5387,15 +5387,15 @@ Les crédits prévus au titre des transferts aux autres collectivités s’élè
 <!-- tableau id=p152-t614 pages=152 -->
 03 – Santé des étudiants et activités associatives, culturelles et sportives
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 93 914 295 | 93 914 295 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 85 266 751 | 85 266 751 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 385 000 | 3 385 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 81 881 751 | 81 881 751 | 0 |  | 0 |
-| › Dépenses d’intervention | 8 647 544 | 8 647 544 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 8 647 544 | 8 647 544 | 0 |  | 0 |
-| Total | 93 914 295 | 93 914 295 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 93 914 295 | 93 914 295 | 0 | 0 |
+| › Dépenses de fonctionnement | 85 266 751 | 85 266 751 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 385 000 | 3 385 000 | 0 | 0 |
+| › Subventions pour charges de service public | 81 881 751 | 81 881 751 | 0 | 0 |
+| › Dépenses d’intervention | 8 647 544 | 8 647 544 | 0 | 0 |
+| › Transferts aux autres collectivités | 8 647 544 | 8 647 544 | 0 | 0 |
+| Total | 93 914 295 | 93 914 295 | 0 | 0 |
 <!-- /tableau -->
 
 La santé des étudiants constitue une dimension importante de l’intégration et de la réussite universitaires. Priorité du ministère chargé de l’enseignement supérieur, le déploiement d’actions de prévention et l’accès à la santé sont des axes majeurs de sa politique publique définie sous l’égide de la Conférence de prévention étudiante, installée en 2019.
@@ -5493,14 +5493,14 @@ Cette enveloppe comprend également les crédits au titre des heures de district
 <!-- tableau id=p156-t380 pages=156 -->
 04 – Pilotage et animation du programme
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 117 162 916 | 117 162 916 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 114 281 455 | 114 281 455 | 0 |  | 0 |
-| › Subventions pour charges de service public | 114 281 455 | 114 281 455 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 881 461 | 2 881 461 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 2 881 461 | 2 881 461 | 0 |  | 0 |
-| Total | 117 162 916 | 117 162 916 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 117 162 916 | 117 162 916 | 0 | 0 |
+| › Dépenses de fonctionnement | 114 281 455 | 114 281 455 | 0 | 0 |
+| › Subventions pour charges de service public | 114 281 455 | 114 281 455 | 0 | 0 |
+| › Dépenses d’investissement | 2 881 461 | 2 881 461 | 0 | 0 |
+| › Subventions pour charges d'investissement | 2 881 461 | 2 881 461 | 0 | 0 |
+| Total | 117 162 916 | 117 162 916 | 0 | 0 |
 <!-- /tableau -->
 
 Les moyens de cette action sont ceux du réseau des œuvres universitaires. Ils correspondent au fonctionnement :
@@ -6868,21 +6868,21 @@ Les estimations de CP 2026 et CP 2027 sur AE nouvelles 2025 concernent égalemen
 <!-- tableau id=p195-t213 pages=195 -->
 01 – Pilotage et animation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 332 888 312 | 315 290 441 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 136 337 322 | 135 757 319 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 36 040 330 | 35 460 327 | 0 |  | 0 |
-| › Subventions pour charges de service public | 100 296 992 | 100 296 992 | 0 |  | 0 |
-| › Dépenses d’investissement | 60 895 701 | 44 140 518 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 25 850 649 | 9 242 865 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 35 045 052 | 34 897 653 | 0 |  | 0 |
-| › Dépenses d’intervention | 135 655 289 | 135 392 604 | 0 |  | 0 |
-| › Transferts aux ménages | 650 060 | 647 326 | 0 |  | 0 |
-| › Transferts aux entreprises | 73 200 000 | 73 200 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 1 265 727 | 1 260 404 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 60 539 502 | 60 284 874 | 0 |  | 0 |
-| Total | 332 888 312 | 315 290 441 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 332 888 312 | 315 290 441 | 0 | 0 |
+| › Dépenses de fonctionnement | 136 337 322 | 135 757 319 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 36 040 330 | 35 460 327 | 0 | 0 |
+| › Subventions pour charges de service public | 100 296 992 | 100 296 992 | 0 | 0 |
+| › Dépenses d’investissement | 60 895 701 | 44 140 518 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 25 850 649 | 9 242 865 | 0 | 0 |
+| › Subventions pour charges d'investissement | 35 045 052 | 34 897 653 | 0 | 0 |
+| › Dépenses d’intervention | 135 655 289 | 135 392 604 | 0 | 0 |
+| › Transferts aux ménages | 650 060 | 647 326 | 0 | 0 |
+| › Transferts aux entreprises | 73 200 000 | 73 200 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 1 265 727 | 1 260 404 | 0 | 0 |
+| › Transferts aux autres collectivités | 60 539 502 | 60 284 874 | 0 | 0 |
+| Total | 332 888 312 | 315 290 441 | 0 | 0 |
 <!-- /tableau -->
 
 L’administration centrale du ministère chargé de la recherche élabore la politique de l’État en matière de recherche, de développement technologique et d’innovation, tant dans le secteur public que dans le secteur privé. Elle conduit les modifications des cadres réglementaires et statutaires nécessaires à l’activité de recherche et prépare les évolutions législatives du domaine. Elle définit la politique de l’emploi scientifique en liaison avec la direction générale de l’enseignement supérieur et, pour les aspects statutaires, avec les directions techniques compétentes. Elle participe à l’élaboration des programmes de recherche et de développement technologique financés par l’Union européenne et définit les moyens de développer la valorisation des résultats de la recherche publique et la coopération technologique avec les entreprises. Elle assure la tutelle principale de l’ensemble des opérateurs de recherche du programme 172 de la mission. A ce titre, elle instruit leurs demandes budgétaires, répartit les moyens qui leur sont alloués annuellement et en contrôle l’utilisation. Elle assure un suivi régulier de leurs activités par la préparation de leurs conseils d’administration. Enfin, elle oriente, via les contrats d’objectifs, de moyens et de performance conclus avec les organismes, les évolutions de leurs politiques sur le moyen terme en cohérence avec la politique nationale définie par le Gouvernement.
@@ -7060,14 +7060,14 @@ Il s’agit de la subvention pour charge de service public SCSP versée par le M
 <!-- tableau id=p201-t172 pages=201 -->
 02 – Agence nationale de la recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 469 700 000 | 1 086 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 40 000 000 | 40 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 40 000 000 | 40 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 429 700 000 | 1 046 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 429 700 000 | 1 046 000 000 | 0 |  | 0 |
-| Total | 1 469 700 000 | 1 086 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 469 700 000 | 1 086 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 40 000 000 | 40 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 40 000 000 | 40 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 1 429 700 000 | 1 046 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 429 700 000 | 1 046 000 000 | 0 | 0 |
+| Total | 1 469 700 000 | 1 086 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’Agence nationale de la recherche (ANR) oriente son action vers les établissements publics de recherche et les entreprises, dans le cadre d’une double mission : soutenir des projets pour produire de nouvelles connaissances et savoir-faire, en cohérence avec les priorités nationales en matière de recherche ainsi qu’avec la politique européenne et internationale du Gouvernement en matière d’enseignement supérieur, de recherche et d’innovation, et favoriser les interactions entre laboratoires publics et laboratoires d’entreprises en développant les collaborations.
@@ -7098,12 +7098,12 @@ Ils sont en hausse de 120 M€ en AE, soit +8,89 % et constants en CP.
 <!-- tableau id=p202-t172 pages=202 -->
 11 – Recherches interdisciplinaires et transversales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 83 838 180 | 83 838 180 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 83 838 180 | 83 838 180 | 0 |  | 0 |
-| › Subventions pour charges de service public | 83 838 180 | 83 838 180 | 0 |  | 0 |
-| Total | 83 838 180 | 83 838 180 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 83 838 180 | 83 838 180 | 0 | 0 |
+| › Dépenses de fonctionnement | 83 838 180 | 83 838 180 | 0 | 0 |
+| › Subventions pour charges de service public | 83 838 180 | 83 838 180 | 0 | 0 |
+| Total | 83 838 180 | 83 838 180 | 0 | 0 |
 <!-- /tableau -->
 
 La démarche scientifique porte en soi le besoin de croisements et d’interactions entre les connaissances, les méthodes et les outils que les progrès scientifiques ont permis de développer pour l’étude de chaque objet et champ disciplinaire. S’appuyant sur une expertise approfondie et renouvelée dans chaque domaine, la dynamique interdisciplinaire est ainsi une des grandes caractéristiques de la recherche scientifique du XXIe siècle. Elle répond à la mobilisation de l’ensemble des compétences et outils scientifiques pour contribuer aux réponses aux grands enjeux auxquels notre société est confrontée. La définition d’objectifs ambitieux, accompagnée de politiques incitatives adaptées, est nécessaire pour mobiliser une partie de l’activité des diverses communautés scientifiques sur des sujets communs et leur offrir un cadre de travail adapté. Les efforts des opérateurs (CNRS, CEA notamment) sont orientés en ce sens dans leurs contrats d’objectifs, de moyens et de performance (COMP).
@@ -7121,12 +7121,12 @@ Les opérateurs du programme bénéficiaires de subventions pour charges de serv
 <!-- tableau id=p202-t620 pages=202 -->
 12 – Diffusion, valorisation et transfert des connaissances et des technologies
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 175 295 920 | 175 295 920 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 175 295 920 | 175 295 920 | 0 |  | 0 |
-| › Subventions pour charges de service public | 175 295 920 | 175 295 920 | 0 |  | 0 |
-| Total | 175 295 920 | 175 295 920 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 175 295 920 | 175 295 920 | 0 | 0 |
+| › Dépenses de fonctionnement | 175 295 920 | 175 295 920 | 0 | 0 |
+| › Subventions pour charges de service public | 175 295 920 | 175 295 920 | 0 | 0 |
+| Total | 175 295 920 | 175 295 920 | 0 | 0 |
 <!-- /tableau -->
 
 La France mène une politique ambitieuse en matière de science ouverte, formalisée par le deuxième Plan national pour la science ouverte lancé par le ministère de l’Enseignement supérieur et de la Recherche en juillet 2021, dans le prolongement du premier plan de 2018. Ce plan s’organise autour de quatre axes : généraliser l’accès ouvert aux publications ; structurer, partager et ouvrir les données de la recherche ; ouvrir et promouvoir les codes sources produits par la recherche ; transformer les pratiques pour faire de la science ouverte le principe par défaut.
@@ -7160,16 +7160,16 @@ Inauguré en juillet 2022 Recherche Data Gouv se renforcera en 2023, avec le dé
 <!-- tableau id=p204-t172 pages=204 -->
 13 – Grandes infrastructures de recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 377 705 000 | 337 705 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 241 780 000 | 241 780 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 241 780 000 | 241 780 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 120 000 000 | 80 000 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 120 000 000 | 80 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 15 925 000 | 15 925 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 15 925 000 | 15 925 000 | 0 |  | 0 |
-| Total | 377 705 000 | 337 705 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 377 705 000 | 337 705 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 241 780 000 | 241 780 000 | 0 | 0 |
+| › Subventions pour charges de service public | 241 780 000 | 241 780 000 | 0 | 0 |
+| › Dépenses d’investissement | 120 000 000 | 80 000 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 120 000 000 | 80 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 15 925 000 | 15 925 000 | 0 | 0 |
+| › Transferts aux entreprises | 15 925 000 | 15 925 000 | 0 | 0 |
+| Total | 377 705 000 | 337 705 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les infrastructures de recherche sont des outils dont le premier objectif est de mener une recherche d’excellence et d’assurer une mission de service pour une ou plusieurs communautés scientifiques. Ces infrastructures constituent des outils de recherche mutualisés à la frontière des connaissances technologiques et scientifiques. Leur coût de construction et d’exploitation est tel qu’il justifie un processus de décision et de financement concerté au niveau national et éventuellement européen ou international.
@@ -7276,12 +7276,12 @@ Les financements de GENCI pour l’année 2025 sont prévus à 32,5 M€. Ses re
 <!-- tableau id=p207-t314 pages=207 -->
 14 – Moyens généraux et d'appui à la recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 152 840 920 | 1 152 840 920 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 152 840 920 | 1 152 840 920 | 0 |  | 0 |
-| › Subventions pour charges de service public | 1 152 840 920 | 1 152 840 920 | 0 |  | 0 |
-| Total | 1 152 840 920 | 1 152 840 920 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 152 840 920 | 1 152 840 920 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 152 840 920 | 1 152 840 920 | 0 | 0 |
+| › Subventions pour charges de service public | 1 152 840 920 | 1 152 840 920 | 0 | 0 |
+| Total | 1 152 840 920 | 1 152 840 920 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne les moyens que les organismes de recherche doivent administrer afin de gérer et optimiser leurs processus de production de connaissances et de technologies. Ils viennent en appui à l’activité de recherche et d’innovation pour assurer son efficacité et sa performance, sans se confondre avec elle. Cette action se matérialise par des coûts indirects, a priori non imputables à un domaine de recherche particulier.
@@ -7308,14 +7308,14 @@ Cette action concerne les moyens que les organismes de recherche doivent adminis
 <!-- tableau id=p208-t172 pages=208 -->
 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 367 976 027 | 1 367 976 027 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 254 055 900 | 1 254 055 900 | 0 |  | 0 |
-| › Subventions pour charges de service public | 1 254 055 900 | 1 254 055 900 | 0 |  | 0 |
-| › Dépenses d’intervention | 113 920 127 | 113 920 127 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 113 920 127 | 113 920 127 | 0 |  | 0 |
-| Total | 1 367 976 027 | 1 367 976 027 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 367 976 027 | 1 367 976 027 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 254 055 900 | 1 254 055 900 | 0 | 0 |
+| › Subventions pour charges de service public | 1 254 055 900 | 1 254 055 900 | 0 | 0 |
+| › Dépenses d’intervention | 113 920 127 | 113 920 127 | 0 | 0 |
+| › Transferts aux autres collectivités | 113 920 127 | 113 920 127 | 0 | 0 |
+| Total | 1 367 976 027 | 1 367 976 027 | 0 | 0 |
 <!-- /tableau -->
 
 Face aux perspectives ouvertes par le décryptage des génomes et à l’enjeu majeur que constitue l’impact prévisible des changements sociétaux et climatiques sur les espèces vivantes, la priorité en sciences de la vie est la mise en œuvre d’une modélisation du vivant. L’observation et la démarche expérimentale restent les sources de données et les références scientifiques. Cependant l’approche théorique apparaît aujourd’hui nécessaire pour modéliser les évolutions en cours et anticiper les perturbations qui en résultent. Elle implique une approche fonctionnelle, dont la production de modèles intégrant les phénomènes humains, animaux ou végétaux à toutes les échelles, depuis la molécule jusqu’à l’écosystème complexe.
@@ -7402,14 +7402,14 @@ Créé en 1982 et reconnu fondation d’utilité publique en 1993, le CEPH consa
 <!-- tableau id=p211-t495 pages=211 -->
 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 123 274 520 | 1 123 274 520 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 122 648 520 | 1 122 648 520 | 0 |  | 0 |
-| › Subventions pour charges de service public | 1 122 648 520 | 1 122 648 520 | 0 |  | 0 |
-| › Dépenses d’intervention | 626 000 | 626 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 626 000 | 626 000 | 0 |  | 0 |
-| Total | 1 123 274 520 | 1 123 274 520 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 123 274 520 | 1 123 274 520 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 122 648 520 | 1 122 648 520 | 0 | 0 |
+| › Subventions pour charges de service public | 1 122 648 520 | 1 122 648 520 | 0 | 0 |
+| › Dépenses d’intervention | 626 000 | 626 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 626 000 | 626 000 | 0 | 0 |
+| Total | 1 123 274 520 | 1 123 274 520 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour but d’intensifier des recherches fondamentales et appliquées en mathématiques, en sciences et techniques de l’information, en développement technologique, jusqu’à leur application et leur transfert par différents acteurs du monde socio-économique, industriel ou opérationnel. Ces acteurs comprennent les producteurs des technologies associées (informatique, télécommunications, micro–électronique, composants et intégration système), les acteurs de la transformation numérique (par exemple grands groupes industriels, « start-ups », le commerce en ligne, les services multimédias), les utilisateurs (industries de services, banque, assurance, aéronautique, automobile, spatial, industrie) ou de simples particuliers (par exemple pour le loisir, la culture ou l’éducation). La santé, le transport, l’environnement, la gestion de crise, l’éducation, la sécurité s’appuient sur ce pilier pour répondre à des défis économiques et sociétaux majeurs.
@@ -7447,14 +7447,14 @@ Centre de l’UNESCO, le CIMPA est une association internationale créée à Nic
 <!-- tableau id=p213-t172 pages=213 -->
 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 897 478 759 | 897 478 759 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 425 696 720 | 425 696 720 | 0 |  | 0 |
-| › Subventions pour charges de service public | 425 696 720 | 425 696 720 | 0 |  | 0 |
-| › Dépenses d’intervention | 471 782 039 | 471 782 039 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 471 782 039 | 471 782 039 | 0 |  | 0 |
-| Total | 897 478 759 | 897 478 759 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 897 478 759 | 897 478 759 | 0 | 0 |
+| › Dépenses de fonctionnement | 425 696 720 | 425 696 720 | 0 | 0 |
+| › Subventions pour charges de service public | 425 696 720 | 425 696 720 | 0 | 0 |
+| › Dépenses d’intervention | 471 782 039 | 471 782 039 | 0 | 0 |
+| › Transferts aux autres collectivités | 471 782 039 | 471 782 039 | 0 | 0 |
+| Total | 897 478 759 | 897 478 759 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour objectifs tout autant le développement des connaissances sur les lois fondamentales dans les sciences de la matière et sur les procédés, que leurs applications dans les domaines des énergies alternatives, des technologies bas carbone, de l’ingénierie des nouveaux matériaux, des systèmes et des interfaces notamment avec les biotechnologies et la chimie. Elle prépare les ruptures technologiques de demain. Elle a également pour vocation d’irriguer les autres domaines scientifiques par la création de nouveaux concepts et par la mise au point d’une instrumentation de plus en plus élaborée. Cette action comporte également le développement du calcul haute performance (calcul distribué, calcul intensif) dans le cadre des approches multi-physiques et multi-échelles nécessaires à la compréhension des systèmes énergétiques complexes. L’Alliance nationale de coordination de la recherche pour l’énergie (ANCRE) contribue à identifier les grandes questions de recherche et à renforcer les synergies entre les grands opérateurs du domaine.
@@ -7548,14 +7548,14 @@ La France contribue à hauteur de 2,6 % de l’investissement et 2 % des coûts 
 <!-- tableau id=p217-t172 pages=217 -->
 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 264 193 674 | 1 264 193 674 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 190 405 840 | 1 190 405 840 | 0 |  | 0 |
-| › Subventions pour charges de service public | 1 190 405 840 | 1 190 405 840 | 0 |  | 0 |
-| › Dépenses d’intervention | 73 787 834 | 73 787 834 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 73 787 834 | 73 787 834 | 0 |  | 0 |
-| Total | 1 264 193 674 | 1 264 193 674 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 264 193 674 | 1 264 193 674 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 190 405 840 | 1 190 405 840 | 0 | 0 |
+| › Subventions pour charges de service public | 1 190 405 840 | 1 190 405 840 | 0 | 0 |
+| › Dépenses d’intervention | 73 787 834 | 73 787 834 | 0 | 0 |
+| › Transferts aux autres collectivités | 73 787 834 | 73 787 834 | 0 | 0 |
+| Total | 1 264 193 674 | 1 264 193 674 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action soutient les différentes disciplines qui coopèrent pour comprendre le fonctionnement du système Terre et des écosystèmes et s’attachent à répondre aux problématiques transversales du développement durable liées à l’évolution climatique, aux risques naturels, aux dynamiques des biosphères, à la biodiversité, à l’hydrologie et aux pollutions et pressions anthropiques croissantes et aux relations avec la santé. Il s’agit globalement de comprendre et de modéliser pour prévoir le fonctionnement des différentes enveloppes solides, liquides et gazeuses, les interactions entre elles, avec le vivant, et en particulier avec les socio-écosystèmes.
@@ -7632,14 +7632,14 @@ Le CEA et le CNRS, porteurs des parts françaises dans cette IR*, se verront ver
 <!-- tableau id=p220-t492 pages=220 -->
 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 455 914 000 | 455 914 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 454 693 000 | 454 693 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 454 693 000 | 454 693 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 221 000 | 1 221 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 221 000 | 1 221 000 | 0 |  | 0 |
-| Total | 455 914 000 | 455 914 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 455 914 000 | 455 914 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 454 693 000 | 454 693 000 | 0 | 0 |
+| › Subventions pour charges de service public | 454 693 000 | 454 693 000 | 0 | 0 |
+| › Dépenses d’intervention | 1 221 000 | 1 221 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 221 000 | 1 221 000 | 0 | 0 |
+| Total | 455 914 000 | 455 914 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les sciences humaines et sociales (SHS) sont indispensables pour comprendre les enjeux et les évolutions des sociétés ainsi que les relations qu’elles entretiennent avec leur environnement physique et social. La structuration du domaine SHS est une priorité qui suppose une coordination et une répartition des rôles entre les établissements d’enseignement supérieur (universités et écoles) et les organismes de recherche (e.g. CNRS, INED), et donc une politique active de contractualisation. Cette coordination est la mission essentielle de l’alliance ATHENA.
@@ -9703,16 +9703,16 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p288-t213 pages=288 -->
 01 – Développement de la technologie spatiale au service de la science
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 287 065 574 | 287 065 574 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 52 643 413 | 52 643 413 | 0 |  | 0 |
-| › Subventions pour charges de service public | 52 643 413 | 52 643 413 | 0 |  | 0 |
-| › Dépenses d’investissement | 9 824 762 | 9 824 762 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 9 824 762 | 9 824 762 | 0 |  | 0 |
-| › Dépenses d’intervention | 224 597 399 | 224 597 399 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 224 597 399 | 224 597 399 | 0 |  | 0 |
-| Total | 287 065 574 | 287 065 574 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 287 065 574 | 287 065 574 | 0 | 0 |
+| › Dépenses de fonctionnement | 52 643 413 | 52 643 413 | 0 | 0 |
+| › Subventions pour charges de service public | 52 643 413 | 52 643 413 | 0 | 0 |
+| › Dépenses d’investissement | 9 824 762 | 9 824 762 | 0 | 0 |
+| › Subventions pour charges d'investissement | 9 824 762 | 9 824 762 | 0 | 0 |
+| › Dépenses d’intervention | 224 597 399 | 224 597 399 | 0 | 0 |
+| › Transferts aux autres collectivités | 224 597 399 | 224 597 399 | 0 | 0 |
+| Total | 287 065 574 | 287 065 574 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne les programmes spatiaux d’étude et d’exploration de l’univers, ceux de la physique fondamentale et des sciences de la vie et de la matière ainsi que des activités relevant des sciences humaines et sociales. Elle a pour but de contribuer à l’avancement des connaissances scientifiques et de permettre de développer et de tester des technologies spatiales innovantes. Les principaux programmes (ATHENA, LISA, JUICE ou PLATO notamment) sont menés au sein de l’Agence spatiale européenne (ESA), essentiellement dans le cadre du programme scientifique obligatoire qui finance les missions, après appel à propositions, les instruments embarqués constituant les apports en nature des États membres. La contribution française correspondante est portée par le Centre national d’études spatiales (CNES), tandis que les ressources pour le développement, puis l’exploitation des instruments français embarqués (contributions nationales en nature), proviennent à la fois du CNES et des établissements publics concernés. En complément, le CNES mène des programmes nationaux ou en coopération bilatérale dans le cadre de missions d’ampleur et d’intérêt scientifique majeur telles que MMX avec la JAXA ou Mars2020 avec la NASA pour lesquelles le CNES et ses partenaires académiques et industriels fournissent le plus souvent des ensembles instrumentaux, comme respectivement MIRS servant à l’étude de lunes joviennes ou SUPERCAM embarqué sur le rover Persévérance afin d’analyser l’environnement martien.
@@ -9729,16 +9729,16 @@ Les crédits de titre 5 pour cette action correspondent à la part de la product
 <!-- tableau id=p289-t172 pages=289 -->
 02 – Développement de la technologie spatiale au service de l'observation de la terre
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 341 482 249 | 341 482 249 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 129 967 883 | 129 967 883 | 0 |  | 0 |
-| › Subventions pour charges de service public | 129 967 883 | 129 967 883 | 0 |  | 0 |
-| › Dépenses d’investissement | 26 905 119 | 26 905 119 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 26 905 119 | 26 905 119 | 0 |  | 0 |
-| › Dépenses d’intervention | 184 609 247 | 184 609 247 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 184 609 247 | 184 609 247 | 0 |  | 0 |
-| Total | 341 482 249 | 341 482 249 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 341 482 249 | 341 482 249 | 0 | 0 |
+| › Dépenses de fonctionnement | 129 967 883 | 129 967 883 | 0 | 0 |
+| › Subventions pour charges de service public | 129 967 883 | 129 967 883 | 0 | 0 |
+| › Dépenses d’investissement | 26 905 119 | 26 905 119 | 0 | 0 |
+| › Subventions pour charges d'investissement | 26 905 119 | 26 905 119 | 0 | 0 |
+| › Dépenses d’intervention | 184 609 247 | 184 609 247 | 0 | 0 |
+| › Transferts aux autres collectivités | 184 609 247 | 184 609 247 | 0 | 0 |
+| Total | 341 482 249 | 341 482 249 | 0 | 0 |
 <!-- /tableau -->
 
 L’objet de cette action est de contribuer à l’avancement des connaissances scientifiques et de préparer, développer et tester des outils spatiaux destinés à des utilisations au service des politiques nationales et européennes. C’est ainsi qu’ont été lancés les filières de satellites météorologiques (avant leur transfert sous la responsabilité d’Eumetsat), les instruments ou les satellites d’observation de l’atmosphère (IASI-NG, Calipso…), les satellites « Spot » ou « Pléiades » d’observation optique, ou encore les satellites d’océanographie « filière Jason ».
@@ -9761,14 +9761,14 @@ Les crédits titre 5 pour cette action correspondent à la part de la production
 <!-- tableau id=p290-t276 pages=290 -->
 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 118 686 597 | 118 686 597 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 22 897 744 | 22 897 744 | 0 |  | 0 |
-| › Subventions pour charges de service public | 22 897 744 | 22 897 744 | 0 |  | 0 |
-| › Dépenses d’intervention | 95 788 853 | 95 788 853 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 95 788 853 | 95 788 853 | 0 |  | 0 |
-| Total | 118 686 597 | 118 686 597 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 118 686 597 | 118 686 597 | 0 | 0 |
+| › Dépenses de fonctionnement | 22 897 744 | 22 897 744 | 0 | 0 |
+| › Subventions pour charges de service public | 22 897 744 | 22 897 744 | 0 | 0 |
+| › Dépenses d’intervention | 95 788 853 | 95 788 853 | 0 | 0 |
+| › Transferts aux autres collectivités | 95 788 853 | 95 788 853 | 0 | 0 |
+| Total | 118 686 597 | 118 686 597 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne les programmes spatiaux de télécommunications et de navigation-localisation-synchronisation. Elle permet de préparer, développer et tester des technologies et des systèmes spatiaux destinés à des utilisations opérationnelles. Les domaines en question possèdent un caractère dual très affirmé, c’est-à-dire que les travaux de recherche menés dans ce cadre peuvent trouver des applications tant civiles que militaires. L’effort technologique entrepris permet également de renforcer la position de l’industrie française sur le principal marché spatial commercial viable aujourd’hui, à savoir celui des télécommunications qui est en pleine révolution au niveau des usages comme des technologies. Les activités de télécommunications peuvent être conduites sous l’égide de l’ESA ou au niveau national. Combiné aux financements des Programmes d’Investissements d’Avenir (PIA), de France 2030, du plan de relance spatial et aux contributions françaises à l’ESA, le programme multilatéral du CNES sert, entre autres, au développement de la nouvelle génération des satellites de télécommunications. Les travaux de R&D engagés portent sur les plateformes (NEOSAT), la propulsion électrique, les charges utiles Internet très haut débit et le segment sol associé (THD-SAT), les processeurs numériques ou encore les communications optiques et autres technologies permettant d’intégrer une flexibilité d’usage accrue dans les satellites Internet (filières SPACE INSPIRE, ONESAT dont déjà plus d’une douzaine de satellites ont été commandés à Airbus Defence & Space et Thales Alenia Space). Grâce aux efforts de soutien technologique et à la compétitivité, le plus gros satellite géostationnaire commandé en Europe KONNECT VHTS (Very High Throughput Satellite ou satellite de télécommunications de très grande capacité) a été réalisé par Thales Alenia Space pour l’opérateur Eutelsat avec les dernières technologies mises au point en R&D, de même que son segment sol utilisateur en s’ouvrant ainsi un nouveau segment commercial d’avenir. Le marché des télécommunications par satellite reste toutefois fragilisé par une baisse tendancielle de la demande de services de diffusion de télévision par satellite, aggravée par les conséquences de la crise sanitaire, puisqu’une partie du modèle économique des opérateurs reposait sur l’expansion des besoins de connectivité en mobilité. En parallèle de commandes de satellites géostationnaires qui peinent à rebondir, la transformation du marché voit également des solutions de méga-constellations de télécommunications en orbite basse se développer comme STARLINK (SpaceX), KUIPER (Amazon) ou encore ONEWEB (conçue par ADS). Enfin, de nouvelles solutions pour l’internet des objets se développent comme par exemple la constellation de nanosatellites KINEIS. Le programme GNSS européen « GALILEO » de navigation-localisation-synchronisation, mené initialement conjointement par l’ESA et l’Union européenne avec son agence EUSPA, marque l’implication de cette dernière dans ce domaine. Depuis 2007, le programme GALILEO est ainsi intégralement financé par l’Union européenne ; des activités de R&T sont toutefois encore menées sur financement national (par le CNES ou via l’ESA) pour préparer les futures générations de satellites. La constellation GALILEO compte désormais 24 satellites opérationnels en orbite et ses services sont progressivement ouverts avec plus de 3 milliards de smartphones qui sont à présent compatibles avec GALILEO. Plus de deux ans après le lancement de l’appel d’offre – financé par l’Union européenne – pour le premier batch de 12 satellites de deuxième génération, l’ESA a notifié au premier semestre 2021 deux contrats à Airbus Defence & Space et Thales Alenia Space pour un total de 1,6 milliard d’euros. GALILEO est complété par le programme européen « EGNOS » qui améliore la qualité et la performance des signaux des constellations de positionnement GNSS. EGNOS apporte une garantie d’intégrité et une précision de mesure suffisante pour autoriser l’usage de ces systèmes par l’aviation civile comme moyen exclusif. Le CNES promeut l’adoption de ces technologies par d’autres secteurs comme le transport ferroviaire ou automobile, le maritime, ou l’agriculture. L’établissement coordonne également des consortia regroupant des entités de nombreux États membres afin de contribuer à la caractérisation et à la surveillance des performances des systèmes stratégiques GALILEO et EGNOS
@@ -9783,14 +9783,14 @@ Cette action concerne les programmes spatiaux de télécommunications et de navi
 <!-- tableau id=p291-t400 pages=291 -->
 04 – Maîtrise de l'accès à l'espace
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 656 121 876 | 656 121 876 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 180 185 989 | 180 185 989 | 0 |  | 0 |
-| › Subventions pour charges de service public | 180 185 989 | 180 185 989 | 0 |  | 0 |
-| › Dépenses d’intervention | 475 935 887 | 475 935 887 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 475 935 887 | 475 935 887 | 0 |  | 0 |
-| Total | 656 121 876 | 656 121 876 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 656 121 876 | 656 121 876 | 0 | 0 |
+| › Dépenses de fonctionnement | 180 185 989 | 180 185 989 | 0 | 0 |
+| › Subventions pour charges de service public | 180 185 989 | 180 185 989 | 0 | 0 |
+| › Dépenses d’intervention | 475 935 887 | 475 935 887 | 0 | 0 |
+| › Transferts aux autres collectivités | 475 935 887 | 475 935 887 | 0 | 0 |
+| Total | 656 121 876 | 656 121 876 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne les programmes de lanceurs spatiaux et des infrastructures associées (centre spatial guyanais, CSG). Elle a pour but de préparer, de développer et de qualifier les systèmes de lancement assurant à l’Europe l’autonomie d’accès à l’espace au meilleur coût pour les puissances publiques. La commercialisation des services de lancement est assurée par Arianespace, filiale d’ArianeGroup.
@@ -9809,14 +9809,14 @@ L’ouverture du CSG, afin d’accueillir des mini et micro-lanceurs en réponse
 <!-- tableau id=p292-t172 pages=292 -->
 05 – Maîtrise des technologies orbitales et de l'innovation technologique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 290 308 833 | 290 308 833 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 250 876 534 | 250 876 534 | 0 |  | 0 |
-| › Subventions pour charges de service public | 250 876 534 | 250 876 534 | 0 |  | 0 |
-| › Dépenses d’intervention | 39 432 299 | 39 432 299 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 39 432 299 | 39 432 299 | 0 |  | 0 |
-| Total | 290 308 833 | 290 308 833 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 290 308 833 | 290 308 833 | 0 | 0 |
+| › Dépenses de fonctionnement | 250 876 534 | 250 876 534 | 0 | 0 |
+| › Subventions pour charges de service public | 250 876 534 | 250 876 534 | 0 | 0 |
+| › Dépenses d’intervention | 39 432 299 | 39 432 299 | 0 | 0 |
+| › Transferts aux autres collectivités | 39 432 299 | 39 432 299 | 0 | 0 |
+| Total | 290 308 833 | 290 308 833 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne :
@@ -9845,16 +9845,16 @@ Hormis la station spatiale internationale, qui est un programme international au
 <!-- tableau id=p293-t172 pages=293 -->
 06 – Moyens généraux et d'appui à la recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 157 438 162 | 157 438 162 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 76 753 810 | 76 753 810 | 0 |  | 0 |
-| › Subventions pour charges de service public | 76 753 810 | 76 753 810 | 0 |  | 0 |
-| › Dépenses d’investissement | 46 956 336 | 46 956 336 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 46 956 336 | 46 956 336 | 0 |  | 0 |
-| › Dépenses d’intervention | 33 728 016 | 33 728 016 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 33 728 016 | 33 728 016 | 0 |  | 0 |
-| Total | 157 438 162 | 157 438 162 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 157 438 162 | 157 438 162 | 0 | 0 |
+| › Dépenses de fonctionnement | 76 753 810 | 76 753 810 | 0 | 0 |
+| › Subventions pour charges de service public | 76 753 810 | 76 753 810 | 0 | 0 |
+| › Dépenses d’investissement | 46 956 336 | 46 956 336 | 0 | 0 |
+| › Subventions pour charges d'investissement | 46 956 336 | 46 956 336 | 0 | 0 |
+| › Dépenses d’intervention | 33 728 016 | 33 728 016 | 0 | 0 |
+| › Transferts aux autres collectivités | 33 728 016 | 33 728 016 | 0 | 0 |
+| Total | 157 438 162 | 157 438 162 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte sur le fonctionnement général du CNES et les investissements associés. Les crédits titre 5 permettent notamment de distinguer les investissements du CNES relatifs aux systèmes d’informations et à l’immobilier.
@@ -10845,12 +10845,12 @@ Les crédits de soutien à la R&D aéronautique ouverts au titre du plan de rela
 <!-- tableau id=p324-t213 pages=324 -->
 11 – Recherche dans le domaine des risques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 373 110 | 6 373 110 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 6 373 110 | 6 373 110 | 0 |  | 0 |
-| › Subventions pour charges de service public | 6 373 110 | 6 373 110 | 0 |  | 0 |
-| Total | 6 373 110 | 6 373 110 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 373 110 | 6 373 110 | 0 | 0 |
+| › Dépenses de fonctionnement | 6 373 110 | 6 373 110 | 0 | 0 |
+| › Subventions pour charges de service public | 6 373 110 | 6 373 110 | 0 | 0 |
+| Total | 6 373 110 | 6 373 110 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour but de développer la connaissance des risques industriels tels que le rayonnement ionisant ou les substances toxiques, par les travaux de recherche de l’Institut de radioprotection et de sûreté nucléaire (IRSN) et de l’Institut national de l’environnement industriel et des risques (INERIS). Les résultats obtenus permettent d’optimiser les systèmes de prévention des risques et de renforcer la qualité des activités d’expertise de ces deux organismes, en appui aux pouvoirs publics. Pour mémoire, les 182,6 M€ de crédits de l’IRSN en 2024 sont principalement transférés au P235, qui portera les crédits de la nouvelle ASNR à partir de 2025.
@@ -10898,14 +10898,14 @@ L’Institut de Radioprotection et de Sûreté Nucléaire (IRSN) ne sera plus fi
 <!-- tableau id=p326-t172 pages=326 -->
 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 101 062 640 | 101 062 640 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 84 839 237 | 84 839 237 | 0 |  | 0 |
-| › Subventions pour charges de service public | 84 839 237 | 84 839 237 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 16 223 403 | 16 223 403 | 0 |  | 0 |
-| › Dotations en fonds propres | 16 223 403 | 16 223 403 | 0 |  | 0 |
-| Total | 101 062 640 | 101 062 640 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 101 062 640 | 101 062 640 | 0 | 0 |
+| › Dépenses de fonctionnement | 84 839 237 | 84 839 237 | 0 | 0 |
+| › Subventions pour charges de service public | 84 839 237 | 84 839 237 | 0 | 0 |
+| › Dépenses d’opérations financières | 16 223 403 | 16 223 403 | 0 | 0 |
+| › Dotations en fonds propres | 16 223 403 | 16 223 403 | 0 | 0 |
+| Total | 101 062 640 | 101 062 640 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action correspond au soutien financier de l’État aux activités de recherche appliquée portées par deux organismes de recherche :
@@ -11014,12 +11014,12 @@ L’objectif de cette thématique est de remettre en question la manière de con
 <!-- tableau id=p329-t456 pages=329 -->
 13 – Recherche partenariale dans le développement et l'aménagement durable
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 551 198 | 1 551 198 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 551 198 | 1 551 198 | 0 |  | 0 |
-| › Subventions pour charges de service public | 1 551 198 | 1 551 198 | 0 |  | 0 |
-| Total | 1 551 198 | 1 551 198 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 551 198 | 1 551 198 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 551 198 | 1 551 198 | 0 | 0 |
+| › Subventions pour charges de service public | 1 551 198 | 1 551 198 | 0 | 0 |
+| Total | 1 551 198 | 1 551 198 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour but de financer l'Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (ANSES), qui lance des appels à projets dans le cadre du programme environnement, santé et travail.
@@ -11044,14 +11044,14 @@ La subvention pour charges de service public (SCSP) de l’ANSES au titre du pro
 <!-- tableau id=p330-t526 pages=330 -->
 14 – Recherche et développement dans le domaine de l'aéronautique civile
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 65 000 000 | 54 589 738 | 0 |  | 0 |
-| › Dépenses d’intervention | 48 481 481 | 35 426 227 | 0 |  | 0 |
-| › Transferts aux entreprises | 48 481 481 | 35 426 227 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 16 518 519 | 19 163 511 | 0 |  | 0 |
-| › Prêts et avances | 16 518 519 | 19 163 511 | 0 |  | 0 |
-| Total | 65 000 000 | 54 589 738 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 65 000 000 | 54 589 738 | 0 | 0 |
+| › Dépenses d’intervention | 48 481 481 | 35 426 227 | 0 | 0 |
+| › Transferts aux entreprises | 48 481 481 | 35 426 227 | 0 | 0 |
+| › Dépenses d’opérations financières | 16 518 519 | 19 163 511 | 0 | 0 |
+| › Prêts et avances | 16 518 519 | 19 163 511 | 0 | 0 |
+| Total | 65 000 000 | 54 589 738 | 0 | 0 |
 <!-- /tableau -->
 
 ###### Rappels sur la filière aéronautique française
@@ -11118,12 +11118,12 @@ Pour les équipementiers aéronautiques en particulier, cet outil permet d’acc
 <!-- tableau id=p333-t172 pages=333 -->
 15 – Charges nucléaires de long terme des installations du CEA
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 780 000 000 | 780 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 780 000 000 | 780 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 780 000 000 | 780 000 000 | 0 |  | 0 |
-| Total | 780 000 000 | 780 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 780 000 000 | 780 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 780 000 000 | 780 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 780 000 000 | 780 000 000 | 0 | 0 |
+| Total | 780 000 000 | 780 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 15 « Charges nucléaires de long terme des installations du CEA » est suivie par la direction générale de l’énergie et du climat (DGEC). Elle retrace les crédits du programme concourant à la couverture des charges nucléaires de long terme du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) pour les installations en exploitation ou à l’arrêt au 31 décembre 2009 et au financement des opérations de démantèlement, d’assainissement en cours et de gestion des déchets des installations civiles et des installations militaires.
@@ -11139,12 +11139,12 @@ Dans le projet de loi de finances pour 2025, le montant de 780 M€ a été insc
 <!-- tableau id=p333-t579 pages=333 -->
 16 – Recherche dans le domaine de l'énergie nucléaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 499 327 699 | 499 327 699 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 499 327 699 | 499 327 699 | 0 |  | 0 |
-| › Subventions pour charges de service public | 499 327 699 | 499 327 699 | 0 |  | 0 |
-| Total | 499 327 699 | 499 327 699 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 499 327 699 | 499 327 699 | 0 | 0 |
+| › Dépenses de fonctionnement | 499 327 699 | 499 327 699 | 0 | 0 |
+| › Subventions pour charges de service public | 499 327 699 | 499 327 699 | 0 | 0 |
+| Total | 499 327 699 | 499 327 699 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour principal objectif de financer les activités de recherche du CEA dans le domaine de l’énergie nucléaire.
@@ -11176,12 +11176,12 @@ En ce qui concerne les réacteurs innovants de demain, les activités du CEA con
 <!-- tableau id=p335-t172 pages=335 -->
 17 – Recherche dans le domaine des nouvelles technologies de l'énergie
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 185 290 752 | 185 290 752 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 185 290 752 | 185 290 752 | 0 |  | 0 |
-| › Subventions pour charges de service public | 185 290 752 | 185 290 752 | 0 |  | 0 |
-| Total | 185 290 752 | 185 290 752 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 185 290 752 | 185 290 752 | 0 | 0 |
+| › Dépenses de fonctionnement | 185 290 752 | 185 290 752 | 0 | 0 |
+| › Subventions pour charges de service public | 185 290 752 | 185 290 752 | 0 | 0 |
+| Total | 185 290 752 | 185 290 752 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 17 « Recherche dans le domaine des nouvelles technologies de l’énergie » est suivie par la direction générale de l’énergie et du climat (DGEC). Elle retrace les crédits du programme concourant à la couverture des actions de recherche menées par le CEA et par l’IFPEN pour les nouvelles technologies de l’énergie.
@@ -11957,17 +11957,17 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p361-t213 pages=361 -->
 01 – Organismes de formation supérieure et de recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 342 425 572 | 346 425 572 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 334 462 329 | 334 462 329 | 0 |  | 0 |
-| › Subventions pour charges de service public | 334 462 329 | 334 462 329 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 4 000 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 0 | 4 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 7 963 243 | 7 963 243 | 0 |  | 0 |
-| › Transferts aux ménages | 7 746 560 | 7 746 560 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 216 683 | 216 683 | 0 |  | 0 |
-| Total | 342 425 572 | 346 425 572 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 342 425 572 | 346 425 572 | 0 | 0 |
+| › Dépenses de fonctionnement | 334 462 329 | 334 462 329 | 0 | 0 |
+| › Subventions pour charges de service public | 334 462 329 | 334 462 329 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 4 000 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 0 | 4 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 7 963 243 | 7 963 243 | 0 | 0 |
+| › Transferts aux ménages | 7 746 560 | 7 746 560 | 0 | 0 |
+| › Transferts aux autres collectivités | 216 683 | 216 683 | 0 | 0 |
+| Total | 342 425 572 | 346 425 572 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 1 « Organismes de formation supérieure et de recherche » regroupe l’ensemble des financements apportés aux différentes écoles de formation supérieure placées sous la tutelle du ministère de l’Économie, des finances et de l’industrie (MEFI), soit à titre principal, soit à titre conjoint.
@@ -12014,16 +12014,16 @@ Par ailleurs, l’action 1 finance le groupement d’intérêt public Grande éc
 <!-- tableau id=p362-t493 pages=362 -->
 02 – Soutien et diffusion de l'innovation technologique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 24 625 631 | 24 625 631 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 17 264 671 | 17 264 671 | 0 |  | 0 |
-| › Subventions pour charges de service public | 17 264 671 | 17 264 671 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 476 908 | 2 476 908 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 2 476 908 | 2 476 908 | 0 |  | 0 |
-| › Dépenses d’intervention | 4 884 052 | 4 884 052 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 4 884 052 | 4 884 052 | 0 |  | 0 |
-| Total | 24 625 631 | 24 625 631 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 24 625 631 | 24 625 631 | 0 | 0 |
+| › Dépenses de fonctionnement | 17 264 671 | 17 264 671 | 0 | 0 |
+| › Subventions pour charges de service public | 17 264 671 | 17 264 671 | 0 | 0 |
+| › Dépenses d’investissement | 2 476 908 | 2 476 908 | 0 | 0 |
+| › Subventions pour charges d'investissement | 2 476 908 | 2 476 908 | 0 | 0 |
+| › Dépenses d’intervention | 4 884 052 | 4 884 052 | 0 | 0 |
+| › Transferts aux autres collectivités | 4 884 052 | 4 884 052 | 0 | 0 |
+| Total | 24 625 631 | 24 625 631 | 0 | 0 |
 <!-- /tableau -->
 
 L’action vise à accroître les capacités d’innovation et de croissance des petites et moyennes entreprises (PME) et des entreprises de taille intermédiaire (ETI), en accompagnant financièrement leurs projets et en facilitant la diffusion large des technologies et des process innovants dans le tissu économique. Elle repose sur la mobilisation des services de l’État (DGE, DREETS) en liaison avec les réseaux territoriaux et organismes dédiés (centres régionaux d’innovation et de transfert de technologies, centres techniques industriels, pôles de compétitivité, instituts Carnot, etc.). Elle repose sur deux types de crédits :
@@ -12639,12 +12639,12 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p381-t213 pages=381 -->
 01 – Recherche duale en lutte contre la menace NRBC-E
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 12 000 000 | 12 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 12 000 000 | 12 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 12 000 000 | 12 000 000 | 0 |  | 0 |
-| Total | 12 000 000 | 12 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 12 000 000 | 12 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 12 000 000 | 12 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 12 000 000 | 12 000 000 | 0 | 0 |
+| Total | 12 000 000 | 12 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION ET PRINCIPALES MESURES DE L’ANNÉE
@@ -12714,14 +12714,14 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 <!-- tableau id=p382-t522 pages=382 -->
 03 – Recherche duale dans le domaine aérospatial
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 127 701 136 | 127 701 136 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 114 931 022 | 114 931 022 | 0 |  | 0 |
-| › Subventions pour charges de service public | 114 931 022 | 114 931 022 | 0 |  | 0 |
-| › Dépenses d’investissement | 12 770 114 | 12 770 114 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 12 770 114 | 12 770 114 | 0 |  | 0 |
-| Total | 127 701 136 | 127 701 136 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 127 701 136 | 127 701 136 | 0 | 0 |
+| › Dépenses de fonctionnement | 114 931 022 | 114 931 022 | 0 | 0 |
+| › Subventions pour charges de service public | 114 931 022 | 114 931 022 | 0 | 0 |
+| › Dépenses d’investissement | 12 770 114 | 12 770 114 | 0 | 0 |
+| › Subventions pour charges d'investissement | 12 770 114 | 12 770 114 | 0 | 0 |
+| Total | 127 701 136 | 127 701 136 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION ET PRINCIPALES MESURES DE L’ANNEE
@@ -13555,23 +13555,23 @@ Pour le programme142, les seuls engagements non couverts par des paiements corre
 <!-- tableau id=p408-t213 pages=408 -->
 01 – Enseignement supérieur
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 138 307 793 | 136 215 579 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 47 314 159 | 47 314 159 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 150 000 | 150 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 47 164 159 | 47 164 159 | 0 |  | 0 |
-| › Dépenses d’investissement | 20 464 041 | 18 371 827 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 20 464 041 | 18 371 827 | 0 |  | 0 |
-| › Dépenses d’intervention | 70 529 593 | 70 529 593 | 0 |  | 0 |
-| › Transferts aux ménages | 35 462 476 | 35 462 476 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 35 067 117 | 35 067 117 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 257 058 288 | 257 058 288 | 0 |  | 0 |
-| › Dépenses de personnel | 257 058 288 | 257 058 288 | 0 |  | 0 |
-| › Rémunérations d’activité | 150 361 880 | 150 361 880 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 104 795 036 | 104 795 036 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 901 372 | 1 901 372 | 0 |  | 0 |
-| Total | 395 366 081 | 393 273 867 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 138 307 793 | 136 215 579 | 0 | 0 |
+| › Dépenses de fonctionnement | 47 314 159 | 47 314 159 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 150 000 | 150 000 | 0 | 0 |
+| › Subventions pour charges de service public | 47 164 159 | 47 164 159 | 0 | 0 |
+| › Dépenses d’investissement | 20 464 041 | 18 371 827 | 0 | 0 |
+| › Subventions pour charges d'investissement | 20 464 041 | 18 371 827 | 0 | 0 |
+| › Dépenses d’intervention | 70 529 593 | 70 529 593 | 0 | 0 |
+| › Transferts aux ménages | 35 462 476 | 35 462 476 | 0 | 0 |
+| › Transferts aux autres collectivités | 35 067 117 | 35 067 117 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 257 058 288 | 257 058 288 | 0 | 0 |
+| › Dépenses de personnel | 257 058 288 | 257 058 288 | 0 | 0 |
+| › Rémunérations d’activité | 150 361 880 | 150 361 880 | 0 | 0 |
+| › Cotisations et contributions sociales | 104 795 036 | 104 795 036 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 901 372 | 1 901 372 | 0 | 0 |
+| Total | 395 366 081 | 393 273 867 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE

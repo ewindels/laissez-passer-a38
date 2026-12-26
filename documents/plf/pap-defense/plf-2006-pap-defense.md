@@ -127,13 +127,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Environnement et prospective de la politique de défense | Ministre de la défense |  | 1.793.965.537 |  | 1.642.974.537 |  | 9.381 |  |
-|  | Préparation et emploi des forces |  | Ministre de la défense |  | 21.605.878.083 |  | 20.900.058.963 |  | 297.497 |
-|  | Soutien de la politique de la défense |  | Ministre de la défense |  | 3.044.312.093 |  | 2.908.033.563 |  | 10.466 |
-|  | Équipement des forces |  | Ministre de la défense |  | 10.528.048.031 |  | 10.609.679.031 |  | 16.860 |
-|  | Totaux |  |  |  | 36.972.203.744 |  | 36.060.746.094 |  | 334.204 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Environnement et prospective de la politique de défense | Ministre de la défense |  | 1.793.965.537 |  | 1.642.974.537 |  | 9.381 |  |
+| Préparation et emploi des forces |  | Ministre de la défense |  | 21.605.878.083 |  | 20.900.058.963 |  | 297.497 |
+| Soutien de la politique de la défense |  | Ministre de la défense |  | 3.044.312.093 |  | 2.908.033.563 |  | 10.466 |
+| Équipement des forces |  | Ministre de la défense |  | 10.528.048.031 |  | 10.609.679.031 |  | 16.860 |
+| Totaux |  |  |  | 36.972.203.744 |  | 36.060.746.094 |  | 334.204 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1732,11 +1732,11 @@ Ces crédits correspondent à l'aide versée au gouvernement de la République d
 <!-- tableau id=p043-t415 pages=43 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.793.965.537 | n.d.** n.d.** |  |  |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
-|  | Total pour le programme |  | n.d.** | 1.642.974.537 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.793.965.537 | n.d.** n.d.** |  |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |
+|  | Total pour le programme |  | n.d.** | 1.642.974.537 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -1878,15 +1878,15 @@ Diplomatie de défense
 <!-- tableau id=p047-t136 pages=47 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Analyse stratégique |  |  | 4.570.379 | 0 | \+6.637.825 |  | 11.208.204 |
-| Prospective des systèmes de forces |  |  | 40.815.637 | 0 | \+4.472.854 |  | 45.288.491 |
-| Recherche et exploitation du renseignement intéressant la sécurité de la France |  |  | 538.946.215 | 0 | \+13.455.204 |  | 552.401.419 |
-| Maintien des capacités technologiques et industrielles |  |  | 929.033.365 | 0 | \+95.401.514 |  | 1.024.434.879 |
-| Soutien aux exportations |  |  | 13.784.859 | 0 | \+2.852.218 |  | 16.637.077 |
-| Diplomatie de défense |  |  | 115.824.082 | 0 | \+4.792.955 |  | 120.617.037 |
-|  | Total |  | 1.642.974.537 | 0 | \+127.612.570 |  | 1.770.587.107 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Analyse stratégique |  | 4.570.379 | 0 | \+6.637.825 | 11.208.204 |
+| Prospective des systèmes de forces |  | 40.815.637 | 0 | \+4.472.854 | 45.288.491 |
+| Recherche et exploitation du renseignement intéressant la sécurité de la France |  | 538.946.215 | 0 | \+13.455.204 | 552.401.419 |
+| Maintien des capacités technologiques et industrielles |  | 929.033.365 | 0 | \+95.401.514 | 1.024.434.879 |
+| Soutien aux exportations |  | 13.784.859 | 0 | \+2.852.218 | 16.637.077 |
+| Diplomatie de défense |  | 115.824.082 | 0 | \+4.792.955 | 120.617.037 |
+|  | Total | 1.642.974.537 | 0 | \+127.612.570 | 1.770.587.107 |
 <!-- /tableau -->
 
 <!-- tableau id=p047-t342 pages=47 -->
@@ -3296,14 +3296,14 @@ Emplois exprimés en ETPT et répartis par catégorie
 <!-- pied-page: 80 -->
 
 <!-- tableau id=p080-t078 pages=80 -->
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ouvriers de l’Etat |  |  |  | 25.745 | 25.481 |  | -264 | 1.202.424.437 |
-| Officiers |  |  |  | 31.454 | 31.481 |  | \+27 | 2.820.818.827 |
-| Sous-officiers |  |  |  | 111.782 | 111.020 |  | -762 | 6.069.120.987 |
-| Militaires du rang |  |  |  | 95.688 | 96.125 |  | \+437 | 3.522.949.005 |
-| Volontaires |  |  |  | 5.207 | 5.185 |  | -22 | 130.748.571 |
-|  | Total |  |  | 298.109 | 297.497 |  | -612 | 14.967.589.853 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ouvriers de l’Etat |  |  | 25.745 | 25.481 | -264 | 1.202.424.437 |
+| Officiers |  |  | 31.454 | 31.481 | \+27 | 2.820.818.827 |
+| Sous-officiers |  |  | 111.782 | 111.020 | -762 | 6.069.120.987 |
+| Militaires du rang |  |  | 95.688 | 96.125 | \+437 | 3.522.949.005 |
+| Volontaires |  |  | 5.207 | 5.185 | -22 | 130.748.571 |
+|  | Total |  | 298.109 | 297.497 | -612 | 14.967.589.853 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses.
 <!-- /tableau -->
@@ -5488,13 +5488,13 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 <!-- tableau id=p124-t236 pages=124 -->
 . les crédits activité permettant aux unités de s'entraîner. Ils regroupent principalement les crédits de carburants aéronautiques et de déplacement liés à la conduite des activités.
 
-| Type de prestation | Volume | Unité de référence | Coût unitaire (€) | Prévisions crédits 2006 (€) | Prévisions crédits 2006 (€) |
-| --- | --- | --- | --- | --- | --- |
-| Carburant opérationnel | 99 500 m3 21 640 HDV | heure de vol/pilote | 1 657,97 | 35 878 492 |  |
-| Formation / instruction | 1 962 | nbre de personnes | 46,51 | 91 259 |  |
-| Déplacements temporaires liés aux missions opérationnelles | 20 668 | jour de missions | 26,76 | 553 046 |  |
-| SNCF | 1 959 | nbre de personnes | 486,85 | 953 748 |  |
-| Forces nucléaires (titre III) | sans objet |  |  | 98 410 000 |  |
+| Type de prestation | Volume | Unité de référence | Coût unitaire (€) | Prévisions crédits 2006 (€) |
+| --- | --- | --- | --- | --- |
+| Carburant opérationnel | 99 500 m3 21 640 HDV | heure de vol/pilote | 1 657,97 | 35 878 492 |
+| Formation / instruction | 1 962 | nbre de personnes | 46,51 | 91 259 |
+| Déplacements temporaires liés aux missions opérationnelles | 20 668 | jour de missions | 26,76 | 553 046 |
+| SNCF | 1 959 | nbre de personnes | 486,85 | 953 748 |
+| Forces nucléaires (titre III) | sans objet |  |  | 98 410 000 |
 <!-- /tableau -->
 
 ###### . les crédits de structure (documentation) : 40 821€.
@@ -6165,11 +6165,11 @@ Crédits demandés pour 2006
 <!-- tableau id=p138-t268 pages=138 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 21.605.878.083 | n.d.** n.d.** |  |  |  |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 20.900.058.963 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 21.605.878.083 | n.d.** n.d.** |  |  |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 20.900.058.963 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -6189,17 +6189,17 @@ Crédits demandés pour 2006
 <!-- tableau id=p139-t246 pages=139 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-|  | Nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI › Autorisations d’engagement | 2005 | 2005 | 2005 › Crédits de paiement | Crédits de paiement | Autorisations d’engagement | PLF › Autorisations d’engagement | 2006 | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Subventions pour charges de service public |  |  |  |  |  |  |  |  |  |  | 9.339.000 |  | 9.090.000 |
-|  | Transferts ou dotations |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Totaux pour le programme |  |  |  |  |  |  |  |  |  |  | 9.339.000 |  | 9.090.000 |
-| En milliers d’euros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › |  |  |  |  |  |  |  | AE |  | CP |  |  |  |  |
-| › |  | Opérateur : académie de marine |  |  |  |  |  |  | 16 |  | 16 |  |  |  |
-| › |  | Autres* |  |  |  |  |  |  | 9.323 | 9.074 |  |  |  |  |
-|  |  | Total général |  |  |  |  |  |  | 9.339 | 9.090 |  |  |  |  |
-|  |  | * dont études du service |  | hydrographique et océanographique de la marine |  |  |  |  |  |  |  |  |  |  |
+|  | Nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI › Autorisations d’engagement | 2005 | 2005 › Crédits de paiement | Crédits de paiement | Autorisations d’engagement | PLF › Autorisations d’engagement | 2006 | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Subventions pour charges de service public |  |  |  |  |  |  |  |  |  | 9.339.000 |  | 9.090.000 |
+|  | Transferts ou dotations |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Totaux pour le programme |  |  |  |  |  |  |  |  |  | 9.339.000 |  | 9.090.000 |
+| En milliers d’euros |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › |  |  |  |  |  |  | AE |  | CP |  |  |  |  |
+| › |  | Opérateur : académie de marine |  |  |  |  |  | 16 |  | 16 |  |  |  |
+| › |  | Autres* |  |  |  |  |  | 9.323 | 9.074 |  |  |  |  |
+|  |  | Total général |  |  |  |  |  | 9.339 | 9.090 |  |  |  |  |
+|  |  | * dont études du service |  | hydrographique et océanographique de la marine |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 ### Consolidation des emplois
@@ -6271,16 +6271,16 @@ Surcoûts liés aux opérations intérieures
 <!-- tableau id=p141-t136 pages=141 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Planification des moyens et conduite des opérations |  |  | 855.953.191 | \+34.756.707 | \+12.704.156 |  | 903.414.054 |
-| Préparation des forces terrestres |  |  | 9.292.188.830 | \+83.416.098 | \+876.620.726 |  | 10.252.225.654 |
-| Préparation des forces navales |  |  | 4.448.563.319 | \+27.805.366 | \+387.669.586 |  | 4.864.038.271 |
-| Préparation des forces aériennes |  |  | 4.908.463.238 | \+27.805.366 | \+338.544.332 |  | 5.274.812.936 |
-| Logistique interarmées |  |  | 1.144.890.385 | -173.783.537 | \+218.549.390 |  | 1.189.656.238 |
-| Surcoûts liés aux opérations extérieures |  |  | 250.000.000 | 0 | 0 |  | 250.000.000 |
-| Surcoûts liés aux opérations intérieures |  |  | 0 | 0 | 0 |  | 0 |
-|  | Total |  | 20.900.058.963 | 0 | \+1.834.088.190 |  | 22.734.147.153 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Planification des moyens et conduite des opérations |  | 855.953.191 | \+34.756.707 | \+12.704.156 | 903.414.054 |
+| Préparation des forces terrestres |  | 9.292.188.830 | \+83.416.098 | \+876.620.726 | 10.252.225.654 |
+| Préparation des forces navales |  | 4.448.563.319 | \+27.805.366 | \+387.669.586 | 4.864.038.271 |
+| Préparation des forces aériennes |  | 4.908.463.238 | \+27.805.366 | \+338.544.332 | 5.274.812.936 |
+| Logistique interarmées |  | 1.144.890.385 | -173.783.537 | \+218.549.390 | 1.189.656.238 |
+| Surcoûts liés aux opérations extérieures |  | 250.000.000 | 0 | 0 | 250.000.000 |
+| Surcoûts liés aux opérations intérieures |  | 0 | 0 | 0 | 0 |
+|  | Total | 20.900.058.963 | 0 | \+1.834.088.190 | 22.734.147.153 |
 <!-- /tableau -->
 
 <!-- tableau id=p141-t358 pages=141 -->
@@ -8400,11 +8400,11 @@ Coûts synthétiques
 <!-- tableau id=p183-t367 pages=183 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 3.044.312.093 | n.d.** n.d.** |  |  |  |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 2.908.033.563 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 3.044.312.093 | n.d.** n.d.** |  |  |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 2.908.033.563 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -8496,15 +8496,15 @@ PRÉPARATION ET EMPLOI DES FORCES
 <!-- tableau id=p186-t136 pages=186 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Direction et pilotage |  |  | 155.908.538 | 0 | -59.486.538 |  | 96.422.000 |
-| Fonction de contrôle |  |  | 32.555.604 | 0 | -32.555.604 |  | 0 |
-| Gestion centrale |  |  | 537.104.771 | 0 | -537.104.771 |  | 0 |
-| Politique immobilière |  |  | 1.912.170.759 | 0 | -1.912.170.759 |  | 0 |
-| Systèmes d’information, d’administration et de gestion |  |  | 106.273.800 | 0 | -106.273.800 |  | 0 |
-| Action sociale |  |  | 164.020.091 | 0 | -164.020.091 |  | 0 |
-|  | Total |  | 2.908.033.563 | 0 | -2.811.611.563 |  | 96.422.000 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Direction et pilotage |  | 155.908.538 | 0 | -59.486.538 | 96.422.000 |
+| Fonction de contrôle |  | 32.555.604 | 0 | -32.555.604 | 0 |
+| Gestion centrale |  | 537.104.771 | 0 | -537.104.771 | 0 |
+| Politique immobilière |  | 1.912.170.759 | 0 | -1.912.170.759 | 0 |
+| Systèmes d’information, d’administration et de gestion |  | 106.273.800 | 0 | -106.273.800 | 0 |
+| Action sociale |  | 164.020.091 | 0 | -164.020.091 | 0 |
+|  | Total | 2.908.033.563 | 0 | -2.811.611.563 | 96.422.000 |
 <!-- /tableau -->
 
 <!-- tableau id=p186-t324 pages=186 -->
@@ -10973,11 +10973,11 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 <!-- tableau id=p237-t302 pages=237 -->
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MIDS et suivi en service | 203,31 | 26,20 |  |  | 229,51 | 2,56 |  | 2,56 |  |  | 232,07 |
-| terminaux MIDS terre | 53,84 | 1,3 |  |  | 55,14 | 10,6 |  | 10,6 |  |  | 65,74 |
-| TOTAL | 257,15 | 27,5 |  |  | 284,65 | 13,16 |  | 13,16 |  |  | 297,81 |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MIDS et suivi en service | 203,31 | 26,20 |  | 229,51 | 2,56 |  | 2,56 |  | 232,07 |
+| terminaux MIDS terre | 53,84 | 1,3 |  | 55,14 | 10,6 |  | 10,6 |  | 65,74 |
+| TOTAL | 257,15 | 27,5 |  | 284,65 | 13,16 |  | 13,16 |  | 297,81 |
 <!-- /tableau -->
 
 <!-- tableau id=p237-t400 pages=237 -->
@@ -18460,11 +18460,11 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- tableau id=p363-t545 pages=363 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 10.528.048.031 | n.d.** n.d.** |  |  |  |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 10.609.679.031 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 10.528.048.031 | n.d.** n.d.** |  |  |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 10.609.679.031 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -18606,14 +18606,14 @@ SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 <!-- tableau id=p367-t136 pages=367 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Équipement de la composante interarmées |  |  | 1.894.726.761 | \+215.079.768 | \+20.751.480 |  | 2.130.558.009 |
-| Équipement des forces terrestres |  |  | 1.770.068.140 | \+200.929.154 | \+20.836.901 |  | 1.991.834.195 |
-| Équipement des forces navales |  |  | 2.413.506.275 | \+273.968.987 | \+26.948.489 |  | 2.714.423.751 |
-| Équipement des forces aériennes |  |  | 2.439.345.761 | \+276.902.154 | \+28.562.038 |  | 2.744.809.953 |
-| Préparation et conduite des opérations d’armement |  |  | 2.092.032.094 | -966.880.063 | -90.547.196 |  | 1.034.604.835 |
-|  | Total |  | 10.609.679.031 | 0 | \+6.551.712 |  | 10.616.230.743 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Équipement de la composante interarmées |  | 1.894.726.761 | \+215.079.768 | \+20.751.480 | 2.130.558.009 |
+| Équipement des forces terrestres |  | 1.770.068.140 | \+200.929.154 | \+20.836.901 | 1.991.834.195 |
+| Équipement des forces navales |  | 2.413.506.275 | \+273.968.987 | \+26.948.489 | 2.714.423.751 |
+| Équipement des forces aériennes |  | 2.439.345.761 | \+276.902.154 | \+28.562.038 | 2.744.809.953 |
+| Préparation et conduite des opérations d’armement |  | 2.092.032.094 | -966.880.063 | -90.547.196 | 1.034.604.835 |
+|  | Total | 10.609.679.031 | 0 | \+6.551.712 | 10.616.230.743 |
 <!-- /tableau -->
 
 <!-- tableau id=p367-t317 pages=367 -->

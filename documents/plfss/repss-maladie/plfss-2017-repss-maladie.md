@@ -477,25 +477,25 @@ Haute autorité de santé (HAS).
 <!-- tableau id=p017-t117 pages=17 -->
 LISTE DES INDICATEURS DE CADRAGE
 
-| Indicateurs | Producteurs techniques | Producteurs techniques |
-| --- | --- | --- |
-| 1 - Part de la dépense courante de santé dans le PIB | DREES |  |
-| 2 - Montant des dépenses de santé par habitant | DREES |  |
-| 3 - Principales causes de décès | DREES |  |
-| 4 - Mortalité prématurée, par genre | DREES |  |
-| 5 - Évolution du taux de mortalité infantile | DREES |  |
-| 6 - Écarts d'espérance de vie par profession et catégorie socioprofessionnelle | DREES |  |
-| 7 - Espérance de vie à 65 ans… 7-1 - En comparaison internationale, par genre 7-2 - Sans incapacité, par genre | DSS DREES |  |
-| 8 - Densités départementales des médecins omnipraticiens et spécialistes pour 100 000 habitants | DREES |  |
-| 9 - Consommation de soins par habitant 9-1 - Nombre de consultations de médecins par habitant, comparaison internationale 9-2 - Taux de recours aux soins et consommation moyenne par âge | DSS CNAMTS |  |
-| 10 - Honoraires totaux des médecins libéraux | DREES |  |
-| 11 - Évolution de l'offre hospitalière | DREES |  |
-| 12 - Nombre de séjours dans les établissements de santé par activité de soins autorisée pour 10 000 habitants par région par grande discipline et type d’hospitalisation | DGOS |  |
-| 13 - Évolution des effectifs et des dépenses de personnel des établissements de santé 13-1 - Évolution des dépenses de personnel 13-2 - Évolution des effectifs (en équivalent temps plein) de personnel médical et non médical | DREES |  |
-| 14 - Effectif de malades pris en charge au titre d’une affection de longue durée (ALD30) et dépense associée 14 - 1 Effectif annuel des maladies admises au bénéfice de l’exonération du ticket modérateur au titre des affections de longue durée (ALD30) 14-2 - Évolution des dépenses d’assurance maladie des assurés en ALD | CNAMTS |  |
-| 15 - Évolution des coûts moyens annuels des pathologies, traitements et événements de santé | CNAMTS |  |
-| 16 - La redistribution verticale opérée par l’assurance maladie | DREES |  |
-| 17 - Couverture de la population par l'assurance maladie complémentaire | DSS |  |
+| Indicateurs | Producteurs techniques |
+| --- | --- |
+| 1 - Part de la dépense courante de santé dans le PIB | DREES |
+| 2 - Montant des dépenses de santé par habitant | DREES |
+| 3 - Principales causes de décès | DREES |
+| 4 - Mortalité prématurée, par genre | DREES |
+| 5 - Évolution du taux de mortalité infantile | DREES |
+| 6 - Écarts d'espérance de vie par profession et catégorie socioprofessionnelle | DREES |
+| 7 - Espérance de vie à 65 ans… 7-1 - En comparaison internationale, par genre 7-2 - Sans incapacité, par genre | DSS DREES |
+| 8 - Densités départementales des médecins omnipraticiens et spécialistes pour 100 000 habitants | DREES |
+| 9 - Consommation de soins par habitant 9-1 - Nombre de consultations de médecins par habitant, comparaison internationale 9-2 - Taux de recours aux soins et consommation moyenne par âge | DSS CNAMTS |
+| 10 - Honoraires totaux des médecins libéraux | DREES |
+| 11 - Évolution de l'offre hospitalière | DREES |
+| 12 - Nombre de séjours dans les établissements de santé par activité de soins autorisée pour 10 000 habitants par région par grande discipline et type d’hospitalisation | DGOS |
+| 13 - Évolution des effectifs et des dépenses de personnel des établissements de santé 13-1 - Évolution des dépenses de personnel 13-2 - Évolution des effectifs (en équivalent temps plein) de personnel médical et non médical | DREES |
+| 14 - Effectif de malades pris en charge au titre d’une affection de longue durée (ALD30) et dépense associée 14 - 1 Effectif annuel des maladies admises au bénéfice de l’exonération du ticket modérateur au titre des affections de longue durée (ALD30) 14-2 - Évolution des dépenses d’assurance maladie des assurés en ALD | CNAMTS |
+| 15 - Évolution des coûts moyens annuels des pathologies, traitements et événements de santé | CNAMTS |
+| 16 - La redistribution verticale opérée par l’assurance maladie | DREES |
+| 17 - Couverture de la population par l'assurance maladie complémentaire | DSS |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -791,27 +791,27 @@ Précisions méthodologiques Les données proviennent, pour la France, du Centre
 <!-- tableau id=p025-t116 pages=25 -->
 Taux standardisés* de mortalité prématurée (décès avant 65 ans pour 100 000 personnes)
 
-|  |  |  | Taux |  | standardisés | standardisés | standardisés |  |  | Hommes | Hommes | Hommes |  | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) |  |  |  | Taux |  | standardisés | standardisés | standardisés |  | standardisés |  | Femmes | Femmes | Femmes |  | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) |  | Taux | standardisés | Total standardisés | Total standardisés | standardisés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2003 |  |  |  |  |  | 349,2 |  |  |  |  |  |  |  |  |  | 75,1 |  |  |  |  |  |  |  |  |  | 151,3 |  |  |  |  |  |  |  |  |  |  | 25,2 |  |  |  |  | 248,6 |  |
-| 2004 |  |  |  |  |  | 327,7 |  |  |  |  |  |  |  |  |  | 70,3 |  |  |  |  |  |  |  |  |  | 146,1 |  |  |  |  |  |  |  |  |  |  | 24,7 |  |  |  |  | 235,3 |  |
-| 2005 |  |  |  |  |  | 326,3 |  |  |  |  |  |  |  |  |  | 69,5 |  |  |  |  |  |  |  |  |  | 143,6 |  |  |  |  |  |  |  |  |  |  | 24,4 |  |  |  |  | 233,2 |  |
-| 2006 |  |  |  |  |  | 319,7 |  |  |  |  |  |  |  |  |  | 62,2 |  |  |  |  |  |  |  |  |  | 142,1 |  |  |  |  |  |  |  |  |  |  | 23,9 |  |  |  |  | 229,1 |  |
-| 2007 |  |  |  |  |  | 312,3 |  |  |  |  |  |  |  |  |  | 62,0 |  |  |  |  |  |  |  |  |  | 138,6 |  |  |  |  |  |  |  |  |  |  | 21,1 |  |  |  |  | 223,6 |  |
-| 2008 |  |  |  |  |  | 307,4 |  |  |  |  |  |  |  |  |  | 60,8 |  |  |  |  |  |  |  |  |  | 139,4 |  |  |  |  |  |  |  |  |  |  | 20,1 |  |  |  |  | 221,6 |  |
-| 2009 |  |  |  |  |  | 305,7 |  |  |  |  |  |  |  |  |  | 59,9 |  |  |  |  |  |  |  |  |  | 137,9 |  |  |  |  |  |  |  |  |  |  | 21,1 |  |  |  |  | 220,0 |  |
-| 2010 |  |  |  |  |  | 301,7 |  |  |  |  |  |  |  |  |  | 57,7 |  |  |  |  |  |  |  |  |  | 136,6 |  |  |  |  |  |  |  |  |  |  | 19,9 |  |  |  |  | 217,2 |  |
-| 2011* |  |  |  |  |  | 291,6 |  |  |  |  |  |  |  |  |  | 55,8 |  |  |  |  |  |  |  |  |  | 133,6 |  |  |  |  |  |  |  |  |  |  | 20,4 |  |  |  |  | 210,7 |  |
-| 2012* |  |  |  |  |  | 287,0 |  |  |  |  |  |  |  |  |  | 50,9 |  |  |  |  |  |  |  |  |  | 132,2 |  |  |  |  |  |  |  |  |  |  | 19,5 |  |  |  |  | 207,6 |  |
-| 2013* |  |  |  |  |  | 278,7 |  |  |  |  |  |  |  |  |  | 47,5 |  |  |  |  |  |  |  |  |  | 130,1 |  |  |  |  |  |  |  |  |  |  | 17,6 |  |  |  |  | 202,5 |  |
-| * rupture |  | de série en 2011. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Sources : |  | EUROSTAT pour |  |  |  |  |  | données standardisées, |  |  |  |  |  |  |  |  |  | population |  |  | européenne |  |  |  |  |  | 2010 |  | (Eurostat |  |  |  | et | EFTA), |  |  | CépiDc | pour taux | brut 15-24 |  |  |  | ans. |
-| Champs | : | France |  | entière |  |  | pour |  | taux |  |  |  | standardisé, ** France métropolitaine |  |  |  |  |  |  |  |  |  |  |  |  | pour taux |  |  |  | brut |  | 15-24 |  |  |  | ans. |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  | Mortalité |  |  | prématurée |  |  |  |  | dans l’Union européenne en 2013 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  | (taux |  |  | standardisés |  |  |  |  | pour |  | 100 |  |  |  | 000 personnes) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 300 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 200 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  | Total |  |  |  |  |  |  |  | Hommes |  |  |  |  |  |  |  |  | Femmes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Taux |  | standardisés | standardisés |  |  | Hommes | Hommes |  | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) |  |  |  | Taux |  | standardisés | standardisés |  | standardisés |  | Femmes | Femmes |  | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) |  | Taux | standardisés | Total standardisés | standardisés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2003 |  |  |  |  | 349,2 |  |  |  |  |  |  |  |  | 75,1 |  |  |  |  |  |  |  |  | 151,3 |  |  |  |  |  |  |  |  | 25,2 |  |  |  | 248,6 |  |
+| 2004 |  |  |  |  | 327,7 |  |  |  |  |  |  |  |  | 70,3 |  |  |  |  |  |  |  |  | 146,1 |  |  |  |  |  |  |  |  | 24,7 |  |  |  | 235,3 |  |
+| 2005 |  |  |  |  | 326,3 |  |  |  |  |  |  |  |  | 69,5 |  |  |  |  |  |  |  |  | 143,6 |  |  |  |  |  |  |  |  | 24,4 |  |  |  | 233,2 |  |
+| 2006 |  |  |  |  | 319,7 |  |  |  |  |  |  |  |  | 62,2 |  |  |  |  |  |  |  |  | 142,1 |  |  |  |  |  |  |  |  | 23,9 |  |  |  | 229,1 |  |
+| 2007 |  |  |  |  | 312,3 |  |  |  |  |  |  |  |  | 62,0 |  |  |  |  |  |  |  |  | 138,6 |  |  |  |  |  |  |  |  | 21,1 |  |  |  | 223,6 |  |
+| 2008 |  |  |  |  | 307,4 |  |  |  |  |  |  |  |  | 60,8 |  |  |  |  |  |  |  |  | 139,4 |  |  |  |  |  |  |  |  | 20,1 |  |  |  | 221,6 |  |
+| 2009 |  |  |  |  | 305,7 |  |  |  |  |  |  |  |  | 59,9 |  |  |  |  |  |  |  |  | 137,9 |  |  |  |  |  |  |  |  | 21,1 |  |  |  | 220,0 |  |
+| 2010 |  |  |  |  | 301,7 |  |  |  |  |  |  |  |  | 57,7 |  |  |  |  |  |  |  |  | 136,6 |  |  |  |  |  |  |  |  | 19,9 |  |  |  | 217,2 |  |
+| 2011* |  |  |  |  | 291,6 |  |  |  |  |  |  |  |  | 55,8 |  |  |  |  |  |  |  |  | 133,6 |  |  |  |  |  |  |  |  | 20,4 |  |  |  | 210,7 |  |
+| 2012* |  |  |  |  | 287,0 |  |  |  |  |  |  |  |  | 50,9 |  |  |  |  |  |  |  |  | 132,2 |  |  |  |  |  |  |  |  | 19,5 |  |  |  | 207,6 |  |
+| 2013* |  |  |  |  | 278,7 |  |  |  |  |  |  |  |  | 47,5 |  |  |  |  |  |  |  |  | 130,1 |  |  |  |  |  |  |  |  | 17,6 |  |  |  | 202,5 |  |
+| * rupture |  | de série en 2011. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Sources : |  | EUROSTAT pour |  |  |  |  | données standardisées, |  |  |  |  |  |  |  |  | population |  |  | européenne |  |  |  |  | 2010 |  | (Eurostat |  |  | et | EFTA), |  | CépiDc | pour taux | brut 15-24 |  |  | ans. |
+| Champs | : | France |  | entière |  | pour |  | taux |  |  | standardisé, ** France métropolitaine |  |  |  |  |  |  |  |  |  |  |  | pour taux |  |  |  | brut | 15-24 |  |  | ans. |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | Mortalité |  |  | prématurée |  |  |  |  | dans l’Union européenne en 2013 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (taux |  |  | standardisés |  |  |  |  | pour |  | 100 |  |  | 000 personnes) |  |  |  |  |  |  |  |  |  |  |  |  |
+| 300 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 200 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | Total |  |  |  |  |  |  |  | Hommes |  |  |  |  |  |  |  | Femmes |  |  |  |  |  |  |  |  |  |  |  |  |
 
 800 700 600 500 400
 
@@ -5948,18 +5948,18 @@ L’objectif pertinent en matière de recours contre tiers serait une hausse des
 <!-- tableau id=p171-t241 pages=171 -->
 Résultats : l’évolution des montants récupérés au titre des recours contre tiers est la suivante (en millions d’euros) :
 
-| M€ courants | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Part des régimes 2015 |  | Taux moyen de recouvrement › 2015* | Objectif | Objectif |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CNAMTS | 643 | 508 | 466 | 677 | 565 | 671 | 86,4 % |  | 0,4 % |  |  |
-| MSA - salariés | 17,3 | 12,3 | 17,8 | 16,0 | 18,1 | 18,6 | 2,4 % |  | 0,4 % |  |  |
-| MSA - exploitants | 10,3 | 8,3 | 11,8 | 10,1 | 12,5 | 12,6 | 1,6 % |  | 0,2 % |  |  |
-| CNMSS | 10,4 | 9,0 | 9,7 | 9,0 | 10,4 | 9,3 | 1,2 % |  | 0,6 % |  |  |
-| CANSSM | 3,1 | 2,0 | 1,4 | 0,9 | 1,2 | 0,8 | 0,1 % |  | 0,1 % |  |  |
-| SNCF | 5,1 | 5,1 | 5,5 | 6,0 | 4,2 | 3,2 | 0,4 % |  | 0,2 % |  |  |
-| Banque de France, CRPCEN, CAVIMAC, RATP,ENIM | 0,8 | 0,8 | 1,4 | 1,8 | 1,6 | 5,1 | 0,7 % |  | 0,5 % |  |  |
-| RSI | 35,9 | 30,3 | 37,0 | 38,5 | 47,8 | 56,3 | 7,2 % |  | 0,7 % |  |  |
-| Tous régimes de base | 727 | 577 | 551 | 760 | 661 | 777 | 100 % | 0,4 % |  |  | Augme- |
-|  |  |  |  |  |  |  |  |  |  |  | tation |
+| M€ courants | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Part des régimes 2015 |  | Taux moyen de recouvrement › 2015* | Objectif |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CNAMTS | 643 | 508 | 466 | 677 | 565 | 671 | 86,4 % |  | 0,4 % |  |
+| MSA - salariés | 17,3 | 12,3 | 17,8 | 16,0 | 18,1 | 18,6 | 2,4 % |  | 0,4 % |  |
+| MSA - exploitants | 10,3 | 8,3 | 11,8 | 10,1 | 12,5 | 12,6 | 1,6 % |  | 0,2 % |  |
+| CNMSS | 10,4 | 9,0 | 9,7 | 9,0 | 10,4 | 9,3 | 1,2 % |  | 0,6 % |  |
+| CANSSM | 3,1 | 2,0 | 1,4 | 0,9 | 1,2 | 0,8 | 0,1 % |  | 0,1 % |  |
+| SNCF | 5,1 | 5,1 | 5,5 | 6,0 | 4,2 | 3,2 | 0,4 % |  | 0,2 % |  |
+| Banque de France, CRPCEN, CAVIMAC, RATP,ENIM | 0,8 | 0,8 | 1,4 | 1,8 | 1,6 | 5,1 | 0,7 % |  | 0,5 % |  |
+| RSI | 35,9 | 30,3 | 37,0 | 38,5 | 47,8 | 56,3 | 7,2 % |  | 0,7 % |  |
+| Tous régimes de base | 727 | 577 | 551 | 760 | 661 | 777 | 100 % | 0,4 % |  | Augme- |
+|  |  |  |  |  |  |  |  |  |  | tation |
 <!-- /tableau -->
 
 Source : Commission des comptes de la Sécurité sociale - septembre 2016. * montant recouvré net rapporté à l'ensemble des prestations légales nettes du régime. En 2015, les montants récupérés par les régimes de base de la branche maladie au titre de la procédure de recours contre tiers nets ont atteint 671 M€ en 2015 dont 86 % par le régime général (CNAMTS). Ce montant représente 0,4 % des prestations légales nettes de l'ensemble des régimes.

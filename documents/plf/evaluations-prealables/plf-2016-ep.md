@@ -7227,20 +7227,20 @@ La présente mesure n’a pas d’incidences environnementales.
 <!-- tableau id=p175-t156 pages=175 -->
 4.2.1  Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
-| Incidence budgétaire ou financière de la disposition prévue : | Incidence budgétaire ou financière de la disposition prévue : | Incidence budgétaire ou financière de la disposition prévue : | Incidence budgétaire ou financière de la disposition prévue : | Incidence budgétaire ou financière de la disposition prévue : |
-| --- | --- | --- | --- | --- |
-| Coûts nets ou économies nettes (-) exprimés en millions d’euros |  |  |  |  |
-|  | 2016 | 2017 |  | Coût pérenne ou économie pérenne (-) |
-| État |  |  |  |  |
-| Dépenses de personnel (AE=CP) [1] |  |  |  |  |
-| Dépenses hors personnel : AE [2] | - 88 |  |  | - |
-| Dépenses hors personnel : CP [3] | - 88 |  |  | - |
-| Total pour l’État : AE = [1]+[2] | - 88 |  |  | - |
-| Total pour l’État : CP [4] = [1]+[3] | - 88 |  |  |  |
-| Collectivités territoriales [5] | - 90 |  |  | - |
-| Sécurité sociale [6] |  |  |  |  |
-| Autres administrations publiques [7] |  |  |  |  |
-| Total pour l’ensemble des APU [4]+[5]+[6]+[7] | - 178 |  |  | - |
+| Incidence budgétaire ou financière de la disposition prévue : | Incidence budgétaire ou financière de la disposition prévue : | Incidence budgétaire ou financière de la disposition prévue : | Incidence budgétaire ou financière de la disposition prévue : |
+| --- | --- | --- | --- |
+| Coûts nets ou économies nettes (-) exprimés en millions d’euros |  |  |  |
+|  | 2016 | 2017 | Coût pérenne ou économie pérenne (-) |
+| État |  |  |  |
+| Dépenses de personnel (AE=CP) [1] |  |  |  |
+| Dépenses hors personnel : AE [2] | - 88 |  | - |
+| Dépenses hors personnel : CP [3] | - 88 |  | - |
+| Total pour l’État : AE = [1]+[2] | - 88 |  | - |
+| Total pour l’État : CP [4] = [1]+[3] | - 88 |  |  |
+| Collectivités territoriales [5] | - 90 |  | - |
+| Sécurité sociale [6] |  |  |  |
+| Autres administrations publiques [7] |  |  |  |
+| Total pour l’ensemble des APU [4]+[5]+[6]+[7] | - 178 |  | - |
 <!-- /tableau -->
 
 L’incertitude sur le niveau 2017 de l’impact budgétaire de cette mesure est très élevée. Cet impact supposerait de connaître avec précision, au-delà des prévisions associées au présent PLF, les variations mensuelles d’inflation. A terme, la mesure est cependant neutre compte tenu de l’alignement sur longue période entre inflation prévisionnelle et inflation constatée.

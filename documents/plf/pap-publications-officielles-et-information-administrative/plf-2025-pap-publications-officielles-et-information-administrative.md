@@ -967,15 +967,15 @@ En fonctionnement, la majorité des engagements pluriannuels concernent le domai
 <!-- tableau id=p037-t213 pages=37 -->
 01 – Accès au droit et diffusion légale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 26 953 530 | 30 182 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 22 298 530 | 22 582 409 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 22 298 530 | 22 582 409 | 0 |  | 0 |
-| › Dépenses d’investissement | 4 655 000 | 7 599 591 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 1 535 000 | 1 535 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 3 120 000 | 6 064 591 | 0 |  | 0 |
-| Total | 26 953 530 | 30 182 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 26 953 530 | 30 182 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 22 298 530 | 22 582 409 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 22 298 530 | 22 582 409 | 0 | 0 |
+| › Dépenses d’investissement | 4 655 000 | 7 599 591 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 1 535 000 | 1 535 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 3 120 000 | 6 064 591 | 0 | 0 |
+| Total | 26 953 530 | 30 182 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 1 «  Accès au droit et diffusion légale  » du programme 623 supporte l’ensemble des crédits budgétaires dédiés aux missions d’accès au droit et de transparence économique et financière.
@@ -1138,15 +1138,15 @@ Le tableau ci-dessous retrace l’intégralité des projets d’investissement d
 <!-- tableau id=p042-t172 pages=42 -->
 02 – Information administrative et vie publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 14 031 254 | 12 571 257 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 9 531 254 | 9 571 257 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 9 531 254 | 9 571 257 | 0 |  | 0 |
-| › Dépenses d’investissement | 4 500 000 | 3 000 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 500 000 | 200 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 4 000 000 | 2 800 000 | 0 |  | 0 |
-| Total | 14 031 254 | 12 571 257 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 14 031 254 | 12 571 257 | 0 | 0 |
+| › Dépenses de fonctionnement | 9 531 254 | 9 571 257 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 9 531 254 | 9 571 257 | 0 | 0 |
+| › Dépenses d’investissement | 4 500 000 | 3 000 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 500 000 | 200 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 4 000 000 | 2 800 000 | 0 | 0 |
+| Total | 14 031 254 | 12 571 257 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 2 « information administrative et vie publique » du programme 623 regroupe les crédits nécessaires à la conception et au fonctionnement de services d’information multicanale des citoyens et des entreprises. Elle prévoit et exécute également les dépenses liées aux activités d’imprimeur et d’éditeur public de la DILA ainsi que les frais de diffusion d’informations permettant la compréhension des grands enjeux des politiques publiques garantissant ainsi l’accès des citoyens à la vie et au débat publics. En 2025, le total des crédits nécessaires au financement de cette action se chiffre à 14 031 254 € en AE et 12 571 257 € en CP.
@@ -1781,14 +1781,14 @@ Les engagements pluriannuels de ce programme concernent essentiellement la mise 
 <!-- tableau id=p063-t213 pages=63 -->
 01 – Pilotage, modernisation et activités numériques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 10 257 607 | 12 050 157 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 8 135 237 | 7 424 537 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 8 135 237 | 7 424 537 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 122 370 | 4 625 620 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 2 122 370 | 4 625 620 | 0 |  | 0 |
-| Total | 10 257 607 | 12 050 157 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 10 257 607 | 12 050 157 | 0 | 0 |
+| › Dépenses de fonctionnement | 8 135 237 | 7 424 537 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 8 135 237 | 7 424 537 | 0 | 0 |
+| › Dépenses d’investissement | 2 122 370 | 4 625 620 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 2 122 370 | 4 625 620 | 0 | 0 |
+| Total | 10 257 607 | 12 050 157 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 1 « Pilotage, modernisation et activités numériques » du programme 624 regroupe l’ensemble des dépenses de « soutien » transverses hors dépenses informatiques relatives aux activités de la direction, des services support (administratifs, communication interne comptables, financiers, moyens généraux, stratégie et ressources humaines) ainsi que les dépenses liées aux activités de pilotage et gestion de l’immobilier. Ces dépenses sont programmées pour l’année 2025 à hauteur de 10 257 607 € en AE et 12 050 157 € en CP.
@@ -1895,14 +1895,14 @@ Cette action n’a plus vocation à être utilisée en 2025.
 <!-- tableau id=p066-t631 pages=66 -->
 03 – Dépenses de personnel
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 66 778 694 | 66 778 694 | 0 |  | 0 |
-| › Dépenses de personnel | 66 778 694 | 66 778 694 | 0 |  | 0 |
-| › Rémunérations d’activité | 30 225 576 | 30 225 576 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 14 811 777 | 14 811 777 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 21 741 341 | 21 741 341 | 0 |  | 0 |
-| Total | 66 778 694 | 66 778 694 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 66 778 694 | 66 778 694 | 0 | 0 |
+| › Dépenses de personnel | 66 778 694 | 66 778 694 | 0 | 0 |
+| › Rémunérations d’activité | 30 225 576 | 30 225 576 | 0 | 0 |
+| › Cotisations et contributions sociales | 14 811 777 | 14 811 777 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 21 741 341 | 21 741 341 | 0 | 0 |
+| Total | 66 778 694 | 66 778 694 | 0 | 0 |
 <!-- /tableau -->
 
 Les dépenses de personnel sont détaillées dans la rubrique relative aux éléments transversaux du programme.
@@ -1917,12 +1917,12 @@ Les dépenses de personnel sont détaillées dans la rubrique relative aux élé
 <!-- tableau id=p067-t197 pages=67 -->
 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 29 000 000 | 29 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 29 000 000 | 29 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 29 000 000 | 29 000 000 | 0 |  | 0 |
-| Total | 29 000 000 | 29 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 29 000 000 | 29 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 29 000 000 | 29 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 29 000 000 | 29 000 000 | 0 | 0 |
+| Total | 29 000 000 | 29 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 4 « Convention État – Société anonyme de composition et d’impression des journaux officiels » du programme 624 retrace l’ensemble des crédits budgétaires relatifs au paiement des dépenses de sous-traitance de la Société anonyme de composition et d’impression des Journaux officiels (SACIJO), partenaire contractuel historique de la DILA en ce qui concerne le secteur de l’imprimerie. Ces dépenses constituent une spécificité puisqu’il s’agit d’une rémunération de main-d’œuvre et de pensions.

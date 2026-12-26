@@ -612,15 +612,15 @@ Dans le cadre du régime réel, applicable aussi bien en LMNP qu’en LMP, il es
 <!-- tableau id=p024-t114 pages=24 -->
 Tableau 2 : Synthèse des régimes fiscaux applicables aux revenus tirés du patrimoine immobilier (avant loi de finances pour 2026)
 
-|  | Type de location |  | Meublé | Meublé |  | Non meublé (nu) | Non meublé (nu) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Qualification des revenus locatifs |  | BIC |  |  | Régime foncier |  |  |
-| › Statut |  | LMNP ou LMP 2 conditions cumulatives pour LMNP : revenus locatifs annuels < 23 000 € et < montant total des autres revenus d’activité du foyer |  |  |  |  |  |
-| › Option fiscale |  | Micro-BIC |  | Réel | Micro-foncier |  | Réel |
-| ›› Revenus annuels issus de la location |  | < 77 700 € (meublés classés, chambres d’hôtes, longue durée/meublés ordinaires) < 15 000 € (meublés de tourisme non classés) (avec possibilité d’opter pour le régime réel) |  | > 77 700 € (meublés classés, chambres d’hôtes, longue durée) > 15 000 € (meublés de tourisme non classés) | < 15 000 € (avec possibilité d’opter pour le régime réel) |  | > 15 000 € |
-| ›› Mode d’imposition |  | IR progressif + prélèvements sociaux (17,2 %) après abattement forfaitaire appliqué aux revenus locatifs bruts de 50 % (meublés classés, chambres d’hôtes, longue durée) ou de 30 % (meublés de tourisme, non classés) |  | IR progressif + prélèvements sociaux (17,2 %) après déduction des charges réelles + amortissements | IR progressif + prélèvements sociaux (17,2 %) après abattement forfaitaire de 30 % |  | IR progressif + prélèvements sociaux (17,2 %) après déduction des charges réelles (hors amortissement) |
-| ›› Charges déductibles |  | Forfaitaires (50 % des revenus locatifs bruts ou 30 %, cf. supra) |  | - Amortissement : bâti, mobiliers, équipements, travaux d’amélioration - Assurance, frais de gestion, etc. - Intérêts d’emprunt - Taxe foncière | Forfaitaire (30 % des revenus locatifs bruts) |  | - Pas d’amortissement du bâti - Travaux de réparation et d’entretien - Assurance, frais de gestion, etc. - Intérêts d’emprunt - Taxe foncière |
-| › Imputation du déficit |  | Non (pas de déficit possible en forfaitaire) |  | LMNP : Oui - Sans limite - Sur les seuls revenus tirés des locations meublées et non sur les autres catégories ni sur le revenu global - Déficit reportable pendant 10 ans LMP : Oui - Sans limite - Sur le revenu global (de tous les revenus) - Déficit reportable sur les années ultérieures (pendant 6 ans) s’il excède le revenu global | Non (pas de déficit possible en forfaitaire) |  | Oui - Sur les revenus fonciers - Puis sur le revenu global, à l’exception des intérêts d’emprunt et dans la limite de 10 700 € par an Déficit reportable pendant 10 ans sur les revenus fonciers et pendant 6 ans sur le revenu global (hors intérêts d’emprunt) |
+|  | Type de location |  | Meublé |  | Non meublé (nu) |
+| --- | --- | --- | --- | --- | --- |
+| Qualification des revenus locatifs |  | BIC |  | Régime foncier |  |
+| › Statut |  | LMNP ou LMP 2 conditions cumulatives pour LMNP : revenus locatifs annuels < 23 000 € et < montant total des autres revenus d’activité du foyer |  |  |  |
+| › Option fiscale |  | Micro-BIC | Réel | Micro-foncier | Réel |
+| ›› Revenus annuels issus de la location |  | < 77 700 € (meublés classés, chambres d’hôtes, longue durée/meublés ordinaires) < 15 000 € (meublés de tourisme non classés) (avec possibilité d’opter pour le régime réel) | > 77 700 € (meublés classés, chambres d’hôtes, longue durée) > 15 000 € (meublés de tourisme non classés) | < 15 000 € (avec possibilité d’opter pour le régime réel) | > 15 000 € |
+| ›› Mode d’imposition |  | IR progressif + prélèvements sociaux (17,2 %) après abattement forfaitaire appliqué aux revenus locatifs bruts de 50 % (meublés classés, chambres d’hôtes, longue durée) ou de 30 % (meublés de tourisme, non classés) | IR progressif + prélèvements sociaux (17,2 %) après déduction des charges réelles + amortissements | IR progressif + prélèvements sociaux (17,2 %) après abattement forfaitaire de 30 % | IR progressif + prélèvements sociaux (17,2 %) après déduction des charges réelles (hors amortissement) |
+| ›› Charges déductibles |  | Forfaitaires (50 % des revenus locatifs bruts ou 30 %, cf. supra) | - Amortissement : bâti, mobiliers, équipements, travaux d’amélioration - Assurance, frais de gestion, etc. - Intérêts d’emprunt - Taxe foncière | Forfaitaire (30 % des revenus locatifs bruts) | - Pas d’amortissement du bâti - Travaux de réparation et d’entretien - Assurance, frais de gestion, etc. - Intérêts d’emprunt - Taxe foncière |
+| › Imputation du déficit |  | Non (pas de déficit possible en forfaitaire) | LMNP : Oui - Sans limite - Sur les seuls revenus tirés des locations meublées et non sur les autres catégories ni sur le revenu global - Déficit reportable pendant 10 ans LMP : Oui - Sans limite - Sur le revenu global (de tous les revenus) - Déficit reportable sur les années ultérieures (pendant 6 ans) s’il excède le revenu global | Non (pas de déficit possible en forfaitaire) | Oui - Sur les revenus fonciers - Puis sur le revenu global, à l’exception des intérêts d’emprunt et dans la limite de 10 700 € par an Déficit reportable pendant 10 ans sur les revenus fonciers et pendant 6 ans sur le revenu global (hors intérêts d’emprunt) |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -2412,20 +2412,20 @@ Tableau 15 : Chiffrage du coût de l’exonération des sommes excédant les pla
 <!-- tableau id=p078-t108 pages=78 -->
 réglementés
 
-| 2023 | Livret A | LDDS | LEP | Total | Total |
-| --- | --- | --- | --- | --- | --- |
-| Encours total (en Md€) | 432 | 160 | 82 | 674 |  |
-| Nombre de comptes (en M) | 57 | 26 | 12 | 95 |  |
-| Part des comptes dépassant le plafond | 15% | 30% | 39% |  |  |
-| Part de l'encours dépassant le plafond | 47% | 63% | 62% |  |  |
-| Encours des comptes dépassant le plafond (en Md€) | 203 | 101 | 51 | 355 |  |
-| Nombre de comptes dépassant le plafond (en M) | 9 | 8 | 5 | 21 |  |
-| Encours moyen par livret dépassant le plafond (en €) | 23 747 | 12 776 | 10 955 |  |  |
-| Plafond du livret | 22 950 | 12 000 | 10 000 |  |  |
-| Encours moyen dépassant le plafond (en €) | 797 | 776 | 955 |  |  |
-| Encours total dépassant le plafond (en Md€) | 7 | 6 | 4 | 17 |  |
-| Intérêts à 2% | 136 | 122 | 89 | 347 |  |
-| Coût de l'exonération (en M€) | 41 | 37 | 27 | 104 |  |
+| 2023 | Livret A | LDDS | LEP | Total |
+| --- | --- | --- | --- | --- |
+| Encours total (en Md€) | 432 | 160 | 82 | 674 |
+| Nombre de comptes (en M) | 57 | 26 | 12 | 95 |
+| Part des comptes dépassant le plafond | 15% | 30% | 39% |  |
+| Part de l'encours dépassant le plafond | 47% | 63% | 62% |  |
+| Encours des comptes dépassant le plafond (en Md€) | 203 | 101 | 51 | 355 |
+| Nombre de comptes dépassant le plafond (en M) | 9 | 8 | 5 | 21 |
+| Encours moyen par livret dépassant le plafond (en €) | 23 747 | 12 776 | 10 955 |  |
+| Plafond du livret | 22 950 | 12 000 | 10 000 |  |
+| Encours moyen dépassant le plafond (en €) | 797 | 776 | 955 |  |
+| Encours total dépassant le plafond (en Md€) | 7 | 6 | 4 | 17 |
+| Intérêts à 2% | 136 | 122 | 89 | 347 |
+| Coût de l'exonération (en M€) | 41 | 37 | 27 | 104 |
 <!-- /tableau -->
 
 Source : calculs des rapports d’après Banque de France, rapport annuel sur l’épargne réglementée 2024.

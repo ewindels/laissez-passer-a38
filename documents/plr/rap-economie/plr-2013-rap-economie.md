@@ -3612,17 +3612,17 @@ Avertissement
 <!-- tableau id=p107-t174 pages=107 unite="(en milliers d’euros)" -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination › Prévision Consommation |  | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANSP |  |  | 1 838 |  |  | 2 182 |  |  | 4 479 |  |  |  | 26 |  | 8 525 |
-|  | CONSOLIDATION DES EMPLOIS | DE | 1 580 L’OPÉRATEUR |  |  | 2 099 |  |  | 3 907 |  |  |  | 74 |  | 7 660 |
-|  |  |  | Réalisation 2012 |  |  | (1) | Prévision 2013 (2) |  |  |  | Réalisation |  | 2013 |  |  |
-|  |  |  | ETP |  | ETPT |  |  | ETP | ETPT |  |  | ETP |  | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  |  | 20 |  |  | 20 |  | 14 | 14 |  |  | 5 |  | 5 |  |
-| › - sous plafond |  |  | 19 |  |  | 19 |  | 13 | 13 |  |  | 4 |  | 4 |  |
-| › - hors plafond |  |  | 1 |  |  | 1 |  | 1 | 1 |  |  | 1 |  | 1 |  |
-| Autres emplois en fonction dans l’opérateur : |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
-| › - rémunérés par d'autres collectivités ou organismes |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+|  | Destination › Prévision Consommation |  | Personnel | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ANSP |  |  | 1 838 |  | 2 182 |  |  | 4 479 |  |  | 26 |  | 8 525 |
+|  | CONSOLIDATION DES EMPLOIS | DE | 1 580 L’OPÉRATEUR |  | 2 099 |  |  | 3 907 |  |  | 74 |  | 7 660 |
+|  |  |  | Réalisation 2012 |  | (1) | Prévision 2013 (2) |  |  | Réalisation |  | 2013 |  |  |
+|  |  |  | ETP | ETPT |  |  | ETP | ETPT |  | ETP |  | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  |  | 20 |  | 20 |  | 14 | 14 |  | 5 |  | 5 |  |
+| › - sous plafond |  |  | 19 |  | 19 |  | 13 | 13 |  | 4 |  | 4 |  |
+| › - hors plafond |  |  | 1 |  | 1 |  | 1 | 1 |  | 1 |  | 1 |  |
+| Autres emplois en fonction dans l’opérateur : |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| › - rémunérés par d'autres collectivités ou organismes |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. L’écart entre la prévision et l’exécution résulte des départs tout au long de l’année d’agents pour rejoindre soit le secteur privé soit les ministères économiques et financiers, suite à la fermeture programmée de l’ANSP fin 2013. APCE - AGENCE POUR LA CRÉATION D’ENTREPRISES
@@ -4134,14 +4134,14 @@ Avertissement
 <!-- tableau id=p121-t174 pages=121 unite="(en milliers d’euros)" -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination › Prévision Consommation | Personnel | Personnel | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 86 697 |  | 25 744 |  |  | 42 375 |  | 4 305 |  | 159 121 |
-| › | CONSOLIDATION DES EMPLOIS | 89 777 26 737 DE L’OPÉRATEUR |  |  |  |  |  | 41 691 |  | 4 852 |  | 163 057 |
-|  |  |  | Réalisation 2012 (1) |  |  | Prévision 2013 (2) |  |  |  | Réalisation 2013 |  |  |
-|  |  |  | ETP |  | ETPT |  | ETP | ETPT |  | ETP | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  |  | 1 394 |  | 1 406 |  | 1 393 | 1 393 |  | 1 393 | 1 393 |  |
-| - sous plafond |  |  | 1 394 |  | 1 406 |  | 1 393 | 1 393 |  | 1 393 | 1 393 |  |
+|  | Destination › Prévision Consommation | Personnel | Personnel | Fonctionnement |  | Intervention | Intervention | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 86 697 | 25 744 |  |  | 42 375 | 4 305 |  | 159 121 |
+| › | CONSOLIDATION DES EMPLOIS | 89 777 26 737 DE L’OPÉRATEUR |  |  |  |  | 41 691 | 4 852 |  | 163 057 |
+|  |  |  | Réalisation 2012 (1) |  | Prévision 2013 (2) |  |  | Réalisation 2013 |  |  |
+|  |  |  | ETP | ETPT |  | ETP | ETPT | ETP | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  |  | 1 394 | 1 406 |  | 1 393 | 1 393 | 1 393 | 1 393 |  |
+| - sous plafond |  |  | 1 394 | 1 406 |  | 1 393 | 1 393 | 1 393 | 1 393 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. ATOUT-FRANCE (FUSION DES OPÉRATEURS MAISON DE LA FRANCE ET ODIT-FRANCE)
@@ -6750,13 +6750,13 @@ La consommation des emplois du programme pour 2013, soit 1 682 ETPT, se ventile 
 <!-- tableau id=p191-t554 pages=191 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) | Effectifs gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- |
-| (Effectifs physiques ou ETP) |  |  | 842 |
-| Effectifs gérants | 29 |  | 3,4 % |
-| administrant et gérant | 20 |  | 2,4 % |
-| organisant la formation consacrés aux conditions de travail | 2 |  | 0,2 % |
-| consacrés au pilotage et à la politique des compétences | 7 |  | 0,8 % |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- |
+| (Effectifs physiques ou ETP) |  | 842 |
+| Effectifs gérants | 29 | 3,4 % |
+| administrant et gérant | 20 | 2,4 % |
+| organisant la formation consacrés aux conditions de travail | 2 | 0,2 % |
+| consacrés au pilotage et à la politique des compétences | 7 | 0,8 % |
 <!-- /tableau -->
 
 <!-- p. 192 -->

@@ -2727,10 +2727,10 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p084-t411 pages=84 -->
 2,8 M€ ont été attribués à l’institut des hautes études scientifiques (IHES) dans le cadre de son contrat. ACTION n° 08 : Recherche universitaire en physique, chimie et sciences pour l’ingénieur
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 367 297 249 | 73 778 912 |  | 441 076 161 |  | 292 332 290 |  | 75 899 716 |  | 368 232 006 |
-| Crédits de paiement 367 297 249 73 778 912 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 441 076 161 |  | 292 332 290 |  | 75 899 716 |  | 368 232 006 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 367 297 249 | 73 778 912 | 441 076 161 | 292 332 290 | 75 899 716 | 368 232 006 |
+| Crédits de paiement 367 297 249 73 778 912 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 441 076 161 | 292 332 290 | 75 899 716 | 368 232 006 |
 <!-- /tableau -->
 
 ###### DÉPENSES DE FONCTIONNEMENT
@@ -19724,16 +19724,16 @@ Les crédits alloués au ministère de la culture et de la communication pour le
 - - par des factures tardives arrivées dans les services après la date de clôture budgétaire et pour lesquelles des crédits avaient été réservés (0,12 M€ en CP). DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p616-t297 pages=616 -->
-| Catégorie d’emplois | Emplois exprimés en | Emplois exprimés en › Réalisation › 2006 | Emplois exprimés en › LFI › 2007 |  | ETPT | ETPT | Transferts de gestion | Transferts de gestion | Réalisation Écart | Réalisation Écart › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | Dépenses › Réalisation | Dépenses › Réalisation › 2007 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Filière administrative |  |  |  |  |  | 19 |  |  |  | 39 |  | \+20 |  | 1 236 530 |
-| Filière scientifique |  | 605 |  | 588 |  |  |  |  |  | 576 |  | -12 |  | 32 798 532 |
-| Totaux |  | 605 |  | 607 |  |  |  |  |  | 615 |  | 8 |  | 34 035 062 |
-|  |  | Autorisations d’engagement |  |  |  |  |  |  |  | Crédits de paiement |  |  |  |  |
-| Catégorie |  | Prévision LFI |  |  |  | Consommation |  |  |  | Prévision LFI |  | Consommation |  |  |
-| Rémunérations d’activité |  | 21 | 719 916 |  |  |  | 21 | 572 915 |  | 21 719 916 |  | 21 572 915 |  |  |
-| Cotisations et contributions sociales |  | 12 | 269 192 |  |  |  | 12 | 300 326 |  | 12 269 192 |  | 12 300 326 |  |  |
-| Prestations sociales et allocations diverses |  |  | 284 045 |  |  |  |  | 161 821 |  | 284 045 |  | 161 821 |  |  |
+| Catégorie d’emplois | Emplois exprimés en | Emplois exprimés en › Réalisation › 2006 | Emplois exprimés en › LFI › 2007 |  | ETPT | Transferts de gestion | Transferts de gestion | Réalisation Écart | Réalisation Écart › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | Dépenses › Réalisation | Dépenses › Réalisation › 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Filière administrative |  |  |  |  | 19 |  |  |  | 39 | \+20 |  | 1 236 530 |
+| Filière scientifique |  | 605 |  | 588 |  |  |  |  | 576 | -12 |  | 32 798 532 |
+| Totaux |  | 605 |  | 607 |  |  |  |  | 615 | 8 |  | 34 035 062 |
+|  |  | Autorisations d’engagement |  |  |  |  |  |  | Crédits de paiement |  |  |  |
+| Catégorie |  | Prévision LFI |  |  | Consommation |  |  |  | Prévision LFI | Consommation |  |  |
+| Rémunérations d’activité |  | 21 | 719 916 |  |  | 21 | 572 915 |  | 21 719 916 | 21 572 915 |  |  |
+| Cotisations et contributions sociales |  | 12 | 269 192 |  |  | 12 | 300 326 |  | 12 269 192 | 12 300 326 |  |  |
+| Prestations sociales et allocations diverses |  |  | 284 045 |  |  |  | 161 821 |  | 284 045 | 161 821 |  |  |
 <!-- /tableau -->
 
 ###### ÉVOLUTION DES EMPLOIS

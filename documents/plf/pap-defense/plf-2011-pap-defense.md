@@ -13221,20 +13221,20 @@ Des opérations de restructuration relatives au déplacement et resserrement des
 <!-- tableau id=p372-t169 pages=372 -->
 La synthèse suivante précise la répartition des autorisations d’engagements ouvertes en 2011, par état-major, direction et service :
 
-|  | Montant dédié aux opérations de restructurations, en M€ | Montant dédié aux opérations de restructurations, en M€ |
-| --- | --- | --- |
-| EMA |  | 47,28 |
-| EMAT |  | 252,25 |
-| EMM |  | 15,79 |
-| EMAA |  | 110,48 |
-| DCSSA |  | 49,58 |
-| DCSEA |  | 4,20 |
-| DGA |  | 9,26 |
-| DRH-MD |  | 15,80 |
-| DSN |  | 5,65 |
-| DCSID |  | 10,80 |
-| DPSD |  | 2,80 |
-|  |  | 523,86 |
+|  | Montant dédié aux opérations de restructurations, en M€ |
+| --- | --- |
+| EMA | 47,28 |
+| EMAT | 252,25 |
+| EMM | 15,79 |
+| EMAA | 110,48 |
+| DCSSA | 49,58 |
+| DCSEA | 4,20 |
+| DGA | 9,26 |
+| DRH-MD | 15,80 |
+| DSN | 5,65 |
+| DCSID | 10,80 |
+| DPSD | 2,80 |
+|  | 523,86 |
 <!-- /tableau -->
 
 ###### SOUS-ACTION n°03 : Accompagnement économique des restructurations
@@ -16555,15 +16555,15 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p461-t528 pages=461 -->
 SYNTHESE ACTION 7
 
-| Opérations stratégiques | Titre 3 | Titre 3 | AE › Titre 5 | (M€) | Titre 6 | Total | Total | Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AOA |  | 224,76 | 176,09 |  |  |  | 400,86 | 53,71 | 159,18 |  | 212,89 |
-| PEM |  | 565,38 | 2 102,73 |  |  | 2 | 668,11 | 3,07 | 391,09 |  | 394,16 |
-| Total |  | 790,14 | 2 278,82 |  |  | 3 | 068,96 | 56,78 | 550,27 |  | 607,05 |
-| Opérations stratégiques |  |  | AE |  | AEANE |  |  | 2011 | Total |  |  |
-| AOA |  | AE hors TF |  |  |  |  |  | 400,86 |  | 400,86 |  |
-| PEM |  | AE AENE ou à affecter sur TF |  |  |  | 331,17 |  | 2 668,11 |  | 2 999,28 |  |
-| Total |  |  |  |  |  | 331,17 |  | 3 068,96 |  | 3 400,13 |  |
+| Opérations stratégiques | Titre 3 | AE › Titre 5 | (M€) | Titre 6 | Total | Total | Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AOA | 224,76 | 176,09 |  |  |  | 400,86 | 53,71 | 159,18 |  | 212,89 |
+| PEM | 565,38 | 2 102,73 |  |  | 2 | 668,11 | 3,07 | 391,09 |  | 394,16 |
+| Total | 790,14 | 2 278,82 |  |  | 3 | 068,96 | 56,78 | 550,27 |  | 607,05 |
+| Opérations stratégiques |  | AE |  | AEANE |  |  | 2011 | Total |  |  |
+| AOA | AE hors TF |  |  |  |  |  | 400,86 |  | 400,86 |  |
+| PEM | AE AENE ou à affecter sur TF |  |  |  | 331,17 |  | 2 668,11 |  | 2 999,28 |  |
+| Total |  |  |  |  | 331,17 |  | 3 068,96 |  | 3 400,13 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p461-t724 pages=461 -->
@@ -21095,15 +21095,15 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p566-t174 pages=566 -->
 SYNTHESE ACTION 10
 
-| Opérations stratégiques | Titre 3 | AE › Titre 5 | (M€) › Titre 6 | (M€) › Titre 6 | Total | Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AOA | 11,45 | 249,94 |  |  | 261,39 | 13,03 | 174,61 |  | 187,64 |
-| PEM |  | 619,96 |  |  | 619,96 |  | 387,99 |  | 387,99 |
-| Total | 11,45 | 869,90 |  |  | 881,35 | 13,03 | 562,60 |  | 575,64 |
-| Opérations stratégiques |  |  |  | AE |  | AEANE | 2011 |  | Total |
-| AOA |  |  |  | AE hors TF |  |  |  | 261,39 | 261,39 |
-| PEM |  |  |  | AE AENE ou à affecter sur TF |  | 103,58 |  | 619,96 | 723,54 |
-| Total |  |  |  |  |  | 103,58 |  | 881,35 | 984,93 |
+| Opérations stratégiques | Titre 3 | AE › Titre 5 | (M€) › Titre 6 | Total | Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AOA | 11,45 | 249,94 |  | 261,39 | 13,03 | 174,61 |  | 187,64 |
+| PEM |  | 619,96 |  | 619,96 |  | 387,99 |  | 387,99 |
+| Total | 11,45 | 869,90 |  | 881,35 | 13,03 | 562,60 |  | 575,64 |
+| Opérations stratégiques |  |  | AE |  | AEANE | 2011 |  | Total |
+| AOA |  |  | AE hors TF |  |  |  | 261,39 | 261,39 |
+| PEM |  |  | AE AENE ou à affecter sur TF |  | 103,58 |  | 619,96 | 723,54 |
+| Total |  |  |  |  | 103,58 |  | 881,35 | 984,93 |
 <!-- /tableau -->
 
 <!-- tableau id=p566-t343 pages=566 -->

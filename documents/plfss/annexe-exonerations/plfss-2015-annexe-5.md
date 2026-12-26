@@ -3627,10 +3627,10 @@ Par ailleurs, en raison des spécificités du travail en détention :
 <!-- tableau id=p114-t562 pages=114 -->
 -la CSG est due à taux réduit.
 
-| Cotisations Cotisations patronales Contributions salariales Maladie Vieillesse AT/MP AF Vieillesse CSA CRDS CSG Personnes détenues Assiette Assiette travaillant pour 4,20% forfaitaire 2,20% forfaitaire 0,30% 0,50% 5,70% l'administration à 67h/SMIC à 67 h/SMIC (service général) Personnes détenues Exonération travaillant pour la régie 4,20% 10% 2,20% 6,85% 0,30% 0,50% 5,70% (RIEP-SIEP) Personnes détenues travaillant en 4,20% 10% Tx variable 6,85% 0,30% 0,50% 5,70% concession | Cotisations Cotisations patronales Contributions salariales Maladie Vieillesse AT/MP AF Vieillesse CSA CRDS CSG Personnes détenues Assiette Assiette travaillant pour 4,20% forfaitaire 2,20% forfaitaire 0,30% 0,50% 5,70% l'administration à 67h/SMIC à 67 h/SMIC (service général) Personnes détenues Exonération travaillant pour la régie 4,20% 10% 2,20% 6,85% 0,30% 0,50% 5,70% (RIEP-SIEP) Personnes détenues travaillant en 4,20% 10% Tx variable 6,85% 0,30% 0,50% 5,70% concession | Cotisations Cotisations patronales Contributions salariales Maladie Vieillesse AT/MP AF Vieillesse CSA CRDS CSG Personnes détenues Assiette Assiette travaillant pour 4,20% forfaitaire 2,20% forfaitaire 0,30% 0,50% 5,70% l'administration à 67h/SMIC à 67 h/SMIC (service général) Personnes détenues Exonération travaillant pour la régie 4,20% 10% 2,20% 6,85% 0,30% 0,50% 5,70% (RIEP-SIEP) Personnes détenues travaillant en 4,20% 10% Tx variable 6,85% 0,30% 0,50% 5,70% concession |
-| --- | --- | --- |
-|  | Données chiffrées (2013) |  |
-|  |  | 32,5 M€ de masse salariale (source ACOSS) |
+| Cotisations Cotisations patronales Contributions salariales Maladie Vieillesse AT/MP AF Vieillesse CSA CRDS CSG Personnes détenues Assiette Assiette travaillant pour 4,20% forfaitaire 2,20% forfaitaire 0,30% 0,50% 5,70% l'administration à 67h/SMIC à 67 h/SMIC (service général) Personnes détenues Exonération travaillant pour la régie 4,20% 10% 2,20% 6,85% 0,30% 0,50% 5,70% (RIEP-SIEP) Personnes détenues travaillant en 4,20% 10% Tx variable 6,85% 0,30% 0,50% 5,70% concession | Cotisations Cotisations patronales Contributions salariales Maladie Vieillesse AT/MP AF Vieillesse CSA CRDS CSG Personnes détenues Assiette Assiette travaillant pour 4,20% forfaitaire 2,20% forfaitaire 0,30% 0,50% 5,70% l'administration à 67h/SMIC à 67 h/SMIC (service général) Personnes détenues Exonération travaillant pour la régie 4,20% 10% 2,20% 6,85% 0,30% 0,50% 5,70% (RIEP-SIEP) Personnes détenues travaillant en 4,20% 10% Tx variable 6,85% 0,30% 0,50% 5,70% concession |
+| --- | --- |
+| Données chiffrées (2013) |  |
+|  | 32,5 M€ de masse salariale (source ACOSS) |
 <!-- /tableau -->
 
 <!-- p. 115 -->

@@ -717,26 +717,26 @@ On note en outre que l’année 2009 a été « exceptionnelle » du fait de la 
 <!-- tableau id=p029-t542 pages=29 -->
 CP Md€)
 
-| AE en Md€ | 2011 | 2011 | 2012 |  | 2013 |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Budget triennal |  | 1,22 |  | 1,22 |  | 1,22 |
-| Crédits disponibles (hors fonds de concours) |  | 1,23 |  |  |  |  |
-| Écart 2011 pour crédits alloués |  | 0,00 |  |  |  |  |
-| Dépenses de la mission (hors fonds de concours) |  | 1,22 |  |  |  |  |
-| Écart 2011 pour dépenses |  | 0,00 |  |  |  |  |
+| AE en Md€ | 2011 | 2012 |  | 2013 |  |
+| --- | --- | --- | --- | --- | --- |
+| Budget triennal | 1,22 |  | 1,22 |  | 1,22 |
+| Crédits disponibles (hors fonds de concours) | 1,23 |  |  |  |  |
+| Écart 2011 pour crédits alloués | 0,00 |  |  |  |  |
+| Dépenses de la mission (hors fonds de concours) | 1,22 |  |  |  |  |
+| Écart 2011 pour dépenses | 0,00 |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t173 pages=30 -->
-| CP en Md€ | 2011 | 2011 | 2012 |  | 2013 |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Budget triennal |  | 1,22 |  | 1,22 |  | 1,22 |
-| Crédits disponibles (hors fonds de concours) |  | 1,23 |  |  |  |  |
-| Écart 2011 pour crédits alloués |  | 0,00 |  |  |  |  |
-| Dépenses de la mission (hors fonds de concours) |  | 1,23 |  |  |  |  |
-| Écart 2011 pour dépenses |  | 0,01 |  |  |  |  |
+| CP en Md€ | 2011 | 2012 |  | 2013 |  |
+| --- | --- | --- | --- | --- | --- |
+| Budget triennal | 1,22 |  | 1,22 |  | 1,22 |
+| Crédits disponibles (hors fonds de concours) | 1,23 |  |  |  |  |
+| Écart 2011 pour crédits alloués | 0,00 |  |  |  |  |
+| Dépenses de la mission (hors fonds de concours) | 1,23 |  |  |  |  |
+| Écart 2011 pour dépenses | 0,01 |  |  |  |  |
 <!-- /tableau -->
 
 Du fait des reports de crédits, la consommation de CP au niveau de la mission affiche en 2011 une dizaine de millions d’euros d’écart avec la prévision correspondante du budget triennal 2011-2013.

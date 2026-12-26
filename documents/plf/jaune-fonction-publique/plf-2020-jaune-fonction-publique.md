@@ -805,9 +805,9 @@ Sur les 5,8 millions d’emplois publics au sens large retenus dans cette étud
 <!-- tableau id=p029-t422 pages=29 -->
 Figure V 1.E5-1 : Taux d’emploi public et part de l’emploi public dans l’emploi total selon la catégorie de zone d’emploi
 
-| Catégorie de zone d’emploi › Île-de-France* dont Paris › Grandes Métropoles Unités urbaines ≥ 100 000 hab. Unités urbaines de 50 à 100 000 hab. Unités urbaines de 20 à 50 000 hab. Unités urbaines < 20 000 hab. | Grandes Métropoles Unités urbaines ≥ 100 000 hab. Unités urbaines de 50 à 100 000 hab. Unités urbaines de 20 à 50 000 hab. Unités urbaines < 20 000 hab. | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 9,9 11,9 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 9,9 11,9 › 9,8 8,5 8 7,7 7 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 2,9 4,1 › 2,8 1,8 1,4 0,9 0,5 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 5,5 5,9 › 5,1 5,1 4,9 4,9 4,7 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 1,6 1,9 › 1,9 1,7 1,7 1,9 1,8 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | 23,5 % 21,9 % › 25,3 % 27,5 % 26,0 % 26,2 % 23,7 % | Total › 23,5 % 21,9 % › 25,3 % 27,5 % 26,0 % 26,2 % 23,7 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 6,1 % 7,6 % › 7,1 % 5,3 % 4,4 % 2,9 % 1,7 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 13,6 % 10,9 % › 13,3 % 17,0 % 16,1 % 17,0 % 15,8 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 3,7 % 3,5 % › 4,8 % 5,2 % 5,4 % 6,3 % 6,1 % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Moyenne France |  |  | 8,8 |  | 2 |  |  | 5,1 |  |  | 1,7 |  | 25,0 % |  |  | 5,7 % | 14,6 % |  |  | 4,7 % |
+| Catégorie de zone d’emploi › Île-de-France* dont Paris › Grandes Métropoles Unités urbaines ≥ 100 000 hab. Unités urbaines de 50 à 100 000 hab. Unités urbaines de 20 à 50 000 hab. Unités urbaines < 20 000 hab. | Grandes Métropoles Unités urbaines ≥ 100 000 hab. Unités urbaines de 50 à 100 000 hab. Unités urbaines de 20 à 50 000 hab. Unités urbaines < 20 000 hab. | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 9,9 11,9 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 9,9 11,9 › 9,8 8,5 8 7,7 7 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 2,9 4,1 › 2,8 1,8 1,4 0,9 0,5 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 5,5 5,9 › 5,1 5,1 4,9 4,9 4,7 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 1,6 1,9 › 1,9 1,7 1,7 1,9 1,8 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | 23,5 % 21,9 % › 25,3 % 27,5 % 26,0 % 26,2 % 23,7 % | Total › 23,5 % 21,9 % › 25,3 % 27,5 % 26,0 % 26,2 % 23,7 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 6,1 % 7,6 % › 7,1 % 5,3 % 4,4 % 2,9 % 1,7 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 13,6 % 10,9 % › 13,3 % 17,0 % 16,1 % 17,0 % 15,8 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 3,7 % 3,5 % › 4,8 % 5,2 % 5,4 % 6,3 % 6,1 % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyenne France |  |  | 8,8 |  | 2 |  | 5,1 |  | 1,7 |  | 25,0 % |  |  | 5,7 % | 14,6 % |  | 4,7 % |
 <!-- /tableau -->
 
 Source : Données France Stratégie à partir des données Acoss** et Insee (Siasp, Estel, recensement) pour l’année 2015.
@@ -1414,9 +1414,9 @@ Le nombre d’emplois offerts aux recrutements externes sans concours, y compris
 <!-- tableau id=p044-t605 pages=44 -->
 Figure V 2.1-1 : Nombre de postes offerts aux recrutements externes dans la fonction publique de l’État (FPE) par voie d’accès
 
-| Postes offerts aux recrutements externes › Total postes offerts sur concours Concours externe Concours unique Troisième concours Total postes offerts sans concours Sans concours Pacte | Total postes offerts sur concours Concours externe Concours unique Troisième concours Total postes offerts sans concours Sans concours Pacte | 2006 › 34 910 32 602 1 411 897 607 194 413 |  | 2007 › 34 296 31 713 1 733 850 882 616 266 |  | 2015 › 36 530 34 566 1 177 787 877 566 311 |  | 2016 › 42 839 40 477 1 234 1 128 1 297 973 324 |  | 2017 › 40 798 38 650 819 1 329 1 616 1 320 296 | Part (en %) | Part (en %) › 96,2 91,1 1,9 3,1 3,8 3,1 0,7 | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) › -4,8 -4,5 -33,6 17,8 24,6 35,7 -8,6 | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) › 19,0 21,9 -52,7 56,4 83,2 114,3 11,3 | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) › 19,0 21,9 -52,7 56,4 83,2 114,3 11,3 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total postes offerts 35 517 aux recrutements externes |  |  | 35 178 |  | 37 407 |  | 44 136 |  | 42 414 |  | 100,0 |  |  |  | -8,6 |  |  | 20,6 |
+| Postes offerts aux recrutements externes › Total postes offerts sur concours Concours externe Concours unique Troisième concours Total postes offerts sans concours Sans concours Pacte | Total postes offerts sur concours Concours externe Concours unique Troisième concours Total postes offerts sans concours Sans concours Pacte | 2006 › 34 910 32 602 1 411 897 607 194 413 |  | 2007 › 34 296 31 713 1 733 850 882 616 266 |  | 2015 › 36 530 34 566 1 177 787 877 566 311 |  | 2016 › 42 839 40 477 1 234 1 128 1 297 973 324 |  | 2017 › 40 798 38 650 819 1 329 1 616 1 320 296 | Part (en %) | Part (en %) › 96,2 91,1 1,9 3,1 3,8 3,1 0,7 | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) › -4,8 -4,5 -33,6 17,8 24,6 35,7 -8,6 | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) › 19,0 21,9 -52,7 56,4 83,2 114,3 11,3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total postes offerts 35 517 aux recrutements externes |  |  | 35 178 |  | 37 407 |  | 44 136 |  | 42 414 |  | 100,0 |  |  | -8,6 |  | 20,6 |
 
 Source : GRECO Report, DGAFP – Dessi.
 <!-- /tableau -->
@@ -1460,17 +1460,17 @@ En 2017, l’État a pourvu 90 % des postes offerts2 par le recrutement de 38 36
 <!-- tableau id=p045-t559 pages=45 -->
 Figure V 2.1-3 : Nombre de recrutements externes et part des recrutements sans concours dans la FPE
 
-| Recrutements externes |  |  | 2006 | 2006 |  | 2007 | 2007 |  | 2015* | 2015* |  | 2016 | 2016 |  | 2017 | 2017 | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution › (en %) | 2017/2016 2017/2007 Part (en %) Évolution Évolution › (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total recrutements sur concours |  |  |  | 38 529 |  |  | 38 921 |  |  | 36 127 |  |  | 38 827 |  |  | 36 892 |  |  | 96,3 |  | -5,0 | -5,2 |
-| Concours externe |  | 36 |  | 151 | 36 |  | 429 | 34 |  | 256 | 36 |  | 568 | 34 |  | 810 |  | 91,0 |  |  | -4,8 | -4,4 |
-| Concours unique |  |  | 1 | 561 |  | 1 | 636 |  | 1 | 109 |  | 1 | 152 |  |  | 798 |  |  | 2,0 | -30,7 |  | -51,2 |
-| Troisième concours |  |  |  | 817 |  |  | 856 |  |  | 762 |  | 1 | 107 |  | 1 | 284 |  |  | 3,2 | 16,0 |  | 50,0 |
-| Total recrutements sans concours |  |  |  | 643 |  |  | 946 |  |  | 872 |  | 1 | 382 |  | 1 | 477 |  |  | 3,7 |  | 6,9 | 56,1 |
-| Sans concours |  |  |  | 223 |  |  | 680 |  |  | 566 |  | 1 | 085 |  | 1 | 335 |  |  | 3,4 | 23,0 |  | 96,3 |
-| Pacte |  |  |  | 420 |  |  | 266 |  |  | 306 |  |  | 297 |  |  | 142 |  |  | 0,4 | -52,2 |  | -46,6 |
-| Total recrutements externes |  | 39 |  | 172 | 39 |  | 867 | 36 |  | 999 | 40 |  | 209 | 38 |  | 369 |  |  | 100 |  | -4,6 | -3,8 |
-| Source : GRECO Report, DGAFP | – | Dessi. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Recrutements externes |  |  | 2006 | 2006 |  | 2007 | 2007 |  | 2015* | 2015* |  | 2016 | 2016 |  | 2017 | 2017 | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution › (en %) | 2017/2016 2017/2007 Part (en %) Évolution Évolution › (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total recrutements sur concours |  |  |  | 38 529 |  |  | 38 921 |  |  | 36 127 |  |  | 38 827 |  |  | 36 892 |  | 96,3 |  | -5,0 | -5,2 |
+| Concours externe |  | 36 |  | 151 | 36 |  | 429 | 34 |  | 256 | 36 |  | 568 | 34 |  | 810 | 91,0 |  |  | -4,8 | -4,4 |
+| Concours unique |  |  | 1 | 561 |  | 1 | 636 |  | 1 | 109 |  | 1 | 152 |  |  | 798 |  | 2,0 | -30,7 |  | -51,2 |
+| Troisième concours |  |  |  | 817 |  |  | 856 |  |  | 762 |  | 1 | 107 |  | 1 | 284 |  | 3,2 | 16,0 |  | 50,0 |
+| Total recrutements sans concours |  |  |  | 643 |  |  | 946 |  |  | 872 |  | 1 | 382 |  | 1 | 477 |  | 3,7 |  | 6,9 | 56,1 |
+| Sans concours |  |  |  | 223 |  |  | 680 |  |  | 566 |  | 1 | 085 |  | 1 | 335 |  | 3,4 | 23,0 |  | 96,3 |
+| Pacte |  |  |  | 420 |  |  | 266 |  |  | 306 |  |  | 297 |  |  | 142 |  | 0,4 | -52,2 |  | -46,6 |
+| Total recrutements externes |  | 39 |  | 172 | 39 |  | 867 | 36 |  | 999 | 40 |  | 209 | 38 |  | 369 |  | 100 |  | -4,6 | -3,8 |
+| Source : GRECO Report, DGAFP | – | Dessi. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 * Les résultats estimés corrigent l’absence de réponse pour certains recrutements, essentiellement sans concours ou Pacte.
 <!-- /tableau -->
@@ -8735,42 +8735,42 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 <!-- tableau id=p188-t224 pages=188 -->
 Figure 1.5-3 : Effectifs physiques de la fonction publique territoriale par statut des agents et type de collectivité au 31 décembre
 
-|  |  |  | 2016(1) | 2016(1) |  | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin › (en %) | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin › (en %) | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin › 2017 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Fonctionnnaires (3) |  | 795 290 |  | 786 019 |  | -1,2 | 78 |
-| › Communes (2) |  | Contractuels (3) Autres catégories et statuts (4) |  | 199 721 16 536 |  | 208 629 15 344 |  | 4,5 -7,2 | 21 2 |
-|  |  | Total | 1 | 011 547 |  | 1 009 992 |  | -0,2 | 100 |
-|  |  | Fonctionnnaires (3) |  | 221 589 |  | 219 413 |  | -1,0 | 78 |
-| › Départements |  | Contractuels (3) Autres catégories et statuts (4) |  | 26 127 36 608 |  | 27 259 36 378 |  | 4,3 -0,6 | 10 13 |
-|  |  | Total |  | 284 324 |  | 283 050 |  | -0,4 | 100 |
-|  |  | Fonctionnnaires (3) |  | 75 805 |  | 76 047 |  | 0,3 | 86 |
-| › Régions |  | Contractuels (3) Autres catégories et statuts (4) |  | 9 171 1 356 |  | 10 964 1 323 |  | 19,6 -2,4 | 12 1 |
-|  |  | Total |  | 86 332 |  | 88 334 |  | 2,3 | 100 |
-|  |  | Fonctionnnaires (3) | 1 092 684 |  |  | 1 081 479 |  | -1,0 | 78 |
-| Total collectivités territoriales |  | Contractuels (3) Autres catégories et statuts (4) |  | 235 019 54 500 |  | 246 852 53 045 |  | 5,0 -2,7 | 18 4 |
-|  |  | Total | 1 | 382 203 |  | 1 381 376 |  | -0,1 | 100 |
-|  |  | Fonctionnnaires (3) |  | 85 759 |  | 84 169 |  | -1,9 | 66 |
-| Établissements communaux | (2) | Contractuels Autres catégories et statuts (4) |  | 40 982 1 885 |  | 41 456 1 792 |  | 1,2 -4,9 | 33 1 |
-|  |  | Total |  | 128 626 |  | 127 417 |  | -0,9 | 100 |
-|  |  | Fonctionnnaires (3) |  | 228 671 |  | 239 975 |  | 4,9 | 76 |
-| › Établissements intercommunaux (2) |  | Contractuels (3) |  | 67 918 |  | 74 241 |  | 9,3 | 23 |
-|  |  | Autres catégories et statuts (4) |  | 3 193 |  | 3 312 |  | 3,7 | 1 |
-|  |  | Total |  | 299 782 |  | 317 528 |  | 5,9 | 100 |
-|  |  | Fonctionnnaires (3) |  | 58 170 |  | 58 051 |  | -0,2 | 86 |
-| › Établissement départementaux |  | Contractuels (3) Autres catégories et statuts (4) |  | 8 531 | 138 | 9 158 154 |  | 7,3 11,6 | 14 0 |
-|  |  | Total |  | 66 839 |  | 67 363 |  | 0,8 | 100 |
-|  |  | Fonctionnnaires (3) |  | 3 984 |  | 4 092 |  | 2,7 | 48 |
-| › Autres EPA locaux |  | Contractuels (3) Autres catégories et statuts (4) |  | 4 405 | 33 | 4 424 37 |  | 0,4 12,1 | 52 0 |
-|  |  | Total |  | 8 422 |  | 8 553 |  | 1,6 | 100 |
-|  |  | Fonctionnnaires (3) |  | 376 584 |  | 386 287 |  | 2,6 | 74 |
-| Total EPA locaux |  | Contractuels (3) Autres catégories et statuts (4) |  | 121 836 5 249 |  | 129 279 5 295 |  | 6,1 0,9 | 25 1 |
-|  |  | Total |  | 503 669 |  | 520 861 |  | 3,4 | 100 |
-|  |  | Fonctionnnaires (3) | 1 469 268 |  |  | 1 467 766 |  | -0,1 | 77 |
-| Total FPT |  | Contractuels (3) Autres catégories et statuts (4) |  | 356 855 59 749 |  | 376 131 58 340 |  | 5,4 -2,4 | 20 3 |
-|  |  | Total | 1 | 885 872 |  | 1 902 237 |  | 0,9 | 100 |
-|  |  | Fonctionnnaires (3) | 1 113 704 |  |  | 1 114 255 |  | 0,0 | 76 |
-| Total secteur communal (5) |  | Contractuels (3) Autres catégories et statuts (4) |  | 313 026 21 647 |  | 328 750 20 485 |  | 5,0 -5,4 | 22 1 |
-|  |  | Total | 1 | 448 377 |  | 1 463 490 |  | 1,0 | 100 |
+|  |  |  | 2016(1) | 2016(1) |  | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin › (en %) | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin › 2017 (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Fonctionnnaires (3) |  | 795 290 |  | 786 019 | -1,2 | 78 |
+| › Communes (2) |  | Contractuels (3) Autres catégories et statuts (4) |  | 199 721 16 536 |  | 208 629 15 344 | 4,5 -7,2 | 21 2 |
+|  |  | Total | 1 | 011 547 |  | 1 009 992 | -0,2 | 100 |
+|  |  | Fonctionnnaires (3) |  | 221 589 |  | 219 413 | -1,0 | 78 |
+| › Départements |  | Contractuels (3) Autres catégories et statuts (4) |  | 26 127 36 608 |  | 27 259 36 378 | 4,3 -0,6 | 10 13 |
+|  |  | Total |  | 284 324 |  | 283 050 | -0,4 | 100 |
+|  |  | Fonctionnnaires (3) |  | 75 805 |  | 76 047 | 0,3 | 86 |
+| › Régions |  | Contractuels (3) Autres catégories et statuts (4) |  | 9 171 1 356 |  | 10 964 1 323 | 19,6 -2,4 | 12 1 |
+|  |  | Total |  | 86 332 |  | 88 334 | 2,3 | 100 |
+|  |  | Fonctionnnaires (3) | 1 092 684 |  |  | 1 081 479 | -1,0 | 78 |
+| Total collectivités territoriales |  | Contractuels (3) Autres catégories et statuts (4) |  | 235 019 54 500 |  | 246 852 53 045 | 5,0 -2,7 | 18 4 |
+|  |  | Total | 1 | 382 203 |  | 1 381 376 | -0,1 | 100 |
+|  |  | Fonctionnnaires (3) |  | 85 759 |  | 84 169 | -1,9 | 66 |
+| Établissements communaux | (2) | Contractuels Autres catégories et statuts (4) |  | 40 982 1 885 |  | 41 456 1 792 | 1,2 -4,9 | 33 1 |
+|  |  | Total |  | 128 626 |  | 127 417 | -0,9 | 100 |
+|  |  | Fonctionnnaires (3) |  | 228 671 |  | 239 975 | 4,9 | 76 |
+| › Établissements intercommunaux (2) |  | Contractuels (3) |  | 67 918 |  | 74 241 | 9,3 | 23 |
+|  |  | Autres catégories et statuts (4) |  | 3 193 |  | 3 312 | 3,7 | 1 |
+|  |  | Total |  | 299 782 |  | 317 528 | 5,9 | 100 |
+|  |  | Fonctionnnaires (3) |  | 58 170 |  | 58 051 | -0,2 | 86 |
+| › Établissement départementaux |  | Contractuels (3) Autres catégories et statuts (4) |  | 8 531 | 138 | 9 158 154 | 7,3 11,6 | 14 0 |
+|  |  | Total |  | 66 839 |  | 67 363 | 0,8 | 100 |
+|  |  | Fonctionnnaires (3) |  | 3 984 |  | 4 092 | 2,7 | 48 |
+| › Autres EPA locaux |  | Contractuels (3) Autres catégories et statuts (4) |  | 4 405 | 33 | 4 424 37 | 0,4 12,1 | 52 0 |
+|  |  | Total |  | 8 422 |  | 8 553 | 1,6 | 100 |
+|  |  | Fonctionnnaires (3) |  | 376 584 |  | 386 287 | 2,6 | 74 |
+| Total EPA locaux |  | Contractuels (3) Autres catégories et statuts (4) |  | 121 836 5 249 |  | 129 279 5 295 | 6,1 0,9 | 25 1 |
+|  |  | Total |  | 503 669 |  | 520 861 | 3,4 | 100 |
+|  |  | Fonctionnnaires (3) | 1 469 268 |  |  | 1 467 766 | -0,1 | 77 |
+| Total FPT |  | Contractuels (3) Autres catégories et statuts (4) |  | 356 855 59 749 |  | 376 131 58 340 | 5,4 -2,4 | 20 3 |
+|  |  | Total | 1 | 885 872 |  | 1 902 237 | 0,9 | 100 |
+|  |  | Fonctionnnaires (3) | 1 113 704 |  |  | 1 114 255 | 0,0 | 76 |
+| Total secteur communal (5) |  | Contractuels (3) Autres catégories et statuts (4) |  | 313 026 21 647 |  | 328 750 20 485 | 5,0 -5,4 | 22 1 |
+|  |  | Total | 1 | 448 377 |  | 1 463 490 | 1,0 | 100 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales. (3) Pour respecter le secret statistique, dans la FPT les militaires (sapeurs-pompiers de Marseille) sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels. (4) Dans la FPT, la catégorie «autres catégories et statuts» recouvre principalement des assistants maternels et familiaux et des apprentis. (5) Le secteur communal comprend les communes, les établissements intercommunaux et d’autres EPA locaux tels que les OPHLM, les caisses du crédit municipal, les régies, etc.
@@ -8787,42 +8787,42 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, t
 <!-- tableau id=p189-t220 pages=189 -->
 Figure 1.5-4 : Effectifs en équivalent temps plein (ETP) de la fonction publique territoriale par statut des agents et type de collectivité au 31 décembre
 
-|  |  | ETP | ETP | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin |  | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin › (en %) | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin › (en %) | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin › 2017 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Fonctionnnaires (3) |  |  | 746 455 | 737 177 |  | -1,2 | 82 |
-| › Communes (2) | Contractuels (3) Autres catégories et statuts (4) |  |  | 144 828 153 016 13 595 12 642 |  |  | 5,7 -7,0 | 17 1 |
-|  | Total |  |  | 904 878 | 902 835 |  | -0,2 | 100 |
-|  | Fonctionnnaires (3) |  |  | 212 042 | 209 672 |  | -1,1 | 79 |
-| › Départements | Contractuels (3) Autres catégories et statuts (4) |  |  | 23 824 25 014 32 314 32 164 |  |  | 5,0 -0,5 | 9 12 |
-|  | Total |  |  | 268 180 | 266 850 |  | -0,5 | 100 |
-|  | Fonctionnnaires (3) |  |  | 73 352 | 73 498 |  | 0,2 | 87 |
-| › Régions | Contractuels (3) Autres catégories et statuts (4) |  |  | 8 188 9 893 1 158 1 130 |  |  | 20,8 -2,4 | 12 1 |
-|  | Total |  |  | 82 698 | 84 522 |  | 2,2 | 100 |
-|  | Fonctionnnaires (3) |  |  | 1 031 848 | 1 020 347 |  | -1,1 | 81 |
-| Contractuels (3) Total collectivités territoriales Autres catégories et statuts (4) |  |  |  | 176 840 187 923 47 067 45 937 |  |  | 6,3 -2,4 | 15 4 |
-|  | Total |  | 1 |  | 1 254 206 |  | -0,1 | 100 |
-|  | Fonctionnnaires (3) |  |  | 78 395 | 76 914 |  | -1,9 | 70 |
-| Contractuels (3) Établissements communaux (2) Autres catégories et statuts (4) |  |  |  | 31 208 31 822 1 587 1 512 |  |  | 2,0 -4,7 | 29 1 |
-|  | Total |  |  | 111 190 | 110 248 |  | -0,8 | 100 |
-|  | Fonctionnnaires (3) |  |  | 213 973 | 224 743 |  | 5,0 | 78 |
-| › Établissements intercommunaux (2) | Contractuels (3) |  |  | 54 578 | 60 565 |  | 11,0 | 21 |
-|  | Autres catégories et statuts (4) |  |  | 2 689 | 2 815 |  | 4,7 | 1 |
-|  | Total |  |  | 271 240 | 288 123 |  | 6,2 | 100 |
-|  | Fonctionnnaires (3) |  |  | 57 286 | 57 126 |  | -0,3 | 89 |
-| Contractuels (3) Établissement départementaux Autres catégories et statuts (4) |  |  |  | 6 503 7 054 118 131 |  |  | 8,5 11,0 | 11 0 |
-|  | Total |  |  | 63 907 | 64 311 |  | 0,6 | 100 |
-|  | Fonctionnnaires (3) |  |  | 3 781 | 3 869 |  | 2,3 | 51 |
-| › Autres EPA locaux | Contractuels (3) Autres catégories et statuts (4) |  |  | 3 688 3 689 30 33 |  |  | 0,0 10,0 | 49 0 |
-|  | Total |  |  | 7 499 | 7 590 |  | 1,2 | 100 |
-|  | Fonctionnnaires (3) |  |  | 353 435 | 362 652 |  | 2,6 | 77 |
-| Total EPA locaux | Contractuels (3) Autres catégories et statuts (4) |  |  | 95 977 103 130 4 424 4 491 |  |  | 7,5 1,5 | 22 1 |
-|  | Total |  |  | 453 836 | 470 272 |  | 3,6 | 100 |
-|  | Fonctionnnaires (3) |  |  | 1 385 283 | 1 382 999 |  | -0,2 | 80 |
-| Total FPT | Contractuels (3) Autres catégories et statuts | (4) |  | 272 818 291 052 51 491 50 427 |  |  | 6,7 -2,1 | 17 3 |
-|  | Total |  | 1 |  | 1 724 479 |  | 0,9 | 100 |
-|  | Fonctionnnaires (3) |  |  | 1 042 603 | 1 042 703 |  | 0,0 | 80 |
-| Total secteur communal (5) | Contractuels (3) Autres catégories et statuts | (4) |  | 234 303 249 091 17 901 17 002 |  |  | 6,3 -5,0 | 19 1 |
-|  | Total |  | 1 |  | 1 308 796 |  | 1,1 | 100 |
+|  |  | ETP | ETP | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin |  | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin › (en %) | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin › 2017 (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Fonctionnnaires (3) |  |  | 746 455 | 737 177 | -1,2 | 82 |
+| › Communes (2) | Contractuels (3) Autres catégories et statuts (4) |  |  | 144 828 153 016 13 595 12 642 |  | 5,7 -7,0 | 17 1 |
+|  | Total |  |  | 904 878 | 902 835 | -0,2 | 100 |
+|  | Fonctionnnaires (3) |  |  | 212 042 | 209 672 | -1,1 | 79 |
+| › Départements | Contractuels (3) Autres catégories et statuts (4) |  |  | 23 824 25 014 32 314 32 164 |  | 5,0 -0,5 | 9 12 |
+|  | Total |  |  | 268 180 | 266 850 | -0,5 | 100 |
+|  | Fonctionnnaires (3) |  |  | 73 352 | 73 498 | 0,2 | 87 |
+| › Régions | Contractuels (3) Autres catégories et statuts (4) |  |  | 8 188 9 893 1 158 1 130 |  | 20,8 -2,4 | 12 1 |
+|  | Total |  |  | 82 698 | 84 522 | 2,2 | 100 |
+|  | Fonctionnnaires (3) |  |  | 1 031 848 | 1 020 347 | -1,1 | 81 |
+| Contractuels (3) Total collectivités territoriales Autres catégories et statuts (4) |  |  |  | 176 840 187 923 47 067 45 937 |  | 6,3 -2,4 | 15 4 |
+|  | Total |  | 1 |  | 1 254 206 | -0,1 | 100 |
+|  | Fonctionnnaires (3) |  |  | 78 395 | 76 914 | -1,9 | 70 |
+| Contractuels (3) Établissements communaux (2) Autres catégories et statuts (4) |  |  |  | 31 208 31 822 1 587 1 512 |  | 2,0 -4,7 | 29 1 |
+|  | Total |  |  | 111 190 | 110 248 | -0,8 | 100 |
+|  | Fonctionnnaires (3) |  |  | 213 973 | 224 743 | 5,0 | 78 |
+| › Établissements intercommunaux (2) | Contractuels (3) |  |  | 54 578 | 60 565 | 11,0 | 21 |
+|  | Autres catégories et statuts (4) |  |  | 2 689 | 2 815 | 4,7 | 1 |
+|  | Total |  |  | 271 240 | 288 123 | 6,2 | 100 |
+|  | Fonctionnnaires (3) |  |  | 57 286 | 57 126 | -0,3 | 89 |
+| Contractuels (3) Établissement départementaux Autres catégories et statuts (4) |  |  |  | 6 503 7 054 118 131 |  | 8,5 11,0 | 11 0 |
+|  | Total |  |  | 63 907 | 64 311 | 0,6 | 100 |
+|  | Fonctionnnaires (3) |  |  | 3 781 | 3 869 | 2,3 | 51 |
+| › Autres EPA locaux | Contractuels (3) Autres catégories et statuts (4) |  |  | 3 688 3 689 30 33 |  | 0,0 10,0 | 49 0 |
+|  | Total |  |  | 7 499 | 7 590 | 1,2 | 100 |
+|  | Fonctionnnaires (3) |  |  | 353 435 | 362 652 | 2,6 | 77 |
+| Total EPA locaux | Contractuels (3) Autres catégories et statuts (4) |  |  | 95 977 103 130 4 424 4 491 |  | 7,5 1,5 | 22 1 |
+|  | Total |  |  | 453 836 | 470 272 | 3,6 | 100 |
+|  | Fonctionnnaires (3) |  |  | 1 385 283 | 1 382 999 | -0,2 | 80 |
+| Total FPT | Contractuels (3) Autres catégories et statuts | (4) |  | 272 818 291 052 51 491 50 427 |  | 6,7 -2,1 | 17 3 |
+|  | Total |  | 1 |  | 1 724 479 | 0,9 | 100 |
+|  | Fonctionnnaires (3) |  |  | 1 042 603 | 1 042 703 | 0,0 | 80 |
+| Total secteur communal (5) | Contractuels (3) Autres catégories et statuts | (4) |  | 234 303 249 091 17 901 17 002 |  | 6,3 -5,0 | 19 1 |
+|  | Total |  | 1 |  | 1 308 796 | 1,1 | 100 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales. (3) Pour respecter le secret statistique, dans la FPT, les militaires (sapeurs-pompiers de Marseille) sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels. (4) Dans la FPT, la catégorie « autres catégories et statuts » recouvre principalement des assistants maternels et familiaux et des apprentis. (5) Le secteur communal comprend les communes, les établissements intercommunaux et d’autres EPA locaux tels que les OPHLM,  les caisses du crédit municipal, les régies, etc.
@@ -11410,9 +11410,9 @@ nd : données non disponibles, non communiquées ou manquantes.
 <!-- tableau id=p251-t221 pages=251 -->
 Figure 3.3-3 : Recrutement par la voie du troisième concours dans la fonction publique territoriale (1) et par cadre d’emplois en 2017
 
-| Catégorie A+ Administrateur territorial Total catégorie A+ Catégorie A Bibliothécaire Ingénieur Total catégorie A Catégorie B Animateur Animateur principal de 2e classe Assistant socio-éducatif Chef de service de police municipale Rédacteur Rédacteur principal de 2e classe Total catégorie B Catégorie C Atsem principal 2e classe Agent de maîtrise Adjoint technique principal de 2e classe des établissements d’enseignement Adjoint du patrimoine principal de 2e classe Adjoint animation principal 2e classe Adjoint d’animation 1re classe Total catégorie C | Postes offerts 4 4 19 66 85 113 23 20 16 359 184 715 705 110 10 147 26 34 1 032 | H F 17 15 17 15 72 242 192 268 264 510 148 168 21 21 21 140 8 2 298 2 300 129 721 625 3 352 400 599 225 26 11 3 73 80 8 6 19 16 736 730 | Inscrits (2) › H F 17 15 17 15 72 242 192 268 264 510 148 168 21 21 21 140 8 2 298 2 300 129 721 625 3 352 400 599 225 26 11 3 73 80 8 6 19 16 736 730 | Total 32 32 314 460 774 316 42 161 10 2 598 850 3 977 999 251 14 153 14 35 1 466 | H F 10 7 10 7 28 122 94 142 122 264 113 115 15 11 16 91 3 0 233 1 842 70 332 450 2 391 384 517 177 24 6 2 72 76 5 4 14 12 658 635 | Présents (2) › H F 10 7 10 7 28 122 94 142 122 264 113 115 15 11 16 91 3 0 233 1 842 70 332 450 2 391 384 517 177 24 6 2 72 76 5 4 14 12 658 635 | Total 17 17 150 236 386 228 26 107 3 2 075 402 2 841 901 201 8 148 9 26 1 293 | H 3 3 13 34 47 34 11 7 0 74 17 143 358 101 6 70 3 6 544 | Admissibles (2) › F 6 6 32 70 102 44 6 27 1 545 118 741 431 13 0 73 1 6 523 | Total 9 9 45 104 149 78 17 34 1 619 135 884 789 114 6 143 4 11 1 067 | H 1 1 5 17 22 21 7 4 0 40 16 88 337 70 4 70 3 4 488 | Admis (2) › F 2 2 14 42 56 23 5 16 0 294 83 421 364 10 0 72 0 5 451 | Admis (2) › Total 3 3 19 59 78 44 12 20 0 334 99 509 701 80 4 142 3 9 939 | % femmes 66,7 66,7 73,7 71,2 71,8 52,3 41,7 80,0 88,0 83,9 82,7 51,9 12,5 0,0 50,9 0,0 57,1 48,0 | % femmes 66,7 66,7 73,7 71,2 71,8 52,3 41,7 80,0 88,0 83,9 82,7 51,9 12,5 0,0 50,9 0,0 57,1 48,0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 1 836 | 1 642 | 4 607 | 6 249 | 1 240 | 3 297 | 4 537 | 737 | 1 372 | 2 109 | 599 | 930 | 1 529 |  | 60,8 |
+| Catégorie A+ Administrateur territorial Total catégorie A+ Catégorie A Bibliothécaire Ingénieur Total catégorie A Catégorie B Animateur Animateur principal de 2e classe Assistant socio-éducatif Chef de service de police municipale Rédacteur Rédacteur principal de 2e classe Total catégorie B Catégorie C Atsem principal 2e classe Agent de maîtrise Adjoint technique principal de 2e classe des établissements d’enseignement Adjoint du patrimoine principal de 2e classe Adjoint animation principal 2e classe Adjoint d’animation 1re classe Total catégorie C | Postes offerts 4 4 19 66 85 113 23 20 16 359 184 715 705 110 10 147 26 34 1 032 | H F 17 15 17 15 72 242 192 268 264 510 148 168 21 21 21 140 8 2 298 2 300 129 721 625 3 352 400 599 225 26 11 3 73 80 8 6 19 16 736 730 | Inscrits (2) › H F 17 15 17 15 72 242 192 268 264 510 148 168 21 21 21 140 8 2 298 2 300 129 721 625 3 352 400 599 225 26 11 3 73 80 8 6 19 16 736 730 | Total 32 32 314 460 774 316 42 161 10 2 598 850 3 977 999 251 14 153 14 35 1 466 | H F 10 7 10 7 28 122 94 142 122 264 113 115 15 11 16 91 3 0 233 1 842 70 332 450 2 391 384 517 177 24 6 2 72 76 5 4 14 12 658 635 | Présents (2) › H F 10 7 10 7 28 122 94 142 122 264 113 115 15 11 16 91 3 0 233 1 842 70 332 450 2 391 384 517 177 24 6 2 72 76 5 4 14 12 658 635 | Total 17 17 150 236 386 228 26 107 3 2 075 402 2 841 901 201 8 148 9 26 1 293 | H 3 3 13 34 47 34 11 7 0 74 17 143 358 101 6 70 3 6 544 | Admissibles (2) › F 6 6 32 70 102 44 6 27 1 545 118 741 431 13 0 73 1 6 523 | Total 9 9 45 104 149 78 17 34 1 619 135 884 789 114 6 143 4 11 1 067 | H 1 1 5 17 22 21 7 4 0 40 16 88 337 70 4 70 3 4 488 | Admis (2) › F 2 2 14 42 56 23 5 16 0 294 83 421 364 10 0 72 0 5 451 | Admis (2) › Total 3 3 19 59 78 44 12 20 0 334 99 509 701 80 4 142 3 9 939 | % femmes 66,7 66,7 73,7 71,2 71,8 52,3 41,7 80,0 88,0 83,9 82,7 51,9 12,5 0,0 50,9 0,0 57,1 48,0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | 1 836 | 1 642 | 4 607 | 6 249 | 1 240 | 3 297 | 4 537 | 737 | 1 372 | 2 109 | 599 | 930 | 1 529 | 60,8 |
 <!-- /tableau -->
 
 Source : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Centre national de la fonction publique territoriale.
@@ -11523,10 +11523,10 @@ Source : Bureau du recrutement et des concours de la Ville de Paris.
 <!-- tableau id=p254-t474 pages=254 -->
 Figure 3.3-7 : Recrutement par la voie du troisième concours de la Ville de Paris en 2017
 
-| Catégorie B | Postes offerts Hommes Femmes | Postes offerts Hommes Femmes | offerts Hommes Femmes | Inscrits offerts Hommes Femmes | Inscrits offerts Hommes Femmes | Total | Hommes Femmes | Hommes Femmes | Présents › Hommes Femmes | Présents › Hommes Femmes | Total | Hommes Femmes | Hommes Femmes | Hommes Femmes | Admis › Hommes Femmes | Total | % | femmes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Secrétaire administratif – Troisième voie |  | 2 | 18 |  | 49 | 67 |  | 2 |  | 7 | 9 |  | 1 | 0 |  | 1 |  | 0 |
-| Total |  | 2 | 18 |  | 49 | 67 |  | 2 |  | 7 | 9 |  | 1 | 0 |  | 1 |  | 0 |
+| Catégorie B | Postes offerts Hommes Femmes | offerts Hommes Femmes | Inscrits offerts Hommes Femmes | Total | Hommes Femmes | Présents › Hommes Femmes | Total | Hommes Femmes | Hommes Femmes | Admis › Hommes Femmes | Total | % | femmes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Secrétaire administratif – Troisième voie | 2 | 18 | 49 | 67 | 2 | 7 | 9 | 1 | 0 |  | 1 |  | 0 |
+| Total | 2 | 18 | 49 | 67 | 2 | 7 | 9 | 1 | 0 |  | 1 |  | 0 |
 <!-- /tableau -->
 
 Source : Bureau du recrutement et des concours de la Ville de Paris.
@@ -14999,10 +14999,10 @@ Faits et chiffres • édition 2019 - 461
 <!-- tableau id=p326-t221 pages=326 -->
 Figure 5.1-5 : Effectifs et principales caractéristiques des pensions de droit dérivé au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
 
-| Effectifs de pensions pour l'ensemble des départs de droit dérivé (1) Hommes Femmes Orphelins (3) | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Âge moyen des bénéficiaires Âge moyen de première mise en paiement (2) |  | 54,5 | 77,4 | 44,6 75,3 |  | 56,1 | 77,9 | 55,5 73,8 | 54,5 74,2 |
-| Pension mensuelle moyenne Avantage principal (en euros) (2) Avantage principal et accessoire (en euros) (2) |  | 791 821 | 1 024 1 067 | 793 802 809 842 |  | 868 901 | 890 927 | 518 614 542 647 | 542 661 573 695 |
+| Effectifs de pensions pour l'ensemble des départs de droit dérivé (1) Hommes Femmes Orphelins (3) | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Âge moyen des bénéficiaires Âge moyen de première mise en paiement (2) | 54,5 | 77,4 | 44,6 75,3 | 56,1 | 77,9 | 55,5 73,8 | 54,5 74,2 |
+| Pension mensuelle moyenne Avantage principal (en euros) (2) Avantage principal et accessoire (en euros) (2) | 791 821 | 1 024 1 067 | 793 802 809 842 | 868 901 | 890 927 | 518 614 542 647 | 542 661 573 695 |
 <!-- /tableau -->
 
 Sources : DGFiP – SRE, CNRACL et FSPOEIE.
@@ -16734,21 +16734,21 @@ NB : les générations 1946 (72  ans) à 1958 (60  ans) représentent 99,1 % d
 <!-- tableau id=p358-t222 pages=358 -->
 Figure 5.3-12 : Montant des pensions mensuelles brutes moyennes de droit direct et de droit dérivé versées au SRE, à la CNRACL et au FSPOEIE (stock)
 
-|  |  | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Effectifs des bénéficiaires de droit direct dont la pension est entrée en paiement au cours | 1 305 207 |  |  |  | 1 314 831 |  | 388 720 |  | 391 133 |  | 68 468 |  | 68 079 |  | 590 799 |  | 621 261 | 539 745 |  | 556 393 |  |
-| de l’année Montant mensuel moyen de l’avantage principal (en euros) Montant mensuel moyen de la retraite totale |  |  | 2 102 |  | 2 108 |  |  | 1 647 |  | 1 643 |  | 1 787 |  | 1 813 |  | 1 225 | 1 226 |  | 1 349 |  | 1 356 |
-| + |  |  | 2 180 |  | 2 185 |  |  | 1 715 |  | 1 710 |  | 1 846 |  | 1 859 |  | 1 284 | 1 283 |  | 1 429 |  | 1 437 |
-| (en euros) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Hommes |  |  | 2 444 |  | 2 450 |  |  | 1 752 |  | 1 748 |  | 1 950 |  | 1 963 |  | 1 416 | 1 415 |  | 1 563 |  | 1 570 |
-| Femmes |  |  | 1 999 |  | 2 005 |  |  | 1 254 |  | 1 247 |  | 1 442 |  | 1 453 |  | 1 189 | 1 190 |  | 1 401 |  | 1 409 |
-| Effectifs des bénéficiaires de droit dérivé dont la pension est entrée en paiement au cours | 286 014 |  |  |  | 285 876 | 159 544 158 005 |  |  |  |  | 31 934 |  | 31 265 115 809 |  |  |  | 118 391 | 54 939 |  | 56 415 |  |
-| de l’année Montant mensuel moyen de l’avantage principal (en euros) Montant mensuel moyen de la retraite totale |  |  | 889 |  | 895 |  |  | 727 |  | 726 |  | 786 |  | 790 |  | 569 | 569 |  | 608 |  | 610 |
-| + |  |  | 944 |  | 950 |  |  | 769 |  | 769 |  | 824 |  | 828 |  | 610 | 609 |  | 644 |  | 646 |
-| (en euros) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Hommes (1) |  |  | 865 |  | 875 |  |  | 662 |  | 672 |  | 625 |  | 635 |  | 538 | 539 |  | 621 |  | 624 |
-| Femmes (1) |  |  | 996 |  | 1 001 |  |  | 789 |  | 788 |  | 830 |  | 834 |  | 623 | 622 |  | 658 |  | 659 |
-| Sources : DGFiP – SRE, CNRACL et |  |  |  | FSPOEIE. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Effectifs des bénéficiaires de droit direct dont la pension est entrée en paiement au cours | 1 305 207 |  |  | 1 314 831 |  | 388 720 |  | 391 133 |  | 68 468 |  | 68 079 |  | 590 799 |  | 621 261 | 539 745 |  | 556 393 |  |
+| de l’année Montant mensuel moyen de l’avantage principal (en euros) Montant mensuel moyen de la retraite totale |  | 2 102 |  | 2 108 |  |  | 1 647 |  | 1 643 |  | 1 787 |  | 1 813 |  | 1 225 | 1 226 |  | 1 349 |  | 1 356 |
+| + |  | 2 180 |  | 2 185 |  |  | 1 715 |  | 1 710 |  | 1 846 |  | 1 859 |  | 1 284 | 1 283 |  | 1 429 |  | 1 437 |
+| (en euros) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Hommes |  | 2 444 |  | 2 450 |  |  | 1 752 |  | 1 748 |  | 1 950 |  | 1 963 |  | 1 416 | 1 415 |  | 1 563 |  | 1 570 |
+| Femmes |  | 1 999 |  | 2 005 |  |  | 1 254 |  | 1 247 |  | 1 442 |  | 1 453 |  | 1 189 | 1 190 |  | 1 401 |  | 1 409 |
+| Effectifs des bénéficiaires de droit dérivé dont la pension est entrée en paiement au cours | 286 014 |  |  | 285 876 | 159 544 158 005 |  |  |  |  | 31 934 |  | 31 265 115 809 |  |  |  | 118 391 | 54 939 |  | 56 415 |  |
+| de l’année Montant mensuel moyen de l’avantage principal (en euros) Montant mensuel moyen de la retraite totale |  | 889 |  | 895 |  |  | 727 |  | 726 |  | 786 |  | 790 |  | 569 | 569 |  | 608 |  | 610 |
+| + |  | 944 |  | 950 |  |  | 769 |  | 769 |  | 824 |  | 828 |  | 610 | 609 |  | 644 |  | 646 |
+| (en euros) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Hommes (1) |  | 865 |  | 875 |  |  | 662 |  | 672 |  | 625 |  | 635 |  | 538 | 539 |  | 621 |  | 624 |
+| Femmes (1) |  | 996 |  | 1 001 |  |  | 789 |  | 788 |  | 830 |  | 834 |  | 623 | 622 |  | 658 |  | 659 |
+| Sources : DGFiP – SRE, CNRACL et |  |  | FSPOEIE. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
@@ -18198,38 +18198,38 @@ Champ pour la fonction publique : Salaires en équivalent temps plein mensualis�
 <!-- tableau id=p387-t222 pages=387 -->
 Figure 6.3-6 et 6.3-7 : Évolution annuelle du salaire moyen par équivalent temps plein dans les trois versants de la fonction publique
 
-| Évolutions en % | 2010 | 2011 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| En euros courants FPE (ministères) |  |  |  |  |  |  |  |  |  |
-| › Salaire moyen brut | 2,2 |  | 1,7 | 1,4 | 0,5 | 0,9 | 0,7 | 0,7 | 2,3 |
-| › Salaire moyen net 2,2 1,6 FPE (ministères et établissements publics) |  |  |  | 1,0 | 0,2 | 0,6 | 0,3 | 0,3 | 2,0 |
-| › Salaire moyen brut | 2,9 |  | 2,2 | 1,6 | 0,5 | 0,7 | 0,8 | 0,8 | 2,4 |
-| › Salaire moyen net | 2,9 |  | 2,0 | 1,2 | 0,1 | 0,3 | 0,4 | 0,4 | 2,1 |
-| FPT |  |  |  |  |  |  |  |  |  |
-| › Salaire moyen brut | 1,3 |  | 1,5 | 1,7 | 1,1 | 1,7 | 1,2 | 0,9 | 2,4 |
-| › Salaire moyen net | 1,4 |  | 1,3 | 1,4 | 0,8 | 1,4 | 0,8 | 0,6 | 2,1 |
-| FPH |  |  |  |  |  |  |  |  |  |
-| › Salaire moyen brut | 2,0 |  | 2,2 | 1,9 | 0,7 | 1,2 | 1,2 | 1,0 | 1,7 |
-| › Salaire moyen net Hôpitaux publics | 2,1 |  | 0,4 | 1,6 | 0,4 | 0,8 | 0,9 | 0,6 | 1,3 |
-| › Salaire moyen brut | 1,7 |  | 2,3 | 2,0 | 0,8 | 1,3 | 1,3 | 1,1 | 1,8 |
-| › Salaire moyen net 1,7 Établissements médico-sociaux |  |  | 0,4 | 1,7 | 0,4 | 0,9 | 0,9 | 0,7 | 1,4 |
-| › Salaire moyen brut | 5,1 |  | 1,5 | 0,6 | 1,0 | 1,4 | 1,2 | 0,7 | 1,8 |
-| › Salaire moyen net | 5,5 |  | 0,3 | 0,2 | 0,7 | 0,9 | 0,8 | 0,3 | 1,3 |
-| En euros constants FPE (ministères) |  |  |  |  |  |  |  |  |  |
-| › Salaire moyen brut | 0,7 |  | -0,4 | -0,6 | -0,3 | 0,4 | 0,6 | 0,5 | 1,3 |
-| › Salaire moyen net 0,7 -0,5 FPE (ministères et établissements publics) |  |  |  | -0,9 | -0,7 | 0,1 | 0,3 | 0,2 | 1,0 |
-| › Salaire moyen brut | 1,3 |  | 0,1 | -0,4 | -0,4 | 0,2 | 0,8 | 0,6 | 1,3 |
-| ›› Salaire moyen net | 1,3 |  | -0,1 | -0,7 | -0,7 | -0,2 | 0,4 | 0,2 | 1,0 |
-| FPT |  |  |  |  |  |  |  |  |  |
-| › Salaire moyen brut | -0,2 |  | -0,6 | -0,3 | 0,2 | 1,2 | 1,2 | 0,8 | 1,4 |
-| › Salaire moyen net | -0,1 |  | -0,8 | -0,5 | -0,1 | 0,9 | 0,8 | 0,4 | 1,0 |
-| FPH |  |  |  |  |  |  |  |  |  |
-| › Salaire moyen brut | 0,5 |  | 0,1 | 0,0 | -0,1 | 0,7 | 1,2 | 0,8 | 0,7 |
-| › Salaire moyen net Hôpitaux publics | 0,6 |  | -1,7 | -0,3 | -0,5 | 0,3 | 0,8 | 0,4 | 0,3 |
-| › Salaire moyen brut | 0,1 |  | 0,1 | 0,1 | -0,1 | 0,7 | 1,2 | 0,9 | 0,7 |
-| › Salaire moyen net 0,2 Établissements médico-sociaux |  |  | -1,7 | -0,2 | -0,4 | 0,4 | 0,9 | 0,5 | 0,4 |
-| › Salaire moyen brut | 3,5 |  | -0,7 | -1,3 | 0,2 | 0,9 | 1,1 | 0,5 | 0,7 |
-| › Salaire moyen net | 3,9 |  | -1,8 | -1,7 | -0,2 | 0,4 | 0,8 | 0,2 | 0,3 |
+| Évolutions en % | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| En euros courants FPE (ministères) |  |  |  |  |  |  |  |  |
+| › Salaire moyen brut | 2,2 | 1,7 | 1,4 | 0,5 | 0,9 | 0,7 | 0,7 | 2,3 |
+| › Salaire moyen net 2,2 1,6 FPE (ministères et établissements publics) |  |  | 1,0 | 0,2 | 0,6 | 0,3 | 0,3 | 2,0 |
+| › Salaire moyen brut | 2,9 | 2,2 | 1,6 | 0,5 | 0,7 | 0,8 | 0,8 | 2,4 |
+| › Salaire moyen net | 2,9 | 2,0 | 1,2 | 0,1 | 0,3 | 0,4 | 0,4 | 2,1 |
+| FPT |  |  |  |  |  |  |  |  |
+| › Salaire moyen brut | 1,3 | 1,5 | 1,7 | 1,1 | 1,7 | 1,2 | 0,9 | 2,4 |
+| › Salaire moyen net | 1,4 | 1,3 | 1,4 | 0,8 | 1,4 | 0,8 | 0,6 | 2,1 |
+| FPH |  |  |  |  |  |  |  |  |
+| › Salaire moyen brut | 2,0 | 2,2 | 1,9 | 0,7 | 1,2 | 1,2 | 1,0 | 1,7 |
+| › Salaire moyen net Hôpitaux publics | 2,1 | 0,4 | 1,6 | 0,4 | 0,8 | 0,9 | 0,6 | 1,3 |
+| › Salaire moyen brut | 1,7 | 2,3 | 2,0 | 0,8 | 1,3 | 1,3 | 1,1 | 1,8 |
+| › Salaire moyen net 1,7 Établissements médico-sociaux |  | 0,4 | 1,7 | 0,4 | 0,9 | 0,9 | 0,7 | 1,4 |
+| › Salaire moyen brut | 5,1 | 1,5 | 0,6 | 1,0 | 1,4 | 1,2 | 0,7 | 1,8 |
+| › Salaire moyen net | 5,5 | 0,3 | 0,2 | 0,7 | 0,9 | 0,8 | 0,3 | 1,3 |
+| En euros constants FPE (ministères) |  |  |  |  |  |  |  |  |
+| › Salaire moyen brut | 0,7 | -0,4 | -0,6 | -0,3 | 0,4 | 0,6 | 0,5 | 1,3 |
+| › Salaire moyen net 0,7 -0,5 FPE (ministères et établissements publics) |  |  | -0,9 | -0,7 | 0,1 | 0,3 | 0,2 | 1,0 |
+| › Salaire moyen brut | 1,3 | 0,1 | -0,4 | -0,4 | 0,2 | 0,8 | 0,6 | 1,3 |
+| ›› Salaire moyen net | 1,3 | -0,1 | -0,7 | -0,7 | -0,2 | 0,4 | 0,2 | 1,0 |
+| FPT |  |  |  |  |  |  |  |  |
+| › Salaire moyen brut | -0,2 | -0,6 | -0,3 | 0,2 | 1,2 | 1,2 | 0,8 | 1,4 |
+| › Salaire moyen net | -0,1 | -0,8 | -0,5 | -0,1 | 0,9 | 0,8 | 0,4 | 1,0 |
+| FPH |  |  |  |  |  |  |  |  |
+| › Salaire moyen brut | 0,5 | 0,1 | 0,0 | -0,1 | 0,7 | 1,2 | 0,8 | 0,7 |
+| › Salaire moyen net Hôpitaux publics | 0,6 | -1,7 | -0,3 | -0,5 | 0,3 | 0,8 | 0,4 | 0,3 |
+| › Salaire moyen brut | 0,1 | 0,1 | 0,1 | -0,1 | 0,7 | 1,2 | 0,9 | 0,7 |
+| › Salaire moyen net 0,2 Établissements médico-sociaux |  | -1,7 | -0,2 | -0,4 | 0,4 | 0,9 | 0,5 | 0,4 |
+| › Salaire moyen brut | 3,5 | -0,7 | -1,3 | 0,2 | 0,9 | 1,1 | 0,5 | 0,7 |
+| › Salaire moyen net | 3,9 | -1,8 | -1,7 | -0,2 | 0,4 | 0,8 | 0,2 | 0,3 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : France métropolitaine jusqu’en 2009. Hors militaires. FPT : Hors militaires, assistants maternels et familiaux. FPH : Hors internes, externes des hôpitaux, assistants maternels et familiaux. Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution du salaire brut apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009 et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point). Attention : Les données 2015 pour la FPH ont été corrigées. Par ailleurs, à partir de 2015, la méthode de calcul des salaires a été revue et améliorée (voir encadré 1 de la vue « Les rémunérations dans la fonction publique » du Rapport annuel sur l’état de la fonction publique – édition 2017) sans impact global, mais modifiant certains niveaux pour des catégories fines.
@@ -18246,36 +18246,36 @@ Source : Siasp, Insee. Traitement Insee, Drees, DGCL – Département des étude
 <!-- tableau id=p388-t234 pages=388 -->
 Figure 6.3-8 et 6.3-9 : Évolution annuelle de la rémunération moyenne des personnes en place (*) (RMPP) dans les trois versants de la fonction publique (en %)
 
-| Années en euros courants FPE (ministères) | 2010 | 2010 | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RMPP brute |  | 3,2 |  | 3,2 |  | 2,3 |  | 1,8 |  | 2,4 |  | 2,2 |  | 2,3 |  | 4,0 |
-| RMPP nette FPE (ministères et établissements publics) |  | 3,2 |  | 3,0 |  | 2,0 |  | 1,4 |  | 2,1 |  | 1,8 |  | 1,9 |  | 3,6 |
-| RMPP brute |  | 3,3 |  | 3,2 |  | 2,4 |  | 1,8 |  | 2,6 |  | 2,2 |  | 2,2 |  | 3,8 |
-| RMPP nette |  | 3,4 |  | 3,0 |  | 2,0 |  | 1,4 |  | 2,2 |  | 1,9 |  | 1,9 |  | 3,5 |
-| FPT |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › RMPP brute |  | 2,5 |  | 2,5 |  | 2,7 |  | 1,9 |  | 3,0 |  | 2,1 |  | 1,7 |  | 3,2 |
-| › RMPP nette |  | 2,5 |  | 2,3 |  | 2,4 |  | 1,6 |  | 2,7 |  | 1,7 |  | 1,3 |  | 2,8 |
-| FPH |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › RMPP brute |  | 2,3 |  | 3,5 |  | 2,5 |  | 2,1 |  | 2,4 |  | 2,3 |  | 2,0 |  | 2,7 |
-| › RMPP nette Hôpitaux publics |  | 2,6 |  | 1,7 |  | 2,2 |  | 1,8 |  | 2,0 |  | 1,9 |  | 1,7 |  | 2,3 |
-| › RMPP brute |  | 2,3 |  | 3,6 |  | 2,4 |  | 2,1 |  | 2,4 |  | 2,3 |  | 2,1 |  | 2,7 |
-| › RMPP nette Établissements médico-sociaux |  | 2,5 |  | 1,7 |  | 2,1 |  | 1,8 |  | 2,0 |  | 1,9 |  | 1,7 |  | 2,4 |
-| › RMPP brute |  | 2,3 |  | 3,0 |  | 2,9 |  | 2,1 |  | 2,4 |  | 2,2 |  | 1,6 |  | 2,4 |
-| › RMPP nette en euros constants FPE (ministères) |  | 2,8 |  | 1,7 |  | 2,6 |  | 1,8 |  | 2,0 |  | 1,2 |  | 1,2 |  | 2,0 |
-| › RMPP brute |  | 1,6 |  | 1,1 |  | 0,4 |  | 0,9 |  | 1,9 |  | 2,2 |  | 2,1 |  | 2,9 |
-| › RMPP nette FPE (ministères et établissements publics) |  | 1,6 |  | 0,9 |  | 0,0 |  | 0,5 |  | 1,6 |  | 1,8 |  | 1,7 |  | 2,6 |
-| › RMPP brute |  | 1,7 |  | 1,1 |  | 0,4 |  | 0,9 |  | 2,0 |  | 2,2 |  | 2,1 |  | 2,8 |
-| › RMPP nette |  | 1,8 |  | 0,9 |  | 0,0 |  | 0,5 |  | 1,7 |  | 1,8 |  | 1,7 |  | 2,4 |
-| FPT |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › RMPP brute |  | 1,0 |  | 0,4 |  | 0,7 |  | 1,1 |  | 2,5 |  | 2,1 |  | 1,5 |  | 2,1 |
-| › RMPP nette |  | 1,0 |  | 0,2 |  | 0,4 |  | 0,8 |  | 2,1 |  | 1,7 |  | 1,1 |  | 1,8 |
-| FPH |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › RMPP brute |  | 0,8 |  | 1,4 |  | 0,5 |  | 1,2 |  | 1,9 |  | 2,3 |  | 1,8 |  | 1,6 |
-| › RMPP nette Hôpitaux publics |  | 1,0 | -0,4 |  |  | 0,2 |  | 1,0 |  | 1,5 |  | 1,8 |  | 1,5 |  | 1,3 |
-| › RMPP brute |  | 0,8 |  | 1,5 |  | 0,4 |  | 1,3 |  | 1,9 |  | 2,3 |  | 1,9 |  | 1,6 |
-| › RMPP nette Établissements médico-sociaux |  | 1,0 | -0,4 |  |  | 0,2 |  | 1,0 |  | 1,5 |  | 1,9 |  | 1,6 |  | 1,3 |
-| › RMPP brute |  | 0,7 |  | 0,8 |  | 0,9 |  | 1,2 |  | 1,8 |  | 2,1 |  | 1,4 |  | 1,4 |
-| › RMPP nette |  | 1,3 | -0,4 |  |  | 0,6 |  | 0,9 |  | 1,4 |  | 1,2 |  | 1,0 |  | 1,0 |
+| Années en euros courants FPE (ministères) | 2010 | 2011 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RMPP brute | 3,2 |  | 3,2 | 2,3 | 1,8 | 2,4 | 2,2 | 2,3 | 4,0 |
+| RMPP nette FPE (ministères et établissements publics) | 3,2 |  | 3,0 | 2,0 | 1,4 | 2,1 | 1,8 | 1,9 | 3,6 |
+| RMPP brute | 3,3 |  | 3,2 | 2,4 | 1,8 | 2,6 | 2,2 | 2,2 | 3,8 |
+| RMPP nette | 3,4 |  | 3,0 | 2,0 | 1,4 | 2,2 | 1,9 | 1,9 | 3,5 |
+| FPT |  |  |  |  |  |  |  |  |  |
+| › RMPP brute | 2,5 |  | 2,5 | 2,7 | 1,9 | 3,0 | 2,1 | 1,7 | 3,2 |
+| › RMPP nette | 2,5 |  | 2,3 | 2,4 | 1,6 | 2,7 | 1,7 | 1,3 | 2,8 |
+| FPH |  |  |  |  |  |  |  |  |  |
+| › RMPP brute | 2,3 |  | 3,5 | 2,5 | 2,1 | 2,4 | 2,3 | 2,0 | 2,7 |
+| › RMPP nette Hôpitaux publics | 2,6 |  | 1,7 | 2,2 | 1,8 | 2,0 | 1,9 | 1,7 | 2,3 |
+| › RMPP brute | 2,3 |  | 3,6 | 2,4 | 2,1 | 2,4 | 2,3 | 2,1 | 2,7 |
+| › RMPP nette Établissements médico-sociaux | 2,5 |  | 1,7 | 2,1 | 1,8 | 2,0 | 1,9 | 1,7 | 2,4 |
+| › RMPP brute | 2,3 |  | 3,0 | 2,9 | 2,1 | 2,4 | 2,2 | 1,6 | 2,4 |
+| › RMPP nette en euros constants FPE (ministères) | 2,8 |  | 1,7 | 2,6 | 1,8 | 2,0 | 1,2 | 1,2 | 2,0 |
+| › RMPP brute | 1,6 |  | 1,1 | 0,4 | 0,9 | 1,9 | 2,2 | 2,1 | 2,9 |
+| › RMPP nette FPE (ministères et établissements publics) | 1,6 |  | 0,9 | 0,0 | 0,5 | 1,6 | 1,8 | 1,7 | 2,6 |
+| › RMPP brute | 1,7 |  | 1,1 | 0,4 | 0,9 | 2,0 | 2,2 | 2,1 | 2,8 |
+| › RMPP nette | 1,8 |  | 0,9 | 0,0 | 0,5 | 1,7 | 1,8 | 1,7 | 2,4 |
+| FPT |  |  |  |  |  |  |  |  |  |
+| › RMPP brute | 1,0 |  | 0,4 | 0,7 | 1,1 | 2,5 | 2,1 | 1,5 | 2,1 |
+| › RMPP nette | 1,0 |  | 0,2 | 0,4 | 0,8 | 2,1 | 1,7 | 1,1 | 1,8 |
+| FPH |  |  |  |  |  |  |  |  |  |
+| › RMPP brute | 0,8 |  | 1,4 | 0,5 | 1,2 | 1,9 | 2,3 | 1,8 | 1,6 |
+| › RMPP nette Hôpitaux publics | 1,0 | -0,4 |  | 0,2 | 1,0 | 1,5 | 1,8 | 1,5 | 1,3 |
+| › RMPP brute | 0,8 |  | 1,5 | 0,4 | 1,3 | 1,9 | 2,3 | 1,9 | 1,6 |
+| › RMPP nette Établissements médico-sociaux | 1,0 | -0,4 |  | 0,2 | 1,0 | 1,5 | 1,9 | 1,6 | 1,3 |
+| › RMPP brute | 0,7 |  | 0,8 | 0,9 | 1,2 | 1,8 | 2,1 | 1,4 | 1,4 |
+| › RMPP nette | 1,3 | -0,4 |  | 0,6 | 0,9 | 1,4 | 1,2 | 1,0 | 1,0 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : Hors militaires. FPT : Hors militaires, assistants maternels et familiaux. FPH : Hors internes, externes des hôpitaux, assistants maternels et familiaux. (*) Agents présents 24 mois consécutifs chez le même employeur avec la même quotité de travail. Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution du salaire brut apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009 et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point). Attention : Les données 2015 pour la FPH ont été corrigées. Par ailleurs, à partir de 2015, la méthode de calcul des salaires a été revue et améliorée (voir encadré 1 de la vue « Les rémunérations dans la fonction publique » du Rapport annuel sur l’état de la fonction publique – édition 2017) sans impact global, mais modifiant certains niveaux pour des catégories fines.
@@ -18431,12 +18431,12 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France (hors Mayotte)
 <!-- tableau id=p394-t235 pages=394 -->
 Figure 6.4-2 complément : Salaires annuels moyens en euros par catégorie socio-professionnelle (1) des fonctionnaires civils et militaires employés à temps plein dans les ministères en métropole en 2017
 
-| Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Traitement brut Montant (2) de base (2) | Traitement brut Montant (2) de base (2) | Traitement brut Montant (2) de base (2) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Taux de primes (4) (en %) | Taux de primes (4) (en %) | Taux de primes (4) (en %) | Salaire Salaire net brut (2) global (2)(5) | Salaire Salaire net brut (2) global (2)(5) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ensemble dont : total enseignants |  |  | 100,0 42,8 |  |  | 1 390,0 594,9 |  | 29 304 33 292 | 8 758 4 098 | 828 1 562 |  |  | 22,6 10,7 |  |  | 29,9 12,3 | 38 782 38 159 | 31 919 31 174 |
-| › Ensemble (hors militaires) PCS cadres et professions intellectuelles supérieures (hors militaires) dont : Ensemble des cadres de catégorie A (A et A+) (hors militaires) dont : |  |  |  | 80,0 28,0 28,0 |  | 1 111,7 389,8 389,6 |  | 30 723 36 321 36 324 | 7 673 10 315 10 318 | 1 036 1 950 1 951 |  |  | 19,6 21,7 21,7 |  |  | 25,0 28,4 28,4 | 39 129 47 470 47 476 | 32 117 39 194 39 200 |
-| ›› Cadres de catégorie A+ (hors militaires) (6) Encadrement et direction (7) dont : directeurs d’administration centrale chefs de service d’administration centrale sous-directeurs d’administration centrale sous-préfets commissaires de police administrateurs et assimilés Juridiction, inspection, contrôle et expertise (8) Enseignement supérieur, recherche et assimilés (9) |  |  |  | 1,8 0,7 0,0 0,0 0,0 0,0 0,1 0,2 0,8 0,3 |  | 25,7 9,7 0,1 0,2 0,4 0,4 1,4 2,3 11,2 4,8 |  | 50 953 51 263 70 859 64 120 56 510 49 729 46 567 46 344 51 341 49 424 | 30 426 40 570 87 896 66 671 54 924 41 142 32 725 38 883 30 944 8 695 | 203 9 - 4 6 6 2 17 8 1 045 |  |  | 36,8 43,5 54,3 50,0 48,2 44,8 40,5 44,7 37,0 14,7 |  | 59,7 79,1 124,0 104,0 97,2 82,7 70,3 83,9 60,3 17,6 |  | 82 767 93 351 161 769 133 384 113 981 91 832 80 882 86 929 83 638 59 328 | 69 565 78 900 138 772 113 728 97 047 78 013 66 351 73 939 70 394 48 748 |
-| › Cadres de catégorie A (à l’exception des A+) (hors militaires) dont : Attachés et inspecteurs dont attachés et inspecteurs principaux et hors classe Ingénieurs de l’État et assimilés (hors ingénieurs militaires)(10) Professeurs certifiés et agrégés Autres enseignants de catégorie A Police (commandants) Autres cadres de catégorie A (hors militaires)(11) |  |  |  | 26,2 3,8 0,9 1,1 18,4 0,1 0,3 2,5 |  | 363,9 53,3 12,6 15,2 256,1 1,1 3,8 34,5 |  | 35 290 33 650 39 208 34 353 34 769 39 457 42 117 41 238 | 8 896 17 543 23 201 25 024 5 598 3 211 20 347 11 845 | 2 075 52 66 72 2 914 139 854 29 |  |  | 19,8 33,8 36,6 41,5 13,6 7,3 31,9 22,0 |  |  | 25,2 52,1 59,2 72,8 16,1 8,1 48,3 28,7 | 44 981 51 966 63 425 60 347 41 146 43 694 63 701 53 895 | 37 053 43 395 53 258 51 056 33 698 35 624 51 280 44 490 |
+| Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Traitement brut Montant (2) de base (2) | Traitement brut Montant (2) de base (2) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Taux de primes (4) (en %) | Taux de primes (4) (en %) | Salaire Salaire net brut (2) global (2)(5) | Salaire Salaire net brut (2) global (2)(5) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble dont : total enseignants | 100,0 42,8 |  | 1 390,0 594,9 | 29 304 33 292 | 8 758 4 098 | 828 1 562 | 22,6 10,7 |  | 29,9 12,3 | 38 782 38 159 | 31 919 31 174 |
+| › Ensemble (hors militaires) PCS cadres et professions intellectuelles supérieures (hors militaires) dont : Ensemble des cadres de catégorie A (A et A+) (hors militaires) dont : |  | 80,0 28,0 28,0 | 1 111,7 389,8 389,6 | 30 723 36 321 36 324 | 7 673 10 315 10 318 | 1 036 1 950 1 951 | 19,6 21,7 21,7 |  | 25,0 28,4 28,4 | 39 129 47 470 47 476 | 32 117 39 194 39 200 |
+| ›› Cadres de catégorie A+ (hors militaires) (6) Encadrement et direction (7) dont : directeurs d’administration centrale chefs de service d’administration centrale sous-directeurs d’administration centrale sous-préfets commissaires de police administrateurs et assimilés Juridiction, inspection, contrôle et expertise (8) Enseignement supérieur, recherche et assimilés (9) |  | 1,8 0,7 0,0 0,0 0,0 0,0 0,1 0,2 0,8 0,3 | 25,7 9,7 0,1 0,2 0,4 0,4 1,4 2,3 11,2 4,8 | 50 953 51 263 70 859 64 120 56 510 49 729 46 567 46 344 51 341 49 424 | 30 426 40 570 87 896 66 671 54 924 41 142 32 725 38 883 30 944 8 695 | 203 9 - 4 6 6 2 17 8 1 045 | 36,8 43,5 54,3 50,0 48,2 44,8 40,5 44,7 37,0 14,7 | 59,7 79,1 124,0 104,0 97,2 82,7 70,3 83,9 60,3 17,6 |  | 82 767 93 351 161 769 133 384 113 981 91 832 80 882 86 929 83 638 59 328 | 69 565 78 900 138 772 113 728 97 047 78 013 66 351 73 939 70 394 48 748 |
+| › Cadres de catégorie A (à l’exception des A+) (hors militaires) dont : Attachés et inspecteurs dont attachés et inspecteurs principaux et hors classe Ingénieurs de l’État et assimilés (hors ingénieurs militaires)(10) Professeurs certifiés et agrégés Autres enseignants de catégorie A Police (commandants) Autres cadres de catégorie A (hors militaires)(11) |  | 26,2 3,8 0,9 1,1 18,4 0,1 0,3 2,5 | 363,9 53,3 12,6 15,2 256,1 1,1 3,8 34,5 | 35 290 33 650 39 208 34 353 34 769 39 457 42 117 41 238 | 8 896 17 543 23 201 25 024 5 598 3 211 20 347 11 845 | 2 075 52 66 72 2 914 139 854 29 | 19,8 33,8 36,6 41,5 13,6 7,3 31,9 22,0 |  | 25,2 52,1 59,2 72,8 16,1 8,1 48,3 28,7 | 44 981 51 966 63 425 60 347 41 146 43 694 63 701 53 895 | 37 053 43 395 53 258 51 056 33 698 35 624 51 280 44 490 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitaine. Fonctionnaires civils et militaires des ministères de l’État, travaillant à temps plein. Les volontaires et les élèves militaires sont exclus. (1) Voir définitions. (2) Exprimés en équivalent temps plein annualisé. (3) Rémunérations imposables (autres que le traitement, l’indemnité de résidence et le supplément familial de traitement), soit les primes, indemnités diverses et rémunérations d’activité diverses. (4) La part des primes est égale au quotient des primes par le salaire brut ; le taux de primes est égal au quotient des primes par le traitement indiciaire brut. (5) Rémunération nette totale, soit le traitement brut de base, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités, moins le total des cotisations sociales obligatoires, la CSG et la CRDS. (6) Voir définitions. (7) Regroupe les emplois à la décision du gouvernement et assimilés, les autres corps et emplois d’encadrement et de direction (par exemple les dirigeants d’administration centrale). (8) Regroupe les corps ENA des juridictions administratives et financières (dont la Cour des comptes), les corps des juridictions judiciaires (dont les magistrats) ainsi que les corps d’inspection et de contrôle. (9) Regroupe les chercheurs, les professeurs de l’enseignement supérieur, les maîtres de conférence, les inspecteurs de l’enseignement. (10) Par exemple : ingénieurs des travaux publics de l’État. (11) Par exemple : conseillers principaux d’éducation.
@@ -18453,12 +18453,12 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitain
 <!-- tableau id=p395-t235 pages=395 -->
 Figure 6.4-2 complément (suite) : Salaires annuels moyens en euros par catégorie socio-professionnelle (1) des fonctionnaires civils et militaires employés à temps plein dans les ministères en métropole en 2017
 
-| Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Traitement brut Montant (2) de base (2) | Traitement brut Montant (2) de base (2) | Traitement brut Montant (2) de base (2) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Taux de primes (4) (en %) | Taux de primes (4) (en %) | Taux de primes (4) (en %) | Salaire brut (2) | Salaire net global (2) (5) | Salaire net global (2) (5) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PCS professions intermédiaires (hors militaires) |  |  |  | 34,5 |  | 479,2 |  | 30 386 | 4 794 |  | 413 |  | 13,4 |  |  | 15,8 | 35 870 |  | 29 346 |
-| Catégorie A dont : Professeurs des écoles Professeurs de lycée professionnel Professeurs de collège d’enseignement général Autres enseignants Police (capitaine et lieutenant) |  |  |  | 25,6 20,1 3,7 0,1 0,1 0,3 |  | 356,1 279,6 51,6 0,8 0,9 4,2 |  | 32 020 31 613 33 912 42 015 40 242 34 140 | 3 341 2 441 5 636 3 832 3 482 17 402 |  | 511 146 2 613 1 362 1 085 919 |  | 9,2 7,0 14,0 8,3 7,9 33,0 |  |  | 10,4 7,7 16,6 9,1 8,7 51,0 | 36 119 34 811 40 326 46 155 44 018 52 724 |  | 29 456 28 349 33 029 37 590 35 829 42 450 |
-| Catégorie B dont : Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B |  |  |  | 8,8 0,5 0,1 7,1 2,6 0,1 0,9 |  | 122,6 7,6 1,8 98,9 36,1 1,1 13,2 |  | 25 678 24 620 29 361 25 650 25 135 30 073 25 632 | 9 010 6 203 2 995 9 355 8 229 12 255 8 611 |  | 128 502 91 96 109 3 169 |  | 25,6 19,9 9,1 26,4 24,3 28,4 24,7 |  |  | 35,1 25,2 10,2 36,5 32,7 40,7 33,6 | 35 182 31 239 32 913 35 484 33 865 43 086 34 853 |  | 29 055 25 750 26 780 29 313 28 007 34 426 28 897 |
-| PCS employés et ouvriers (hors militaires) Employés et ouvriers de catégorie B dont : Police (corps d’encadrement et d’application : gardiens de la paix, brigadiers…) dont brigadiers (y. c. chefs et majors) dont gardiens de la paix Employés et ouvriers de catégorie C dont : Adjoints administratifs et adjoints techniques Personnel de surveillance de l’administration pénitentiaire |  |  |  | 17,5 7,0 7,0 3,1 3,9 10,5 8,5 1,7 |  | 242,7 97,1 97,1 42,4 54,6 145,4 117,8 23,6 |  | 22 395 24 077 24 075 27 522 21 394 21 254 21 123 22 546 | 9 113 12 040 12 040 13 407 10 977 7 148 6 274 10 814 |  | 795 988 988 1 010 971 663 278 2 568 |  | 28,3 32,5 32,5 32,0 33,0 24,7 22,5 31,8 |  |  | 40,7 50,0 50,0 48,7 51,3 33,6 29,7 48,0 | 32 167 37 011 37 009 41 877 33 225 28 903 27 857 34 029 |  | 26 222 29 839 29 836 33 622 26 894 23 780 23 011 27 456 |
+| Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Traitement brut Montant (2) de base (2) | Traitement brut Montant (2) de base (2) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Taux de primes (4) (en %) | Salaire brut (2) | Salaire net global (2) (5) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PCS professions intermédiaires (hors militaires) | 34,5 | 479,2 | 30 386 | 4 794 | 413 | 13,4 | 15,8 | 35 870 | 29 346 |
+| Catégorie A dont : Professeurs des écoles Professeurs de lycée professionnel Professeurs de collège d’enseignement général Autres enseignants Police (capitaine et lieutenant) | 25,6 20,1 3,7 0,1 0,1 0,3 | 356,1 279,6 51,6 0,8 0,9 4,2 | 32 020 31 613 33 912 42 015 40 242 34 140 | 3 341 2 441 5 636 3 832 3 482 17 402 | 511 146 2 613 1 362 1 085 919 | 9,2 7,0 14,0 8,3 7,9 33,0 | 10,4 7,7 16,6 9,1 8,7 51,0 | 36 119 34 811 40 326 46 155 44 018 52 724 | 29 456 28 349 33 029 37 590 35 829 42 450 |
+| Catégorie B dont : Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B | 8,8 0,5 0,1 7,1 2,6 0,1 0,9 | 122,6 7,6 1,8 98,9 36,1 1,1 13,2 | 25 678 24 620 29 361 25 650 25 135 30 073 25 632 | 9 010 6 203 2 995 9 355 8 229 12 255 8 611 | 128 502 91 96 109 3 169 | 25,6 19,9 9,1 26,4 24,3 28,4 24,7 | 35,1 25,2 10,2 36,5 32,7 40,7 33,6 | 35 182 31 239 32 913 35 484 33 865 43 086 34 853 | 29 055 25 750 26 780 29 313 28 007 34 426 28 897 |
+| PCS employés et ouvriers (hors militaires) Employés et ouvriers de catégorie B dont : Police (corps d’encadrement et d’application : gardiens de la paix, brigadiers…) dont brigadiers (y. c. chefs et majors) dont gardiens de la paix Employés et ouvriers de catégorie C dont : Adjoints administratifs et adjoints techniques Personnel de surveillance de l’administration pénitentiaire | 17,5 7,0 7,0 3,1 3,9 10,5 8,5 1,7 | 242,7 97,1 97,1 42,4 54,6 145,4 117,8 23,6 | 22 395 24 077 24 075 27 522 21 394 21 254 21 123 22 546 | 9 113 12 040 12 040 13 407 10 977 7 148 6 274 10 814 | 795 988 988 1 010 971 663 278 2 568 | 28,3 32,5 32,5 32,0 33,0 24,7 22,5 31,8 | 40,7 50,0 50,0 48,7 51,3 33,6 29,7 48,0 | 32 167 37 011 37 009 41 877 33 225 28 903 27 857 34 029 | 26 222 29 839 29 836 33 622 26 894 23 780 23 011 27 456 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitaine. Fonctionnaires civils et militaires des ministères de l’État, travaillant à temps plein. Les volontaires et les élèves militaires sont exclus. (1) Voir définitions. (2) Exprimés en équivalent temps plein annualisé. (3) Rémunérations imposables (autres que le traitement, l’indemnité de résidence et le supplément familial de traitement), soit les primes, indemnités diverses et rémunérations d’activité diverses. (4) La part des primes est égale au quotient des primes par le salaire brut ; le taux de primes est égal au quotient des primes par le traitement indiciaire brut. (5) Rémunération nette totale, soit le traitement brut de base, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités, moins le total des cotisations sociales obligatoires, la CSG et la CRDS.
@@ -18479,31 +18479,31 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitain
 <!-- tableau id=p396-t222 pages=396 -->
 des femmes fonctionnaires civiles de la FPE en 2017
 
-| Ensemble | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Taux de primes (4) (en %) 20,8 | Taux de primes (4) (en %) 20,8 | Salaire brut (2) 3 139 | Salaire net global (2)(5) 2 577 | Salaire net global (2)(5) 2 577 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| dont : total enseignants |  |  | 56,8 | 507,3 | 2 763 |  | 338 |  | 10,7 |  | 12,2 | 3 167 |  | 2 588 |
-| PCS cadres et professions intellectuelles supérieures dont : |  |  | 33,3 | 297,5 | 3 019 |  | 708 |  | 18,7 |  | 23,4 | 3 795 |  | 3 124 |
-| Ensemble des cadres de catégorie A (A et A+) dont : |  | 33,3 |  | 297,3 | 3 020 |  | 708 | 18,7 |  | 23,5 |  | 3 796 |  | 3 124 |
-| Cadres de catégorie A+(6) |  |  | 4,6 | 40,8 | 3 882 | 1 001 |  | 20,1 |  | 25,8 |  | 4 975 |  | 4 111 |
-| Encadrement et direction (7) |  |  | 0,4 | 3,6 | 4 058 | 2 958 |  | 41,5 |  | 72,9 |  | 7 129 |  | 6 015 |
-| Inspection, contrôle et expertise (8) |  |  | 0,8 | 7,3 | 4 068 | 2 285 |  | 35,4 |  | 56,2 |  | 6 457 |  | 5 426 |
-| Enseignement supérieur, recherche et assimilés (9) |  |  | 3,4 | 30,0 | 3 816 |  | 457 |  | 10,5 |  | 12,0 | 4 360 |  | 3 566 |
-| Cadres de catégorie A (à l’exception des A+) |  |  | 28,7 | 256,4 | 2 882 |  | 662 |  | 18,3 |  | 23,0 | 3 608 |  | 2 967 |
-| Attachés et inspecteurs |  |  | 3,9 | 35,0 | 2 793 | 1 394 |  | 32,8 |  | 49,9 |  | 4 251 |  | 3 546 |
-| dont attachés et inspecteurs principaux et hors classe (10) |  |  | 0,9 | 8,1 | 3 247 | 1 796 |  | 35,1 |  | 55,3 |  | 5 123 |  | 4 292 |
-| Ingénieurs de l’État (sauf militaires)(11) |  |  | 1,4 | 12,3 | 2 699 | 1 252 |  | 31,1 |  | 46,4 |  | 4 020 |  | 3 360 |
-| Professeurs certifiés et agrégés |  | 20,3 |  | 181,3 | 2 874 |  | 448 | 13,2 |  | 15,6 |  | 3 386 |  | 2 771 |
-| Autres enseignants de catégorie A |  |  | 0,1 | 0,7 | 2 645 |  | 200 |  | 6,9 |  | 7,5 | 2 896 |  | 2 355 |
-| Police (commandants) |  |  | 0,1 | 0,7 | 3 485 | 1 598 |  | 30,9 |  | 45,9 |  | 5 179 |  | 4 160 |
-| Autres cadres de catégorie A (12) |  |  | 2,9 | 26,3 | 3 130 |  | 870 |  | 21,4 |  | 27,8 | 4 061 |  | 3 346 |
-| PCS professions intermédiaires dont : |  |  | 49,1 | 438,1 | 2 497 |  | 394 |  | 13,4 |  | 15,8 | 2 951 |  | 2 416 |
-| Professions intermédiaires de catégorie A dont : |  | 36,6 |  | 326,6 | 2 619 |  | 288 |  | 9,7 | 11,0 |  | 2 973 |  | 2 428 |
-| Professeurs des écoles |  | 30,4 |  | 271,6 | 2 600 |  | 241 |  | 8,3 |  | 9,3 | 2 909 |  | 2 373 |
-| Professeurs de lycée professionnel |  |  | 3,3 | 29,8 | 2 818 |  | 506 | 15,0 |  | 18,0 |  | 3 384 |  | 2 773 |
-| Professeurs de collège d’enseignement général |  |  | 0,1 | 0,7 | 3 444 |  | 487 | 12,3 |  | 14,1 |  | 3 953 |  | 3 229 |
-| Autres enseignants |  |  | 0,1 | 0,5 | 3 504 |  | 304 |  | 7,9 |  | 8,7 | 3 832 |  | 3 152 |
-| Police (capitaine et lieutenant) |  |  | 0,1 | 1,3 | 2 795 | 1 363 |  | 32,1 |  | 48,7 |  | 4 244 |  | 3 409 |
-| Autres professions intermédiaires de catégorie A |  |  | 2,5 | 22,6 | 2 528 |  | 491 | 16,0 |  | 19,4 |  | 3 075 |  | 2 525 |
+| Ensemble | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Taux de primes (4) (en %) 20,8 | Taux de primes (4) (en %) 20,8 | Salaire brut (2) 3 139 | Salaire net global (2)(5) 2 577 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| dont : total enseignants |  | 56,8 | 507,3 | 2 763 |  | 338 |  | 10,7 |  | 12,2 | 3 167 | 2 588 |
+| PCS cadres et professions intellectuelles supérieures dont : |  | 33,3 | 297,5 | 3 019 |  | 708 |  | 18,7 |  | 23,4 | 3 795 | 3 124 |
+| Ensemble des cadres de catégorie A (A et A+) dont : | 33,3 |  | 297,3 | 3 020 |  | 708 | 18,7 |  | 23,5 |  | 3 796 | 3 124 |
+| Cadres de catégorie A+(6) |  | 4,6 | 40,8 | 3 882 | 1 001 |  | 20,1 |  | 25,8 |  | 4 975 | 4 111 |
+| Encadrement et direction (7) |  | 0,4 | 3,6 | 4 058 | 2 958 |  | 41,5 |  | 72,9 |  | 7 129 | 6 015 |
+| Inspection, contrôle et expertise (8) |  | 0,8 | 7,3 | 4 068 | 2 285 |  | 35,4 |  | 56,2 |  | 6 457 | 5 426 |
+| Enseignement supérieur, recherche et assimilés (9) |  | 3,4 | 30,0 | 3 816 |  | 457 |  | 10,5 |  | 12,0 | 4 360 | 3 566 |
+| Cadres de catégorie A (à l’exception des A+) |  | 28,7 | 256,4 | 2 882 |  | 662 |  | 18,3 |  | 23,0 | 3 608 | 2 967 |
+| Attachés et inspecteurs |  | 3,9 | 35,0 | 2 793 | 1 394 |  | 32,8 |  | 49,9 |  | 4 251 | 3 546 |
+| dont attachés et inspecteurs principaux et hors classe (10) |  | 0,9 | 8,1 | 3 247 | 1 796 |  | 35,1 |  | 55,3 |  | 5 123 | 4 292 |
+| Ingénieurs de l’État (sauf militaires)(11) |  | 1,4 | 12,3 | 2 699 | 1 252 |  | 31,1 |  | 46,4 |  | 4 020 | 3 360 |
+| Professeurs certifiés et agrégés | 20,3 |  | 181,3 | 2 874 |  | 448 | 13,2 |  | 15,6 |  | 3 386 | 2 771 |
+| Autres enseignants de catégorie A |  | 0,1 | 0,7 | 2 645 |  | 200 |  | 6,9 |  | 7,5 | 2 896 | 2 355 |
+| Police (commandants) |  | 0,1 | 0,7 | 3 485 | 1 598 |  | 30,9 |  | 45,9 |  | 5 179 | 4 160 |
+| Autres cadres de catégorie A (12) |  | 2,9 | 26,3 | 3 130 |  | 870 |  | 21,4 |  | 27,8 | 4 061 | 3 346 |
+| PCS professions intermédiaires dont : |  | 49,1 | 438,1 | 2 497 |  | 394 |  | 13,4 |  | 15,8 | 2 951 | 2 416 |
+| Professions intermédiaires de catégorie A dont : | 36,6 |  | 326,6 | 2 619 |  | 288 |  | 9,7 | 11,0 |  | 2 973 | 2 428 |
+| Professeurs des écoles | 30,4 |  | 271,6 | 2 600 |  | 241 |  | 8,3 |  | 9,3 | 2 909 | 2 373 |
+| Professeurs de lycée professionnel |  | 3,3 | 29,8 | 2 818 |  | 506 | 15,0 |  | 18,0 |  | 3 384 | 2 773 |
+| Professeurs de collège d’enseignement général |  | 0,1 | 0,7 | 3 444 |  | 487 | 12,3 |  | 14,1 |  | 3 953 | 3 229 |
+| Autres enseignants |  | 0,1 | 0,5 | 3 504 |  | 304 |  | 7,9 |  | 8,7 | 3 832 | 3 152 |
+| Police (capitaine et lieutenant) |  | 0,1 | 1,3 | 2 795 | 1 363 |  | 32,1 |  | 48,7 |  | 4 244 | 3 409 |
+| Autres professions intermédiaires de catégorie A |  | 2,5 | 22,6 | 2 528 |  | 491 | 16,0 |  | 19,4 |  | 3 075 | 2 525 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement DGAFP – Dessi.
@@ -18595,11 +18595,11 @@ Champ : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de
 <!-- tableau id=p398-t228 pages=398 -->
 Figure 6.4-4 : Salaires mensuels moyens en euros par catégorie socioprofessionnelle (1) des hommes fonctionnaires civils de la FPE en 2017
 
-| Structure des effectifs (en %) | Structure des effectifs (en %) | Structure des effectifs (en %) | Structure des effectifs (en %) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Traitement brut de base (2) | Traitement brut de base (2) | Montant (2) | Montant (2) | Primes et indemnités (3) Part des primes (4) (en %) | Primes et indemnités (3) Part des primes (4) (en %) | Primes et indemnités (3) Part des primes (4) (en %) | Taux de primes (4) (en %) | Salaire brut (2) | Salaire net global (2)(5) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ensemble dont : total enseignants |  |  | 100,0 41,6 |  | 600,4 249,6 |  | 2 683 3 091 |  |  | 849 514 |  | 23,6 14,0 |  | 31,7 16,6 | 3 597 3 675 | 2 961 3 013 |
-| PCS cadres et professions intellectuelles supérieures dont : Ensemble des cadres de catégorie A (A et A+) dont : Cadres de catégorie A+ (1) Encadrement et direction (6) Inspection, contrôle et expertise (7) Enseignement supérieur, recherche et assimilés (8) |  |  | 43,7 43,7 10,5 1,2 0,9 8,4 |  | 262,4 262,3 63,1 7,3 5,2 50,7 |  | 3 290 3 290 4 184 4 414 4 595 4 109 |  | 966 966 1 088 3 568 2 999 536 |  |  | 22,3 22,3 20,2 44,0 38,9 11,3 |  | 29,4 29,4 26,0 80,8 65,3 13,1 | 4 332 4 332 5 371 8 110 7 717 4 738 | 3 581 3 581 4 439 6 860 6 506 3 881 |
-| Cadres de catégorie A (à l’exception des A+) Attachés et inspecteurs dont attachés et inspecteurs principaux et hors classe (9) Ingénieurs de l’État (sauf militaires) (10) Professeurs certifiés et agrégés Autres enseignants de catégorie A Police (commandants) Autres cadres de catégorie A (11) |  |  | 33,2 4,7 1,1 3,3 20,8 0,2 0,5 3,6 |  | 199,2 28,5 6,9 19,6 125,0 1,3 3,2 21,6 |  | 3 007 2 823 3 295 2 827 2 993 3 058 3 517 3 415 |  | 927 1 546 2 023 1 669 598 331 1 758 1 259 |  |  | 23,2 34,9 37,4 36,5 16,3 9,5 32,7 26,5 |  | 30,8 54,8 61,4 59,0 20,0 10,8 50,0 36,9 | 4 003 4 437 5 407 4 568 3 658 3 465 5 379 4 742 | 3 310 3 710 4 545 3 844 3 005 2 847 4 337 3 934 |
+| Structure des effectifs (en %) | Structure des effectifs (en %) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Traitement brut de base (2) | Montant (2) | Montant (2) | Primes et indemnités (3) Part des primes (4) (en %) | Taux de primes (4) (en %) | Salaire brut (2) | Salaire net global (2)(5) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble dont : total enseignants | 100,0 41,6 | 600,4 249,6 | 2 683 3 091 |  | 849 514 | 23,6 14,0 | 31,7 16,6 | 3 597 3 675 | 2 961 3 013 |
+| PCS cadres et professions intellectuelles supérieures dont : Ensemble des cadres de catégorie A (A et A+) dont : Cadres de catégorie A+ (1) Encadrement et direction (6) Inspection, contrôle et expertise (7) Enseignement supérieur, recherche et assimilés (8) | 43,7 43,7 10,5 1,2 0,9 8,4 | 262,4 262,3 63,1 7,3 5,2 50,7 | 3 290 3 290 4 184 4 414 4 595 4 109 | 966 966 1 088 3 568 2 999 536 |  | 22,3 22,3 20,2 44,0 38,9 11,3 | 29,4 29,4 26,0 80,8 65,3 13,1 | 4 332 4 332 5 371 8 110 7 717 4 738 | 3 581 3 581 4 439 6 860 6 506 3 881 |
+| Cadres de catégorie A (à l’exception des A+) Attachés et inspecteurs dont attachés et inspecteurs principaux et hors classe (9) Ingénieurs de l’État (sauf militaires) (10) Professeurs certifiés et agrégés Autres enseignants de catégorie A Police (commandants) Autres cadres de catégorie A (11) | 33,2 4,7 1,1 3,3 20,8 0,2 0,5 3,6 | 199,2 28,5 6,9 19,6 125,0 1,3 3,2 21,6 | 3 007 2 823 3 295 2 827 2 993 3 058 3 517 3 415 | 927 1 546 2 023 1 669 598 331 1 758 1 259 |  | 23,2 34,9 37,4 36,5 16,3 9,5 32,7 26,5 | 30,8 54,8 61,4 59,0 20,0 10,8 50,0 36,9 | 4 003 4 437 5 407 4 568 3 658 3 465 5 379 4 742 | 3 310 3 710 4 545 3 844 3 005 2 847 4 337 3 934 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement DGAFP – Dessi.
@@ -18642,9 +18642,9 @@ Champ : France (hors Mayotte). Fonctionnaires civils de la fonction publique de 
 <!-- tableau id=p399-t221 pages=399 -->
 des hommes fonctionnaires civils de la FPE en 2017
 
-| Structure des effectifs (en %) › PCS professions intermédiaires dont : Professions intermédiaires de catégorie A dont : Professeurs des écoles Professeurs de lycée professionnel Professeurs de collège d’enseignement général Autres enseignants Police (capitaine et lieutenant) Autres professions intermédiaires de catégorie A › Professions intermédiaires de catégorie B Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B › PCS employés et ouvriers dont : Employés et ouvriers de catégorie B Police (corps d’encadrement et d’application : gardiens de la paix, brigadiers…) dont brigadiers (y compris chefs et majors) dont gardiens de la paix | Structure des effectifs (en %) › Professions intermédiaires de catégorie B Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B | Structure des effectifs (en %) | Structure des effectifs (en %) › 28,5 16,7 9,5 5,0 0,1 0,1 0,5 1,5 › 11,6 0,2 0,1 9,6 1,8 0,1 1,6 › 27,8 13,7 13,5 6,2 7,4 | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) › 171,2 100,3 57,1 29,8 0,6 0,7 3,1 9,1 › 69,7 1,2 0,5 57,7 10,8 0,8 9,5 › 166,9 82,4 81,3 37,0 44,3 | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Traitement brut de base (2) › 2 519 2 775 2 742 2 869 3 483 3 710 2 881 2 526 › 2 163 2 092 2 468 2 152 2 124 2 612 2 181 › 1 896 2 030 2 029 2 304 1 799 | Traitement brut de base (2) | Montant (2) › 633 488 327 576 560 325 1 531 858 › 844 563 337 836 754 1 136 926 › 887 1 027 1 035 1 149 940 | Montant (2) › 633 488 327 576 560 325 1 531 858 › 844 563 337 836 754 1 136 926 › 887 1 027 1 035 1 149 940 | Primes et indemnités (3) Part des primes (4) (en %) | Primes et indemnités (3) Part des primes (4) (en %) › 19,8 14,7 10,5 16,4 13,8 8,0 33,9 25,0 › 27,6 20,9 11,8 27,6 25,8 29,8 29,4 › 31,2 32,8 33,0 32,5 33,4 | Primes et indemnités (3) Part des primes (4) (en %) | Taux de primes (4) (en %) › 25,1 17,6 11,9 20,1 16,1 8,8 53,1 33,9 › 39,0 26,9 13,7 38,8 35,5 43,5 42,5 › 46,8 50,6 51,0 49,9 52,3 | Salaire brut (2) › 3 207 3 323 3 126 3 512 4 068 4 066 4 515 3 435 › 3 052 2 693 2 846 3 033 2 926 3 816 3 154 › 2 843 3 132 3 140 3 533 2 810 | Salaire net global (2)(5) › 2 639 2 723 2 554 2 885 3 332 3 394 3 642 2 857 › 2 528 2 222 2 324 2 510 2 425 3 055 2 636 › 2 318 2 527 2 532 2 840 2 276 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Employés et ouvriers de catégorie C Adjoints administratifs et adjoints techniques Personnel de surveillance de l’administration pénitentiaire |  |  | 13,7 9,6 3,4 |  | 82,1 57,4 20,5 |  | 1 775 1 739 1 915 |  |  | 722 596 965 |  | 28,4 25,1 32,9 |  | 40,7 34,3 50,4 | 2 544 2 378 2 938 | 2 096 1 971 2 374 |
+| Structure des effectifs (en %) › PCS professions intermédiaires dont : Professions intermédiaires de catégorie A dont : Professeurs des écoles Professeurs de lycée professionnel Professeurs de collège d’enseignement général Autres enseignants Police (capitaine et lieutenant) Autres professions intermédiaires de catégorie A › Professions intermédiaires de catégorie B Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B › PCS employés et ouvriers dont : Employés et ouvriers de catégorie B Police (corps d’encadrement et d’application : gardiens de la paix, brigadiers…) dont brigadiers (y compris chefs et majors) dont gardiens de la paix | Structure des effectifs (en %) › Professions intermédiaires de catégorie B Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B | Structure des effectifs (en %) | Structure des effectifs (en %) › 28,5 16,7 9,5 5,0 0,1 0,1 0,5 1,5 › 11,6 0,2 0,1 9,6 1,8 0,1 1,6 › 27,8 13,7 13,5 6,2 7,4 | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) › 171,2 100,3 57,1 29,8 0,6 0,7 3,1 9,1 › 69,7 1,2 0,5 57,7 10,8 0,8 9,5 › 166,9 82,4 81,3 37,0 44,3 | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Traitement brut de base (2) › 2 519 2 775 2 742 2 869 3 483 3 710 2 881 2 526 › 2 163 2 092 2 468 2 152 2 124 2 612 2 181 › 1 896 2 030 2 029 2 304 1 799 | Traitement brut de base (2) | Montant (2) › 633 488 327 576 560 325 1 531 858 › 844 563 337 836 754 1 136 926 › 887 1 027 1 035 1 149 940 | Primes et indemnités (3) Part des primes (4) (en %) | Primes et indemnités (3) Part des primes (4) (en %) › 19,8 14,7 10,5 16,4 13,8 8,0 33,9 25,0 › 27,6 20,9 11,8 27,6 25,8 29,8 29,4 › 31,2 32,8 33,0 32,5 33,4 | Primes et indemnités (3) Part des primes (4) (en %) | Taux de primes (4) (en %) › 25,1 17,6 11,9 20,1 16,1 8,8 53,1 33,9 › 39,0 26,9 13,7 38,8 35,5 43,5 42,5 › 46,8 50,6 51,0 49,9 52,3 | Salaire brut (2) › 3 207 3 323 3 126 3 512 4 068 4 066 4 515 3 435 › 3 052 2 693 2 846 3 033 2 926 3 816 3 154 › 2 843 3 132 3 140 3 533 2 810 | Salaire net global (2)(5) › 2 639 2 723 2 554 2 885 3 332 3 394 3 642 2 857 › 2 528 2 222 2 324 2 510 2 425 3 055 2 636 › 2 318 2 527 2 532 2 840 2 276 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Employés et ouvriers de catégorie C Adjoints administratifs et adjoints techniques Personnel de surveillance de l’administration pénitentiaire |  |  | 13,7 9,6 3,4 |  | 82,1 57,4 20,5 |  | 1 775 1 739 1 915 |  | 722 596 965 |  | 28,4 25,1 32,9 |  | 40,7 34,3 50,4 | 2 544 2 378 2 938 | 2 096 1 971 2 374 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement DGAFP – Dessi.
@@ -20086,10 +20086,10 @@ Source : Rapports d’activité de l’ANFH.
 <!-- tableau id=p426-t219 pages=426 -->
 Figure 7.3-5 : Évolution du nombre de dossiers de formation et départs financés par type de formation
 
-| 2013 › CFP – VAE – BC Congés de formation profesionnelle (CFP) Validations des acquis de l’expérience (VAE) Bilans de compétence (BC) | 2013 › CFP – VAE – BC Congés de formation profesionnelle (CFP) Validations des acquis de l’expérience (VAE) Bilans de compétence (BC) | 2013 | 2013 › 3 436 1 341 2 924 | 2014 › 3 280 1 320 3 458 | 2015 › 3 271 1 121 3 799 | 2016 › 3 412 1 222 4 476 | 2017 › 2 987 1 194 5 079 | Évolution 2017/2016 (en %) | Évolution 2017/2016 (en %) | Évolution 2017/2016 (en %) › -12,5 -2,3 13,5 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Études promotionnelles |  |  | 18 482 | 18 202 | 17 437 | 17 344 | 17 177 |  |  | -1,0 |
-| Nombre de départs en développement 18 623 professionnel continu médical (DPCM) |  |  |  | 29 172 | 35 000 | 40 700 | 48 000 |  |  | 17,9 |
+| 2013 › CFP – VAE – BC Congés de formation profesionnelle (CFP) Validations des acquis de l’expérience (VAE) Bilans de compétence (BC) | 2013 | 2013 › 3 436 1 341 2 924 | 2014 › 3 280 1 320 3 458 | 2015 › 3 271 1 121 3 799 | 2016 › 3 412 1 222 4 476 | 2017 › 2 987 1 194 5 079 | Évolution 2017/2016 (en %) | Évolution 2017/2016 (en %) › -12,5 -2,3 13,5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Études promotionnelles |  | 18 482 | 18 202 | 17 437 | 17 344 | 17 177 |  | -1,0 |
+| Nombre de départs en développement 18 623 professionnel continu médical (DPCM) |  |  | 29 172 | 35 000 | 40 700 | 48 000 |  | 17,9 |
 <!-- /tableau -->
 
 Source : Rapports d’activité de l’ANFH.
@@ -20529,13 +20529,13 @@ Sources : Enquêtes annuelles CET (FPE), DGAFP – Dessi ; bilans sociaux FPT, D
 <!-- tableau id=p440-t235 pages=440 -->
 Figure 8.2-2 : Récapitulatif des principaux indicateurs par catégorie hiérarchique des agents de la fonction publique de l’État au 31 décembre 2009 après l’application des nouvelles mesures de gestion des CET
 
-| A niveau administrateur | A niveau administrateur | A niveau administrateur | A niveau administrateur | A niveau administrateur | A niveau administrateur | A niveau administrateur | A niveau attaché | A niveau attaché | A niveau attaché | Ensemble Catégorie B des A | Ensemble Catégorie B des A | Ensemble Catégorie B des A | Catégorie C | Catégorie C |  | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Nombre de CET au 31 décembre 2009 Part des agents éligibles au dispositif ayant un CET (en %) Part des nouveaux CET, ouverts pendant les années 2008 et 2009 sur l’ensemble des CET (en %) |  |  |  |  | 27 527 51,0 25,0 |  |  | 62 374 49,9 26,4 |  | 89 901 50,3 26,0 |  | 86 297 30,7 33,6 |  | 54 561 19,9 44,1 |  | 230 759 31,4 33,1 |  |
-| › Part des CET utilisés pour le rachat de jours sur l’ensemble des CET au titre du décret no 2009-1065 du 28 août 2009 (en %) Nombre de jours rachetés au titre du décret no 2009-1065 du 28 août 2009 Moyenne de jours rachetés par compte |  |  |  |  | 41,2 222 147 19,6 |  | 32,7 358 543 17,6 |  |  | 35,3 580 690 18,3 |  | 19,6 240 446 14,2 |  | 18,6 100 644 9,9 |  | 25,5 921 780 15,7 |  |
-| › Part des comptes épargne utilisés pour le versement de jours au RAFP (en %) Nombre de jours placés au RAFP au titre du décret no 2009-1065 du 28 août 2009 Moyenne de jours versés au RAFP par compte |  |  |  |  | 14,5 39 412 9,9 |  |  | 2,5 46 997 29,8 |  | 6,2 86 409 15,5 |  | 1,7 50 638 35,4 |  | 1,8 29 691 30,9 |  | 3,4 166 738 20,9 |  |
-| ›› Part des comptes épargne utilisés pour la consommation sous forme de congé pendant les années 2008 et 2009 (en %) Nombre moyen de jours consommés sous forme de congé par CET concerné |  |  |  |  | 9,7 13,4 |  |  | 10,7 12,3 |  | 10,4 12,6 |  | 11,8 11,5 |  | 11,6 7,9 |  |  | 11,2 11,0 |
-| › Nombre de jours restant sur les CET au 31/12/2009 Nombre moyen de jours en stock sur les CET |  |  |  |  | 725 270 26,3 |  | 1 043 397 16,7 |  |  | 1 768 667 19,7 |  | 1 544 555 17,9 |  | 637 547 11,7 | 3 950 769 17,1 |  |  |
+| A niveau administrateur | A niveau administrateur | A niveau attaché | A niveau attaché | Ensemble Catégorie B des A | Ensemble Catégorie B des A | Catégorie C |  | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de CET au 31 décembre 2009 Part des agents éligibles au dispositif ayant un CET (en %) Part des nouveaux CET, ouverts pendant les années 2008 et 2009 sur l’ensemble des CET (en %) | 27 527 51,0 25,0 |  | 62 374 49,9 26,4 | 89 901 50,3 26,0 | 86 297 30,7 33,6 | 54 561 19,9 44,1 |  | 230 759 31,4 33,1 |  |
+| › Part des CET utilisés pour le rachat de jours sur l’ensemble des CET au titre du décret no 2009-1065 du 28 août 2009 (en %) Nombre de jours rachetés au titre du décret no 2009-1065 du 28 août 2009 Moyenne de jours rachetés par compte | 41,2 222 147 19,6 | 32,7 358 543 17,6 |  | 35,3 580 690 18,3 | 19,6 240 446 14,2 | 18,6 100 644 9,9 |  | 25,5 921 780 15,7 |  |
+| › Part des comptes épargne utilisés pour le versement de jours au RAFP (en %) Nombre de jours placés au RAFP au titre du décret no 2009-1065 du 28 août 2009 Moyenne de jours versés au RAFP par compte | 14,5 39 412 9,9 |  | 2,5 46 997 29,8 | 6,2 86 409 15,5 | 1,7 50 638 35,4 | 1,8 29 691 30,9 |  | 3,4 166 738 20,9 |  |
+| ›› Part des comptes épargne utilisés pour la consommation sous forme de congé pendant les années 2008 et 2009 (en %) Nombre moyen de jours consommés sous forme de congé par CET concerné | 9,7 13,4 |  | 10,7 12,3 | 10,4 12,6 | 11,8 11,5 | 11,6 7,9 |  |  | 11,2 11,0 |
+| › Nombre de jours restant sur les CET au 31/12/2009 Nombre moyen de jours en stock sur les CET | 725 270 26,3 | 1 043 397 16,7 |  | 1 768 667 19,7 | 1 544 555 17,9 | 637 547 11,7 | 3 950 769 17,1 |  |  |
 <!-- /tableau -->
 
 Source : Enquête bisannuelle CET 2008-2009, DGAFP, traitement DGAFP – Dessi.
@@ -20896,15 +20896,15 @@ Champ : Fonctionnaires et contractuels sur emplois permanents au 31 décembre d
 <!-- tableau id=p448-t627 pages=448 -->
 Figure 8.4-7 : Nombre moyen de jours d’absence par agent et par motif dans la fonction publique hospitalière en 2015
 
-|  | Personnel médical | Personnel non médical | Personnel non médical |
-| --- | --- | --- | --- |
-| Maladie ordinaire | 3,8 |  | 13,5 |
-| Longue maladie, maladie de longue durée | 1,5 |  | 5,7 |
-| Accident du travail | 0,2 |  | 2,2 |
-| Accident du trajet | 0,1 |  | 0,2 |
-| Maladie à caractère professionnel ou contractée dans l’exercice des fonctions | 0,0 |  | 0,1 |
-| Maladie professionnelle | 0,0 |  | 1,0 |
-| Total absence pour raison de santé | 5,6 |  | 22,7 |
+|  | Personnel médical | Personnel non médical |
+| --- | --- | --- |
+| Maladie ordinaire | 3,8 | 13,5 |
+| Longue maladie, maladie de longue durée | 1,5 | 5,7 |
+| Accident du travail | 0,2 | 2,2 |
+| Accident du trajet | 0,1 | 0,2 |
+| Maladie à caractère professionnel ou contractée dans l’exercice des fonctions | 0,0 | 0,1 |
+| Maladie professionnelle | 0,0 | 1,0 |
+| Total absence pour raison de santé | 5,6 | 22,7 |
 <!-- /tableau -->
 
 Source : ATIH – DGOS, Analyse des bilans sociaux des établissements publics de santé à fin 2015, indicateur 6.2.
@@ -22318,30 +22318,30 @@ nd : données non disponibles, non communiquée ou manquantes.
 <!-- tableau id=p477-t231 pages=477 -->
 Figure 9.2-3 : Résultats des élections des représentants du personnel aux commissions administratives et consultatives paritaires centrales par catégorie hiérarchique dans la fonction publique de l’État en 2018
 
-| En nombre de voix Catégorie A | CFDT CFTC CGC 65 631 5 327 15 598 | CFDT CFTC CGC 65 631 5 327 15 598 | CFDT CFTC CGC 65 631 5 327 15 598 | CGT FA-FP 39 957 5 613 | FGAF 63 | FGAF 63 | FO 71 106 |  | FSU 165 492 | FSU 165 492 | Solidaires 29 303 |  | UNSA 91 646 | UNSA 91 646 | Divers 38 962 | Divers 38 962 | Divers 38 962 |  | Total 528 697 | Total 528 697 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Part (en %) |  | 12,4 | 1,0 3,0 | 7,6 1,1 |  | 0,0 | 13,4 |  |  | 31,3 | 5,5 |  |  | 17,3 |  |  | 7,4 |  | 100,0 |  |
-| Catégorie B |  | 25 923 | 2 732 36 846 | 34 443 3 801 |  | 163 | 65 414 |  | 6 110 |  | 25 421 |  | 34 678 |  |  |  | 3 899 |  | 239 429 |  |
-| Part (en %) |  | 10,8 | 1,1 15,4 | 14,4 1,6 |  | 0,1 | 27,3 |  |  | 2,6 | 10,6 |  |  | 14,5 |  |  | 1,6 |  | 100,0 |  |
-| Catégorie C |  | 16 613 | 2 012 5 649 | 27 161 4 245 |  | 2 123 | 33 990 |  | 6 505 |  | 13 146 |  | 26 321 |  |  |  | 3 534 |  | 141 298 |  |
-| Part (en %) |  | 11,8 | 1,4 4,0 | 19,2 3,0 |  | 1,5 | 24,1 |  |  | 4,6 | 9,3 |  |  | 18,6 |  |  | 2,5 |  | 100,0 |  |
-| Total CAP |  | 108 167 | 10 072 58 093 101 560 13 659 |  |  | 2 349 | 170 510 |  | 178 | 106 | 67 869 |  | 152 645 |  |  | 46 395 |  |  | 909 424 |  |
-| Part totale (en %) |  | 11,9 | 1,1 6,4 | 11,2 1,5 |  | 0,3 | 18,7 |  |  | 19,6 | 7,5 |  |  | 16,8 |  |  | 5,1 |  | 100,0 |  |
-| CCP |  | 8 772 | 410 3 616 | 10 655 2 742 |  | 54 | 10 214 |  | 12 318 |  | 2 990 |  | 8 172 |  |  |  | 3 925 |  | 63 868 |  |
-| Part (en %) |  | 13,7 | 0,6 5,7 | 16,7 4,3 |  | 0,1 | 16,0 |  |  | 19,3 | 4,7 |  |  | 12,8 |  |  | 6,1 |  | 100,0 |  |
-| Ensemble FPE 116 940 10 481 61 709 112 216 16 401 2 403 Part globale (en %) 12 1 6 12 2 0 En nombre de sièges CFDT CFTC CGC CGT FA-FP FGAF Catégorie A 211 9 27 104 21 1 |  |  |  |  |  |  | 180 724 190 424 70 859 160 817 50 319 19 20 7 17 5 Tirage FO FSU Solidaires UNSA Divers au sort 98 108 43 153 84 |  |  |  |  |  |  |  |  |  |  |  | 973 292 100 Total 2 861 |  |
-| Part (en %) |  | 24,5 | 1,1 3,2 | 12,1 2,4 |  | 0,1 | 11,4 | 12,5 |  |  | 5,0 |  | 17,8 | 9,7 |  |  | 0,2 100,0 |  |  |  |
-| Catégorie B |  | 70 | 3 14 | 90 9 |  | 1 | 92 |  | 24 |  | 39 |  | 78 |  | 5 |  |  |  | 1 | 425 |
-| Part (en %) |  | 16,5 | 0,8 3,4 | 21,1 2,1 |  | 0,2 | 21,5 |  | 5,6 |  | 9,1 |  | 18,3 | 1,2 |  |  | 0,2 100,0 |  |  |  |
-| Catégorie C |  | 37 | 2 10 | 125 7 |  | 4 | 94 |  | 20 |  | 13 |  | 58 | 16 |  |  |  |  | 4 | 389 |
-| Part (en %) |  | 9,5 | 0,5 2,6 | 32,1 1,8 |  | 1,0 | 24,2 |  | 5,0 |  | 3,2 |  | 14,9 | 4,1 |  |  | 1,0 100,0 |  |  |  |
-| Total CAP |  | 318 | 14 52 | 319 37 |  | 6 | 284 |  | 151 |  | 94 |  | 289 | 105 |  |  |  |  | 7 1 675 |  |
-| Part totale (en %) |  | 19 | 1 3 | 19 2 |  | 0 | 17 |  | 9 |  | 6 |  | 17 |  | 6 |  |  |  | 0 | 100 |
-| CCP |  | 225 | 4 24 | 368 242 |  | 2 | 199 |  | 321 |  | 64 |  | 206 | 108 |  |  |  | 39 1 801 |  |  |
-| Part (en %) |  | 12,5 | 0,2 1,3 | 20,4 13,4 |  | 0,1 | 11,0 | 17,8 |  |  | 3,6 |  | 11,4 | 6,0 |  |  | 2,2 100,0 |  |  |  |
-| Ensemble FPE |  | 543 | 18 76 | 687 279 |  | 8 | 482 |  | 472 |  | 159 |  | 495 | 213 |  |  |  | 46 3 476 |  |  |
-| Part globale (en %) |  | 16 | 1 2 | 20 8 |  | 0 | 14 |  | 14 |  | 5 |  | 14 |  | 6 |  |  |  | 1 | 100 |
-| Source : Procès-verbaux d’élection aux CAP et des arrêtés instituant les CAP. Traitement DGAFP – |  |  |  |  |  |  |  |  |  |  |  | Dessi. |  |  |  |  |  |  |  |  |
+| En nombre de voix Catégorie A | CFDT CFTC CGC 65 631 5 327 15 598 | CFDT CFTC CGC 65 631 5 327 15 598 | CGT FA-FP 39 957 5 613 | FGAF 63 | FO 71 106 |  | FSU 165 492 | FSU 165 492 | Solidaires 29 303 |  | UNSA 91 646 | UNSA 91 646 | Divers 38 962 | Divers 38 962 | Divers 38 962 |  | Total 528 697 | Total 528 697 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Part (en %) | 12,4 | 1,0 3,0 | 7,6 1,1 | 0,0 | 13,4 |  |  | 31,3 | 5,5 |  |  | 17,3 |  |  | 7,4 |  | 100,0 |  |
+| Catégorie B | 25 923 | 2 732 36 846 | 34 443 3 801 | 163 | 65 414 |  | 6 110 |  | 25 421 |  | 34 678 |  |  |  | 3 899 |  | 239 429 |  |
+| Part (en %) | 10,8 | 1,1 15,4 | 14,4 1,6 | 0,1 | 27,3 |  |  | 2,6 | 10,6 |  |  | 14,5 |  |  | 1,6 |  | 100,0 |  |
+| Catégorie C | 16 613 | 2 012 5 649 | 27 161 4 245 | 2 123 | 33 990 |  | 6 505 |  | 13 146 |  | 26 321 |  |  |  | 3 534 |  | 141 298 |  |
+| Part (en %) | 11,8 | 1,4 4,0 | 19,2 3,0 | 1,5 | 24,1 |  |  | 4,6 | 9,3 |  |  | 18,6 |  |  | 2,5 |  | 100,0 |  |
+| Total CAP | 108 167 | 10 072 58 093 101 560 13 659 |  | 2 349 | 170 510 |  | 178 | 106 | 67 869 |  | 152 645 |  |  | 46 395 |  |  | 909 424 |  |
+| Part totale (en %) | 11,9 | 1,1 6,4 | 11,2 1,5 | 0,3 | 18,7 |  |  | 19,6 | 7,5 |  |  | 16,8 |  |  | 5,1 |  | 100,0 |  |
+| CCP | 8 772 | 410 3 616 | 10 655 2 742 | 54 | 10 214 |  | 12 318 |  | 2 990 |  | 8 172 |  |  |  | 3 925 |  | 63 868 |  |
+| Part (en %) | 13,7 | 0,6 5,7 | 16,7 4,3 | 0,1 | 16,0 |  |  | 19,3 | 4,7 |  |  | 12,8 |  |  | 6,1 |  | 100,0 |  |
+| Ensemble FPE 116 940 10 481 61 709 112 216 16 401 2 403 Part globale (en %) 12 1 6 12 2 0 En nombre de sièges CFDT CFTC CGC CGT FA-FP FGAF Catégorie A 211 9 27 104 21 1 |  |  |  |  | 180 724 190 424 70 859 160 817 50 319 19 20 7 17 5 Tirage FO FSU Solidaires UNSA Divers au sort 98 108 43 153 84 |  |  |  |  |  |  |  |  |  |  |  | 973 292 100 Total 2 861 |  |
+| Part (en %) | 24,5 | 1,1 3,2 | 12,1 2,4 | 0,1 | 11,4 | 12,5 |  |  | 5,0 |  | 17,8 | 9,7 |  |  | 0,2 100,0 |  |  |  |
+| Catégorie B | 70 | 3 14 | 90 9 | 1 | 92 |  | 24 |  | 39 |  | 78 |  | 5 |  |  |  | 1 | 425 |
+| Part (en %) | 16,5 | 0,8 3,4 | 21,1 2,1 | 0,2 | 21,5 |  | 5,6 |  | 9,1 |  | 18,3 | 1,2 |  |  | 0,2 100,0 |  |  |  |
+| Catégorie C | 37 | 2 10 | 125 7 | 4 | 94 |  | 20 |  | 13 |  | 58 | 16 |  |  |  |  | 4 | 389 |
+| Part (en %) | 9,5 | 0,5 2,6 | 32,1 1,8 | 1,0 | 24,2 |  | 5,0 |  | 3,2 |  | 14,9 | 4,1 |  |  | 1,0 100,0 |  |  |  |
+| Total CAP | 318 | 14 52 | 319 37 | 6 | 284 |  | 151 |  | 94 |  | 289 | 105 |  |  |  |  | 7 1 675 |  |
+| Part totale (en %) | 19 | 1 3 | 19 2 | 0 | 17 |  | 9 |  | 6 |  | 17 |  | 6 |  |  |  | 0 | 100 |
+| CCP | 225 | 4 24 | 368 242 | 2 | 199 |  | 321 |  | 64 |  | 206 | 108 |  |  |  | 39 1 801 |  |  |
+| Part (en %) | 12,5 | 0,2 1,3 | 20,4 13,4 | 0,1 | 11,0 | 17,8 |  |  | 3,6 |  | 11,4 | 6,0 |  |  | 2,2 100,0 |  |  |  |
+| Ensemble FPE | 543 | 18 76 | 687 279 | 8 | 482 |  | 472 |  | 159 |  | 495 | 213 |  |  |  | 46 3 476 |  |  |
+| Part globale (en %) | 16 | 1 2 | 20 8 | 0 | 14 |  | 14 |  | 5 |  | 14 |  | 6 |  |  |  | 1 | 100 |
+| Source : Procès-verbaux d’élection aux CAP et des arrêtés instituant les CAP. Traitement DGAFP – |  |  |  |  |  |  |  |  |  | Dessi. |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 ###### Figure 9.2-4 : Taux de participation aux élections professionnelles
@@ -22539,21 +22539,21 @@ Faits et chiffres • édition 2019 - 617
 <!-- tableau id=p482-t222 pages=482 -->
 Figure 9.4-1 : Effectifs physiques et part des femmes au Conseil commun et dans les trois conseils supérieurs de la fonction publique en 2019
 
-| Conseil commun de la fonction | Ensemble | Ensemble | Représentants des employeurs | Représentants des employeurs › dont femmes | Représentants des employeurs › dont femmes | Représentants des employeurs › Part des femmes (en %) | Représentants des employeurs › Part des femmes (en %) | Ensemble | Ensemble | Représentants | Représentants › dont femmes | Représentants › dont femmes | du personnel | du personnel › Part des femmes (en %) | du personnel › Part des femmes (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| publique (plénière) (1) Titulaires |  | 18 |  |  | 6 |  | 33,3 |  | 30 |  |  | 13 |  |  | 43,3 |
-| Suppléants |  | 36 |  |  | 21 |  | 58,3 |  | 60 |  |  | 32 |  |  | 53,3 |
-| Ensemble |  | 54 |  |  | 27 |  | 50,0 |  | 90 |  |  | 45 |  |  | 50,0 |
-| Conseil supérieur de la fonction publique de l’État (2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Titulaires |  |  |  |  |  |  |  |  | 20 |  |  | 12 |  |  | 60,0 |
-| › Suppléants |  |  |  |  |  |  |  |  | 40 |  |  | 17 |  |  | 42,5 |
-| › Ensemble Conseil supérieur de la fonction publique territoriale (3) Représentants des élus locaux |  |  |  |  |  |  |  |  | 60 |  |  | 29 |  |  | 48,3 |
-| › Titulaires |  | 19 |  |  | 6 |  | 31,6 |  | 20 |  |  | 11 |  |  | 55,0 |
-| › Suppléants |  | 39 |  |  | 11 |  | 28,2 |  | 40 |  |  | 20 |  |  | 50,0 |
-| › Ensemble Conseil supérieur de la fonction |  | 58 |  |  | 17 |  | 29,3 |  | 60 |  |  | 31 |  |  | 51,7 |
-| › publique hospitalière (4) Titulaires |  | 7 |  |  | 2 |  | 28,6 |  | 20 |  |  | 11 |  |  | 55,0 |
-| › Suppléants |  | 14 |  |  | 8 |  | 57,1 |  | 39 |  |  | 16 |  |  | 41,0 |
-| › Ensemble |  | 21 |  |  | 10 |  | 47,6 |  | 59 |  |  | 27 |  |  | 45,8 |
+| Conseil commun de la fonction | Ensemble | Représentants des employeurs | Représentants des employeurs › dont femmes | Représentants des employeurs › Part des femmes (en %) | Ensemble | Représentants | Représentants › dont femmes | du personnel | du personnel › Part des femmes (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| publique (plénière) (1) Titulaires | 18 |  | 6 | 33,3 | 30 |  | 13 |  | 43,3 |
+| Suppléants | 36 |  | 21 | 58,3 | 60 |  | 32 |  | 53,3 |
+| Ensemble | 54 |  | 27 | 50,0 | 90 |  | 45 |  | 50,0 |
+| Conseil supérieur de la fonction publique de l’État (2) |  |  |  |  |  |  |  |  |  |
+| › Titulaires |  |  |  |  | 20 |  | 12 |  | 60,0 |
+| › Suppléants |  |  |  |  | 40 |  | 17 |  | 42,5 |
+| › Ensemble Conseil supérieur de la fonction publique territoriale (3) Représentants des élus locaux |  |  |  |  | 60 |  | 29 |  | 48,3 |
+| › Titulaires | 19 |  | 6 | 31,6 | 20 |  | 11 |  | 55,0 |
+| › Suppléants | 39 |  | 11 | 28,2 | 40 |  | 20 |  | 50,0 |
+| › Ensemble Conseil supérieur de la fonction | 58 |  | 17 | 29,3 | 60 |  | 31 |  | 51,7 |
+| › publique hospitalière (4) Titulaires | 7 |  | 2 | 28,6 | 20 |  | 11 |  | 55,0 |
+| › Suppléants | 14 |  | 8 | 57,1 | 39 |  | 16 |  | 41,0 |
+| › Ensemble | 21 |  | 10 | 47,6 | 59 |  | 27 |  | 45,8 |
 
 Sources : DGAFP ; DGCL ; DGOS.
 <!-- /tableau -->

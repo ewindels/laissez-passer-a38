@@ -120,12 +120,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Liens entre la nation et son armée |  | Ministre de la défense |  | 294.589.586 |  | 279.020.586 |  | 4.044 |
-|  | Mémoire, reconnaissance et réparation en faveur du monde combattant | Ministre de la défense |  | 3.411.853.146 |  | 3.411.662.146 |  | 1.390 |  |
-|  | Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Ministre de la défense |  | 207.000.000 |  | 207.000.000 |  |  |  |
-|  | Totaux |  |  |  | 3.913.442.732 |  | 3.897.682.732 |  | 5.434 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Liens entre la nation et son armée |  | Ministre de la défense |  | 294.589.586 |  | 279.020.586 |  | 4.044 |
+| Mémoire, reconnaissance et réparation en faveur du monde combattant | Ministre de la défense |  | 3.411.853.146 |  | 3.411.662.146 |  | 1.390 |  |
+| Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Ministre de la défense |  | 207.000.000 |  | 207.000.000 |  |  |  |
+| Totaux |  |  |  | 3.913.442.732 |  | 3.897.682.732 |  | 5.434 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1326,13 +1326,13 @@ Communication
 <!-- tableau id=p035-t136 pages=35 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Journée d’appel de préparation à la défense |  |  | 166.098.516 | 0 | \+13.812.223 |  | 179.910.739 |
-| Politique de mémoire |  |  | 12.372.335 | 0 | \+115.288 |  | 12.487.623 |
-| Promotion et valorisation du patrimoine culturel |  |  | 60.667.052 | 0 | \+1.248.867 |  | 61.915.919 |
-| Communication |  |  | 39.882.683 | 0 | \+1.431.669 |  | 41.314.352 |
-|  | Total |  | 279.020.586 | 0 | \+16.608.047 |  | 295.628.633 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Journée d’appel de préparation à la défense |  | 166.098.516 | 0 | \+13.812.223 | 179.910.739 |
+| Politique de mémoire |  | 12.372.335 | 0 | \+115.288 | 12.487.623 |
+| Promotion et valorisation du patrimoine culturel |  | 60.667.052 | 0 | \+1.248.867 | 61.915.919 |
+| Communication |  | 39.882.683 | 0 | \+1.431.669 | 41.314.352 |
+|  | Total | 279.020.586 | 0 | \+16.608.047 | 295.628.633 |
 <!-- /tableau -->
 
 <!-- tableau id=p035-t302 pages=35 -->
@@ -2622,11 +2622,11 @@ Coûts synthétiques
 <!-- tableau id=p067-t147 pages=67 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 3.411.853.146 | n.d.** n.d.** |  |  |  |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 3.411.662.146 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 3.411.853.146 | n.d.** n.d.** |  |  |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 3.411.662.146 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -2732,15 +2732,15 @@ Opérateur financé par deux programmes :
 <!-- tableau id=p070-t103 pages=70 -->
 Financements de l’État
 
-| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 03 : |  | 49 901 617 |  | 49 901 617 | 49 100 000 |  |  | 49 804 000 |  | 48 670 000 |  | 49 270 000 |  |
-| › Subventions pour charges de service public (1) |  | 37 766 617 |  | 37 766 617 | 36 500 000 |  |  | 37 204 000 |  | 35 570 000 |  | 36 167 000 |  |
-| › Transferts ou dotations |  | 12 135 000 |  | 12 135 000 | 12 600 000 |  |  | 12 600 000 |  | 13 100 000 |  | 13 100 000 |  |
-| Programme 158 |  | 85 997 485 |  | 85 997 485 | 106 595 737 |  |  | 106 595 737 |  | 207 000 000 |  | 207 000 000 |  |
-| › Action n° 01 : |  | 85 997 485 |  | 85 997 485 | 86 595 737 |  |  | 86 595 737 |  | 80 730 000 |  | 80 730 000 |  |
-| › Action n° 02 : |  |  |  |  | 20 000 000 |  |  | 20 000 000 |  | 126 270 000 |  | 126 270 000 |  |
-| Totaux |  | 135 899 102 |  | 135 899 102 | 155 695 737 |  |  | 156 399 737 |  | 255 670 000 |  | 256 267 000 |  |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 03 : |  | 49 901 617 |  | 49 901 617 | 49 100 000 |  |  | 49 804 000 |  | 48 670 000 |  | 49 270 000 |
+| › Subventions pour charges de service public (1) |  | 37 766 617 |  | 37 766 617 | 36 500 000 |  |  | 37 204 000 |  | 35 570 000 |  | 36 167 000 |
+| › Transferts ou dotations |  | 12 135 000 |  | 12 135 000 | 12 600 000 |  |  | 12 600 000 |  | 13 100 000 |  | 13 100 000 |
+| Programme 158 |  | 85 997 485 |  | 85 997 485 | 106 595 737 |  |  | 106 595 737 |  | 207 000 000 |  | 207 000 000 |
+| › Action n° 01 : |  | 85 997 485 |  | 85 997 485 | 86 595 737 |  |  | 86 595 737 |  | 80 730 000 |  | 80 730 000 |
+| › Action n° 02 : |  |  |  |  | 20 000 000 |  |  | 20 000 000 |  | 126 270 000 |  | 126 270 000 |
+| Totaux |  | 135 899 102 |  | 135 899 102 | 155 695 737 |  |  | 156 399 737 |  | 255 670 000 |  | 256 267 000 |
 <!-- /tableau -->
 
 (1) Les subventions se répartissent en subvention de fonctionnement et subvention d'investissement, cette dernière étant destinée aux travaux de mise en sécurité. (2) Le montant total du programme 158 a été porté en gestion à 293 M€ pour l’année 2005.
@@ -2799,11 +2799,11 @@ Performance : Dans le cadre de la stratégie de performance du programme, l'INI 
 <!-- tableau id=p071-t583 pages=71 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense | Action intéressée / nature de la dépense | Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | Exécution 2004 › Crédits de paiement | Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement | LFI 2005 › Crédits de paiement | Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 03 : |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Subventions pour charges de service public (1) |  | 10 022 000 |  | 8 497 000 |  | 8 525 427 8 233 427 |  |  |  | 9 874 467 9 767 467 |  |  |  |
-|  | Total |  | 10 022 000 |  | 8 497 000 |  | 8 525 427 |  | 8 233 427 |  | 9 874 467 |  | 9 767 467 |
+| Action intéressée / nature de la dépense | Action intéressée / nature de la dépense | Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | Exécution 2004 › Crédits de paiement | Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement | Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 03 : |  |  |  |  |  |  |  |  |  |  |  |
+| › Subventions pour charges de service public (1) |  | 10 022 000 |  | 8 497 000 |  | 8 525 427 8 233 427 |  |  | 9 874 467 9 767 467 |  |  |
+|  | Total |  | 10 022 000 |  | 8 497 000 |  | 8 525 427 | 8 233 427 |  | 9 874 467 | 9 767 467 |
 <!-- /tableau -->
 
 (1) Les subventions se répartissent en subvention de fonctionnement et subvention d’investissement, cette dernière étant destinée aux travaux de mise en sécurité.
@@ -2919,14 +2919,14 @@ DÉFENSE
 <!-- tableau id=p074-t106 pages=74 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration de la dette viagère |  |  | 2.782.140.000 | \+21.822.798 | \+6.797.212 |  | 2.810.760.010 |
-| Gestion des droits liés aux pensions militaires d’invalidité |  |  | 272.740.000 | \+26.299.269 | \+1.638.043 |  | 300.677.312 |
-| Solidarité |  |  | 289.538.691 | \+3.916.913 | \+773.262 |  | 294.228.866 |
-| Entretien des lieux de mémoire |  |  | 10.807.562 | \+3.916.913 | \+737.243 |  | 15.461.718 |
-| Soutien |  |  | 56.435.893 | -55.955.893 | -480.000 |  | 0 |
-|  | Total |  | 3.411.662.146 | 0 | \+9.465.760 |  | 3.421.127.906 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Administration de la dette viagère |  | 2.782.140.000 | \+21.822.798 | \+6.797.212 | 2.810.760.010 |
+| Gestion des droits liés aux pensions militaires d’invalidité |  | 272.740.000 | \+26.299.269 | \+1.638.043 | 300.677.312 |
+| Solidarité |  | 289.538.691 | \+3.916.913 | \+773.262 | 294.228.866 |
+| Entretien des lieux de mémoire |  | 10.807.562 | \+3.916.913 | \+737.243 | 15.461.718 |
+| Soutien |  | 56.435.893 | -55.955.893 | -480.000 | 0 |
+|  | Total | 3.411.662.146 | 0 | \+9.465.760 | 3.421.127.906 |
 <!-- /tableau -->
 
 <!-- tableau id=p074-t262 pages=74 -->
@@ -3215,11 +3215,11 @@ La dotation de 126,27 M€ inscrite au projet de loi de finances pour 2006 doit 
 <!-- tableau id=p082-t548 pages=82 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 207.000.000 | n.d.** n.d.** |  |  |  |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 207.000.000 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 207.000.000 | n.d.** n.d.** |  |  |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 207.000.000 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -3269,11 +3269,11 @@ COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- tableau id=p084-t146 pages=84 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation |  |  | 80.730.000 | 0 | \+2.674.782 |  | 83.404.782 |
-| Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  |  | 126.270.000 | 0 | \+432.000 |  | 126.702.000 |
-|  | Total |  | 207.000.000 | 0 | \+3.106.782 |  | 210.106.782 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation |  | 80.730.000 | 0 | \+2.674.782 | 83.404.782 |
+| Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 126.270.000 | 0 | \+432.000 | 126.702.000 |
+|  | Total | 207.000.000 | 0 | \+3.106.782 | 210.106.782 |
 <!-- /tableau -->
 
 <!-- tableau id=p084-t317 pages=84 -->

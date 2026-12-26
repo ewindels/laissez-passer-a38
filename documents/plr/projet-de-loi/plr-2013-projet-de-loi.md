@@ -1471,109 +1471,109 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 2
 
 <!-- tableau id=p057-t224 pages=57-60 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagementnon consomméesetnon reportées |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | (en euros) |
-| Action extérieure de l'État |  |  | 2 989 714 090,47 |  |  |  | 38 874 395,74 |
-| › | - Action de la France en Europe et dans le monde |  | 1 923 875 950,28 |  |  |  | 34 796 371,20 |
-| › | - Diplomatie culturelle et d'influence |  | 716 603 024,90 |  |  |  | 1 271 894,46 |
-| › | - Français à l'étranger et affaires consulaires |  | 349 235 115,29 |  |  |  | 2 806 130,08 |
-| › | Administration générale et territoriale de l'État | 2 577 522 499,35 |  |  |  | 14 539 215,06 |  |
-| › | - Administration territoriale |  | 1 751 487 582,69 |  |  |  | 4 225 071,65 |
-| › | - Vie politique, cultuelle et associative |  | 151 802 342,11 |  |  |  | 6 445 876,16 |
-| › | - Conduite et pilotage des politiques de l'intérieur |  | 674 232 574,55 |  |  |  | 3 868 267,25 |
-| › | Agriculture, alimentation, forêt et affaires rurales | 3 066 069 081,73 |  |  |  | 221 197 128,37 |  |
-| - Économie et développement durable de l'agriculture et des territoires - Forêt - Sécurité et qualité sanitaires de l'alimentation - Conduite et pilotage des politiques de l'agriculture |  | 1 568 770 400,58 271 296 062,36 505 792 660,87 720 209 957,92 |  |  |  | 218 483 905,19 218 888,29 1 431 292,35 1 063 042,54 |  |
-| › Aide publique au développement |  |  | 2 235 668 598,46 |  |  |  | 8 089 359,54 |
-| ›› | - Aide économique et financière au développement |  | 383 547 241,78 |  |  |  | 12 999,22 |
-| ›› | - Solidarité à l'égard des pays en développement |  | 1 852 121 356,68 |  |  |  | 8 076 360,32 |
-| ›› Anciens combattants, mémoire et liens avec la Nation |  |  | 3 002 899 696,85 |  |  |  | 15 283 505,06 |
-| ›› | - Liens entre la nation et son armée |  | 105 727 716,55 |  |  |  | 6 387 272,45 |
-| ›› | - Reconnaissance et réparation en faveur du monde combattant |  | 2 802 629 841,71 |  |  |  | 202 839,20 |
-| ›› | - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale |  | 94 542 138,59 |  |  |  | 8 693 393,41 |
-| ›› | Conseil et contrôle de l'État |  | 630 710 434,20 |  |  |  | 10 115 473,00 |
-| ››› | - Conseil d'État et autres juridictions administratives |  | 384 801 654,27 |  |  |  | 6 238 873,39 |
-| ››› | - Conseil économique, social et environnemental |  | 40 272 745,00 |  |  |  | 30 000,00 |
-| ››› | - Cour des comptes juridictions financières et autres |  | 205 277 223,63 |  |  |  | 3 595 391,91 |
-| ›› | - Haut conseil des finances publiques |  | 358 811,30 |  |  |  | 251 207,70 (en euros) |
-| ›› | Culture |  | 2 552 363 147,60 |  |  |  | 34 203 748,04 |
-| - Patrimoines - Création - Transmission des savoirs et démocratisation de la culture |  | 777 589 503,18 738 655 112,24 1 036 118 532,18 |  |  |  | 29 714 148,62 1 313 379,28 3 176 220,14 |  |
-| › | Défense |  | 38 332 621 632,12 |  |  |  | 3 089 154 131,88 |
-| ›› | - Environnement et prospective de la politique de défense |  | 1 819 731 255,86 |  |  |  | 63 470 963,23 |
-| ››› | - Préparation et emploi des forces |  | 23 342 332 642,44 |  |  |  | 991 076 502,79 |
-| ››› | - Soutien de la politique de la défense |  | 2 588 867 941,43 |  |  |  | 641 088 791,73 |
-| ››› | - Équipement des forces |  | 10 581 689 792,39 |  |  |  | 1 393 517 874,13 |
-| ›› | Direction de l'action du gouvernement | 1 449 862 390,30 |  |  |  | 33 178 121,05 |  |
-| - Coordination du travail gouvernemental - Protection des droits et libertés - Moyens mutualisés des administrations déconcentrées |  | 850 461 272,39 74 804 719,30 524 596 398,61 |  |  |  | 6 378 338,58 2 459 417,66 24 340 364,81 |  |
-| › | Écologie, développement et aménagement durables | 10 799 643 516,90 |  |  |  | 80 084 598,17 |  |
-| - Infrastructures et services de transports - Sécurité et affaires maritimes, pêche et aquaculture - Météorologie - Paysages, eau et biodiversité - Information géographique et cartographique - Prévention des risques - Énergie, climat et après-mines - Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de la mer |  | 5 746 993 815,50 190 608 017,74 211 349 171,00 232 088 488,26 94 235 460,14 223 935 592,28 660 443 282,25 3 439 989 689,73 |  |  |  | 4 708 617,61 4 715 989,24 12 436 670,30 0,86 41 270 480,68 5 127 051,98 11 825 787,50 |  |
-| › | Économie |  | 2 320 080 825,77 |  |  |  | 22 722 404,49 |
-| ›› | - Développement des entreprises et du tourisme |  | 1 373 526 605,98 |  |  |  | 12 625 108,55 |
-| ››› | - Statistiques et études économiques |  | 458 626 238,91 |  |  |  | 3 478 741,38 |
-| ››› | - Stratégie économique et fiscale |  | 487 927 980,88 |  |  |  | 6 618 554,56 |
-| ›› | Égalité des territoires, logement et ville | 5 949 285 532,20 |  |  |  | 1 785 668 495,51 |  |
-| - Prévention de l'exclusion et insertion des personnes vulnérables - Aide à l'accès au logement - Urbanisme, territoires et amélioration de l'habitat - Politique de la ville - Conduite et pilotage des politiques de l'égalité des territoires, du logement et de la ville |  | 1 414 643 066,86 5 161 083 428,02 547 533 417,40 -1 173 974 380,08 |  |  |  | 352 554,44 0,98 145 288 275,01 1 640 027 665,08 |  |
-| › Engagements financiers de l'Etat |  |  | 57 157 611 543,05 |  |  |  | 171 875 860,95 |
-| ›› | - Charge de la dette et trésorerie de l'État (crédits évaluatifs) |  | 44 885 787 998,05 |  |  |  | 77 212 001,95 |
-| ›› | - Appels en garantie de l'État (crédits évaluatifs) |  | 114 516 141,70 |  |  |  | 93 383 858,30 |
-| ›› | - Épargne |  | 575 888 341,34 |  |  |  | 0,66 |
-| ›› | - Majoration de rentes |  | 179 184 061,96 |  |  |  | 0,04 |
-| ›› | - Dotation en capital du Mécanisme européen de stabilité |  | 9 785 232 000,00 |  |  |  | 1 280 000,00 |
-| ›› | - Augmentation en capital de la Banque européenne d'investissement |  | 1 617 003 000,00 |  |  |  | (en euros) |
-| ›› Enseignement scolaire |  |  | 63 483 871 054,69 |  |  |  | 58 406 596,35 |
-| - Enseignement scolaire public du premier degré - Enseignement scolaire public du second degré - Vie de l'élève - Enseignement privé du premier et du second degré - Soutien de la politique de l'éducation nationale - Enseignement technique agricole |  | 18 748 277 623,20 29 880 952 779,42 4 227 769 692,03 7 084 574 670,32 2 226 355 273,71 1 315 941 016,01 |  |  |  | 3 371 796,11 26 845 427,46 3 033 584,53 1 554 831,68 10 292 448,58 13 308 507,99 |  |
-| › | Gestion des finances publiques et des ressources humaines | 11 338 726 040,12 |  |  |  | 115 142 372,98 |  |
-| ›› | - Gestion fiscale et financière de l'État et du secteur public local |  | 8 328 762 970,43 |  |  |  | 65 928 865,38 |
-| ›› | - Stratégie des finances publiques et modernisation de l'Etat |  | 178 416 110,68 |  |  |  | 5 465 236,11 |
-| ›› | - Conduite et pilotage des politiques économique et financière |  | 850 980 450,44 |  |  |  | 36 485 976,89 |
-| ›› | - Facilitation et sécurisation des échanges |  | 1 606 891 980,70 |  |  |  | 3 087 790,61 |
-| ›› | - Entretien des bâtiments de l'État |  | 176 669 280,63 |  |  |  | 1 366 693,77 |
-| ›› | - Fonction publique |  | 197 005 247,24 |  |  |  | 2 807 810,22 |
-| ›› Immigration, asile et intégration |  |  | 715 266 177,60 |  |  |  | 259 153,23 |
-| ›› | - Immigration et asile |  | 635 790 434,42 |  |  |  | 258 163,90 |
-| ›› | - Intégration et accès à la nationalité française |  | 79 475 743,18 |  |  |  | 989,33 |
-| ›› | Justice |  | 7 043 227 603,03 |  |  |  | 98 375 128,08 |
-| ››› | - Justice judiciaire |  | 2 811 029 802,76 |  |  |  | 64 327 384,45 |
-| ››› | - Administration pénitentiaire |  | 2 813 260 653,92 |  |  |  | 32 290 611,02 |
-| ››› | - Protection judiciaire de la jeunesse |  | 783 990 606,86 |  |  |  | 868 006,12 |
-| ››› | - Accès au droit et à la justice |  | 337 782 185,04 |  |  |  | 16,96 |
-| ››› | - Conduite et pilotage de la politique de la justice |  | 290 596 294,14 |  |  |  | 540 817,84 |
-| ››› | - Conseil supérieur de la magistrature |  | 6 568 060,31 |  |  |  | 348 291,69 |
-| ›› | Médias, livre et industries culturelles | 1 190 817 648,36 |  |  |  | 6 118 656,64 |  |
-| ›› | - Presse |  | 510 061 734,06 |  |  |  | 6 118 655,94 |
-| ›› | - Livre et industries culturelles |  | 254 723 938,78 |  |  |  | 0,22 |
-| ›› | - Contribution à l'audiovisuel et à la diversité radiophonique |  | 277 814 148,52 |  |  |  | 0,48 |
-| ›› | - Action audiovisuelle extérieure |  | 148 217 827,00 |  |  |  |  |
-| ›› | Outre-mer |  | 2 178 404 258,53 |  |  |  | 32 352 605,23 |
-| ››› | - Emploi outre-mer |  | 1 458 677 761,11 |  |  |  | 1 827 871,82 |
-| ››› | - Conditions de vie outre-mer |  | 719 726 497,42 |  |  |  | 30 524 733,41 |
-| ›› | Politique des territoires |  | 301 904 447,03 |  |  |  | 46 141 321,45 |
-| ››› | - Impulsion et coordination de la politique d'aménagement du territoire |  | 245 851 347,57 |  |  |  | 39 622 256,97 |
-| ››› | - Interventions territoriales de l'État |  | 56 053 099,46 |  |  |  | 6 519 064,48 |
-| ›› | Pouvoirs publics |  | 989 015 739,00 |  |  |  |  |
-| - Présidence de la République - Assemblée nationale - Sénat - La Chaîne parlementaire - Indemnités des représentants français au Parlement européen - Conseil constitutionnel - Haute Cour - Cour de justice de la République |  | 101 233 252,00 517 890 000,00 323 584 600,00 34 498 162,00 10 888 000,00 921 725,00 |  |  |  |  |  |
-| › | Provisions |  |  |  |  |  | 324 184 749,00 |
-| - Provision relative aux rémunérations publiques - Dépenses accidentelles et imprévisibles |  |  |  |  |  |  | 324 184 749,00 (en euros) |
-| › | Recherche et enseignement supérieur | 25 851 199 514,59 |  |  |  | 34 028 696,78 |  |
-| - Formations supérieures et recherche universitaire - Vie étudiante - Recherches scientifiques et technologiques pluridisciplinaires - Recherche dans le domaine de la gestion des milieux et des ressources - Recherche spatiale - Recherche dans les domaines de l'énergie, du développement et de l'aménagement durables - Recherche et enseignement supérieur en matière économique et industrielle - Recherche duale (civile et militaire) - Recherche culturelle et culture scientifique - Enseignement supérieur et recherche agricoles |  | 12 754 592 979,42 2 320 357 221,64 5 010 354 958,24 1 273 427 732,00 1 398 152 218,00 1 536 924 166,95 967 252 239,26 177 440 728,00 110 282 187,47 302 415 083,61 |  |  |  | 7 439 350,35 0,47 5 868 920,76 3 127 408,65 17 362 747,13 2 425,03 227 844,39 |  |
-| › | Régimes sociaux et de retraite |  | 6 437 918 596,03 |  |  |  | 79 691,97 |
-| ›› | - Régimes sociaux et de retraite des transports terrestres |  | 4 108 304 665,03 |  |  |  | 16 691,97 |
-| ››› | - Régimes de retraite et de sécurité sociale des marins |  | 840 000 000,00 |  |  |  |  |
-| ››› | - Régime de retraite des mines, de la SEITA et divers |  | 1 489 613 931,00 |  |  |  | 63 000,00 |
-| ›› | Relations avec les collectivités territoriales | 2 709 697 092,38 |  |  |  | 71 889 969,78 |  |
-| - Concours financiers aux communes et groupements de communes - Concours financiers aux départements - Concours financiers aux régions - Concours spécifiques et administration |  | 789 992 348,12 480 796 448,59 906 973 600,00 531 934 695,67 |  |  |  | 50 877 395,88 1 064 083,41 70 937,00 19 877 553,49 |  |
-| › Remboursements et dégrèvements |  |  | 86 178 558 058,74 |  |  |  | 1 767 640 941,26 |
-| - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) |  | 74 542 568 775,74 11 635 989 283,00 |  |  |  | 1 521 956 224,26 245 684 717,00 |  |
-| › | - Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) |  |  |  |  |  |  |
-| ›› | Santé |  | 1 378 494 751,49 |  |  |  | 357 176,51 |
-| ››› | - Prévention, sécurité sanitaire et offre de soins |  | 634 514 347,28 |  |  |  | 337 580,72 |
-| ››› | - Protection maladie |  | 743 980 404,21 |  |  |  | 19 595,79 |
-| ›› | Sécurité |  | 17 660 954 040,94 |  |  |  | 224 094 621,45 |
-| ››› | - Police nationale |  | 9 554 255 086,73 |  |  |  | 37 741 215,36 |
-| ››› | - Gendarmerie nationale |  | 7 984 565 334,61 |  |  |  | 185 135 292,69 |
-| ›› | - Sécurité et éducation routières |  | 122 133 619,60 |  |  |  | 1 218 113,40 |
-| ›› | Sécurité civile |  | 417 396 847,78 |  |  |  | 1 146 594,61 |
-| - Intervention des services opérationnels - Coordination des moyens de secours |  | 267 161 506,07 150 235 341,71 |  |  |  | 901 118,68 245 475,93 |  |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagementnon consomméesetnon reportées |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | (en euros) |
+| Action extérieure de l'État |  |  | 2 989 714 090,47 |  |  | 38 874 395,74 |
+| › | - Action de la France en Europe et dans le monde |  | 1 923 875 950,28 |  |  | 34 796 371,20 |
+| › | - Diplomatie culturelle et d'influence |  | 716 603 024,90 |  |  | 1 271 894,46 |
+| › | - Français à l'étranger et affaires consulaires |  | 349 235 115,29 |  |  | 2 806 130,08 |
+| › | Administration générale et territoriale de l'État | 2 577 522 499,35 |  |  | 14 539 215,06 |  |
+| › | - Administration territoriale |  | 1 751 487 582,69 |  |  | 4 225 071,65 |
+| › | - Vie politique, cultuelle et associative |  | 151 802 342,11 |  |  | 6 445 876,16 |
+| › | - Conduite et pilotage des politiques de l'intérieur |  | 674 232 574,55 |  |  | 3 868 267,25 |
+| › | Agriculture, alimentation, forêt et affaires rurales | 3 066 069 081,73 |  |  | 221 197 128,37 |  |
+| - Économie et développement durable de l'agriculture et des territoires - Forêt - Sécurité et qualité sanitaires de l'alimentation - Conduite et pilotage des politiques de l'agriculture |  | 1 568 770 400,58 271 296 062,36 505 792 660,87 720 209 957,92 |  |  | 218 483 905,19 218 888,29 1 431 292,35 1 063 042,54 |  |
+| › Aide publique au développement |  |  | 2 235 668 598,46 |  |  | 8 089 359,54 |
+| ›› | - Aide économique et financière au développement |  | 383 547 241,78 |  |  | 12 999,22 |
+| ›› | - Solidarité à l'égard des pays en développement |  | 1 852 121 356,68 |  |  | 8 076 360,32 |
+| ›› Anciens combattants, mémoire et liens avec la Nation |  |  | 3 002 899 696,85 |  |  | 15 283 505,06 |
+| ›› | - Liens entre la nation et son armée |  | 105 727 716,55 |  |  | 6 387 272,45 |
+| ›› | - Reconnaissance et réparation en faveur du monde combattant |  | 2 802 629 841,71 |  |  | 202 839,20 |
+| ›› | - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale |  | 94 542 138,59 |  |  | 8 693 393,41 |
+| ›› | Conseil et contrôle de l'État |  | 630 710 434,20 |  |  | 10 115 473,00 |
+| ››› | - Conseil d'État et autres juridictions administratives |  | 384 801 654,27 |  |  | 6 238 873,39 |
+| ››› | - Conseil économique, social et environnemental |  | 40 272 745,00 |  |  | 30 000,00 |
+| ››› | - Cour des comptes juridictions financières et autres |  | 205 277 223,63 |  |  | 3 595 391,91 |
+| ›› | - Haut conseil des finances publiques |  | 358 811,30 |  |  | 251 207,70 (en euros) |
+| ›› | Culture |  | 2 552 363 147,60 |  |  | 34 203 748,04 |
+| - Patrimoines - Création - Transmission des savoirs et démocratisation de la culture |  | 777 589 503,18 738 655 112,24 1 036 118 532,18 |  |  | 29 714 148,62 1 313 379,28 3 176 220,14 |  |
+| › | Défense |  | 38 332 621 632,12 |  |  | 3 089 154 131,88 |
+| ›› | - Environnement et prospective de la politique de défense |  | 1 819 731 255,86 |  |  | 63 470 963,23 |
+| ››› | - Préparation et emploi des forces |  | 23 342 332 642,44 |  |  | 991 076 502,79 |
+| ››› | - Soutien de la politique de la défense |  | 2 588 867 941,43 |  |  | 641 088 791,73 |
+| ››› | - Équipement des forces |  | 10 581 689 792,39 |  |  | 1 393 517 874,13 |
+| ›› | Direction de l'action du gouvernement | 1 449 862 390,30 |  |  | 33 178 121,05 |  |
+| - Coordination du travail gouvernemental - Protection des droits et libertés - Moyens mutualisés des administrations déconcentrées |  | 850 461 272,39 74 804 719,30 524 596 398,61 |  |  | 6 378 338,58 2 459 417,66 24 340 364,81 |  |
+| › | Écologie, développement et aménagement durables | 10 799 643 516,90 |  |  | 80 084 598,17 |  |
+| - Infrastructures et services de transports - Sécurité et affaires maritimes, pêche et aquaculture - Météorologie - Paysages, eau et biodiversité - Information géographique et cartographique - Prévention des risques - Énergie, climat et après-mines - Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de la mer |  | 5 746 993 815,50 190 608 017,74 211 349 171,00 232 088 488,26 94 235 460,14 223 935 592,28 660 443 282,25 3 439 989 689,73 |  |  | 4 708 617,61 4 715 989,24 12 436 670,30 0,86 41 270 480,68 5 127 051,98 11 825 787,50 |  |
+| › | Économie |  | 2 320 080 825,77 |  |  | 22 722 404,49 |
+| ›› | - Développement des entreprises et du tourisme |  | 1 373 526 605,98 |  |  | 12 625 108,55 |
+| ››› | - Statistiques et études économiques |  | 458 626 238,91 |  |  | 3 478 741,38 |
+| ››› | - Stratégie économique et fiscale |  | 487 927 980,88 |  |  | 6 618 554,56 |
+| ›› | Égalité des territoires, logement et ville | 5 949 285 532,20 |  |  | 1 785 668 495,51 |  |
+| - Prévention de l'exclusion et insertion des personnes vulnérables - Aide à l'accès au logement - Urbanisme, territoires et amélioration de l'habitat - Politique de la ville - Conduite et pilotage des politiques de l'égalité des territoires, du logement et de la ville |  | 1 414 643 066,86 5 161 083 428,02 547 533 417,40 -1 173 974 380,08 |  |  | 352 554,44 0,98 145 288 275,01 1 640 027 665,08 |  |
+| › Engagements financiers de l'Etat |  |  | 57 157 611 543,05 |  |  | 171 875 860,95 |
+| ›› | - Charge de la dette et trésorerie de l'État (crédits évaluatifs) |  | 44 885 787 998,05 |  |  | 77 212 001,95 |
+| ›› | - Appels en garantie de l'État (crédits évaluatifs) |  | 114 516 141,70 |  |  | 93 383 858,30 |
+| ›› | - Épargne |  | 575 888 341,34 |  |  | 0,66 |
+| ›› | - Majoration de rentes |  | 179 184 061,96 |  |  | 0,04 |
+| ›› | - Dotation en capital du Mécanisme européen de stabilité |  | 9 785 232 000,00 |  |  | 1 280 000,00 |
+| ›› | - Augmentation en capital de la Banque européenne d'investissement |  | 1 617 003 000,00 |  |  | (en euros) |
+| ›› Enseignement scolaire |  |  | 63 483 871 054,69 |  |  | 58 406 596,35 |
+| - Enseignement scolaire public du premier degré - Enseignement scolaire public du second degré - Vie de l'élève - Enseignement privé du premier et du second degré - Soutien de la politique de l'éducation nationale - Enseignement technique agricole |  | 18 748 277 623,20 29 880 952 779,42 4 227 769 692,03 7 084 574 670,32 2 226 355 273,71 1 315 941 016,01 |  |  | 3 371 796,11 26 845 427,46 3 033 584,53 1 554 831,68 10 292 448,58 13 308 507,99 |  |
+| › | Gestion des finances publiques et des ressources humaines | 11 338 726 040,12 |  |  | 115 142 372,98 |  |
+| ›› | - Gestion fiscale et financière de l'État et du secteur public local |  | 8 328 762 970,43 |  |  | 65 928 865,38 |
+| ›› | - Stratégie des finances publiques et modernisation de l'Etat |  | 178 416 110,68 |  |  | 5 465 236,11 |
+| ›› | - Conduite et pilotage des politiques économique et financière |  | 850 980 450,44 |  |  | 36 485 976,89 |
+| ›› | - Facilitation et sécurisation des échanges |  | 1 606 891 980,70 |  |  | 3 087 790,61 |
+| ›› | - Entretien des bâtiments de l'État |  | 176 669 280,63 |  |  | 1 366 693,77 |
+| ›› | - Fonction publique |  | 197 005 247,24 |  |  | 2 807 810,22 |
+| ›› Immigration, asile et intégration |  |  | 715 266 177,60 |  |  | 259 153,23 |
+| ›› | - Immigration et asile |  | 635 790 434,42 |  |  | 258 163,90 |
+| ›› | - Intégration et accès à la nationalité française |  | 79 475 743,18 |  |  | 989,33 |
+| ›› | Justice |  | 7 043 227 603,03 |  |  | 98 375 128,08 |
+| ››› | - Justice judiciaire |  | 2 811 029 802,76 |  |  | 64 327 384,45 |
+| ››› | - Administration pénitentiaire |  | 2 813 260 653,92 |  |  | 32 290 611,02 |
+| ››› | - Protection judiciaire de la jeunesse |  | 783 990 606,86 |  |  | 868 006,12 |
+| ››› | - Accès au droit et à la justice |  | 337 782 185,04 |  |  | 16,96 |
+| ››› | - Conduite et pilotage de la politique de la justice |  | 290 596 294,14 |  |  | 540 817,84 |
+| ››› | - Conseil supérieur de la magistrature |  | 6 568 060,31 |  |  | 348 291,69 |
+| ›› | Médias, livre et industries culturelles | 1 190 817 648,36 |  |  | 6 118 656,64 |  |
+| ›› | - Presse |  | 510 061 734,06 |  |  | 6 118 655,94 |
+| ›› | - Livre et industries culturelles |  | 254 723 938,78 |  |  | 0,22 |
+| ›› | - Contribution à l'audiovisuel et à la diversité radiophonique |  | 277 814 148,52 |  |  | 0,48 |
+| ›› | - Action audiovisuelle extérieure |  | 148 217 827,00 |  |  |  |
+| ›› | Outre-mer |  | 2 178 404 258,53 |  |  | 32 352 605,23 |
+| ››› | - Emploi outre-mer |  | 1 458 677 761,11 |  |  | 1 827 871,82 |
+| ››› | - Conditions de vie outre-mer |  | 719 726 497,42 |  |  | 30 524 733,41 |
+| ›› | Politique des territoires |  | 301 904 447,03 |  |  | 46 141 321,45 |
+| ››› | - Impulsion et coordination de la politique d'aménagement du territoire |  | 245 851 347,57 |  |  | 39 622 256,97 |
+| ››› | - Interventions territoriales de l'État |  | 56 053 099,46 |  |  | 6 519 064,48 |
+| ›› | Pouvoirs publics |  | 989 015 739,00 |  |  |  |
+| - Présidence de la République - Assemblée nationale - Sénat - La Chaîne parlementaire - Indemnités des représentants français au Parlement européen - Conseil constitutionnel - Haute Cour - Cour de justice de la République |  | 101 233 252,00 517 890 000,00 323 584 600,00 34 498 162,00 10 888 000,00 921 725,00 |  |  |  |  |
+| › | Provisions |  |  |  |  | 324 184 749,00 |
+| - Provision relative aux rémunérations publiques - Dépenses accidentelles et imprévisibles |  |  |  |  |  | 324 184 749,00 (en euros) |
+| › | Recherche et enseignement supérieur | 25 851 199 514,59 |  |  | 34 028 696,78 |  |
+| - Formations supérieures et recherche universitaire - Vie étudiante - Recherches scientifiques et technologiques pluridisciplinaires - Recherche dans le domaine de la gestion des milieux et des ressources - Recherche spatiale - Recherche dans les domaines de l'énergie, du développement et de l'aménagement durables - Recherche et enseignement supérieur en matière économique et industrielle - Recherche duale (civile et militaire) - Recherche culturelle et culture scientifique - Enseignement supérieur et recherche agricoles |  | 12 754 592 979,42 2 320 357 221,64 5 010 354 958,24 1 273 427 732,00 1 398 152 218,00 1 536 924 166,95 967 252 239,26 177 440 728,00 110 282 187,47 302 415 083,61 |  |  | 7 439 350,35 0,47 5 868 920,76 3 127 408,65 17 362 747,13 2 425,03 227 844,39 |  |
+| › | Régimes sociaux et de retraite |  | 6 437 918 596,03 |  |  | 79 691,97 |
+| ›› | - Régimes sociaux et de retraite des transports terrestres |  | 4 108 304 665,03 |  |  | 16 691,97 |
+| ››› | - Régimes de retraite et de sécurité sociale des marins |  | 840 000 000,00 |  |  |  |
+| ››› | - Régime de retraite des mines, de la SEITA et divers |  | 1 489 613 931,00 |  |  | 63 000,00 |
+| ›› | Relations avec les collectivités territoriales | 2 709 697 092,38 |  |  | 71 889 969,78 |  |
+| - Concours financiers aux communes et groupements de communes - Concours financiers aux départements - Concours financiers aux régions - Concours spécifiques et administration |  | 789 992 348,12 480 796 448,59 906 973 600,00 531 934 695,67 |  |  | 50 877 395,88 1 064 083,41 70 937,00 19 877 553,49 |  |
+| › Remboursements et dégrèvements |  |  | 86 178 558 058,74 |  |  | 1 767 640 941,26 |
+| - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) |  | 74 542 568 775,74 11 635 989 283,00 |  |  | 1 521 956 224,26 245 684 717,00 |  |
+| › | - Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) |  |  |  |  |  |
+| ›› | Santé |  | 1 378 494 751,49 |  |  | 357 176,51 |
+| ››› | - Prévention, sécurité sanitaire et offre de soins |  | 634 514 347,28 |  |  | 337 580,72 |
+| ››› | - Protection maladie |  | 743 980 404,21 |  |  | 19 595,79 |
+| ›› | Sécurité |  | 17 660 954 040,94 |  |  | 224 094 621,45 |
+| ››› | - Police nationale |  | 9 554 255 086,73 |  |  | 37 741 215,36 |
+| ››› | - Gendarmerie nationale |  | 7 984 565 334,61 |  |  | 185 135 292,69 |
+| ›› | - Sécurité et éducation routières |  | 122 133 619,60 |  |  | 1 218 113,40 |
+| ›› | Sécurité civile |  | 417 396 847,78 |  |  | 1 146 594,61 |
+| - Intervention des services opérationnels - Coordination des moyens de secours |  | 267 161 506,07 150 235 341,71 |  |  | 901 118,68 245 475,93 |  |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -1865,57 +1865,57 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- entete-page: 70 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p070-t106 pages=70-71 -->
-| Désignation des comptes spéciaux | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées | Ajustements de la loi de règlement › (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'Etat |  | 705 321 255,47 |  |  |  | 364 808 477,53 |
-| › | - Désendettement de l'État |  |  |  |  |  |  |
-| › | - Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) - Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur |  | 705 321 255,47 |  |  |  | 364 808 477,53 |
-|  | Participation de la France au désendettement de la Grèce |  | 1 005 600 000,00 |  |  |  |  |
-| › | - Versement de la France à la Grèce au titre de la restitution à cet |  |  |  |  |  |  |
-| › | État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre |  | 1 005 600 000,00 |  |  |  |  |
-| › | - Rétrocessions de trop-perçus à la Banque de France |  |  |  |  |  |  |
-|  | Participations financières de l'État |  | 9 871 822 759,48 |  |  |  | 148 829 548,52 |
-| › | - Opérations en capital intéressant les participations financières de l'État |  | 9 871 822 759,48 |  |  |  | 148 829 548,52 |
-| › | - Désendettement de l'État et d'établissements publics de l'État |  |  |  |  |  |  |
-|  | Pensions |  | 55 602 374 893,00 |  |  |  | 2 298,00 |
-| › | - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité |  | 51 335 497 818,57 |  |  |  | 2 295,43 |
-| › | - Ouvriers des établissements industriels de l'État |  | 1 898 495 043,34 |  |  |  | 1,66 |
-| › | - Pensions militaires d'invalidité et des victimes de guerre et autres pensions |  | 2 368 382 031,09 |  |  |  | 0,91 |
-|  | Services nationaux de transport conventionnés de voyageurs |  | 324 996 947,21 |  |  |  | 0,79 |
-| › | - Exploitation des services nationaux de transport conventionnés |  | 217 396 947,21 |  |  |  | 0,79 |
-| ›› | - Matériel roulant des services nationaux de transport conventionnés |  | 107 600 000,00 |  |  |  |  |
-|  | Total des comptes d'affectation spéciale |  | 70 976 629 923,89 |  |  |  | 942 675 318,13 |
-|  | Comptes de concours financiers |  |  |  |  |  |  |
-|  | Accords monétaires internationaux - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores |  |  |  |  |  |  |
-|  | Avances à divers services de l'État ou organismes gérant des services publics |  | 6 633 792 669,15 |  |  |  | 691 656 634,85 |
-| › | - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides européennes de la politique agricole commune |  | 6 579 417 588,15 |  |  |  | 620 582 411,85 |
-| › | - Avances à des organismes distincts de l'État et gérant des services publics |  | -193 574 223,00 |  |  |  | 56 074 223,00 |
-| › | - Avances à des services de l'État |  | 247 949 304,00 |  |  |  |  |
-| › | - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  | 15 000 000,00 |
-|  | Avances à l'audiovisuel public |  | 3 447 678 602,00 |  |  |  |  |
-| › | - France Télévisions |  | 2 300 364 073,00 |  |  |  |  |
-| › | - ARTE France |  | 268 123 901,00 |  |  |  |  |
-| › | - Radio France |  | 618 174 660,00 |  |  |  |  |
-| › | - Contribution au financement de l'action audiovisuelle extérieure |  | 169 243 179,00 |  |  |  |  |
-| › | - Institut national de l'audiovisuel |  | 91 772 789,00 |  |  |  |  |
-|  | Avances aux collectivités territoriales |  | 91 072 514 013,22 |  |  |  | 2 288 942 341,78 |
-| › | - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  | 41 900 001,00 |  |  |  | 6 000 000,00 |
-| › | - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 91 030 614 012,22 |  |  |  | 2 282 942 341,78 |
-|  | Avances aux organismes de sécurité sociale |  | 9 214 156 406,92 |  |  |  | 279 183 593,08 |
-| › | - Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité sociale |  | 8 551 757 521,89 |  |  |  | 251 582 478,11 |
-| › | - Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  | 480 447 080,33 |  |  |  | 19 552 919,67 |
-| › | - Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l'exonération de cotisations sociales sur les services à la personne |  | 181 951 804,70 |  |  |  | 8 048 195,30 |
-|  | Prêts à des États étrangers |  | 856 360 150,27 |  |  |  | 237 849 849,73 |
-| › | - Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructures |  | 379 500 000,00 |  |  |  | 500 000,00 |
-| › | - Prêts à des États étrangers pour consolidation de dettes envers la France |  | 13 569 062,51 |  |  |  | 236 640 937,49 |
-| › | - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 447 000 000,00 |  |  |  |  |
-| › | - Prêts aux Etats membres de l'Union européenne dont la monnaie est l'euro |  | 16 291 087,76 |  |  |  | 708 912,24 |
-|  | Prêts et avances à des particuliers ou à des organismes privés |  | 14 286 195,28 |  |  |  | 74 257 284,72 |
-| › | - Prêts et avances pour le logement des agents de l'Etat |  | 325 295,12 |  |  |  | 3 701,88 |
-| › | - Prêts pour le développement économique et social |  | 13 960 900,16 |  |  |  | 74 253 582,84 |
-|  | - Prêts à la filière automobile |  |  |  |  |  |  |
-|  | Total des comptes de concours financiers |  | 111 238 788 036,84 |  |  |  | 3 571 889 704,16 |
-| TOTAL GENERAL |  |  | 182 215 417 960,73 |  |  |  | 4 514 565 022,29 |
+| Désignation des comptes spéciaux | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
+| --- | --- | --- | --- | --- | --- |
+|  | Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'Etat | 705 321 255,47 |  |  | 364 808 477,53 |
+| › | - Désendettement de l'État |  |  |  |  |
+| › | - Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) - Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur | 705 321 255,47 |  |  | 364 808 477,53 |
+|  | Participation de la France au désendettement de la Grèce | 1 005 600 000,00 |  |  |  |
+| › | - Versement de la France à la Grèce au titre de la restitution à cet |  |  |  |  |
+| › | État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | 1 005 600 000,00 |  |  |  |
+| › | - Rétrocessions de trop-perçus à la Banque de France |  |  |  |  |
+|  | Participations financières de l'État | 9 871 822 759,48 |  |  | 148 829 548,52 |
+| › | - Opérations en capital intéressant les participations financières de l'État | 9 871 822 759,48 |  |  | 148 829 548,52 |
+| › | - Désendettement de l'État et d'établissements publics de l'État |  |  |  |  |
+|  | Pensions | 55 602 374 893,00 |  |  | 2 298,00 |
+| › | - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 51 335 497 818,57 |  |  | 2 295,43 |
+| › | - Ouvriers des établissements industriels de l'État | 1 898 495 043,34 |  |  | 1,66 |
+| › | - Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 2 368 382 031,09 |  |  | 0,91 |
+|  | Services nationaux de transport conventionnés de voyageurs | 324 996 947,21 |  |  | 0,79 |
+| › | - Exploitation des services nationaux de transport conventionnés | 217 396 947,21 |  |  | 0,79 |
+| ›› | - Matériel roulant des services nationaux de transport conventionnés | 107 600 000,00 |  |  |  |
+|  | Total des comptes d'affectation spéciale | 70 976 629 923,89 |  |  | 942 675 318,13 |
+|  | Comptes de concours financiers |  |  |  |  |
+|  | Accords monétaires internationaux - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores |  |  |  |  |
+|  | Avances à divers services de l'État ou organismes gérant des services publics | 6 633 792 669,15 |  |  | 691 656 634,85 |
+| › | - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides européennes de la politique agricole commune | 6 579 417 588,15 |  |  | 620 582 411,85 |
+| › | - Avances à des organismes distincts de l'État et gérant des services publics | -193 574 223,00 |  |  | 56 074 223,00 |
+| › | - Avances à des services de l'État | 247 949 304,00 |  |  |  |
+| › | - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  | 15 000 000,00 |
+|  | Avances à l'audiovisuel public | 3 447 678 602,00 |  |  |  |
+| › | - France Télévisions | 2 300 364 073,00 |  |  |  |
+| › | - ARTE France | 268 123 901,00 |  |  |  |
+| › | - Radio France | 618 174 660,00 |  |  |  |
+| › | - Contribution au financement de l'action audiovisuelle extérieure | 169 243 179,00 |  |  |  |
+| › | - Institut national de l'audiovisuel | 91 772 789,00 |  |  |  |
+|  | Avances aux collectivités territoriales | 91 072 514 013,22 |  |  | 2 288 942 341,78 |
+| › | - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | 41 900 001,00 |  |  | 6 000 000,00 |
+| › | - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 91 030 614 012,22 |  |  | 2 282 942 341,78 |
+|  | Avances aux organismes de sécurité sociale | 9 214 156 406,92 |  |  | 279 183 593,08 |
+| › | - Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité sociale | 8 551 757 521,89 |  |  | 251 582 478,11 |
+| › | - Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires | 480 447 080,33 |  |  | 19 552 919,67 |
+| › | - Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l'exonération de cotisations sociales sur les services à la personne | 181 951 804,70 |  |  | 8 048 195,30 |
+|  | Prêts à des États étrangers | 856 360 150,27 |  |  | 237 849 849,73 |
+| › | - Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructures | 379 500 000,00 |  |  | 500 000,00 |
+| › | - Prêts à des États étrangers pour consolidation de dettes envers la France | 13 569 062,51 |  |  | 236 640 937,49 |
+| › | - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 447 000 000,00 |  |  |  |
+| › | - Prêts aux Etats membres de l'Union européenne dont la monnaie est l'euro | 16 291 087,76 |  |  | 708 912,24 |
+|  | Prêts et avances à des particuliers ou à des organismes privés | 14 286 195,28 |  |  | 74 257 284,72 |
+| › | - Prêts et avances pour le logement des agents de l'Etat | 325 295,12 |  |  | 3 701,88 |
+| › | - Prêts pour le développement économique et social | 13 960 900,16 |  |  | 74 253 582,84 |
+|  | - Prêts à la filière automobile |  |  |  |  |
+|  | Total des comptes de concours financiers | 111 238 788 036,84 |  |  | 3 571 889 704,16 |
+| TOTAL GENERAL |  | 182 215 417 960,73 |  |  | 4 514 565 022,29 |
 <!-- /tableau -->
 
 <!-- p. 71 -->
@@ -1950,9 +1950,9 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- entete-page: 72 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p072-t103 pages=72 -->
-| Désignation des comptes spéciaux › Financement des aides aux collectivités pour l'électrification rurale - Électrification rurale - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d'utilité publique et intempéries Financement national du développement et de la modernisation de l'apprentissage - Péréquation entre régions et compensation au titre du transfert du versement de l'indemnité compensatrice forfaitaire - Contractualisation pour le développement et la modernisation de l'apprentissage - Incitations financières en direction des entreprises respectant les quotas en alternance Gestion du patrimoine immobilier de l'État - Contribution au désendettement de l'État - Contributions aux dépenses immobilières Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'Etat - Désendettement de l'État - Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) - Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur Participation de la France au désendettement de la Grèce - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre - Rétrocessions de trop-perçus à la Banque de France Participations financières de l'État - Opérations en capital intéressant les participations financières de l'État - Désendettement de l'État et d'établissements publics de l'État Pensions - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité - Ouvriers des établissements industriels de l'État - Pensions militaires d'invalidité et des victimes de guerre et autres pensions Services nationaux de transport conventionnés de voyageurs - Exploitation des services nationaux de transport conventionnés - Matériel roulant des services nationaux de transport conventionnés | Désignation des comptes spéciaux › Financement des aides aux collectivités pour l'électrification rurale - Électrification rurale - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d'utilité publique et intempéries Financement national du développement et de la modernisation de l'apprentissage - Péréquation entre régions et compensation au titre du transfert du versement de l'indemnité compensatrice forfaitaire - Contractualisation pour le développement et la modernisation de l'apprentissage - Incitations financières en direction des entreprises respectant les quotas en alternance Gestion du patrimoine immobilier de l'État - Contribution au désendettement de l'État - Contributions aux dépenses immobilières Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'Etat - Désendettement de l'État - Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) - Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur Participation de la France au désendettement de la Grèce - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre - Rétrocessions de trop-perçus à la Banque de France Participations financières de l'État - Opérations en capital intéressant les participations financières de l'État - Désendettement de l'État et d'établissements publics de l'État Pensions - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité - Ouvriers des établissements industriels de l'État - Pensions militaires d'invalidité et des victimes de guerre et autres pensions Services nationaux de transport conventionnés de voyageurs - Exploitation des services nationaux de transport conventionnés - Matériel roulant des services nationaux de transport conventionnés | Opérations de l'année (en euros) › Dépenses › 347 744 929,50 346 352 133,08 1 392 796,42 813 707 288,21 450 000 000,00 355 647 209,00 8 060 079,21 570 454 422,45 76 106 405,02 494 348 017,43 1 066 243 429,09 1 066 243 429,09 599 000 000,00 599 000 000,00 9 871 822 759,48 9 871 822 759,48 55 602 377 187,00 51 335 497 818,57 1 898 495 043,34 2 368 384 325,09 312 044 803,00 204 444 803,00 107 600 000,00 | Opérations de l'année (en euros) › Dépenses › 347 744 929,50 346 352 133,08 1 392 796,42 813 707 288,21 450 000 000,00 355 647 209,00 8 060 079,21 570 454 422,45 76 106 405,02 494 348 017,43 1 066 243 429,09 1 066 243 429,09 599 000 000,00 599 000 000,00 9 871 822 759,48 9 871 822 759,48 55 602 377 187,00 51 335 497 818,57 1 898 495 043,34 2 368 384 325,09 312 044 803,00 204 444 803,00 107 600 000,00 | Opérations de l'année (en euros) › Recettes › 374 318 725,56 675 742 003,39 406 382 568,57 11 980,08 1 005 600 000,00 11 091 661 451,42 55 812 453 843,33 325 019 115,00 | Opérations de l'année (en euros) › Recettes › 374 318 725,56 675 742 003,39 406 382 568,57 11 980,08 1 005 600 000,00 11 091 661 451,42 55 812 453 843,33 325 019 115,00 | Ouvertures de crédits complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations de crédits non consommés et non reportés › 1 007 608,50 0,92 1 007 607,58 45 212 379,79 43 212 380,00 1 999 999,79 207 605 530,90 12 529 121,98 195 076 408,92 627 950,91 627 950,91 148 829 548,52 148 829 548,52 4,00 1,43 1,66 0,91 | Ajustements de la loi de règlement › (en euros) › Annulations de crédits non consommés et non reportés › 1 007 608,50 0,92 1 007 607,58 45 212 379,79 43 212 380,00 1 999 999,79 207 605 530,90 12 529 121,98 195 076 408,92 627 950,91 627 950,91 148 829 548,52 148 829 548,52 4,00 1,43 1,66 0,91 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Total des comptes d'affectation spéciale |  | 70 887 034 311,59 |  | 71 471 303 808,23 |  |  |  | 548 950 553,76 |
+| Désignation des comptes spéciaux › Financement des aides aux collectivités pour l'électrification rurale - Électrification rurale - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d'utilité publique et intempéries Financement national du développement et de la modernisation de l'apprentissage - Péréquation entre régions et compensation au titre du transfert du versement de l'indemnité compensatrice forfaitaire - Contractualisation pour le développement et la modernisation de l'apprentissage - Incitations financières en direction des entreprises respectant les quotas en alternance Gestion du patrimoine immobilier de l'État - Contribution au désendettement de l'État - Contributions aux dépenses immobilières Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'Etat - Désendettement de l'État - Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) - Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur Participation de la France au désendettement de la Grèce - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre - Rétrocessions de trop-perçus à la Banque de France Participations financières de l'État - Opérations en capital intéressant les participations financières de l'État - Désendettement de l'État et d'établissements publics de l'État Pensions - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité - Ouvriers des établissements industriels de l'État - Pensions militaires d'invalidité et des victimes de guerre et autres pensions Services nationaux de transport conventionnés de voyageurs - Exploitation des services nationaux de transport conventionnés - Matériel roulant des services nationaux de transport conventionnés | Opérations de l'année (en euros) › Dépenses › 347 744 929,50 346 352 133,08 1 392 796,42 813 707 288,21 450 000 000,00 355 647 209,00 8 060 079,21 570 454 422,45 76 106 405,02 494 348 017,43 1 066 243 429,09 1 066 243 429,09 599 000 000,00 599 000 000,00 9 871 822 759,48 9 871 822 759,48 55 602 377 187,00 51 335 497 818,57 1 898 495 043,34 2 368 384 325,09 312 044 803,00 204 444 803,00 107 600 000,00 | Opérations de l'année (en euros) › Recettes › 374 318 725,56 675 742 003,39 406 382 568,57 11 980,08 1 005 600 000,00 11 091 661 451,42 55 812 453 843,33 325 019 115,00 | Ouvertures de crédits complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations de crédits non consommés et non reportés › 1 007 608,50 0,92 1 007 607,58 45 212 379,79 43 212 380,00 1 999 999,79 207 605 530,90 12 529 121,98 195 076 408,92 627 950,91 627 950,91 148 829 548,52 148 829 548,52 4,00 1,43 1,66 0,91 |
+| --- | --- | --- | --- | --- | --- |
+| Total des comptes d'affectation spéciale | 70 887 034 311,59 | 71 471 303 808,23 |  |  | 548 950 553,76 |
 <!-- /tableau -->
 
 <!-- p. 73 -->
@@ -1998,25 +1998,25 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- entete-page: 74 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p074-t100 pages=74 -->
-| Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement › Majorations du découvert (en euros) |
-| --- | --- | --- | --- | --- | --- |
-| Comptes de commerce |  |  |  |  |  |
-| Approvisionnement des armées en produits pétroliers, autres fluides et produits complémentaires |  | 768 076 382,01 |  | 815 319 823,28 |  |
-| Cantine et travail des détenus dans le cadre pénitentiaire |  | 162 992 724,79 |  | 160 261 374,90 | - |
-| Couverture des risques financiers de l'État |  | 2 149 934 836,64 |  | 2 149 934 836,64 | - |
-| Exploitations industrielles des ateliers aéronautiques de l'État |  | 606 046 220,72 |  | 595 823 528,95 | - |
-| Gestion de la dette et de la trésorerie de l'État |  | 46 900 799 291,42 |  | 47 109 027 197,01 | - |
-| Lancement de certains matériels aéronautiques et de certains matériels d'armement complexes |  | 9 060 000,00 |  | 8 831 576,50 | - |
-| Liquidation d'établissements publics de l'État et liquidations diverses |  | 2 994,00 |  |  | - |
-| Opérations commerciales des domaines |  | 44 957 129,19 |  | 70 716 406,42 | - |
-| Régie industrielle des établissements pénitentiaires |  | 27 697 663,44 |  | 26 032 036,38 | - |
-| Renouvellement des concessions hydroélectriques |  | 941 156,57 |  |  | - |
-| Total des comptes de commerce |  | 50 670 508 398,78 |  | 50 935 946 780,08 |  |
-| Comptes d'opérations monétaires |  |  |  |  |  |
-| Emission des monnaies métalliques |  | 191 561 271,30 |  | 249 180 348,56 |  |
-| Opérations avec le Fonds monétaire international |  | 2 062 387 314,39 |  | 1 629 699 067,65 | 8 470 147 271,92 |
-| Pertes et bénéfices de change |  | 24 229 262,24 |  | 15 908 823,26 |  |
-| Total des comptes d'opérations monétaires |  | 2 278 177 847,93 |  | 1 894 788 239,47 | 8 470 147 271,92 |
+| Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement › Majorations du découvert (en euros) |
+| --- | --- | --- | --- |
+| Comptes de commerce |  |  |  |
+| Approvisionnement des armées en produits pétroliers, autres fluides et produits complémentaires | 768 076 382,01 | 815 319 823,28 |  |
+| Cantine et travail des détenus dans le cadre pénitentiaire | 162 992 724,79 | 160 261 374,90 | - |
+| Couverture des risques financiers de l'État | 2 149 934 836,64 | 2 149 934 836,64 | - |
+| Exploitations industrielles des ateliers aéronautiques de l'État | 606 046 220,72 | 595 823 528,95 | - |
+| Gestion de la dette et de la trésorerie de l'État | 46 900 799 291,42 | 47 109 027 197,01 | - |
+| Lancement de certains matériels aéronautiques et de certains matériels d'armement complexes | 9 060 000,00 | 8 831 576,50 | - |
+| Liquidation d'établissements publics de l'État et liquidations diverses | 2 994,00 |  | - |
+| Opérations commerciales des domaines | 44 957 129,19 | 70 716 406,42 | - |
+| Régie industrielle des établissements pénitentiaires | 27 697 663,44 | 26 032 036,38 | - |
+| Renouvellement des concessions hydroélectriques | 941 156,57 |  | - |
+| Total des comptes de commerce | 50 670 508 398,78 | 50 935 946 780,08 |  |
+| Comptes d'opérations monétaires |  |  |  |
+| Emission des monnaies métalliques | 191 561 271,30 | 249 180 348,56 |  |
+| Opérations avec le Fonds monétaire international | 2 062 387 314,39 | 1 629 699 067,65 | 8 470 147 271,92 |
+| Pertes et bénéfices de change | 24 229 262,24 | 15 908 823,26 |  |
+| Total des comptes d'opérations monétaires | 2 278 177 847,93 | 1 894 788 239,47 | 8 470 147 271,92 |
 <!-- /tableau -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2014 sont arrêtés, à la date du 31 décembre 2013, aux sommes ci-après :

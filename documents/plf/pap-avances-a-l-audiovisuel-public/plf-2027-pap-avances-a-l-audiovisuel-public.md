@@ -966,12 +966,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p031-t213 pages=31 -->
 01 – France Télévisions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 378 650 000 | 2 378 650 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 2 378 650 000 | 2 378 650 000 | 0 |  | 0 |
-| › Prêts et avances | 2 378 650 000 | 2 378 650 000 | 0 |  | 0 |
-| Total | 2 378 650 000 | 2 378 650 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 378 650 000 | 2 378 650 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 2 378 650 000 | 2 378 650 000 | 0 | 0 |
+| › Prêts et avances | 2 378 650 000 | 2 378 650 000 | 0 | 0 |
+| Total | 2 378 650 000 | 2 378 650 000 | 0 | 0 |
 <!-- /tableau -->
 
 En 2027, la dotation publique allouée à France Télévisions s’établit à 2 378,7 M€. Ce niveau de dotation s’inscrit en retrait de -46,9 M€ par rapport aux moyens inscrits en loi de finances initiale pour 2026. Les prévisions 2027 seront déterminées dans le cadre de la construction du budget 2027 qui interviendra à l’automne. Outre la poursuite de ses efforts de maîtrise de sa masse salariale et de ses charges hors personnel, l’entreprise pourra notamment prévoir d’adapter ses budgets aux programmes de création, de flux et au sport. Le budget 2027 devra tenir compte de l’impératif d’atteinte d’un résultat d’exploitation équilibré.
@@ -1357,12 +1357,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p045-t213 pages=45 -->
 01 – ARTE France
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 298 114 886 | 298 114 886 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 298 114 886 | 298 114 886 | 0 |  | 0 |
-| › Prêts et avances | 298 114 886 | 298 114 886 | 0 |  | 0 |
-| Total | 298 114 886 | 298 114 886 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 298 114 886 | 298 114 886 | 0 | 0 |
+| › Dépenses d’opérations financières | 298 114 886 | 298 114 886 | 0 | 0 |
+| › Prêts et avances | 298 114 886 | 298 114 886 | 0 | 0 |
+| Total | 298 114 886 | 298 114 886 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1892,12 +1892,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p063-t213 pages=63 -->
 01 – Radio France
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 645 600 000 | 645 600 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 645 600 000 | 645 600 000 | 0 |  | 0 |
-| › Prêts et avances | 645 600 000 | 645 600 000 | 0 |  | 0 |
-| Total | 645 600 000 | 645 600 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 645 600 000 | 645 600 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 645 600 000 | 645 600 000 | 0 | 0 |
+| › Prêts et avances | 645 600 000 | 645 600 000 | 0 | 0 |
+| Total | 645 600 000 | 645 600 000 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -2532,12 +2532,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p081-t213 pages=81 -->
 01 – France Médias Monde
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 306 983 551 | 306 983 551 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 306 983 551 | 306 983 551 | 0 |  | 0 |
-| › Prêts et avances | 306 983 551 | 306 983 551 | 0 |  | 0 |
-| Total | 306 983 551 | 306 983 551 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 306 983 551 | 306 983 551 | 0 | 0 |
+| › Dépenses d’opérations financières | 306 983 551 | 306 983 551 | 0 | 0 |
+| › Prêts et avances | 306 983 551 | 306 983 551 | 0 | 0 |
+| Total | 306 983 551 | 306 983 551 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 83 -->
@@ -3033,12 +3033,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p098-t213 pages=98 -->
 01 – Institut national de l'audiovisuel
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 102 923 318 | 102 923 318 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 102 923 318 | 102 923 318 | 0 |  | 0 |
-| › Prêts et avances | 102 923 318 | 102 923 318 | 0 |  | 0 |
-| Total | 102 923 318 | 102 923 318 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 102 923 318 | 102 923 318 | 0 | 0 |
+| › Dépenses d’opérations financières | 102 923 318 | 102 923 318 | 0 | 0 |
+| › Prêts et avances | 102 923 318 | 102 923 318 | 0 | 0 |
+| Total | 102 923 318 | 102 923 318 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 99 -->
@@ -3517,10 +3517,10 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p114-t213 pages=114 -->
 01 – TV5 Monde
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 84 242 456 | 84 242 456 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 84 242 456 | 84 242 456 | 0 |  | 0 |
-| › Prêts et avances | 84 242 456 | 84 242 456 | 0 |  | 0 |
-| Total | 84 242 456 | 84 242 456 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 84 242 456 | 84 242 456 | 0 | 0 |
+| › Dépenses d’opérations financières | 84 242 456 | 84 242 456 | 0 | 0 |
+| › Prêts et avances | 84 242 456 | 84 242 456 | 0 | 0 |
+| Total | 84 242 456 | 84 242 456 | 0 | 0 |
 <!-- /tableau -->

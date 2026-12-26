@@ -1215,14 +1215,14 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p040-t655 pages=40 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gérants / effectifs gérés (Effectifs physiques ou ETP) | Ratios effectifs gérants / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- |
-|  |  |  | 136 | 0 |
-| › Effectifs gérants administrant et gérant | 5 |  | 4 % | 0 |
-| › | 2,7 |  | 2 % | 0 |
-| › organisant la formation consacrés aux conditions de travail | 0,8 |  | 1 % | 0 |
-| › | 0 |  | 0 % | 0 |
-| consacrés au pilotage et à la politique des compétences | 1,5 |  | 1 % | 0 |
+| Ratios effectifs gérants / effectifs gérés (Effectifs physiques ou ETP) | Ratios effectifs gérants / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+|  |  | 136 | 0 |
+| › Effectifs gérants administrant et gérant | 5 | 4 % | 0 |
+| › | 2,7 | 2 % | 0 |
+| › organisant la formation consacrés aux conditions de travail | 0,8 | 1 % | 0 |
+| › | 0 | 0 % | 0 |
+| consacrés au pilotage et à la politique des compétences | 1,5 | 1 % | 0 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -2732,21 +2732,21 @@ Les engagements au 31 décembre 2012 non couverts par des crédits de paiement s
 Ainsi, sur les 261 M€ de restes à payer constatés au 31 décembre 2012, 150 M€ seront couverts par l’AFITF, au titre du solde des opérations relevant du volet « Transports » du programme exceptionnel d’investissements en faveur de la Corse, dont les délais de réalisation (jusqu’à 6 ans entre la programmation et le solde de tous les paiements) sont intrinsèquement liés à leur volume et à leur complexité. Excepté ces engagements à couvrir par l’AFITF, les restes à payer sur crédits ouverts en LFI sont donc de 111 M€. Le montant de consommation d’AE s’élève à 73 734 628€, montant légèrement supérieur à la consommation affichée précédemment, compte tenu du fait que cette dernière intègre en consommation négative les retraits d’engagements sur années antérieures. La répartition de dépenses, corrigée des erreurs d’imputation et précisée dans la justification au premier euro de chaque action, est présentée pour information ci-après. En AE, la consommation des crédits est nette des retraits d’AE sur engagements des années antérieures.
 
 <!-- tableau id=p079-t426 pages=79 -->
-|  | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 |  | Eau - Agriculture en Bretagne |  | 10 701 636 |  |  | 9 238 957 |
-| + |  |  |  | 10 584 433 |  |  | 9 171 013 |
-| 04 |  | Programme exceptionnel d’investissements en faveur de la Corse |  | 28 581 302 |  |  | 18 775 539 |
-| + |  |  |  | 55 704 974 |  |  | 35 235 172 |
-| 06 |  | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes |  | 4 779 986 |  |  | 5 131 292 |
-| + |  |  |  | 4 764 127 |  |  | 5 147 384 |
-| 08 |  | Plan chlordécone en Martinique et en Guadeloupe |  | 2 918 390 |  |  | 2 918 387 |
-| + |  |  |  | 2 681 094 |  |  | 2 683 138 |
-| Total des crédits prévus en LFI |  |  |  | 46 981 314 |  |  | 36 064 175 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+27 529 689 |  | 0 | \+50 657 448 |
-| Total des crédits ouverts |  |  | 0 | 74 511 003 |  | 0 | 86 721 623 |
-| Total des crédits consommés |  |  |  | 73 734 628 |  |  | 52 336 707 |
-| Crédits consommés - crédits ouverts |  |  | 0 | -776 375 |  | 0 | -34 384 916 |
+|  | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 | Eau - Agriculture en Bretagne |  | 10 701 636 |  |  | 9 238 957 |
+| + |  |  | 10 584 433 |  |  | 9 171 013 |
+| 04 | Programme exceptionnel d’investissements en faveur de la Corse |  | 28 581 302 |  |  | 18 775 539 |
+| + |  |  | 55 704 974 |  |  | 35 235 172 |
+| 06 | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes |  | 4 779 986 |  |  | 5 131 292 |
+| + |  |  | 4 764 127 |  |  | 5 147 384 |
+| 08 | Plan chlordécone en Martinique et en Guadeloupe |  | 2 918 390 |  |  | 2 918 387 |
+| + |  |  | 2 681 094 |  |  | 2 683 138 |
+| Total des crédits prévus en LFI |  |  | 46 981 314 |  |  | 36 064 175 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+27 529 689 |  | 0 | \+50 657 448 |
+| Total des crédits ouverts |  | 0 | 74 511 003 |  | 0 | 86 721 623 |
+| Total des crédits consommés |  |  | 73 734 628 |  |  | 52 336 707 |
+| Crédits consommés - crédits ouverts |  | 0 | -776 375 |  | 0 | -34 384 916 |
 <!-- /tableau -->
 
 <!-- p. 80 -->

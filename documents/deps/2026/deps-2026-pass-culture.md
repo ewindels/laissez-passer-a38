@@ -132,19 +132,19 @@ par catégories de produits culturels, en fonction du montant du crédit octroy�
 <!-- tableau id=p007-t100 pages=7 -->
 En %
 
-| Catégorie de dépenses | Avec le crédit de 300 euros | Avec les crédits de 20 ou 30 euros | Avec les crédits de 20 ou 30 euros | Avec l’ensemble des crédits |
-| --- | --- | --- | --- | --- |
-| Livres | 48 |  | 60 | 48 |
-| Cinéma | 19 |  | 22 | 20 |
-| Concerts et festivals | 10 |  | 5 | 10 |
-| Musique enregistrée | 5 |  | 6 | 5 |
-| Instruments de musique | 9 |  | 1 | 8 |
-| Beaux-arts | 2 |  | 2 | 2 |
-| Jeux | 2 |  | 2 | 2 |
-| Spectacle vivant | 2 |  | 1 | 2 |
-| Films | 2 |  | 0 | 1 |
-| Autres | 1 |  | 1 | 1 |
-| Total | 100 |  | 100 | 100 |
+| Catégorie de dépenses | Avec le crédit de 300 euros | Avec les crédits de 20 ou 30 euros | Avec l’ensemble des crédits |
+| --- | --- | --- | --- |
+| Livres | 48 | 60 | 48 |
+| Cinéma | 19 | 22 | 20 |
+| Concerts et festivals | 10 | 5 | 10 |
+| Musique enregistrée | 5 | 6 | 5 |
+| Instruments de musique | 9 | 1 | 8 |
+| Beaux-arts | 2 | 2 | 2 |
+| Jeux | 2 | 2 | 2 |
+| Spectacle vivant | 2 | 1 | 2 |
+| Films | 2 | 0 | 1 |
+| Autres | 1 | 1 | 1 |
+| Total | 100 | 100 | 100 |
 <!-- /tableau -->
 
 Lecture : entre le 21 mai 2021 et le 28 février 2025, les jeunes ont dépensé 48 % des crédits de 300 euros pour acheter des livres. Champ : bénéficiaires nés entre 2003 et 2005, crédits créés à partir du 21 mai 2021 et ayant expiré avant le 28 février 2025.

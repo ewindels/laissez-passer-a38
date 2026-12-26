@@ -178,16 +178,16 @@ Section des opérations courantes
 <!-- tableau id=p008-t373 pages=8 -->
 Section des opérations en capital
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 9800 | Amortissements Diminution de stocks constatée en fin de gestion Produit brut des emprunts Autres recettes en capital Prélèvement sur le fonds de roulement | 5.500.000 202.958 5.702.958 5.500.000 |  | 10.865.000 | \+5.365.000 +13.000.000 -22.958 +18.342.042 +5.365.000 |
-|  | 9300 |  |  |  | 13.000.000 |  |
-|  | 9700 |  |  |  |  |  |
-|  | 9900 |  |  |  | 180.000 |  |
-|  | Totaux recettes brutes en capital |  |  |  | 24.045.000 |  |
-|  | A déduire : |  |  |  |  |  |
-|  | Amortissements |  |  |  | 10.865.000 |  |
-|  | Totaux recettes nettes en capital |  |  | 202.958 | 13.180.000 | \+12.977.042 |
+| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
+| --- | --- | --- | --- | --- | --- |
+| 9800 | Amortissements Diminution de stocks constatée en fin de gestion Produit brut des emprunts Autres recettes en capital Prélèvement sur le fonds de roulement | 5.500.000 202.958 5.702.958 5.500.000 |  | 10.865.000 | \+5.365.000 +13.000.000 -22.958 +18.342.042 +5.365.000 |
+| 9300 |  |  |  | 13.000.000 |  |
+| 9700 |  |  |  |  |  |
+| 9900 |  |  |  | 180.000 |  |
+| Totaux recettes brutes en capital |  |  |  | 24.045.000 |  |
+| A déduire : |  |  |  |  |  |
+| Amortissements |  |  |  | 10.865.000 |  |
+| Totaux recettes nettes en capital |  |  | 202.958 | 13.180.000 | \+12.977.042 |
 <!-- /tableau -->
 
 Totaux recettes nettes du budget annexe 98.025.572 105.684.614 +7.659.042
@@ -278,11 +278,11 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- tableau id=p012-t153 pages=12 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Activités régaliennes |  | 49.059.614 |  | 49.059.614 | 282 |
-|  | Activités commerciales |  | 63.795.000 |  | 63.595.000 | 377 |
-|  | Totaux hors résultat d’exploitation et hors variation du fonds de roulement | 112.854.614 |  | 112.654.614 |  | 659 |
+| Programme |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- |
+| Activités régaliennes |  | 49.059.614 |  | 49.059.614 | 282 |
+| Activités commerciales |  | 63.795.000 |  | 63.595.000 | 377 |
+| Totaux hors résultat d’exploitation et hors variation du fonds de roulement | 112.854.614 |  | 112.654.614 |  | 659 |
 <!-- /tableau -->
 
 ### Récapitulation des crédits par section et programme
@@ -290,15 +290,15 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p012-t327 pages=12 -->
 Récapitulation des crédits par section et programme
 
-| Section / programme › Section des opérations courantes | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Crédits de paiement pour 2006 |
-| --- | --- | --- | --- |
-| Activités régaliennes | 41.354.614 | 41.354.614 |  |
-| Activités commerciales | 51.150.000 | 51.150.000 |  |
-| Totaux hors résultat d’exploitation 92.504.614 92.504.614 |  |  |  |
-| Section des opérations en capital |  |  |  |
-| Activités régaliennes | 7.705.000 | 7.705.000 |  |
-| Activités commerciales | 12.645.000 | 12.445.000 |  |
-| Totaux hors variation du fonds de roulement 20.350.000 20.150.000 |  |  |  |
+| Section / programme › Section des opérations courantes | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 |
+| --- | --- | --- |
+| Activités régaliennes | 41.354.614 | 41.354.614 |
+| Activités commerciales | 51.150.000 | 51.150.000 |
+| Totaux hors résultat d’exploitation 92.504.614 92.504.614 |  |  |
+| Section des opérations en capital |  |  |
+| Activités régaliennes | 7.705.000 | 7.705.000 |
+| Activités commerciales | 12.645.000 | 12.445.000 |
+| Totaux hors variation du fonds de roulement 20.350.000 20.150.000 |  |  |
 <!-- /tableau -->
 
 12
@@ -1173,13 +1173,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p038-t593 pages=38 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A+ |  |  | 2 | 2 |  | 0 | 245.010 |
-| Catégorie A |  |  | 16 | 16 |  | 0 | 1.331.236 |
-| Catégorie B |  |  | 38 | 43 |  | \+5 | 3.153.700 |
-| Catégorie C |  |  | 226 | 221 |  | -5 | 12.850.904 |
-|  | Total |  | 282 | 282 |  | 0 | 17.580.850 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  |  | 2 | 2 | 0 | 245.010 |
+| Catégorie A |  |  | 16 | 16 | 0 | 1.331.236 |
+| Catégorie B |  |  | 38 | 43 | \+5 | 3.153.700 |
+| Catégorie C |  |  | 226 | 221 | -5 | 12.850.904 |
+|  | Total |  | 282 | 282 | 0 | 17.580.850 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -1963,11 +1963,11 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- tableau id=p051-t594 pages=51 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 49.059.614 |  | 49.059.614 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 49.059.614 |  | 49.059.614 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 49.059.614 |  | 49.059.614 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 49.059.614 |  | 49.059.614 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2709,13 +2709,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p070-t523 pages=70 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A+ |  |  | 4 | 4 |  | 0 | 469.020 |
-| Catégorie A |  |  | 31 | 31 |  | 0 | 2.548.374 |
-| Catégorie B |  |  | 70 | 58 |  | -12 | 4.429.494 |
-| Catégorie C |  |  | 303 | 284 |  | -19 | 16.679.502 |
-|  | Total |  | 408 | 377 |  | -31 | 24.126.390 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  |  | 4 | 4 | 0 | 469.020 |
+| Catégorie A |  |  | 31 | 31 | 0 | 2.548.374 |
+| Catégorie B |  |  | 70 | 58 | -12 | 4.429.494 |
+| Catégorie C |  |  | 303 | 284 | -19 | 16.679.502 |
+|  | Total |  | 408 | 377 | -31 | 24.126.390 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -3634,11 +3634,11 @@ Les autres charges affectées (achat, autres charges extérieures..) sont le ré
 <!-- tableau id=p086-t125 pages=86 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 63.795.000 |  | 63.595.000 |  | 200.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 63.795.000 |  | 63.595.000 |  | 200.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 63.795.000 |  | 63.595.000 | 200.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 63.795.000 |  | 63.595.000 | 200.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. L’écart entre les autorisations d’engagement et les crédits de paiement (soit 200 000€) concerne l’action 02 « Frappe de monnaies de collection, françaises et étrangères ». Cet écart s’explique par le report sur 2006 de la fin des travaux sur les ateliers de fabrication des monnaies de collection engagés précédemment.
 <!-- /tableau -->

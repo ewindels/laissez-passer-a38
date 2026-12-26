@@ -121,13 +121,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Patrimoines |  |  | Ministre de la culture et de la communication | 1.082.163.806 |  | 976.200.308 |  | 3.968 |  |
-| › Création |  |  | Ministre de la culture et de la communication | 939.297.885 |  | 949.499.971 |  | 978 |  |
-| › | Transmission des savoirs et |  | Ministre de la culture et de la | 864.915.855 |  | 877.030.929 |  | 8.404 |  |
-| › | démocratisation de la culture |  | communication |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 2.886.377.546 |  | 2.802.731.208 |  | 13.350 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Patrimoines |  | Ministre de la culture et de la communication | 1.082.163.806 |  | 976.200.308 |  | 3.968 |  |
+| › Création |  | Ministre de la culture et de la communication | 939.297.885 |  | 949.499.971 |  | 978 |  |
+| › | Transmission des savoirs et | Ministre de la culture et de la | 864.915.855 |  | 877.030.929 |  | 8.404 |  |
+| › | démocratisation de la culture | communication |  |  |  |  |  |  |
+|  | Totaux |  |  | 2.886.377.546 |  | 2.802.731.208 |  | 13.350 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1331,13 +1331,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p034-t528 pages=34 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Filière administrative |  |  | 2.523 | 833 |  | -1.690 | 40.720.587 |
-| Filière ouvrière et technique |  |  | 1.045 | 506 |  | -539 | 23.126.300 |
-| Filière d’accueil, de surveillance et magasinage |  |  | 2.496 | 1.558 |  | -938 | 50.967.072 |
-| Filière scientifique |  |  | 1.857 | 1.071 |  | -786 | 63.393.575 |
-|  | Total |  | 7.921 | 3.968 |  | -3.953 | 178.207.534 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Filière administrative |  |  | 2.523 | 833 | -1.690 | 40.720.587 |
+| Filière ouvrière et technique |  |  | 1.045 | 506 | -539 | 23.126.300 |
+| Filière d’accueil, de surveillance et magasinage |  |  | 2.496 | 1.558 | -938 | 50.967.072 |
+| Filière scientifique |  |  | 1.857 | 1.071 | -786 | 63.393.575 |
+|  | Total |  | 7.921 | 3.968 | -3.953 | 178.207.534 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -2318,11 +2318,11 @@ Pour le patrimoine écrit, 275 k€ sont consacrés aux Fonds régionaux d’acq
 <!-- tableau id=p051-t412 pages=51 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.082.163.806 |  | 733.706.054 |  | 348.457.752 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 242.494.254 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 976.200.308 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.082.163.806 |  | 733.706.054 | 348.457.752 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 242.494.254 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 976.200.308 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -2417,15 +2417,15 @@ En 2004, le total des entrées dans les salles de lecture de l’ensemble des si
 <!-- tableau id=p053-t567 pages=53 -->
 Financements de l’État
 
-| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n°1.5 : patrimoine écrit et documentaire |  |  |  |  | 113.321.735 |  |  | 113.321.735 |  | 121.633.475 |  | 115.133.475 |  |
-| › Subventions pour charges de service public* |  |  |  |  | 113.321.735 |  |  | 113.321.735 |  | 121.633.735 |  | 115.133.475 |  |
-| Programme n°1 : patrimoines |  |  |  |  | 113.321.735 |  |  | 113.321.735 |  | 121.633.475 |  | 115.133.475 |  |
-| Action n°12.1 : recherche en faveur des patrimoines |  |  |  |  | 123.000 |  |  | 123.000 |  | 123.000 |  | 123.000 |  |
-| › Subventions pour charges de service public |  |  |  |  | 123.000 |  |  | 123.000 |  | 123.000 |  | 123.000 |  |
-| Programme n°12 : recherche |  |  |  |  | 123.000 |  |  | 123.000 |  | 123.000 |  | 123.000 |  |
-| Totaux |  |  |  |  | 113.444.735 |  |  | 113.444.735 |  | 121.756.475 |  | 115.256.475 |  |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n°1.5 : patrimoine écrit et documentaire |  |  |  |  | 113.321.735 |  |  | 113.321.735 |  | 121.633.475 |  | 115.133.475 |
+| › Subventions pour charges de service public* |  |  |  |  | 113.321.735 |  |  | 113.321.735 |  | 121.633.735 |  | 115.133.475 |
+| Programme n°1 : patrimoines |  |  |  |  | 113.321.735 |  |  | 113.321.735 |  | 121.633.475 |  | 115.133.475 |
+| Action n°12.1 : recherche en faveur des patrimoines |  |  |  |  | 123.000 |  |  | 123.000 |  | 123.000 |  | 123.000 |
+| › Subventions pour charges de service public |  |  |  |  | 123.000 |  |  | 123.000 |  | 123.000 |  | 123.000 |
+| Programme n°12 : recherche |  |  |  |  | 123.000 |  |  | 123.000 |  | 123.000 |  | 123.000 |
+| Totaux |  |  |  |  | 113.444.735 |  |  | 113.444.735 |  | 121.756.475 |  | 115.256.475 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -2726,17 +2726,17 @@ Acquisition et enrichissement des collections publiques
 <!-- tableau id=p059-t130 pages=59 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Patrimoine monumental et archéologique |  |  | 262.915.354 | \+1.401.270 | \+151.531.268 |  | 415.847.892 |
-| Architecture |  |  | 30.550.963 |  | \+58.077.828 |  | 88.628.791 |
-| Patrimoine des musées de France |  |  | 371.069.520 | \+20.588.801 | \+37.932.056 |  | 429.590.377 |
-| Patrimoine archivistique et célébrations nationales |  |  | 58.627.611 | \+477.300 | \+22.002.525 |  | 81.107.436 |
-| Patrimoine écrit et documentaire |  |  | 198.421.176 | \+722.781 | \+12.340.644 |  | 211.484.601 |
-| Patrimoine cinématographique |  |  | 28.009.971 |  | \+1.156.400 |  | 29.166.371 |
-| Patrimoine linguistique |  |  | 3.415.561 |  | \+1.206.170 |  | 4.621.731 |
-| Acquisition et enrichissement des collections publiques |  |  | 23.190.152 | -23.190.152 | \+367.382 |  | 367.382 |
-|  | Total |  | 976.200.308 | 0 | \+284.614.273 |  | 1.260.814.581 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Patrimoine monumental et archéologique |  | 262.915.354 | \+1.401.270 | \+151.531.268 | 415.847.892 |
+| Architecture |  | 30.550.963 |  | \+58.077.828 | 88.628.791 |
+| Patrimoine des musées de France |  | 371.069.520 | \+20.588.801 | \+37.932.056 | 429.590.377 |
+| Patrimoine archivistique et célébrations nationales |  | 58.627.611 | \+477.300 | \+22.002.525 | 81.107.436 |
+| Patrimoine écrit et documentaire |  | 198.421.176 | \+722.781 | \+12.340.644 | 211.484.601 |
+| Patrimoine cinématographique |  | 28.009.971 |  | \+1.156.400 | 29.166.371 |
+| Patrimoine linguistique |  | 3.415.561 |  | \+1.206.170 | 4.621.731 |
+| Acquisition et enrichissement des collections publiques |  | 23.190.152 | -23.190.152 | \+367.382 | 367.382 |
+|  | Total | 976.200.308 | 0 | \+284.614.273 | 1.260.814.581 |
 <!-- /tableau -->
 
 Ventilation des crédits de soutien et/ou polyvalents vers (+) ou en provenance (-)
@@ -3775,13 +3775,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p084-t494 pages=84 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Filière administrative |  |  | 422 | 357 |  | -65 | 17.844.370 |
-| Filière ouvrière et technique |  |  | 423 | 407 |  | -16 | 19.002.294 |
-| Filière d’accueil, de surveillance et magasinage |  |  | 59 | 50 |  | -9 | 1.663.490 |
-| Filière scientifique |  |  | 212 | 164 |  | -48 | 9.924.071 |
-|  | Total |  | 1.116 | 978 |  | -138 | 48.434.225 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Filière administrative |  |  | 422 | 357 | -65 | 17.844.370 |
+| Filière ouvrière et technique |  |  | 423 | 407 | -16 | 19.002.294 |
+| Filière d’accueil, de surveillance et magasinage |  |  | 59 | 50 | -9 | 1.663.490 |
+| Filière scientifique |  |  | 212 | 164 | -48 | 9.924.071 |
+|  | Total |  | 1.116 | 978 | -138 | 48.434.225 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -4415,11 +4415,11 @@ Enfin, des crédits déconcentrés s’élèvent à 8,9 M€ en AE=CP
 <!-- tableau id=p096-t456 pages=96 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 939.297.885 | 911.985.877 |  | 27.312.008 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 37.514.094 n.d.** |  |  |
-|  | Total pour le programme |  | n.d.** | 949.499.971 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 939.297.885 | 911.985.877 | 27.312.008 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 37.514.094 n.d.** |  |
+|  | Total pour le programme |  | n.d.** | 949.499.971 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -5051,13 +5051,13 @@ Soutien à la création, à la production, à la diffusion et à la valorisation
 <!-- tableau id=p108-t136 pages=108 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Soutien à la création, à la production et à la diffusion du spectacle vivant |  |  | 608.746.117 |  | \+23.862.884 |  | 632.609.001 |
-| Soutien à la création, à la production et à la diffusion des arts plastiques |  |  | 103.955.040 |  | \+11.999.505 |  | 115.954.545 |
-| Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture |  |  | 194.178.061 |  | \+19.221.288 |  | 213.399.349 |
-| Économie des professions et des industries culturelles |  |  | 42.620.753 |  | \+4.266.393 |  | 46.887.146 |
-|  | Total |  | 949.499.971 |  | \+59.350.070 |  | 1.008.850.041 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Soutien à la création, à la production et à la diffusion du spectacle vivant |  | 608.746.117 |  | \+23.862.884 | 632.609.001 |
+| Soutien à la création, à la production et à la diffusion des arts plastiques |  | 103.955.040 |  | \+11.999.505 | 115.954.545 |
+| Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture |  | 194.178.061 |  | \+19.221.288 | 213.399.349 |
+| Économie des professions et des industries culturelles |  | 42.620.753 |  | \+4.266.393 | 46.887.146 |
+|  | Total | 949.499.971 |  | \+59.350.070 | 1.008.850.041 |
 <!-- /tableau -->
 
 <!-- tableau id=p108-t329 pages=108 -->
@@ -6769,11 +6769,11 @@ Par ailleurs 1,9M€ en AE et 2,4 M€ en CP sont affectés aux opérations de c
 <!-- tableau id=p144-t272 pages=144 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 864.915.855 |  | 829.052.458 |  | 35.863.397 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 47.978.471 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 877.030.929 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 864.915.855 |  | 829.052.458 | 35.863.397 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 47.978.471 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 877.030.929 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -6994,16 +6994,16 @@ Au-delà des 10 Écoles nationales supérieures d’art et de design, on dénomb
 <!-- tableau id=p148-t498 pages=148 -->
 Financements de l’État
 
-| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n°3.1 : soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  |  |  | 30.539.691 |  |  | 30.895.691 |  | 31.639.725 |  | 31.427.667 |  |
-| › Subventions pour charges de service public |  |  |  |  | 29.897.017 |  |  | 30.253.017 |  | 30.997.051 |  | 30.784.993 |  |
-| › Transferts ou dotations |  |  |  |  | 642.674 |  |  | 642.674 |  | 642.674 |  | 642.674 |  |
-| Programme n°1 : patrimoines |  |  |  |  | 30.539.691 |  |  | 30.895.691 |  | 31.639.725 |  | 31.427.667 |  |
-| Action n°12.2 : recherche en faveur de la création |  |  |  |  | 20.000 |  |  | 20.000 |  | 20.000 |  | 20.000 |  |
-| › Subventions pour charges de service public |  |  |  |  | 20.000 |  |  | 20.000 |  | 20.000 |  | 20.000 |  |
-| Programme n°12 : recherche |  |  |  |  | 20.000 |  |  | 20.000 |  | 20.000 |  | 20.000 |  |
-| Totaux |  |  |  |  | 30.559.691 |  |  | 30.915.691 |  | 31.659.725 |  | 31.447.667 |  |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n°3.1 : soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  |  |  | 30.539.691 |  |  | 30.895.691 |  | 31.639.725 |  | 31.427.667 |
+| › Subventions pour charges de service public |  |  |  |  | 29.897.017 |  |  | 30.253.017 |  | 30.997.051 |  | 30.784.993 |
+| › Transferts ou dotations |  |  |  |  | 642.674 |  |  | 642.674 |  | 642.674 |  | 642.674 |
+| Programme n°1 : patrimoines |  |  |  |  | 30.539.691 |  |  | 30.895.691 |  | 31.639.725 |  | 31.427.667 |
+| Action n°12.2 : recherche en faveur de la création |  |  |  |  | 20.000 |  |  | 20.000 |  | 20.000 |  | 20.000 |
+| › Subventions pour charges de service public |  |  |  |  | 20.000 |  |  | 20.000 |  | 20.000 |  | 20.000 |
+| Programme n°12 : recherche |  |  |  |  | 20.000 |  |  | 20.000 |  | 20.000 |  | 20.000 |
+| Totaux |  |  |  |  | 30.559.691 |  |  | 30.915.691 |  | 31.659.725 |  | 31.447.667 |
 <!-- /tableau -->
 
 Les transferts ou dotations représentent les bourses aux étudiants.
@@ -7124,16 +7124,16 @@ Comme les autres établissements publics du ministère, les Écoles d’architec
 <!-- tableau id=p150-t512 pages=150 -->
 Financements de l’État
 
-| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n°3.1 : soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  |  |  | 46.805.557 |  |  | 45.305.557 |  | 47.287.933 |  | 48.787.933 |  |
-| › Subventions pour charges de service public |  |  |  |  | 36.544.731 |  |  | 35.044.731 |  | 36.710.981 |  | 38.210.981 |  |
-| › Transferts ou dotations |  |  |  |  | 10.260.826 |  |  | 10.260.826 |  | 10.576.952 |  | 10.576.952 |  |
-| Programme n°1 : patrimoines |  |  |  |  | 46.805.557 |  |  | 45.305.557 |  | 47.287.933 |  | 48.787.933 |  |
-| Action n°12.2 : recherche en faveur de la création |  |  |  |  | 869.125 |  |  | 836.088 |  | 1.226.000 |  | 1.187.000 |  |
-| › Subventions pour charges de service public |  |  |  |  | 869.125 |  |  | 836.088 |  | 1.226.000 |  | 1.187.000 |  |
-| Programme n°12 : recherche |  |  |  |  | 869.125 |  |  | 836.088 |  | 1.226.000 |  | 1.187.000 |  |
-| Totaux |  |  |  |  | 47.674.682 |  |  | 46.141.645 |  | 48.513.933 |  | 49.974.933 |  |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n°3.1 : soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  |  |  | 46.805.557 |  |  | 45.305.557 |  | 47.287.933 |  | 48.787.933 |
+| › Subventions pour charges de service public |  |  |  |  | 36.544.731 |  |  | 35.044.731 |  | 36.710.981 |  | 38.210.981 |
+| › Transferts ou dotations |  |  |  |  | 10.260.826 |  |  | 10.260.826 |  | 10.576.952 |  | 10.576.952 |
+| Programme n°1 : patrimoines |  |  |  |  | 46.805.557 |  |  | 45.305.557 |  | 47.287.933 |  | 48.787.933 |
+| Action n°12.2 : recherche en faveur de la création |  |  |  |  | 869.125 |  |  | 836.088 |  | 1.226.000 |  | 1.187.000 |
+| › Subventions pour charges de service public |  |  |  |  | 869.125 |  |  | 836.088 |  | 1.226.000 |  | 1.187.000 |
+| Programme n°12 : recherche |  |  |  |  | 869.125 |  |  | 836.088 |  | 1.226.000 |  | 1.187.000 |
+| Totaux |  |  |  |  | 47.674.682 |  |  | 46.141.645 |  | 48.513.933 |  | 49.974.933 |
 <!-- /tableau -->
 
 Les transferts ou dotations concernent les bourses sociales aux étudiants. La répartition fine des subventions pour le financement de ces bourses s’effectue une fois le nombre de boursiers connu dans chaque école.
@@ -7249,16 +7249,16 @@ Fonctions soutien communes aux trois programmes
 <!-- tableau id=p153-t136 pages=153 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  | 338.671.687 | \+31.269.847 |  |  | 369.941.534 |
-| Soutien à l’éducation artistique |  |  | 31.342.900 | \+4.693.084 |  |  | 36.035.984 |
-| Soutien aux établissements d’enseignement spécialisé |  |  | 34.696.704 | \+605.717 |  |  | 35.302.421 |
-| Actions spécifiques en faveur des publics |  |  | 23.780.115 | \+714.227 |  |  | 24.494.342 |
-| Actions spécifiques en faveur de l’aménagement du territoire |  |  | 37.816.484 | \+8.575.983 |  |  | 46.392.467 |
-| Action culturelle internationale |  |  | 19.924.415 | \+975.423 |  |  | 20.899.838 |
-| Fonctions soutien communes aux trois programmes |  |  | 390.798.624 | -46.834.281 | -343.964.343 |  | 0 |
-|  | Total |  | 877.030.929 | 0 | -343.964.343 |  | 533.066.586 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  | 338.671.687 | \+31.269.847 |  | 369.941.534 |
+| Soutien à l’éducation artistique |  | 31.342.900 | \+4.693.084 |  | 36.035.984 |
+| Soutien aux établissements d’enseignement spécialisé |  | 34.696.704 | \+605.717 |  | 35.302.421 |
+| Actions spécifiques en faveur des publics |  | 23.780.115 | \+714.227 |  | 24.494.342 |
+| Actions spécifiques en faveur de l’aménagement du territoire |  | 37.816.484 | \+8.575.983 |  | 46.392.467 |
+| Action culturelle internationale |  | 19.924.415 | \+975.423 |  | 20.899.838 |
+| Fonctions soutien communes aux trois programmes |  | 390.798.624 | -46.834.281 | -343.964.343 | 0 |
+|  | Total | 877.030.929 | 0 | -343.964.343 | 533.066.586 |
 <!-- /tableau -->
 
 <!-- tableau id=p153-t385 pages=153 -->

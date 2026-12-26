@@ -842,9 +842,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p034-t170 pages=34 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-| 76 667 274 |  | 287 905 325 | 279 861 665 |  | 55 190 326 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+| 76 667 274 |  | 287 905 325 | 279 861 665 | 55 190 326 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -2327,15 +2327,15 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p079-t339 pages=79 unite="(En milliers d’euros)" -->
 Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination |  | Personnel | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total CONSOLIDATION DES EMPLOIS |  | 3 814 DE L’OPÉRATEUR |  |  |  | 6 013 |  |  | 26 580 |  | 1 850 |  | 38 257 |
-|  |  |  | Réalisation |  | 2012 | (1) | LFI 2013 (2) |  |  |  | PLF 2014 |  |  |
-|  |  |  | ETP |  | ETPT |  |  | ETP | ETPT |  | ETP | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  |  |  | 48 |  | 48 |  | 50 | 50 |  | 50 | 50 |  |
-| › - sous plafond |  |  |  | 48 |  | 48 |  | 50 | 50 |  | 50 | 50 |  |
-| Autres emplois en fonction dans l’opérateur | : |  |  |  |  | 13 |  |  | 17 |  |  | 16 |  |
-| › - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 13 |  |  | 17 |  |  | 16 |  |
+| Destination |  | Personnel | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total CONSOLIDATION DES EMPLOIS |  | 3 814 DE L’OPÉRATEUR |  |  |  | 6 013 |  |  | 26 580 | 1 850 |  | 38 257 |
+|  |  |  | Réalisation |  | 2012 | (1) | LFI 2013 (2) |  |  | PLF 2014 |  |  |
+|  |  |  | ETP |  | ETPT |  |  | ETP | ETPT | ETP | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  |  |  | 48 |  | 48 |  | 50 | 50 | 50 | 50 |  |
+| › - sous plafond |  |  |  | 48 |  | 48 |  | 50 | 50 | 50 | 50 |  |
+| Autres emplois en fonction dans l’opérateur | : |  |  |  |  | 13 |  |  | 17 |  | 16 |  |
+| › - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 13 |  |  | 17 |  | 16 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant.
@@ -2723,9 +2723,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p092-t170 pages=92 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-|  |  | 285 130 353 | 285 130 353 |  | 0 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+|  |  | 285 130 353 | 285 130 353 | 0 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -3640,9 +3640,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p120-t170 pages=120 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-|  |  | 148 917 827 | 148 917 827 |  | 0 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+|  |  | 148 917 827 | 148 917 827 | 0 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR

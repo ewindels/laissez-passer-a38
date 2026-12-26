@@ -612,12 +612,12 @@ Enfin, un travail d’apurement des autorisations d’engagement est effectué a
 <!-- tableau id=p027-t227 pages=27 -->
 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 600 000 000 | 664 899 306 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 600 000 000 | 664 899 306 | 0 |  | 0 |
-| › Prêts et avances | 600 000 000 | 664 899 306 | 0 |  | 0 |
-| Total | 600 000 000 | 664 899 306 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 600 000 000 | 664 899 306 | 0 | 0 |
+| › Dépenses d’opérations financières | 600 000 000 | 664 899 306 | 0 | 0 |
+| › Prêts et avances | 600 000 000 | 664 899 306 | 0 | 0 |
+| Total | 600 000 000 | 664 899 306 | 0 | 0 |
 <!-- /tableau -->
 
 L’utilisation de ces crédits doit respecter les règles de l’OCDE en matière de crédits à l’exportation. Ces règles fixent notamment un niveau minimum de concessionnalité pour les prêts concessionnels et un taux d’intérêt minimal pour les prêts non concessionnels.
@@ -875,12 +875,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p038-t227 pages=38 -->
 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 11 018 639 | 11 018 639 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 11 018 639 | 11 018 639 | 0 |  | 0 |
-| › Prêts et avances | 11 018 639 | 11 018 639 | 0 |  | 0 |
-| Total | 11 018 639 | 11 018 639 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 11 018 639 | 11 018 639 | 0 | 0 |
+| › Dépenses d’opérations financières | 11 018 639 | 11 018 639 | 0 | 0 |
+| › Prêts et avances | 11 018 639 | 11 018 639 | 0 | 0 |
+| Total | 11 018 639 | 11 018 639 | 0 | 0 |
 <!-- /tableau -->
 
 Le programme 852 comporte une action unique « Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France », dotée de crédits destinés aux opérations de refinancement mettant en œuvre les traitements de dette consentis par la France.
@@ -1054,12 +1054,12 @@ Pour mémoire, suite à des travaux menés par la DG Trésor avec le Contrôle g
 <!-- tableau id=p046-t227 pages=46 -->
 ACTION 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 115 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 0 | 115 000 000 | 0 |  | 0 |
-| › Prêts et avances | 0 | 115 000 000 | 0 |  | 0 |
-| Total | 0 | 115 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 115 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 0 | 115 000 000 | 0 | 0 |
+| › Prêts et avances | 0 | 115 000 000 | 0 | 0 |
+| Total | 0 | 115 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action unique du compte correspond à la mise à disposition de l’AFD par l’État d’une ressource très concessionnelle, la ressource à condition spéciale (RCS), qui prend généralement la forme de prêts d’une durée de 30 ans, dont 10 ans de différé de remboursement du principal, assortis d’un taux d’intérêt de 0,25 %. Le programme 853 est mis en extinction progressive, ce qui se reflète dans les prévisions pluriannuelles des dépenses qui devraient passer de 115 M€ en 2027, à 100 M€ en 2028, puis à 75 M€ en 2029.
@@ -1204,9 +1204,9 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p053-t213 pages=53 -->
 ACTION 01 – Soutien financier aux États membres de l'Union européenne dont la monnaie est l'euro
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 À la suite de la mise en œuvre d’un deuxième plan d’assistance financière à la Grèce par le FESF en mars 2012, suivi d’un troisième programme par le MES en août 2015, aucun déboursement n’a eu lieu depuis 2012 sur ce compte et aucun n’est à prévoir en 2027.

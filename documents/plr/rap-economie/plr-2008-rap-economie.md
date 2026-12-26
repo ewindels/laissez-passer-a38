@@ -2282,16 +2282,16 @@ Les dépenses d’intervention sont justifiées ci-dessous, pour des montants de
 - des subventions aux organismes internationaux (7 772 235 € versés en 2008) : le ministère anime les réflexions sur les travaux de normalisation et joue un rôle actif au niveau multilatéral, en participant à des instances telles que l’Union internationale des télécommunications (UIT), l’Union Postale Universelle (UPU), la Conférence européenne des Postes et Télécommunications (CEPT), les organisations internationales de satellites, les structures assurant la gouvernance d'Internet, également dans le cadre des Nations Unies. En contrepartie, il participe au financement de ces instances, selon des modalités de contribution négociées au niveau des différents Etats, sur une base annuelle ou pluriannuelle, selon les organismes.
 
 <!-- tableau id=p070-t616 pages=70 -->
-| Organismes | Montants (en €) | Montants (en €) |
-| --- | --- | --- |
-| UPU |  | 1 290 339 |
-| UMTS |  | 11 400 |
-| UIT |  | 6 079 474,80 |
-| CEPT |  | 4 362,67 |
-| ERO |  | 147 406,50 |
-| ETO |  | 75 735 |
-| ETSI |  | 163 517,12 |
-| TOTAL |  | 7 772 235,09 |
+| Organismes | Montants (en €) |
+| --- | --- |
+| UPU | 1 290 339 |
+| UMTS | 11 400 |
+| UIT | 6 079 474,80 |
+| CEPT | 4 362,67 |
+| ERO | 147 406,50 |
+| ETO | 75 735 |
+| ETSI | 163 517,12 |
+| TOTAL | 7 772 235,09 |
 <!-- /tableau -->
 
 <!-- p. 71 -->
@@ -3146,19 +3146,19 @@ S’ajoutent à ces moyens alloués par l’Etat les crédits de titre 2 (agents
 <!-- tableau id=p092-t226 pages=92 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Intervention |  | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 44 408 | 35 480 |  |  |  |  |  | 16 278 | 96 166 |
-|  | CONSOLIDATION DES EMPLOIS | 44 499 39 012 DE L’OPÉRATEUR |  |  |  |  |  |  |  | 26 177 | 109 688 |
-|  |  |  |  | Réalisation 2007 |  |  | Prévision 2008 * |  |  | Réalisation 2008 |  |
-|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  |  | (Compte | financier) |
-| Emplois rémunérés par l’opérateur |  |  |  | 840 |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 926 |  |  |  | 920 |
-| › - sous plafond opérateurs |  |  |  |  |  |  | 837 |  |  |  | 832 |
-| › - hors plafond opérateurs |  |  |  |  |  |  |  | 89 |  |  | 88 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 982 |  |  | 996 |  |  |  | 980 |
-| › - rémunérés par l'État par ce programme |  |  |  | 976 |  |  | 991 |  |  |  | 975 |
-| › - rémunérés par l'État par les autres programmes |  | de rattachement |  | 6 |  |  |  |  | 5 |  | 5 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention |  | Investissement | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 44 408 | 35 480 |  |  |  |  | 16 278 | 96 166 |
+|  | CONSOLIDATION DES EMPLOIS | 44 499 39 012 DE L’OPÉRATEUR |  |  |  |  |  |  | 26 177 | 109 688 |
+|  |  |  |  | Réalisation 2007 |  | Prévision 2008 * |  |  | Réalisation 2008 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  |  |  | (Compte | financier) |
+| Emplois rémunérés par l’opérateur |  |  |  | 840 |  |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 926 |  |  |  | 920 |
+| › - sous plafond opérateurs |  |  |  |  |  | 837 |  |  |  | 832 |
+| › - hors plafond opérateurs |  |  |  |  |  |  | 89 |  |  | 88 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 982 |  | 996 |  |  |  | 980 |
+| › - rémunérés par l'État par ce programme |  |  |  | 976 |  | 991 |  |  |  | 975 |
+| › - rémunérés par l'État par les autres programmes |  | de rattachement |  | 6 |  |  |  | 5 |  | 5 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
 <!-- /tableau -->
@@ -3230,11 +3230,11 @@ Ressources Il est constaté augmentation de 2,19 % de la subvention nette du min
 <!-- tableau id=p094-t187 pages=94 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation › 3 822 1 355 3 816 1 433 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 3 822 1 355 3 816 1 433 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 3 822 1 355 3 816 1 433 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Intervention | Intervention | Intervention | Intervention › Prévision 2008 * (Budget prévisionnel) | Investissement |  | Investissement | 711 1 074 Réalisation 2008 (Compte financier) | Total › 711 1 074 Réalisation 2008 (Compte financier) | Total | Total › 5 888 6 323 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Emplois rémunérés par l’opérateur |  | 57 |  |  |  |  |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  |  | 59 |  |  | 57 |  |  |
-| › - sous plafond opérateurs |  |  |  |  |  |  |  | 59 |  |  | 57 |  |  |
+| Destination Prévision Consommation › 3 822 1 355 3 816 1 433 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 3 822 1 355 3 816 1 433 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 3 822 1 355 3 816 1 433 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Intervention | Intervention › Prévision 2008 * (Budget prévisionnel) | Investissement |  | Investissement | 711 1 074 Réalisation 2008 (Compte financier) | Total › 711 1 074 Réalisation 2008 (Compte financier) | Total | Total › 5 888 6 323 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Emplois rémunérés par l’opérateur |  | 57 |  |  |  |  |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 59 |  |  | 57 |  |  |
+| › - sous plafond opérateurs |  |  |  |  |  | 59 |  |  | 57 |  |  |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
@@ -3372,16 +3372,16 @@ Compte de résultat Compte financier : Fonctionnement : dont 50 000 k€ de pré
 <!-- tableau id=p097-t451 pages=97 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination | Prévision › Consommation | Personnel | Fonctionnement | Intervention | Intervention | Intervention | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 44 335 | 119 039 |  |  |  |  | 22 179 | 185 553 |
-| Précisions méthodologiques |  |  | 39 394 | 159 211 |  |  |  |  | 2 864 | 201 469 |
-| Fonctionnement = 109 211 k€ + 50 CONSOLIDATION DES |  | 000 k€( prélèvement exceptionnel). EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |
-|  |  |  |  | Réalisation 2007 |  |  | Prévision 2008 * |  | Réalisation 2008 |  |
-|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  | (Compte | financier) |
-| › Emplois rémunérés par l’opérateur |  |  |  | 763 |  |  |  |  |  |  |
-| › Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 828 |  |  | 780 |
-| ›› - sous plafond opérateurs |  |  |  |  |  |  | 828 |  |  | 780 |
+|  | Destination | Prévision › Consommation | Personnel | Fonctionnement | Intervention | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 44 335 | 119 039 |  |  | 22 179 | 185 553 |
+| Précisions méthodologiques |  |  | 39 394 | 159 211 |  |  | 2 864 | 201 469 |
+| Fonctionnement = 109 211 k€ + 50 CONSOLIDATION DES |  | 000 k€( prélèvement exceptionnel). EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |
+|  |  |  |  | Réalisation 2007 |  | Prévision 2008 * | Réalisation 2008 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  | (Compte | financier) |
+| › Emplois rémunérés par l’opérateur |  |  |  | 763 |  |  |  |  |
+| › Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 828 |  | 780 |
+| ›› - sous plafond opérateurs |  |  |  |  |  | 828 |  | 780 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
 <!-- /tableau -->
@@ -4522,20 +4522,20 @@ L'évolution conforme aux prévisions de l'effet multiplicateur illustre une aug
 <!-- tableau id=p130-t516 pages=130 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 | Transferts › gestion › 2008 |  | Réalisation | Réalisation › 2008 | Réalisation |  | Écart à la LFI › 2008 (après transferts) | (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
-|  | 1 | 2 |  | 3 |  |  |  |  | 4 |  |  | 5 |  |  | 5 – (3 + 4) |  | (5 – 4) – (2 – 1) |  |  |  |
-| Catégorie A+ |  | 32 |  | 91 |  |  |  |  |  |  |  |  | 33 |  | -58 |  |  | \+1 |  | 3 698 679 |
-| Catégorie A |  | 156 |  | 90 |  |  |  |  |  |  |  | 157 |  |  | \+67 |  |  | \+1 |  | 12 203 443 |
-| Catégorie B |  | 52 |  | 53 |  |  |  |  |  |  |  |  | 52 |  |  | -1 |  | 0 |  | 2 499 500 |
-| Catégorie C |  | 83 |  | 94 |  |  |  |  |  |  |  |  | 83 |  | -11 |  |  | 0 |  | 3 262 625 |
-| Total |  | 323 |  | 328 |  |  |  |  |  |  |  | 325 |  |  |  | -3 |  | \+2 |  | 21 664 247 |
-|  |  |  | Autorisations |  |  | d’engagement |  |  |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |
-| Catégorie |  |  |  | Prévision LFI |  |  |  |  | Consommation |  |  |  |  |  | Prévision LFI |  |  | Consommation |  |  |
-| Rémunérations d’activité |  |  |  | 16 690 000 |  |  |  |  | 16 |  |  | 095 937 |  |  | 16 690 | 000 |  | 16 095 | 937 |  |
-| Cotisations et contributions sociales |  |  |  | 5 675 100 |  |  |  |  |  | 5 |  | 726 640 |  |  | 5 675 | 100 |  | 5 726 | 640 |  |
-| Prestations sociales et allocations diverses |  |  |  | 160 | 000 |  |  |  |  |  |  | 143 453 |  |  | 160 | 000 |  | 143 | 453 |  |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 |  | Réalisation | Réalisation › 2008 | Réalisation |  | Écart à la LFI › 2008 (après transferts) | (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
+|  | 1 | 2 |  | 3 |  |  |  | 4 |  |  | 5 |  |  | 5 – (3 + 4) |  | (5 – 4) – (2 – 1) |  |  |  |
+| Catégorie A+ |  | 32 |  | 91 |  |  |  |  |  |  |  | 33 |  | -58 |  |  | \+1 |  | 3 698 679 |
+| Catégorie A |  | 156 |  | 90 |  |  |  |  |  |  | 157 |  |  | \+67 |  |  | \+1 |  | 12 203 443 |
+| Catégorie B |  | 52 |  | 53 |  |  |  |  |  |  |  | 52 |  |  | -1 |  | 0 |  | 2 499 500 |
+| Catégorie C |  | 83 |  | 94 |  |  |  |  |  |  |  | 83 |  | -11 |  |  | 0 |  | 3 262 625 |
+| Total |  | 323 |  | 328 |  |  |  |  |  |  | 325 |  |  |  | -3 |  | \+2 |  | 21 664 247 |
+|  |  |  | Autorisations |  |  | d’engagement |  |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |
+| Catégorie |  |  |  | Prévision LFI |  |  |  | Consommation |  |  |  |  |  | Prévision LFI |  |  | Consommation |  |  |
+| Rémunérations d’activité |  |  |  | 16 690 000 |  |  |  | 16 |  |  | 095 937 |  |  | 16 690 | 000 |  | 16 095 | 937 |  |
+| Cotisations et contributions sociales |  |  |  | 5 675 100 |  |  |  |  | 5 |  | 726 640 |  |  | 5 675 | 100 |  | 5 726 | 640 |  |
+| Prestations sociales et allocations diverses |  |  |  | 160 | 000 |  |  |  |  |  | 143 453 |  |  | 160 | 000 |  | 143 | 453 |  |
 <!-- /tableau -->
 
 <!-- p. 131 -->

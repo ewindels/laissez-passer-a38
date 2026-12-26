@@ -1395,18 +1395,18 @@ dé i lid
 <!-- entete-page: MISSION ANCIENS COMBATTANTS 55 -->
 
 <!-- tableau id=p055-t173 pages=55 -->
-| Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation |
-| --- | --- | --- | --- | --- |
-|  |  | d'invalidité | 23 | Remboursement des prestations de sécurité sociale |
-|  | 3 | Solidarité | 30 | i lid Fonds de solidarité pour les anciens combattants |
-|  |  |  | 31 | d'Af i d N d d'I d hi Majoration des rentes mutualistes des anciens |
-|  |  |  | 32 | b i i d Subventions aux associations et œuvres diverses |
-|  |  |  | 33 | Indemnités, pécules et frais de voyage sur les |
-|  |  |  | 34 | b Action sociale en faveur du monde combattant |
-|  |  |  | 35 | (ONAC) ONAC : subventions |
-|  |  |  | 36 | Institution nationale des invalides (INI) : |
-|  | 5 | Soutien |  | b i |
-|  | 6 | Réparation des |  |  |
+| Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation |
+| --- | --- | --- | --- |
+|  | d'invalidité | 23 | Remboursement des prestations de sécurité sociale |
+| 3 | Solidarité | 30 | i lid Fonds de solidarité pour les anciens combattants |
+|  |  | 31 | d'Af i d N d d'I d hi Majoration des rentes mutualistes des anciens |
+|  |  | 32 | b i i d Subventions aux associations et œuvres diverses |
+|  |  | 33 | Indemnités, pécules et frais de voyage sur les |
+|  |  | 34 | b Action sociale en faveur du monde combattant |
+|  |  | 35 | (ONAC) ONAC : subventions |
+|  |  | 36 | Institution nationale des invalides (INI) : |
+| 5 | Soutien |  | b i |
+| 6 | Réparation des |  |  |
 <!-- /tableau -->
 
 é i i d

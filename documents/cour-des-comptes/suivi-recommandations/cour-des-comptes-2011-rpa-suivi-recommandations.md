@@ -7608,13 +7608,13 @@ Les procédures de contrôle et d’enquête étant systématiquement contradict
 <!-- tableau id=p403-t552 pages=403 -->
 Tableau n° 1 - Rapports déposés
 
-|  |  | Nombre de rapports déposés › 2007 | Nombre de rapports déposés › 2007 | Nombre de rapports déposés › 2008 | Nombre de rapports déposés › 2008 | Nombre de rapports déposés › 2009 | Nombre de rapports déposés › 2009 | Nombre de rapports déposés › 2010 | Nombre de rapports déposés › 2010 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contrôle juridictionnel (toutes phases) |  |  | 358 |  | 315 |  | 289 |  | 252 |
-| Contrôle de la gestion, audit et évaluation |  |  | 670 |  | 704 |  | 850 |  | 833 |
-| Certification des comptes de l'État |  |  | 87 |  | 166 |  | 98 |  | 108 |
-| Certification des comptes du régime général de la Sécurité sociale |  |  | 30 |  | 16 |  | 16 |  | 15 |
-|  | TOTAL GENERAL |  | 1 145 |  | 1 201 |  | 1253 |  | 1208 |
+|  |  | Nombre de rapports déposés › 2007 | Nombre de rapports déposés › 2008 | Nombre de rapports déposés › 2009 | Nombre de rapports déposés › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| Contrôle juridictionnel (toutes phases) |  | 358 | 315 | 289 | 252 |
+| Contrôle de la gestion, audit et évaluation |  | 670 | 704 | 850 | 833 |
+| Certification des comptes de l'État |  | 87 | 166 | 98 | 108 |
+| Certification des comptes du régime général de la Sécurité sociale |  | 30 | 16 | 16 | 15 |
+|  | TOTAL GENERAL | 1 145 | 1 201 | 1253 | 1208 |
 <!-- /tableau -->
 
 <!-- p. 404 -->

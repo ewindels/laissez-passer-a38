@@ -1812,19 +1812,19 @@ La Cour formule la recommandation suivante :
 <!-- tableau id=p072-t173 pages=72 -->
 Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
-| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | (DGPN, DGGN) : Œuvrer pour respecter pleinement le seuil de 1% fixé à l’article 11 de la loi de programmation des finances publiques 2018-2022 et pour prévenir toute dégradation de cet écart. |  |  | Pour le P176, | L’écart augmente de nouveau après deux années de réduction. Une vigilance accrue doit s’exercer pour le combler. | Mise en œuvre partielle. |
-|  |  |  |  | « Structurellement, le plafond d’autorisation d’emplois ministériel |  |  |
-|  |  |  |  | (PAE) fixé en LFI N est construit chaque année en ajoutant au plafond d |  |  |
-| › |  |  |  | ’emplois ouvert en LFI |  |  |
-| › |  |  |  | N-1 le volume d’ETPT résultant de la mise en œuvre du schéma d’ emplois de la LFI N ainsi que les mesures de périmètre et de transferts et les corrections techniques éventuelles prévues en LFI N. Le |  |  |
-|  |  |  |  | PAE n’est ainsi jamais corrigé de l’exécution réelle constatée en RAP, conduisant d’année en année à créer un écart significatif entre le plafond législatif voté par le Parlement et la consommation effective des emplois. Ainsi, le plafond d’emplois fixé en LFI intègre une vacance d’emplois non négligeable réduisant la pertinence du pilotage par le plafond d’ emplois. Ce constat a conduit à rénover les modalités de calcul du |  |  |
-|  |  |  |  | PAE (cf. article 11 de la |  |  |
-|  |  |  |  | LPFP 2018/2022) en intégrant des abattements de la vacance sous plafond calculés à partir de l’exécution constatée en RAP en N-2, afin de rétablir le caractère limitatif du |  |  |
-|  |  |  |  | PAE fixé en loi de finances initiale. À ce titre, il a été procédé à un abattement de la vacance |  |  |
-|  |  |  |  | sous plafond de -1 660 |  |  |
-|  |  |  |  | ETPT en LFI 2020 pour la police nationale. Il s’ agit d’une mesure technique commune à tous les ministères qui ne correspond aucunement à |  |  |
+| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2021 | Réponse de l’ administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| --- | --- | --- | --- | --- | --- |
+| 1 | (DGPN, DGGN) : Œuvrer pour respecter pleinement le seuil de 1% fixé à l’article 11 de la loi de programmation des finances publiques 2018-2022 et pour prévenir toute dégradation de cet écart. |  | Pour le P176, | L’écart augmente de nouveau après deux années de réduction. Une vigilance accrue doit s’exercer pour le combler. | Mise en œuvre partielle. |
+|  |  |  | « Structurellement, le plafond d’autorisation d’emplois ministériel |  |  |
+|  |  |  | (PAE) fixé en LFI N est construit chaque année en ajoutant au plafond d |  |  |
+| › |  |  | ’emplois ouvert en LFI |  |  |
+| › |  |  | N-1 le volume d’ETPT résultant de la mise en œuvre du schéma d’ emplois de la LFI N ainsi que les mesures de périmètre et de transferts et les corrections techniques éventuelles prévues en LFI N. Le |  |  |
+|  |  |  | PAE n’est ainsi jamais corrigé de l’exécution réelle constatée en RAP, conduisant d’année en année à créer un écart significatif entre le plafond législatif voté par le Parlement et la consommation effective des emplois. Ainsi, le plafond d’emplois fixé en LFI intègre une vacance d’emplois non négligeable réduisant la pertinence du pilotage par le plafond d’ emplois. Ce constat a conduit à rénover les modalités de calcul du |  |  |
+|  |  |  | PAE (cf. article 11 de la |  |  |
+|  |  |  | LPFP 2018/2022) en intégrant des abattements de la vacance sous plafond calculés à partir de l’exécution constatée en RAP en N-2, afin de rétablir le caractère limitatif du |  |  |
+|  |  |  | PAE fixé en loi de finances initiale. À ce titre, il a été procédé à un abattement de la vacance |  |  |
+|  |  |  | sous plafond de -1 660 |  |  |
+|  |  |  | ETPT en LFI 2020 pour la police nationale. Il s’ agit d’une mesure technique commune à tous les ministères qui ne correspond aucunement à |  |  |
 <!-- /tableau -->
 
 <!-- p. 73 -->
@@ -1879,36 +1879,36 @@ ANNEXES
 75
 
 <!-- tableau id=p075-t114 pages=75-76 -->
-| N° |  | Recommandation | Réponse de l’ administration | Réponse de l’ administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  | formulée au titre de la note d’exécution budgétaire 2021 |  |  |  |  |
-|  |  |  |  | certaines dépenses permettant l’ accomplissement des missions des FSI peuvent être considérées comme ayant un impact défavorable sur l’ environnement. Par ailleurs, la gendarmerie nationale est sensible à l |  |  |
-| › |  |  |  | ’amélioration de sa performance écologique. |  |  |
-| › |  |  |  | À cet égard depuis 2020 elle s’est engagée dans une démarche de verdissement de son parc automobile par l’ acquisition de véhicules hybrides et électriques. |  |  |
-| › |  |  |  | Ainsi, depuis 2020, 1089 véhicules hybrides rechargeables et 936 véhicules électriques ont été commandés, représentant 64 M€ (AE). |  |  |
-| › |  |  |  | De plus, la gendarmerie mène de multiples opérations visant à l’ amélioration de la performance énergétique de son parc immobilier : |  |  |
-| › |  |  |  | accompagnement du verdissement du parc automobile par l’ installation de bornes de recharge au sein des |  |  |
-| › |  |  |  | casernes domaniales (4,1 |  |  |
-| › |  |  |  | M€ en 2021). Pour ses casernes locatives, la gendarmerie a conclu un accord avec son bailleur principal visant à financer une part des travaux d’installation des bornes de recharges |  |  |
-| › |  |  |  | électrique (1,1 M€) ; |  |  |
-| › |  |  |  | poursuite des investissements de raccordement au chauffage urbain des casernes (40 k€ en moyenne par site), permettant la réduction de sa dépendance au gaz et pétrole, tout en bénéficiant de 70 % d’ énergie verte dans son mix énergétique ; |  |  |
-| › |  |  |  | financement, via notamment le plan de relance (137 M€ pour |  |  |
-| › |  | formulée au titre de la |  | 451 opérations), de divers travaux d’ |  |  |
-| › |  | note d’exécution |  |  |  |  |
-| › |  | budgétaire 2021 |  |  |  |  |
-| › |  |  |  | isolation (combles, |  |  |
-| › |  |  |  | extérieur des bâtiments calorifugeage des réseaux de chauffage), d |  |  |
-| › |  |  |  | ’opérations de remplacement des chaudières, petits travaux ayant pour but la réduction de la consommation d’ énergie (installation de système d’éclairage intelligent, installation de robinets thermostatiques etc.) ; déploiement des énergies renouvelables par l’installation de panneaux solaires, déploiement de réseaux de chaleur composé à minimum de 60 % d’ énergie renouvelable). |  |  |
-| 4 | (DGPN) : Maintenir l’ effort de réduction du stock d’heures supplémentaires, notamment en accroissant leur rythme d ’indemnisation. |  |  | Le P176 rappelle que les campagnes d’ indemnisation ont permis d’apurer un total de 12 millions d’heures entre | Malgré les campagnes volontaristes et efficaces menées par la police nationale, le stock d’ heures supplémentaires demeure un risque important. En 2021, les heures supplémentaires encore à récupérer représentaient l’ équivalent de 10 225 ETPT. | Mise en œuvre partielle |
-| › |  |  |  | 2019 et 2022. Cette indemnisation massive a eu un impact important sur le volume d’heures supplémentaires générées et stockées ; l’ évolution du solde des heures supplémentaires entre 2019 et 2022 permet ainsi de constater une tendance à la baisse du volume d’heures stockées en fin d’année. |  |  |
-| › |  |  |  | Ainsi, au 31/12/2019 (à l |  |  |
-| › |  |  |  | ’issue de la première campagne d’ indemnisation), le solde d |  |  |
-| › |  |  |  | ’heures supplémentaires était |  |  |
-| › |  |  |  | estimé à 19,2 millions. |  |  |
-| › |  |  |  | Au 31/12/2022, celui-ci a |  |  |
-| › |  |  |  | été évalué à 14,3 millions, soit une |  |  |
-| › |  |  |  | diminution de 4,9 millions du solde entre |  |  |
-|  |  |  |  | 2019 et 2022. Ces estimations ne prennent toutefois pas en compte les stocks de la DGSI et de la DCCRS qui n’ont pas encore été intégrées aux travaux du bureau du temps de travail pour l’ année 2022. L’ enveloppe 2023 a été |  |  |
+| N° |  | Recommandation | Réponse de l’ administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| --- | --- | --- | --- | --- | --- |
+|  |  | formulée au titre de la note d’exécution budgétaire 2021 |  |  |  |
+|  |  |  | certaines dépenses permettant l’ accomplissement des missions des FSI peuvent être considérées comme ayant un impact défavorable sur l’ environnement. Par ailleurs, la gendarmerie nationale est sensible à l |  |  |
+| › |  |  | ’amélioration de sa performance écologique. |  |  |
+| › |  |  | À cet égard depuis 2020 elle s’est engagée dans une démarche de verdissement de son parc automobile par l’ acquisition de véhicules hybrides et électriques. |  |  |
+| › |  |  | Ainsi, depuis 2020, 1089 véhicules hybrides rechargeables et 936 véhicules électriques ont été commandés, représentant 64 M€ (AE). |  |  |
+| › |  |  | De plus, la gendarmerie mène de multiples opérations visant à l’ amélioration de la performance énergétique de son parc immobilier : |  |  |
+| › |  |  | accompagnement du verdissement du parc automobile par l’ installation de bornes de recharge au sein des |  |  |
+| › |  |  | casernes domaniales (4,1 |  |  |
+| › |  |  | M€ en 2021). Pour ses casernes locatives, la gendarmerie a conclu un accord avec son bailleur principal visant à financer une part des travaux d’installation des bornes de recharges |  |  |
+| › |  |  | électrique (1,1 M€) ; |  |  |
+| › |  |  | poursuite des investissements de raccordement au chauffage urbain des casernes (40 k€ en moyenne par site), permettant la réduction de sa dépendance au gaz et pétrole, tout en bénéficiant de 70 % d’ énergie verte dans son mix énergétique ; |  |  |
+| › |  |  | financement, via notamment le plan de relance (137 M€ pour |  |  |
+| › |  | formulée au titre de la | 451 opérations), de divers travaux d’ |  |  |
+| › |  | note d’exécution |  |  |  |
+| › |  | budgétaire 2021 |  |  |  |
+| › |  |  | isolation (combles, |  |  |
+| › |  |  | extérieur des bâtiments calorifugeage des réseaux de chauffage), d |  |  |
+| › |  |  | ’opérations de remplacement des chaudières, petits travaux ayant pour but la réduction de la consommation d’ énergie (installation de système d’éclairage intelligent, installation de robinets thermostatiques etc.) ; déploiement des énergies renouvelables par l’installation de panneaux solaires, déploiement de réseaux de chaleur composé à minimum de 60 % d’ énergie renouvelable). |  |  |
+| 4 | (DGPN) : Maintenir l’ effort de réduction du stock d’heures supplémentaires, notamment en accroissant leur rythme d ’indemnisation. |  | Le P176 rappelle que les campagnes d’ indemnisation ont permis d’apurer un total de 12 millions d’heures entre | Malgré les campagnes volontaristes et efficaces menées par la police nationale, le stock d’ heures supplémentaires demeure un risque important. En 2021, les heures supplémentaires encore à récupérer représentaient l’ équivalent de 10 225 ETPT. | Mise en œuvre partielle |
+| › |  |  | 2019 et 2022. Cette indemnisation massive a eu un impact important sur le volume d’heures supplémentaires générées et stockées ; l’ évolution du solde des heures supplémentaires entre 2019 et 2022 permet ainsi de constater une tendance à la baisse du volume d’heures stockées en fin d’année. |  |  |
+| › |  |  | Ainsi, au 31/12/2019 (à l |  |  |
+| › |  |  | ’issue de la première campagne d’ indemnisation), le solde d |  |  |
+| › |  |  | ’heures supplémentaires était |  |  |
+| › |  |  | estimé à 19,2 millions. |  |  |
+| › |  |  | Au 31/12/2022, celui-ci a |  |  |
+| › |  |  | été évalué à 14,3 millions, soit une |  |  |
+| › |  |  | diminution de 4,9 millions du solde entre |  |  |
+|  |  |  | 2019 et 2022. Ces estimations ne prennent toutefois pas en compte les stocks de la DGSI et de la DCCRS qui n’ont pas encore été intégrées aux travaux du bureau du temps de travail pour l’ année 2022. L’ enveloppe 2023 a été |  |  |
 <!-- /tableau -->
 
 <!-- p. 76 -->

@@ -3769,9 +3769,9 @@ Le taux d'expédition des RIS s'établit à 97 % en 2016, un niveau en augmentat
 Parallèlement, le GIP Union Retraite a piloté la création du portail inter-régimes qui permet d’accéder aux services en ligne du droit à l’information mais aussi à un ensemble de services partagés par les régimes. Dès sa création, le compte personnel retraite a permis d’accéder aux documents du droit à l’information en ligne, en temps réel et à tout moment. Les services disponibles sur le compte personnel retraite sont amenés à se développer, au rythme de deux livraisons par an de nouveaux services, avec comme ligne de mire le développement de la demande de retraite en ligne tous régimes, prévue pour début 2019. Le nombre d’ouvertures de comptes est en constante progression : près de 370 000 comptes à fin 2016, soit une progression de près de 40% depuis la création du dispositif.
 
 <!-- tableau id=p090-t306 pages=90 -->
-|  | 2016 › Octobre | 2016 › Novembre | 2016 › Décembre | Objectif | Objectif |
-| --- | --- | --- | --- | --- | --- |
-| Nombre de comptes ouverts | 269 089 | 332 671 | 368 881 |  | Progression |
+|  | 2016 › Octobre | 2016 › Novembre | 2016 › Décembre | Objectif |
+| --- | --- | --- | --- | --- |
+| Nombre de comptes ouverts | 269 089 | 332 671 | 368 881 | Progression |
 <!-- /tableau -->
 
 Satisfaction des assurés : comme tous les ans depuis la campagne de 2007, le GIP fait réaliser une enquête de satisfaction auprès des destinataires du droit à l’information.

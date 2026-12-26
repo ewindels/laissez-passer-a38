@@ -889,14 +889,14 @@ Compte-tenu des engagements pluriannuels du programme 110 (fonds multilatéraux 
 <!-- tableau id=p036-t213 pages=36 -->
 01 – Aide économique et financière multilatérale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 105 895 000 | 487 250 912 | 0 |  | 0 |
-| › Dépenses d’intervention | 105 895 000 | 314 860 249 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 105 895 000 | 314 860 249 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 0 | 172 390 663 | 0 |  | 0 |
-| › Dépenses de participations financières | 0 | 172 390 663 | 0 |  | 0 |
-| Total | 105 895 000 | 487 250 912 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 105 895 000 | 487 250 912 | 0 | 0 |
+| › Dépenses d’intervention | 105 895 000 | 314 860 249 | 0 | 0 |
+| › Transferts aux autres collectivités | 105 895 000 | 314 860 249 | 0 | 0 |
+| › Dépenses d’opérations financières | 0 | 172 390 663 | 0 | 0 |
+| › Dépenses de participations financières | 0 | 172 390 663 | 0 | 0 |
+| Total | 105 895 000 | 487 250 912 | 0 | 0 |
 <!-- /tableau -->
 
 La France met en œuvre, par le biais de sa participation à des institutions multilatérales de développement, telles que les banques et les fonds de développement, son aide économique et financière en faveur des pays en développement, afin de les accompagner dans l’atteinte des Objectifs de développement durable (ODD) adoptés lors du Sommet de l’ONU de septembre 2015. La France assure une part de son effort global pour la réduction de la pauvreté et des inégalités dans les pays en développement via des prises de participation ou des contributions versées aux banques et fonds multilatéraux de développement.
@@ -1059,16 +1059,16 @@ Le nouveau cadre du FAsD 14 est venu notamment renforcer les fenêtres thématiq
 <!-- tableau id=p043-t521 pages=43 -->
 02 – Aide économique et financière bilatérale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 571 013 758 | 546 140 996 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 930 000 | 4 930 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 930 000 | 4 930 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 566 083 758 | 541 210 996 | 0 |  | 0 |
-| › Transferts aux entreprises | 10 000 000 | 10 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 0 | 1 200 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 556 083 758 | 530 010 996 | 0 |  | 0 |
-| Total | 571 013 758 | 546 140 996 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 571 013 758 | 546 140 996 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 930 000 | 4 930 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 930 000 | 4 930 000 | 0 | 0 |
+| › Dépenses d’intervention | 566 083 758 | 541 210 996 | 0 | 0 |
+| › Transferts aux entreprises | 10 000 000 | 10 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 0 | 1 200 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 556 083 758 | 530 010 996 | 0 | 0 |
+| Total | 571 013 758 | 546 140 996 | 0 | 0 |
 <!-- /tableau -->
 
 L’aide économique et financière apportée par la France aux pays en développement prend également la forme du financement d’organismes ou dispositifs de coopération bilatérale : en particulier, la bonification de prêts aux États étrangers de l’Agence française de développement (AFD), l’appui direct aux politiques macro-économiques de certains pays partenaires, en particulier en Afrique sub-saharienne des actions de soutien aux investissements en faveur du développement durable dans les pays, notamment via des outils de préparation de projets et de mise en valeur de l’expertise française.
@@ -1268,12 +1268,12 @@ Initiative FARM / Derisking Proparco : 0,8 M€ en CP Dans le cadre de sa missio
 <!-- tableau id=p053-t277 pages=53 -->
 03 – Traitement de la dette des pays pauvres
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 500 000 | 57 521 867 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 1 500 000 | 57 521 867 | 0 |  | 0 |
-| › Dépenses de participations financières | 1 500 000 | 57 521 867 | 0 |  | 0 |
-| Total | 1 500 000 | 57 521 867 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 500 000 | 57 521 867 | 0 | 0 |
+| › Dépenses d’opérations financières | 1 500 000 | 57 521 867 | 0 | 0 |
+| › Dépenses de participations financières | 1 500 000 | 57 521 867 | 0 | 0 |
+| Total | 1 500 000 | 57 521 867 | 0 | 0 |
 <!-- /tableau -->
 
 La France met en œuvre des traitements de dette en faveur des pays les moins avancés (PMA) et des pays à revenu intermédiaire.
@@ -2085,17 +2085,17 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p082-t213 pages=82 -->
 02 – Coopération bilatérale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 430 549 436 | 871 177 449 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 16 087 710 | 16 087 710 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 16 087 710 | 16 087 710 | 0 |  | 0 |
-| › Dépenses d’intervention | 414 461 726 | 855 089 739 | 0 |  | 0 |
-| › Transferts aux ménages | 3 324 368 | 3 324 368 | 0 |  | 0 |
-| › Transferts aux entreprises | 29 919 311 | 46 330 642 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 10 972 641 | 10 972 641 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 370 245 406 | 794 462 088 | 0 |  | 0 |
-| Total | 430 549 436 | 871 177 449 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 430 549 436 | 871 177 449 | 0 | 0 |
+| › Dépenses de fonctionnement | 16 087 710 | 16 087 710 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 16 087 710 | 16 087 710 | 0 | 0 |
+| › Dépenses d’intervention | 414 461 726 | 855 089 739 | 0 | 0 |
+| › Transferts aux ménages | 3 324 368 | 3 324 368 | 0 | 0 |
+| › Transferts aux entreprises | 29 919 311 | 46 330 642 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 10 972 641 | 10 972 641 | 0 | 0 |
+| › Transferts aux autres collectivités | 370 245 406 | 794 462 088 | 0 | 0 |
+| Total | 430 549 436 | 871 177 449 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -2492,14 +2492,14 @@ Enfin, ces crédits permettent de soutenir les réseaux de collectivités impliq
 <!-- tableau id=p098-t172 pages=98 -->
 05 – Coopération multilatérale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 22 285 227 | 39 329 188 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 550 000 | 7 337 326 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 550 000 | 7 337 326 | 0 |  | 0 |
-| › Dépenses d’intervention | 21 735 227 | 31 991 862 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 21 735 227 | 31 991 862 | 0 |  | 0 |
-| Total | 22 285 227 | 39 329 188 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 22 285 227 | 39 329 188 | 0 | 0 |
+| › Dépenses de fonctionnement | 550 000 | 7 337 326 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 550 000 | 7 337 326 | 0 | 0 |
+| › Dépenses d’intervention | 21 735 227 | 31 991 862 | 0 | 0 |
+| › Transferts aux autres collectivités | 21 735 227 | 31 991 862 | 0 | 0 |
+| Total | 22 285 227 | 39 329 188 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE

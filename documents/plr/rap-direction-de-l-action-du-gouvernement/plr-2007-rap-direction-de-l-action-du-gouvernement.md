@@ -1545,10 +1545,10 @@ Le CCNE a consommé, pour l’année 2007, 90 % des AE mises à sa disposition (
 <!-- tableau id=p048-t544 pages=48 -->
 Aucune consommation n’a été réalisée pour le compte de la CVFS, en 2007. ACTION n° 07 : Médiateur
 
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  | 5 710 000 |  | 5 365 593 |  | 11 075 593 |  | 5 683 531 |  | 5 123 130 |  | 10 806 661 |
-| Crédits de paiement EFFECTIFS |  |  | 5 710 000 |  | 5 365 593 |  | 11 075 593 |  | 5 683 531 |  | 5 123 130 |  | 10 806 661 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 5 710 000 | 5 365 593 | 11 075 593 | 5 683 531 | 5 123 130 | 10 806 661 |
+| Crédits de paiement EFFECTIFS | 5 710 000 | 5 365 593 | 11 075 593 | 5 683 531 | 5 123 130 | 10 806 661 |
 <!-- /tableau -->
 
 L’effectif comporte une forte majorité de fonctionnaires titulaires (70,65 %). 85 ETPT, sur les 87 autorisés par le plafond d’emplois, ont été consommés en 2007. Il faut leur ajouter les mises à disposition (remboursées ou non) d’autres fonctions publiques ou d’autres services publics (CNAF, CPAM, CRAMIF…) destinés à assurer le fonctionnement de l’institution, ce qui porte les effectifs du Médiateur de la République à 105 agents. Les dépenses de personnels s’élèvent à 5,68 M€, dont 2,1 M€ au titre des remboursements aux administrations d’origine des agents mis à disposition.
@@ -3407,18 +3407,18 @@ Il convient de relever que la subvention allouée par l’État représente 95 %
 <!-- tableau id=p104-t154 pages=104 -->
 DÉPENSES DE L’OPÉRATEUR
 
-| Prévisions 2007 › Destination | Personnel | Personnel |  | Fonctionnement | Fonctionnement | Investissement | (en milliers d’euros) › Totaux |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation initiale |  | 24 | 470 |  | 1 867 |  | 26 337 |  |  |
-| Formation continue |  | 1 | 321 |  | 704 |  | 2 025 |  |  |
-| Soutien |  | 2 | 898 |  | 1 832 | 1 169 | 5 899 |  |  |
-| Totaux |  | 28 | 689 |  | 4 403 | 1 169 | 34 261 |  |  |
-| Exécution 2007 |  |  |  |  |  |  |  |  | (En milliers d’euros) |
-| › Destination |  |  | Personnel |  | Fonctionnement |  | Investissement |  | Totaux |
-| › Formation initiale |  |  |  | 26 349 |  | 1 737 |  | 0 | 28 086 |
-| › Formation continue |  |  |  | 1 334 |  | 691 |  | 0 | 2 025 |
-| › Soutien |  |  |  | 3 019 |  | 1 735 | 851 |  | 5 605 |
-| Totaux |  |  |  | 30 702 |  | 4 163 | 851 |  | 35 716 |
+| Prévisions 2007 › Destination | Personnel |  | Fonctionnement | Fonctionnement | Investissement | (en milliers d’euros) › Totaux |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation initiale | 24 | 470 |  | 1 867 |  | 26 337 |  |  |
+| Formation continue | 1 | 321 |  | 704 |  | 2 025 |  |  |
+| Soutien | 2 | 898 |  | 1 832 | 1 169 | 5 899 |  |  |
+| Totaux | 28 | 689 |  | 4 403 | 1 169 | 34 261 |  |  |
+| Exécution 2007 |  |  |  |  |  |  |  | (En milliers d’euros) |
+| › Destination |  | Personnel |  | Fonctionnement |  | Investissement |  | Totaux |
+| › Formation initiale |  |  | 26 349 |  | 1 737 |  | 0 | 28 086 |
+| › Formation continue |  |  | 1 334 |  | 691 |  | 0 | 2 025 |
+| › Soutien |  |  | 3 019 |  | 1 735 | 851 |  | 5 605 |
+| Totaux |  |  | 30 702 |  | 4 163 | 851 |  | 35 716 |
 <!-- /tableau -->
 
 La répartition par nature des dépenses des opérateurs a été effectuée à partir de la nomenclature budgétaire et comptable des établissements. Les dépenses ont été ventilées par destination à partir des éléments de comptabilité analytique des IRA. Par convention, les dépenses non directement imputables de manière primaire sur les destinations « formation initiale » ou « formation continue » ont été affectées à une destination « soutien ». Tel est le cas, en particulier, pour la totalité des dépenses d’investissement. Les charges de personnels représentent 86 % des dépenses des opérateurs.

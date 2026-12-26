@@ -1408,17 +1408,17 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN 
 <!-- tableau id=p041-t172 pages=41 -->
 03 – Reconnaissance envers le monde combattant
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 812 332 430 | 812 332 430 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 65 716 169 | 65 716 169 | 0 |  | 0 |
-| › Subventions pour charges de service public | 65 716 169 | 65 716 169 | 0 |  | 0 |
-| › Dépenses d’investissement | 650 000 | 650 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 650 000 | 650 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 745 966 261 | 745 966 261 | 0 |  | 0 |
-| › Transferts aux ménages | 745 606 261 | 745 606 261 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 360 000 | 360 000 | 0 |  | 0 |
-| Total | 812 332 430 | 812 332 430 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 812 332 430 | 812 332 430 | 0 | 0 |
+| › Dépenses de fonctionnement | 65 716 169 | 65 716 169 | 0 | 0 |
+| › Subventions pour charges de service public | 65 716 169 | 65 716 169 | 0 | 0 |
+| › Dépenses d’investissement | 650 000 | 650 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 650 000 | 650 000 | 0 | 0 |
+| › Dépenses d’intervention | 745 966 261 | 745 966 261 | 0 | 0 |
+| › Transferts aux ménages | 745 606 261 | 745 606 261 | 0 | 0 |
+| › Transferts aux autres collectivités | 360 000 | 360 000 | 0 | 0 |
+| Total | 812 332 430 | 812 332 430 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION
@@ -2877,19 +2877,19 @@ Conformément à la convention cadre conclue entre l’ONaCVG et la DSAF le 27 f
 <!-- tableau id=p079-t227 pages=79 -->
 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 37 193 583 | 37 193 583 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 382 063 | 382 063 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 382 063 | 382 063 | 0 |  | 0 |
-| › Dépenses d’intervention | 36 811 520 | 36 811 520 | 0 |  | 0 |
-| › Transferts aux ménages | 36 811 520 | 36 811 520 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 1 589 256 | 1 589 256 | 0 |  | 0 |
-| › Dépenses de personnel | 1 589 256 | 1 589 256 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 100 488 | 1 100 488 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 471 168 | 471 168 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 17 600 | 17 600 | 0 |  | 0 |
-| Total | 38 782 839 | 38 782 839 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 37 193 583 | 37 193 583 | 0 | 0 |
+| › Dépenses de fonctionnement | 382 063 | 382 063 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 382 063 | 382 063 | 0 | 0 |
+| › Dépenses d’intervention | 36 811 520 | 36 811 520 | 0 | 0 |
+| › Transferts aux ménages | 36 811 520 | 36 811 520 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 1 589 256 | 1 589 256 | 0 | 0 |
+| › Dépenses de personnel | 1 589 256 | 1 589 256 | 0 | 0 |
+| › Rémunérations d’activité | 1 100 488 | 1 100 488 | 0 | 0 |
+| › Cotisations et contributions sociales | 471 168 | 471 168 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 17 600 | 17 600 | 0 | 0 |
+| Total | 38 782 839 | 38 782 839 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action recouvre les dispositifs mis en place par les décrets de 2024 et 2000 :
@@ -2953,14 +2953,14 @@ Les montants demandés sont en légère diminution par rapport aux crédits fix�
 <!-- tableau id=p081-t450 pages=81 -->
 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 46 571 220 | 46 571 220 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 82 821 | 82 821 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 82 821 | 82 821 | 0 |  | 0 |
-| › Dépenses d’intervention | 46 488 399 | 46 488 399 | 0 |  | 0 |
-| › Transferts aux ménages | 46 488 399 | 46 488 399 | 0 |  | 0 |
-| Total | 46 571 220 | 46 571 220 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 46 571 220 | 46 571 220 | 0 | 0 |
+| › Dépenses de fonctionnement | 82 821 | 82 821 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 82 821 | 82 821 | 0 | 0 |
+| › Dépenses d’intervention | 46 488 399 | 46 488 399 | 0 | 0 |
+| › Transferts aux ménages | 46 488 399 | 46 488 399 | 0 | 0 |
+| Total | 46 571 220 | 46 571 220 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne la mise en œuvre du décret n° 2004-751 du 27 juillet 2004 modifié qui prévoit une aide financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Seconde Guerre mondiale. Ce dispositif prévoit l’indemnisation de toute personne dont le père ou la mère, de nationalité française ou étrangère, a été déporté, à partir du territoire national, durant l’Occupation dans les conditions prévues aux articles L. 272 et L. 286 du code des pensions militaires d’invalidité et des victimes de la guerre (CPMIVG).

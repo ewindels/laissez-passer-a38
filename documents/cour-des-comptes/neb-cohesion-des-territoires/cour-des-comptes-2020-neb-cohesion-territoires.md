@@ -1013,22 +1013,22 @@ Les projections présentées par la DHUP pour les années 2021 et 2022 se basent
 <!-- tableau id=p049-t194 pages=49 -->
 Tableau n° 8 : Prévisions de recettes et de dépenses du FNAL 2020-2022
 
-|  | En M€ | En M€ |  | 2020 |  | 2021 |  | 2022 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévisions sur les prestations |  | APL | 7 280 |  | 7 009 |  | 6 966 |  |
-| › |  | ALS | 5 342 |  | 5 077 |  | 4 966 |  |
-| › |  | ALF | 3 989 |  | 3 690 |  | 3 587 |  |
-| › |  | Total Prestations | 16 611 |  | 15 776 |  | 15 519 |  |
-| › |  | dont frais de gestion (2%) | 332 |  | 316 |  | 310 |  |
-| › |  | Prestations frais de gestion compris | 16 943 |  | 16 092 |  | 15 829 |  |
-| Total de dépenses |  |  |  | 16 943 |  | 16 092 |  | 15 829 |
-| › Recettes |  | Recettes employeurs | -2 439 |  | -2 567 |  | -2 626 |  |
-| › |  | Taxe sur les bureaux | -116 |  | -69 |  | -69 |  |
-| › |  | Surtaxe sur les plus-values immobilières | -43 |  | -43 |  | -43 |  |
-| › |  | PEEC | -500 |  | -1000 |  |  |  |
-| › |  | Total de recettes | -3 098 |  | -3 679 |  | -2 738 |  |
-| Dotation budgétaire (réserve levée et y compris crédits votés en LFR) |  |  |  | -13 880 |  | -12 427 |  | -12 589 |
-| Besoin de financement du FNAL (hors dette) |  |  |  | -35 |  | -14 |  | 502 |
+|  | En M€ |  | 2020 |  | 2021 |  | 2022 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prévisions sur les prestations | APL | 7 280 |  | 7 009 |  | 6 966 |  |
+| › | ALS | 5 342 |  | 5 077 |  | 4 966 |  |
+| › | ALF | 3 989 |  | 3 690 |  | 3 587 |  |
+| › | Total Prestations | 16 611 |  | 15 776 |  | 15 519 |  |
+| › | dont frais de gestion (2%) | 332 |  | 316 |  | 310 |  |
+| › | Prestations frais de gestion compris | 16 943 |  | 16 092 |  | 15 829 |  |
+| Total de dépenses |  |  | 16 943 |  | 16 092 |  | 15 829 |
+| › Recettes | Recettes employeurs | -2 439 |  | -2 567 |  | -2 626 |  |
+| › | Taxe sur les bureaux | -116 |  | -69 |  | -69 |  |
+| › | Surtaxe sur les plus-values immobilières | -43 |  | -43 |  | -43 |  |
+| › | PEEC | -500 |  | -1000 |  |  |  |
+| › | Total de recettes | -3 098 |  | -3 679 |  | -2 738 |  |
+| Dotation budgétaire (réserve levée et y compris crédits votés en LFR) |  |  | -13 880 |  | -12 427 |  | -12 589 |
+| Besoin de financement du FNAL (hors dette) |  |  | -35 |  | -14 |  | 502 |
 <!-- /tableau -->
 
 Source : DHUP
@@ -1569,18 +1569,18 @@ L’exécution 2020 s’établit à 2 434 M€ en CP, soit 355,8 M€ de plus qu
 <!-- tableau id=p070-t206 pages=70 -->
 Tableau n° 14 : Évolution des crédits inscrits en LFI et exécutés du programme 177 en 2019 et 2020 (en M€)
 
-| ACTIVITES | ACTIVITES | LFI | LFI | Exécution | Exécution | LFI 2019 | LFI 2019 | Exécution 2019 | Exécution 2019 | LFI 2020 | LFI 2020 | Exécution 2020 | Exécution 2020 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Allocation et dépenses d'aide sociales |  |  | 33 |  | 36 |  | 32 |  | 74 |  | 32 |  | 34 |
-| Action de prévention et accès aux droits |  |  | 18 |  | 20 |  | 13 |  | 26 |  | 18 |  | 21 |
-| Total Prévention de l'exclusion (action 11) |  |  | 50 |  | 56 |  | 45 |  | 100 |  | 50 |  | 55 |
-| Veille sociale |  |  | 127 |  | 146 |  | 135 |  | 157 |  | 148 |  | 222 |
-| Hébergement d'urgence |  |  | 827 |  | 938 |  | 751 |  | 885 |  | 785 |  | 1 152 |
-| CHRS |  |  | 627 |  | 639 |  | 624 |  | 636 |  | 631 |  | 644 |
-| Logement adapté |  |  | 314 |  | 311 |  | 327 |  | 327 |  | 368 |  | 351 |
-| Total Hébergement et logement adapté (action 12) |  |  | 1 894 |  | 2 034 |  | 1 837 |  | 2 004 |  | 1 932 |  | 2 368 |
-| Conduite et animation des politiques de l'hébergement et de l'inclusion sociale (action 14) |  |  | 9 |  | 10 |  | 9 |  | 11 |  | 9 |  | 11 |
-|  | Programme 177 (total) |  | 1 954 |  | 2 100 |  | 1 891 |  | 2 116 |  | 1 991 |  | 2 434 |
+| ACTIVITES | ACTIVITES | LFI | Exécution | LFI 2019 | Exécution 2019 | LFI 2020 | Exécution 2020 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Allocation et dépenses d'aide sociales |  | 33 | 36 | 32 | 74 | 32 | 34 |
+| Action de prévention et accès aux droits |  | 18 | 20 | 13 | 26 | 18 | 21 |
+| Total Prévention de l'exclusion (action 11) |  | 50 | 56 | 45 | 100 | 50 | 55 |
+| Veille sociale |  | 127 | 146 | 135 | 157 | 148 | 222 |
+| Hébergement d'urgence |  | 827 | 938 | 751 | 885 | 785 | 1 152 |
+| CHRS |  | 627 | 639 | 624 | 636 | 631 | 644 |
+| Logement adapté |  | 314 | 311 | 327 | 327 | 368 | 351 |
+| Total Hébergement et logement adapté (action 12) |  | 1 894 | 2 034 | 1 837 | 2 004 | 1 932 | 2 368 |
+| Conduite et animation des politiques de l'hébergement et de l'inclusion sociale (action 14) |  | 9 | 10 | 9 | 11 | 9 | 11 |
+|  | Programme 177 (total) | 1 954 | 2 100 | 1 891 | 2 116 | 1 991 | 2 434 |
 <!-- /tableau -->
 
 Source : DGCS, périmètres courants
@@ -2767,15 +2767,15 @@ Annexe n° 6 : Sources de financement (en €) de l’action 10 – Guyane du pr
 <!-- tableau id=p120-t298 pages=120 -->
 Tableau n° 29 : Répartition des crédits du programme 162 par thématique pour le financement de la transition écologique
 
-|  | CP en M€ | CP en M€ | Exé. 2018 | Crédits budgétaires | Crédits budgétaires › LFI 2019 | Crédits budgétaires › PLF 2020 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Chapitre 1 L'énergie et le climat |  | 1-1 Transport |  | 0,00 | 0,20 | 0,35 |
-| Chapitre 2 L'eau, l'air et le sol |  | 2-1 Protection de la ressource en eau |  | 2,45 | 2,12 | 3,25 |
-| Chapitre 3 La biodiversité |  | 3-2 Outils au service de la préservation de la biodiversité |  | 1,55 | 0,95 | 1,72 |
-| Chapitre 4 La protection des espaces naturels |  | 4-1 Protection des espaces naturels terrestres et des paysages |  | 0,08 | 0,31 | 0,23 |
-| › |  | 4-2 Protection des espèces et des espaces maritimes |  | 3,78 | 0,40 | 0,00 |
-| Chapitre 5 La prévention des risques et des déchets |  | 5-1 Prévention des risques naturels et hydrauliques |  | 0,52 | 0,13 | 1,18 |
-| Total Programme 162 |  |  |  | 8,38 | 4,11 | 6,73 |
+|  | CP en M€ | Exé. 2018 | Crédits budgétaires | Crédits budgétaires › LFI 2019 | Crédits budgétaires › PLF 2020 |
+| --- | --- | --- | --- | --- | --- |
+| Chapitre 1 L'énergie et le climat | 1-1 Transport |  | 0,00 | 0,20 | 0,35 |
+| Chapitre 2 L'eau, l'air et le sol | 2-1 Protection de la ressource en eau |  | 2,45 | 2,12 | 3,25 |
+| Chapitre 3 La biodiversité | 3-2 Outils au service de la préservation de la biodiversité |  | 1,55 | 0,95 | 1,72 |
+| Chapitre 4 La protection des espaces naturels | 4-1 Protection des espaces naturels terrestres et des paysages |  | 0,08 | 0,31 | 0,23 |
+| › | 4-2 Protection des espèces et des espaces maritimes |  | 3,78 | 0,40 | 0,00 |
+| Chapitre 5 La prévention des risques et des déchets | 5-1 Prévention des risques naturels et hydrauliques |  | 0,52 | 0,13 | 1,18 |
+| Total Programme 162 |  |  | 8,38 | 4,11 | 6,73 |
 <!-- /tableau -->
 
 Source : DMAT, contribution transmise au MTES en vue de la constitution du jaune budgétaire

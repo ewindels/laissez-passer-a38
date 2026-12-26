@@ -335,20 +335,20 @@ Par ailleurs, il a été décidé de doter la DRIEETS IDF d’une enveloppe de 2
 <!-- tableau id=p022-t107 pages=22 -->
 Chapitre 6 : Le ministère de l’Europe et des affaires étrangères
 
-| En M€ | En M€ › Ministère de l'Europe et des affaires étrangères | Exécution 2022 › AE | Exécution 2022 › AE | CP | CP | LFI 2023 › AE | LFI 2023 › AE | CP | CP | PLF 2024 › AE | PLF 2024 › AE | CP | CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Mission Action extérieure de l'Etat |  | 8,02 |  | 8,02 |  | 6,17 |  | 6,17 |  | 6,14 |  | 6,14 |
-| Programme 185 "Diplomatie culturelle et d'influence" |  |  | 8,02 |  | 8,02 |  | 6,17 |  | 6,17 |  | 6,14 |  | 6,14 |
-| Action 1: Appui au réseau |  |  | 0,03 |  | 0,03 |  | 0,03 |  | 0,03 |  | 0,00 |  | 0,00 |
-| Action 6: Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" |  |  | 0,19 |  | 0,19 |  | 0,29 |  | 0,29 |  | 0,29 |  | 0,29 |
-| Action 7: Diplomatie économique et attractivité |  |  | 7,80 |  | 7,80 |  | 5,85 |  | 5,85 |  | 5,85 |  | 5,85 |
-|  | Mission Aide publique au développement |  | 6,13 |  | 3,55 |  | 49,50 |  | 4,00 |  | 16,95 |  | 1,90 |
-| Programme 209: "Solidarité à l'égard des pays en développement" |  |  | 6,13 |  | 3,55 |  | 49,50 |  | 4,00 |  | 16,95 |  | 1,90 |
-| › Action 2: Coopération bilatérale* |  |  | 6,03 |  | 3,45 |  | 49,14 |  | 3,64 |  | 16,95 |  | 1,90 |
-| › Action 5: Coopération multilatérale |  |  | 0,10 |  | 0,10 |  | 0,36 |  | 0,36 |  | 0,00 |  | 0,00 |
-|  | Total |  | 14,15 |  | 11,57 |  | 55,67 |  | 10,17 |  | 23,09 |  | 8,04 |
-| Dont T2 |  |  | 0,19 |  | 0,19 |  | 0,29 |  | 0,29 |  | 0,29 |  | 0,29 |
-| Dont HT2 |  |  | 13,96 |  | 11,38 |  | 55,39 |  | 9,89 |  | 22,80 |  | 7,75 |
+| En M€ | En M€ › Ministère de l'Europe et des affaires étrangères | Exécution 2022 › AE | CP | LFI 2023 › AE | CP | PLF 2024 › AE | CP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Mission Action extérieure de l'Etat | 8,02 | 8,02 | 6,17 | 6,17 | 6,14 | 6,14 |
+| Programme 185 "Diplomatie culturelle et d'influence" |  | 8,02 | 8,02 | 6,17 | 6,17 | 6,14 | 6,14 |
+| Action 1: Appui au réseau |  | 0,03 | 0,03 | 0,03 | 0,03 | 0,00 | 0,00 |
+| Action 6: Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" |  | 0,19 | 0,19 | 0,29 | 0,29 | 0,29 | 0,29 |
+| Action 7: Diplomatie économique et attractivité |  | 7,80 | 7,80 | 5,85 | 5,85 | 5,85 | 5,85 |
+|  | Mission Aide publique au développement | 6,13 | 3,55 | 49,50 | 4,00 | 16,95 | 1,90 |
+| Programme 209: "Solidarité à l'égard des pays en développement" |  | 6,13 | 3,55 | 49,50 | 4,00 | 16,95 | 1,90 |
+| › Action 2: Coopération bilatérale* |  | 6,03 | 3,45 | 49,14 | 3,64 | 16,95 | 1,90 |
+| › Action 5: Coopération multilatérale |  | 0,10 | 0,10 | 0,36 | 0,36 | 0,00 | 0,00 |
+|  | Total | 14,15 | 11,57 | 55,67 | 10,17 | 23,09 | 8,04 |
+| Dont T2 |  | 0,19 | 0,19 | 0,29 | 0,29 | 0,29 | 0,29 |
+| Dont HT2 |  | 13,96 | 11,38 | 55,39 | 9,89 | 22,80 | 7,75 |
 
 * le montant des CP décaissés d'un certain nombre de projets engagés en 2023 et les années antérieures n'est pas connu à ce jour, ce qui impacte les CP renseignés en 2023 et 2024.
 <!-- /tableau -->

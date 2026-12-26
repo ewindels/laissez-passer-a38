@@ -8651,25 +8651,25 @@ Il est prévu que ces mesures s’appliquent au recouvrement des cotisations due
 <!-- tableau id=p229-t294 pages=229 -->
 En application de l’article L. 751-1 du code de la sécurité sociale, les salariés agricoles dans les départements d'outre-mer relèvent du régime général.
 
-| Modalités d’application dans les départements et régions d’outre-mer : | Modalités d’application dans les départements et régions d’outre-mer : | Modalités d’application dans les départements et régions d’outre-mer : |
-| --- | --- | --- |
-|  | Guadeloupe | NON |
-|  | Guyane | Idem |
-|  | Martinique | Idem |
-|  | Réunion | Idem |
-|  | Mayotte | Idem |
+| Modalités d’application dans les départements et régions d’outre-mer : | Modalités d’application dans les départements et régions d’outre-mer : |
+| --- | --- |
+| Guadeloupe | NON |
+| Guyane | Idem |
+| Martinique | Idem |
+| Réunion | Idem |
+| Mayotte | Idem |
 <!-- /tableau -->
 
 <!-- tableau id=p229-t378 pages=229 -->
-| Application éventuelle dans les collectivités d’outre-mer : | Application éventuelle dans les collectivités d’outre-mer : | Application éventuelle dans les collectivités d’outre-mer : |
-| --- | --- | --- |
-|  | Saint-Barthélemy | NON |
-|  | Saint-Martin | Idem |
-|  | Saint-Pierre-et-Miquelon | Idem |
-|  | Wallis et Futuna | Idem |
-|  | Polynésie française | Idem |
-|  | Nouvelle-Calédonie | Idem |
-|  | Terres australes et antarctiques françaises | Idem |
+| Application éventuelle dans les collectivités d’outre-mer : | Application éventuelle dans les collectivités d’outre-mer : |
+| --- | --- |
+| Saint-Barthélemy | NON |
+| Saint-Martin | Idem |
+| Saint-Pierre-et-Miquelon | Idem |
+| Wallis et Futuna | Idem |
+| Polynésie française | Idem |
+| Nouvelle-Calédonie | Idem |
+| Terres australes et antarctiques françaises | Idem |
 <!-- /tableau -->
 
 ##### 4. Impact de la disposition envisagée

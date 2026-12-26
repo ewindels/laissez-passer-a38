@@ -337,19 +337,19 @@ En dépit des risques encourus en termes de soutenabilité autant sur les dépen
 <!-- tableau id=p019-t174 pages=19 -->
 Ouverture des crédits de la mission APAFAR en AE et en CP au cours de l’exercice 2011 (M€)
 
-| AE › Mission APAFAR | LFI › Total | LFI › Dont titre 2 | LFI › Dont titre 2 | Reports › Total | Reports › Dont titre 2 | LFR › Total | LFR › Dont titre 2 | Mouvements administratifs en gestion › Total | Mouvements administratifs en gestion › Dont titre 2 | Fonds de concours et attributions de produits › Total | Fonds de concours et attributions de produits › Dont titre 2 | Crédits ouverts (hors fdC tardifs) › Total | Crédits ouverts (hors fdC tardifs) › Dont titre 2 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 149 | 359,84 |  |  | 3,17 |  | -12,67 |  | 0,00 |  | 0,41 |  | 350,75 |  |
-| 154 | 1 974,27 |  |  | 5,16 |  | 11,01 |  | -2,00 |  | 5,04 |  | 1 993,48 |  |
-| 206 | 504,85 |  | 270,22 | 33,54 |  | -7,70 |  | 4,43 | 4,70 | 11,58 |  | 546,70 | 274,92 |
-| 215 | 744,36 |  | 651,94 | 13,82 |  | -4,59 | -0,54 | -2,30 | -1,12 | 7,20 | 0,28 | 758,49 | 650,57 |
-| Total | 3 583,32 |  | 922,17 | 55,69 | 0,00 | -13,95 | -0,54 | 0,13 | 3,58 | 24,23 | 0,28 | 3 649,42 | 925,49 |
-| CP |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 149 | 371,02 |  |  | 1,55 |  | -13,19 |  | 0,00 |  | 0,41 |  | 359,79 |  |
-| › 154 | 2 030,79 |  |  | 59,08 |  | 17,89 |  | -2,00 |  | 5,04 |  | 2 110,80 |  |
-| › 206 | 509,48 |  | 270,22 | 32,00 |  | -11,02 |  | 4,43 | 4,70 | 12,10 |  | 546,99 | 274,92 |
-| › 215 | 757,85 |  | 651,94 | 4,14 |  | -5,24 | -0,54 | -2,30 | -1,12 | 7,71 | 0,28 | 762,14 | 650,57 |
-| Total | 3 669,13 |  | 922,17 | 96,77 | 0,00 | -11,56 | -0,54 | 0,13 | 3,58 | 25,26 | 0,28 | 3 779,72 | 925,49 |
+| AE › Mission APAFAR | LFI › Total | LFI › Dont titre 2 | Reports › Total | Reports › Dont titre 2 | LFR › Total | LFR › Dont titre 2 | Mouvements administratifs en gestion › Total | Mouvements administratifs en gestion › Dont titre 2 | Fonds de concours et attributions de produits › Total | Fonds de concours et attributions de produits › Dont titre 2 | Crédits ouverts (hors fdC tardifs) › Total | Crédits ouverts (hors fdC tardifs) › Dont titre 2 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 149 | 359,84 |  | 3,17 |  | -12,67 |  | 0,00 |  | 0,41 |  | 350,75 |  |
+| 154 | 1 974,27 |  | 5,16 |  | 11,01 |  | -2,00 |  | 5,04 |  | 1 993,48 |  |
+| 206 | 504,85 | 270,22 | 33,54 |  | -7,70 |  | 4,43 | 4,70 | 11,58 |  | 546,70 | 274,92 |
+| 215 | 744,36 | 651,94 | 13,82 |  | -4,59 | -0,54 | -2,30 | -1,12 | 7,20 | 0,28 | 758,49 | 650,57 |
+| Total | 3 583,32 | 922,17 | 55,69 | 0,00 | -13,95 | -0,54 | 0,13 | 3,58 | 24,23 | 0,28 | 3 649,42 | 925,49 |
+| CP |  |  |  |  |  |  |  |  |  |  |  |  |
+| › 149 | 371,02 |  | 1,55 |  | -13,19 |  | 0,00 |  | 0,41 |  | 359,79 |  |
+| › 154 | 2 030,79 |  | 59,08 |  | 17,89 |  | -2,00 |  | 5,04 |  | 2 110,80 |  |
+| › 206 | 509,48 | 270,22 | 32,00 |  | -11,02 |  | 4,43 | 4,70 | 12,10 |  | 546,99 | 274,92 |
+| › 215 | 757,85 | 651,94 | 4,14 |  | -5,24 | -0,54 | -2,30 | -1,12 | 7,71 | 0,28 | 762,14 | 650,57 |
+| Total | 3 669,13 | 922,17 | 96,77 | 0,00 | -11,56 | -0,54 | 0,13 | 3,58 | 25,26 | 0,28 | 3 779,72 | 925,49 |
 <!-- /tableau -->
 
 Source : Cour des comptes.
@@ -758,21 +758,21 @@ Les opérateurs pour lesquels aucun schéma d’emplois n’avait été fixé po
 ##### Evolution du plafond d’emplois des opérateurs (ETP)
 
 <!-- tableau id=p039-t266 pages=39 -->
-| Opérateurs | Plafond 2010 | Plafond 2010 | Plafond 2011 | 2011/2010 › En ETP | 2011/2010 › En % |
-| --- | --- | --- | --- | --- | --- |
-| Agence BIO |  | 14 | 14 | 0 | 0,0 % |
-| Ansès |  | 1 237 | 1 298 | 61 | 4,9 % |
-| ASP |  | 2 009 | 1 949 | -60 | -3,0 % |
-| CNPF63 |  | 384 | 384 | 0 | 0,0 % |
-| FAM |  | 1 305 | 1 252 | -53 | -4,1 % |
-| IFCE |  | 1 054 | 1 005 | -49 | -4,6 % |
-| IFN |  | 190 | 187 | -3 | -1,6 % |
-| INFOMA64 |  | 7 | 7 | 0 | 0,0 % |
-| INAO65 |  | 269 | 265 | -4 | -1,5 % |
-| ODEADOM |  | 40 | 40 | 0 | 0,0 % |
-| ONF |  | 10 021 | 9 863 | -158 | -1,6 % |
-| GIP PULVES |  | 4 | 4 | 0 | 0,0 % |
-| Total |  | 16 534 | 16 268 | -266 | -1,6 % |
+| Opérateurs | Plafond 2010 | Plafond 2011 | 2011/2010 › En ETP | 2011/2010 › En % |
+| --- | --- | --- | --- | --- |
+| Agence BIO | 14 | 14 | 0 | 0,0 % |
+| Ansès | 1 237 | 1 298 | 61 | 4,9 % |
+| ASP | 2 009 | 1 949 | -60 | -3,0 % |
+| CNPF63 | 384 | 384 | 0 | 0,0 % |
+| FAM | 1 305 | 1 252 | -53 | -4,1 % |
+| IFCE | 1 054 | 1 005 | -49 | -4,6 % |
+| IFN | 190 | 187 | -3 | -1,6 % |
+| INFOMA64 | 7 | 7 | 0 | 0,0 % |
+| INAO65 | 269 | 265 | -4 | -1,5 % |
+| ODEADOM | 40 | 40 | 0 | 0,0 % |
+| ONF | 10 021 | 9 863 | -158 | -1,6 % |
+| GIP PULVES | 4 | 4 | 0 | 0,0 % |
+| Total | 16 534 | 16 268 | -266 | -1,6 % |
 <!-- /tableau -->
 
 Source : projets annuels de performance 2012 et rapport annuel de performance 2010
@@ -825,20 +825,20 @@ Le MAAPRAT explique les hausses constatées : « concernant FAM, l'augmentation 
 <!-- tableau id=p041-t197 pages=41 -->
 Evolution des crédits de fonctionnement des opérateurs
 
-| Fonctionnement hors charges décaissables en M€ | BP 2010 | BP 2010 | Exécution 2010 | Exécution 2010 | BP 2011 | BP 2011 | Evolution 10-11 | Evolution 10-11 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agence Bio |  | 1,29 |  | 1,93 |  | 1,11 |  | -14 % |
-| Ansès |  | 47,30 |  | 40,53 |  | 42,98 |  | -9 % |
-| ASP |  | 77,99 |  | 76,19 |  | 73,18 |  | -6 % |
-| CNPF |  | 8,83 |  | 8,75 |  | 8,75 |  | -1 % |
-| FAM |  | 34,59 |  | 43,22 |  | 37,85 |  | 9 % |
-| GIP France Haras | Sans objet |  |  |  |  | 27,73 |  | - |
-| IFCE |  | 26,41 |  | 24,72 |  | 23,58 |  | -11 % |
-| IFN |  | 2,74 |  | 2,70 |  | 2,60 |  | -5 % |
-| INFOMA |  | 1,42 |  | 1,21 |  | 1,43 |  | 1 % |
-| INAO |  | 5,34 |  | 5,55 |  | 4,57 |  | -15 % |
-| ODEADOM |  | 1,60 |  | 1,48 |  | 1,51 |  | -6 % |
-| ONF |  | 233,77 |  | 228,43 |  | 260,51 |  | 11 % |
+| Fonctionnement hors charges décaissables en M€ | BP 2010 | BP 2010 | Exécution 2010 | BP 2011 | Evolution 10-11 |
+| --- | --- | --- | --- | --- | --- |
+| Agence Bio |  | 1,29 | 1,93 | 1,11 | -14 % |
+| Ansès |  | 47,30 | 40,53 | 42,98 | -9 % |
+| ASP |  | 77,99 | 76,19 | 73,18 | -6 % |
+| CNPF |  | 8,83 | 8,75 | 8,75 | -1 % |
+| FAM |  | 34,59 | 43,22 | 37,85 | 9 % |
+| GIP France Haras | Sans objet |  |  | 27,73 | - |
+| IFCE |  | 26,41 | 24,72 | 23,58 | -11 % |
+| IFN |  | 2,74 | 2,70 | 2,60 | -5 % |
+| INFOMA |  | 1,42 | 1,21 | 1,43 | 1 % |
+| INAO |  | 5,34 | 5,55 | 4,57 | -15 % |
+| ODEADOM |  | 1,60 | 1,48 | 1,51 | -6 % |
+| ONF |  | 233,77 | 228,43 | 260,51 | 11 % |
 <!-- /tableau -->
 
 Source : PAP 2011 et 2012, RAP 2010, BP 2011 opérateurs, MAAPRAT.

@@ -159,24 +159,24 @@ Au-delà de la réduction de la dotation, la présidence de la République s’i
 Ces résultats ont pu être obtenus et seront confortés en 2015 en s’appuyant sur trois leviers : un dialogue de gestion budgétaire associant tous les acteurs, un contrôle de gestion adapté qui permet de mesurer et renforcer l’efficience des prestations et activités de la présidence de la République, un élargissement du recours aux procédures d’appel d’offre.
 
 <!-- tableau id=p012-t573 pages=12 -->
-|  |  | Budget 2013 | Budget 2013 | Budget 2014 | Budget 2015 | Budget 2015 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 Charges de personnel |  |  | 65 650 792 | 67 610 000 |  | 67 500 000 |
-| › Mis à disposition |  |  | 55 446 687 | 56 758 824 |  | 56 686 500 |
-| › Contractuels |  |  | 10 204 105 | 10 851 176 |  | 10 813 500 |
-| 2 Charges de fonctionnement courant |  |  | 17 641 360 | 17 925 200 |  | 18 721 126 |
-| › Approvisionnement |  |  | 4 053 000 | 4 250 881 |  | 4 400 126 |
-| › Prestations extérieures |  |  | 4 260 760 | 4 468 785 |  | 4 621 000 |
-| › Autres services extérieurs |  |  | 5 125 300 | 5 375 534 |  | 5 200 000 |
-| › Impôts et taxes |  |  | 220 000 | 230 000 |  | 200 000 |
-| › Dotation aux amortissements et provisions |  |  | 3 982 300 | 3 600 000 |  | 4 300 000 |
-| 3 Déplacements |  |  | 18 199 300 | 16 000 000 |  | 14 328 874 |
-| › Diplomatiques |  |  | 7 202 700 | 6 675 650 |  | 5 835 607 |
-| › Hors diplomatiques |  |  | 3 536 900 | 2 237 635 |  | 1 944 534 |
-| › Avions ETEC |  |  | 7 459 700 | 7 086 715 |  | 6 548 733 |
-| 4 Charges exceptionnelles |  |  | 320 000 | 0 |  | 0 |
-| 5 Équipements et travaux |  |  | 3 621 800 | 4 000 000 |  | 4 000 000 |
-|  | TOTAL DES CHARGES |  | 105 433 252 | 105 535 200 |  | 104 550 000 |
+|  |  | Budget 2013 | Budget 2014 | Budget 2015 |
+| --- | --- | --- | --- | --- |
+| 1 Charges de personnel |  | 65 650 792 | 67 610 000 | 67 500 000 |
+| › Mis à disposition |  | 55 446 687 | 56 758 824 | 56 686 500 |
+| › Contractuels |  | 10 204 105 | 10 851 176 | 10 813 500 |
+| 2 Charges de fonctionnement courant |  | 17 641 360 | 17 925 200 | 18 721 126 |
+| › Approvisionnement |  | 4 053 000 | 4 250 881 | 4 400 126 |
+| › Prestations extérieures |  | 4 260 760 | 4 468 785 | 4 621 000 |
+| › Autres services extérieurs |  | 5 125 300 | 5 375 534 | 5 200 000 |
+| › Impôts et taxes |  | 220 000 | 230 000 | 200 000 |
+| › Dotation aux amortissements et provisions |  | 3 982 300 | 3 600 000 | 4 300 000 |
+| 3 Déplacements |  | 18 199 300 | 16 000 000 | 14 328 874 |
+| › Diplomatiques |  | 7 202 700 | 6 675 650 | 5 835 607 |
+| › Hors diplomatiques |  | 3 536 900 | 2 237 635 | 1 944 534 |
+| › Avions ETEC |  | 7 459 700 | 7 086 715 | 6 548 733 |
+| 4 Charges exceptionnelles |  | 320 000 | 0 | 0 |
+| 5 Équipements et travaux |  | 3 621 800 | 4 000 000 | 4 000 000 |
+|  | TOTAL DES CHARGES | 105 433 252 | 105 535 200 | 104 550 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

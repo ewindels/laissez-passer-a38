@@ -119,13 +119,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration territoriale |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 1.740.378.870 |  | 1.586.615.255 |  | 30.384 |  |
-| › Vie politique, cultuelle et associative |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 153.515.384 |  | 151.315.384 |  | 1.495 |  |
-| › | Conduite et pilotage des politiques de |  | Ministre de l’intérieur et de | 663.025.456 |  | 475.343.108 |  | 3.638 |  |
-| › | l’intérieur |  | l’aménagement du territoire |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 2.556.919.710 |  | 2.213.273.747 |  | 35.517 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration territoriale |  | Ministre de l’intérieur et de l’aménagement du territoire | 1.740.378.870 |  | 1.586.615.255 |  | 30.384 |  |
+| › Vie politique, cultuelle et associative |  | Ministre de l’intérieur et de l’aménagement du territoire | 153.515.384 |  | 151.315.384 |  | 1.495 |  |
+| › | Conduite et pilotage des politiques de | Ministre de l’intérieur et de | 663.025.456 |  | 475.343.108 |  | 3.638 |  |
+| › | l’intérieur | l’aménagement du territoire |  |  |  |  |  |  |
+|  | Totaux |  |  | 2.556.919.710 |  | 2.213.273.747 |  | 35.517 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1543,11 +1543,11 @@ Programme national d’équipement  (titre 5) (en millions d’euros)
 <!-- tableau id=p036-t268 pages=36 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.740.378.870 |  | 1.551.010.254 |  | 189.368.616 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 58.403.400 |  | 35.605.001 |  | 22.798.399 |
-|  | Total pour le programme | 1.798.782.270 |  | 1.586.615.255 |  | 212.167.015 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.740.378.870 |  | 1.551.010.254 | 189.368.616 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 58.403.400 |  | 35.605.001 | 22.798.399 |
+|  | Total pour le programme | 1.798.782.270 |  | 1.586.615.255 | 212.167.015 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1625,14 +1625,14 @@ L’INTÉRIEUR
 <!-- tableau id=p038-t106 pages=38 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Coordination de la sécurité des personnes et des biens |  |  | 235.309.869 | \+8.927.220 | \+86.238.400 |  | 330.475.489 |
-| Garantie de l’identité et de la nationalité, délivrance de titres |  |  | 618.616.107 | \+23.633.620 | \+68.591.278 |  | 710.841.005 |
-| Contrôle de légalité et conseil aux collectivités territoriales |  |  | 197.995.525 | \+7.600.453 | \+22.058.608 |  | 227.654.586 |
-| Pilotage territorial des politiques gouvernementales |  |  | 478.068.235 | \+16.464.226 | \+47.783.723 |  | 542.316.184 |
-| Animation du réseau des préfectures |  |  | 56.625.519 | -56.625.519 |  |  | 0 |
-|  | Total |  | 1.586.615.255 | 0 | \+224.672.009 |  | 1.811.287.264 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Coordination de la sécurité des personnes et des biens |  | 235.309.869 | \+8.927.220 | \+86.238.400 | 330.475.489 |
+| Garantie de l’identité et de la nationalité, délivrance de titres |  | 618.616.107 | \+23.633.620 | \+68.591.278 | 710.841.005 |
+| Contrôle de légalité et conseil aux collectivités territoriales |  | 197.995.525 | \+7.600.453 | \+22.058.608 | 227.654.586 |
+| Pilotage territorial des politiques gouvernementales |  | 478.068.235 | \+16.464.226 | \+47.783.723 | 542.316.184 |
+| Animation du réseau des préfectures |  | 56.625.519 | -56.625.519 |  | 0 |
+|  | Total | 1.586.615.255 | 0 | \+224.672.009 | 1.811.287.264 |
 <!-- /tableau -->
 
 Ventilation des crédits de pilotage, de soutien et/ou de polyvalence vers (+) ou en
@@ -2149,13 +2149,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p052-t483 pages=52 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Hauts fonctionnaires |  |  | 1 | 1 |  | 0 | 123.500 |
-| Personnels administratifs |  |  | 63 | 63 |  | 0 | 3.318.985 |
-| Personnels techniques |  |  | 2 | 2 |  | 0 | 155.923 |
-| Personnels des cultes |  |  | 1.429 | 1.429 |  | 0 | 52.855.536 |
-|  | Total |  | 1.495 | 1.495 |  | 0 | 56.453.944 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hauts fonctionnaires |  |  | 1 | 1 | 0 | 123.500 |
+| Personnels administratifs |  |  | 63 | 63 | 0 | 3.318.985 |
+| Personnels techniques |  |  | 2 | 2 | 0 | 155.923 |
+| Personnels des cultes |  |  | 1.429 | 1.429 | 0 | 52.855.536 |
+|  | Total |  | 1.495 | 1.495 | 0 | 56.453.944 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -2515,11 +2515,11 @@ Les principales échéances sont les suivantes :
 <!-- tableau id=p060-t404 pages=60 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 153.515.384 |  | 151.315.384 |  | 2.200.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 153.515.384 |  | 151.315.384 |  | 2.200.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 153.515.384 |  | 151.315.384 | 2.200.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 153.515.384 |  | 151.315.384 | 2.200.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2593,14 +2593,14 @@ L’INTÉRIEUR
 <!-- tableau id=p062-t106 pages=62 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Financement des partis |  |  | 73.479.408 |  |  |  | 73.479.408 |
-| Organisation des élections |  |  | 18.161.800 | \+1.218.501 |  |  | 19.380.301 |
-| Commission nationale des comptes de campagne et des financements politiques |  |  | 3.021.990 |  |  |  | 3.021.990 |
-| Cultes |  |  | 54.215.185 | \+731.100 | \+2.689.023 |  | 57.635.308 |
-| Vie associative et soutien |  |  | 2.437.001 | -1.949.601 | \+34.642 |  | 522.042 |
-|  | Total |  | 151.315.384 | 0 | \+2.723.665 |  | 154.039.049 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Financement des partis |  | 73.479.408 |  |  | 73.479.408 |
+| Organisation des élections |  | 18.161.800 | \+1.218.501 |  | 19.380.301 |
+| Commission nationale des comptes de campagne et des financements politiques |  | 3.021.990 |  |  | 3.021.990 |
+| Cultes |  | 54.215.185 | \+731.100 | \+2.689.023 | 57.635.308 |
+| Vie associative et soutien |  | 2.437.001 | -1.949.601 | \+34.642 | 522.042 |
+|  | Total | 151.315.384 | 0 | \+2.723.665 | 154.039.049 |
 <!-- /tableau -->
 
 <!-- tableau id=p062-t288 pages=62 -->
@@ -4181,11 +4181,11 @@ Enfin, les crédits de fonctionnement courant de la direction des libertés publ
 <!-- tableau id=p096-t272 pages=96 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 663.025.456 |  | 463.369.081 |  | 199.656.375 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 13.616.000 |  | 11.974.027 |  | 1.641.973 |
-|  | Total pour le programme | 676.641.456 |  | 475.343.108 |  | 201.298.348 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 663.025.456 |  | 463.369.081 | 199.656.375 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 13.616.000 |  | 11.974.027 | 1.641.973 |
+|  | Total pour le programme | 676.641.456 |  | 475.343.108 | 201.298.348 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -4472,16 +4472,16 @@ POLICE NATIONALE
 <!-- tableau id=p101-t120 pages=101 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| État-major |  |  | 21.542.642 |  | -19.469.784 |  | 2.072.858 |
-| Expertise, audit, prévision, études |  |  | 17.144.914 |  | -17.144.914 |  | 0 |
-| Système d’information et de communication |  |  | 145.035.182 |  | -145.035.182 |  | 0 |
-| Fonction soutien de gestion des ressources humaines |  |  | 130.911.941 |  | -130.911.941 |  | 0 |
-| Affaires financières et immobilières |  |  | 60.431.507 |  | -60.431.507 |  | 0 |
-| Conseil juridique et traitement du contentieux |  |  | 82.396.922 |  | -82.396.922 |  | 0 |
-| Libertés publiques |  |  | 17.880.000 |  | -17.880.000 |  | 0 |
-|  | Total |  | 475.343.108 |  | -473.270.250 |  | 2.072.858 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| État-major |  | 21.542.642 |  | -19.469.784 | 2.072.858 |
+| Expertise, audit, prévision, études |  | 17.144.914 |  | -17.144.914 | 0 |
+| Système d’information et de communication |  | 145.035.182 |  | -145.035.182 | 0 |
+| Fonction soutien de gestion des ressources humaines |  | 130.911.941 |  | -130.911.941 | 0 |
+| Affaires financières et immobilières |  | 60.431.507 |  | -60.431.507 | 0 |
+| Conseil juridique et traitement du contentieux |  | 82.396.922 |  | -82.396.922 | 0 |
+| Libertés publiques |  | 17.880.000 |  | -17.880.000 | 0 |
+|  | Total | 475.343.108 |  | -473.270.250 | 2.072.858 |
 <!-- /tableau -->
 
 <!-- tableau id=p101-t341 pages=101 -->

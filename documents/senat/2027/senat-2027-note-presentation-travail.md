@@ -657,23 +657,23 @@ En comparant les prévisions pour 2027 au réalisé en 2025, les moyens apparais
 <!-- tableau id=p031-t150 pages=31 unite="(en millions d’euros, en EPTP et en pourcentage)" -->
 et les dernières exécutions connues
 
-|  |  | 2024 | 2024 › Prévu | 2024 | 2024 › Réalisé | 2025 › Prévu | 2025 | 2025 › Réalisé | 2027 | 2027 | 2027 › Prévu | Évolution PLF 2027 / réalisé 2025 › M € |  | Évolution PLF 2027 / réalisé 2025 | Évolution PLF 2027 / réalisé 2025 › % |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ateliers et chantiers d’insertion (ACI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Crédits (CP) |  |  | 1 053,2 | 982,6 |  | 986,2 | 884,6 |  |  | 948,1 |  | 63,5 |  |  |  | 7,2 % |
-| › Effectifs |  |  | 42 257 | 38 815 |  | 39 152 | 38 560 |  |  | 36 155 |  | - 2 405 |  |  |  | - 6,2 % |
-| Associations intermédiaires (AI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Crédits (CP) |  |  | 30,4 | 24,6 |  | 29,2 | 20,2 |  |  | 22,3 |  | 2,1 |  |  |  | 10,4 % |
-| › Effectifs |  |  | 18 027 | 13 546 |  | 13 478 | 12 804 |  |  | 12 691 |  | - 113 |  |  |  | - 0,9 % |
-| Entreprises d’insertion (EI) et entreprises de travail temporaire d’insertion (ETTI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Crédits (CP) |  |  | 360,0 | 306,4 |  | 360,9 | 284,7 |  |  | 297,8 |  | 13,1 |  |  |  | 4,6 % |
-| › Effectifs |  |  | 37 955 | 30 767 |  | 30 408 | 29 328 |  |  | 29 043 |  | - 285 |  |  |  | - 1,0 % |
-| Entreprises d’insertion par le travail indépendant (EITI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Crédits (CP) |  |  | 13,0 | 11,2 |  | 12,8 | 9,9 |  |  | 0,0 |  | - | 9,9 | - 100,0 % |  |  |
-| › Effectifs |  |  | 1 988 | 1 486 |  | 1 873 | 1 740 |  |  | 0 |  | - 1 740,0 |  | - 100,0 % |  |  |
-| TOTAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Crédits (CP) |  | 1 456,6 |  | 1 324,8 | 1 389,1 |  | 1 199,4 |  |  | 1 268,2 | 68,8 |  |  |  | 5,7 % |
-| › | Effectifs |  | 100 227 |  | 84 614 | 84 911 |  | 82 432 |  |  | 77 889 | - 4 543 |  |  |  | - 5,5 % |
+|  |  | 2024 | 2024 › Prévu | 2024 | 2024 › Réalisé | 2025 › Prévu | 2025 | 2025 › Réalisé | 2027 | 2027 › Prévu | Évolution PLF 2027 / réalisé 2025 › M € |  | Évolution PLF 2027 / réalisé 2025 | Évolution PLF 2027 / réalisé 2025 › % |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ateliers et chantiers d’insertion (ACI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Crédits (CP) |  |  | 1 053,2 | 982,6 |  | 986,2 | 884,6 |  | 948,1 |  | 63,5 |  |  |  | 7,2 % |
+| › Effectifs |  |  | 42 257 | 38 815 |  | 39 152 | 38 560 |  | 36 155 |  | - 2 405 |  |  |  | - 6,2 % |
+| Associations intermédiaires (AI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Crédits (CP) |  |  | 30,4 | 24,6 |  | 29,2 | 20,2 |  | 22,3 |  | 2,1 |  |  |  | 10,4 % |
+| › Effectifs |  |  | 18 027 | 13 546 |  | 13 478 | 12 804 |  | 12 691 |  | - 113 |  |  |  | - 0,9 % |
+| Entreprises d’insertion (EI) et entreprises de travail temporaire d’insertion (ETTI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Crédits (CP) |  |  | 360,0 | 306,4 |  | 360,9 | 284,7 |  | 297,8 |  | 13,1 |  |  |  | 4,6 % |
+| › Effectifs |  |  | 37 955 | 30 767 |  | 30 408 | 29 328 |  | 29 043 |  | - 285 |  |  |  | - 1,0 % |
+| Entreprises d’insertion par le travail indépendant (EITI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Crédits (CP) |  |  | 13,0 | 11,2 |  | 12,8 | 9,9 |  | 0,0 |  | - | 9,9 | - 100,0 % |  |  |
+| › Effectifs |  |  | 1 988 | 1 486 |  | 1 873 | 1 740 |  | 0 |  | - 1 740,0 |  | - 100,0 % |  |  |
+| TOTAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › | Crédits (CP) |  | 1 456,6 |  | 1 324,8 | 1 389,1 |  | 1 199,4 |  | 1 268,2 | 68,8 |  |  |  | 5,7 % |
+| › | Effectifs |  | 100 227 |  | 84 614 | 84 911 |  | 82 432 |  | 77 889 | - 4 543 |  |  |  | - 5,5 % |
 <!-- /tableau -->
 
 Source : commission des finances du Sénat, d’après les documents budgétaires et la note d’exécution budgétaire 2025

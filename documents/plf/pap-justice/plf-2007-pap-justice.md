@@ -113,14 +113,14 @@ Analyse des coûts du programme et des actions 231
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Justice judiciaire |  | Garde des sceaux, ministre de la justice |  | 2 721 720 108 |  | 2 605 867 321 |  | 30 301 |
-|  | Administration pénitentiaire |  | Garde des sceaux, ministre de la justice |  | 2 869 257 498 |  | 2 246 007 498 |  | 31 297 |
-|  | Protection judiciaire de la jeunesse |  | Garde des sceaux, ministre de la justice |  | 820 600 781 |  | 798 996 125 |  | 8 806 |
-|  | Accès au droit et à la justice |  | Garde des sceaux, ministre de la justice |  | 369 456 877 |  | 338 480 591 |  |  |
-|  | Conduite et pilotage de la politique de la justice et organismes rattachés | Garde des sceaux, ministre de la justice |  | 321 285 278 |  | 281 801 612 |  | 1 619 |  |
-|  | Totaux |  |  |  | 7 102 320 542 |  | 6 271 153 147 |  | 72 023 |
+| Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Justice judiciaire |  | Garde des sceaux, ministre de la justice |  | 2 721 720 108 |  | 2 605 867 321 |  | 30 301 |
+| Administration pénitentiaire |  | Garde des sceaux, ministre de la justice |  | 2 869 257 498 |  | 2 246 007 498 |  | 31 297 |
+| Protection judiciaire de la jeunesse |  | Garde des sceaux, ministre de la justice |  | 820 600 781 |  | 798 996 125 |  | 8 806 |
+| Accès au droit et à la justice |  | Garde des sceaux, ministre de la justice |  | 369 456 877 |  | 338 480 591 |  |  |
+| Conduite et pilotage de la politique de la justice et organismes rattachés | Garde des sceaux, ministre de la justice |  | 321 285 278 |  | 281 801 612 |  | 1 619 |  |
+| Totaux |  |  |  | 7 102 320 542 |  | 6 271 153 147 |  | 72 023 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

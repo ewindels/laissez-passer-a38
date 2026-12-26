@@ -1213,30 +1213,30 @@ Le montant des autorisations d’engagement engagées sur le budget général au
 <!-- tableau id=p051-t188 pages=51 -->
 1
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | (en euros) |
-|  | Action extérieure de l'État |  | 2 716 558 139,16 |  |  |  | 112 915 311,15 |
-| › | - Action de la France en Europe et dans le monde |  | 1 605 087 408,74 |  |  |  | 108 986 706,44 |
-| › | - Diplomatie culturelle et d'influence |  | 739 407 312,28 |  |  |  | 1 468 704,86 |
-| › | - Français à l'étranger et affaires consulaires |  | 368 832 338,51 |  |  |  | 2 169 907,48 |
-| › | - Présidence française du G20 et du G8 |  | 3 231 079,63 |  |  |  | 289 992,37 |
-|  | Administration générale et territoriale de l'État | 2 714 699 189,78 |  |  |  | 23 162 336,43 |  |
-|  | - Administration territoriale |  | 1 698 729 996,83 |  |  |  | 15 035 074,35 |
-|  | - Vie politique, cultuelle et associative |  | 359 403 867,60 |  |  |  | 5 988 994,53 |
-|  | - Conduite et pilotage des politiques de l'intérieur |  | 656 565 325,35 |  |  |  | 2 138 267,55 |
-| Agriculture, pêche, alimentation, forêt et affaires rurales |  |  | 3 721 425 575,22 |  |  |  | 6 043 043,67 |
-| - Économie et développement durable de l'agriculture, de la pêche et des territoires - Forêt - Sécurité et qualité sanitaires de l'alimentation - Conduite et pilotage des politiques de l'agriculture |  | 2 081 920 438,99 338 112 846,88 543 281 123,33 758 111 166,02 |  |  |  | 2 284 208,16 37 098,75 314 854,97 3 406 881,79 |  |
-| › Aide publique au développement |  |  | 2 526 860 435,52 |  |  |  | 50 256 659,52 |
-| - Aide économique et financière au développement - Solidarité à l'égard des pays en développement - Développement solidaire et migrations |  | 679 034 162,18 1 843 460 299,20 4 365 974,14 |  |  |  | 6 144 748,82 27 950 803,84 16 161 106,86 |  |
-| › Anciens combattants, mémoire et liens avec la Nation |  |  | 3 133 981 313,97 |  |  |  | 13 572 807,39 |
-| › | - Liens entre la nation et son armée |  | 122 782 753,77 |  |  |  | 5 161 982,57 |
-| › | - Reconnaissance et réparation en faveur du monde combattant |  | 2 909 776 980,72 |  |  |  | 1 865 716,30 |
-| › | - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale |  | 101 421 579,48 |  |  |  | 6 545 108,52 |
-| › | Conseil et contrôle de l'État |  | 592 949 227,75 |  |  |  | 9 524 698,45 |
-| ›› | - Conseil d'État et autres juridictions administratives |  | 347 750 245,85 |  |  |  | 3 532 793,20 |
-| ›› | - Conseil économique, social et environnemental |  | 38 988 602,50 |  |  |  |  |
-| ›› | - Cour des comptes juridictions financières et autres |  | 206 210 379,40 |  |  |  | 5 991 905,25 |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | (en euros) |
+|  | Action extérieure de l'État |  | 2 716 558 139,16 |  |  | 112 915 311,15 |
+| › | - Action de la France en Europe et dans le monde |  | 1 605 087 408,74 |  |  | 108 986 706,44 |
+| › | - Diplomatie culturelle et d'influence |  | 739 407 312,28 |  |  | 1 468 704,86 |
+| › | - Français à l'étranger et affaires consulaires |  | 368 832 338,51 |  |  | 2 169 907,48 |
+| › | - Présidence française du G20 et du G8 |  | 3 231 079,63 |  |  | 289 992,37 |
+|  | Administration générale et territoriale de l'État | 2 714 699 189,78 |  |  | 23 162 336,43 |  |
+|  | - Administration territoriale |  | 1 698 729 996,83 |  |  | 15 035 074,35 |
+|  | - Vie politique, cultuelle et associative |  | 359 403 867,60 |  |  | 5 988 994,53 |
+|  | - Conduite et pilotage des politiques de l'intérieur |  | 656 565 325,35 |  |  | 2 138 267,55 |
+| Agriculture, pêche, alimentation, forêt et affaires rurales |  |  | 3 721 425 575,22 |  |  | 6 043 043,67 |
+| - Économie et développement durable de l'agriculture, de la pêche et des territoires - Forêt - Sécurité et qualité sanitaires de l'alimentation - Conduite et pilotage des politiques de l'agriculture |  | 2 081 920 438,99 338 112 846,88 543 281 123,33 758 111 166,02 |  |  | 2 284 208,16 37 098,75 314 854,97 3 406 881,79 |  |
+| › Aide publique au développement |  |  | 2 526 860 435,52 |  |  | 50 256 659,52 |
+| - Aide économique et financière au développement - Solidarité à l'égard des pays en développement - Développement solidaire et migrations |  | 679 034 162,18 1 843 460 299,20 4 365 974,14 |  |  | 6 144 748,82 27 950 803,84 16 161 106,86 |  |
+| › Anciens combattants, mémoire et liens avec la Nation |  |  | 3 133 981 313,97 |  |  | 13 572 807,39 |
+| › | - Liens entre la nation et son armée |  | 122 782 753,77 |  |  | 5 161 982,57 |
+| › | - Reconnaissance et réparation en faveur du monde combattant |  | 2 909 776 980,72 |  |  | 1 865 716,30 |
+| › | - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale |  | 101 421 579,48 |  |  | 6 545 108,52 |
+| › | Conseil et contrôle de l'État |  | 592 949 227,75 |  |  | 9 524 698,45 |
+| ›› | - Conseil d'État et autres juridictions administratives |  | 347 750 245,85 |  |  | 3 532 793,20 |
+| ›› | - Conseil économique, social et environnemental |  | 38 988 602,50 |  |  |  |
+| ›› | - Cour des comptes juridictions financières et autres |  | 206 210 379,40 |  |  | 5 991 905,25 |
 <!-- /tableau -->
 
 2
@@ -1781,27 +1781,27 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- entete-page: 68 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p068-t088 pages=68 -->
-| Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Majorationsdu découvert › (en euros) |
-| --- | --- | --- | --- | --- | --- |
-| Comptes de commerce |  |  |  |  |  |
-| - Approvisionnement des armées en produits pétroliers |  | 760 398 908,99 |  | 683 390 797,72 |  |
-| - Cantine et travail des détenus dans le cadre pénitentiaire |  | 158 236 087,70 |  | 159 356 968,19 | - |
-| - Couverture des risques financiers de l'État |  | 1 160 255 352,33 |  | 1 160 255 352,32 | - |
-| - Exploitations industrielles des ateliers aéronautiques de l'État |  | 623 412 851,77 |  | 523 044 127,35 | - |
-| - Gestion de la dette et de la trésorerie de l'État |  | 49 253 428 510,30 |  | 49 560 594 928,61 | - |
-| - Gestion des actifs carbones de l'État |  | 119 144 388,86 |  | 47 634 900,00 | - |
-| - Lancement de certains matériels aéronautiques et de certains matériels |  |  |  |  |  |
-| d'armement complexes |  | 5 321 750,00 |  | 8 435 823,57 | - |
-| - Liquidation d'établissements publics de l'État et liquidations diverses |  |  |  |  | - |
-| - Opérations commerciales des domaines |  | 39 372 086,09 |  | 60 289 068,94 | - |
-| - Régie industrielle des établissements pénitentiaires |  | 22 641 003,70 |  | 23 157 591,47 | - |
-| - Renouvellement des concessions hydrauliques |  | 972 940,00 |  |  | - |
-| Total des comptes de commerce |  | 52 143 183 879,74 |  | 52 226 159 558,17 |  |
-| Comptes d'opérations monétaires |  |  |  |  |  |
-| - Emission des monnaies métalliques |  | 188 559 254,43 |  | 247 697 342,33 |  |
-| - Opérations avec le Fonds monétaire international |  | 2 382 830 907,00 |  | 1 913 860 425,78 | 8 037 459 025,18 |
-| - Pertes et bénéfices de change |  | 28 387 793,61 |  | 38 025 205,34 |  |
-| Total des comptes d'opérations monétaires |  | 2 599 777 955,04 |  | 2 199 582 973,45 | 8 037 459 025,18 |
+| Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Majorationsdu découvert › (en euros) |
+| --- | --- | --- | --- |
+| Comptes de commerce |  |  |  |
+| - Approvisionnement des armées en produits pétroliers | 760 398 908,99 | 683 390 797,72 |  |
+| - Cantine et travail des détenus dans le cadre pénitentiaire | 158 236 087,70 | 159 356 968,19 | - |
+| - Couverture des risques financiers de l'État | 1 160 255 352,33 | 1 160 255 352,32 | - |
+| - Exploitations industrielles des ateliers aéronautiques de l'État | 623 412 851,77 | 523 044 127,35 | - |
+| - Gestion de la dette et de la trésorerie de l'État | 49 253 428 510,30 | 49 560 594 928,61 | - |
+| - Gestion des actifs carbones de l'État | 119 144 388,86 | 47 634 900,00 | - |
+| - Lancement de certains matériels aéronautiques et de certains matériels |  |  |  |
+| d'armement complexes | 5 321 750,00 | 8 435 823,57 | - |
+| - Liquidation d'établissements publics de l'État et liquidations diverses |  |  | - |
+| - Opérations commerciales des domaines | 39 372 086,09 | 60 289 068,94 | - |
+| - Régie industrielle des établissements pénitentiaires | 22 641 003,70 | 23 157 591,47 | - |
+| - Renouvellement des concessions hydrauliques | 972 940,00 |  | - |
+| Total des comptes de commerce | 52 143 183 879,74 | 52 226 159 558,17 |  |
+| Comptes d'opérations monétaires |  |  |  |
+| - Emission des monnaies métalliques | 188 559 254,43 | 247 697 342,33 |  |
+| - Opérations avec le Fonds monétaire international | 2 382 830 907,00 | 1 913 860 425,78 | 8 037 459 025,18 |
+| - Pertes et bénéfices de change | 28 387 793,61 | 38 025 205,34 |  |
+| Total des comptes d'opérations monétaires | 2 599 777 955,04 | 2 199 582 973,45 | 8 037 459 025,18 |
 <!-- /tableau -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2013 sont arrêtés, à la date du 31 décembre 2012, aux sommes ci-après :

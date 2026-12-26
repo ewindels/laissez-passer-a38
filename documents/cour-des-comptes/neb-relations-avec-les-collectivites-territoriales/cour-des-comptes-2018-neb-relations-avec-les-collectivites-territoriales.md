@@ -446,16 +446,16 @@ En 2018, la consommation du programme a fortement diminué en AE (une baisse de 
 <!-- tableau id=p024-t510 pages=24 -->
 Tableau n° 4 : Comparaison LPFP-exécution 2016
 
-| En CP (Md€) | 2018 | 2018 |
-| --- | --- | --- |
-| Norme LPFP (a) |  | 3,66 |
-| Périmètre et transferts 2017 et 2018 (b) |  | 0,00 |
-| Norme LPFP format 2018 (I=a+b) |  | 3,66 |
-| Exécution 2018 (c ) |  | 3,57 |
-| Fonds de concours et attribution de produits (d) |  | 0,00 |
-| Contribution de la mission au CAS pensions (e) |  | 0,00 |
-| Exécution 2018 hors fonds de concours et pensions (II = c-d-e) |  | 3,57 |
-| Écart Exécution-LPFP (III=I-II) |  | 0,09 |
+| En CP (Md€) | 2018 |
+| --- | --- |
+| Norme LPFP (a) | 3,66 |
+| Périmètre et transferts 2017 et 2018 (b) | 0,00 |
+| Norme LPFP format 2018 (I=a+b) | 3,66 |
+| Exécution 2018 (c ) | 3,57 |
+| Fonds de concours et attribution de produits (d) | 0,00 |
+| Contribution de la mission au CAS pensions (e) | 0,00 |
+| Exécution 2018 hors fonds de concours et pensions (II = c-d-e) | 3,57 |
+| Écart Exécution-LPFP (III=I-II) | 0,09 |
 <!-- /tableau -->
 
 Source : DGCL

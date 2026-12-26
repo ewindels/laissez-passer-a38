@@ -4726,20 +4726,20 @@ Son action est relayée au niveau régional par des cellules régionales avoirs 
 <!-- tableau id=p129-t221 pages=129 -->
 Ci-dessous, l’approche statistique de la cellule nationale des avoirs criminels de la DGGN s’agissant de la délinquance en matière de travail illégal au niveau national.
 
-| Travail illégal en France métropolitaine | Total |  | 2018 | 2018 | 2018 |  |  | Total Index | Total Index | 2019 |  |  |  | Total Index › 93, | Total Index › 94, 95 |  | 2020 |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Index | Index 93 |  |  | Index 94 | Index | 95 | 93, 94, 95 |  | Index 93 | Index 94 | Index |  | 95 |  | Index 93 |  | Index 94 |  | Index |
-|  | 93, 94, 95 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 95 |
-| Faits constatés | 4599 | 4157 |  |  | 391 | 51 |  |  | 4309 | 3833 | 441 |  | 35 |  | 3761 |  | 3231 | 491 |  | 39 |
-| Faits élucidés | 4489 | 4141 |  |  | 287 | 61 |  |  | 4378 | 3938 | 398 |  | 42 |  | 3683 |  | 3245 | 401 |  | 37 |
-| Mis en cause | 3850 | 3655 |  |  | 157 | 38 |  |  | 3614 | 3400 | 189 |  | 25 |  | 2893 |  | 2707 | 162 |  | 24 |
-| Travail illégal en outre-mer |  | 2018 |  |  |  |  |  |  |  | 2019 |  |  |  |  |  |  | 2020 |  |  |  |
-|  | Total |  |  |  |  |  | Total |  |  |  |  |  |  | Total |  |  |  |  |  |  |
-|  | Index |  |  |  |  |  | Index |  |  |  |  |  |  | Index |  |  |  |  |  |  |
-|  | 93, 94, 95 | Index 93 |  | Index 94 |  | Index 95 | 93, 94, 95 |  | Index 93 | Index 94 | Index 95 |  | 93, 94, 95 |  | Index 93 |  | Index | 94 | Index 95 |  |
-| Faits constatés | 512 | 492 |  |  | 19 | 1 | 493 |  | 465 | 28 | 0 |  |  | 390 | 369 |  | 19 |  |  | 2 |
-| Faits élucidés | 479 | 460 |  |  | 17 | 2 | 506 |  | 479 | 26 | 1 |  |  | 393 | 376 |  | 15 |  |  | 2 |
-| Mis en cause | 443 | 428 |  |  | 14 | 1 | 452 |  | 436 | 15 | 1 |  |  | 324 | 317 |  | 6 |  |  | 1 |
+| Travail illégal en France métropolitaine | Total |  | 2018 | 2018 |  |  | Total Index | Total Index | 2019 |  |  |  | Total Index › 93, | Total Index › 94, 95 |  | 2020 |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Index | Index 93 |  | Index 94 | Index | 95 | 93, 94, 95 |  | Index 93 | Index 94 | Index |  | 95 |  | Index 93 |  | Index 94 |  | Index |
+|  | 93, 94, 95 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 95 |
+| Faits constatés | 4599 | 4157 |  | 391 | 51 |  |  | 4309 | 3833 | 441 |  | 35 |  | 3761 |  | 3231 | 491 |  | 39 |
+| Faits élucidés | 4489 | 4141 |  | 287 | 61 |  |  | 4378 | 3938 | 398 |  | 42 |  | 3683 |  | 3245 | 401 |  | 37 |
+| Mis en cause | 3850 | 3655 |  | 157 | 38 |  |  | 3614 | 3400 | 189 |  | 25 |  | 2893 |  | 2707 | 162 |  | 24 |
+| Travail illégal en outre-mer |  | 2018 |  |  |  |  |  |  | 2019 |  |  |  |  |  |  | 2020 |  |  |  |
+|  | Total |  |  |  |  | Total |  |  |  |  |  |  | Total |  |  |  |  |  |  |
+|  | Index |  |  |  |  | Index |  |  |  |  |  |  | Index |  |  |  |  |  |  |
+|  | 93, 94, 95 | Index 93 | Index 94 |  | Index 95 | 93, 94, 95 |  | Index 93 | Index 94 | Index 95 |  | 93, 94, 95 |  | Index 93 |  | Index | 94 | Index 95 |  |
+| Faits constatés | 512 | 492 |  | 19 | 1 | 493 |  | 465 | 28 | 0 |  |  | 390 | 369 |  | 19 |  |  | 2 |
+| Faits élucidés | 479 | 460 |  | 17 | 2 | 506 |  | 479 | 26 | 1 |  |  | 393 | 376 |  | 15 |  |  | 2 |
+| Mis en cause | 443 | 428 |  | 14 | 1 | 452 |  | 436 | 15 | 1 |  |  | 324 | 317 |  | 6 |  |  | 1 |
 <!-- /tableau -->
 
 ### b) L’OCLTI

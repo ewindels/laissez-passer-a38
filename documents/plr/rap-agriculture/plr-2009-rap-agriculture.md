@@ -2111,10 +2111,10 @@ Ces crédits ont été imputés par erreurs dans cette catégorie.
 <!-- tableau id=p065-t518 pages=65 -->
 DÉPENSES D’INVESTISSEMENT
 
-| Catégorie | Autorisations d’engagement › Prévision LFI |  | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI |  | Crédits de paiement | Crédits de paiement › Consommation |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses pour immobilisations corporelles de l’État |  | 500 000 |  | 446 380 |  | 500 000 |  |  | 141 443 |
-| Dépenses pour immobilisations incorporelles de l’État IMMOBILISATIONS CORPORELLES DE L’ÉTAT Hydraulique agricole : |  |  |  | 125 000 AE = 446 380 € AE = 446 380 € |  |  | 0 CP = 141 443 |  |  |
+| Catégorie | Autorisations d’engagement › Prévision LFI |  | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI |  | Crédits de paiement | Crédits de paiement › Consommation |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses pour immobilisations corporelles de l’État |  | 500 000 | 446 380 |  | 500 000 |  |  | 141 443 |
+| Dépenses pour immobilisations incorporelles de l’État IMMOBILISATIONS CORPORELLES DE L’ÉTAT Hydraulique agricole : |  |  | 125 000 AE = 446 380 € AE = 446 380 € |  |  | 0 CP = 141 443 |  |  |
 <!-- /tableau -->
 
 La consommation réelle est de 572 626 € en AE et de 597 626 € en CP. En effet, des retraits d’engagement sur exercices antérieurs diminuent artificiellement le montant de la consommation en AE. Par ailleurs, 125 000 € en AE et 456 183 € en CP n’ont pas été correctement imputés.
@@ -2409,10 +2409,10 @@ ACTION n° 15 : Moyens de mise en oeuvre des politiques publiques et gestion des
 <!-- tableau id=p072-t313 pages=72 -->
 DÉPENSES DE FONCTIONNEMENT
 
-| Catégorie | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation |  | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de fonctionnement autres que celles de personnel |  |  |  |  | 123 212 802 |  |  | 123 212 802 |
-| Subventions pour charges de service public DEPENSES DE FONCTIONNEMENT Refus d’apurement communautaire : |  |  | 253 663 549 |  | 254 219 549 253 663 549 254 232 743 AE = 123 212 802 € CP = 123 212 802 € AE = 123 212 802 € CP = 123 212 802 € |  |  |  |
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation |  | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de fonctionnement autres que celles de personnel |  |  | 123 212 802 |  |  | 123 212 802 |
+| Subventions pour charges de service public DEPENSES DE FONCTIONNEMENT Refus d’apurement communautaire : | 253 663 549 |  | 254 219 549 253 663 549 254 232 743 AE = 123 212 802 € CP = 123 212 802 € AE = 123 212 802 € CP = 123 212 802 € |  |  |  |
 <!-- /tableau -->
 
 Les dépenses effectuées sur cette ligne ont concerné :
@@ -6709,21 +6709,21 @@ LFI : 33 899 149 € en AE=CP Dont crédit Etat : 16 942 525 € en AE=CP Dont p
 En service déconcentré : 25 044 018 € en AE et 26 222 027 € en CP Les postes de dépenses correspondent à l’indemnisation des éleveurs dans le cadre d’abattage total ou partiel d’un troupeau suite à la reconnaissance par un expert d’un foyer d’une maladie réglementée par le code rural. Le tableau ci-dessous indique le montant des crédits de paiement délégués spécifiquement aux DRAAF sur leur demande en sus du montant programmé dans leur budget opérationnel de programme. En effet, au moment où est construite la programmation budgétaire initiale, il est impossible de prévoir l’endroit où peuvent apparaître des foyers de maladie réglementée. C’est pourquoi il est constitué une réserve nationale afin de faire face à ces dépenses.
 
 <!-- tableau id=p194-t256 pages=194 -->
-| Maladie | CP 2009 | CP 2009 |
-| --- | --- | --- |
-| Tuberculose bovine |  | 16 208 212 |
-| FCO (mortalités et euthanasies) |  | 9 214 321 |
-| Brucellose porcine |  | 281 713 |
-| FCO vaccination |  | 194 800 |
-| Pestes aviaires |  | 161 242 |
-| Anémie infectieuse des équidés |  | 63 445 |
-| Influenza aviaire |  | 51 378 |
-| Autres |  | 33 522 |
-| Trypanosomose |  | 7 419 |
-| Misère physiologique |  | 4 335 |
-| Loque américaine |  | 1 140 |
-| Hypodermose bovine |  | 500 |
-| Total |  | 26 222 027 |
+| Maladie | CP 2009 |
+| --- | --- |
+| Tuberculose bovine | 16 208 212 |
+| FCO (mortalités et euthanasies) | 9 214 321 |
+| Brucellose porcine | 281 713 |
+| FCO vaccination | 194 800 |
+| Pestes aviaires | 161 242 |
+| Anémie infectieuse des équidés | 63 445 |
+| Influenza aviaire | 51 378 |
+| Autres | 33 522 |
+| Trypanosomose | 7 419 |
+| Misère physiologique | 4 335 |
+| Loque américaine | 1 140 |
+| Hypodermose bovine | 500 |
+| Total | 26 222 027 |
 <!-- /tableau -->
 
 <!-- tableau id=p194-t465 pages=194 -->

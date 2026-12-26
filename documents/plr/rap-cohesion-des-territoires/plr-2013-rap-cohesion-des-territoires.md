@@ -4220,14 +4220,14 @@ Avertissement
 <!-- tableau id=p149-t174 pages=149 unite="(en milliers d’euros)" -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination › Prévision Consommation | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 9 678 |  |  | 7 665 |  |  | 429 920 |  |  | 663 |  | 447 926 |
-|  | CONSOLIDATION DES EMPLOIS | 9 270 DE L’OPÉRATEUR |  |  | 11 457 |  |  | 321 604 |  |  | 617 |  | 342 948 |
-|  |  | Réalisation 2012 |  |  | (1) | Prévision 2013 (2) |  |  |  | Réalisation 2013 |  |  |  |
-|  |  | ETP |  | ETPT |  |  | ETP | ETPT |  | ETP |  | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  | 119 |  |  | 119 |  | 120 | 120 |  | 119 |  | 119 |  |
-| - sous plafond |  | 119 |  |  | 119 |  | 120 | 120 |  | 119 |  | 119 |  |
+|  | Destination › Prévision Consommation | Personnel | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 9 678 |  | 7 665 |  |  | 429 920 |  | 663 |  | 447 926 |
+|  | CONSOLIDATION DES EMPLOIS | 9 270 DE L’OPÉRATEUR |  | 11 457 |  |  | 321 604 |  | 617 |  | 342 948 |
+|  |  | Réalisation 2012 |  | (1) | Prévision 2013 (2) |  |  | Réalisation 2013 |  |  |  |
+|  |  | ETP | ETPT |  |  | ETP | ETPT | ETP |  | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  | 119 |  | 119 |  | 120 | 120 | 119 |  | 119 |  |
+| - sous plafond |  | 119 |  | 119 |  | 120 | 120 | 119 |  | 119 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. Le budget de l’agence a été construit en 2013 avec un plafond stabilisé de 120 ETP, conformément au plafond assigné à l’Anah en LFI 2013. L’écart constaté avec les réalisations s’explique principalement par le report de réalisation de certains recrutements programmés et par les durées de vacance de poste, souvent plus importantes que prévues.

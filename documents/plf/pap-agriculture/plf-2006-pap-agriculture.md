@@ -127,13 +127,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Gestion durable de l’agriculture, de la pêche et développement rural | Ministre de l’agriculture et de la pêche |  | 2.382.003.367 |  | 1.474.651.777 |  | 7.942 |  |
-|  | Valorisation des produits, orientation et régulation des marchés | Ministre de l’agriculture et de la pêche |  | 1.191.273.168 |  | 741.413.908 |  | 0 |  |
-|  | Forêt |  | Ministre de l’agriculture et de la pêche |  | 294.560.930 |  | 303.398.906 |  |  |
-|  | Conduite et pilotage des politiques de l’agriculture | Ministre de l’agriculture et de la pêche |  | 461.789.421 |  | 431.992.210 |  | 5.103 |  |
-|  | Totaux |  |  |  | 4.329.626.886 |  | 2.951.456.801 |  | 13.045 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Gestion durable de l’agriculture, de la pêche et développement rural | Ministre de l’agriculture et de la pêche |  | 2.382.003.367 |  | 1.474.651.777 |  | 7.942 |  |
+| Valorisation des produits, orientation et régulation des marchés | Ministre de l’agriculture et de la pêche |  | 1.191.273.168 |  | 741.413.908 |  | 0 |  |
+| Forêt |  | Ministre de l’agriculture et de la pêche |  | 294.560.930 |  | 303.398.906 |  |  |
+| Conduite et pilotage des politiques de l’agriculture | Ministre de l’agriculture et de la pêche |  | 461.789.421 |  | 431.992.210 |  | 5.103 |  |
+| Totaux |  |  |  | 4.329.626.886 |  | 2.951.456.801 |  | 13.045 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1156,14 +1156,14 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p028-t564 pages=28 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| A administratifs |  |  | 371 | 402 |  | \+31 | 32.210.164 |
-| A techniques |  |  | 1.434 | 1.455 |  | \+21 | 103.222.081 |
-| B et C administratifs |  |  | 4.059 | 3.905 |  | -154 | 142.977.154 |
-| B et C techniques |  |  | 2.180 | 2.177 |  | -3 | 104.475.230 |
-| Enseignants |  |  | 3 | 3 |  | 0 | 176.375 |
-|  | Total |  | 8.047 | 7.942 |  | -105 | 383.061.004 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| A administratifs |  |  | 371 | 402 | \+31 | 32.210.164 |
+| A techniques |  |  | 1.434 | 1.455 | \+21 | 103.222.081 |
+| B et C administratifs |  |  | 4.059 | 3.905 | -154 | 142.977.154 |
+| B et C techniques |  |  | 2.180 | 2.177 | -3 | 104.475.230 |
+| Enseignants |  |  | 3 | 3 | 0 | 176.375 |
+|  | Total |  | 8.047 | 7.942 | -105 | 383.061.004 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -2167,11 +2167,11 @@ Ces crédits sont destinés à être versés par le CNASEA aux ODASEA (organisme
 <!-- tableau id=p047-t523 pages=47 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.382.003.367 |  | 945.158.026 |  | 1.436.845.341 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.049.595.285 |  | 529.493.751 |  | 520.101.534 |
-|  | Total pour le programme | 3.431.598.652 |  | 1.474.651.777 |  | 1.956.946.875 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.382.003.367 |  | 945.158.026 | 1.436.845.341 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.049.595.285 |  | 529.493.751 | 520.101.534 |
+|  | Total pour le programme | 3.431.598.652 |  | 1.474.651.777 | 1.956.946.875 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2256,12 +2256,12 @@ L’office assure :
 <!-- tableau id=p049-t489 pages=49 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 06 : gestion durable de la pêche |  | 0 |  | 9 920 000 |  | 0 |  |  | 8 500 000 | 7 380 000 |  | 7 380 000 |  |
-| › Subventions pour charges de service public |  | 0 |  | 9 920 000 |  | 0 |  |  | 3 700 000 | 3 700 000 |  | 3 700 000 |  |
-| › Transfert ou dotations |  | 0 |  | 0 |  | 0 |  |  | 4 800 000 | 3 680 000 |  | 3 680 000 |  |
-| Total |  | 0 |  | 9 920 000 |  | 0 |  |  | 8 500 000 | 7 380 000 |  | 7 380 000 |  |
+| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 06 : gestion durable de la pêche |  | 0 |  | 9 920 000 |  | 0 |  |  | 8 500 000 | 7 380 000 |  | 7 380 000 |
+| › Subventions pour charges de service public |  | 0 |  | 9 920 000 |  | 0 |  |  | 3 700 000 | 3 700 000 |  | 3 700 000 |
+| › Transfert ou dotations |  | 0 |  | 0 |  | 0 |  |  | 4 800 000 | 3 680 000 |  | 3 680 000 |
+| Total |  | 0 |  | 9 920 000 |  | 0 |  |  | 8 500 000 | 7 380 000 |  | 7 380 000 |
 <!-- /tableau -->
 
 #### Budget prévisionnel 2005
@@ -2714,16 +2714,16 @@ BIODIVERSITÉ
 <!-- tableau id=p056-t106 pages=56 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Soutien aux territoires et aux acteurs ruraux |  |  | 42.299.128 | \+170.485.210 | \+39.375.808 |  | 252.160.146 |
-| Politique du cheval |  |  | 48.564.346 |  | \+15.480.226 |  | 64.044.572 |
-| Appui au renouvellement des exploitations agricoles |  |  | 236.203.513 | \+35.681.032 | \+14.610.881 |  | 286.495.426 |
-| Modernisation des exploitations et maîtrise des pollutions |  |  | 139.218.698 | \+22.335.524 | \+5.762.591 |  | 167.316.813 |
-| Mesures agro-environnementales et territoriales |  |  | 499.573.165 | \+38.819.589 | \+36.111.259 |  | 574.504.013 |
-| Gestion durable des pêches maritimes et de l’aquaculture |  |  | 32.010.000 | 0 | \+41.593.484 |  | 73.603.484 |
-| Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt |  |  | 476.782.927 | -267.321.355 | -209.461.572 |  | 0 |
-|  | Total |  | 1.474.651.777 | 0 | -56.527.323 |  | 1.418.124.454 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Soutien aux territoires et aux acteurs ruraux |  | 42.299.128 | \+170.485.210 | \+39.375.808 | 252.160.146 |
+| Politique du cheval |  | 48.564.346 |  | \+15.480.226 | 64.044.572 |
+| Appui au renouvellement des exploitations agricoles |  | 236.203.513 | \+35.681.032 | \+14.610.881 | 286.495.426 |
+| Modernisation des exploitations et maîtrise des pollutions |  | 139.218.698 | \+22.335.524 | \+5.762.591 | 167.316.813 |
+| Mesures agro-environnementales et territoriales |  | 499.573.165 | \+38.819.589 | \+36.111.259 | 574.504.013 |
+| Gestion durable des pêches maritimes et de l’aquaculture |  | 32.010.000 | 0 | \+41.593.484 | 73.603.484 |
+| Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt |  | 476.782.927 | -267.321.355 | -209.461.572 | 0 |
+|  | Total | 1.474.651.777 | 0 | -56.527.323 | 1.418.124.454 |
 <!-- /tableau -->
 
 <!-- tableau id=p056-t374 pages=56 -->
@@ -3864,11 +3864,11 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- tableau id=p083-t236 pages=83 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.191.273.168 |  | 451.988.492 |  | 739.284.676 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 471.323.583 |  | 289.425.416 |  | 181.898.167 |
-|  | Total pour le programme | 1.662.596.751 |  | 741.413.908 |  | 921.182.843 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.191.273.168 |  | 451.988.492 | 739.284.676 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 471.323.583 |  | 289.425.416 | 181.898.167 |
+|  | Total pour le programme | 1.662.596.751 |  | 741.413.908 | 921.182.843 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -4271,13 +4271,13 @@ Gestion des aides nationales et communautaires
 <!-- tableau id=p092-t106 pages=92 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Adaptation des filières à l’évolution des marchés |  |  | 487.149.492 | -12.892.331 | \+42.049.344 |  | 516.306.505 |
-| Gestion des aléas de production |  |  | 55.110.361 | 0 | \+10.416.570 |  | 65.526.931 |
-| Promotion à l’international des produits et du modèle agroalimentaire français |  |  | 34.601.750 | \+1.892.424 | \+4.150.857 |  | 40.645.031 |
-| Gestion des aides nationales et communautaires |  |  | 164.552.305 | \+10.999.907 | \+90.434.063 |  | 265.986.275 |
-|  | Total |  | 741.413.908 | 0 | \+147.050.834 |  | 888.464.742 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Adaptation des filières à l’évolution des marchés |  | 487.149.492 | -12.892.331 | \+42.049.344 | 516.306.505 |
+| Gestion des aléas de production |  | 55.110.361 | 0 | \+10.416.570 | 65.526.931 |
+| Promotion à l’international des produits et du modèle agroalimentaire français |  | 34.601.750 | \+1.892.424 | \+4.150.857 | 40.645.031 |
+| Gestion des aides nationales et communautaires |  | 164.552.305 | \+10.999.907 | \+90.434.063 | 265.986.275 |
+|  | Total | 741.413.908 | 0 | \+147.050.834 | 888.464.742 |
 <!-- /tableau -->
 
 <!-- tableau id=p092-t281 pages=92 -->
@@ -5203,11 +5203,11 @@ Les subventions de lutte phytosanitaire sont principalement accordées aux propr
 <!-- tableau id=p115-t488 pages=115 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 294.560.930 |  | 240.730.001 |  | 53.830.929 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 62.668.905 |  | 62.668.905 |  | 0 |
-|  | Total pour le programme | 357.229.835 |  | 303.398.906 |  | 53.830.929 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 294.560.930 |  | 240.730.001 | 53.830.929 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 62.668.905 |  | 62.668.905 | 0 |
+|  | Total pour le programme | 357.229.835 |  | 303.398.906 | 53.830.929 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -5489,11 +5489,11 @@ Le CNPPF et les centres sont alimentés par deux sources de revenus :
 <!-- tableau id=p120-t637 pages=120 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 3 : Amélioration de la gestion et de l’organisation de la forêt privée |  |  |  |  |  | 16 760 000 |  |  | 16 760 000 |  | 18 293 880 |  |  | 18 293 880 |  |
-| Subventions pour charges de service public |  |  |  |  |  | 16 760 000 |  |  | 16 760 000 |  | 18 293 880 |  |  | 18 293 880 |  |
-| Total |  |  |  |  |  | 16 760 000 |  |  | 16 760 000 |  | 18 293 880 |  |  | 18 293 880 |  |
+| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 3 : Amélioration de la gestion et de l’organisation de la forêt privée |  |  |  |  | 16 760 000 |  | 16 760 000 |  | 18 293 880 |  | 18 293 880 |
+| Subventions pour charges de service public |  |  |  |  | 16 760 000 |  | 16 760 000 |  | 18 293 880 |  | 18 293 880 |
+| Total |  |  |  |  | 16 760 000 |  | 16 760 000 |  | 18 293 880 |  | 18 293 880 |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -5603,13 +5603,13 @@ Prévention des risques et protection de la forêt
 <!-- tableau id=p123-t106 pages=123 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement économique de la filière forêt – bois |  |  | 27.356.240 |  | \+15.537.850 |  | 42.894.090 |
-| Mise en oeuvre du régime forestier |  |  | 154.514.434 |  | \+10.783.682 |  | 165.298.116 |
-| Amélioration de la gestion et de l’organisation de la forêt |  |  | 70.820.707 |  | \+23.567.811 |  | 94.388.518 |
-| Prévention des risques et protection de la forêt |  |  | 50.707.525 |  | \+10.454.596 |  | 61.162.121 |
-|  | Total |  | 303.398.906 |  | \+60.343.939 |  | 363.742.845 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Développement économique de la filière forêt – bois |  | 27.356.240 |  | \+15.537.850 | 42.894.090 |
+| Mise en oeuvre du régime forestier |  | 154.514.434 |  | \+10.783.682 | 165.298.116 |
+| Amélioration de la gestion et de l’organisation de la forêt |  | 70.820.707 |  | \+23.567.811 | 94.388.518 |
+| Prévention des risques et protection de la forêt |  | 50.707.525 |  | \+10.454.596 | 61.162.121 |
+|  | Total | 303.398.906 |  | \+60.343.939 | 363.742.845 |
 <!-- /tableau -->
 
 <!-- tableau id=p123-t281 pages=123 -->
@@ -6950,11 +6950,11 @@ Ces crédits sont consacrés au remboursement des personnels mis à disposition 
 <!-- tableau id=p152-t125 pages=152 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 461.789.421 |  | 400.387.584 |  | 61.401.837 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 56.581.838 |  | 31.604.626 |  | 24.977.212 |
-|  | Total pour le programme | 518.371.259 |  | 431.992.210 |  | 86.379.049 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 461.789.421 |  | 400.387.584 | 61.401.837 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 56.581.838 |  | 31.604.626 | 24.977.212 |
+|  | Total pour le programme | 518.371.259 |  | 431.992.210 | 86.379.049 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -7039,16 +7039,16 @@ Financements de l’État
 <!-- tableau id=p154-t413 pages=154 unite="(en milliers d’euros)" -->
 Budget prévisionnel 2005
 
-|  |  | Subventions de l’État |  | Autres subventions et dotations | Ressources de | Ressources de › Ressources fiscales | l’opérateur | l’opérateur | l’opérateur › Ressources propres et autres |  | Total |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 2 864 |  | 85 |  | 0 |  |  | 94 |  | 3 043 |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  | (en milliers d’euros) |  |
-|  |  |  |  |  |  |  |  |  | Dépenses de | l’opérateur |  |  |  |
-|  |  | Destination |  |  | Personnel |  |  | Fonctionnement |  | Investissement |  |  | Total |
-| › Destination 1 |  | : programme 215 « | conduite et |  |  |  |  |  |  |  |  |  |  |
-| › pilotage des | politiques de l’agriculture » - |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› action 4 « moyens communs » |  |  |  |  |  | 443 |  |  | 2 438 |  | 0 |  | 2 881 |
-| ›› |  | Total |  |  |  | 443 |  |  | 2 438 |  | 0 |  | 2 881 |
+|  |  | Subventions de l’État |  | Autres subventions et dotations | Ressources de | Ressources de › Ressources fiscales | l’opérateur | l’opérateur › Ressources propres et autres |  | Total |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 2 864 |  | 85 |  | 0 |  | 94 |  | 3 043 |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | (en milliers d’euros) |  |
+|  |  |  |  |  |  |  |  | Dépenses de | l’opérateur |  |  |  |
+|  |  | Destination |  |  | Personnel |  | Fonctionnement |  | Investissement |  |  | Total |
+| › Destination 1 |  | : programme 215 « | conduite et |  |  |  |  |  |  |  |  |  |
+| › pilotage des | politiques de l’agriculture » - |  |  |  |  |  |  |  |  |  |  |  |
+| ›› action 4 « moyens communs » |  |  |  |  |  | 443 |  | 2 438 |  | 0 |  | 2 881 |
+| ›› |  | Total |  |  |  | 443 |  | 2 438 |  | 0 |  | 2 881 |
 <!-- /tableau -->
 
 #### Consolidation des emplois de l’opérateur
@@ -7194,13 +7194,13 @@ CONTRE LES POLLUTIONS
 <!-- tableau id=p156-t106 pages=156 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Moyens de l’administration centrale |  |  | 189.469.890 | -12.845.426 | -176.624.464 |  | 0 |
-| Évaluation de l’impact des politiques publiques et information économique |  |  | 5.870.054 | \+24.722.427 | \+19.503.689 |  | 50.096.170 |
-| Moyens des directions régionales de l’agriculture et de la forêt |  |  | 120.754.418 | -10.519.268 | -110.235.150 |  | 0 |
-| Moyens communs |  |  | 115.897.848 | -1.357.733 | -114.540.115 |  | 0 |
-|  | Total |  | 431.992.210 | 0 | -381.896.040 |  | 50.096.170 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Moyens de l’administration centrale |  | 189.469.890 | -12.845.426 | -176.624.464 | 0 |
+| Évaluation de l’impact des politiques publiques et information économique |  | 5.870.054 | \+24.722.427 | \+19.503.689 | 50.096.170 |
+| Moyens des directions régionales de l’agriculture et de la forêt |  | 120.754.418 | -10.519.268 | -110.235.150 | 0 |
+| Moyens communs |  | 115.897.848 | -1.357.733 | -114.540.115 | 0 |
+|  | Total | 431.992.210 | 0 | -381.896.040 | 50.096.170 |
 <!-- /tableau -->
 
 <!-- tableau id=p156-t272 pages=156 -->

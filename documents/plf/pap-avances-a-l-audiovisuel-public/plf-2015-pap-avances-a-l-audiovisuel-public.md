@@ -3296,33 +3296,33 @@ Le ministère de la culture et de la communication et l’Ina ont confié en eff
 <!-- tableau id=p107-t126 pages=107 -->
 LES COMPTES PREVISIONNELS DE L’INA EN 2015 (sous réserve de l’approbation du Conseil d’administration)
 
-| Compte de résultat de l'INA (En M€) | Compte de résultat de l'INA (En M€) | Compte de résultat de l'INA (En M€) › Réalisé 2013 | Compte de résultat de l'INA (En M€) › Budget 2014 | Compte de résultat de l'INA (En M€) › PLF 2015 (proposition › ) | Compte de résultat de l'INA (En M€) › PLF 2015 / Budget 2014 › M€ | Compte de résultat de l'INA (En M€) › PLF 2015 / Budget 2014 › Évolution | Compte de résultat de l'INA (En M€) › PLF 2015 / Réalisé 2013 › M€ | Compte de résultat de l'INA (En M€) › PLF 2015 / Réalisé 2013 › Évolution |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | C A P d'exploitation | 85,3 | 69,5 | 88,0 | 18,5 | 26,64% | 2,7 | 3,16% |
-|  | Recettes d'exploitation | 39,8 | 40,5 | 40,0 | -0,5 | -1,3% | 0,2 | 0,6% |
-|  | P ro duits d'explo itatio n | 125,1 | 110,0 | 128,0 | 18,0 | 16,3% | 2,9 | 2,3% |
-|  | Personnels | 70,1 | 71,7 | 71,3 | -0,4 | -0,5% | 1,2 | 1,7% |
-|  | Dont personnels permanents | 63,2 | 64,5 | 64,2 | -0,4 | -0,6% | 0,9 | 1,5% |
-|  | Dont personnels non permanents | 6,9 | 7,1 | 7,1 | 0,0 | 0,0% | 0,2 | 3,5% |
-|  | Amortissements et provisions | 17,2 | 19,4 | 18,0 | -1,3 | -7,0% | 0,8 | 4,7% |
-|  | Autres charges d'exploitation | 40,7 | 44,5 | 44,6 | 0,1 | 0,2% | 3,9 | 9,7% |
-|  | C harges d'explo itatio n | 128,0 | 135,5 | 133,9 | -1,6 | -1,2% | 5,9 | 4,6% |
-|  | R ésultat d'explo itatio n | -2,9 | -25,5 | -5,9 | 19,6 | -76,8% | -3,0 | -102,4% |
-|  | Résultat financier | 0,0 | 0,0 | 0,0 | 0,0 | n/a | 0,0 | n/a |
-|  | Résultat exceptionnel | 5,9 | 5,7 | 5,9 | 0,2 | 3,5% | 0,0 | 0,2% |
-|  | R ésultat avant impô t | 3,0 | -19,8 | 0,0 | 19,8 | -100,0% | -3,0 | 100,0% |
-|  | Impôt sur les sociétés et intéressement | 0,2 | 0,0 | 0,0 | 0,0 | n/a | -0,2 | n/a |
-|  | R ésultat après impô t et intéressement | 2,8 | -19,8 | 0,0 | 19,8 | -100,0% | -2,8 | 100,0% |
+| Compte de résultat de l'INA (En M€) | Compte de résultat de l'INA (En M€) › Réalisé 2013 | Compte de résultat de l'INA (En M€) › Budget 2014 | Compte de résultat de l'INA (En M€) › PLF 2015 (proposition › ) | Compte de résultat de l'INA (En M€) › PLF 2015 / Budget 2014 › M€ | Compte de résultat de l'INA (En M€) › PLF 2015 / Budget 2014 › Évolution | Compte de résultat de l'INA (En M€) › PLF 2015 / Réalisé 2013 › M€ | Compte de résultat de l'INA (En M€) › PLF 2015 / Réalisé 2013 › Évolution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| C A P d'exploitation | 85,3 | 69,5 | 88,0 | 18,5 | 26,64% | 2,7 | 3,16% |
+| Recettes d'exploitation | 39,8 | 40,5 | 40,0 | -0,5 | -1,3% | 0,2 | 0,6% |
+| P ro duits d'explo itatio n | 125,1 | 110,0 | 128,0 | 18,0 | 16,3% | 2,9 | 2,3% |
+| Personnels | 70,1 | 71,7 | 71,3 | -0,4 | -0,5% | 1,2 | 1,7% |
+| Dont personnels permanents | 63,2 | 64,5 | 64,2 | -0,4 | -0,6% | 0,9 | 1,5% |
+| Dont personnels non permanents | 6,9 | 7,1 | 7,1 | 0,0 | 0,0% | 0,2 | 3,5% |
+| Amortissements et provisions | 17,2 | 19,4 | 18,0 | -1,3 | -7,0% | 0,8 | 4,7% |
+| Autres charges d'exploitation | 40,7 | 44,5 | 44,6 | 0,1 | 0,2% | 3,9 | 9,7% |
+| C harges d'explo itatio n | 128,0 | 135,5 | 133,9 | -1,6 | -1,2% | 5,9 | 4,6% |
+| R ésultat d'explo itatio n | -2,9 | -25,5 | -5,9 | 19,6 | -76,8% | -3,0 | -102,4% |
+| Résultat financier | 0,0 | 0,0 | 0,0 | 0,0 | n/a | 0,0 | n/a |
+| Résultat exceptionnel | 5,9 | 5,7 | 5,9 | 0,2 | 3,5% | 0,0 | 0,2% |
+| R ésultat avant impô t | 3,0 | -19,8 | 0,0 | 19,8 | -100,0% | -3,0 | 100,0% |
+| Impôt sur les sociétés et intéressement | 0,2 | 0,0 | 0,0 | 0,0 | n/a | -0,2 | n/a |
+| R ésultat après impô t et intéressement | 2,8 | -19,8 | 0,0 | 19,8 | -100,0% | -2,8 | 100,0% |
 <!-- /tableau -->
 
 1/ Les produits d’exploitation : Progression de 18.0 M€ entre le budget 2014 et la PLF 2015, cette augmentation s’explique par un retour de la dotation publique de l’établissement à un niveau proche de 2013, après une diminution exceptionnelle de 19,8 M€ en 2014. Les recettes d’exploitation s’élèveraient à 40 M€, soit une estimation en très léger retrait par rapport au Budget 2014.
 
 <!-- tableau id=p107-t502 pages=107 -->
-| Évolution de la ressource publique (En M€) | Évolution de la ressource publique (En M€) | Évolution de la ressource publique (En M€) › Ré li é2013 a s | Évolution de la ressource publique (En M€) › B d t2014 u ge | Évolution de la ressource publique (En M€) › PLF 2015 iti (propos on ) | Évolution de la ressource publique (En M€) › PLF 2015 / Budget 2014 › M€ | Évolution de la ressource publique (En M€) › PLF 2015 / Budget 2014 › Évolution | Évolution de la ressource publique (En M€) › PLF 2015 / Réalisé 2013 › M€ | Évolution de la ressource publique (En M€) › PLF 2015 / Réalisé 2013 › Évolution |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | C A P Fonctionnement | 85,3 | 69,5 | 88,0 | 18,5 | 26,64% | 2,7 | 3,16% |
-|  | C A P Investissement | 4,6 | 0,0 | 1,0 | 1,0 | n/a | -3,6 | -78,22% |
-|  | C A P | 89,9 | 69,5 | 89,0 | 19,5 | 28,07% | -0,9 | -1,00% |
+| Évolution de la ressource publique (En M€) | Évolution de la ressource publique (En M€) › Ré li é2013 a s | Évolution de la ressource publique (En M€) › B d t2014 u ge | Évolution de la ressource publique (En M€) › PLF 2015 iti (propos on ) | Évolution de la ressource publique (En M€) › PLF 2015 / Budget 2014 › M€ | Évolution de la ressource publique (En M€) › PLF 2015 / Budget 2014 › Évolution | Évolution de la ressource publique (En M€) › PLF 2015 / Réalisé 2013 › M€ | Évolution de la ressource publique (En M€) › PLF 2015 / Réalisé 2013 › Évolution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| C A P Fonctionnement | 85,3 | 69,5 | 88,0 | 18,5 | 26,64% | 2,7 | 3,16% |
+| C A P Investissement | 4,6 | 0,0 | 1,0 | 1,0 | n/a | -3,6 | -78,22% |
+| C A P | 89,9 | 69,5 | 89,0 | 19,5 | 28,07% | -0,9 | -1,00% |
 <!-- /tableau -->
 
 2/ Les charges d’exploitation prévisionnelles Les charges de personnel affichent une baisse sensible par rapport à l’inscription budgétaire 2014 (-0.4 M€), mais sont en augmentation par rapport au réalisé 2013 (+1,2 M€). Les autres charges d’exploitation sont stables à 44.6 M€, soit +0,1 M€ par rapport au budget 2014. Les dotations aux amortissements et provisions s’élèveront à 18,0 M€, soit -1,3 M€ par rapport au budget 2014. Cette diminution s’explique par une baisse des dotations aux provisions et un “ phasage ” différent des investissements. 3/ Les investissements Le montant des investissements est estimé avant chiffrage des investissements relatifs au projet de réhabilitation du site de Bry-sur-Marne.

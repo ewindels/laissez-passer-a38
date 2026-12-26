@@ -1963,14 +1963,14 @@ Source : Cour des comptes d’après DGOM
 <!-- tableau id=p094-t194 pages=94 -->
 Tableau n°33 : Variation de consommation en 2021 sur le programme 123
 
-|  | Budget initial | Budget initial | Budget Rectificatif | Budget Rectificatif | Consommation Finale | Consommation Finale | Évolution en % par rapport |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Programme 123 |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | au budget initial |
-| › Transport Passeport mobilité formation |  | 4,98 |  | 2,05 |  | 2,04 | -59% |
-| › Transport Passeport mobilité des études |  | 13,03 |  | 9,53 |  | 9,69 | -26% |
-| › Aide à la continuité territoriale |  | 5,3 |  | 1,62 |  | 1,93 | -64% |
-| Total |  | 23,31 |  | 13,21 |  | 13,66 | -41% |
+|  | Budget initial | Budget Rectificatif | Consommation Finale | Évolution en % par rapport |
+| --- | --- | --- | --- | --- |
+| Programme 123 |  |  |  |  |
+|  |  |  |  | au budget initial |
+| › Transport Passeport mobilité formation | 4,98 | 2,05 | 2,04 | -59% |
+| › Transport Passeport mobilité des études | 13,03 | 9,53 | 9,69 | -26% |
+| › Aide à la continuité territoriale | 5,3 | 1,62 | 1,93 | -64% |
+| Total | 23,31 | 13,21 | 13,66 | -41% |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après DGOM

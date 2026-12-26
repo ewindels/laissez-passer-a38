@@ -4083,15 +4083,15 @@ Pour information, si les gains de change sont en recul en 2024, ils n’affecten
 La répartition par zones montre que les zones les plus touchées par la baisse de l’autofinancement sont celles qui ont bénéficié de FEF pour des montants très importants en 2024, en particulier la zone DAOI :
 
 <!-- tableau id=p116-t514 pages=116 -->
-| Zone | 2022 | 2023 | Évolution 2022/2023 | 2024 | Évolution 2023/2024 | Évolution 2023/2024 |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANMO | 82 % | 81 % |  | 73 % |  | -8 pts |
-| › DAOI | 75 % | 92 % |  | 72 % |  | -20 pts |
-| › AME | 52 % | 61 % |  | 56 % |  | -5 pts |
-| › ASIE | 70 % | 73 % |  | 72 % |  | -1 pts |
-| › DUE | 70 % | 69 % |  | 67 % |  | -2 pts |
-| › EUC | 57 % | 59 % |  | 47 % |  | -12 pts |
-| › MONDE | 72 % | 76 % |  | 69 % |  | -7 pts |
+| Zone | 2022 | 2023 | Évolution 2022/2023 | 2024 | Évolution 2023/2024 |
+| --- | --- | --- | --- | --- | --- |
+| ANMO | 82 % | 81 % |  | 73 % | -8 pts |
+| › DAOI | 75 % | 92 % |  | 72 % | -20 pts |
+| › AME | 52 % | 61 % |  | 56 % | -5 pts |
+| › ASIE | 70 % | 73 % |  | 72 % | -1 pts |
+| › DUE | 70 % | 69 % |  | 67 % | -2 pts |
+| › EUC | 57 % | 59 % |  | 47 % | -12 pts |
+| › MONDE | 72 % | 76 % |  | 69 % | -7 pts |
 <!-- /tableau -->
 
 ##### Évolution des fonds de roulement

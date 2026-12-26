@@ -733,10 +733,10 @@ Ainsi qu’exposé dans la présentation stratégique du présent programme, les
 <!-- tableau id=p033-t408 pages=33 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 476 300 000 476 300 000 | 476 300 000 476 300 000 |
-| Total |  | 476 300 000 | 476 300 000 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 476 300 000 476 300 000 | 476 300 000 476 300 000 |
+| Total | 476 300 000 | 476 300 000 |
 <!-- /tableau -->
 
 Il est proposé d’ouvrir des crédits pour un montant plafonné à 476,3 M€ sur ce programme. Ce montant correspond aux besoins suivants :

@@ -1435,16 +1435,16 @@ Enfin, le programme 177 porte le financement de dispositifs d’accès au logeme
 <!-- tableau id=p050-t466 pages=50 -->
 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 11 436 962 | 11 436 962 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 133 105 | 3 133 105 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 133 105 | 3 133 105 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 240 715 | 2 240 715 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 2 240 715 | 2 240 715 | 0 |  | 0 |
-| › Dépenses d’intervention | 6 063 142 | 6 063 142 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 6 063 142 | 6 063 142 | 0 |  | 0 |
-| Total | 11 436 962 | 11 436 962 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 11 436 962 | 11 436 962 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 133 105 | 3 133 105 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 133 105 | 3 133 105 | 0 | 0 |
+| › Dépenses d’investissement | 2 240 715 | 2 240 715 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 2 240 715 | 2 240 715 | 0 | 0 |
+| › Dépenses d’intervention | 6 063 142 | 6 063 142 | 0 | 0 |
+| › Transferts aux autres collectivités | 6 063 142 | 6 063 142 | 0 | 0 |
+| Total | 11 436 962 | 11 436 962 | 0 | 0 |
 <!-- /tableau -->
 
 La Dihal, en s’appuyant sur un travail interministériel et partenarial, est garante de la performance de l’action publique en matière de lutte contre le sans-abrisme et de son intégration dans l’ensemble des politiques sectorielles. Elle vise à mettre en œuvre une réponse globale à cette problématique en prenant en compte la dimension plurifactorielle du sans-abrisme. Elle s’appuie pour cela sur les personnels mis à disposition par les différents ministères concernés (Ministère du logement, Ministère de l’intérieur, Ministère de l’éducation nationale, Ministère du Travail, de la santé et des solidarités). Elle s’efforce d’améliorer la lisibilité globale des actions conduites et de suivre l’effort de l’État en faveur de cette politique grâce à la mise en place d’outils de mesure des résultats et des performances. La Dihal est également chargée d’organiser le pilotage de la mise en œuvre de cette politique par les services déconcentrés de l’État (DRIHL, DREETS, DEETS et DDETS(PP) ainsi que les DREAL et DDT(M)). La mobilisation de l’ensemble des acteurs intervenant dans la mise en œuvre de la politique publique, dans le respect de leurs compétences respectives, est un enjeu central.
@@ -3089,12 +3089,12 @@ Depuis 2026, l’octroi de ces subventions passe par une remontée des besoins t
 <!-- tableau id=p105-t172 pages=105 -->
 02 – Soutien à l'accession à la propriété
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 130 000 | 6 130 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 6 130 000 | 6 130 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 130 000 | 6 130 000 | 0 |  | 0 |
-| Total | 6 130 000 | 6 130 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 130 000 | 6 130 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 6 130 000 | 6 130 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 130 000 | 6 130 000 | 0 | 0 |
+| Total | 6 130 000 | 6 130 000 | 0 | 0 |
 <!-- /tableau -->
 
 ##### Soutien à l’accession à la propriété : FGAS (Fonds de Garantie de l’Accession Sociale à la propriété, 4,2 M€ en AE=CP) et du FGR (Fonds de garantie pour la rénovation, 2,1 M€ en AE=CP)
@@ -3135,15 +3135,15 @@ En 2026, la dotation totale du programme 135 est de 6,6 M€ en AE=CP, se décom
 <!-- tableau id=p106-t418 pages=106 -->
 03 – Lutte contre l'habitat indigne
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 8 000 000 | 15 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 4 000 000 | 11 000 000 | 0 |  | 0 |
-| › Transferts aux ménages | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 0 | 7 000 000 | 0 |  | 0 |
-| Total | 8 000 000 | 15 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 8 000 000 | 15 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 000 000 | 4 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 000 000 | 4 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 4 000 000 | 11 000 000 | 0 | 0 |
+| › Transferts aux ménages | 4 000 000 | 4 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 0 | 7 000 000 | 0 | 0 |
+| Total | 8 000 000 | 15 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’habitat indigne recouvre, selon les termes de la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion, « les locaux et installations utilisés aux fins d’habitation et impropres par nature à cet usage ainsi que les logements dont l’état, ou celui du bâtiment dans lequel ils sont situés, expose les occupants [et les tiers] à des risques manifestes pouvant porter atteinte à leur sécurité physique ou à leur santé ». D’un point de vue opérationnel, ce champ englobe notamment toutes les situations dont le traitement relève des pouvoirs de police exercés par les maires (ou présidents d’EPCI en cas de délégation) et les préfets au titre de la salubrité et de la sécurité (toutes les formes d’insalubrité, risque plomb, péril, sécurité des hôtels meublés et des équipements communs, etc.). D’une part, l’Agence nationale de l’habitat (Anah) finance l’essentiel des interventions publiques nationales dans ce domaine (voir partie « Opérateurs »), visant, en amont des procédures coercitives, à inciter les propriétaires à réaliser des travaux afin de sortir leurs logements de l’indignité. À la suite de l’expérimentation mise en place depuis 2019 et jusqu’à fin 2024 pour lutter contre l’habitat indigne dans six territoires d’accélération (Seine-Saint-Denis, Val-de-Marne, Essonne, Nord, Alpes-Maritimes et Bouches-du-Rhône), l’Agence applique désormais sur l’ensemble du territoire national une majoration du financement des travaux d’office lorsque ceux-ci se situent dans le cadre d’opérations programmées d’amélioration de l’habitat comprenant un volet renouvellement urbain (OPAH-RU) sur l’ensemble du territoire national, permettant ainsi de renforcer la boîte à outils mise à disposition des collectivités.
@@ -3183,18 +3183,18 @@ L’objectif de cet appel à projet était de promouvoir et développer une appr
 <!-- tableau id=p108-t339 pages=108 -->
 04 – Réglementation, politique technique et qualité de la construction
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 5 497 853 123 | 1 325 016 553 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 237 982 719 | 237 982 719 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 88 492 719 | 88 492 719 | 0 |  | 0 |
-| › Subventions pour charges de service public | 149 490 000 | 149 490 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 32 100 000 | 26 200 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 32 100 000 | 26 200 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 5 227 770 404 | 1 060 833 834 | 0 |  | 0 |
-| › Transferts aux ménages | 5 224 170 404 | 1 057 233 834 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 600 000 | 3 600 000 | 0 |  | 0 |
-| Total | 5 497 853 123 | 1 325 016 553 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 5 497 853 123 | 1 325 016 553 | 0 | 0 |
+| › Dépenses de fonctionnement | 237 982 719 | 237 982 719 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 88 492 719 | 88 492 719 | 0 | 0 |
+| › Subventions pour charges de service public | 149 490 000 | 149 490 000 | 0 | 0 |
+| › Dépenses d’investissement | 32 100 000 | 26 200 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 32 100 000 | 26 200 000 | 0 | 0 |
+| › Dépenses d’intervention | 5 227 770 404 | 1 060 833 834 | 0 | 0 |
+| › Transferts aux ménages | 5 224 170 404 | 1 057 233 834 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 600 000 | 3 600 000 | 0 | 0 |
+| Total | 5 497 853 123 | 1 325 016 553 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe essentiellement la subvention versée à l’Anah pour le financement des aides distribuées par l’agence (notamment MaPrimeRénov’ et MaPrimeAdapt’) et le fonctionnement de celle-ci. Elle regroupe également les crédits budgétaires relatifs à la politique de qualité de la construction et au respect de la réglementation :
@@ -3275,17 +3275,17 @@ Le réseau compte en 2026 un total de 37 organismes d’observation des loyers o
 <!-- tableau id=p111-t172 pages=111 -->
 05 – Innovation, territorialisation et services numériques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 50 270 000 | 50 335 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 45 550 000 | 45 315 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 45 550 000 | 45 315 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 3 150 000 | 3 450 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 3 150 000 | 3 450 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 570 000 | 1 570 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 195 000 | 195 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 375 000 | 1 375 000 | 0 |  | 0 |
-| Total | 50 270 000 | 50 335 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 50 270 000 | 50 335 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 45 550 000 | 45 315 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 45 550 000 | 45 315 000 | 0 | 0 |
+| › Dépenses d’investissement | 3 150 000 | 3 450 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 3 150 000 | 3 450 000 | 0 | 0 |
+| › Dépenses d’intervention | 1 570 000 | 1 570 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 195 000 | 195 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 375 000 | 1 375 000 | 0 | 0 |
+| Total | 50 270 000 | 50 335 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits budgétaires qui concourent globalement à la mise en œuvre des politiques d’aménagement, de l’urbanisme et du logement. Il s’agit notamment :
@@ -3434,16 +3434,16 @@ Ces dépenses contribuent au déploiement des politiques du logement et de l’u
 <!-- tableau id=p116-t443 pages=116 -->
 07 – Urbanisme et aménagement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 264 548 656 | 284 648 656 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 8 925 000 | 8 925 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 8 925 000 | 8 925 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 255 623 656 | 275 723 656 | 0 |  | 0 |
-| › Transferts aux entreprises | 44 545 674 | 64 928 776 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 19 753 576 | 19 470 474 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 191 324 406 | 191 324 406 | 0 |  | 0 |
-| Total | 264 548 656 | 284 648 656 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 264 548 656 | 284 648 656 | 0 | 0 |
+| › Dépenses de fonctionnement | 8 925 000 | 8 925 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 8 925 000 | 8 925 000 | 0 | 0 |
+| › Dépenses d’intervention | 255 623 656 | 275 723 656 | 0 | 0 |
+| › Transferts aux entreprises | 44 545 674 | 64 928 776 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 19 753 576 | 19 470 474 | 0 | 0 |
+| › Transferts aux autres collectivités | 191 324 406 | 191 324 406 | 0 | 0 |
+| Total | 264 548 656 | 284 648 656 | 0 | 0 |
 <!-- /tableau -->
 
 L’action « Urbanisme et aménagement » a pour objectif de favoriser un aménagement de l’espace répondant aux attentes des collectivités territoriales et des usagers, dans le respect des politiques menées par l’État en particulier en matière de promotion de la ville durable et de la lutte contre l’artificialisation des sols.
@@ -4814,12 +4814,12 @@ S’agissant de la couverture des restes à payer au titre des engagements anté
 <!-- tableau id=p165-t213 pages=165 -->
 11 – FNADT section locale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 112 689 449 | 85 160 857 | 0 |  | 0 |
-| › Dépenses d’intervention | 112 689 449 | 85 160 857 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 112 689 449 | 85 160 857 | 0 |  | 0 |
-| Total | 112 689 449 | 85 160 857 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 112 689 449 | 85 160 857 | 0 | 0 |
+| › Dépenses d’intervention | 112 689 449 | 85 160 857 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 112 689 449 | 85 160 857 | 0 | 0 |
+| Total | 112 689 449 | 85 160 857 | 0 | 0 |
 <!-- /tableau -->
 
 La section locale du FNADT regroupe les dépenses contractualisées entre l’État et les collectivités, dans le cadre des contrats de plan État-région (CPER) et des contrats interrégionaux (CPIER) de fleuve et de massif, des pactes de développement territorial et des contrats de convergence et de transformation (CCT) en Outre-mer. Contrats de projets et contrats de plan État-région et interrégionaux État-région : 73 M€ en AE et 57 M€ en CP
@@ -5001,13 +5001,13 @@ La loi organique du 28 décembre 2021 relative à la modernisation de la gestion
 <!-- tableau id=p170-t356 pages=170 -->
 ACTION 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 1 006 758 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 1 006 758 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 265 446 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 0 | 741 312 | 0 |  | 0 |
-| Total | 0 | 1 006 758 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 1 006 758 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 1 006 758 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 265 446 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 0 | 741 312 | 0 | 0 |
+| Total | 0 | 1 006 758 | 0 | 0 |
 <!-- /tableau -->
 
 ##### Prime d’aménagement du territoire : 0,3 M€ en CP
@@ -5887,15 +5887,15 @@ Parmi ces dépenses, figure principalement la contribution de la France au progr
 <!-- tableau id=p203-t315 pages=203 -->
 02 – Revitalisation économique et emploi
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 40 210 381 | 40 210 381 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 34 621 660 | 34 621 660 | 0 |  | 0 |
-| › Subventions pour charges de service public | 34 621 660 | 34 621 660 | 0 |  | 0 |
-| › Dépenses d’intervention | 5 588 721 | 5 588 721 | 0 |  | 0 |
-| › Transferts aux entreprises | 877 224 | 877 224 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 4 711 497 | 4 711 497 | 0 |  | 0 |
-| Total | 40 210 381 | 40 210 381 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 40 210 381 | 40 210 381 | 0 | 0 |
+| › Dépenses de fonctionnement | 34 621 660 | 34 621 660 | 0 | 0 |
+| › Subventions pour charges de service public | 34 621 660 | 34 621 660 | 0 | 0 |
+| › Dépenses d’intervention | 5 588 721 | 5 588 721 | 0 | 0 |
+| › Transferts aux entreprises | 877 224 | 877 224 | 0 | 0 |
+| › Transferts aux autres collectivités | 4 711 497 | 4 711 497 | 0 | 0 |
+| Total | 40 210 381 | 40 210 381 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 02 consacre des moyens supplémentaires pour les QPV, quartiers caractérisés par des taux de chômage et de décrochage scolaire supérieurs à la moyenne nationale, afin de réduire les écarts de développement, favoriser l’insertion professionnelle, renforcer l’accès à la formation et soutenir l’entrepreneuriat.
@@ -5930,13 +5930,13 @@ Ce dispositif a remplacé les zones franches urbaines (ZFU) à compter du 1er ja
 <!-- tableau id=p204-t550 pages=204 -->
 03 – Stratégie, ressources et évaluation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 19 143 320 | 19 143 320 | 0 |  | 0 |
-| › Dépenses de personnel | 19 143 320 | 19 143 320 | 0 |  | 0 |
-| › Rémunérations d’activité | 13 804 992 | 13 804 992 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 5 338 328 | 5 338 328 | 0 |  | 0 |
-| Total | 19 143 320 | 19 143 320 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 19 143 320 | 19 143 320 | 0 | 0 |
+| › Dépenses de personnel | 19 143 320 | 19 143 320 | 0 | 0 |
+| › Rémunérations d’activité | 13 804 992 | 13 804 992 | 0 | 0 |
+| › Cotisations et contributions sociales | 5 338 328 | 5 338 328 | 0 | 0 |
+| Total | 19 143 320 | 19 143 320 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 03 porte la masse salariale des délégués des préfets (cf. supra - partie « Emplois et dépenses de personnel »). Il s’agit de compenser les structures d’origine des agents occupant les fonctions de délégués du préfet de leurs mises à disposition. Par ailleurs, ces crédits comportent le versement de la prime spécifique de fonction, encadrée par le décret n° 2016-1972 du 28 décembre 2016.

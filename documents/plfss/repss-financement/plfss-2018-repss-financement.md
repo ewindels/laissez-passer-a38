@@ -3067,18 +3067,18 @@ En 2017, une nouvelle amélioration de la conjoncture, avec une masse salariale 
 <!-- tableau id=p070-t129 pages=70 -->
 Résultats : pour l’ensemble des régimes de base de sécurité sociale et du FSV, l’équilibre réalisé et projeté se présente ainsi :
 
-|  | 2014 | 2015 | 2016 | 2017 (p) | 2018 (p) | 2019 (p) | 2020 (p) | 2021 (p) | Objectif | Objectif |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses régimes de base et du FSV | 472,8 | 475,1 | 477,5 | 488,0 | 498,3 | 509,0 | 520,1 | 532,4 |  |  |
-| Recettes régimes de base et du FSV | 460,1 | 464,9 | 470,5 | 483,1 | 496,1 | 509,6 | 525,0 | 541,1 |  |  |
-| Solde régimes de base et FSV | -12,8 | -10,2 | -7,0 | -4,9 | -2,2 | 0,6 | 4,9 | 8,7 |  |  |
-| Recettes / dépenses | 97% | 98% | 99% | 99% | 100% | 100% | 101% | 102% |  | Équilibre |
-| Solde régimes de base | -9,3 | -6,3 | -3,4 | -1,3 | 1,2 | 3,3 | 6,3 | 9,4 |  |  |
-| dont maladie | -6,5 | -5,8 | -4,7 | -4,1 | -1,2 | 0,6 | 3,3 | 6,1 |  |  |
-| dont AT/MP | 0,7 | 0,8 | 0,8 | 1,1 | 0,5 | 0,9 | 1,3 | 1,8 |  |  |
-| dont vieillesse | -0,8 | 0,2 | 1,6 | 1,5 | 0,5 | -0,6 | -1,9 | -3,5 |  |  |
-| dont famille | -2,7 | -1,5 | -1,0 | 0,3 | 1,3 | 2,4 | 3,6 | 5,0 |  |  |
-| Solde du FSV | -3,5 | -3,9 | -3,6 | -3,6 | -3,4 | -2,7 | -1,4 | -0,8 |  |  |
+|  | 2014 | 2015 | 2016 | 2017 (p) | 2018 (p) | 2019 (p) | 2020 (p) | 2021 (p) | Objectif |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses régimes de base et du FSV | 472,8 | 475,1 | 477,5 | 488,0 | 498,3 | 509,0 | 520,1 | 532,4 |  |
+| Recettes régimes de base et du FSV | 460,1 | 464,9 | 470,5 | 483,1 | 496,1 | 509,6 | 525,0 | 541,1 |  |
+| Solde régimes de base et FSV | -12,8 | -10,2 | -7,0 | -4,9 | -2,2 | 0,6 | 4,9 | 8,7 |  |
+| Recettes / dépenses | 97% | 98% | 99% | 99% | 100% | 100% | 101% | 102% | Équilibre |
+| Solde régimes de base | -9,3 | -6,3 | -3,4 | -1,3 | 1,2 | 3,3 | 6,3 | 9,4 |  |
+| dont maladie | -6,5 | -5,8 | -4,7 | -4,1 | -1,2 | 0,6 | 3,3 | 6,1 |  |
+| dont AT/MP | 0,7 | 0,8 | 0,8 | 1,1 | 0,5 | 0,9 | 1,3 | 1,8 |  |
+| dont vieillesse | -0,8 | 0,2 | 1,6 | 1,5 | 0,5 | -0,6 | -1,9 | -3,5 |  |
+| dont famille | -2,7 | -1,5 | -1,0 | 0,3 | 1,3 | 2,4 | 3,6 | 5,0 |  |
+| Solde du FSV | -3,5 | -3,9 | -3,6 | -3,6 | -3,4 | -2,7 | -1,4 | -0,8 |  |
 <!-- /tableau -->
 
 Source : PLFSS pour 2018.

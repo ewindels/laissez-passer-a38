@@ -502,18 +502,18 @@ Des financements spécifiques en partenariat avec les Régions, la Banque des Te
 <!-- tableau id=p027-t128 pages=27 -->
 Répartition par nature de concours
 
-| (en M€) › Financement | 2021 | 2021 | 2022 | 2022 | Évolution en (%) |
-| --- | --- | --- | --- | --- | --- |
-| Production nouvelle (1) (2) |  | 9 682 |  | 9 829 | 1,5% |
-| Encours au 31 décembre (1) (2) |  | 43 157 |  | 45 331 | 5,0% |
-| Cofinancement Moyen et Long Terme |  | 5 139 |  | 4 872 | -5,2% |
-| › Prêt à Long et Moyen Terme y compris Crédit Export |  | 3 927 |  | 3 689 | -6,1% |
-| › Crédit-Bail |  | 1 212 |  | 1 183 | -2,4% |
-| Prêts sans garantie (2) |  | 4 543 |  | 4 957 | 9,1% |
-| Dont Prêt croissance et Croissance International |  | 732 |  | 1 078 | 47,3% |
-| Court Terme (3) |  |  |  |  |  |
-| › Mobilisation de Créances |  | 3 817 |  | 4 199 | 10,0% |
-| › Préfinancement du CICE |  | 1 741 |  | 733 | -57,9% |
+| (en M€) › Financement | 2021 | 2022 | Évolution en (%) |
+| --- | --- | --- | --- |
+| Production nouvelle (1) (2) | 9 682 | 9 829 | 1,5% |
+| Encours au 31 décembre (1) (2) | 43 157 | 45 331 | 5,0% |
+| Cofinancement Moyen et Long Terme | 5 139 | 4 872 | -5,2% |
+| › Prêt à Long et Moyen Terme y compris Crédit Export | 3 927 | 3 689 | -6,1% |
+| › Crédit-Bail | 1 212 | 1 183 | -2,4% |
+| Prêts sans garantie (2) | 4 543 | 4 957 | 9,1% |
+| Dont Prêt croissance et Croissance International | 732 | 1 078 | 47,3% |
+| Court Terme (3) |  |  |  |
+| › Mobilisation de Créances | 3 817 | 4 199 | 10,0% |
+| › Préfinancement du CICE | 1 741 | 733 | -57,9% |
 <!-- /tableau -->
 
 ## (1) Hors Financement Court Terme (2) Dont Prêts de Développement Innovation 2021 : 581M€ - 2022 : 598M€ (3) Ces montants expriment les autorisations de financement au 31 décembre pour lesquelles la

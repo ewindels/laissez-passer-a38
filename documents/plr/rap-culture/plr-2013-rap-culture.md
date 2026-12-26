@@ -3752,19 +3752,19 @@ Avertissement
 <!-- tableau id=p109-t174 pages=109 unite="(en milliers d’euros)" -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination |  | Personnel | Fonctionnement | Fonctionnement |  | Intervention | Intervention |  | Investissement | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision Consommation |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total |  | 111 477 |  | 69 900 |  |  |  |  |  | 52 | 720 |  | 234 097 |
-| CONSOLIDATION DES EMPLOIS | DE | 107 582 69 182 L’OPÉRATEUR |  |  |  |  |  |  |  | 40 | 753 |  | 217 517 |
-|  |  | Réalisation 2012 (1) |  |  | Prévision 2013 (2) |  |  |  |  | Réalisation 2013 |  |  |  |
-|  |  | ETP |  | ETPT |  | ETP | ETPT |  |  | ETP |  | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  | 2 062 |  |  |  | 2 089 |  |  |  | 2 046 |  |  |  |
-| › - sous plafond |  | 1 989 |  |  |  | 2 016 |  |  |  | 1 936 |  |  |  |
-| › - hors plafond |  | 73 |  |  |  | 73 |  |  |  | 110 |  |  |  |
-| dont contrats aidés |  | 9 |  |  |  | 6 |  |  |  | 44 |  |  |  |
-| Autres emplois en fonction dans l’opérateur : |  |  |  | 4 |  |  |  | 0 |  |  |  |  |  |
-| › - rémunérés par d'autres collectivités ou organismes |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
+| Destination |  | Personnel | Fonctionnement |  | Intervention | Intervention |  | Investissement | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Prévision Consommation |  |  |  |  |  |  |  |  |  |  |  |
+| Total |  | 111 477 | 69 900 |  |  |  |  | 52 | 720 |  | 234 097 |
+| CONSOLIDATION DES EMPLOIS | DE | 107 582 69 182 L’OPÉRATEUR |  |  |  |  |  | 40 | 753 |  | 217 517 |
+|  |  | Réalisation 2012 (1) |  | Prévision 2013 (2) |  |  |  | Réalisation 2013 |  |  |  |
+|  |  | ETP | ETPT |  | ETP | ETPT |  | ETP |  | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  | 2 062 |  |  | 2 089 |  |  | 2 046 |  |  |  |
+| › - sous plafond |  | 1 989 |  |  | 2 016 |  |  | 1 936 |  |  |  |
+| › - hors plafond |  | 73 |  |  | 73 |  |  | 110 |  |  |  |
+| dont contrats aidés |  | 9 |  |  | 6 |  |  | 44 |  |  |  |
+| Autres emplois en fonction dans l’opérateur : |  |  | 4 |  |  |  | 0 |  |  |  |  |
+| › - rémunérés par d'autres collectivités ou organismes |  |  | 4 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. La sous-consommation du plafond d'emplois en 2013 s’explique principalement par :

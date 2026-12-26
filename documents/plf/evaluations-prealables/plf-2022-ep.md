@@ -11608,18 +11608,18 @@ La mesure n’a pas d’impact sur la jeunesse.
 <!-- tableau id=p277-t272 pages=277 -->
 4.2.1  Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
-|  | 2022 | 2023 | 2024 | 2025 | 2025 |  | Coût pérenne | Coût pérenne |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| État |  |  |  |  |  |  |  |  |
-| › Dépenses de personnel (AE=CP) [1] | 0 | 0 | 0 |  | 0 |  | 0 |  |
-| › Dépenses hors personnel : AE [2] | 51,6 | 0 | 0 |  | 0 |  | 0 |  |
-| › Dépenses hors personnel : CP [3] | 51,6 | 0 | 0 |  | 0 |  | 0 |  |
-| Total pour l’État : AE = [1]+[2] | 51,6 | 0 | 0 | 0 |  | 0 |  |  |
-| Total pour l’État : CP [4] = [1]+[3] | 51,6 | 0 | 0 | 0 |  | 0 |  |  |
-| Collectivités territoriales [5] | 0 | 0 | 0 | 0 |  | 0 |  |  |
-| Sécurité sociale [6] | 0 | 0 | 0 | 0 |  | 0 |  |  |
-| Autres administrations publiques [7] | 0 | 0 | 0 | 0 |  | 0 |  |  |
-| Total pour l’ensemble des APU [4]+[5]+[6]+[7] | 51,6 | 0 | 0 | 0 |  | 0 |  |  |
+|  | 2022 | 2023 | 2024 | 2025 | 2025 |  | Coût pérenne |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| État |  |  |  |  |  |  |  |
+| › Dépenses de personnel (AE=CP) [1] | 0 | 0 | 0 |  | 0 |  | 0 |
+| › Dépenses hors personnel : AE [2] | 51,6 | 0 | 0 |  | 0 |  | 0 |
+| › Dépenses hors personnel : CP [3] | 51,6 | 0 | 0 |  | 0 |  | 0 |
+| Total pour l’État : AE = [1]+[2] | 51,6 | 0 | 0 | 0 |  | 0 |  |
+| Total pour l’État : CP [4] = [1]+[3] | 51,6 | 0 | 0 | 0 |  | 0 |  |
+| Collectivités territoriales [5] | 0 | 0 | 0 | 0 |  | 0 |  |
+| Sécurité sociale [6] | 0 | 0 | 0 | 0 |  | 0 |  |
+| Autres administrations publiques [7] | 0 | 0 | 0 | 0 |  | 0 |  |
+| Total pour l’ensemble des APU [4]+[5]+[6]+[7] | 51,6 | 0 | 0 | 0 |  | 0 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p277-t622 pages=277 -->

@@ -782,15 +782,15 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 - Au titre de la fermeture du régime de la RATP, des cotisations dues par les nouveaux embauchés au régime général et à l’AGIRC-ARRCO. Ce montant est estimé à 31 M€ en 2025.
 
 <!-- tableau id=p026-t224 pages=26 -->
-| Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 2018 | 2017 2018 | 2019 | 2019 | 2020 | 2021 | 2022 | 2023 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Trimestres cotisés (a) | 119.32 | 121,11 | 120,73 | 122,19 | 121,25 | 122,91 | 123,79 |  | 124,37 | 125,6 | 125,8 | 127,4 | 125,2 |
-| Trimestres validés (b) | 157,68 | 158,79 | 158,98 | 160,32 | 162,52 | 163,60 | 165,02 |  | 165,27 | 167,1 | 168,3 | 168,9 | 168,5 |
-| Ratio a/b | 0,76 | 0,76 | 0,76 | 0,76 | 0,75 | 0,75 | 0,75 |  | 0,75 | 0,75 | 0,74 | 0,75 | 0,74 |
-| Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 2018 | 2019 |  | 2020 | 2021 | 2022 | 2023 |  |
-| Subvention versée* (a) | 575 | 611 | 619 | 618 | 637 | 681 712 | 680 |  | 732 | 737 | 777 | 810 |  |
-| Pensions servies* (b) | 992 | 1 028 | 1 043 | 1 059 | 1 088 | 1 125 1 153 | 1 169 |  | 1185 | 1199 | 1246 | 1297 |  |
-| Ratio a/b | 0,580 | 0,594 | 0,593 | 0,583 | 0,585 | 0,61 0,62 | 0,58 |  | 0,62 | 0,61 | 0,62 | 0,62 |  |
+| Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 2018 | 2017 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Trimestres cotisés (a) | 119.32 | 121,11 | 120,73 | 122,19 | 121,25 | 122,91 | 123,79 | 124,37 | 125,6 | 125,8 | 127,4 | 125,2 |
+| Trimestres validés (b) | 157,68 | 158,79 | 158,98 | 160,32 | 162,52 | 163,60 | 165,02 | 165,27 | 167,1 | 168,3 | 168,9 | 168,5 |
+| Ratio a/b | 0,76 | 0,76 | 0,76 | 0,76 | 0,75 | 0,75 | 0,75 | 0,75 | 0,75 | 0,74 | 0,75 | 0,74 |
+| Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |  |
+| Subvention versée* (a) | 575 | 611 | 619 | 618 | 637 | 681 712 | 680 | 732 | 737 | 777 | 810 |  |
+| Pensions servies* (b) | 992 | 1 028 | 1 043 | 1 059 | 1 088 | 1 125 1 153 | 1 169 | 1185 | 1199 | 1246 | 1297 |  |
+| Ratio a/b | 0,580 | 0,594 | 0,593 | 0,583 | 0,585 | 0,61 0,62 | 0,58 | 0,62 | 0,61 | 0,62 | 0,62 |  |
 
 *En millions d’euros.
 <!-- /tableau -->
@@ -1171,15 +1171,15 @@ L’ensemble des crédits du P197 en AE et en CP sont transférés en gestion à
 <!-- tableau id=p037-t213 pages=37 -->
 01 – Régimes de retraite et de sécurité sociale des marins
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 778 862 981 | 778 862 981 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 12 995 065 | 12 995 065 | 0 |  | 0 |
-| › Subventions pour charges de service public | 12 995 065 | 12 995 065 | 0 |  | 0 |
-| › Dépenses d’intervention | 765 867 916 | 765 867 916 | 0 |  | 0 |
-| › Transferts aux ménages | 760 877 916 | 760 877 916 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 4 990 000 | 4 990 000 | 0 |  | 0 |
-| Total | 778 862 981 | 778 862 981 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 778 862 981 | 778 862 981 | 0 | 0 |
+| › Dépenses de fonctionnement | 12 995 065 | 12 995 065 | 0 | 0 |
+| › Subventions pour charges de service public | 12 995 065 | 12 995 065 | 0 | 0 |
+| › Dépenses d’intervention | 765 867 916 | 765 867 916 | 0 | 0 |
+| › Transferts aux ménages | 760 877 916 | 760 877 916 | 0 | 0 |
+| › Transferts aux autres collectivités | 4 990 000 | 4 990 000 | 0 | 0 |
+| Total | 778 862 981 | 778 862 981 | 0 | 0 |
 <!-- /tableau -->
 
 En tant que régime de retraite des marins, l’ENIM sert des pensions de retraite après les avoir liquidées sur la base des durées et catégories de services validables de chaque futur pensionné ou ayant droit. Les moyens financiers concourent au financement de toutes les pensions de marins et d’ayants droit de la métropole, des départements d’outre-mer ainsi que des collectivités d’outre-mer. Ces pensions sont liquidées et mises en paiement par le département des politiques sociales maritimes de retraite de l’ENIM. De même, l’ENIM liquide les cotisations « retraite » des marins et armateurs et recouvre une partie de ces cotisations. En effet, dès 2020, le recouvrement des cotisations relatives à la métropole a été partiellement assuré par l’Urssaf Poitou-Charentes à titre expérimental, en application de l’article 18 de la loi n° 2019-1146 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 et du décret n° 2019-1517 du 30 décembre 2019 relatif aux déclarations, au recouvrement des cotisations et aux contrôles effectués au titre de l’assurance vieillesse et de la prévoyance du régime spécial des marins. Depuis le 1er janvier 2021 une très grande partie du recouvrement des cotisations (pour la métropole et les DOM) est assurée par l’Urssaf Poitou Charentes (via la Déclaration Sociale Nominative). L’ENIM bénéficie également de compensations, transferts, prises en charge de cotisations par l’État et produits divers qui viennent s’ajouter aux produits des cotisations spécifiques au régime (près de 10 % des recettes).

@@ -370,20 +370,20 @@ Progression 2012-2013 des autorisations de crédits en loi de finances
 <!-- tableau id=p019-t199 pages=19 -->
 initiale
 
-|  | 2012 › AE | 2012 › AE | 2012 › CP | 2012 › CP | 2013 › AE | 2013 › CP | Progression › AE | Progression › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Programme 176 |  | 9,266 |  | 9,201 | 9,612 | 9,522 | 3,7% | 3,5% |
-| › Titre 2 |  | 8,245 |  | 8,245 | 8,586 | 8,586 | 4,1% | 4,1% |
-| › Hors titre 2 |  | 1,021 |  | 0,955 | 1,026 | 0,936 | 0,5% | -2,0% |
-| Programme 152 |  | 7,886 |  | 7,846 | 7,879 | 7,968 | -0,1% | 1,6% |
-| › Titre 2 |  | 6,651 |  | 6,651 | 6,762 | 6,762 | 1,7% | 1,7% |
-| › Hors titre 2 |  | 1,234 |  | 1,195 | 1,117 | 1,206 | -9,5% | 0,9% |
-| Programme 207 |  | 0,054 |  | 0,054 | 0,13 | 0,13 | 140,7% | 140,7% |
-| Titre 2 |  | 0 |  | 0 | 0,077 | 0,077 |  |  |
-| Hors titre 2 |  | 0,054 |  | 0,054 | 0,052 | 0,052 | -3,7% | -3,7% |
-| Mission* |  | 17,152 |  | 17,047 | 17,621 | 17,62 | 2,7% | 3,4% |
-| Titre 2 |  | 14,896 |  | 14,896 | 15,425 | 15,425 | 3,6% | 3,6% |
-| Hors titre 2 |  | 2,256 |  | 2,151 | 2,195 | 2,194 | -2,7% | 2,0% |
+|  | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | Progression › AE | Progression › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programme 176 | 9,266 | 9,201 | 9,612 | 9,522 | 3,7% | 3,5% |
+| › Titre 2 | 8,245 | 8,245 | 8,586 | 8,586 | 4,1% | 4,1% |
+| › Hors titre 2 | 1,021 | 0,955 | 1,026 | 0,936 | 0,5% | -2,0% |
+| Programme 152 | 7,886 | 7,846 | 7,879 | 7,968 | -0,1% | 1,6% |
+| › Titre 2 | 6,651 | 6,651 | 6,762 | 6,762 | 1,7% | 1,7% |
+| › Hors titre 2 | 1,234 | 1,195 | 1,117 | 1,206 | -9,5% | 0,9% |
+| Programme 207 | 0,054 | 0,054 | 0,13 | 0,13 | 140,7% | 140,7% |
+| Titre 2 | 0 | 0 | 0,077 | 0,077 |  |  |
+| Hors titre 2 | 0,054 | 0,054 | 0,052 | 0,052 | -3,7% | -3,7% |
+| Mission* | 17,152 | 17,047 | 17,621 | 17,62 | 2,7% | 3,4% |
+| Titre 2 | 14,896 | 14,896 | 15,425 | 15,425 | 3,6% | 3,6% |
+| Hors titre 2 | 2,256 | 2,151 | 2,195 | 2,194 | -2,7% | 2,0% |
 <!-- /tableau -->
 
 (Source : Cour des comptes d’après données DEPAFI, CBCM) * Le calcul du total des crédits de la mission pour 2012 exclut les crédits du programme 207, qui était alors rattaché à la mission Écologie, développement et aménagement durable. A périmètre constant (i.e. en excluant le programme 207), les crédits de la mission en 2013 ont été de 17,49 Mds€ en AE et CP, soit une progression de 2 % en AE et 2,6 % en CP par rapport à 2012.
@@ -622,18 +622,18 @@ Compte tenu de ces mouvements, la proportion des annulations et des restitutions
 <!-- tableau id=p029-t188 pages=29 -->
 Restitutions et annulations ayant affecté la réserve en 2013
 
-|  |  |  |  | Proportion des restitutions | Proportion des restitutions | Proportion des restitutions | Proportion des annulations | Proportion des annulations | Proportion des annulations |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PROGRAMMES |  |  |  |  |  |  |  |  |  |
-| › |  |  |  |  | T2 | HT2 |  | T2 | HT2 |
-| ›› 176 | Police nationale |  | AE |  | 0,0% | -47,8% |  | -100,0% | -50,8% |
-| ››› |  |  | CP |  | 0,0% | -50,9% |  | -100,0% | -47,5% |
-| ››› 152 | Gendarmerie Nationale |  | AE |  | -100,0% | -90,6% |  | 0,0% | -8,7% |
-| ››› |  |  | CP |  | -100,0% | -74,5% |  | 0,0% | -24,8% |
-| ››› 207 |  | Sécurité et circulation routières | AE |  | -100,0% | 0,0% |  | 0,0% | -92,1% |
-| ›› |  |  | CP |  | -100,0% | 0,0% |  | 0,0% | -92,1% |
-| ›› MISSION SECURITE |  |  | AE |  | -44,3% | -67,1% |  | -55,7% | -31,9% |
-| › |  |  | CP |  | -44,3% | -61,6% |  | -55,7% | -37,4% |
+|  |  |  |  | Proportion des restitutions | Proportion des restitutions | Proportion des annulations | Proportion des annulations |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PROGRAMMES |  |  |  |  |  |  |  |
+| › |  |  |  | T2 | HT2 | T2 | HT2 |
+| ›› 176 | Police nationale |  | AE | 0,0% | -47,8% | -100,0% | -50,8% |
+| ››› |  |  | CP | 0,0% | -50,9% | -100,0% | -47,5% |
+| ››› 152 | Gendarmerie Nationale |  | AE | -100,0% | -90,6% | 0,0% | -8,7% |
+| ››› |  |  | CP | -100,0% | -74,5% | 0,0% | -24,8% |
+| ››› 207 |  | Sécurité et circulation routières | AE | -100,0% | 0,0% | 0,0% | -92,1% |
+| ›› |  |  | CP | -100,0% | 0,0% | 0,0% | -92,1% |
+| ›› MISSION SECURITE |  |  | AE | -44,3% | -67,1% | -55,7% | -31,9% |
+| › |  |  | CP | -44,3% | -61,6% | -55,7% | -37,4% |
 <!-- /tableau -->
 
 (Source : DEPAFI)

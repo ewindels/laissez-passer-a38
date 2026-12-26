@@ -3810,13 +3810,13 @@ Droits d’auteur : 0,6 M€ - Dépenses de fonctionnement Des conventions sur l
 <!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p118-t168 pages=118 -->
-| Actions | Montant programmé en 2008 | Montant programmé en 2008 |
-| --- | --- | --- |
-| Action 01 Enseignement en collège |  | 0,32 M€ |
-| › Action 02 Enseignement général et technologique en lycée |  | 0,15 M€ |
-| › Action 03 Enseignement professionnel |  | 0,09 M€ |
-| › Action 05 Enseignement post-baccalauréat |  | 0,02 M€ |
-| TOTAL |  | 0,58 M€ |
+| Actions | Montant programmé en 2008 |
+| --- | --- |
+| Action 01 Enseignement en collège | 0,32 M€ |
+| › Action 02 Enseignement général et technologique en lycée | 0,15 M€ |
+| › Action 03 Enseignement professionnel | 0,09 M€ |
+| › Action 05 Enseignement post-baccalauréat | 0,02 M€ |
+| TOTAL | 0,58 M€ |
 <!-- /tableau -->
 
 <!-- p. 119 -->

@@ -494,9 +494,9 @@ En l’absence d’autorisation d’engagement en 2025, aucun crédit de paiemen
 <!-- tableau id=p026-t213 pages=26 -->
 ACTION 01 – Contribution au désendettement de l'État
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -795,15 +795,15 @@ Sur cette base et compte tenu des prévisions de consommation en AE et en CP sur
 <!-- tableau id=p038-t213 pages=38 -->
 11 – Opérations structurantes et cessions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 140 000 000 | 140 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 20 000 000 | 26 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 20 000 000 | 26 000 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 120 000 000 | 114 000 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 117 000 000 | 111 000 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 3 000 000 | 3 000 000 | 0 |  | 0 |
-| Total | 140 000 000 | 140 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 140 000 000 | 140 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 20 000 000 | 26 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 20 000 000 | 26 000 000 | 0 | 0 |
+| › Dépenses d’investissement | 120 000 000 | 114 000 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 117 000 000 | 111 000 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 3 000 000 | 3 000 000 | 0 | 0 |
+| Total | 140 000 000 | 140 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 11 porte les opérations de restructuration du parc immobilier domanial, qui visent à augmenter la valeur vénale des bâtiments concernés par rapport à son niveau initial, et les frais préalables aux cessions.
@@ -840,14 +840,14 @@ Les dépenses de fonctionnement (titre 3) sur l’action 11 accompagnent à titr
 <!-- tableau id=p039-t288 pages=39 -->
 12 – Contrôles règlementaires, audits, expertises et diagnostics
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 15 000 000 | 15 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 14 000 000 | 14 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 14 000 000 | 14 000 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| Total | 15 000 000 | 15 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 15 000 000 | 15 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 14 000 000 | 14 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 14 000 000 | 14 000 000 | 0 | 0 |
+| › Dépenses d’investissement | 1 000 000 | 1 000 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 1 000 000 | 1 000 000 | 0 | 0 |
+| Total | 15 000 000 | 15 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 La loi impose à l’État, comme à tout propriétaire, que les bâtiments occupés par ses services fassent régulièrement l’objet de contrôles et de diagnostics techniques afin de s’assurer du bon fonctionnement des installations et de leur conformité aux normes et réglementations. Tout immeuble est soumis à des contrôles réglementaires, tant lors de sa construction puis de sa mise en service que dans le cadre de vérifications périodiques du bâti ou de ses équipements. La mise en sécurité constitue une part de la programmation des dépenses d’entretien sur le CAS immobilier, notamment au titre des actions de contrôles réglementaires, expertises et audits immobiliers (action 12) et des opérations de maintenance préventive et corrective (action 13).
@@ -874,14 +874,14 @@ Les dépenses liées à l’action n° 12, qui concernent des contrats de presta
 <!-- tableau id=p040-t250 pages=40 -->
 13 – Maintenance à la charge du propriétaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 48 000 000 | 45 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 45 000 000 | 42 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 45 000 000 | 42 000 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 3 000 000 | 3 000 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 3 000 000 | 3 000 000 | 0 |  | 0 |
-| Total | 48 000 000 | 45 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 48 000 000 | 45 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 45 000 000 | 42 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 45 000 000 | 42 000 000 | 0 | 0 |
+| › Dépenses d’investissement | 3 000 000 | 3 000 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 3 000 000 | 3 000 000 | 0 | 0 |
+| Total | 48 000 000 | 45 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 13 identifie les dépenses portant sur la maintenance préventive et sur la maintenance corrective.
@@ -908,14 +908,14 @@ Quant à la maintenance corrective, elle peut aussi bien relever du titre 3 (tra
 <!-- tableau id=p041-t172 pages=41 -->
 14 – Gros entretien, réhabilitation, mise en conformité et remise en état
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 137 000 000 | 140 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 50 000 000 | 45 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 50 000 000 | 45 000 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 87 000 000 | 95 000 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 87 000 000 | 95 000 000 | 0 |  | 0 |
-| Total | 137 000 000 | 140 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 137 000 000 | 140 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 50 000 000 | 45 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 50 000 000 | 45 000 000 | 0 | 0 |
+| › Dépenses d’investissement | 87 000 000 | 95 000 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 87 000 000 | 95 000 000 | 0 | 0 |
+| Total | 137 000 000 | 140 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 14 identifie les dépenses de gros entretien et de renouvellement portant sur les travaux lourds de mise en conformité et de remise en état. Ces dépenses correspondent aux travaux significatifs réalisés sur le bâti et les équipements sans relever des opérations structurantes portées par l’action 11.

@@ -910,10 +910,10 @@ Avances aux départements sur les frais de gestion de la taxe foncière sur les 
 <!-- tableau id=p036-t156 pages=36 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 959 261 559 959 261 559 | 959 261 559 959 261 559 |
-| Total |  | 959 261 559 | 959 261 559 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 959 261 559 959 261 559 | 959 261 559 959 261 559 |
+| Total | 959 261 559 | 959 261 559 |
 <!-- /tableau -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les départements bénéficient à compter de 2014 de la totalité de la ressource fiscale perçue par l’État, l’année précédente, au titre des frais de gestion nets de la taxe foncière sur les propriétés bâties. Le montant à percevoir par les départements en 2018 est évalué à  959 261 559 €. Ce transfert contribue à assurer aux départements les ressources pérennes et suffisantes nécessaires au financement des allocations individuelles de solidarité, notamment le RSA qui a fait l’objet d’une revalorisation exceptionnelle dans le cadre du plan de lutte contre la pauvreté et pour l’inclusion sociale. Ces nouvelles ressources sont réparties entre départements en fonction de critères de péréquation qui sont fonction d’un indicateur de ressources fiscales et financières, du revenu moyen par habitant, du taux de taxe foncière sur les propriétés bâties, ainsi que de la charge liée à la gestion du revenu de solidarité active, de l’allocation personnalisée d’autonomie et de la prestation de compensation du handicap.
@@ -936,10 +936,10 @@ Avances aux régions sur les frais de gestion de la contribution foncière des e
 <!-- tableau id=p036-t572 pages=36 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 963 657 402 963 657 402 | 963 657 402 963 657 402 |
-| Total |  | 963 657 402 | 963 657 402 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 963 657 402 963 657 402 | 963 657 402 963 657 402 |
+| Total | 963 657 402 | 963 657 402 |
 <!-- /tableau -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les régions, la collectivité territoriale de Corse et le département de Mayotte bénéficient de nouvelles ressources fiscales dynamiques en substitution de la dotation générale de décentralisation relative à la formation professionnelle pour un montant évalué à 963 657 402 €. La compensation est répartie à hauteur de 654 801 402 € par des ressources fiscales dynamiques, et, pour 309 000 000 €, par une fraction supplémentaire de taxe intérieure sur la consommation de produits énergétiques. Les ressources fiscales dynamiques correspondent aux frais de gestion perçus par l’État au titre de la taxe d’habitation (TH), de la cotisation foncière des entreprises (CFE) et de la cotisation sur la valeur ajoutée des entreprises (CVAE). Le montant de ces ressources fiscales dynamiques est directement corrélé à l’évolution moyenne des impôts locaux auxquels se rapportent les frais de gestion. Ces nouvelles ressources sont réparties entre les régions au prorata de ce que chacune d'entre elle recevait au titre de la dotation générale de décentralisation relative à la formation professionnelle en 2013, conformément aux obligations constitutionnelles de compensation des charges découlant des compétences transférées.

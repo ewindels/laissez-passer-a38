@@ -353,20 +353,20 @@ Les ouvertures nettes en gestion en 2020 ont été portées principalement par l
 <!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t143 pages=22 -->
-| Tableau n° 4 : Annulations et ouvertures par programme en LFR | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › AE |  | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P113 | -0,16 M€ |  | -0,41 M€ |  | -0,08% |  |  | -0,20% |  | -0,08% |  |  | -0,07% |
-| › P159 | 11,60 M€ |  | 11,60 M€ |  | 2,29% |  |  | 2,29% |  | 2,24% |  |  | 2,23% |
-| ›› P174 | 638,70 M€ |  | 511,68 M€ |  | 25,67% |  |  | 21,33% |  | 19,82% |  |  | 21,26% |
-| ›› P181 | -21,35 M€ |  | -17,36 M€ |  | -2,76% |  |  | -2,25% |  | -2,76% |  |  | -2,75% |
-| ›› P203 | 271,85 M€ |  | 270,43 M€ |  | 8,65% |  |  | 8,54% |  | 2,24% |  |  | 2,65% |
-| ››› P205 | 19,25 M€ |  | 19,20 M€ |  | 12,05% |  |  | 11,92% |  | 10,46% |  |  | 10,19% |
-| ››› P217 | -4,44 M€ |  | -5,57 M€ |  | -2,30% |  |  | -2,51% |  | -2,28% |  |  | -2,00% |
-| ››› P345 | 15,34 M€ |  | 306,11 M€ |  | 0,59% |  |  | 11,45% |  | 0,59% |  |  | 0,51% |
-| › Total 2020 | 930,78 M€ |  | 1 095,68 M€ |  | 8,89% |  |  | 10,42% |  | 4,60% |  |  | 5,01% |
-| Dont ouverture en LFR |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | 1 041,03 M€ |  | 1 330,34 M€ |  | 9,95% |  |  | 12,65% |  | 5,14% |  |  | 7,16% |
-| ›› P355 | -9,80 M€ |  | -9,80 M€ |  | -2,40% |  |  | -2,40% |  | -2,46% |  |  | -2,46% |
+| Tableau n° 4 : Annulations et ouvertures par programme en LFR | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › AE |  | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P113 | -0,16 M€ |  | -0,41 M€ |  | -0,08% |  | -0,20% |  | -0,08% |  | -0,07% |
+| › P159 | 11,60 M€ |  | 11,60 M€ |  | 2,29% |  | 2,29% |  | 2,24% |  | 2,23% |
+| ›› P174 | 638,70 M€ |  | 511,68 M€ |  | 25,67% |  | 21,33% |  | 19,82% |  | 21,26% |
+| ›› P181 | -21,35 M€ |  | -17,36 M€ |  | -2,76% |  | -2,25% |  | -2,76% |  | -2,75% |
+| ›› P203 | 271,85 M€ |  | 270,43 M€ |  | 8,65% |  | 8,54% |  | 2,24% |  | 2,65% |
+| ››› P205 | 19,25 M€ |  | 19,20 M€ |  | 12,05% |  | 11,92% |  | 10,46% |  | 10,19% |
+| ››› P217 | -4,44 M€ |  | -5,57 M€ |  | -2,30% |  | -2,51% |  | -2,28% |  | -2,00% |
+| ››› P345 | 15,34 M€ |  | 306,11 M€ |  | 0,59% |  | 11,45% |  | 0,59% |  | 0,51% |
+| › Total 2020 | 930,78 M€ |  | 1 095,68 M€ |  | 8,89% |  | 10,42% |  | 4,60% |  | 5,01% |
+| Dont ouverture en LFR |  |  |  |  |  |  |  |  |  |  |  |
+| › | 1 041,03 M€ |  | 1 330,34 M€ |  | 9,95% |  | 12,65% |  | 5,14% |  | 7,16% |
+| ›› P355 | -9,80 M€ |  | -9,80 M€ |  | -2,40% |  | -2,40% |  | -2,46% |  | -2,46% |
 <!-- /tableau -->
 
 Source : Cour des comptes.

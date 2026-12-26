@@ -966,27 +966,27 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 <!-- tableau id=p028-t158 pages=28 -->
 Tableau 13 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
 
-| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2001 |  |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2002 |  |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2003 |  |  |  |  |  |  | 26,50 % | 24,00 % | 15,50 % |
-| 2004 |  |  |  |  |  |  | 26,90 % | 24,00 % | 15,50 % |
-| 2005 |  |  |  |  |  |  | 27,30 % | 24,00 % | 15,50 % |
-| 2006 | 49,90 % |  |  | 0,30 % |  | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
-| 2007 | 50,74 % |  |  | 0,31 % |  | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
-| 2008 | 55,71 % |  |  | 0,31 % |  | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
-| 2009 | 60,14 % |  |  | 0,32 % |  | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
-| 2010 | 62,14 % |  |  | 0,33 % |  | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
-| 2011 | 65,39 % |  |  | 0,33 % |  | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
-| 2012 | 68,59 % |  |  | 0,33 % |  | 121,55 % | 27,30 % * | 33,00 % * | 15,60 % * |
-| 2013 | 71,78 %** |  |  | 0,32 % |  | 126,07 % | 28,85 % | 33,23 % | 15,70 % |
-| › 2014 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
-| › 2015 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
-| › 2016 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
-| › 2017 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| › 2018 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| 2019 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,30 % |
+| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2001 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2002 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2003 |  |  |  | 26,50 % | 24,00 % | 15,50 % |
+| 2004 |  |  |  | 26,90 % | 24,00 % | 15,50 % |
+| 2005 |  |  |  | 27,30 % | 24,00 % | 15,50 % |
+| 2006 | 49,90 % | 0,30 % | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
+| 2007 | 50,74 % | 0,31 % | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
+| 2008 | 55,71 % | 0,31 % | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
+| 2009 | 60,14 % | 0,32 % | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
+| 2010 | 62,14 % | 0,33 % | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
+| 2011 | 65,39 % | 0,33 % | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
+| 2012 | 68,59 % | 0,33 % | 121,55 % | 27,30 % * | 33,00 % * | 15,60 % * |
+| 2013 | 71,78 %** | 0,32 % | 126,07 % | 28,85 % | 33,23 % | 15,70 % |
+| › 2014 | 74,28 % | 0,32 % | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
+| › 2015 | 74,28 % | 0,32 % | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
+| › 2016 | 74,28 % | 0,32 % | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
+| › 2017 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| › 2018 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| 2019 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,30 % |
 
 * Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
 <!-- /tableau -->
@@ -1950,9 +1950,9 @@ Ce régime se caractérise par la baisse progressive de l’effectif des cotisan
 <!-- tableau id=p053-t708 pages=53 -->
 Le FSPOEIE compte, au 31 décembre 2018, 378 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
-| défense | défense | équipement, logement et transport | anciens combattants | anciens combattants | intérieur | intérieur | industrie | industrie | économie et finances | économie et finances | autres | autres |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 156 | 176 |  | 8 |  | 14 |  | 2 |  | 13 |  | 9 |
+| défense | équipement, logement et transport | anciens combattants | intérieur | industrie | économie et finances | autres |
+| --- | --- | --- | --- | --- | --- | --- |
+| 156 | 176 | 8 | 14 | 2 | 13 | 9 |
 <!-- /tableau -->
 
 [^50]: 50 Retenues à la charge des ouvriers et contribution des établissements employeurs 51 Le décret n° 2013-1290 du 27 décembre 201351 modifiant les taux de cotisations d’assurance vieillesse de divers régimes de sécurité sociale et des cotisations familiales
@@ -2056,16 +2056,16 @@ Les taux de cotisation applicables sont fonction de la tranche et sont répartis
 <!-- tableau id=p057-t111 pages=57 -->
 Tableau 25 : Taux de cotisation selon la tranche entre 1992 et 2019
 
-| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| du 01/01/1992 au 31/12/2010 |  |  | 2,25% |  |  | 3,38% |  | 5,95% |  |  | 11,55% |
-| › du 01/01/2011 au 31/12/2011 |  |  | 2,28% |  |  | 3,41% |  | 6,00% |  |  | 11,60% |
-| › du 01/01/2012 au 31/12/2012 |  |  | 2,35% |  |  | 3,53% |  | 6,10% |  |  | 11,70% |
-| › du 01/01/2013 au 31/12/2013 |  |  | 2,45% |  |  | 3,68% |  | 6,23% |  |  | 11,83% |
-| › du 01/01/2014 au 31/12/2014 |  |  | 2,54% |  |  | 3,80% |  | 6,38% |  |  | 11,98% |
-| › du 01/01/2015 au 31/12/2015 |  |  | 2,64% |  |  | 3,96% |  | 6,58% |  |  | 12,18% |
-| › du 01/01/2016 au 31/12/2016 |  |  | 2,72% |  |  | 4,08% |  | 6,75% |  |  | 12,35% |
-| › Depuis le 01/01/2017 |  |  | 2,80% |  |  | 4,20% |  | 6,95% |  |  | 12,55% |
+| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
+| --- | --- | --- | --- | --- |
+| du 01/01/1992 au 31/12/2010 | 2,25% | 3,38% | 5,95% | 11,55% |
+| › du 01/01/2011 au 31/12/2011 | 2,28% | 3,41% | 6,00% | 11,60% |
+| › du 01/01/2012 au 31/12/2012 | 2,35% | 3,53% | 6,10% | 11,70% |
+| › du 01/01/2013 au 31/12/2013 | 2,45% | 3,68% | 6,23% | 11,83% |
+| › du 01/01/2014 au 31/12/2014 | 2,54% | 3,80% | 6,38% | 11,98% |
+| › du 01/01/2015 au 31/12/2015 | 2,64% | 3,96% | 6,58% | 12,18% |
+| › du 01/01/2016 au 31/12/2016 | 2,72% | 4,08% | 6,75% | 12,35% |
+| › Depuis le 01/01/2017 | 2,80% | 4,20% | 6,95% | 12,55% |
 <!-- /tableau -->
 
 L’Ircantec étant un régime complémentaire par points, les cotisations sont transformées en unités de compte appelées points de retraite en fonction de la valeur d’achat du point, également appelée salaire de référence.
@@ -2206,12 +2206,12 @@ Tableau 29 : Répartition des effectifs en fonction des différentes périodicit
 <!-- tableau id=p061-t189 pages=61 -->
 flux de nouveaux retraités 2018
 
-| Périodicité Mensuelle | Stock des retraités à fin 2018 Effectifs % 496 933 23,7% | Stock des retraités à fin 2018 Effectifs % 496 933 23,7% | Stock des retraités à fin 2018 Effectifs % 496 933 23,7% | Flux nouveaux retraités 2018* Effectifs % 22 734 11,4% | Flux nouveaux retraités 2018* Effectifs % 22 734 11,4% | Flux nouveaux retraités 2018* Effectifs % 22 734 11,4% | Flux nouveaux retraités 2018* Effectifs % 22 734 11,4% |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Trimestrielle | 766 772 |  | 36,5% | 32 355 |  |  | 16,2% |
-| Annuelle | 836 162 |  | 39,8% | 43 767 |  |  | 21,9% |
-| Capital unique |  |  |  | 101 013 |  |  | 50,5% |
-| Total | 2 099 867 |  | 100,0% | 199 869 |  |  | 100,0% |
+| Périodicité Mensuelle | Stock des retraités à fin 2018 Effectifs % 496 933 23,7% | Stock des retraités à fin 2018 Effectifs % 496 933 23,7% | Flux nouveaux retraités 2018* Effectifs % 22 734 11,4% | Flux nouveaux retraités 2018* Effectifs % 22 734 11,4% |
+| --- | --- | --- | --- | --- |
+| Trimestrielle | 766 772 | 36,5% | 32 355 | 16,2% |
+| Annuelle | 836 162 | 39,8% | 43 767 | 21,9% |
+| Capital unique |  |  | 101 013 | 50,5% |
+| Total | 2 099 867 | 100,0% | 199 869 | 100,0% |
 
 * inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
 <!-- /tableau -->
@@ -2387,12 +2387,12 @@ Tableau 34 : Durée d’assurance requise pour atteindre le taux plein par gén�
 <!-- tableau id=p066-t527 pages=66 -->
 (hors départs anticipés)
 
-|  |  | De 1958 à | De 1961 à | De 1964 à | De 1967 à | De 1970 à | >1972 | >1972 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Année de naissance |  |  |  |  |  |  |  |  |
-|  |  | 1960 | 1963 | 1966 | 1969 | 1972 |  |  |
-| › Durée minimale | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 |  | 43 |
-| › | en trimestres | 167 | 168 | 169 | 170 | 171 |  | 172 |
+|  |  | De 1958 à | De 1961 à | De 1964 à | De 1967 à | De 1970 à | >1972 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Année de naissance |  |  |  |  |  |  |  |
+|  |  | 1960 | 1963 | 1966 | 1969 | 1972 |  |
+| › Durée minimale | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 | 43 |
+| › | en trimestres | 167 | 168 | 169 | 170 | 171 | 172 |
 <!-- /tableau -->
 
 ##### 2) La revalorisation des pensions en fonction de l’évolution des prix, comme pour les retraites du régime général
@@ -2557,14 +2557,14 @@ L’âge légal de départ à la retraite, ou âge d’ouverture des droits (AOD
 À l’issue de la phase transitoire, en 2017, l’âge d’ouverture des droits des fonctionnaires appartenant à la catégorie dite sédentaire est désormais, pour les générations 1955 et suivantes, de 62 ans, comme pour les salariés du secteur privé (cf. tableau ci-dessous).
 
 <!-- tableau id=p071-t560 pages=71 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Age d’ouverture du droit | Age d’ouverture du droit |
-| --- | --- | --- | --- |
-|  | avant le 01/07/1951 |  | 60 ans |
-|  | entre le 01/07/1951 au 31/12/1951 |  | 60 ans et 4 mois |
-|  | en 1952 |  | 60 ans et 9 mois |
-|  | en 1953 |  | 61 ans et 2 mois |
-|  | en 1954 |  | 61 ans et 7 mois |
-|  | en 1955 ou après |  | 62 ans |
+| Agent de la catégorie sédentaire né… | Age d’ouverture du droit |
+| --- | --- |
+| avant le 01/07/1951 | 60 ans |
+| entre le 01/07/1951 au 31/12/1951 | 60 ans et 4 mois |
+| en 1952 | 60 ans et 9 mois |
+| en 1953 | 61 ans et 2 mois |
+| en 1954 | 61 ans et 7 mois |
+| en 1955 ou après | 62 ans |
 <!-- /tableau -->
 
 Pour les fonctionnaires appartenant à la catégorie active, c'est-à-dire appartenant à un corps dont l’âge d’ouverture des droits était, avant l’entrée en vigueur de la loi du 9 novembre 2010, inférieur à 60 ans, l’âge d’ouverture des droits a été relevé de deux ans dans les mêmes conditions que pour les fonctionnaires de la catégorie sédentaire. L’âge d’ouverture des droits des fonctionnaires dits « super actifs », autrefois fixé à 50 ans, est désormais de 52 ans à compter de 2017 (génération 1965 et suivantes) ; l’âge d’ouverture des droits des fonctionnaires dits actifs, autrefois fixé à 55 ans, est désormais de 57 ans (générations 1960 et suivantes).
@@ -2603,14 +2603,14 @@ Quelle que soit leur catégorie, la limite d’âge des fonctionnaires connaît 
 Pour la catégorie sédentaire, cette limite d’âge est augmentée de 4 mois à compter de la génération née après le 1er juillet 1951, puis de 5 mois supplémentaire par génération, pour les générations nées après le 1er janvier 1952. Elle est désormais de 67 ans pour les générations 1955 et suivantes.
 
 <!-- tableau id=p072-t562 pages=72 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Limite d’âge |
-| --- | --- | --- |
-|  | avant le 01/07/1951 | 65 ans |
-|  | entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
-|  | en 1952 | 65 ans et 9 mois |
-|  | en 1953 | 66 ans et 2 mois |
-|  | en 1954 | 66 ans et 7 mois |
-|  | en 1955 ou après | 67 ans |
+| Agent de la catégorie sédentaire né… | Limite d’âge |
+| --- | --- |
+| avant le 01/07/1951 | 65 ans |
+| entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
+| en 1952 | 65 ans et 9 mois |
+| en 1953 | 66 ans et 2 mois |
+| en 1954 | 66 ans et 7 mois |
+| en 1955 ou après | 67 ans |
 <!-- /tableau -->
 
 De même, pour les catégories actives, leur limite d’âge connaît la même évolution que l’âge d’ouverture des droits. Ainsi, lorsque la limite d’âge était auparavant de 60 ans, elle est augmentée de 4 mois à compter de la génération née après le 1er juillet 1956, puis de 5 mois chaque année à compter de la génération née après le 1er janvier 1957. Elle est désormais de 62 ans pour les générations 1960 et suivantes. De même, pour certains fonctionnaires de la police nationale et de l’administration pénitentiaire, la limite d’âge a été portée à 57 ans à partir de la génération 1965 (cf. tableaux ci-dessous).
@@ -2645,16 +2645,16 @@ De même, pour les catégories actives, leur limite d’âge connaît la même �
 La limite d’âge des ingénieurs du contrôle de la navigation aérienne (ICNA) a évolué selon un rythme spécifique dans la mesure où l’écart entre leur AOD et leur limite d’âge était de sept ans et non de cinq ans, comme les autres personnels relevant de la catégorie active. Le tableau ci-dessous rappelle ces paramètres.
 
 <!-- tableau id=p073-t492 pages=73 -->
-| Année de naissance | Année de naissance | Ancien AOD | Année d’atteinte de l’ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année d’atteinte |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| de la nouvelle |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  | limite d’âge |
-|  | avant le | 50 ans |  | avant le | \+0 mois |  | 57 ans |  | 2018 au plus tard |  |
-|  | 01/07/1961 |  |  | 01/07/2011 |  |  |  |  |  |  |
-|  | du 01/07/1961 au | 50 ans |  | du 01/07/2011 au | \+4 mois |  | 57 ans et 4 mois |  | 2018 ou 2019 |  |
-|  | 31/12/1961 |  |  | 31/12/2011 |  |  |  |  |  |  |
-|  | 1962 | 50 ans |  | 2012 |  | \+9 mois |  | 57 ans et 9 mois |  | 2019 |
-|  | 1963 ou après | 50 ans |  | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
+| Année de naissance | Année de naissance | Ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année d’atteinte |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| de la nouvelle |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | limite d’âge |
+|  | avant le | 50 ans | avant le | \+0 mois |  | 57 ans |  | 2018 au plus tard |  |
+|  | 01/07/1961 |  | 01/07/2011 |  |  |  |  |  |  |
+|  | du 01/07/1961 au | 50 ans | du 01/07/2011 au | \+4 mois |  | 57 ans et 4 mois |  | 2018 ou 2019 |  |
+|  | 31/12/1961 |  | 31/12/2011 |  |  |  |  |  |  |
+|  | 1962 | 50 ans | 2012 |  | \+9 mois |  | 57 ans et 9 mois |  | 2019 |
+|  | 1963 ou après | 50 ans | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2690,22 +2690,22 @@ S’agissant des catégories actives, l’âge d’annulation de la décote conn
 <!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 75 -->
 
 <!-- tableau id=p075-t114 pages=75 -->
-| Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 |
-| --- | --- | --- |
-|  | Agent de la catégorie active né… | Age d’annulation de la décote |
-|  | entre le 01/01/1956 et le 30/06/1956 | 57 ans et 9 mois |
-|  | entre le 01/07/1956 au 31/08/1956 | 58 ans et 1 mois |
-|  | entre le 01/09/1956 au 31/12/1956 | 58 ans et 4 mois |
-|  | entre le 01/01/1957 au 31/03/1957 | 58 ans et 9 mois |
-|  | entre le 01/04/1957 au 31/12/1957 | 59 ans |
-|  | entre le 01/01/1958 au 31/10/1958 | 59 ans et 8 mois |
-|  | entre le 01/11/1958 au 31/12/1958 | 59 ans et 11 mois |
-|  | entre le 01/01/1959 au 31/05/1959 | 60 ans et 4 mois |
-|  | entre le 01/06/1959 au 31/12/1959 | 60 ans et 7 mois |
-|  | en 1960 | 61 ans et 3 mois |
-|  | en 1961 | 61 ans et 6 mois |
-|  | en 1962 | 61 ans et 9 mois |
-|  | en 1963 ou après | 62 ans |
+| Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 |
+| --- | --- |
+| Agent de la catégorie active né… | Age d’annulation de la décote |
+| entre le 01/01/1956 et le 30/06/1956 | 57 ans et 9 mois |
+| entre le 01/07/1956 au 31/08/1956 | 58 ans et 1 mois |
+| entre le 01/09/1956 au 31/12/1956 | 58 ans et 4 mois |
+| entre le 01/01/1957 au 31/03/1957 | 58 ans et 9 mois |
+| entre le 01/04/1957 au 31/12/1957 | 59 ans |
+| entre le 01/01/1958 au 31/10/1958 | 59 ans et 8 mois |
+| entre le 01/11/1958 au 31/12/1958 | 59 ans et 11 mois |
+| entre le 01/01/1959 au 31/05/1959 | 60 ans et 4 mois |
+| entre le 01/06/1959 au 31/12/1959 | 60 ans et 7 mois |
+| en 1960 | 61 ans et 3 mois |
+| en 1961 | 61 ans et 6 mois |
+| en 1962 | 61 ans et 9 mois |
+| en 1963 ou après | 62 ans |
 <!-- /tableau -->
 
 <!-- tableau id=p075-t399 pages=75 -->
@@ -2751,21 +2751,21 @@ Un exemple est présenté dans les deux dernières colonnes du tableau ci-après
 <!-- tableau id=p076-t452 pages=76 -->
 Tableau 38 : Taux de décote selon le régime et la génération
 
-| Année d’atteinte de l’âge légal de la retraite | Année d’atteinte de l’âge légal de la retraite | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote › Régime des fonctionnaires | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote › Régime général | Exemple : taux de décote pour une pension liquidée à l'âge légal avec 5 années manquantes par rapport à la durée d’assurance taux plein › Régime des fonctionnaires | Exemple : taux de décote pour une pension liquidée à l'âge légal avec 5 années manquantes par rapport à la durée d’assurance taux plein › Régime général |
-| --- | --- | --- | --- | --- | --- |
-|  | 2008 | 0,375 % - 8 trimestres | 1,875 % | 3 % | 37,5 % |
-|  | 2009 | 0,5 % - 9 trimestres | 1,75 % | 4,50 % | 35 % |
-|  | 2010 | 0,625 % - 10 trimestres | 1,625 % | 6,25 % | 32,5 % |
-|  | 2011 | 0,75 % - 11 trimestres | 1,50 % | 8,25 % | 30 % |
-|  | 2012 | 0,875 % - 12 trimestres | 1,5 % / 1,375 % | 10,50 % | 30 % / 27,5 % |
-|  | 2013 | 1 % - 13 trimestres | 1,375 % | 13 % | 27,5 % |
-|  | 2014 | 1,125 % - 14 trimestres | 1,25 % | 15,75 % | 25 % |
-|  | 2015 | 1,25 % - 15 trimestres | 1,25 % | 18,75 % | 25 % |
-|  | 2016 | 1,25 % - 16 trimestres | 1,25 % | 20 % | 25 % |
-|  | 2017 | 1,25 %- 17 trimestres | 1,25 % | 21,25 % | 25 % |
-|  | 2018 | 1,25 % - 18 trimestres | 1,25 % | 22,50 % | 25 % |
-|  | 2019 | 1,25 % - 19 trimestres | 1,25 % | 23,75 % | 25 % |
-|  | 2020 | 1,25 % - 20 trimestres | 1,25 % | 25 % | 25 % |
+| Année d’atteinte de l’âge légal de la retraite | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote › Régime des fonctionnaires | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote › Régime général | Exemple : taux de décote pour une pension liquidée à l'âge légal avec 5 années manquantes par rapport à la durée d’assurance taux plein › Régime des fonctionnaires | Exemple : taux de décote pour une pension liquidée à l'âge légal avec 5 années manquantes par rapport à la durée d’assurance taux plein › Régime général |
+| --- | --- | --- | --- | --- |
+| 2008 | 0,375 % - 8 trimestres | 1,875 % | 3 % | 37,5 % |
+| 2009 | 0,5 % - 9 trimestres | 1,75 % | 4,50 % | 35 % |
+| 2010 | 0,625 % - 10 trimestres | 1,625 % | 6,25 % | 32,5 % |
+| 2011 | 0,75 % - 11 trimestres | 1,50 % | 8,25 % | 30 % |
+| 2012 | 0,875 % - 12 trimestres | 1,5 % / 1,375 % | 10,50 % | 30 % / 27,5 % |
+| 2013 | 1 % - 13 trimestres | 1,375 % | 13 % | 27,5 % |
+| 2014 | 1,125 % - 14 trimestres | 1,25 % | 15,75 % | 25 % |
+| 2015 | 1,25 % - 15 trimestres | 1,25 % | 18,75 % | 25 % |
+| 2016 | 1,25 % - 16 trimestres | 1,25 % | 20 % | 25 % |
+| 2017 | 1,25 %- 17 trimestres | 1,25 % | 21,25 % | 25 % |
+| 2018 | 1,25 % - 18 trimestres | 1,25 % | 22,50 % | 25 % |
+| 2019 | 1,25 % - 19 trimestres | 1,25 % | 23,75 % | 25 % |
+| 2020 | 1,25 % - 20 trimestres | 1,25 % | 25 % | 25 % |
 <!-- /tableau -->
 
 Afin de prendre en compte certaines situations spécifiques, la décote ne s’applique pas dans plusieurs cas, même si le fonctionnaire ne justifie pas de la durée d’assurance requise. Ainsi, pour limiter les effets de la décote pour les carrières les plus courtes, il est prévu un âge auquel la retraite est automatiquement accordée à taux plein et sans décote, même si la durée d’assurance nécessaire est incomplète, dit « âge d’annulation de la décote » (AAD).
@@ -4440,18 +4440,18 @@ PARTIE IV : PRINCIPALES DONNÉES
 <!-- tableau id=p121-t189 pages=121 -->
 Tableau 71 : Âge moyen de départ en retraite en 2017 et 2018
 
-|  |  | Fonctionnaires civils de l'État | Fonctionnaires civils de l'État | Fonctionnaires | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Fonctionnaires hospitaliers | Ouvriers d'Etat | Ouvriers d'Etat |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | civils de l'État |  |  |  |  |  |  |  |  |
-| hors Orange et la Poste |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Age à la radiation |  | 61 ans et 2 | 61 ans et 4 |  | 45 ans et 6 |  | 61 ans et 4 |  | 59 ans et 8 |  | 58 ans et 7 |
-| 2017 | des cadres |  | mois | mois |  | mois |  | mois |  | mois |  | mois |
-| › | Age à la |  | 61 ans et 4 | 61 ans et 6 |  | 45 ans et 7 |  | 61 ans et 5 |  | 59 ans et 10 |  | 60 ans et 3 |
-| › | liquidation |  | mois | mois |  | mois |  | mois |  | mois |  | mois |
-|  | Age à la radiation |  | 61 ans et 6 | 61 ans et 7 |  | 45 ans et 0 |  | 61 ans et 5 |  | 59 ans et 10 |  | 59 ans et 0 |
-| 2018 | des cadres |  | mois | mois |  | mois |  | mois |  | mois |  | mois |
-|  | Age à la |  | 61 ans et 8 | 61 ans et 10 |  | 45 ans et 1 |  | 61 ans et 6 |  | 60 ans et 0 |  | 60 ans et 4 |
-|  | liquidation |  | mois | mois |  | mois |  | mois |  | mois |  | mois |
+|  |  | Fonctionnaires civils de l'État | Fonctionnaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Ouvriers d'Etat |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | civils de l'État |  |  |  |  |
+| hors Orange et la Poste |  |  |  |  |  |  |  |
+|  | Age à la radiation | 61 ans et 2 | 61 ans et 4 | 45 ans et 6 | 61 ans et 4 | 59 ans et 8 | 58 ans et 7 |
+| 2017 | des cadres | mois | mois | mois | mois | mois | mois |
+| › | Age à la | 61 ans et 4 | 61 ans et 6 | 45 ans et 7 | 61 ans et 5 | 59 ans et 10 | 60 ans et 3 |
+| › | liquidation | mois | mois | mois | mois | mois | mois |
+|  | Age à la radiation | 61 ans et 6 | 61 ans et 7 | 45 ans et 0 | 61 ans et 5 | 59 ans et 10 | 59 ans et 0 |
+| 2018 | des cadres | mois | mois | mois | mois | mois | mois |
+|  | Age à la | 61 ans et 8 | 61 ans et 10 | 45 ans et 1 | 61 ans et 6 | 60 ans et 0 | 60 ans et 4 |
+|  | liquidation | mois | mois | mois | mois | mois | mois |
 <!-- /tableau -->
 
 Source : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2017 et 2018, y compris soldes de réserve pour les militaires, y compris départs anticipés pour carrières longues, invalidité, handicap et motifs familiaux.
@@ -4474,19 +4474,19 @@ Tableau 72 : Âge moyen de départ en retraite pour les fonctionnaires civils,
 <!-- tableau id=p122-t139 pages=122 -->
 séparé entre catégories sédentaires et actives
 
-|  |  | Fonctionnaires de l'État sédentaires | Fonctionnaires de l'État sédentaires | Fonctionnaires | Fonctionnaires territoriaux sédentaires | Fonctionnaires | Fonctionnaires hospitaliers sédentaires | Fonctionnaires hospitaliers sédentaires | Fonctionnaires |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | de l'État de |  | territoriaux de |  |  | hospitaliers de |
-|  |  |  |  | catégorie |  | catégorie |  |  | catégorie |
-|  |  |  |  | active |  | active |  |  | active |
-|  | Age à la radiation |  | 63 ans et 1 | 59 ans et 0 | 63 ans et 5 mois | 59 ans et 8 |  | 62 ans et 7 | 58 ans et 11 |
-| 2017 | des cadres |  | mois | mois |  | mois |  | mois | mois |
-| › | Age à la |  | 63 ans et 4 | 59 ans et 1 | 63 ans et 4 mois | 59 ans et 10 |  | 62 ans et 6 | 59 ans et 0 |
-| › | liquidation |  | mois | mois |  | mois |  | mois | mois |
-|  | Age à la radiation |  | 63 ans et 2 | 59 ans et 3 | 63 ans et 1 mois | 59 ans et 11 |  | 62 ans et 2 | 59 ans et 0 |
-| 2018 | des cadres |  | mois | mois |  | mois |  | mois | mois |
-|  | Age à la |  | 63 ans et 5 | 59 ans et 4 | 63 ans et 4 mois | 59 ans et 11 |  | 62 ans et 7 | 59 ans et 1 |
-|  | liquidation |  | mois | mois |  | mois |  | mois | mois |
+|  |  | Fonctionnaires de l'État sédentaires | Fonctionnaires | Fonctionnaires territoriaux sédentaires | Fonctionnaires | Fonctionnaires hospitaliers sédentaires | Fonctionnaires |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | de l'État de |  | territoriaux de |  | hospitaliers de |
+|  |  |  | catégorie |  | catégorie |  | catégorie |
+|  |  |  | active |  | active |  | active |
+|  | Age à la radiation | 63 ans et 1 | 59 ans et 0 | 63 ans et 5 mois | 59 ans et 8 | 62 ans et 7 | 58 ans et 11 |
+| 2017 | des cadres | mois | mois |  | mois | mois | mois |
+| › | Age à la | 63 ans et 4 | 59 ans et 1 | 63 ans et 4 mois | 59 ans et 10 | 62 ans et 6 | 59 ans et 0 |
+| › | liquidation | mois | mois |  | mois | mois | mois |
+|  | Age à la radiation | 63 ans et 2 | 59 ans et 3 | 63 ans et 1 mois | 59 ans et 11 | 62 ans et 2 | 59 ans et 0 |
+| 2018 | des cadres | mois | mois |  | mois | mois | mois |
+|  | Age à la | 63 ans et 5 | 59 ans et 4 | 63 ans et 4 mois | 59 ans et 11 | 62 ans et 7 | 59 ans et 1 |
+|  | liquidation | mois | mois |  | mois | mois | mois |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2017 et 2018, y compris soldes de réserve pour les militaires, mais hors départs anticipés pour invalidité, motifs familiaux, handicap et carrière longue.
@@ -4649,11 +4649,11 @@ Pour les titulaires, l'âge à l'entrée en paiement de la pension peut, dans ce
 <!-- tableau id=p126-t242 pages=126 -->
 Tableau 77 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation
 
-|  |  |  | Fonction publique territoriale | Fonction publique territoriale | Fonction publique hospitalière | Fonction publique hospitalière |
-| --- | --- | --- | --- | --- | --- | --- |
-| Fonction publique d'État |  |  |  |  |  |  |
-| › Titulaires civils (*) | Militaires | Ouvriers d'État (**) |  | Titulaires |  | Titulaires |
-| › 97,6% | 99,5% | 65,6% |  | 98,3% |  | 97,9% |
+|  |  |  | Fonction publique territoriale | Fonction publique hospitalière |
+| --- | --- | --- | --- | --- |
+| Fonction publique d'État |  |  |  |  |
+| › Titulaires civils (*) | Militaires | Ouvriers d'État (**) | Titulaires | Titulaires |
+| › 97,6% | 99,5% | 65,6% | 98,3% | 97,9% |
 <!-- /tableau -->
 
 (*) Y compris anciens agents d’Orange et de La Poste. (**) Y compris pensions payées sous avance. Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations. Champ : Flux de pensionnés de droit direct dont la pension est entrée en paiement en 2018.
@@ -4772,13 +4772,13 @@ Le ralentissement, puis le gel entre 2010 et 2016 de la valeur du point d’indi
 <!-- tableau id=p128-t602 pages=128 -->
 Tableau 5 : Pension moyenne des flux 2000, 2010 et 2018 (montant mensuel brut en € courants)
 
-|  | Fonctionnaires civils de l'État | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Année hospitaliers |  |  |  |  |  |  |  |  |  |
-| › 2000 | 1 765 |  | 1 464 | 1 049 | 1 105 |  | 1 076 |  | 1 425 |
-| › 2000 (en € 2018) | 2 236 |  | 1 854 | 1 330 | 1 400 |  | 1 363 |  | 1 805 |
-| › 2010 | 2 035 |  | 1 555 | 1 250 | 1 404 |  | 1 322 |  | 1 715 |
-| › 2018 | 2 143 |  | 1 544 | 1 272 | 1 549 |  | 1 376 |  | 1 956 |
+|  | Fonctionnaires civils de l'État | Militaires | Fonctionnaires territoriaux | Fonctionnaires | CNRACL | Ouvriers d'État |
+| --- | --- | --- | --- | --- | --- | --- |
+| Année hospitaliers |  |  |  |  |  |  |
+| › 2000 | 1 765 | 1 464 | 1 049 | 1 105 | 1 076 | 1 425 |
+| › 2000 (en € 2018) | 2 236 | 1 854 | 1 330 | 1 400 | 1 363 | 1 805 |
+| › 2010 | 2 035 | 1 555 | 1 250 | 1 404 | 1 322 | 1 715 |
+| › 2018 | 2 143 | 1 544 | 1 272 | 1 549 | 1 376 | 1 956 |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
@@ -4894,13 +4894,13 @@ et de 1/6e pour la fonction publique de l’État, où les fonctionnaires de cat
 <!-- tableau id=p130-t242 pages=130 -->
 Tableau 83 : Durée validée sur le flux de liquidations 2018106
 
-| En années | En années | Fonctionnaires civils de l’État | Militaires | Militaires | Fonctionnaires › territoriaux | Fonctionnaires › hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Services effectifs |  | 35 ans et 4 |  | 24 ans et 2 | 27 ans et 2 | 31 ans et 8 |  | 28 ans et 11 | n.d. |  |
-| › |  | mois |  | mois | mois | mois |  | mois |  |  |
-| › | Bonifications | 1 an et 7 mois |  | 8 ans et 5 mois | 1 an et 1 mois | 1 an et 5 mois |  | 1 an et 2 mois |  | n.d. |
-| › | Durée totale validée dans | 36 ans et 11 |  | 32 ans et 7 | 28 ans et 3 | 33 ans et 1 |  | 30 ans et 1 | n.d. |  |
-| › | le régime | mois |  | mois | mois | mois |  | mois |  |  |
+| En années | En années | Fonctionnaires civils de l’État | Militaires | Fonctionnaires › territoriaux | Fonctionnaires › hospitaliers | CNRACL | Ouvriers d'État | Ouvriers d'État |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Services effectifs |  | 35 ans et 4 | 24 ans et 2 | 27 ans et 2 | 31 ans et 8 | 28 ans et 11 | n.d. |  |
+| › |  | mois | mois | mois | mois | mois |  |  |
+| › | Bonifications | 1 an et 7 mois | 8 ans et 5 mois | 1 an et 1 mois | 1 an et 5 mois | 1 an et 2 mois |  | n.d. |
+| › | Durée totale validée dans | 36 ans et 11 | 32 ans et 7 | 28 ans et 3 | 33 ans et 1 | 30 ans et 1 | n.d. |  |
+| › | le régime | mois | mois | mois | mois | mois |  |  |
 <!-- /tableau -->
 
 n.d. : non disponible. Champ : Ensemble des pensions liquidées. Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations. Tableau B-1 en annexe.
@@ -4931,13 +4931,13 @@ PARTIE IV : PRINCIPALES DONNÉES
 <!-- tableau id=p131-t128 pages=131 -->
 Tableau 84 : Effectifs et durées de services des liquidants en 2018 bénéficiaires du minimum garanti
 
-|  |  | Effectifs | Effectifs | Pourcentage des | Durée de services des bénéficiaires | Durée de services des bénéficiaires |
-| --- | --- | --- | --- | --- | --- | --- |
-| liquidations de droit direct |  |  |  |  |  |  |
-| › | FPE - civils |  | 2 681 | 4,72% |  | 21 ans et 8 mois |
-| › | FPE - militaires |  | 2 123 | 17,99% |  | 8 ans et 5 mois |
-| › | FPT |  | 12 136 | 28,20% |  | 20 ans et 5 mois |
-| › | FPH |  | 4 344 | 16,70% |  | 21 ans et 6 mois |
+|  |  | Effectifs | Pourcentage des | Durée de services des bénéficiaires |
+| --- | --- | --- | --- | --- |
+| liquidations de droit direct |  |  |  |  |
+| › | FPE - civils | 2 681 | 4,72% | 21 ans et 8 mois |
+| › | FPE - militaires | 2 123 | 17,99% | 8 ans et 5 mois |
+| › | FPT | 12 136 | 28,20% | 20 ans et 5 mois |
+| › | FPH | 4 344 | 16,70% | 21 ans et 6 mois |
 <!-- /tableau -->
 
 Champ : Pensions civiles et militaires d’ayants droit entrées en paiement en 2017 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées). Source : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations. .
@@ -5103,12 +5103,12 @@ PARTIE IV : PRINCIPALES DONNÉES
 <!-- tableau id=p134-t142 pages=134 -->
 Tableau 89 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2018
 
-|  |  | Effectifs | Part parmi les liquidations | Part parmi les liquidations | Durée de services des bénéficiaires › (en T) | Montant mensuel moyen de pension › avant calcul du minimum garanti | Montant mensuel moyen de pension › après calcul du minimum garanti | Gain | Gain |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | FPE - civils | 2 681 |  | 4,7% | 87 | 758 € | 861 € |  | 103,12 € (+13,6 %) |
-| FPE - militaires |  | 2 123 |  | 18,0% | 34 | 354 € | 397 € | 43,23 € (+12,2 %) |  |
-| FPT |  | 12 136 |  | 28,2% | 82 | 681 € | 819 € | 138 € (+20,3 %) |  |
-| FPH |  | 4 344 |  | 16,7% | 86 | 711 € | 853 € | 142 € (+20 %) |  |
+|  |  | Effectifs | Part parmi les liquidations | Durée de services des bénéficiaires › (en T) | Montant mensuel moyen de pension › avant calcul du minimum garanti | Montant mensuel moyen de pension › après calcul du minimum garanti | Gain | Gain |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | FPE - civils | 2 681 | 4,7% | 87 | 758 € | 861 € |  | 103,12 € (+13,6 %) |
+| FPE - militaires |  | 2 123 | 18,0% | 34 | 354 € | 397 € | 43,23 € (+12,2 %) |  |
+| FPT |  | 12 136 | 28,2% | 82 | 681 € | 819 € | 138 € (+20,3 %) |  |
+| FPH |  | 4 344 | 16,7% | 86 | 711 € | 853 € | 142 € (+20 %) |  |
 <!-- /tableau -->
 
 Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2017. Montant de pension incluant principal, accessoires et majoration pour enfants.
@@ -6537,14 +6537,14 @@ Au total, et compte tenu de la déformation de la structure du flux116, l’âge
 <!-- tableau id=p153-t408 pages=153 -->
 Tableau 106 : Age moyen au départ, par année et par type de départ à la CNRACL
 
-| Type de départs Carrière longue | 2004 - | 2004 - | 2005 59,2 | 2005 59,2 | 2006 58,7 | 2006 58,7 | 2007 58,5 | 2007 58,5 | 2008 57,8 | 2009 58,4 | 2010 58,6 | 2010 58,6 | 2011 59,1 | 2011 59,1 | 2012 59,8 | 2012 59,8 | 2013 60,0 | 2014 60,4 | 2015 60,6 | 2015 60,6 | 2016 60,8 | 2016 60,8 | 2017 61,0 | 2017 61,0 | 2017 61,0 | 2018 61,2 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sédentaires | 60,6 |  | 60,7 |  | 60,6 |  | 60,8 |  | 60,9 | 60,9 | 61,0 |  | 61,4 |  | 62,0 |  | 62,1 | 62,8 | 63,1 |  | 63,1 |  |  | 63,2 |  | 63,2 |
-| Actifs | 56,0 |  | 56,2 |  | 56,4 |  | 56,5 |  | 56,5 | 56,9 | 56,9 |  | 57,2 |  | 57,8 |  | 58,0 | 58,5 | 58,9 |  | 59,0 |  |  | 59,1 |  | 59,3 |
-| Insalubres | 52,4 |  | 52,6 |  | 53,0 |  | 53,3 |  | 52,8 | 53,2 | 53,6 |  | 54,7 |  | 55,3 |  | 55,9 | 56,4 | 57,0 |  | 56,6 |  |  | 56,3 |  | 57,1 |
-| Parents de 3 49,9 enfants |  |  | 50,1 |  | 50,8 |  | 51,1 |  | 52,0 | 54,3 | 54,3 |  | 51,8 |  | 57,9 |  | 58,8 | 59,1 | 60,1 |  | 60,3 |  |  | 60,3 |  | 60,7 |
-| Handicapés | - |  | - |  | - |  | - |  | 57,6 | 57,8 | 57,4 |  | 57,4 |  | 58,0 |  | 58,6 | 58,6 | 58,9 |  | 58,7 |  |  | 59,1 |  | 59,4 |
-| Total vieillesse | 57,6 |  | 57,4 |  | 58,0 |  | 57,9 |  | 57,8 | 58,4 | 58,4 |  | 57,0 |  | 60,1 |  | 60,3 | 60,7 | 61,0 |  | 61,0 |  |  | 61,2 |  | 61,4 |
+| Type de départs Carrière longue | 2004 - | 2005 59,2 | 2006 58,7 | 2007 58,5 | 2008 57,8 | 2009 58,4 | 2010 58,6 | 2011 59,1 | 2012 59,8 | 2013 60,0 | 2014 60,4 | 2015 60,6 | 2016 60,8 | 2017 61,0 | 2018 61,2 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sédentaires | 60,6 | 60,7 | 60,6 | 60,8 | 60,9 | 60,9 | 61,0 | 61,4 | 62,0 | 62,1 | 62,8 | 63,1 | 63,1 | 63,2 | 63,2 |
+| Actifs | 56,0 | 56,2 | 56,4 | 56,5 | 56,5 | 56,9 | 56,9 | 57,2 | 57,8 | 58,0 | 58,5 | 58,9 | 59,0 | 59,1 | 59,3 |
+| Insalubres | 52,4 | 52,6 | 53,0 | 53,3 | 52,8 | 53,2 | 53,6 | 54,7 | 55,3 | 55,9 | 56,4 | 57,0 | 56,6 | 56,3 | 57,1 |
+| Parents de 3 49,9 enfants |  | 50,1 | 50,8 | 51,1 | 52,0 | 54,3 | 54,3 | 51,8 | 57,9 | 58,8 | 59,1 | 60,1 | 60,3 | 60,3 | 60,7 |
+| Handicapés | - | - | - | - | 57,6 | 57,8 | 57,4 | 57,4 | 58,0 | 58,6 | 58,6 | 58,9 | 58,7 | 59,1 | 59,4 |
+| Total vieillesse | 57,6 | 57,4 | 58,0 | 57,9 | 57,8 | 58,4 | 58,4 | 57,0 | 60,1 | 60,3 | 60,7 | 61,0 | 61,0 | 61,2 | 61,4 |
 <!-- /tableau -->
 
 Source : CNRACL
@@ -6695,11 +6695,11 @@ Tableau 111 : Taux de liquidation des nouvelles pensions civiles de droit direct
 <!-- tableau id=p156-t260 pages=156 -->
 ancienneté (hors minimum garanti)
 
-| 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % de liquidation avec surcote 70,28 ou décote |  | 70,01 | 69,80 | 69,24 | 69,14 | 68,58 | 68,95 | 68,95 | 69,26 | 69,79 | 70,70 | 70,85 | 70,93 | 70,59 | 69,98 | 69,29 |
-| % de liquidation avec surcote |  |  |  | 74,26 | 74,16 | 74,45 | 75,91 | 77,08 | 77,56 | 78,86 | 78,89 | 79,46 | 78,93 | 77,92 | 77,37 | 76,49 |
-| % de liquidation avec décote |  |  |  | 66,23 | 65,19 | 64,40 | 63,70 | 62,80 | 61,37 | 59,60 | 58,35 | 57,72 | 58,10 | 57,34 | 56,73 | 54,76 |
+| 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote | 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 % de liquidation sans surcote 70,28 69,82 69,32 68,63 68,33 67,66 67,99 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 ou décote |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| % de liquidation avec surcote 70,28 ou décote | 70,01 | 69,80 | 69,24 | 69,14 | 68,58 | 68,95 | 68,95 | 69,26 | 69,79 | 70,70 | 70,85 | 70,93 | 70,59 | 69,98 | 69,29 |
+| % de liquidation avec surcote |  |  | 74,26 | 74,16 | 74,45 | 75,91 | 77,08 | 77,56 | 78,86 | 78,89 | 79,46 | 78,93 | 77,92 | 77,37 | 76,49 |
+| % de liquidation avec décote |  |  | 66,23 | 65,19 | 64,40 | 63,70 | 62,80 | 61,37 | 59,60 | 58,35 | 57,72 | 58,10 | 57,34 | 56,73 | 54,76 |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l'État, bases des pensions 2004 à 2017.

@@ -680,9 +680,9 @@ Les routes hors agglomération représentent désormais 49 % des blessés graves
 <!-- tableau id=p012-t118 pages=12 -->
 En 2025, sur les 3 263 personnes décédées sur les routes, 2 523 étaient des hommes (+ 58 tués par rapport à 2024) et 740 des femmes (+ 12 tuées).
 
-| Tués Blessés graves estimés | homme femme homme femme | 2019 2 509 735 12 097 4 151 | 2024 2 465 728 11 960 3 964 | 2025p 2 523 740 12 618 4 132 | Evolution 2025- 2025-2019 2024 0,6% 2,4% 0,7% 1,6% 4,3% 5,5% -0,4% 4,2% | Evolution 2025- 2025-2019 2024 0,6% 2,4% 0,7% 1,6% 4,3% 5,5% -0,4% 4,2% |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | 2025-2024 2,4% 1,6% 5,5% 4,2% |
+| Tués Blessés graves estimés | homme femme homme femme | 2019 2 509 735 12 097 4 151 | 2024 2 465 728 11 960 3 964 | 2025p 2 523 740 12 618 4 132 | Evolution 2025- 2025-2019 2024 0,6% 2,4% 0,7% 1,6% 4,3% 5,5% -0,4% 4,2% |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | 2025-2024 2,4% 1,6% 5,5% 4,2% |
 <!-- /tableau -->
 
 Source : ONISR données définitives jusqu'en 2025

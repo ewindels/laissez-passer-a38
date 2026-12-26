@@ -1858,16 +1858,16 @@ c) Application de la mesure envisagée dans les collectivités d’outre mer
 La création d’un âge de départ anticipé spécifique à 62 ans pour les personnes reconnues inaptes ou invalides vient amoindrir le rendement de la mesure de relèvement de deux années de l'âge d'ouverture des droits à la retraite pour un montant évalué à 1,3 Md€ à l’horizon 2026 pour l’ensemble du système de retraite et à 0,9 Md€ pour les seuls régimes de base obligatoires (évaluation par la Cnav, via le modèle Prisme, montants arrondis à la dizaine de millions d’euros).
 
 <!-- tableau id=p065-t350 pages=65 -->
-| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ROBSS |  |  |  |  |  |  |  |  |
-| - Maladie |  |  |  |  |  |  |  |  |
-| - AT-MP |  |  |  |  |  |  |  |  |
-| - Famille |  |  |  |  |  |  |  |  |
-| - Vieillesse |  | -30 |  | -420 |  | -620 |  | -860 |
-| - Autonomie |  |  |  |  |  |  |  |  |
-| Etat |  | 0 |  | -10 |  | -10 |  | -10 |
-| Régimes complémentaires |  | -20 |  | -200 |  | -300 |  | -400 |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
+| --- | --- | --- | --- | --- |
+| ROBSS |  |  |  |  |
+| - Maladie |  |  |  |  |
+| - AT-MP |  |  |  |  |
+| - Famille |  |  |  |  |
+| - Vieillesse | -30 | -420 | -620 | -860 |
+| - Autonomie |  |  |  |  |
+| Etat | 0 | -10 | -10 | -10 |
+| Régimes complémentaires | -20 | -200 | -300 | -400 |
 <!-- /tableau -->
 
 ###### Facilitation des départs en RATH
@@ -1881,16 +1881,16 @@ Le maintien des âges actuels de départ anticipés pour les autres dispositifs 
 <!-- pied-page: 66 • PLFRSS 2023 -->
 
 <!-- tableau id=p066-t054 pages=66 -->
-| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ROBSS |  |  |  |  |  |  |  |  |
-| - Maladie |  |  |  |  |  |  |  |  |
-| - AT-MP |  |  |  |  |  |  |  |  |
-| - Famille |  |  |  |  |  |  |  |  |
-| - Vieillesse |  | -10 |  | -30 |  | -30 |  | -30 |
-| - Autonomie |  |  |  |  |  |  |  |  |
-| Etat |  |  |  |  |  |  |  |  |
-| Régimes complémentaires |  | -5 |  | -10 |  | -10 |  | -10 |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
+| --- | --- | --- | --- | --- |
+| ROBSS |  |  |  |  |
+| - Maladie |  |  |  |  |
+| - AT-MP |  |  |  |  |
+| - Famille |  |  |  |  |
+| - Vieillesse | -10 | -30 | -30 | -30 |
+| - Autonomie |  |  |  |  |
+| Etat |  |  |  |  |
+| Régimes complémentaires | -5 | -10 | -10 | -10 |
 <!-- /tableau -->
 
 ###### Renforcement des carrières longues
@@ -1908,16 +1908,16 @@ Le coût de l’ajustement du dispositif « RACL » consistant à :
 <!-- tableau id=p066-t486 pages=66 -->
 est évalué à 0,3 Md€ à l’horizon 2026 sur le champ du système de retraite, dont 0,2 Md€ pour les seuls régimes de base obligatoires. Ces coûts sont estimés à respectivement 25 M€ et 10 M€ en 2023.
 
-| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ROBSS |  |  |  |  |  |  |  |  |
-| - Maladie |  |  |  |  |  |  |  |  |
-| - AT-MP |  |  |  |  |  |  |  |  |
-| - Famille |  |  |  |  |  |  |  |  |
-| - Vieillesse |  | -10 |  | -100 |  | -140 |  | -180 |
-| - Autonomie |  |  |  |  |  |  |  |  |
-| Etat |  | 0 |  | -10 |  | -10 |  | -10 |
-| Régimes complémentaires |  | -15 |  | -70 |  | -90 |  | -90 |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
+| --- | --- | --- | --- | --- |
+| ROBSS |  |  |  |  |
+| - Maladie |  |  |  |  |
+| - AT-MP |  |  |  |  |
+| - Famille |  |  |  |  |
+| - Vieillesse | -10 | -100 | -140 | -180 |
+| - Autonomie |  |  |  |  |
+| Etat | 0 | -10 | -10 | -10 |
+| Régimes complémentaires | -15 | -70 | -90 | -90 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -2974,14 +2974,14 @@ L’impact financier de la revalorisation de 100 € du Mico et de la PMR, de la
 Au total, l’impact des mesures est évalué à 440 M€ en 2023, compte tenu de leur entrée en vigueur en septembre 2023. Il s’élèverait, selon les estimations à 1,4 Md€ en 2024, 1,5 Md€ en 2025 et 1,6 Md€ en 2026 (chiffres arrondis à la dizaine de millions d’euros).
 
 <!-- tableau id=p109-t221 pages=109 -->
-| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ROBSS |  |  |  |  |  |  |  |  |
-| - Maladie |  |  |  |  |  |  |  |  |
-| - AT-MP |  |  |  |  |  |  |  |  |
-| - Famille |  |  |  |  |  |  |  |  |
-| - Vieillesse (ROBSS) |  | -440 |  | -1380 |  | -1470 |  | -1560 |
-| - Autonomie |  |  |  |  |  |  |  |  |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 |
+| --- | --- | --- | --- | --- |
+| ROBSS |  |  |  |  |
+| - Maladie |  |  |  |  |
+| - AT-MP |  |  |  |  |
+| - Famille |  |  |  |  |
+| - Vieillesse (ROBSS) | -440 | -1380 | -1470 | -1560 |
+| - Autonomie |  |  |  |  |
 <!-- /tableau -->
 
 -Impact sur les dépenses de minimum vieillesse (ASPA)
@@ -2995,14 +2995,14 @@ Enfin, la mesure de revalorisation des minima de pension se traduit mécaniqueme
 Au total, l’impact de ces mesures est évalué à 5 M€ en 2023, compte tenu de leur entrée en vigueur en septembre 2023. Il s’élèverait, selon les estimations à 20 M€ les années suivantes (chiffres arrondis à la dizaine de millions d’euros).
 
 <!-- tableau id=p109-t573 pages=109 -->
-| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ROBSS |  |  |  |  |  |  |  |  |
-| - Maladie |  |  |  |  |  |  |  |  |
-| - AT-MP |  |  |  |  |  |  |  |  |
-| - Famille |  |  |  |  |  |  |  |  |
-| - Vieillesse |  | -5 |  | -20 |  | -20 |  | -10 |
-| - Autonomie |  |  |  |  |  |  |  |  |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
+| --- | --- | --- | --- | --- |
+| ROBSS |  |  |  |  |
+| - Maladie |  |  |  |  |
+| - AT-MP |  |  |  |  |
+| - Famille |  |  |  |  |
+| - Vieillesse | -5 | -20 | -20 | -10 |
+| - Autonomie |  |  |  |  |
 <!-- /tableau -->
 
 au 30 juin 2022 et du fichier apparié des échanges inter-régimes de retraite (EIRR) au 31 décembre 2021.
@@ -3464,16 +3464,16 @@ L’impact financier de l’attribution d’un trimestre assimilé pour 50 jours
 <!-- tableau id=p126-t499 pages=126 -->
 Au total, le coût global de la validation de périodes assimilées pour les 5 dispositifs s’établirait ainsi à près de 400 millions d’euros (constants 2019) en cumulé.
 
-| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ROBSS |  |  |  |  |  |  |  |  |
-| - Maladie |  |  |  |  |  |  |  |  |
-| - AT-MP |  |  |  |  |  |  |  |  |
-| - Famille |  |  |  |  |  |  |  |  |
-| - Vieillesse |  | -3 |  | -18 |  | -24 |  | -31 |
-| - Autonomie |  |  |  |  |  |  |  |  |
-| Etat |  |  |  |  |  |  |  |  |
-| Régimes complémentaires |  |  |  |  |  |  |  |  |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 |
+| --- | --- | --- | --- | --- |
+| ROBSS |  |  |  |  |
+| - Maladie |  |  |  |  |
+| - AT-MP |  |  |  |  |
+| - Famille |  |  |  |  |
+| - Vieillesse | -3 | -18 | -24 | -31 |
+| - Autonomie |  |  |  |  |
+| Etat |  |  |  |  |
+| Régimes complémentaires |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 127 -->
@@ -3686,14 +3686,14 @@ a) L’ouverture de droits à l’assurance vieillesse pour les parents aux foye
 Au total, ces mesures représentent un coût évalué à 140 M€ en année pleine à partir de 2024, dont 25 M€ pour les dépenses concernant des adultes handicapés et leurs aidants et 115 M€ pour celles servies au titre des enfants handicapés et leurs aidants. Il s’agit d’un coût en cotisation, correspondant à un versement de la CNAF vers la CNAV pour couvrir l’acquisition de trimestres et le report au compte. Ces dépenses seront ensuite rattachées à la branche autonomie, via un transfert de la CNSA vers la CNAF. La mesure est donc neutre pour la CNAF et représente une charge pour la CNSA et une recette pour la CNAV. Compte tenu de l’entrée en vigueur de la mesure en cours d’année, au 1er septembre 2023, les dépenses à la charge de la branche autonomie sont évaluées à 40 M€ en 2023. Elles s’élèveraient à 140 M€ en 2024 puis progresseraient comme le Smic.
 
 <!-- tableau id=p133-t487 pages=133 -->
-| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ROBSS |  |  |  |  |  |  |  |  |
-| - Maladie |  |  |  |  |  |  |  |  |
-| - AT-MP |  |  |  |  |  |  |  |  |
-| -Famille |  | 0 |  | 0 |  | 0 |  | 0 |
-| - Vieillesse |  | 40 |  | 140 |  | 140 |  | 140 |
-| - Autonomie |  | - 40 |  | -140 |  | -140 |  | -140 |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
+| --- | --- | --- | --- | --- |
+| ROBSS |  |  |  |  |
+| - Maladie |  |  |  |  |
+| - AT-MP |  |  |  |  |
+| -Famille | 0 | 0 | 0 | 0 |
+| - Vieillesse | 40 | 140 | 140 | 140 |
+| - Autonomie | - 40 | -140 | -140 | -140 |
 <!-- /tableau -->
 
 1 La CNSA rembourse la CNAF des cotisations au titre de l’AJPA et du CPA.
@@ -3824,27 +3824,27 @@ Le financement de l'assurance vieillesse des catégories de personnes mentionné
 <!-- pied-page: PLFRSS 2023 • 139 -->
 
 <!-- tableau id=p139-t054 pages=139 -->
-|  | d’une demande par le travailleur non salarié, dans des conditions définies par décret. L'affiliation à l'assurance vieillesse du régime général de sécurité sociale au titre des deuxième et troisième alinéas ne peut excéder une durée totale d'un an sur l'ensemble de la carrière. En outre, est affiliée obligatoirement à l'assurance vieillesse du régime général de sécurité sociale, pour autant qu'elle n'exerce aucune activité professionnelle ou seulement une activité à temps partiel, la personne et, pour un couple, l'un ou l'autre de ses membres : 1°) Ayant la charge d'un enfant handicapé qui n'est pas admis dans un internat, dont l'incapacité permanente est au moins égale à un taux fixé par décret et qui n'a pas atteint l'âge limite d'attribution de l'allocation d'éducation de l'enfant handicapé mentionnée à l’article L. 541-1, ou pour lequel elle est éligible au complément de cette allocation prévu au deuxième alinéa du même article ; 2°) Ou apportant son aide à une personne adulte handicapée dont la commission prévue à l'article L. 146-9 du code de l'action sociale et des familles reconnaît, selon des modalités définies par décret, que l'état nécessite une assistance ou une présence et dont le taux d'incapacité permanente est au moins égal au taux mentionné au 1°, et qui est, pour le bénéficiaire, une des personnes mentionnées aux 1° à 9° de l’article L. 3142-16 du code de travail. Le financement de l'assurance vieillesse des catégories de personnes mentionnées par le présent article est assuré par une cotisation à la charge exclusive des organismes débiteurs des prestations familiales et calculée sur des assiettes forfaitaires. La Caisse nationale de solidarité pour l'autonomie rembourse à la Caisse nationale des allocations familiales les cotisations acquittées par les organismes débiteurs des prestations familiales au titre des personnes mentionnées aux deuxième à septième alinéas. | d’une demande par le travailleur non salarié, dans des conditions définies par décret. L'affiliation à l'assurance vieillesse du régime général de sécurité sociale au titre des deuxième et troisième alinéas ne peut excéder une durée totale d'un an sur l'ensemble de la carrière. En outre, est affiliée obligatoirement à l'assurance vieillesse du régime général de sécurité sociale, pour autant qu'elle n'exerce aucune activité professionnelle ou seulement une activité à temps partiel, la personne et, pour un couple, l'un ou l'autre de ses membres : 1°) Ayant la charge d'un enfant handicapé qui n'est pas admis dans un internat, dont l'incapacité permanente est au moins égale à un taux fixé par décret et qui n'a pas atteint l'âge limite d'attribution de l'allocation d'éducation de l'enfant handicapé mentionnée à l’article L. 541-1, ou pour lequel elle est éligible au complément de cette allocation prévu au deuxième alinéa du même article ; 2°) Ou apportant son aide à une personne adulte handicapée dont la commission prévue à l'article L. 146-9 du code de l'action sociale et des familles reconnaît, selon des modalités définies par décret, que l'état nécessite une assistance ou une présence et dont le taux d'incapacité permanente est au moins égal au taux mentionné au 1°, et qui est, pour le bénéficiaire, une des personnes mentionnées aux 1° à 9° de l’article L. 3142-16 du code de travail. Le financement de l'assurance vieillesse des catégories de personnes mentionnées par le présent article est assuré par une cotisation à la charge exclusive des organismes débiteurs des prestations familiales et calculée sur des assiettes forfaitaires. La Caisse nationale de solidarité pour l'autonomie rembourse à la Caisse nationale des allocations familiales les cotisations acquittées par les organismes débiteurs des prestations familiales au titre des personnes mentionnées aux deuxième à septième alinéas. |
-| --- | --- | --- |
-| Article L. 131-2 du code de la sécurité sociale avant |  | Article L. 131-2 du code de la sécurité sociale après |
-| modification |  | modification |
-| Sont soumis à une cotisation d'assurance maladie, |  | Sont soumis à une cotisation d'assurance maladie, |
-| maternité, invalidité et décès : |  | maternité, invalidité et décès : |
-| 1° Les avantages de retraite servis aux assurés du régime |  | 1° Les avantages de retraite servis aux assurés du régime |
-| général, soit qu'ils aient été financés en tout ou partie par |  | général, soit qu'ils aient été financés en tout ou partie par |
-| une contribution de l'employeur, soit qu'ils aient donné lieu |  | une contribution de l'employeur, soit qu'ils aient donné lieu |
-| à rachat de cotisations ainsi que les avantages de retraite |  | à rachat de cotisations ainsi que les avantages de retraite |
-| versés au titre des articles L. 381-1 et L. 742-1, à l'exclusion |  | versés au titre des articles L. 381-1, L. 381-2 et L. 742-1, à |
-| des bonifications ou majorations pour enfants autres que |  | l'exclusion des bonifications ou majorations pour enfants |
-| les annuités supplémentaires, des pensions servies au titre |  | autres que les annuités supplémentaires, des pensions |
-| d'une activité indépendante et des prestations de retraite |  | servies au titre d'une activité indépendante et des |
-| versées sous forme de rente ou de capital, issues d'un plan |  | prestations de retraite versées sous forme de rente ou de |
-| d'épargne retraite mentionné à l'article L. 224-1 du code |  | capital, issues d'un plan d'épargne retraite mentionné à |
-| monétaire et financier, lorsque ces prestations |  | l'article L. 224-1 du code monétaire et financier, lorsque ces |
-| correspondent à des versements mentionnés au 1° de |  | prestations correspondent à des versements mentionnés |
-| l'article L. 224-2 du même code n'ayant pas fait l'objet de |  | au 1° de l'article L. 224-2 du même code n'ayant pas fait |
-| l'option prévue au deuxième alinéa de l'article L. 224-20 du |  | l'objet de l'option prévue au deuxième alinéa de l'article L. |
-| code précité ; |  | 224-20 du code précité ; |
+|  | d’une demande par le travailleur non salarié, dans des conditions définies par décret. L'affiliation à l'assurance vieillesse du régime général de sécurité sociale au titre des deuxième et troisième alinéas ne peut excéder une durée totale d'un an sur l'ensemble de la carrière. En outre, est affiliée obligatoirement à l'assurance vieillesse du régime général de sécurité sociale, pour autant qu'elle n'exerce aucune activité professionnelle ou seulement une activité à temps partiel, la personne et, pour un couple, l'un ou l'autre de ses membres : 1°) Ayant la charge d'un enfant handicapé qui n'est pas admis dans un internat, dont l'incapacité permanente est au moins égale à un taux fixé par décret et qui n'a pas atteint l'âge limite d'attribution de l'allocation d'éducation de l'enfant handicapé mentionnée à l’article L. 541-1, ou pour lequel elle est éligible au complément de cette allocation prévu au deuxième alinéa du même article ; 2°) Ou apportant son aide à une personne adulte handicapée dont la commission prévue à l'article L. 146-9 du code de l'action sociale et des familles reconnaît, selon des modalités définies par décret, que l'état nécessite une assistance ou une présence et dont le taux d'incapacité permanente est au moins égal au taux mentionné au 1°, et qui est, pour le bénéficiaire, une des personnes mentionnées aux 1° à 9° de l’article L. 3142-16 du code de travail. Le financement de l'assurance vieillesse des catégories de personnes mentionnées par le présent article est assuré par une cotisation à la charge exclusive des organismes débiteurs des prestations familiales et calculée sur des assiettes forfaitaires. La Caisse nationale de solidarité pour l'autonomie rembourse à la Caisse nationale des allocations familiales les cotisations acquittées par les organismes débiteurs des prestations familiales au titre des personnes mentionnées aux deuxième à septième alinéas. |
+| --- | --- |
+| Article L. 131-2 du code de la sécurité sociale avant | Article L. 131-2 du code de la sécurité sociale après |
+| modification | modification |
+| Sont soumis à une cotisation d'assurance maladie, | Sont soumis à une cotisation d'assurance maladie, |
+| maternité, invalidité et décès : | maternité, invalidité et décès : |
+| 1° Les avantages de retraite servis aux assurés du régime | 1° Les avantages de retraite servis aux assurés du régime |
+| général, soit qu'ils aient été financés en tout ou partie par | général, soit qu'ils aient été financés en tout ou partie par |
+| une contribution de l'employeur, soit qu'ils aient donné lieu | une contribution de l'employeur, soit qu'ils aient donné lieu |
+| à rachat de cotisations ainsi que les avantages de retraite | à rachat de cotisations ainsi que les avantages de retraite |
+| versés au titre des articles L. 381-1 et L. 742-1, à l'exclusion | versés au titre des articles L. 381-1, L. 381-2 et L. 742-1, à |
+| des bonifications ou majorations pour enfants autres que | l'exclusion des bonifications ou majorations pour enfants |
+| les annuités supplémentaires, des pensions servies au titre | autres que les annuités supplémentaires, des pensions |
+| d'une activité indépendante et des prestations de retraite | servies au titre d'une activité indépendante et des |
+| versées sous forme de rente ou de capital, issues d'un plan | prestations de retraite versées sous forme de rente ou de |
+| d'épargne retraite mentionné à l'article L. 224-1 du code | capital, issues d'un plan d'épargne retraite mentionné à |
+| monétaire et financier, lorsque ces prestations | l'article L. 224-1 du code monétaire et financier, lorsque ces |
+| correspondent à des versements mentionnés au 1° de | prestations correspondent à des versements mentionnés |
+| l'article L. 224-2 du même code n'ayant pas fait l'objet de | au 1° de l'article L. 224-2 du même code n'ayant pas fait |
+| l'option prévue au deuxième alinéa de l'article L. 224-20 du | l'objet de l'option prévue au deuxième alinéa de l'article L. |
+| code précité ; | 224-20 du code précité ; |
 <!-- /tableau -->
 
 <!-- p. 140 -->
@@ -4120,16 +4120,16 @@ La dépense supplémentaire au titre des prestations est estimée, pour les rég
 <!-- tableau id=p147-t433 pages=147 -->
 Ces évaluations tiennent compte du surplus de cotisations associé aux nouveaux recourants, qui vient partiellement compenser la hausse des cotisations.
 
-| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ROBSS |  |  |  |  |  |  |  |  |
-| - Maladie |  |  |  |  |  |  |  |  |
-| - AT-MP |  |  |  |  |  |  |  |  |
-| - Famille |  |  |  |  |  |  |  |  |
-| - Vieillesse |  | -30 |  | -80 |  | -130 |  | -150 |
-| - Autonomie |  |  |  |  |  |  |  |  |
-| Etat |  |  |  |  |  |  |  |  |
-| Régimes complémentaires |  | -20 |  | -50 |  | -80 |  | -90 |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
+| --- | --- | --- | --- | --- |
+| ROBSS |  |  |  |  |
+| - Maladie |  |  |  |  |
+| - AT-MP |  |  |  |  |
+| - Famille |  |  |  |  |
+| - Vieillesse | -30 | -80 | -130 | -150 |
+| - Autonomie |  |  |  |  |
+| Etat |  |  |  |  |
+| Régimes complémentaires | -20 | -50 | -80 | -90 |
 <!-- /tableau -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse

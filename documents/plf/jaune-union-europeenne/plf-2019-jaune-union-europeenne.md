@@ -2665,12 +2665,12 @@ Sur le plan budgétaire, l’équilibre de la sous-rubrique a été fortement af
 <!-- tableau id=p092-t137 pages=92 -->
 Plafonds du cadre financier pluriannuel pour la sous-rubrique 1a
 
-| en M€ | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Plafonds du CFP 2014-2020 |  | 16 560 |  | 17 666 |  | 18 467 |  | 19 925 |  | 21 239 |  | 23 082 |  | 25 191 |  | 142 130 |
-| Programmation financière (CE) |  | 16 482 |  | 17 552 |  | 19 010 |  | 21 312 |  | 22 001 |  | 22 860 |  | 24 926 |  | 144 143 |
-| Mobilisation prévue de la marge globale en engagements |  | - |  | - |  | 543 |  | 1 439 |  | 762 |  | - |  | - |  | 2 744 |
-| Marge |  | 78 |  | 115 |  | - |  | 52 |  | - |  | 222 |  | 265 |  | 732 |
+| en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plafonds du CFP 2014-2020 | 16 560 | 17 666 | 18 467 | 19 925 | 21 239 | 23 082 | 25 191 | 142 130 |
+| Programmation financière (CE) | 16 482 | 17 552 | 19 010 | 21 312 | 22 001 | 22 860 | 24 926 | 144 143 |
+| Mobilisation prévue de la marge globale en engagements | - | - | 543 | 1 439 | 762 | - | - | 2 744 |
+| Marge | 78 | 115 | - | 52 | - | 222 | 265 | 732 |
 
 Source: Commission, programmation financière jointe au projet de budget 2019. Les montants 2014 à 2018 sont ceux des budgets votés.
 <!-- /tableau -->
@@ -3293,14 +3293,14 @@ Le taux de retour de la France au titre de la politique de développement rural 
 <!-- tableau id=p109-t420 pages=109 -->
 Retours français en 2017 au titre de la rubrique 2
 
-| en M€ Aides directes et dépenses de marché | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | France 7 687 | 2014 UE-28 42 903 | Part France (%) 17,9% | France 8 130 | 2015 UE-28 43 861 | Part France (%) 18,5% | France 6 613 | 2016 UE-28 41 963 | Part France (%) 15,8% | France 7 338 | 2017 UE-28 42 611 | Part France (%) 17,2% | Part France (%) 17,2% |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement rural | 6 395 | 80 035 | 8,0% | 798 | 11 101 | 7,2% | 820 | 11 447 | 7,2% | 703 | 12 007 | 5,9% | 1 754 | 10 989 | 16,0% |  |
-| Affaires maritimes et pêche | 237 | 3 973 | 6,0% | 31 | 666 | 4,7% | 58 | 784 | 7,4% | 23 | 416 | 5,6% | 40 | 384 | 10,5% |  |
-| LIFE + | 84 | 1 367 | 6,1% | 14 | 249 | 5,6% | 22 | 323 | 6,9% | 11 | 289 | 3,9% | 19 | 313 | 6,0% |  |
-| Autres programmes | 8 | 71 | 10,9% | 2 | 18 | 13,1% | 2 | 20 | 8,7% | 3 | 11 | 23,4% | 1 | 7 | 10,4% |  |
-| Agences décentralisées | 0 | 309 | 0,0% | - | 53 | 0,0% | 0 | 52 | 0,8% | 0 | 47 | 0,6% | 0 | 54 | 0,4% |  |
-| TOTAL R2 64 321 362 844 17,7% 8 533 54 990 15,5% Source : Commission européenne, rapports financiers 2007 à 2017. |  |  |  |  |  |  | 9 032 | 56 486 | 16,0% | 7 353 | 54 733 | 13,4% | 9 151 | 54 358 | 16,8% |  |
+| en M€ Aides directes et dépenses de marché | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | France 7 687 | 2014 UE-28 42 903 | Part France (%) 17,9% | France 8 130 | 2015 UE-28 43 861 | Part France (%) 18,5% | France 6 613 | 2016 UE-28 41 963 | Part France (%) 15,8% | France 7 338 | 2017 UE-28 42 611 | Part France (%) 17,2% |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Développement rural | 6 395 | 80 035 | 8,0% | 798 | 11 101 | 7,2% | 820 | 11 447 | 7,2% | 703 | 12 007 | 5,9% | 1 754 | 10 989 | 16,0% |
+| Affaires maritimes et pêche | 237 | 3 973 | 6,0% | 31 | 666 | 4,7% | 58 | 784 | 7,4% | 23 | 416 | 5,6% | 40 | 384 | 10,5% |
+| LIFE + | 84 | 1 367 | 6,1% | 14 | 249 | 5,6% | 22 | 323 | 6,9% | 11 | 289 | 3,9% | 19 | 313 | 6,0% |
+| Autres programmes | 8 | 71 | 10,9% | 2 | 18 | 13,1% | 2 | 20 | 8,7% | 3 | 11 | 23,4% | 1 | 7 | 10,4% |
+| Agences décentralisées | 0 | 309 | 0,0% | - | 53 | 0,0% | 0 | 52 | 0,8% | 0 | 47 | 0,6% | 0 | 54 | 0,4% |
+| TOTAL R2 64 321 362 844 17,7% 8 533 54 990 15,5% Source : Commission européenne, rapports financiers 2007 à 2017. |  |  |  |  |  |  | 9 032 | 56 486 | 16,0% | 7 353 | 54 733 | 13,4% | 9 151 | 54 358 | 16,8% |
 <!-- /tableau -->
 
 [^70]: 70 Le montant des aides directes pour les États membres ayant adhéré au 1er mai 2004 était de 25 % du montant unitaire en 2004. Ce taux est passé à 30 % en 2005, puis augmentera de 10 % par an jusqu’en 2014, date à laquelle les exploitants agricoles des dix États ayant adhéré en 2004 bénéficieront d’aides à taux plein.
@@ -3499,13 +3499,13 @@ En outre, afin de faire face aux dépenses liées à l’évolution de la situat
 <!-- tableau id=p115-t475 pages=115 -->
 Plafonds du cadre financier pluriannuel pour la rubrique 3
 
-| CE (M€) | CE (M€) |  | 2014 |  | 2015 |  | 2016 |  | 2017 |  | 2018 |  | 2019 |  | 2020 |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Plafonds |  | 1 737 |  | 2 456 |  | 2 546 |  | 2 578 |  | 2 656 |  | 2 801 |  | 2 951 |  | 17 725 |
-|  | Programmation financière | 1 730 |  | 2 522 |  | 4 052 |  | 4 284 |  | 3 493 |  | 3 729 |  | 3 590 |  | 23 399 |  |
-|  | Instrument de flexibilité |  | - |  | 66 |  | 1 530 |  | 530 |  | 837 |  | 927 |  | - |  | 3 891 |
-|  | Marge pour imprévus |  | - |  | - |  | - |  | 1 176 |  | - |  | - |  | - |  | 1 176 |
-|  | Marge sous plafond |  | 7 |  | - |  | 24 |  | - |  | - |  | - |  | - 639 |  | - 607 |
+| CE (M€) |  | 2014 |  | 2015 |  | 2016 |  | 2017 |  | 2018 |  | 2019 |  | 2020 |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plafonds |  | 1 737 |  | 2 456 |  | 2 546 |  | 2 578 |  | 2 656 |  | 2 801 |  | 2 951 |  | 17 725 |
+| Programmation financière | 1 730 |  | 2 522 |  | 4 052 |  | 4 284 |  | 3 493 |  | 3 729 |  | 3 590 |  | 23 399 |  |
+| Instrument de flexibilité |  | - |  | 66 |  | 1 530 |  | 530 |  | 837 |  | 927 |  | - |  | 3 891 |
+| Marge pour imprévus |  | - |  | - |  | - |  | 1 176 |  | - |  | - |  | - |  | 1 176 |
+| Marge sous plafond |  | 7 |  | - |  | 24 |  | - |  | - |  | - |  | - 639 |  | - 607 |
 <!-- /tableau -->
 
 Source : Règlement du Conseil du 21 avril 2015 modifiant le règlement (UE, Euratom) n° 1311/2013 fixant le cadre financier pluriannuel pour la période 2014-2020 modifié ; programmation financière annexée au projet de budget 2019. Les montants des années 2014 à 2018 sont les budgets votés, retraités de l’effet de la modification de la chronique des plafonds intervenue en 2015.

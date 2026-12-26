@@ -4600,36 +4600,36 @@ Titre 6. Dépenses d’intervention (en €)
 ### 3. Tableau de comparaison, à structure 2008, par titre et catégorie, des crédits proposés pour 2008 à ceux votés pour 2007 (hors fonds de concours)
 
 <!-- tableau id=p183-t234 pages=183 unite="(En €)" -->
-| Titre / Catégorie | Titre / Catégorie | Autorisations d’engagement › LFI 2007 | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 | Crédits de paiement › PLF 2008 |
-| --- | --- | --- | --- | --- | --- |
-|  | Titre 1er. Dotations des pouvoirs publics | 918 701 950 | 939 152 706 | 918 701 950 | 939 152 706 |
-|  | Titre 2. Dépenses de personnel | 118 586 531 357 | 119 913 760 127 | 118 586 531 357 | 119 913 760 127 |
-|  | Rémunérations d’activité | 74 237 247 155 | 73 473 830 948 | 74 237 247 155 | 73 473 830 948 |
-|  | Cotisations et contributions sociales | 43 066 829 044 | 45 103 885 053 | 43 066 829 044 | 45 103 885 053 |
-|  | Prestations sociales et allocations diverses | 1 282 455 158 | 1 336 044 126 | 1 282 455 158 | 1 336 044 126 |
-|  | Titre 3. Dépenses de fonctionnement | 34 962 731 858 | 38 416 286 126 | 33 191 920 276 | 37 466 133 621 |
-|  | Dépenses de fonctionnement autres que celles de |  |  |  |  |
-|  | personnel | 19 009 588 207 | 20 850 516 589 | 17 151 537 257 | 19 965 258 390 |
-|  | Subventions pour charges de service public | 15 953 143 651 | 17 565 769 537 | 16 040 383 019 | 17 500 875 231 |
-|  | Titre 4. Charges de la dette de l’État | 39 191 000 000 | 40 796 000 000 | 39 191 000 000 | 40 796 000 000 |
-|  | Intérêt de la dette financière négociable | 39 185 000 000 | 40 790 000 000 | 39 185 000 000 | 40 790 000 000 |
-|  | Intérêt de la dette financière non négociable | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
-|  | Charges financières diverses | 0 | 0 | 0 | 0 |
-|  | Titre 5. Dépenses d’investissement | 13 230 676 884 | 13 638 838 885 | 13 156 827 569 | 13 280 454 791 |
-|  | Dépenses pour immobilisations corporelles de l’État | 13 054 308 236 | 13 264 651 866 | 12 876 839 624 | 12 976 785 662 |
-|  | Dépenses pour immobilisations incorporelles de |  |  |  |  |
-|  | l’État | 176 368 648 | 374 187 019 | 279 987 945 | 303 669 129 |
-|  | Titre 6. Dépenses d’intervention | 139 331 318 505 | 144 661 705 600 | 137 980 759 452 | 142 160 843 772 |
-|  | Transferts aux ménages | 35 136 282 089 | 33 772 600 338 | 34 903 551 322 | 33 612 737 795 |
-|  | Transferts aux entreprises | 80 656 188 204 | 69 281 135 001 | 80 659 736 028 | 68 465 780 616 |
-|  | Transferts aux collectivités territoriales | 7 823 615 161 | 22 726 806 991 | 7 721 447 682 | 22 720 795 141 |
-|  | Transferts aux autres collectivités | 15 422 633 051 | 18 593 513 270 | 14 403 424 420 | 17 073 880 220 |
-|  | Appels en garantie | 292 600 000 | 287 650 000 | 292 600 000 | 287 650 000 |
-|  | Titre 7. Dépenses d’opérations financières | 306 661 594 | 518 399 059 | 284 314 839 | 415 869 044 |
-|  | Prêts et avances | 232 045 644 | 203 279 996 | 220 171 644 | 195 393 996 |
-|  | Dotations en fonds propres | 74 615 950 | 315 119 063 | 62 595 950 | 220 475 048 |
-|  | Dépenses de participations financières |  |  | 1 547 245 |  |
-|  | Total général | 346 527 622 148 | 358 884 142 503 | 343 310 055 443 | 354 972 214 061 |
+| Titre / Catégorie | Autorisations d’engagement › LFI 2007 | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 | Crédits de paiement › PLF 2008 |
+| --- | --- | --- | --- | --- |
+| Titre 1er. Dotations des pouvoirs publics | 918 701 950 | 939 152 706 | 918 701 950 | 939 152 706 |
+| Titre 2. Dépenses de personnel | 118 586 531 357 | 119 913 760 127 | 118 586 531 357 | 119 913 760 127 |
+| Rémunérations d’activité | 74 237 247 155 | 73 473 830 948 | 74 237 247 155 | 73 473 830 948 |
+| Cotisations et contributions sociales | 43 066 829 044 | 45 103 885 053 | 43 066 829 044 | 45 103 885 053 |
+| Prestations sociales et allocations diverses | 1 282 455 158 | 1 336 044 126 | 1 282 455 158 | 1 336 044 126 |
+| Titre 3. Dépenses de fonctionnement | 34 962 731 858 | 38 416 286 126 | 33 191 920 276 | 37 466 133 621 |
+| Dépenses de fonctionnement autres que celles de |  |  |  |  |
+| personnel | 19 009 588 207 | 20 850 516 589 | 17 151 537 257 | 19 965 258 390 |
+| Subventions pour charges de service public | 15 953 143 651 | 17 565 769 537 | 16 040 383 019 | 17 500 875 231 |
+| Titre 4. Charges de la dette de l’État | 39 191 000 000 | 40 796 000 000 | 39 191 000 000 | 40 796 000 000 |
+| Intérêt de la dette financière négociable | 39 185 000 000 | 40 790 000 000 | 39 185 000 000 | 40 790 000 000 |
+| Intérêt de la dette financière non négociable | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
+| Charges financières diverses | 0 | 0 | 0 | 0 |
+| Titre 5. Dépenses d’investissement | 13 230 676 884 | 13 638 838 885 | 13 156 827 569 | 13 280 454 791 |
+| Dépenses pour immobilisations corporelles de l’État | 13 054 308 236 | 13 264 651 866 | 12 876 839 624 | 12 976 785 662 |
+| Dépenses pour immobilisations incorporelles de |  |  |  |  |
+| l’État | 176 368 648 | 374 187 019 | 279 987 945 | 303 669 129 |
+| Titre 6. Dépenses d’intervention | 139 331 318 505 | 144 661 705 600 | 137 980 759 452 | 142 160 843 772 |
+| Transferts aux ménages | 35 136 282 089 | 33 772 600 338 | 34 903 551 322 | 33 612 737 795 |
+| Transferts aux entreprises | 80 656 188 204 | 69 281 135 001 | 80 659 736 028 | 68 465 780 616 |
+| Transferts aux collectivités territoriales | 7 823 615 161 | 22 726 806 991 | 7 721 447 682 | 22 720 795 141 |
+| Transferts aux autres collectivités | 15 422 633 051 | 18 593 513 270 | 14 403 424 420 | 17 073 880 220 |
+| Appels en garantie | 292 600 000 | 287 650 000 | 292 600 000 | 287 650 000 |
+| Titre 7. Dépenses d’opérations financières | 306 661 594 | 518 399 059 | 284 314 839 | 415 869 044 |
+| Prêts et avances | 232 045 644 | 203 279 996 | 220 171 644 | 195 393 996 |
+| Dotations en fonds propres | 74 615 950 | 315 119 063 | 62 595 950 | 220 475 048 |
+| Dépenses de participations financières |  |  | 1 547 245 |  |
+| Total général | 346 527 622 148 | 358 884 142 503 | 343 310 055 443 | 354 972 214 061 |
 <!-- /tableau -->
 
 <!-- p. 185 -->

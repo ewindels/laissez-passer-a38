@@ -3365,20 +3365,20 @@ L’indicateur permet d’évaluer la qualité de services rendue par l’AIFE a
 <!-- tableau id=p097-t510 pages=97 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 | Transferts › gestion › 2008 | Réalisation | Réalisation › 2008 | Réalisation |  | Écart à la LFI › 2008 (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
-|  | 1 | 2 |  | 3 |  |  |  |  | 4 |  | 5 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |  |  |
-| Catégorie A+ |  | 187 |  | 249 |  |  |  |  |  |  | 180 |  |  | -69 |  | -7 |  | 21 210 581 |
-| Catégorie A |  | 295 |  | 379 |  |  |  |  |  |  | 381 |  |  | \+2 |  | \+86 |  | 27 424 533 |
-| Catégorie B |  | 46 |  | 106 |  |  |  |  |  |  |  | 93 |  | -13 |  | \+47 |  | 5 169 067 |
-| Catégorie C |  | 74 |  | 96 |  |  |  |  |  |  |  | 86 |  | -10 |  | \+12 |  | 4 086 255 |
-| Total |  | 602 |  | 830 |  |  |  |  |  |  | 740 |  |  | -90 |  | \+138 |  | 57 890 436 |
-|  |  |  | Autorisations |  |  | d’engagement |  |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |
-| Catégorie |  |  |  | Prévision LFI |  |  |  |  | Consommation |  |  |  |  | Prévision LFI |  | Consommation |  |  |
-| Rémunérations d’activité |  |  |  | 46 450 046 |  |  |  |  | 42 |  | 653 224 |  |  | 46 450 046 |  | 42 653 | 224 |  |
-| Cotisations et contributions sociales |  |  |  | 19 380 995 |  |  |  |  | 16 |  | 714 585 |  |  | 19 380 995 |  | 16 714 | 585 |  |
-| Prestations sociales et allocations diverses |  |  |  | 519 | 410 |  |  |  |  |  | 523 834 |  |  | 519 410 |  | 523 | 834 |  |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 | Réalisation | Réalisation › 2008 | Réalisation |  | Écart à la LFI › 2008 (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
+|  | 1 | 2 |  | 3 |  |  |  | 4 |  | 5 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |  |  |
+| Catégorie A+ |  | 187 |  | 249 |  |  |  |  |  | 180 |  |  | -69 |  | -7 |  | 21 210 581 |
+| Catégorie A |  | 295 |  | 379 |  |  |  |  |  | 381 |  |  | \+2 |  | \+86 |  | 27 424 533 |
+| Catégorie B |  | 46 |  | 106 |  |  |  |  |  |  | 93 |  | -13 |  | \+47 |  | 5 169 067 |
+| Catégorie C |  | 74 |  | 96 |  |  |  |  |  |  | 86 |  | -10 |  | \+12 |  | 4 086 255 |
+| Total |  | 602 |  | 830 |  |  |  |  |  | 740 |  |  | -90 |  | \+138 |  | 57 890 436 |
+|  |  |  | Autorisations |  |  | d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |
+| Catégorie |  |  |  | Prévision LFI |  |  |  | Consommation |  |  |  |  | Prévision LFI |  | Consommation |  |  |
+| Rémunérations d’activité |  |  |  | 46 450 046 |  |  |  | 42 |  | 653 224 |  |  | 46 450 046 |  | 42 653 | 224 |  |
+| Cotisations et contributions sociales |  |  |  | 19 380 995 |  |  |  | 16 |  | 714 585 |  |  | 19 380 995 |  | 16 714 | 585 |  |
+| Prestations sociales et allocations diverses |  |  |  | 519 | 410 |  |  |  |  | 523 834 |  |  | 519 410 |  | 523 | 834 |  |
 <!-- /tableau -->
 
 <!-- p. 98 -->

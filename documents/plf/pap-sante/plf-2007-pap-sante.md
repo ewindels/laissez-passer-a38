@@ -95,12 +95,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Santé publique et prévention |  | Ministre de la santé et des solidarités |  | 289 888 718 |  | 289 888 718 |
-|  | Offre de soins et qualité du système de soins | Ministre de la santé et des solidarités |  | 100 571 005 |  | 104 171 005 |  |
-|  | Drogue et toxicomanie |  | Ministre de la santé et des solidarités |  | 36 500 000 |  | 36 500 000 |
-|  | Totaux |  |  |  | 426 959 723 |  | 430 559 723 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- |
+| Santé publique et prévention |  | Ministre de la santé et des solidarités |  | 289 888 718 |  | 289 888 718 |
+| Offre de soins et qualité du système de soins | Ministre de la santé et des solidarités |  | 100 571 005 |  | 104 171 005 |  |
+| Drogue et toxicomanie |  | Ministre de la santé et des solidarités |  | 36 500 000 |  | 36 500 000 |
+| Totaux |  |  |  | 426 959 723 |  | 430 559 723 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

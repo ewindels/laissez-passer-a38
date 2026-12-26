@@ -105,14 +105,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Concours financiers aux communes et |  | Ministre de l’intérieur et de l’aménagement | 727 440 521 |  | 656 753 521 |  |  |  |
-|  | groupements de communes |  | du territoire |  |  |  |  |  |  |
-| Concours financiers aux départements |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 796 458 306 |  | 783 347 306 |  |  |  |
-| Concours financiers aux régions |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 1 447 459 165 |  | 1 431 024 165 |  |  |  |
-| Concours spécifiques et administration |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 207 728 446 |  | 198 728 446 |  | 173 |  |
-|  | Totaux |  |  |  | 3 179 086 438 |  | 3 069 853 438 |  | 173 |
+| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Concours financiers aux communes et | Ministre de l’intérieur et de l’aménagement | 727 440 521 |  | 656 753 521 |  |  |  |
+|  | groupements de communes | du territoire |  |  |  |  |  |  |
+| Concours financiers aux départements |  | Ministre de l’intérieur et de l’aménagement du territoire | 796 458 306 |  | 783 347 306 |  |  |  |
+| Concours financiers aux régions |  | Ministre de l’intérieur et de l’aménagement du territoire | 1 447 459 165 |  | 1 431 024 165 |  |  |  |
+| Concours spécifiques et administration |  | Ministre de l’intérieur et de l’aménagement du territoire | 207 728 446 |  | 198 728 446 |  | 173 |  |
+|  | Totaux |  |  | 3 179 086 438 |  | 3 069 853 438 |  | 173 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

@@ -9013,24 +9013,24 @@ Les établissements de l’ESC accueillent 17 % d’étudiants étrangers parmi 
 <!-- tableau id=p332-t332 pages=332 -->
 \1. La structure juridique des établissements Etablissements publics nationaux
 
-| Programme | Opérateur |  | Statut | Statut | Direction de tutelle | Direction de tutelle |
-| --- | --- | --- | --- | --- | --- | --- |
-| 361 | 18 écoles nationales supérieures d'architecture et 2 écoles nationales supérieures d'architecture et de paysage |  |  | EPA | DGPA |  |
-| 361 | École de Chaillot(dans l'EPIC Cité de l’architecture et du patrimoine) |  |  |  | DGPA |  |
-| › 361 | École du Louvre |  |  | EPA | DGPA |  |
-| › 361 | Institut national du patrimoine (INP) |  |  | EPA | DGPA |  |
-| 361 | École nationale supérieure des arts décoratifs |  |  | EPA | DGCA |  |
-| › 361 | École nationale supérieure des beaux-arts |  |  | EPA | DGCA |  |
-| 361 | École nationale supérieure de création industrielle EPIC (double tutelle avec l'Industrie) |  |  |  | DGCA |  |
-| › 361 | 7 Écoles nationales supérieures d'art en région |  |  | EPA | DGCA |  |
-| 361 | Conservatoire national supérieur d'art dramatique | EPA |  |  |  | DGCA |
-| › 361 | École supérieure d'art dramatique du Théâtre national de Strasbourg | (dans l'EPIC TNS) |  |  |  | DGCA |
-| › 361 | École nationale supérieure des arts du cirque du Centre national des arts du cirque (opérateur de l'État) | Association |  |  |  | DGCA |
-| › 361 | Conservatoire national supérieur de musique et de danse de Paris | EPA |  |  |  | DGCA |
-| 361 | Conservatoire national supérieur de musique et de danse de Lyon | EPA |  |  |  | DGCA |
-| › 361 | École de danse de l'Opéra national de Paris | (dans l'EPIC Opéra de DGCA Paris) |  |  |  |  |
-| 361 | École nationale supérieure des métiers de l’image et du son - La Fémis | EPIC |  |  |  | CNC |
-| 361 | Ina SUP | (dans l'EPIC Institut national de l’audiovisuel) |  |  |  | DGMIC |
+| Programme | Opérateur |  | Statut | Direction de tutelle | Direction de tutelle |
+| --- | --- | --- | --- | --- | --- |
+| 361 | 18 écoles nationales supérieures d'architecture et 2 écoles nationales supérieures d'architecture et de paysage |  | EPA | DGPA |  |
+| 361 | École de Chaillot(dans l'EPIC Cité de l’architecture et du patrimoine) |  |  | DGPA |  |
+| › 361 | École du Louvre |  | EPA | DGPA |  |
+| › 361 | Institut national du patrimoine (INP) |  | EPA | DGPA |  |
+| 361 | École nationale supérieure des arts décoratifs |  | EPA | DGCA |  |
+| › 361 | École nationale supérieure des beaux-arts |  | EPA | DGCA |  |
+| 361 | École nationale supérieure de création industrielle EPIC (double tutelle avec l'Industrie) |  |  | DGCA |  |
+| › 361 | 7 Écoles nationales supérieures d'art en région |  | EPA | DGCA |  |
+| 361 | Conservatoire national supérieur d'art dramatique | EPA |  |  | DGCA |
+| › 361 | École supérieure d'art dramatique du Théâtre national de Strasbourg | (dans l'EPIC TNS) |  |  | DGCA |
+| › 361 | École nationale supérieure des arts du cirque du Centre national des arts du cirque (opérateur de l'État) | Association |  |  | DGCA |
+| › 361 | Conservatoire national supérieur de musique et de danse de Paris | EPA |  |  | DGCA |
+| 361 | Conservatoire national supérieur de musique et de danse de Lyon | EPA |  |  | DGCA |
+| › 361 | École de danse de l'Opéra national de Paris | (dans l'EPIC Opéra de DGCA Paris) |  |  |  |
+| 361 | École nationale supérieure des métiers de l’image et du son - La Fémis | EPIC |  |  | CNC |
+| 361 | Ina SUP | (dans l'EPIC Institut national de l’audiovisuel) |  |  | DGMIC |
 <!-- /tableau -->
 
 <!-- p. 333 -->
@@ -12416,41 +12416,41 @@ Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudian
 <!-- entete-page: 426 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 -->
 
 <!-- tableau id=p426-t063 pages=426 -->
-|  | ANNEXES | ANNEXES | ANNEXES | ANNEXES | ANNEXES |
-| --- | --- | --- | --- | --- | --- |
-| PATRIMOINE |  | 1 856 |  | 1 856 |  |
-| École du Louvre |  | 1 672 |  | 1 672 |  |
-| Institut national du patrimoine (filière " conservateurs") |  | 96 |  | 96 |  |
-| Institut national du patrimoine (filière " restaurateurs") |  | 88 |  | 88 |  |
-| ARTS PLASTIQUES |  | 11 086 | 41 | 11 131 |  |
-| École nationale supérieure des arts décoratifs |  | 646 |  | 646 |  |
-| École nationale supérieure des beaux-arts |  | 610 |  | 610 |  |
-| École nationale supérieure de création industrielle (cotutelle avec industrie) |  | 325 | 41 | 370 |  |
-| École nationale supérieure de la photographie Arles |  | 87 |  | 87 |  |
-| École nationale supérieure d’art de Bourges |  | 157 |  | 157 |  |
-| École nationale supérieure d’art de Cergy – Pontoise |  | 217 |  | 217 |  |
-| École nationale supérieure d’art de Dijon |  | 170 |  | 170 |  |
-| École nationale supérieure d’art de Limoges |  | 180 |  | 180 |  |
-| École nationale supérieure d’art de Nancy |  | 192 |  | 192 |  |
-| École nationale supérieure d’art de Nice - Villa Arson |  | 218 |  | 218 |  |
-| Le Fresnoy, studio national des arts contemporain |  | 50 |  | 50 |  |
-| École supérieure d’art (Aix-en-Provence) |  | 173 |  | 173 |  |
-| École supérieure d’art et de design (Amiens) |  | 202 |  | 202 |  |
-| École européenne supérieure de l’image (Angoulême et Poitiers) |  | 245 |  | 245 |  |
-| École supérieure d’art de l’agglomération d’Annecy |  | 162 |  | 162 |  |
-| École supérieure d’art Avignon |  | 117 |  | 117 |  |
-| École supérieure des beaux-arts (Tours Angers Le Mans) |  | 617 |  | 617 |  |
-| Institut supérieur des beaux-arts (Besançon) |  | 192 |  | 192 |  |
-| École d’enseignement supérieur d’art (Bordeaux) |  | 222 |  | 222 |  |
-| École européenne supérieure d’art de Bretagne (Brest, Lorient, Quimper et Rennes) |  | 842 |  | 842 |  |
-| École supérieure d’art et des médias (Caen et Cherbourg) |  | 264 |  | 264 |  |
-| École supérieure d’art et de communication (Cambrai) |  | 79 |  | 79 |  |
-| École supérieure d’art de Clermont Métropole |  | 176 |  | 176 |  |
-| École supérieure d’art du Nord Pas-de-Calais (Dunkerque et Tourcoing) |  | 279 |  | 279 |  |
-| École supérieure d’art de La Réunion (Le Port) |  | 90 |  | 90 |  |
-| École supérieure d’art et de design (Le Havre, Rouen) |  | 299 |  |  | 299 |
-| École nationale supérieure des beaux-arts de Lyon |  | 326 |  |  | 326 |
-| École supérieure d’art et de design Marseille- Méditerranée |  | 350 |  |  | 350 |
+|  | ANNEXES | ANNEXES | ANNEXES | ANNEXES |
+| --- | --- | --- | --- | --- |
+| PATRIMOINE | 1 856 |  | 1 856 |  |
+| École du Louvre | 1 672 |  | 1 672 |  |
+| Institut national du patrimoine (filière " conservateurs") | 96 |  | 96 |  |
+| Institut national du patrimoine (filière " restaurateurs") | 88 |  | 88 |  |
+| ARTS PLASTIQUES | 11 086 | 41 | 11 131 |  |
+| École nationale supérieure des arts décoratifs | 646 |  | 646 |  |
+| École nationale supérieure des beaux-arts | 610 |  | 610 |  |
+| École nationale supérieure de création industrielle (cotutelle avec industrie) | 325 | 41 | 370 |  |
+| École nationale supérieure de la photographie Arles | 87 |  | 87 |  |
+| École nationale supérieure d’art de Bourges | 157 |  | 157 |  |
+| École nationale supérieure d’art de Cergy – Pontoise | 217 |  | 217 |  |
+| École nationale supérieure d’art de Dijon | 170 |  | 170 |  |
+| École nationale supérieure d’art de Limoges | 180 |  | 180 |  |
+| École nationale supérieure d’art de Nancy | 192 |  | 192 |  |
+| École nationale supérieure d’art de Nice - Villa Arson | 218 |  | 218 |  |
+| Le Fresnoy, studio national des arts contemporain | 50 |  | 50 |  |
+| École supérieure d’art (Aix-en-Provence) | 173 |  | 173 |  |
+| École supérieure d’art et de design (Amiens) | 202 |  | 202 |  |
+| École européenne supérieure de l’image (Angoulême et Poitiers) | 245 |  | 245 |  |
+| École supérieure d’art de l’agglomération d’Annecy | 162 |  | 162 |  |
+| École supérieure d’art Avignon | 117 |  | 117 |  |
+| École supérieure des beaux-arts (Tours Angers Le Mans) | 617 |  | 617 |  |
+| Institut supérieur des beaux-arts (Besançon) | 192 |  | 192 |  |
+| École d’enseignement supérieur d’art (Bordeaux) | 222 |  | 222 |  |
+| École européenne supérieure d’art de Bretagne (Brest, Lorient, Quimper et Rennes) | 842 |  | 842 |  |
+| École supérieure d’art et des médias (Caen et Cherbourg) | 264 |  | 264 |  |
+| École supérieure d’art et de communication (Cambrai) | 79 |  | 79 |  |
+| École supérieure d’art de Clermont Métropole | 176 |  | 176 |  |
+| École supérieure d’art du Nord Pas-de-Calais (Dunkerque et Tourcoing) | 279 |  | 279 |  |
+| École supérieure d’art de La Réunion (Le Port) | 90 |  | 90 |  |
+| École supérieure d’art et de design (Le Havre, Rouen) | 299 |  |  | 299 |
+| École nationale supérieure des beaux-arts de Lyon | 326 |  |  | 326 |
+| École supérieure d’art et de design Marseille- Méditerranée | 350 |  |  | 350 |
 <!-- /tableau -->
 
 <!-- p. 427 -->

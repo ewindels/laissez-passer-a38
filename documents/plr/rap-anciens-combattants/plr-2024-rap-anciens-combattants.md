@@ -2898,16 +2898,16 @@ Les subventions versées ont permis de réaliser l’ensemble des actions pédag
 <!-- tableau id=p074-t434 pages=74 -->
 09.02 – Conseil national des communes compagnons de la libération - Subventions
 
-| Niveau | Description |  | LFI |  | Prévision Engagements FDC/ADP du TF PAP | AE › Prévision Engagements FDC/ADP du TF PAP | hors | hors | Écart Utilisation / Prévisions |  | Volume | Unité d’œuvre | Ratio |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | -1 |  | -2 | -3 |  |  | (4) =(3) - (1) - (2) |  |  |  |  |
-| OB | Subventions fonctionnement | de | 1 739 366 |  | 0 | 1 739 366 |  |  | 0 | 1 |  | Subvention opérateur |  |
-| Total |  |  | 1 739 366 |  | 0 | 1 739 366 |  |  | 0 |  |  |  |  |
-|  |  |  |  |  |  | CP |  |  |  |  |  |  |  |
-| Niveau | Description |  | LFI |  | Prévision FDC/ADP du PAP | Consommation |  |  | Écart Consommation / Prévisions |  | Volume | Unité d’œuvre | Ratio |
-|  |  |  | -1 |  | -2 | -3 |  |  | (4) = (3) - (1) -(2) |  |  |  |  |
-| OB | Subventions de fonctionnement | 1 | 739 366 | 0 |  | 1 739 366 |  | 0 |  |  | 1 | Subvention opérateur |  |
-| Total |  | 1 | 739 366 | 0 |  | 1 739 366 |  | 0 |  |  |  |  |  |
+| Niveau | Description |  | LFI |  | Prévision Engagements FDC/ADP du TF PAP | AE › Prévision Engagements FDC/ADP du TF PAP | hors | Écart Utilisation / Prévisions |  | Volume | Unité d’œuvre | Ratio |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | -1 |  | -2 | -3 |  | (4) =(3) - (1) - (2) |  |  |  |  |
+| OB | Subventions fonctionnement | de | 1 739 366 |  | 0 | 1 739 366 |  | 0 | 1 |  | Subvention opérateur |  |
+| Total |  |  | 1 739 366 |  | 0 | 1 739 366 |  | 0 |  |  |  |  |
+|  |  |  |  |  |  | CP |  |  |  |  |  |  |
+| Niveau | Description |  | LFI |  | Prévision FDC/ADP du PAP | Consommation |  | Écart Consommation / Prévisions |  | Volume | Unité d’œuvre | Ratio |
+|  |  |  | -1 |  | -2 | -3 |  | (4) = (3) - (1) -(2) |  |  |  |  |
+| OB | Subventions de fonctionnement | 1 | 739 366 | 0 |  | 1 739 366 | 0 |  |  | 1 | Subvention opérateur |  |
+| Total |  | 1 | 739 366 | 0 |  | 1 739 366 | 0 |  |  |  |  |  |
 <!-- /tableau -->
 
 La subvention pour charge de service public a été versé à l’Ordre de la Libération-Conseil national des communes « Compagnon de la libération » conformément au montant de la LFI.

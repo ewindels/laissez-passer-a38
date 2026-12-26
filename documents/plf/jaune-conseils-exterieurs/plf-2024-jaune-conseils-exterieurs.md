@@ -983,61 +983,61 @@ Détail des AE consommées par nature d’achat
 <!-- tableau id=p031-t426 pages=31 -->
 Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
-|  | INTERNATIONAL DRUG DEVELOPMENT SIREN n° 445038508 | INTERNATIONAL DRUG DEVELOPMENT SIREN n° 445038508 |
-| --- | --- | --- |
-| Montant |  | 3 283 534 € |
-| › Programmes |  | 146 et 178 |
-| › Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
-| Service bénéficiaire |  |  |
-| Date de notification |  |  |
-| Date d’exécution |  |  |
+|  | INTERNATIONAL DRUG DEVELOPMENT SIREN n° 445038508 |
+| --- | --- |
+| Montant | 3 283 534 € |
+| › Programmes | 146 et 178 |
+| › Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
+| Service bénéficiaire |  |
+| Date de notification |  |
+| Date d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p031-t546 pages=31 -->
-|  | PRAGMA 9 SIREN n° 809883283 | PRAGMA 9 SIREN n° 809883283 |
-| --- | --- | --- |
-| Montant |  | 1 561 890 € |
-| › Programmes |  | 178 et 212 |
-| › Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
-| Service bénéficiaire |  |  |
-| Date de notification |  |  |
-| Date d’exécution |  |  |
+|  | PRAGMA 9 SIREN n° 809883283 |
+| --- | --- |
+| Montant | 1 561 890 € |
+| › Programmes | 178 et 212 |
+| › Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
+| Service bénéficiaire |  |
+| Date de notification |  |
+| Date d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p031-t665 pages=31 -->
-|  | BEARINGPOINT FRANCE SAS SIREN n° 443021241 | BEARINGPOINT FRANCE SAS SIREN n° 443021241 |
-| --- | --- | --- |
-| Montant |  | 1 054 976 € |
-| › Programmes |  | 146, 178 et 212 |
-| › Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
-| Service bénéficiaire |  |  |
-| Date de notification |  |  |
-| Date d’exécution |  |  |
+|  | BEARINGPOINT FRANCE SAS SIREN n° 443021241 |
+| --- | --- |
+| Montant | 1 054 976 € |
+| › Programmes | 146, 178 et 212 |
+| › Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
+| Service bénéficiaire |  |
+| Date de notification |  |
+| Date d’exécution |  |
 <!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p032-t127 pages=32 -->
-|  | ACCENTURE SIREN n° 732075312 | ACCENTURE SIREN n° 732075312 |
-| --- | --- | --- |
-| Montant |  | 972 576 € |
-| › Programmes |  | 146, 178 et 212 |
-| › Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
-| Service bénéficiaire |  |  |
-| Date de notification |  |  |
-| Date d’exécution |  |  |
+|  | ACCENTURE SIREN n° 732075312 |
+| --- | --- |
+| Montant | 972 576 € |
+| › Programmes | 146, 178 et 212 |
+| › Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
+| Service bénéficiaire |  |
+| Date de notification |  |
+| Date d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p032-t246 pages=32 -->
-|  | INFRA GESTION SIREN n° 801897836 | INFRA GESTION SIREN n° 801897836 |
-| --- | --- | --- |
-| Montant |  | 971 433 € |
-| Programme |  | 212 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
-| Service bénéficiaire |  |  |
-| Date de notification |  |  |
-| Date d’exécution |  |  |
+|  | INFRA GESTION SIREN n° 801897836 |
+| --- | --- |
+| Montant | 971 433 € |
+| Programme | 212 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. |
+| Service bénéficiaire |  |
+| Date de notification |  |
+| Date d’exécution |  |
 <!-- /tableau -->
 
 ## 2.3. Ministère de la Culture
@@ -1355,25 +1355,25 @@ Détail des AE consommées par nature d’achat
 <!-- tableau id=p040-t375 pages=40 -->
 Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
-|  | CLEARY GOTTLIEB STEEN & HAMILTO SIREN n° 775758766 | CLEARY GOTTLIEB STEEN & HAMILTO SIREN n° 775758766 |
-| --- | --- | --- |
-| Montant |  | 2 112 000 € |
-| Programme |  | 305 |
-| Objet de la prestation |  | Le ministère fait valoir que le marché correspondant est soumis aux dispositions de l’article L.2512-3 du code de la commande publique |
-| Service bénéficiaire |  |  |
-| Date de notification |  |  |
-| Date d’exécution |  |  |
+|  | CLEARY GOTTLIEB STEEN & HAMILTO SIREN n° 775758766 |
+| --- | --- |
+| Montant | 2 112 000 € |
+| Programme | 305 |
+| Objet de la prestation | Le ministère fait valoir que le marché correspondant est soumis aux dispositions de l’article L.2512-3 du code de la commande publique |
+| Service bénéficiaire |  |
+| Date de notification |  |
+| Date d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p040-t504 pages=40 -->
-|  | GOLDMAN SACHS BANK EUROPE SE SIREN n° 852790229 | GOLDMAN SACHS BANK EUROPE SE SIREN n° 852790229 |
-| --- | --- | --- |
-| Montant |  | 1 500 000 € |
-| Programme |  | 305 |
-| Objet de la prestation |  | Le ministère fait valoir que les marchés correspondants sont soumis aux dispositions de l’article L.2512-3 du code de la commande publique |
-| Service bénéficiaire |  |  |
-| Date de notification |  |  |
-| Date d’exécution |  |  |
+|  | GOLDMAN SACHS BANK EUROPE SE SIREN n° 852790229 |
+| --- | --- |
+| Montant | 1 500 000 € |
+| Programme | 305 |
+| Objet de la prestation | Le ministère fait valoir que les marchés correspondants sont soumis aux dispositions de l’article L.2512-3 du code de la commande publique |
+| Service bénéficiaire |  |
+| Date de notification |  |
+| Date d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p040-t633 pages=40 -->
@@ -1390,14 +1390,14 @@ Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le m
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 41 -->
 
 <!-- tableau id=p041-t132 pages=41 -->
-|  | FRESHFIELDS BRUCKHAUS DERINGER LLP SIREN n° 505 178 095 | FRESHFIELDS BRUCKHAUS DERINGER LLP SIREN n° 505 178 095 |
-| --- | --- | --- |
-| Montant |  | 1 197 000 € |
-| Programme |  | 305 |
-| Objet de la prestation |  | Le ministère fait valoir que les marchés correspondants sont soumis aux dispositions de l’article L.2512-3 du code de la commande publique |
-| Service bénéficiaire |  |  |
-| Date de notification |  |  |
-| Date d’exécution |  |  |
+|  | FRESHFIELDS BRUCKHAUS DERINGER LLP SIREN n° 505 178 095 |
+| --- | --- |
+| Montant | 1 197 000 € |
+| Programme | 305 |
+| Objet de la prestation | Le ministère fait valoir que les marchés correspondants sont soumis aux dispositions de l’article L.2512-3 du code de la commande publique |
+| Service bénéficiaire |  |
+| Date de notification |  |
+| Date d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p041-t261 pages=41 -->

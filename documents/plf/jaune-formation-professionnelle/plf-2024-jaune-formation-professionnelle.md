@@ -471,17 +471,17 @@ Enfin, les financements alloués à la formation (hors formation des agents publ
 <!-- tableau id=p035-t362 pages=35 -->
 Tableau 1. Dépense nationale pour la formation professionnelle continue et l’apprentissage par financeur final en 2021 et 2022 (p) *
 
-|  | Dépenses › 2021 (en M€) | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) | Structure de la dépense en 2022 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Opérateurs de compétences (Opco) État Régions** Autres collectivités territoriales Autres organismes exerçant une mission de service public Pôle emploi** Autres (CDC, Agefiph…) Ménages |  | 9 710 |  | 10 952 |  | \+12,8 |  | 34,4 |
-|  |  | 6 816 |  | 8 100 |  | \+18,8 |  | 25,5 |
-|  |  | 3 777 |  | 4 044 |  | \+7,1 |  | 12,7 |
-|  |  | 113 |  | 124 |  | \+9,8 |  | 0,4 |
-|  |  | 6 217 |  | 6 623 |  | \+6,5 |  | 20,8 |
-|  |  | 3 909 |  | 3 883 |  | -0,7 |  | 12,2 |
-|  |  | 2 307 |  | 2 740 |  | \+18,8 |  | 8,6 |
-|  |  | 1 849 |  | 1 965 |  | \+6,2 |  | 6,2 |
-| Ensemble |  | 28 483 |  | 31 808 |  | \+11,7 |  | 100,0 |
+|  | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) |
+| --- | --- | --- | --- | --- |
+| Opérateurs de compétences (Opco) État Régions** Autres collectivités territoriales Autres organismes exerçant une mission de service public Pôle emploi** Autres (CDC, Agefiph…) Ménages | 9 710 | 10 952 | \+12,8 | 34,4 |
+|  | 6 816 | 8 100 | \+18,8 | 25,5 |
+|  | 3 777 | 4 044 | \+7,1 | 12,7 |
+|  | 113 | 124 | \+9,8 | 0,4 |
+|  | 6 217 | 6 623 | \+6,5 | 20,8 |
+|  | 3 909 | 3 883 | -0,7 | 12,2 |
+|  | 2 307 | 2 740 | \+18,8 | 8,6 |
+|  | 1 849 | 1 965 | \+6,2 | 6,2 |
+| Ensemble | 28 483 | 31 808 | \+11,7 | 100,0 |
 <!-- /tableau -->
 
 * Ne sont pas couvertes les dépenses directes des entreprises et les dépenses de formation des trois versants de la fonction publique pour leurs propres agents.
@@ -510,15 +510,15 @@ Comme en 2021, ce sont les dépenses en faveur des dispositifs ciblés sur les j
 <!-- tableau id=p036-t270 pages=36 -->
 Tableau 2. Dépense nationale par public bénéficiaire en 2021 et 2022 (p) *
 
-|  | Dépenses › 2021 (en M€) | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) | Structure de la dépense en 2022 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pour les dispositifs ciblés sur les jeunes ** Apprentissage Autres formations | 11 598 |  | 14 023 |  |  | \+20,9 | 44,1 |  |
-|  |  | 11 468 |  | 13 877 |  | \+21,0 |  | 99,0 |
-|  |  | 130 |  | 146 |  | \+12,0 |  | 1,0 |
-| Pour les personnes en recherche d'emploi |  | 9 442 |  | 9 754 |  | \+3,3 |  | 30,7 |
-| Pour les actifs occupés du secteur privé |  | 6 194 |  | 6 752 |  | \+9,0 |  | 21,2 |
-| Pour les formations sanitaires et sociales *** |  | 1 249 |  | 1 280 |  | \+2,5 |  | 4,0 |
-| Ensemble |  | 28 483 |  | 31 808 |  | \+11,7 |  | 100,0 |
+|  | Dépenses › 2021 (en M€) | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) | Structure de la dépense en 2022 (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pour les dispositifs ciblés sur les jeunes ** Apprentissage Autres formations | 11 598 |  | 14 023 |  | \+20,9 | 44,1 |  |
+|  |  | 11 468 |  | 13 877 | \+21,0 |  | 99,0 |
+|  |  | 130 |  | 146 | \+12,0 |  | 1,0 |
+| Pour les personnes en recherche d'emploi |  | 9 442 |  | 9 754 | \+3,3 |  | 30,7 |
+| Pour les actifs occupés du secteur privé |  | 6 194 |  | 6 752 | \+9,0 |  | 21,2 |
+| Pour les formations sanitaires et sociales *** |  | 1 249 |  | 1 280 | \+2,5 |  | 4,0 |
+| Ensemble |  | 28 483 |  | 31 808 | \+11,7 |  | 100,0 |
 <!-- /tableau -->
 
 * Ne sont pas couvertes les dépenses directes des entreprises et les dépenses des trois versants de la fonction publique pour leurs propres agents.
@@ -621,16 +621,16 @@ continue et l’apprentissage
 <!-- tableau id=p039-t389 pages=39 -->
 Tableau 5. Dépenses des Régions par public bénéficiaire en 2021 et 2022 (p) *
 
-|  | Dépenses › 2021 (en M€) | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) | Structure de la dépense en 2022 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pour les dispositifs ciblés sur les jeunes Apprentissage |  | 304 |  | 305 |  | \+0,2 |  | 7,5 |
-| + |  | 304 |  | 305 |  | \+0,2 |  | 7,5 |
-| Pour les personnes en recherche d'emploi ** dont : coûts pédagogiques rémunération des stagiaires |  | 2 192 |  | 2 426 |  | \+10,7 |  | 60,0 |
-| + |  | 1 388 |  | 1 564 |  | \+12,7 |  | 38,7 |
-| + |  | 804 |  | 862 |  | \+7,2 |  | 21,3 |
-| Pour les actifs occupés du secteur privé |  | 32 |  | 33 |  | \+2,7 |  | 0,8 |
-| Pour les formations sanitaires et sociales *** |  | 1 249 |  | 1 280 |  | \+2,5 |  | 31,6 |
-| Ensemble Régions sans secteur public |  | 3 777 |  | 4 044 |  | \+7,1 |  | 100,0 |
+|  | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) |
+| --- | --- | --- | --- | --- |
+| Pour les dispositifs ciblés sur les jeunes Apprentissage | 304 | 305 | \+0,2 | 7,5 |
+| + | 304 | 305 | \+0,2 | 7,5 |
+| Pour les personnes en recherche d'emploi ** dont : coûts pédagogiques rémunération des stagiaires | 2 192 | 2 426 | \+10,7 | 60,0 |
+| + | 1 388 | 1 564 | \+12,7 | 38,7 |
+| + | 804 | 862 | \+7,2 | 21,3 |
+| Pour les actifs occupés du secteur privé | 32 | 33 | \+2,7 | 0,8 |
+| Pour les formations sanitaires et sociales *** | 1 249 | 1 280 | \+2,5 | 31,6 |
+| Ensemble Régions sans secteur public | 3 777 | 4 044 | \+7,1 | 100,0 |
 <!-- /tableau -->
 
 * Hors dépenses de formation pour ses propres agents. À compter de l’édition précédete, les dépenses effectuées dans le cadre des délégations des Régions vers Pôle emploi sont affectées à Pôle emploi, qui en est le financeur final. Dans la partie 3.1 du Jaune, qui vise à retracer l'ensemble des dépenses des Régions, ces transferts sont compris dans les dépenses des Régions.Les dépenses totales des Régions diffèrent donc entre ces deux parties.
@@ -671,19 +671,19 @@ Enfin, la dépense en faveur des dispositifs ciblés sur les personnes en recher
 <!-- tableau id=p040-t485 pages=40 -->
 Tableau 6. Dépenses de l’État par public bénéficiaire en 2021 et 2022 (p) *
 
-|  | Dépenses › 2021 (en M€) | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) | Structure de la dépense en 2022 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pour les dispositifs ciblés sur les jeunes Apprentissage ** Ecoles de la 2e chance, Epide |  | 4 942 |  | 6 015 |  | \+21,7 |  | 74,3 |
-|  |  | 4 825 |  | 5 882 |  | \+21,9 |  | 72,6 |
-|  |  | 117 |  | 134 |  | \+13,8 |  | 1,7 |
-| Pour les personnes en recherche d'emploi |  | 1 024 |  | 1 108 |  | \+8,3 |  | 13,7 |
-| › Subventions aux organismes de formation professionnelle des adultes |  | 264 |  | 295 |  | \+12,0 |  | 3,6 |
-| › Autres dépenses (VAE, professionnalisation) |  | 256 |  | 324 |  | \+26,7 |  | 4,0 |
-| › Contribution à la rémunération des stagiaires indemnisés par l'assurance chômage (Aref, RFPE, R2F, |  | 431 |  | 431 |  | 0,0 |  | 5,3 |
-| › ASS-formation) |  |  |  |  |  |  |  |  |
-| › Rémunération des stagiaires non indemnisés par l'assurance chômage |  | 74 |  | 58 |  | -21,4 |  | 0,7 |
-| Pour les actifs occupés du secteur privé |  | 850 |  | 976 |  | \+14,8 |  | 12,0 |
-| Subventions aux organismes de formation professionnelle des adultes et formation continue dans l'enseignement supérieur |  | 776 |  | 908 |  | \+16,9 |  | 11,2 |
+|  | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) |
+| --- | --- | --- | --- | --- |
+| Pour les dispositifs ciblés sur les jeunes Apprentissage ** Ecoles de la 2e chance, Epide | 4 942 | 6 015 | \+21,7 | 74,3 |
+|  | 4 825 | 5 882 | \+21,9 | 72,6 |
+|  | 117 | 134 | \+13,8 | 1,7 |
+| Pour les personnes en recherche d'emploi | 1 024 | 1 108 | \+8,3 | 13,7 |
+| › Subventions aux organismes de formation professionnelle des adultes | 264 | 295 | \+12,0 | 3,6 |
+| › Autres dépenses (VAE, professionnalisation) | 256 | 324 | \+26,7 | 4,0 |
+| › Contribution à la rémunération des stagiaires indemnisés par l'assurance chômage (Aref, RFPE, R2F, | 431 | 431 | 0,0 | 5,3 |
+| › ASS-formation) |  |  |  |  |
+| › Rémunération des stagiaires non indemnisés par l'assurance chômage | 74 | 58 | -21,4 | 0,7 |
+| Pour les actifs occupés du secteur privé | 850 | 976 | \+14,8 | 12,0 |
+| Subventions aux organismes de formation professionnelle des adultes et formation continue dans l'enseignement supérieur | 776 | 908 | \+16,9 | 11,2 |
 <!-- /tableau -->
 
 [^8]: 8 En plus de ces dépenses, en 2022, l’État transfère 1,5 Md€ dans le cadre du Plan d’Investissement dans les Compétences (PIC), principalement à destination de Pôle emploi et des Régions (encadré 3, tableau B de l’encadré 2). L’État n’étant pas financeur final de ces dépenses, ces dernières ne sont pas prises en compte dans la dépense commentée de ce paragraphe.
@@ -723,17 +723,17 @@ Source : contributeurs multiples (voir encadré 4) ; traitement Dares. Données 
 <!-- tableau id=p042-t152 pages=42 -->
 Tableau 7. Dépenses des organismes exerçant une mission de service public* par public bénéficiaire en 2021 et 2022 (p)
 
-|  | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) | Structure de la dépense en 2022 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Pour les dispositifs ciblés sur les jeunes Apprentissage | 135 135 |  | 125 |  | -6,9 |  | 1,9 |
-| + |  |  | 125 |  | -6,9 |  | 1,9 |
-| Pour les personnes en recherche d'emploi Dépenses liées au Compte personnel de formation (CPF) Autres dépenses pédagogiques Rémunération (Aref, RFPE, R2F, CSP) | 4 644 715 1 177 2 752 |  | 4 717 |  | \+1,6 |  | 71,2 |
-| + |  |  | 817 |  | \+14,2 |  | 12,3 |
-| + |  |  | 1 251 |  | \+6,3 |  | 18,9 |
-| + |  |  | 2 649 |  | -3,7 |  | 40,0 |
-| Pour les actifs occupés du secteur privé Dépenses liées au Compte personnel de formation (CPF) | 1 438 1 389 |  | 1 781 |  | \+23,9 |  | 26,9 |
-| + |  |  | 1 727 |  | \+24,3 |  | 26,1 |
-| Ensemble organismes exerçant une mission de service public | 6 217 |  | 6 623 |  | \+6,5 |  | 100,0 |
+|  | Dépenses › 2021 (en M€) | Dépenses › 2022 (en M€) | Dépenses › Évolution 2021 / 2022 (en %) | Structure de la dépense en 2022 (en %) |
+| --- | --- | --- | --- | --- |
+| Pour les dispositifs ciblés sur les jeunes Apprentissage | 135 135 | 125 | -6,9 | 1,9 |
+| + |  | 125 | -6,9 | 1,9 |
+| Pour les personnes en recherche d'emploi Dépenses liées au Compte personnel de formation (CPF) Autres dépenses pédagogiques Rémunération (Aref, RFPE, R2F, CSP) | 4 644 715 1 177 2 752 | 4 717 | \+1,6 | 71,2 |
+| + |  | 817 | \+14,2 | 12,3 |
+| + |  | 1 251 | \+6,3 | 18,9 |
+| + |  | 2 649 | -3,7 | 40,0 |
+| Pour les actifs occupés du secteur privé Dépenses liées au Compte personnel de formation (CPF) | 1 438 1 389 | 1 781 | \+23,9 | 26,9 |
+| + |  | 1 727 | \+24,3 | 26,1 |
+| Ensemble organismes exerçant une mission de service public | 6 217 | 6 623 | \+6,5 | 100,0 |
 <!-- /tableau -->
 
 * Pôle emloi, CDC, Agefiph…

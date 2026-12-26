@@ -174,14 +174,14 @@ Tableau 1 : Synthèse des crédits de 2024 à 2026 par grande politique culturel
 <!-- tableau id=p009-t600 pages=9 -->
 Tableau 2 : Synthèse des crédits par ministère et par programme de 2024 à 2026
 
-| Ministère Programme (en millions d’euros) | 2024 (Crédits exécutés) › AE | 2024 (Crédits exécutés) › CP | 2024 (Crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2025 (crédits ouverts en LFI) › CP | 2026 (crédits inscrits en PLF) › AE | 2026 (crédits inscrits en PLF) › AE | 2026 (crédits inscrits en PLF) › CP | 2026 (crédits inscrits en PLF) › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 10 356,54 |  | 9 892,44 |  | 9 731,65 |  | 9 646,21 |  | 9 517,99 |  | 9 545,23 |
-| Programmes du budget général | 10 356,01 |  | 9 892,02 |  | 9 731,20 |  | 9 645,77 |  | 9 517,48 |  | 9 544,72 |
-| Ministère de l’Agriculture et de la Souveraineté alimentaire | 45,98 |  | 44,62 |  | 43,80 |  | 44,36 |  | 45,24 |  | 45,24 |
-| › Enseignement technique agricole | 45,98 |  | 44,62 |  | 43,80 |  | 44,36 |  | 45,24 |  | 45,24 |
-| Ministère des Armées | 128,77 |  | 127,98 |  | 161,66 |  | 165,19 |  | 147,77 |  | 144,61 |
-| Soutien de la politique de la défense | 126,63 |  | 125,98 |  | 159,89 |  | 163,41 |  | 145,80 |  | 142,79 |
+| Ministère Programme (en millions d’euros) | 2024 (Crédits exécutés) › AE | 2024 (Crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (crédits inscrits en PLF) › AE | 2026 (crédits inscrits en PLF) › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 10 356,54 | 9 892,44 | 9 731,65 | 9 646,21 | 9 517,99 | 9 545,23 |
+| Programmes du budget général | 10 356,01 | 9 892,02 | 9 731,20 | 9 645,77 | 9 517,48 | 9 544,72 |
+| Ministère de l’Agriculture et de la Souveraineté alimentaire | 45,98 | 44,62 | 43,80 | 44,36 | 45,24 | 45,24 |
+| › Enseignement technique agricole | 45,98 | 44,62 | 43,80 | 44,36 | 45,24 | 45,24 |
+| Ministère des Armées | 128,77 | 127,98 | 161,66 | 165,19 | 147,77 | 144,61 |
+| Soutien de la politique de la défense | 126,63 | 125,98 | 159,89 | 163,41 | 145,80 | 142,79 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -2891,38 +2891,38 @@ A ce stade de l’année 2025, 633 820€ ont été alloués à 15 projets cultu
 <!-- tableau id=p126-t132 pages=126 -->
 Détail des subventions dans le domaine culturel
 
-| Associations › (en millions d'euros) | Associations › (en millions d'euros) | Exécution 2024 (AE=CP) | Exécution 2024 (AE=CP) | Prévision 2025 (AE=CP) | Prévision 2025 (AE=CP) |
-| --- | --- | --- | --- | --- | --- |
-| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |
-| › EVEIL - Atelier "Identité et diversité culturelle en Europe" |  |  | 0,005 |  | 0,005 |
-| › Association du concours national sur l'histoire de la colonisation et de la Guerre d'Algérie |  |  | 0,003 |  | - |
-| › GIP - Musée mémorial du Terrorisme |  |  | 0,338 |  | 0,338 |
-| › Fondation Institut Kurde de Paris |  |  | 0,050 |  | - |
-| › ALDA - Association Européenne pour la Démocratie Locale |  |  | 0,008 |  | 0,007 |
-| › Fondation Camp des Milles |  |  | 0,025 |  | 0,025 |
-| › IBUKA Mémoire et justice |  |  | 0,030 |  | 0,030 |
-| › Association pour la Fondation France Amérique Latine |  |  | 0,025 |  | - |
-| › Fondation pour la mémoire de l'esclavage |  |  | 0,050 |  | 0,050 |
-| › Fédération française des maisons de l'Europe FFME |  |  | 0,090 |  | 0,080 |
-| › SOS RACISME - Touche pas à mon pote |  |  | 0,010 |  | - |
-| › Europavox |  |  |  |  | 0,020 |
-|  | Sous-total savoirs et culture |  | 0,634 |  | 0,555 |
-| Patrimoines |  |  |  |  |  |
-| › Arolsen Archives |  |  | 0,050 |  | - |
-| › Ici les cuisines de l'extraordinaire |  |  | 0,008 |  | - |
-| › Centre d'information et de documentation jeunesse - #JedessinemonEuropeverte |  |  | 0,005 |  | - |
-|  | Sous total patrimoines |  | 0,063 |  | - |
-| Livres et industries culturelles |  |  |  |  |  |
-| › Les Têtes de l'Art |  |  | 0,008 |  | 0,005 |
-| › AFLAM festival cinéma |  |  | 0,011 |  | - |
-| › Esprit d'Europe - Remise du 16ème prix du Livre européen |  |  | 0,005 |  | - |
-| › | Centre européen de musique |  | 0,010 |  | - |
-| › | Des livres comme des idées |  | 0,006 |  | - |
-| › Printemps O Proche-Orient |  |  | - |  | 0,008 |
-| › | Maré Nostrum |  | 0,005 |  | - |
-| › | Compagnie ECO |  | - |  | 0,012 |
-|  | Sous total Livres et industries culturelles |  | 0,045 |  | 0,025 |
-| Presse et médias |  |  |  |  |  |
+| Associations › (en millions d'euros) | Associations › (en millions d'euros) | Exécution 2024 (AE=CP) | Prévision 2025 (AE=CP) |
+| --- | --- | --- | --- |
+| Transmission des savoirs et démocratisation de la culture |  |  |  |
+| › EVEIL - Atelier "Identité et diversité culturelle en Europe" |  | 0,005 | 0,005 |
+| › Association du concours national sur l'histoire de la colonisation et de la Guerre d'Algérie |  | 0,003 | - |
+| › GIP - Musée mémorial du Terrorisme |  | 0,338 | 0,338 |
+| › Fondation Institut Kurde de Paris |  | 0,050 | - |
+| › ALDA - Association Européenne pour la Démocratie Locale |  | 0,008 | 0,007 |
+| › Fondation Camp des Milles |  | 0,025 | 0,025 |
+| › IBUKA Mémoire et justice |  | 0,030 | 0,030 |
+| › Association pour la Fondation France Amérique Latine |  | 0,025 | - |
+| › Fondation pour la mémoire de l'esclavage |  | 0,050 | 0,050 |
+| › Fédération française des maisons de l'Europe FFME |  | 0,090 | 0,080 |
+| › SOS RACISME - Touche pas à mon pote |  | 0,010 | - |
+| › Europavox |  |  | 0,020 |
+|  | Sous-total savoirs et culture | 0,634 | 0,555 |
+| Patrimoines |  |  |  |
+| › Arolsen Archives |  | 0,050 | - |
+| › Ici les cuisines de l'extraordinaire |  | 0,008 | - |
+| › Centre d'information et de documentation jeunesse - #JedessinemonEuropeverte |  | 0,005 | - |
+|  | Sous total patrimoines | 0,063 | - |
+| Livres et industries culturelles |  |  |  |
+| › Les Têtes de l'Art |  | 0,008 | 0,005 |
+| › AFLAM festival cinéma |  | 0,011 | - |
+| › Esprit d'Europe - Remise du 16ème prix du Livre européen |  | 0,005 | - |
+| › | Centre européen de musique | 0,010 | - |
+| › | Des livres comme des idées | 0,006 | - |
+| › Printemps O Proche-Orient |  | - | 0,008 |
+| › | Maré Nostrum | 0,005 | - |
+| › | Compagnie ECO | - | 0,012 |
+|  | Sous total Livres et industries culturelles | 0,045 | 0,025 |
+| Presse et médias |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 127 -->

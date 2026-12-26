@@ -2388,12 +2388,12 @@ Master of Sciences et 401 en mastères spécialisés ainsi que 4 440 stagiaires 
 <!-- tableau id=p081-t432 pages=81 -->
 FINANCEMENTS DE L’ETAT
 
-| Programme ou action intéressé ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement |  | LFI 2006 › Crédits de paiement |  | PLF 2007 › Autorisations d’engagement |  | PLF 2007 › Crédits de paiement | PLF 2007 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 05 Offre de formation aux entreprises) |  |  |  |  |  |  |  |  |  |  |
-| › Subventions pour charges de service public |  |  |  | 56 560 000 |  | 56 560 000 |  | 59 628 499 |  | 59 628 499 |
-| › Programme n° 192 |  |  |  | 40 341 294 |  | 40 341 294 |  | 41 261 294 |  | 41 261 294 |
-| Totaux 96 901 294 96 901 294 100 889 793 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT) Ressources de l’opérateur (En milliers d’euros) Subventions Autres subventions Ressources Ressources Total de l’État et dotations fiscales propres et autres* 96 901 1 460 26 110 124 471 |  |  |  |  |  |  |  |  |  | 100 889 793 |
+| Programme ou action intéressé ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement |  | LFI 2006 › Crédits de paiement |  | PLF 2007 › Autorisations d’engagement |  | PLF 2007 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 05 Offre de formation aux entreprises) |  |  |  |  |  |  |  |  |  |
+| › Subventions pour charges de service public |  |  |  | 56 560 000 |  | 56 560 000 |  | 59 628 499 | 59 628 499 |
+| › Programme n° 192 |  |  |  | 40 341 294 |  | 40 341 294 |  | 41 261 294 | 41 261 294 |
+| Totaux 96 901 294 96 901 294 100 889 793 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT) Ressources de l’opérateur (En milliers d’euros) Subventions Autres subventions Ressources Ressources Total de l’État et dotations fiscales propres et autres* 96 901 1 460 26 110 124 471 |  |  |  |  |  |  |  |  | 100 889 793 |
 
 *24,46 millions d’euros de ressources propres au sens strict + 0,5 millions d’euros de produits financiers + 1,15 millions d’euros de prélèvements sur le fonds de roulement.
 <!-- /tableau -->

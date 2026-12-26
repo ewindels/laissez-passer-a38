@@ -1155,33 +1155,33 @@ Cependant, dans sa version actuelle, le crédit d’impôt recherche demeure pri
 <!-- tableau id=p044-t100 pages=44 -->
 RÉPARTITION, PAR SECTEURS D’ACTIVITÉ DES DÉCLARANTS AU CRÉDIT D'IMPÔT RECHERCHE, DES DÉPENSES DE R&D ET DU CRÉDIT D'IMPÔT RECHERCHE
 
-| Secteurs d'activité | RÉPARTITION DES DÉCLARANTS › % Nombre de déclarants | RÉPARTITION DES DÉCLARANTS › dont % filiales de groupes | RÉPARTITION DES DÉPENSES R&D › % Dépenses de R&D | RÉPARTITION DES DÉPENSES R&D › dont % filiales de groupes | RÉPARTITION DU CIR › % CIR | RÉPARTITION DU CIR › dont % groupes | RÉPARTITION DU CIR › dont % groupes |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Édition, imprimerie, reproduction | 0,5 | 15 | 0,05 | 9 | 0,1 | 12 |  |
-| Services de transport | 0,1 | 33 | 0,18 | 99 | 0,3 | 13 |  |
-| Agriculture, sylviculture, pêche | 0,5 | 38 | 0,24 | 52 | 0,2 | 9 |  |
-| Bâtiment, travaux publics | 1,2 | 61 | 0,29 | 87 | 0,4 | 9 |  |
-| Industries du bois et du papier | 1,3 | 56 | 0,31 | 55 | 0,4 | 11 |  |
-| Activités non indiquées | 0,6 | 70 | 0,49 | 94 | 0,8 | 12 |  |
-| Industrie textile | 2,8 | 49 | 0,61 | 73 | 0,7 | 9 |  |
-| Industrie des équipements du foyer | 2,1 | 35 | 0,68 | 68 | 1,1 | 10 |  |
-| Industrie des produits minéraux | 1,5 | 52 | 0,92 | 86 | 1,0 | 7 |  |
-| Habillement, cuir | 3,2 | 33 | 0,99 | 52 | 1,5 | 10 |  |
-| Industries agricoles et alimentaires | 3,9 | 43 | 1,04 | 70 | 1,5 | 10 |  |
-| Autres services | 2,9 | 44 | 1,15 | 48 | 1,5 | 11 |  |
-| Métallurgie et transformation des métaux | 4,6 | 49 | 1,81 | 88 | 2,2 | 7 |  |
-| Commerces | 7,4 | 30 | 3,13 | 38 | 7,5 | 16 |  |
-| Hydrocarbures, production d'énergie | 0,3 | 61 | 4,27 | 99 | 2,5 | 5 |  |
-| Industrie mécanique | 7,7 | 40 | 4,34 | 87 | 5,3 | 8 |  |
-| Recherche et développement | 4,9 | 9 | 4,47 | 25 | 8,6 | 11 |  |
-| Conseil et assistance en informatique | 13,0 | 8 | 5,24 | 25 | 7,7 | 13 |  |
-| Construction navale, aéronautique et ferroviaire | 1,0 | 48 | 5,71 | 82 | 5,0 | 7 |  |
-| Chimie, caoutchouc, plastique | 6,9 | 46 | 7,44 | 86 | 6,8 | 7 |  |
-| Pharmacie, parfumerie et entretien | 3,2 | 47 | 9,42 | 70 | 7,9 | 7 |  |
-| Industrie automobile | 1,4 | 54 | 11,27 | 97 | 4,1 | 3 |  |
-| Conseil et assistance aux entreprises (1) | 18,7 | 44 | 15,79 | 79 | 16,9 | 6 |  |
-| Industrie électrique et électronique | 10,4 | 37 | 20,17 | 65 | 16,1 | 6 |  |
-| TOTAL | 100,0 |  | 100,00 |  | 100,0 |  |  |
+| Secteurs d'activité | RÉPARTITION DES DÉCLARANTS › % Nombre de déclarants | RÉPARTITION DES DÉCLARANTS › dont % filiales de groupes | RÉPARTITION DES DÉPENSES R&D › % Dépenses de R&D | RÉPARTITION DES DÉPENSES R&D › dont % filiales de groupes | RÉPARTITION DU CIR › % CIR | RÉPARTITION DU CIR › dont % groupes |
+| --- | --- | --- | --- | --- | --- | --- |
+| Édition, imprimerie, reproduction | 0,5 | 15 | 0,05 | 9 | 0,1 | 12 |
+| Services de transport | 0,1 | 33 | 0,18 | 99 | 0,3 | 13 |
+| Agriculture, sylviculture, pêche | 0,5 | 38 | 0,24 | 52 | 0,2 | 9 |
+| Bâtiment, travaux publics | 1,2 | 61 | 0,29 | 87 | 0,4 | 9 |
+| Industries du bois et du papier | 1,3 | 56 | 0,31 | 55 | 0,4 | 11 |
+| Activités non indiquées | 0,6 | 70 | 0,49 | 94 | 0,8 | 12 |
+| Industrie textile | 2,8 | 49 | 0,61 | 73 | 0,7 | 9 |
+| Industrie des équipements du foyer | 2,1 | 35 | 0,68 | 68 | 1,1 | 10 |
+| Industrie des produits minéraux | 1,5 | 52 | 0,92 | 86 | 1,0 | 7 |
+| Habillement, cuir | 3,2 | 33 | 0,99 | 52 | 1,5 | 10 |
+| Industries agricoles et alimentaires | 3,9 | 43 | 1,04 | 70 | 1,5 | 10 |
+| Autres services | 2,9 | 44 | 1,15 | 48 | 1,5 | 11 |
+| Métallurgie et transformation des métaux | 4,6 | 49 | 1,81 | 88 | 2,2 | 7 |
+| Commerces | 7,4 | 30 | 3,13 | 38 | 7,5 | 16 |
+| Hydrocarbures, production d'énergie | 0,3 | 61 | 4,27 | 99 | 2,5 | 5 |
+| Industrie mécanique | 7,7 | 40 | 4,34 | 87 | 5,3 | 8 |
+| Recherche et développement | 4,9 | 9 | 4,47 | 25 | 8,6 | 11 |
+| Conseil et assistance en informatique | 13,0 | 8 | 5,24 | 25 | 7,7 | 13 |
+| Construction navale, aéronautique et ferroviaire | 1,0 | 48 | 5,71 | 82 | 5,0 | 7 |
+| Chimie, caoutchouc, plastique | 6,9 | 46 | 7,44 | 86 | 6,8 | 7 |
+| Pharmacie, parfumerie et entretien | 3,2 | 47 | 9,42 | 70 | 7,9 | 7 |
+| Industrie automobile | 1,4 | 54 | 11,27 | 97 | 4,1 | 3 |
+| Conseil et assistance aux entreprises (1) | 18,7 | 44 | 15,79 | 79 | 16,9 | 6 |
+| Industrie électrique et électronique | 10,4 | 37 | 20,17 | 65 | 16,1 | 6 |
+| TOTAL | 100,0 |  | 100,00 |  | 100,0 |  |
 <!-- /tableau -->
 
 (1) Il convient de souligner que ce secteur prend en compte essentiellement des holdings de groupes qui intègrent l’ensemble du crédit d’impôt recherche de leurs filiales. Aussi un volume important de R&D exécuté par ces filiales dans les autres secteurs est comptabilisé, à tort, comme étant réalisé par les sociétés holding du secteur « conseil et assistance aux entreprises ».

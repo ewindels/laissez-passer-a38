@@ -709,20 +709,20 @@ Réseau ferré de France (RFF) perçoit des subventions du programme 203 pour co
 <!-- tableau id=p034-t194 pages=34 -->
 Évolution des concours à RFF entre 2011 et 2014
 
-| Évolution concours à RFF 2011-2014 | 2011 › AE=CP | 2011 › AE=CP | 2012 › AE=CP | 2012 › AE=CP | 2013 › AE=CP | 2013 › AE=CP | 2014 › AE=CP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| LFI (en M€) |  | 2 487,20 |  | 2 537,17 |  | 2 527,52 | 2 552,14 |
-| › Subvention RFF TER |  | 1 522,10 |  | 1 561,68 |  | 1 627,20 | 1 711,05 |
-| › Subvention RFF TET |  | 301,57 |  | 454,48 |  | 474,02 | 517,52 |
-| › Subvention RFF trains de fret |  | 414,97 |  | 271,03 |  | 166,07 | 52,16 |
-| › Subvention opérateurs fret |  | 248,56 |  | 249,98 |  | 260,67 | 271,40 |
-| Exécution (en M€) |  | 2 342,84 |  | 2 334,80 |  | 2 238,34 | 2 291,39 |
-| Subvention RFF TER |  | 1 522,10 |  | 1 560,20 |  | 1 627,20 | 1 637,60 |
-| Subvention RFF TET |  | 244,31 |  | 454,48 |  | 474,02 | 517,52 |
-| Subvention RFF trains de fret |  |  |  | 62,98 |  | 0,00 | 136,27 |
-| 576,43 |  |  |  |  |  |  |  |
-| › Subvention opérateurs fret |  |  |  | 257,14 |  | 137,12 | 0,00 |
-| % exécution/LFI |  | 94,20% |  | 92,02% |  | 88,56% | 89,78% |
+| Évolution concours à RFF 2011-2014 | 2011 › AE=CP | 2012 › AE=CP | 2013 › AE=CP | 2014 › AE=CP |
+| --- | --- | --- | --- | --- |
+| LFI (en M€) | 2 487,20 | 2 537,17 | 2 527,52 | 2 552,14 |
+| › Subvention RFF TER | 1 522,10 | 1 561,68 | 1 627,20 | 1 711,05 |
+| › Subvention RFF TET | 301,57 | 454,48 | 474,02 | 517,52 |
+| › Subvention RFF trains de fret | 414,97 | 271,03 | 166,07 | 52,16 |
+| › Subvention opérateurs fret | 248,56 | 249,98 | 260,67 | 271,40 |
+| Exécution (en M€) | 2 342,84 | 2 334,80 | 2 238,34 | 2 291,39 |
+| Subvention RFF TER | 1 522,10 | 1 560,20 | 1 627,20 | 1 637,60 |
+| Subvention RFF TET | 244,31 | 454,48 | 474,02 | 517,52 |
+| Subvention RFF trains de fret |  | 62,98 | 0,00 | 136,27 |
+| 576,43 |  |  |  |  |
+| › Subvention opérateurs fret |  | 257,14 | 137,12 | 0,00 |
+| % exécution/LFI | 94,20% | 92,02% | 88,56% | 89,78% |
 <!-- /tableau -->
 
 Sources : LFI, CHORUS et MEDDE.

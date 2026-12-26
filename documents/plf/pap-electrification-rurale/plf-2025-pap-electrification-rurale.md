@@ -591,12 +591,12 @@ Les restes à payer au 31 décembre 2024 sont estimés à 644,79 M€ et prennen
 <!-- tableau id=p025-t213 pages=25 -->
 03 – Renforcement des réseaux
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 187 000 000 | 187 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 187 000 000 | 187 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 187 000 000 | 187 000 000 | 0 |  | 0 |
-| Total | 187 000 000 | 187 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 187 000 000 | 187 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 187 000 000 | 187 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 187 000 000 | 187 000 000 | 0 | 0 |
+| Total | 187 000 000 | 187 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les aides relevant de cette action visent à l’amélioration de la qualité de la distribution de l’électricité en zone rurale en contribuant à la résorption des départs mal alimentés. Les départs mal alimentés sont définis notamment par des valeurs de tension distribuée hors de la plage des valeurs admissibles mentionnée à l’article 3 de l’arrêté du 24 décembre 2007 pris en application du décret n° 2007-1826 du 24 décembre 2007 relatif aux niveaux de qualité et aux prescriptions techniques en matière de qualité des réseaux publics de distribution et de transport d’électricité. Le renforcement des réseaux représente la principale mesure de l’électrification rurale. Le besoin du renforcement est en augmentation au regard de la plus grande sollicitation des réseaux par la transition énergétique.
@@ -610,12 +610,12 @@ La dotation 2025 est en augmentation de six millions d’euros par rapport à la
 <!-- tableau id=p025-t557 pages=25 -->
 04 – Extension des réseaux
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 30 000 000 | 30 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 30 000 000 | 30 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 30 000 000 | 30 000 000 | 0 |  | 0 |
-| Total | 30 000 000 | 30 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 30 000 000 | 30 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 30 000 000 | 30 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 30 000 000 | 30 000 000 | 0 | 0 |
+| Total | 30 000 000 | 30 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les aides relevant de cette action ont pour objet d’aider à l’extension des réseaux, hormis le cas où ceux-ci ne sont pas à la charge du maître d’ouvrage. Les travaux relatifs à l’extension des réseaux relèvent de l’application des dispositions de l’article L.342-1 et suivants du code de l’énergie.
@@ -630,12 +630,12 @@ Les aides relevant de cette action ont pour objet d’aider à l’extension des
 <!-- tableau id=p026-t172 pages=26 -->
 05 – Enfouissement et pose en façade
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 46 200 000 | 46 200 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 46 200 000 | 46 200 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 46 200 000 | 46 200 000 | 0 |  | 0 |
-| Total | 46 200 000 | 46 200 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 46 200 000 | 46 200 000 | 0 | 0 |
+| › Dépenses d’intervention | 46 200 000 | 46 200 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 46 200 000 | 46 200 000 | 0 | 0 |
+| Total | 46 200 000 | 46 200 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour objet d’aider les travaux réalisés pour des raisons esthétiques (enfouissement ou pose en façade), en complément d’autres travaux de renforcement ou d’extension. En effet, la mesure constitue avant tout un soutien à la résilience dans les zones rurales à plus forte densité de consommation d’électricité.
@@ -647,9 +647,9 @@ Dans certains départements, le sous-programme rencontre un fort succès et perm
 <!-- tableau id=p026-t464 pages=26 -->
 ACTION 06 – Sécurisation des fils nus (hors faible section)
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depuis 2021 seule l’action 11 est abondée en LFI et des reports en CP permettent de poursuivre les versements sur les actions 06 et 07 qui ont été attribuées avant 2021.
@@ -659,9 +659,9 @@ Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depui
 <!-- tableau id=p026-t677 pages=26 -->
 ACTION 07 – Sécurisation des fils nus de faible section
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depuis 2021 seule l’action 11 est abondée en LFI et des reports en CP permettent de poursuivre les versements sur les actions 06 et 07 qui ont été attribuées avant 2021.
@@ -676,12 +676,12 @@ Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depui
 <!-- tableau id=p027-t172 pages=27 -->
 08 – Fonctionnement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 700 000 | 700 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 700 000 | 700 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 700 000 | 700 000 | 0 |  | 0 |
-| Total | 700 000 | 700 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 700 000 | 700 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 700 000 | 700 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 700 000 | 700 000 | 0 | 0 |
+| Total | 700 000 | 700 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les frais de fonctionnement du CAS comprennent les frais logistiques liés aux contrôles sur site réalisés par la mission du financement de l’électrification rurale (prévue à l’article 4.1.3 de l’arrêté du 9 juillet 2008 portant organisation de l’administration centrale du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire). Les frais de fonctionnement permettent essentiellement de financer la conception du système d’information du CAS Facé (SI-Facé) destiné à gérer l’ensemble des crédits du CAS et d’en assurer l’assistance. Une première étape a permis en 2021 de disposer des fonctions de base de l’outil (gestion des décisions attributives de paiement et des décisions de versement). Plusieurs nouvelles versions (à raison de 25 par an) ont permis d’apporter des améliorations de fonctionnement et de nouvelles fonctionnalités. En 2023 le SI-Facé a intégré la numérisation des données. En 2024 différents modules ont permis d’exploiter les données numériques et notamment de fournir aux collectivités des indicateurs quant à leur rythme d’utilisation des aides. S’est également développée la communication entre les services instructeurs et les collectivités. L’outil poursuit son évolution en exploitant davantage la numérisation des données pour permettre l’optimisation des aides attribuées. Sont désormais prévus une synchronisation comptable avec Chorus, une gestion comptable et technique des soldes y compris en cas de reversement, une extension du module de suivi des marchés, une gestion des opérations de réseau par base commune, un contrôle de l’éligibilité territoriale, un développement de nouveaux contrôles de cohérence ainsi que l’intégration de la nouvelle règlementation pour les crédits 2025 et suivants.
@@ -717,12 +717,12 @@ La mesure connaît peu de demandes, elle est en diminution (-0,1 M€).
 <!-- tableau id=p028-t277 pages=28 -->
 10 – Intempéries
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 000 000 | 3 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 000 000 | 3 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 3 000 000 | 3 000 000 | 0 |  | 0 |
-| Total | 3 000 000 | 3 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 000 000 | 3 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 3 000 000 | 3 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 3 000 000 | 3 000 000 | 0 | 0 |
+| Total | 3 000 000 | 3 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour objet d’aider au renforcement anticipé de départs de réseaux sous maîtrise d’ouvrage d’autorités organisatrices de la distribution d’électricité endommagés par des intempéries, voire à l’enfouissement de ces départs si cette opération est de nature à réduire les risques de destruction en cas d’intempéries ultérieures. L’aide porte sur le coût relatif au rétablissement, à la mise en sécurité, au renforcement ou à l’enfouissement des portions de réseaux ayant subi des aléas climatiques ou étant en situation de grande sensibilité vis-à-vis de ces risques.
@@ -736,12 +736,12 @@ L’enveloppe de la mesure est en diminution. Afin d’éviter l’immobilisatio
 <!-- tableau id=p028-t672 pages=28 -->
 11 – Sécurisation de fils nus
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 90 000 000 | 90 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 90 000 000 | 90 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 90 000 000 | 90 000 000 | 0 |  | 0 |
-| Total | 90 000 000 | 90 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 90 000 000 | 90 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 90 000 000 | 90 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 90 000 000 | 90 000 000 | 0 | 0 |
+| Total | 90 000 000 | 90 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les actions financées concernent la sécurisation des départs de réseau basse tension en fils nus. Ces fils nus particulièrement vulnérables aux intempéries (vent, neige) occasionnent d’importants incidents (coupures) en cas d’événement atmosphérique exceptionnel. Leur résorption participe donc à l’amélioration globale de la qualité de la distribution électrique dans les zones rurales.
@@ -940,12 +940,12 @@ Les restes à payer au 31 décembre 2024 sont estimés à 33,26 M€ et prennent
 <!-- tableau id=p038-t213 pages=38 -->
 02 – Sites isolés
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 300 000 | 300 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 300 000 | 300 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 300 000 | 300 000 | 0 |  | 0 |
-| Total | 300 000 | 300 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 300 000 | 300 000 | 0 | 0 |
+| › Dépenses d’intervention | 300 000 | 300 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 300 000 | 300 000 | 0 | 0 |
+| Total | 300 000 | 300 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action « Sites isolés » a pour objet d’aider à la réalisation d’opérations de production décentralisée d’électricité à partir d’énergies renouvelables lorsque ces opérations sont justifiées économiquement, en évitant ou en différant des solutions classiques d’extension qui se révéleraient plus coûteuses. L’aide est attribuée après comparaison entre le coût de la solution de raccordement à un réseau existant qui serait raisonnablement mise en œuvre compte tenu des contraintes environnementales et celui de la solution de production autonome, la solution retenue étant la plus économique. L’aide porte sur le coût de l’investissement initial, comprenant les équipements nécessaires au bon fonctionnement.
@@ -961,12 +961,12 @@ La dotation est en diminution par rapport à celle de 2024, en rapport avec une 
 <!-- tableau id=p038-t571 pages=38 -->
 03 – Installations de proximité en zone non interconnectée
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 500 000 | 500 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 500 000 | 500 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 500 000 | 500 000 | 0 |  | 0 |
-| Total | 500 000 | 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 500 000 | 500 000 | 0 | 0 |
+| › Dépenses d’intervention | 500 000 | 500 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 500 000 | 500 000 | 0 | 0 |
+| Total | 500 000 | 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour objet d’aider à la réalisation d’opérations de production à partir d’installations de proximité en zone non interconnectée, lorsque ces opérations sont justifiées économiquement en évitant ou en différant des solutions classiques d’extension qui se révéleraient plus coûteuses, ou dans le cas où cela serait inenvisageable compte tenu des contraintes environnementales.
@@ -985,12 +985,12 @@ La dotation est en diminution par rapport à celle de 2024. Ce sont principaleme
 <!-- tableau id=p039-t262 pages=39 -->
 04 – Maîtrise de la demande d'énergie
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 100 000 | 100 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 100 000 | 100 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 100 000 | 100 000 | 0 |  | 0 |
-| Total | 100 000 | 100 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 100 000 | 100 000 | 0 | 0 |
+| › Dépenses d’intervention | 100 000 | 100 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 100 000 | 100 000 | 0 | 0 |
+| Total | 100 000 | 100 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour objet d’aider à la réalisation d’opérations susceptibles d’éviter ou de différer dans des conditions économiques avantageuses, le renforcement du réseau public de distribution.
@@ -1004,12 +1004,12 @@ La dotation prévue est en diminution par rapport à 2024 au regard du faible no
 <!-- tableau id=p039-t543 pages=39 -->
 07 – Transition énergétique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 000 000 | 2 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 000 000 | 2 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 2 000 000 | 2 000 000 | 0 |  | 0 |
-| Total | 2 000 000 | 2 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 000 000 | 2 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 2 000 000 | 2 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 2 000 000 | 2 000 000 | 0 | 0 |
+| Total | 2 000 000 | 2 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action finance l’installation sur les réseaux en basse tension de dispositifs intelligents de gestion de la demande en puissance ou de stockage. Ces dispositifs ont pour objet d’éviter directement ou indirectement des extensions ou des renforcements de réseau de distribution d’électricité qui se révéleraient plus coûteux en vue d’assurer une qualité d’alimentation conforme à l’article 4 de l’arrêté du 24 décembre 2007.
@@ -1026,12 +1026,12 @@ Le volume de l’action est en augmentation par rapport à 2024. Le besoin en bo
 <!-- tableau id=p040-t172 pages=40 -->
 08 – Appel à projets innovants
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 100 000 | 100 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 100 000 | 100 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 100 000 | 100 000 | 0 |  | 0 |
-| Total | 100 000 | 100 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 100 000 | 100 000 | 0 | 0 |
+| › Dépenses d’intervention | 100 000 | 100 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 100 000 | 100 000 | 0 | 0 |
+| Total | 100 000 | 100 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour objet d’aider à la réalisation d’opérations exceptionnelles présentant un caractère innovant pour la distribution en électricité et développées en partenariat avec le ou les gestionnaires de réseau de distribution concernés. Ces opérations doivent présenter un intérêt certain pour améliorer la qualité de service des réseaux en basse tension, pouvoir être dupliquée sur plusieurs parties du territoire et s’appuyer sur un modèle économique pertinent. En particulier, le coût des opérations, exploitation et entretien inclus, ne doit pas excéder celui d’une opération de raccordement de référence, telle que définie à l’article 1er de l’arrêté du 28 août 2007, ou s’il l’excède, le surcoût doit être proportionné à l’amélioration de la qualité de service.

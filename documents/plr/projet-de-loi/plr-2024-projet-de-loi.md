@@ -1917,43 +1917,43 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p076-t071 pages=76 -->
-| Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) Annulations d'autorisations Ouvertures d'autorisations d'engagement non d'engagement consommées et non complémentaires reportées | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) Annulations d'autorisations Ouvertures d'autorisations d'engagement non d'engagement consommées et non complémentaires reportées |
-| --- | --- | --- | --- |
-| Conseil et contrôle de l'État | 816 759 634,67 |  | 9 958 759,65 |
-| › - Conseil d'État et autres juridictions administratives | 519 636 309,55 |  | 6 511 159,65 |
-| › - Conseil économique, social et environnemental | 46 218 301,00 |  | 179 149,00 |
-| › - Cour des comptes et autres juridictions financières | 250 905 024,12 |  | 3 268 451,00 |
-| Crédits non répartis |  |  | 394 224 337,00 |
-| › - Provision relative aux rémunérations publiques |  |  | 209 550 681,00 |
-| › - Dépenses accidentelles et imprévisibles |  |  | 184 673 656,00 |
-| Culture | 4 117 316 906,70 |  | 74 492 718,89 |
-| › - Patrimoines | 1 527 938 706,78 |  | 32 339 679,59 |
-| › - Création | 948 174 882,35 |  | 15 193 294,48 |
-| › - Transmission des savoirs et démocratisation de la culture | 806 993 868,44 |  | 24 642 235,60 |
-| › - Soutien aux politiques du ministère de la culture | 834 209 449,13 |  | 2 317 509,22 |
-| Défense | 60 210 948 465,16 |  | 478 205 550,13 |
-| › - Environnement et prospective de la politique de défense | 2 883 338 475,86 |  | 251 694 574,16 |
-| › - Préparation et emploi des forces | 16 212 510 175,84 |  | 3 218,30 |
-| › - Soutien de la politique de la défense | 24 505 866 185,70 |  | 154 761 407,00 |
-| › - Équipement des forces | 16 609 233 627,76 |  | 71 746 350,67 |
-| Direction de l'action du Gouvernement | 975 504 787,17 |  | 13 353 495,61 |
-| › - Coordination du travail gouvernemental | 842 348 119,71 |  | 12 172 894,07 |
-| › - Protection des droits et libertés | 133 156 667,46 |  | 1 180 601,54 |
-| Écologie, développement et mobilité durables | 25 895 403 464,27 |  | 194 015 948,59 |
-| - Infrastructures et services de transports | 8 650 285 598,50 |  | 29 277 618,45 |
-| - Affaires maritimes, pêche et aquaculture | 338 766 057,14 |  | 1 409 133,40 |
-| - Paysages, eau et biodiversité | 454 123 528,50 |  | 9 303 196,68 |
-| - Expertise, information géographique et météorologie | 504 713 871,01 |  | 111 052,40 |
-| - Prévention des risques | 1 273 129 207,09 |  | 24 514 880,03 |
-| - Énergie, climat et après-mines | 4 353 324 837,32 |  | 101 413 339,68 |
-| - Service public de l'énergie | 5 702 122 565,00 |  |  |
-| - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables - Fonds d’accélération de la transition | 3 028 327 038,96 |  | 21 283 088,70 |
-| écologique dans les territoires | 1 590 610 760,75 |  | 6 703 639,25 |
-| Économie | 5 163 252 456,99 |  | 18 717 575,56 |
-| › - Développement des entreprises et régulations | 3 935 993 488,77 |  | 6 503 060,23 |
-| › - Plan "France Très haut débit" | 74 965 668,00 |  |  |
-| › - Statistiques et études économiques | 466 225 221,79 |  | 8 837 000,76 |
-| › - Stratégies économiques - Financement des opérations patrimoniales envisagées en 2024 sur le compte d’affectation spéciale «Participations financières de l’État» | 686 068 078,43 |  | 3 377 514,57 |
+| Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) Annulations d'autorisations Ouvertures d'autorisations d'engagement non d'engagement consommées et non complémentaires reportées |
+| --- | --- | --- |
+| Conseil et contrôle de l'État | 816 759 634,67 | 9 958 759,65 |
+| › - Conseil d'État et autres juridictions administratives | 519 636 309,55 | 6 511 159,65 |
+| › - Conseil économique, social et environnemental | 46 218 301,00 | 179 149,00 |
+| › - Cour des comptes et autres juridictions financières | 250 905 024,12 | 3 268 451,00 |
+| Crédits non répartis |  | 394 224 337,00 |
+| › - Provision relative aux rémunérations publiques |  | 209 550 681,00 |
+| › - Dépenses accidentelles et imprévisibles |  | 184 673 656,00 |
+| Culture | 4 117 316 906,70 | 74 492 718,89 |
+| › - Patrimoines | 1 527 938 706,78 | 32 339 679,59 |
+| › - Création | 948 174 882,35 | 15 193 294,48 |
+| › - Transmission des savoirs et démocratisation de la culture | 806 993 868,44 | 24 642 235,60 |
+| › - Soutien aux politiques du ministère de la culture | 834 209 449,13 | 2 317 509,22 |
+| Défense | 60 210 948 465,16 | 478 205 550,13 |
+| › - Environnement et prospective de la politique de défense | 2 883 338 475,86 | 251 694 574,16 |
+| › - Préparation et emploi des forces | 16 212 510 175,84 | 3 218,30 |
+| › - Soutien de la politique de la défense | 24 505 866 185,70 | 154 761 407,00 |
+| › - Équipement des forces | 16 609 233 627,76 | 71 746 350,67 |
+| Direction de l'action du Gouvernement | 975 504 787,17 | 13 353 495,61 |
+| › - Coordination du travail gouvernemental | 842 348 119,71 | 12 172 894,07 |
+| › - Protection des droits et libertés | 133 156 667,46 | 1 180 601,54 |
+| Écologie, développement et mobilité durables | 25 895 403 464,27 | 194 015 948,59 |
+| - Infrastructures et services de transports | 8 650 285 598,50 | 29 277 618,45 |
+| - Affaires maritimes, pêche et aquaculture | 338 766 057,14 | 1 409 133,40 |
+| - Paysages, eau et biodiversité | 454 123 528,50 | 9 303 196,68 |
+| - Expertise, information géographique et météorologie | 504 713 871,01 | 111 052,40 |
+| - Prévention des risques | 1 273 129 207,09 | 24 514 880,03 |
+| - Énergie, climat et après-mines | 4 353 324 837,32 | 101 413 339,68 |
+| - Service public de l'énergie | 5 702 122 565,00 |  |
+| - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables - Fonds d’accélération de la transition | 3 028 327 038,96 | 21 283 088,70 |
+| écologique dans les territoires | 1 590 610 760,75 | 6 703 639,25 |
+| Économie | 5 163 252 456,99 | 18 717 575,56 |
+| › - Développement des entreprises et régulations | 3 935 993 488,77 | 6 503 060,23 |
+| › - Plan "France Très haut débit" | 74 965 668,00 |  |
+| › - Statistiques et études économiques | 466 225 221,79 | 8 837 000,76 |
+| › - Stratégies économiques - Financement des opérations patrimoniales envisagées en 2024 sur le compte d’affectation spéciale «Participations financières de l’État» | 686 068 078,43 | 3 377 514,57 |
 <!-- /tableau -->
 
 75

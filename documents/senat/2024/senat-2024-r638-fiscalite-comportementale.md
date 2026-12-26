@@ -1760,18 +1760,18 @@ Les dix États consommant le plus d’alcool par habitant, selon l’OCDE (2019)
 <!-- tableau id=p075-t149 pages=75 -->
 de plus de 15 ans et par an)
 
-|  |  | Consommation | Consommation |
-| --- | --- | --- | --- |
-| République tchèque |  |  | 11,9 |
-| Autriche |  |  | 11,6 |
-| Lettonie |  |  | 11,6 |
-|  | France |  | 11,4 |
-| Bulgarie |  |  | 11,2 |
-| Lituanie |  |  | 11,1 |
-| Slovénie |  |  | 11,1 |
-| Luxembourg |  |  | 11,0 |
-| Pologne |  |  | 11,0 |
-| Roumanie |  |  | 11,0 |
+|  |  | Consommation |
+| --- | --- | --- |
+| République tchèque |  | 11,9 |
+| Autriche |  | 11,6 |
+| Lettonie |  | 11,6 |
+|  | France | 11,4 |
+| Bulgarie |  | 11,2 |
+| Lituanie |  | 11,1 |
+| Slovénie |  | 11,1 |
+| Luxembourg |  | 11,0 |
+| Pologne |  | 11,0 |
+| Roumanie |  | 11,0 |
 <!-- /tableau -->
 
 Champ : les 49 États suivis par l’OCDE (les 38 États membres, plus  Afrique du Sud, Argentine, Brésil, Bulgarie, Chine, Croatie, Inde, Indonésie, Pérou, Roumanie, Russie).

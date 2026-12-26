@@ -638,17 +638,17 @@ L’âge moyen de départ en retraite a progressé sous l’effet des réformes 
 <!-- tableau id=p027-t361 pages=27 -->
 Tableau n° 7 : part et âge moyen du départ en retraite en fonction du motif en 2025
 
-|  | Motif de départ en retraite | Motif de départ en retraite |  | Part dans les départs |  | Age moyen de départ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Civils |  | Catégories sédentaires | 41 % |  | 64 ans et 4 mois |  |
-| › |  | Catégories actives | 22 % |  | 60 ans et 6 mois |  |
-| › |  | Carrières longues | 4 % |  | 61 ans et 5 mois |  |
-| › |  | Motifs familiaux | 8 % |  | 60 ans et 9 mois |  |
-| › |  | Invalidité | 5 % |  | 58 ans |  |
-| › Total civils |  |  |  | 80 % | 62 ans et 9 mois |  |
-| ›› Militaires |  | Vieillesse | 18 % |  | 49 ans et 2 mois |  |
-| › |  | Invalidité | 2 % |  | 31 ans et 11 mois |  |
-| Total militaires |  |  |  | 20 % | 45 ans et 11 mois |  |
+|  | Motif de départ en retraite |  | Part dans les départs |  | Age moyen de départ |
+| --- | --- | --- | --- | --- | --- |
+| Civils | Catégories sédentaires | 41 % |  | 64 ans et 4 mois |  |
+| › | Catégories actives | 22 % |  | 60 ans et 6 mois |  |
+| › | Carrières longues | 4 % |  | 61 ans et 5 mois |  |
+| › | Motifs familiaux | 8 % |  | 60 ans et 9 mois |  |
+| › | Invalidité | 5 % |  | 58 ans |  |
+| › Total civils |  |  | 80 % | 62 ans et 9 mois |  |
+| ›› Militaires | Vieillesse | 18 % |  | 49 ans et 2 mois |  |
+| › | Invalidité | 2 % |  | 31 ans et 11 mois |  |
+| Total militaires |  |  | 20 % | 45 ans et 11 mois |  |
 <!-- /tableau -->
 
 Source : SRE

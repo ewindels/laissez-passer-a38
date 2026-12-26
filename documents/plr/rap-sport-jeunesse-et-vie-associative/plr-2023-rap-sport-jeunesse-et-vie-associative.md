@@ -1389,10 +1389,10 @@ Pour la Nouvelle-Calédonie : il s’agit d’un Contrat de Développement (CDEV
 <!-- tableau id=p043-t224 pages=43 -->
 Le partenariat public privé (PPP) du programme 219 concerne l’opérateur INSEP :
 
-| Opération | Opération | Acteur public | Pouvoir adjudicateur | Pouvoir adjudicateur | Type de contrat | Type de contrat | Partenaire Date de signature | Partenaire Date de signature | Partenaire Date de signature | Partenaire Date de signature |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ministère des Sports et des Contrat de PPP INSEP État Jeux Olympiques et Contrat de partenariat Sport Partenariat 21/12/2006 Paralympiques Montant de Investissement Dont Loyers Année de Dont ODAC Dont APUL Dédit la cession Nombre Opération (M€ TTC) Dont État Europe moyens livraison (CPER) (M€ TTC) Dailly d’années incluant dédit (FEDER) (M€ TTC) (M€ TTC) |  |  |  |  |  |  |  |  |  |  |
-| Contrat de PPP INSEP | 2010 | 87 | 87 |  |  |  | 11 | 33 | 13 / an | 30 |
+| Opération | Opération | Acteur public | Pouvoir adjudicateur | Type de contrat | Partenaire Date de signature | Partenaire Date de signature | Partenaire Date de signature | Partenaire Date de signature |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ministère des Sports et des Contrat de PPP INSEP État Jeux Olympiques et Contrat de partenariat Sport Partenariat 21/12/2006 Paralympiques Montant de Investissement Dont Loyers Année de Dont ODAC Dont APUL Dédit la cession Nombre Opération (M€ TTC) Dont État Europe moyens livraison (CPER) (M€ TTC) Dailly d’années incluant dédit (FEDER) (M€ TTC) (M€ TTC) |  |  |  |  |  |  |  |  |
+| Contrat de PPP INSEP | 2010 | 87 | 87 |  | 11 | 33 | 13 / an | 30 |
 <!-- /tableau -->
 
 Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partenariat (à hauteur de 12 % pour Vinci Construction France et 88 % pour Barclays Infrastructure Funds au 1er octobre 2011), est entré en vigueur le 9 janvier 2007 pour une durée de trente ans. Ce contrat porte sur le financement, la conception, la réhabilitation et l’exploitation technique de la partie Nord de l’Institut national du sport, de l’expertise et de la performance (INSEP) ainsi que sur la maintenance/service, la gestion partielle des bâtiments et la gestion des espaces extérieurs de l’ensemble du site de l’INSEP. Le loyer correspondant est financé sur le programme 219 « Sport ».

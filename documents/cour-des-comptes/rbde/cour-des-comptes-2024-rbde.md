@@ -1888,16 +1888,16 @@ Une baisse des dépenses est constatée en 2024 par rapport à l’année 2023, 
 <!-- tableau id=p097-t198 pages=97 -->
 Tableau n° 21 : dépenses du budget général par nature, Md€
 
-|  |  | Exéc. 2023 | Exéc. 2023 | Exéc. 2024 | Exéc. 2024 | 2023-2024 › En › Md€ | 2023-2024 › En › % |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Titre 1 : Pouvoirs publics |  |  | 1,1 |  | 1,2 | 0,0 | 2,7 % |
-| Titre 2 : Personnel |  |  | 144,8 |  | 152,8 | 8,0 | 5,5 % |
-| Titre 3 : Fonctionnement |  |  | 74,2 |  | 76,8 | 2,6 | 3,5 % |
-| Titre 4 : Charges de la dette |  |  | 54,8 |  | 50,1 | - 4,7 | - 8,6 % |
-| Titre 5 : Investissement |  |  | 18,7 |  | 19,7 | 1 | 5,4 % |
-| Titre 6 : Intervention |  |  | 158,3 |  | 141,7 | - 16,6 | - 10,5 % |
-| Titre 7 : Opérations financières |  |  | 2,7 |  | 1,1 | - 1,6 | - 59 % |
-|  | Total |  | 454,6 |  | 443,4 | 11,2 | - 2,4% |
+|  |  | Exéc. 2023 | Exéc. 2024 | 2023-2024 › En › Md€ | 2023-2024 › En › % |
+| --- | --- | --- | --- | --- | --- |
+| Titre 1 : Pouvoirs publics |  | 1,1 | 1,2 | 0,0 | 2,7 % |
+| Titre 2 : Personnel |  | 144,8 | 152,8 | 8,0 | 5,5 % |
+| Titre 3 : Fonctionnement |  | 74,2 | 76,8 | 2,6 | 3,5 % |
+| Titre 4 : Charges de la dette |  | 54,8 | 50,1 | - 4,7 | - 8,6 % |
+| Titre 5 : Investissement |  | 18,7 | 19,7 | 1 | 5,4 % |
+| Titre 6 : Intervention |  | 158,3 | 141,7 | - 16,6 | - 10,5 % |
+| Titre 7 : Opérations financières |  | 2,7 | 1,1 | - 1,6 | - 59 % |
+|  | Total | 454,6 | 443,4 | 11,2 | - 2,4% |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après données Chorus

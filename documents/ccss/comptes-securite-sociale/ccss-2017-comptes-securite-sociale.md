@@ -5831,9 +5831,9 @@ Source : CNAMTS (statistiques nationales technologiques AT-MP) – 2011 et 2015
 <!-- tableau id=p131-t081 pages=131 -->
 Tableau 2 ● Incidence des cancers selon l’année – tous types de cancer
 
-| 1980 | 1980 | 1980 | 1980 | 1990 | 2000 | 2005 | 2010 | 2012 | 2015 (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Homme Femme |  |  | 97 000 73 000 | 123 000 93 000 | 158 000 120 000 | 194 000 137 000 | 194 000 150 000 | 200 000 155 000 | 211 000 174 000 |
+| 1980 | 1980 | 1990 | 2000 | 2005 | 2010 | 2012 | 2015 (*) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Homme Femme | 97 000 73 000 | 123 000 93 000 | 158 000 120 000 | 194 000 137 000 | 194 000 150 000 | 200 000 155 000 | 211 000 174 000 |
 <!-- /tableau -->
 
 Source :InVS, 2013, et Santé Publique France pour 20015 (*)Projections pour cette colonne à partir de données 2011
@@ -12153,24 +12153,24 @@ NB : Pour 2017, données arrêtées au 30 juin.
 ##### 7.6 • Le fonds de réserve pour les retraites
 
 <!-- tableau id=p283-t528 pages=283 -->
-| (en millions d’euros) | 2013 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 (p) | 2017 (p) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PRODUITS NETS | 3117 | 2910 |  | 4150 |  | 3445 |  | 3732 |
-| Produits financiers | 3117 | 2910 |  | 4150 |  | 3445 |  | 3732 |
-| › Produits de trésorerie courante | 9 | 0 |  | 0 |  | 0 |  | 0 |
-| › Produits de gestion financière | 3109 | 2910 |  | 4150 |  | 3445 |  | 3732 |
-| Produits exceptionnels | 0 | 0 |  | 0 |  | 0 |  | 0 |
-| CHARGES NETTES | 1257 | 1471 |  | 2650 |  | 2698 |  | 1879 |
-| Charges de fonctionnement | 1257 | 1471 |  | 2650 |  | 2698 |  | 1879 |
-| › Frais de gestion administrative | 92 | 65 |  | 119 |  | 63 |  | 66 |
-| › Charges de gestion financière | 1165 | 1406 |  | 2531 |  | 2635 |  | 1813 |
-| Charges exceptionnelles | 0 | 0 |  | 0 |  | 0 |  | 0 |
-| RESULTAT FINANCIER |  |  |  |  |  |  |  |  |
-|  | 1952 | 1504 |  | 1619 |  | 810 |  | 1919 |
-| (produits financiers – charges financières) |  |  |  |  |  |  |  |  |
-| RESULTAT DE L’EXERCICE |  |  |  |  |  |  |  |  |
-|  | 1861 | 1439 |  | 1500 |  | 747 |  | 918 |
-| (produits nets – charges nettes) |  |  |  |  |  |  |  |  |
+| (en millions d’euros) | 2013 | 2014 | 2015 | 2016 | 2017 (p) |
+| --- | --- | --- | --- | --- | --- |
+| PRODUITS NETS | 3117 | 2910 | 4150 | 3445 | 3732 |
+| Produits financiers | 3117 | 2910 | 4150 | 3445 | 3732 |
+| › Produits de trésorerie courante | 9 | 0 | 0 | 0 | 0 |
+| › Produits de gestion financière | 3109 | 2910 | 4150 | 3445 | 3732 |
+| Produits exceptionnels | 0 | 0 | 0 | 0 | 0 |
+| CHARGES NETTES | 1257 | 1471 | 2650 | 2698 | 1879 |
+| Charges de fonctionnement | 1257 | 1471 | 2650 | 2698 | 1879 |
+| › Frais de gestion administrative | 92 | 65 | 119 | 63 | 66 |
+| › Charges de gestion financière | 1165 | 1406 | 2531 | 2635 | 1813 |
+| Charges exceptionnelles | 0 | 0 | 0 | 0 | 0 |
+| RESULTAT FINANCIER |  |  |  |  |  |
+|  | 1952 | 1504 | 1619 | 810 | 1919 |
+| (produits financiers – charges financières) |  |  |  |  |  |
+| RESULTAT DE L’EXERCICE |  |  |  |  |  |
+|  | 1861 | 1439 | 1500 | 747 | 918 |
+| (produits nets – charges nettes) |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : DSS/FRR

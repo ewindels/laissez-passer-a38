@@ -2460,10 +2460,10 @@ DÉPENSES D’INTERVENTION
 La prévision en loi de finances initiale incluait les subventions à verser à EUROPOL et INTERPOL. Seule la subvention versée à INTERPOL a été exécutée en action 5. ACTION n° 06 : Commandement, ressources humaines et logistique
 
 <!-- tableau id=p069-t600 pages=69 -->
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 726 368 808 | 502 103 682 | 1 228 472 490 | 723 695 994 | 485 897 091 | 1 209 593 085 |
-| Crédits de paiement EFFECTIFS |  | 726 368 808 | 566 325 036 | 1 292 693 844 | 723 695 994 | 557 965 213 | 1 281 661 207 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 726 368 808 | 502 103 682 | 1 228 472 490 | 723 695 994 | 485 897 091 | 1 209 593 085 |
+| Crédits de paiement EFFECTIFS | 726 368 808 | 566 325 036 | 1 292 693 844 | 723 695 994 | 557 965 213 | 1 281 661 207 |
 <!-- /tableau -->
 
 L’action 6 « Commandement, ressources humaines et logistique » regroupe 12 792 ETPT.

@@ -126,14 +126,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Concours financiers aux communes et |  | Ministre de l’intérieur et de | 791.921.832 |  | 723.587.832 |  |  |  |
-|  | groupements de communes |  | l’aménagement du territoire |  |  |  |  |  |  |
-| Concours financiers aux départements |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 786.043.390 |  | 771.158.390 |  | 0 |  |
-| Concours financiers aux régions |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 1.396.579.289 |  | 1.378.169.289 |  | 0 |  |
-| Concours spécifiques et administration |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 25.342.627 |  | 25.426.627 |  | 158 |  |
-|  | Totaux |  |  |  | 2.999.887.138 |  | 2.898.342.138 |  | 158 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Concours financiers aux communes et | Ministre de l’intérieur et de | 791.921.832 |  | 723.587.832 |  |  |  |
+|  | groupements de communes | l’aménagement du territoire |  |  |  |  |  |  |
+| Concours financiers aux départements |  | Ministre de l’intérieur et de l’aménagement du territoire | 786.043.390 |  | 771.158.390 |  | 0 |  |
+| Concours financiers aux régions |  | Ministre de l’intérieur et de l’aménagement du territoire | 1.396.579.289 |  | 1.378.169.289 |  | 0 |  |
+| Concours spécifiques et administration |  | Ministre de l’intérieur et de l’aménagement du territoire | 25.342.627 |  | 25.426.627 |  | 158 |  |
+|  | Totaux |  |  | 2.999.887.138 |  | 2.898.342.138 |  | 158 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -621,11 +621,11 @@ Chaque transfert de compétences a été soumis pour avis à la commission consu
 <!-- tableau id=p020-t604 pages=20 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 791.921.832 |  | 249.605.673 |  | 542.316.159 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 650.634.149 |  | 473.982.159 |  | 176.651.990 |
-|  | Total pour le programme | 1.442.555.981 |  | 723.587.832 |  | 718.968.149 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 791.921.832 |  | 249.605.673 | 542.316.159 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 650.634.149 |  | 473.982.159 | 176.651.990 |
+|  | Total pour le programme | 1.442.555.981 |  | 723.587.832 | 718.968.149 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1001,11 +1001,11 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- tableau id=p032-t125 pages=32 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 786.043.390 |  | 225.735.015 |  | 560.308.375 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 748.723.974 |  | 545.423.375 |  | 203.300.599 |
-|  | Total pour le programme | 1.534.767.364 |  | 771.158.390 |  | 763.608.974 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 786.043.390 |  | 225.735.015 | 560.308.375 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 748.723.974 |  | 545.423.375 | 203.300.599 |
+|  | Total pour le programme | 1.534.767.364 |  | 771.158.390 | 763.608.974 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1334,11 +1334,11 @@ Ce dispositif constitue un transfert aux collectivités territoriales.
 <!-- tableau id=p043-t125 pages=43 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.396.579.289 |  | 284.872.732 |  | 1.111.706.557 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.098.823.179 |  | 1.093.296.557 |  | 5.526.622 |
-|  | Total pour le programme | 2.495.402.468 |  | 1.378.169.289 |  | 1.117.233.179 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.396.579.289 |  | 284.872.732 | 1.111.706.557 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.098.823.179 |  | 1.093.296.557 | 5.526.622 |
+|  | Total pour le programme | 2.495.402.468 |  | 1.378.169.289 | 1.117.233.179 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1801,11 +1801,11 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p056-t445 pages=56 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Personnels administratifs |  |  | 151 | 153 |  | \+2 | 7.888.303 |
-| Personnels techniques |  |  | 5 | 5 |  | 0 | 253.324 |
-|  | Total |  | 156 | 158 |  | \+2 | 8.141.627 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Personnels administratifs |  |  | 151 | 153 | \+2 | 7.888.303 |
+| Personnels techniques |  |  | 5 | 5 | 0 | 253.324 |
+|  | Total |  | 156 | 158 | \+2 | 8.141.627 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -2117,11 +2117,11 @@ PRINCIPALES MESURES DE L’ANNÉE
 <!-- tableau id=p063-t265 pages=63 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 25.342.627 |  | 25.042.627 |  | 300.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 3.198.237 |  | 384.000 |  | 2.814.237 |
-|  | Total pour le programme | 28.540.864 |  | 25.426.627 |  | 3.114.237 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 25.342.627 |  | 25.042.627 | 300.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 3.198.237 |  | 384.000 | 2.814.237 |
+|  | Total pour le programme | 28.540.864 |  | 25.426.627 | 3.114.237 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2191,11 +2191,11 @@ DE L’INTÉRIEUR
 <!-- tableau id=p065-t136 pages=65 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Aides exceptionnelles aux collectivités territoriales |  |  | 14.200.000 |  |  |  | 14.200.000 |
-| Administration des relations avec les collectivités territoriales |  |  | 11.226.627 |  | \+7.604.152 |  | 18.830.779 |
-|  | Total |  | 25.426.627 |  | \+7.604.152 |  | 33.030.779 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Aides exceptionnelles aux collectivités territoriales |  | 14.200.000 |  |  | 14.200.000 |
+| Administration des relations avec les collectivités territoriales |  | 11.226.627 |  | \+7.604.152 | 18.830.779 |
+|  | Total | 25.426.627 |  | \+7.604.152 | 33.030.779 |
 <!-- /tableau -->
 
 <!-- tableau id=p065-t270 pages=65 -->

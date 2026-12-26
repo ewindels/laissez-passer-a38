@@ -90,13 +90,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Patrimoines |  | Ministre de la culture et de la communication | 1 264 828 301 |  | 1 133 752 301 | 3 204 |  |
-| Création |  | Ministre de la culture et de la communication | 795 518 100 |  | 798 226 100 | 1 024 |  |
-| Transmission des savoirs et |  | Ministre de la culture et de la | 828 853 606 |  | 838 953 959 | 7 028 |  |
-| démocratisation de la culture |  | communication |  |  |  |  |  |
-| Totaux |  |  |  | 2 889 200 007 | 2 770 932 360 |  | 11 256 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Patrimoines | Ministre de la culture et de la communication | 1 264 828 301 |  | 1 133 752 301 | 3 204 |  |
+| Création | Ministre de la culture et de la communication | 795 518 100 |  | 798 226 100 | 1 024 |  |
+| Transmission des savoirs et | Ministre de la culture et de la | 828 853 606 |  | 838 953 959 | 7 028 |  |
+| démocratisation de la culture | communication |  |  |  |  |  |
+| Totaux |  |  | 2 889 200 007 | 2 770 932 360 |  | 11 256 |
 <!-- /tableau -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois

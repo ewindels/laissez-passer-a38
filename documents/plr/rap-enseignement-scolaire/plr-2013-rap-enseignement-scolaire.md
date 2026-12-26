@@ -1968,10 +1968,10 @@ L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoin
 <!-- tableau id=p061-t207 pages=61 -->
 ACTION n° 01 : Enseignement pré-élémentaire
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 4 860 458 102 | 486 013 |  |  | 4 860 944 115 |  | 4 882 476 660 |  | 590 532 |  | 4 883 067 192 |
-| Crédits de paiement 4 860 458 102 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 486 013 |  | 4 860 944 115 |  | 4 882 476 660 |  | 572 926 |  | 4 883 049 586 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 4 860 458 102 | 486 013 |  | 4 860 944 115 | 4 882 476 660 | 590 532 | 4 883 067 192 |
+| Crédits de paiement 4 860 458 102 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 486 013 | 4 860 944 115 | 4 882 476 660 | 572 926 | 4 883 049 586 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -2071,10 +2071,10 @@ La loi du 13 août 2004 dispose que l’État prend en charge les droits de repr
 Un protocole d’accord, pour la période 2012-2013, a été signé le 1er décembre 2012 avec le CFC, la SEAM et la Société des arts visuels associés (AVA) pour l’utilisation des livres, de la musique imprimée, des publications périodiques et des œuvres des arts visuels à des fins d’illustration des activités d’enseignement et de recherche. Par ailleurs, les deux accords couvrant la période 2009-2011 signés le 4 décembre 2009 avec d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et d’autre part, avec la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles, ont été reconduits pour trois ans. Conformément à ces accords, la redevance versée en 2013 a été indexée sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives. ACTION n° 03 : Besoins éducatifs particuliers
 
 <!-- tableau id=p063-t461 pages=63 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres |  | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 1 704 169 908 |  | 3 451 345 | 1 707 621 253 |  | 1 372 431 274 | 3 195 026 | 1 375 626 300 |
-| Crédits de paiement 1 704 169 908 3 451 345 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 1 707 621 253 |  | 1 372 431 274 | 3 198 302 | 1 375 629 576 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres |  | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 1 704 169 908 |  | 3 451 345 | 1 707 621 253 | 1 372 431 274 | 3 195 026 | 1 375 626 300 |
+| Crédits de paiement 1 704 169 908 3 451 345 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 1 707 621 253 | 1 372 431 274 | 3 198 302 | 1 375 629 576 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -2144,10 +2144,10 @@ DÉPENSES D’INTERVENTION
 Les crédits consommés sur le titre 6 correspondent à la subvention versée à la Polynésie française (0,18 M€), ainsi qu’aux dépenses d’organisation de la formation des enseignants du 1er degré (0,08 M€). ACTION n° 05 : Remplacement
 
 <!-- tableau id=p065-t323 pages=65 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 1 587 549 009 | 0 |  |  |  | 1 587 549 009 |  | 1 382 103 886 |  | 1 868 |  | 1 382 105 754 |
-| Crédits de paiement 1 587 549 009 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 |  | 1 587 549 009 |  | 1 382 103 886 |  | 1 868 |  | 1 382 105 754 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 1 587 549 009 | 0 |  | 1 587 549 009 | 1 382 103 886 | 1 868 | 1 382 105 754 |
+| Crédits de paiement 1 587 549 009 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 1 587 549 009 | 1 382 103 886 | 1 868 | 1 382 105 754 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -4728,10 +4728,10 @@ DÉPENSES D’INTERVENTION
 Polynésie française : 0,11 M€ (cf. coûts synthétiques transversaux). Les autres dépenses d'intervention (0,19 M€) correspondent, pour l’essentiel à des subventions aux établissements publics à caractère scientifique, culturel et professionnel, au titre du pilotage scientifique et pédagogique de sites consacrés à la formation continue des enseignants ainsi qu’à des subventions aux EPLE. ACTION n° 11 : Remplacement
 
 <!-- tableau id=p133-t361 pages=133 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 1 391 154 239 | 0 |  |  | 1 391 154 239 | 1 334 710 124 | 4 121 | 1 334 714 245 |
-| Crédits de paiement 1 391 154 239 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 | 1 391 154 239 | 1 334 710 124 | 4 121 | 1 334 714 245 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 1 391 154 239 | 0 |  | 1 391 154 239 | 1 334 710 124 | 4 121 | 1 334 714 245 |
+| Crédits de paiement 1 391 154 239 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 1 391 154 239 | 1 334 710 124 | 4 121 | 1 334 714 245 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT

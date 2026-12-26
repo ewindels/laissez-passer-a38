@@ -1908,11 +1908,11 @@ Le montant des fonds répartis au titre des fractions «  Quota » et « Hors qu
 <!-- tableau id=p062-t671 pages=62 -->
 Ventilation du « Quota » au titre de la répartition 2018 de la taxe d’apprentissage En euros
 
-| Collecteurs | Concours financiers obligatoires | Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
-| --- | --- | --- | --- | --- | --- | --- |
-| Collecteurs régionaux | 137 615 143 |  | 86 393 727 |  | 39 825 900 | 263 834 770 |
-| Collecteurs nationaux | 312 492 620 |  | 161 164 121 |  | 117 580 596 | 591 237 337 |
-| Total Général | 450 107 763 |  | 247 557 848 |  | 157 406 496 | 855 072 107 |
+| Collecteurs | Concours financiers obligatoires | Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| Collecteurs régionaux | 137 615 143 |  | 86 393 727 | 39 825 900 | 263 834 770 |
+| Collecteurs nationaux | 312 492 620 |  | 161 164 121 | 117 580 596 | 591 237 337 |
+| Total Général | 450 107 763 |  | 247 557 848 | 157 406 496 | 855 072 107 |
 <!-- /tableau -->
 
 Source : DGEFP
@@ -4333,22 +4333,22 @@ Un effort de rationalisation du nombre de fiches, en particulier dans le domaine
 <!-- tableau id=p138-t180 pages=138 -->
 Certifications professionnelles actives enregistrées au RNCP (au 30 août 2019)
 
-|  |  | Certifications professionnelles actives | Certifications professionnelles actives |
-| --- | --- | --- | --- |
-| Certifications enregistrées de droit |  |  | 5 689 |
-| dont enseignement supérieur |  |  | 3 909 |
-| dont éducation nationale |  |  | 577 |
-| dont travail |  |  | 252 |
-| dont agriculture |  |  | 153 |
-| dont jeunesse et sport |  |  | 48 |
-| dont santé |  |  | 17 |
-| dont travail social et intervention sociale |  |  | 13 |
-| dont culture |  |  | 18 |
-| dont transports |  |  | 55 |
-| dont titres d’ingénieurs |  |  | 616 |
-| Certifications enregistrées sur demande |  |  | 2 269 |
-| dont certificats de qualification professionnelle |  |  | 440 |
-|  | TOTAL |  | 7 958 |
+|  |  | Certifications professionnelles actives |
+| --- | --- | --- |
+| Certifications enregistrées de droit |  | 5 689 |
+| dont enseignement supérieur |  | 3 909 |
+| dont éducation nationale |  | 577 |
+| dont travail |  | 252 |
+| dont agriculture |  | 153 |
+| dont jeunesse et sport |  | 48 |
+| dont santé |  | 17 |
+| dont travail social et intervention sociale |  | 13 |
+| dont culture |  | 18 |
+| dont transports |  | 55 |
+| dont titres d’ingénieurs |  | 616 |
+| Certifications enregistrées sur demande |  | 2 269 |
+| dont certificats de qualification professionnelle |  | 440 |
+|  | TOTAL | 7 958 |
 <!-- /tableau -->
 
 Au 30 août 2019, 2 179 certifications ou habilitations actives sont enregistrées au répertoire spécifique.
@@ -4758,52 +4758,52 @@ En 2017, 127 groupements d’établissements qui constituent le réseau national
 <!-- tableau id=p150-t133 pages=150 -->
 Répartition des produits financiers et pédagogiques par région académique et académie en 2017
 
-| Académies et régions académiques | Produits financiers (en milliers d'euros) | Produits financiers (en milliers d'euros) | Part des financements publics sur les prestations réalisées (hors formation agents) (en %) |
-| --- | --- | --- | --- |
-| Clermont-Ferrand |  | 15 729 | 63,5 |
-| Grenoble |  | 28 173 | 59,7 |
-| Lyon |  | 18 020 | 48,8 |
-| Auvergne-Rhône-Alpes |  | 61 922 | 57,5 |
-| Besançon |  | 8 473 | 70,9 |
-| Dijon |  | 16 985 | 70,0 |
-| Bourgogne-Franche-Comté |  | 25 458 | 69,2 |
-| Bretagne (Rennes) |  | 21 262 | 66,8 |
-| Centre-Val de Loire (Orléans-Tours) |  | 18 997 | 60,1 |
-| Corse |  | 1 492 | 63,8 |
-| Nancy-Metz |  | 20 315 | 75,7 |
-| Reims |  | 13 740 | 58,7 |
-| Strasbourg |  | 12 006 | 53,3 |
-| Grand Est |  | 46 061 | 64,7 |
-| Amiens |  | 14 368 | 68,7 |
-| Lille |  | 24 068 | 61,4 |
-| Hauts-de-France |  | 38 437 | 64,2 |
-| Créteil |  | 40 765 | 68,1 |
-| Paris |  | 21 418 | 30,0 |
-| Versailles |  | 26 785 | 70,2 |
-| Île-de-France |  | 88 969 | 59,5 |
-| Caen |  | 12 828 | 49,5 |
-| Rouen |  | 21 530 | 64,7 |
-| Normandie |  | 34 358 | 58,9 |
-| Bordeaux |  | 23 300 | 49,5 |
-| Limoges |  | 8 259 | 68,7 |
-| Poitiers |  | 9 944 | 75,5 |
-| Nouvelle-Aquitaine |  | 41 502 | 59,7 |
-| Montpellier |  | 25 877 | 71,5 |
-| Toulouse |  | 27 504 | 63,8 |
-| Occitanie |  | 53 381 | 67,6 |
-| Pays de la Loire (Nantes) |  | 25 176 | 67,5 |
-| Aix-Marseille |  | 27 740 | 69,9 |
-| Nice |  | 14 168 | 72,4 |
-| Provence-Alpes-Côte d'Azur |  | 41 908 | 70,8 |
-| France métropolitaine |  | 498 923 | 59,9 |
-| Guadeloupe |  | 2 995 | 84,6 |
-| Guyane |  | 2 325 | 78,9 |
-| Martinique |  | 2 388 | 68,8 |
-| Mayotte |  | 193 | 7,8 |
-| La Réunion |  | 2 481 | 49,5 |
-| DOM |  | 10 382 | 68,8 |
-| France métropolitaine + DOM |  | 509 305 | 61,7 |
-| dont GIP FCIP |  | 38 902 |  |
+| Académies et régions académiques | Produits financiers (en milliers d'euros) | Part des financements publics sur les prestations réalisées (hors formation agents) (en %) |
+| --- | --- | --- |
+| Clermont-Ferrand | 15 729 | 63,5 |
+| Grenoble | 28 173 | 59,7 |
+| Lyon | 18 020 | 48,8 |
+| Auvergne-Rhône-Alpes | 61 922 | 57,5 |
+| Besançon | 8 473 | 70,9 |
+| Dijon | 16 985 | 70,0 |
+| Bourgogne-Franche-Comté | 25 458 | 69,2 |
+| Bretagne (Rennes) | 21 262 | 66,8 |
+| Centre-Val de Loire (Orléans-Tours) | 18 997 | 60,1 |
+| Corse | 1 492 | 63,8 |
+| Nancy-Metz | 20 315 | 75,7 |
+| Reims | 13 740 | 58,7 |
+| Strasbourg | 12 006 | 53,3 |
+| Grand Est | 46 061 | 64,7 |
+| Amiens | 14 368 | 68,7 |
+| Lille | 24 068 | 61,4 |
+| Hauts-de-France | 38 437 | 64,2 |
+| Créteil | 40 765 | 68,1 |
+| Paris | 21 418 | 30,0 |
+| Versailles | 26 785 | 70,2 |
+| Île-de-France | 88 969 | 59,5 |
+| Caen | 12 828 | 49,5 |
+| Rouen | 21 530 | 64,7 |
+| Normandie | 34 358 | 58,9 |
+| Bordeaux | 23 300 | 49,5 |
+| Limoges | 8 259 | 68,7 |
+| Poitiers | 9 944 | 75,5 |
+| Nouvelle-Aquitaine | 41 502 | 59,7 |
+| Montpellier | 25 877 | 71,5 |
+| Toulouse | 27 504 | 63,8 |
+| Occitanie | 53 381 | 67,6 |
+| Pays de la Loire (Nantes) | 25 176 | 67,5 |
+| Aix-Marseille | 27 740 | 69,9 |
+| Nice | 14 168 | 72,4 |
+| Provence-Alpes-Côte d'Azur | 41 908 | 70,8 |
+| France métropolitaine | 498 923 | 59,9 |
+| Guadeloupe | 2 995 | 84,6 |
+| Guyane | 2 325 | 78,9 |
+| Martinique | 2 388 | 68,8 |
+| Mayotte | 193 | 7,8 |
+| La Réunion | 2 481 | 49,5 |
+| DOM | 10 382 | 68,8 |
+| France métropolitaine + DOM | 509 305 | 61,7 |
+| dont GIP FCIP | 38 902 |  |
 <!-- /tableau -->
 
 - Champ : France métropolitaine + DOM.

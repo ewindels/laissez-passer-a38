@@ -465,17 +465,17 @@ Pour les donations Dutreil, on considère que les donataires reçoivent
 <!-- tableau id=p019-t058 pages=19 -->
 Tableau 9. Taux d’imposition estimé sur les actifs Dutreil transmis (en %)
 
-|  |  | 2017 | 2017 | 2017 |  | 2018 | 2018 | 2018 | 2019 | 2019 | 2019 | 2020 | 2020 | 2020 | 2020 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Abattement 75 % Dutreil (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | Sans | Avec | Écart | Sans |  | Avec | Écart | Sans | Avec | Écart |  | Sans | Avec | Écart |
-| Héritage | 37 5 37 5 32 40 24 3 21 30 4 26 45 11 45 11 34 45 42 8 34 45 9 36 45 11 45 11 34 45 45 11 34 45 11 34 21 1 21 1 19 33 29 2 27 27 2 25 21 3 21 3 18 33 29 4 25 27 3 23 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Actif Dutreil uniquement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Actif Dutreil + actif non‐Dutreil du même montant |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Actif Dutreil + actif non‐Dutreil du double du montant Dutreil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Donation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Pleine‐propriété avant 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Pleine‐propriété après 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 2017 | 2017 | 2017 |  | 2018 | 2018 | 2019 | 2019 | 2019 | 2020 | 2020 | 2020 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Abattement 75 % Dutreil (en %) |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Sans | Avec | Écart | Sans | Avec | Écart | Sans | Avec | Écart | Sans | Avec | Écart |
+| Héritage | 37 5 37 5 32 40 24 3 21 30 4 26 45 11 45 11 34 45 42 8 34 45 9 36 45 11 45 11 34 45 45 11 34 45 11 34 21 1 21 1 19 33 29 2 27 27 2 25 21 3 21 3 18 33 29 4 25 27 3 23 |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Actif Dutreil uniquement |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Actif Dutreil + actif non‐Dutreil du même montant |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Actif Dutreil + actif non‐Dutreil du double du montant Dutreil |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Donation |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Pleine‐propriété avant 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Pleine‐propriété après 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : Calculs CAE à partir des données DGFiP (GF‐3).
@@ -531,15 +531,15 @@ Les  données  FICOVIE  mettent  en  évidence  la  forte  concentration
 <!-- tableau id=p021-t080 pages=21 -->
 Tableau 10. Distribution des transmissions par assurance‐vie selon le montant reçu par bénéficiaire
 
-|  |  |  | 2017 | 2017 | 2017 |  |  | 2018 | 2018 | 2018 |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Montant reçu par bénéficiaire (en euros) |  | Nombre de bénéficiaires |  | Montant | Montant tota | l | Nombre de bénéficiaires |  | Montant | Montant tota | l |
-| › |  |  |  | moyen | (en milliards |  |  |  | moyen | (en milliards |  |
-| › |  |  |  | (en euros) | d’euros) |  |  |  | (en euros) | d’euros) |  |
-| › | Moins de 152 500 | 775 422 25 963 20 810 934 25 709 21 43 872 274 299 12 44 965 271 374 12 1 983 3 544 249 7 1 750 2 021 994 4 821 277 47 724 39 857 649 42 662 37 |  |  |  |  |  |  |  |  |  |
-|  | Entre 152 500 et 852 500 |  |  |  |  |  |  |  |  |  |  |
-|  | Plus de 852 500 |  |  |  |  |  |  |  |  |  |  |
-|  | Total FICOVIE |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | 2017 | 2017 |  |  | 2018 | 2018 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant reçu par bénéficiaire (en euros) |  | Nombre de bénéficiaires | Montant | Montant tota | l | Nombre de bénéficiaires | Montant | Montant tota | l |
+| › |  |  | moyen | (en milliards |  |  | moyen | (en milliards |  |
+| › |  |  | (en euros) | d’euros) |  |  | (en euros) | d’euros) |  |
+| › | Moins de 152 500 | 775 422 25 963 20 810 934 25 709 21 43 872 274 299 12 44 965 271 374 12 1 983 3 544 249 7 1 750 2 021 994 4 821 277 47 724 39 857 649 42 662 37 |  |  |  |  |  |  |  |
+|  | Entre 152 500 et 852 500 |  |  |  |  |  |  |  |  |
+|  | Plus de 852 500 |  |  |  |  |  |  |  |  |
+|  | Total FICOVIE |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : FICOVIE, DGFiP (Direction des projets numériques).

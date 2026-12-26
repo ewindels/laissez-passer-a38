@@ -941,15 +941,15 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p032-t213 pages=32 -->
 11 – Pilotage de la politique de santé publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 58 396 716 | 58 426 696 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 27 017 443 | 27 047 423 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 27 017 443 | 27 047 423 | 0 |  | 0 |
-| › Dépenses d’intervention | 31 379 273 | 31 379 273 | 0 |  | 0 |
-| › Transferts aux ménages | 30 379 273 | 30 379 273 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| Total | 58 396 716 | 58 426 696 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 58 396 716 | 58 426 696 | 0 | 0 |
+| › Dépenses de fonctionnement | 27 017 443 | 27 047 423 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 27 017 443 | 27 047 423 | 0 | 0 |
+| › Dépenses d’intervention | 31 379 273 | 31 379 273 | 0 | 0 |
+| › Transferts aux ménages | 30 379 273 | 30 379 273 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 000 000 | 1 000 000 | 0 | 0 |
+| Total | 58 396 716 | 58 426 696 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 11 vise à structurer, rationaliser et mieux piloter les actions de santé publique. Elle mobilise des usagers et des professionnels du système de santé en les associant à la conception et à la mise en œuvre de ces actions.
@@ -1163,13 +1163,13 @@ Ainsi, des crédits sont prévus pour soutenir des associations nationales œuvr
 <!-- tableau id=p040-t521 pages=40 -->
 14 – Prévention des maladies chroniques et qualité de vie des malades
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 45 875 932 | 45 875 932 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 45 875 932 | 45 875 932 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 11 357 973 | 11 357 973 | 0 |  | 0 |
-| › Subventions pour charges de service public | 34 517 959 | 34 517 959 | 0 |  | 0 |
-| Total | 45 875 932 | 45 875 932 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 45 875 932 | 45 875 932 | 0 | 0 |
+| › Dépenses de fonctionnement | 45 875 932 | 45 875 932 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 11 357 973 | 11 357 973 | 0 | 0 |
+| › Subventions pour charges de service public | 34 517 959 | 34 517 959 | 0 | 0 |
+| Total | 45 875 932 | 45 875 932 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action rassemble les crédits du programme dédiés aux politiques publiques destinées à améliorer la prévention des maladies chroniques et la qualité de vie des malades et de leurs proches. Elle concerne donc une très grande diversité de pathologies (maladies neurodégénératives, maladies liées au vieillissement, cancers, santé mentale, santé sexuelle-VIH, IST, hépatites, tuberculose, etc.) et une population de tous âges et leurs déterminants majeurs que sont notamment les addictions.
@@ -1404,13 +1404,13 @@ Afin d’éliminer la tuberculose en tant que problème de santé publique, la F
 <!-- tableau id=p049-t172 pages=49 -->
 15 – Prévention des risques liés à l'environnement et à l'alimentation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 29 967 705 | 29 967 705 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 29 967 705 | 29 967 705 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 964 659 | 4 964 659 | 0 |  | 0 |
-| › Subventions pour charges de service public | 25 003 046 | 25 003 046 | 0 |  | 0 |
-| Total | 29 967 705 | 29 967 705 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 29 967 705 | 29 967 705 | 0 | 0 |
+| › Dépenses de fonctionnement | 29 967 705 | 29 967 705 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 964 659 | 4 964 659 | 0 | 0 |
+| › Subventions pour charges de service public | 25 003 046 | 25 003 046 | 0 | 0 |
+| Total | 29 967 705 | 29 967 705 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 15 regroupe des crédits affectés aux mesures de prévention des expositions à des risques pour l’homme liés à l’environnement et à la nutrition.
@@ -1521,12 +1521,12 @@ En application de l’ordonnance n° 2010-18 du 7 janvier 2010 et le décret n°
 <!-- tableau id=p052-t249 pages=52 -->
 16 – Veille et sécurité sanitaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 19 426 322 | 19 426 322 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 19 426 322 | 19 426 322 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 19 426 322 | 19 426 322 | 0 |  | 0 |
-| Total | 19 426 322 | 19 426 322 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 19 426 322 | 19 426 322 | 0 | 0 |
+| › Dépenses de fonctionnement | 19 426 322 | 19 426 322 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 19 426 322 | 19 426 322 | 0 | 0 |
+| Total | 19 426 322 | 19 426 322 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettront de poursuivre deux objectifs principaux, d’une part, le développement et la conduite d’une stratégie partagée d’anticipation et de préparation aux crises sanitaires ; d’autre part, la gestion des alertes et des crises sanitaires notamment lors de situations sanitaires exceptionnelles.
@@ -1654,17 +1654,17 @@ Néant.
 <!-- tableau id=p056-t172 pages=56 -->
 19 – Modernisation de l'offre de soins
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 69 951 565 | 62 151 565 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 551 565 | 4 551 565 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 551 565 | 4 551 565 | 0 |  | 0 |
-| › Dépenses d’intervention | 65 400 000 | 57 600 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 65 400 000 | 57 600 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 700 000 | 700 000 | 0 |  | 0 |
-| › Dépenses de personnel | 700 000 | 700 000 | 0 |  | 0 |
-| › Rémunérations d’activité | 700 000 | 700 000 | 0 |  | 0 |
-| Total | 70 651 565 | 62 851 565 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 69 951 565 | 62 151 565 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 551 565 | 4 551 565 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 551 565 | 4 551 565 | 0 | 0 |
+| › Dépenses d’intervention | 65 400 000 | 57 600 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 65 400 000 | 57 600 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 700 000 | 700 000 | 0 | 0 |
+| › Dépenses de personnel | 700 000 | 700 000 | 0 | 0 |
+| › Rémunérations d’activité | 700 000 | 700 000 | 0 | 0 |
+| Total | 70 651 565 | 62 851 565 | 0 | 0 |
 <!-- /tableau -->
 
 La présente action 19 concourt à l’adéquation de l’offre de soins aux besoins de la population à travers la recherche d’une plus grande efficience et d’une qualité sans cesse améliorée des prestations proposées. Pour ce faire, l’État doit veiller à ce que l’offre de soins soit accessible et dispensée dans des conditions optimales. Il se doit donc de porter son attention sur l’amélioration constante des performances de soins ainsi que sur la sécurité, la qualité et l’adaptation de la prise en charge sanitaire. Il doit, par ailleurs, anticiper et aider à la diffusion des innovations diagnostiques et thérapeutiques et favoriser le progrès médical (bonnes pratiques, techniques, etc.). Ces objectifs doivent être poursuivis dans le souci d’une allocation optimisée des moyens et dans la recherche constante d’une amélioration de l’efficience des établissements et services de santé, des professionnels de santé et des opérateurs. Cette action, qui finance notamment l’Agence de santé du territoire des îles Wallis-et-Futuna, participe ainsi à la réalisation de ces divers objectifs.
@@ -2803,12 +2803,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p095-t213 pages=95 -->
 02 – Ségur investissement du PNRR
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 94 000 000 | 94 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 94 000 000 | 94 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 94 000 000 | 94 000 000 | 0 |  | 0 |
-| Total | 94 000 000 | 94 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 94 000 000 | 94 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 94 000 000 | 94 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 94 000 000 | 94 000 000 | 0 | 0 |
+| Total | 94 000 000 | 94 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 La part des recettes reversées à la Sécurité sociale au titre du Ségur investissement représente 15,2 % du montant de l’enveloppe de la Facilité pour la Reprise et la Résilience (FRR) allouée à la France fin 2021, soit 5,7 Md€. Les recettes FRR sont versées au budget de l’État qui les reverse partiellement à la Sécurité sociale. Ce reversement a été réalisé en 2021 par affectation d’une fraction de TVA à hauteur de 765 M€. Depuis 2022, ce reversement est effectué par crédits budgétaires via le programme 379. Il permet de contribuer à la compensation à la Sécurité sociale de la majeure partie des 6 Md€ prévus dans le cadre du plan France Relance pour contribuer à la relance de l’investissement dans les établissements de santé, les établissements médico-sociaux et le numérique en santé. Cet effort financier, refinancé via la FRR et s’intégrant à l’effort global de 19 Md€ du plan de relance de l’investissement dans le système de santé, est destiné à accélérer la transformation de l’offre de soins dans les territoires et à l’amélioration tant des conditions de travail des professionnels que de l’accueil des usagers.

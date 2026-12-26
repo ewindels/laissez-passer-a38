@@ -504,10 +504,10 @@ Sur le plan sectoriel, la prédominance des transports s’explique pour une lar
 <!-- tableau id=p023-t632 pages=23 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 900 000 000 900 000 000 | 453 100 000 453 100 000 |
-| Total |  | 900 000 000 | 453 100 000 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 900 000 000 900 000 000 | 453 100 000 453 100 000 |
+| Total | 900 000 000 | 453 100 000 |
 <!-- /tableau -->
 
 L’engagement juridique de l’État intervient lors de la signature de l’accord inter-gouvernemental de financement. L’impact budgétaire pour l’État est pluriannuel puisque les besoins de financement se matérialisent par des versements qui interviendront tout au long de la réalisation du projet financé.
@@ -809,10 +809,10 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d’�
 <!-- tableau id=p034-t472 pages=34 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 268 450 000 268 450 000 | 268 450 000 268 450 000 |
-| Total |  | 268 450 000 | 268 450 000 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 268 450 000 268 450 000 | 268 450 000 268 450 000 |
+| Total | 268 450 000 | 268 450 000 |
 <!-- /tableau -->
 
 Les montants d'AE et de CP demandés pour le PLF 2018 correspondent pour l'essentiel :

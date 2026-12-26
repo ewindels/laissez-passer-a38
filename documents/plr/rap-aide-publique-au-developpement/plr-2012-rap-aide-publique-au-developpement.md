@@ -5355,9 +5355,9 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p141-t576 pages=141 -->
 L’exécution retraitée sur cette action s’établit comme suit :
 
-| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- |
-| Transferts aux ménages LFI 2012 : 2,5 M€ en AE et en CP Exécution 2012 : 1,55 M€ en CP uniquement | 2 500 000 | 0 | 2 500 000 |  | 1 550 000 |
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Transferts aux ménages LFI 2012 : 2,5 M€ en AE et en CP Exécution 2012 : 1,55 M€ en CP uniquement | 2 500 000 | 0 | 2 500 000 | 1 550 000 |
 <!-- /tableau -->
 
 La mise en œuvre des aides à la réinsertion des migrants dans leur pays d’origine est gérée directement par l'Office français de l’immigration et de l’intégration (OFII) ou par ses délégataires conventionnés. Le régime des aides à la réinsertion est fixé par l’Instruction OFII 2010/03 sur les aides au retour et à la réinsertion du 15 mars 2010. Ces aides sont versées à des opérateurs locaux à l’issue des délibérations de comités de sélection des projets, composés de représentants de l'ambassade de France et d'acteurs institutionnels et économiques des pays concernés. Les opérateurs sont chargés d’accompagner la réalisation des projets et de garantir la bonne utilisation des dépenses engagées.

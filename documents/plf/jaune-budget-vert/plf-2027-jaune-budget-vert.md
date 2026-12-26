@@ -603,22 +603,22 @@ Les nouvelles cotations et les principaux changements de cotation du PLF 2027 so
 <!-- tableau id=p026-t291 pages=26 -->
 Les nouvelles cotations du PLF 2027
 
-|  | N° de progr amme |  | N° de dépen se | Libellé de la dépense | Libellé de la dépense | Nouvelle cotation | Éléments de justification | Éléments de justification |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 113 |  | AFF20 0-TA20 4 |  | Droit d’examen du permis de chasse – affecté à l’Office français de la biodiversité |  | Favorable |  | Le plafonnement de cette TA en LFI 2026 l’a fait entrer dans le périmètre du budget vert. Elle a été cotée de manière similaire à la subvention pour charge de service public (SCSP) de l’Office français de la biodiversité (OFB) |
-|  |  |  |  |  |  |  |  | sur le programme 113. L’OFB fait l’objet d’une cotation favorable sur les axes « Atténuation », « Adaptation », |
-|  |  |  |  |  |  |  |  | « Eau », « Pollutions » et « Biodiversité », en cohérence avec ses missions principales, notamment celles menées en faveur de la gestion des aires protégées. |
-| 113 |  | AFF20 0-TA29 0 |  |  | Taxe sur les installations | Favorable |  | Cette TA est cotée de manière similaire à la subvention |
-|  |  |  |  |  | de production |  |  | pour charge de service public (SCSP) de l’OFB sur le |
-|  |  |  |  |  | d’électricité utilisant |  |  | programme 113. L’OFB fait l’objet de cotation favorables |
-|  |  |  |  |  | l’énergie mécanique du |  |  | sur les axes « Atténuation », « Adaptation », « Eau », |
-|  |  |  |  |  | vent situées dans les eaux |  |  | « Pollutions » et « Biodiversité », en cohérence avec ses |
-|  |  |  |  |  | intérieures – affectée à |  |  | missions principales, notamment celles menées en faveur |
-|  |  |  |  |  | l’OFB |  |  | de la gestion des aires protégées. |
-| 162 |  | 162-14-01 |  | Eau, environnement et agriculture |  | Favorable |  | Cette action finance majoritairement le renforcement du |
-| › |  |  |  |  |  |  |  | Plan Eau à Mayotte, pour améliorer l’assainissement et la disponibilité d’eau potable, et marginalement des dépenses en faveur de la gestion des eaux fluviales et des déchets. L’action est donc cotée favorablement sur les axes « Eau » et « Pollutions ». |
-| › 162 |  | 162-14-03 |  | Logement - part rénovation énergétique 7,8 % |  | Favorable |  | Sur cette sous-action, 7,8 % des dépenses sont cotées favorablement en PLF 2027. La rénovation énergétique des logements permet de diminuer la consommation d’énergie et est donc favorable à la lutte contre le changement climatique (axe « Atténuation »), avec des co-bénéfices sur l’axe « Adaptation ». |
-| 162 |  | 162-14-03 |  | Logement - part artificialisante 12,15 % |  | Défavorable |  | Sur cette sous-action, 12,15 % des dépenses sont cotées défavorablement car il est estimé que 61 % des crédits concernent des opérations de construction. Par convention, les constructions neuves collectives sont jugées artificialisantes à hauteur de 20 % et donc cotées défavorablement en termes de consommation d’espace |
+|  | N° de progr amme |  | N° de dépen se | Libellé de la dépense | Libellé de la dépense | Nouvelle cotation | Éléments de justification |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 113 |  | AFF20 0-TA20 4 |  | Droit d’examen du permis de chasse – affecté à l’Office français de la biodiversité |  | Favorable | Le plafonnement de cette TA en LFI 2026 l’a fait entrer dans le périmètre du budget vert. Elle a été cotée de manière similaire à la subvention pour charge de service public (SCSP) de l’Office français de la biodiversité (OFB) |
+|  |  |  |  |  |  |  | sur le programme 113. L’OFB fait l’objet d’une cotation favorable sur les axes « Atténuation », « Adaptation », |
+|  |  |  |  |  |  |  | « Eau », « Pollutions » et « Biodiversité », en cohérence avec ses missions principales, notamment celles menées en faveur de la gestion des aires protégées. |
+| 113 |  | AFF20 0-TA29 0 |  |  | Taxe sur les installations | Favorable | Cette TA est cotée de manière similaire à la subvention |
+|  |  |  |  |  | de production |  | pour charge de service public (SCSP) de l’OFB sur le |
+|  |  |  |  |  | d’électricité utilisant |  | programme 113. L’OFB fait l’objet de cotation favorables |
+|  |  |  |  |  | l’énergie mécanique du |  | sur les axes « Atténuation », « Adaptation », « Eau », |
+|  |  |  |  |  | vent situées dans les eaux |  | « Pollutions » et « Biodiversité », en cohérence avec ses |
+|  |  |  |  |  | intérieures – affectée à |  | missions principales, notamment celles menées en faveur |
+|  |  |  |  |  | l’OFB |  | de la gestion des aires protégées. |
+| 162 |  | 162-14-01 |  | Eau, environnement et agriculture |  | Favorable | Cette action finance majoritairement le renforcement du |
+| › |  |  |  |  |  |  | Plan Eau à Mayotte, pour améliorer l’assainissement et la disponibilité d’eau potable, et marginalement des dépenses en faveur de la gestion des eaux fluviales et des déchets. L’action est donc cotée favorablement sur les axes « Eau » et « Pollutions ». |
+| › 162 |  | 162-14-03 |  | Logement - part rénovation énergétique 7,8 % |  | Favorable | Sur cette sous-action, 7,8 % des dépenses sont cotées favorablement en PLF 2027. La rénovation énergétique des logements permet de diminuer la consommation d’énergie et est donc favorable à la lutte contre le changement climatique (axe « Atténuation »), avec des co-bénéfices sur l’axe « Adaptation ». |
+| 162 |  | 162-14-03 |  | Logement - part artificialisante 12,15 % |  | Défavorable | Sur cette sous-action, 12,15 % des dépenses sont cotées défavorablement car il est estimé que 61 % des crédits concernent des opérations de construction. Par convention, les constructions neuves collectives sont jugées artificialisantes à hauteur de 20 % et donc cotées défavorablement en termes de consommation d’espace |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -4054,47 +4054,47 @@ Dépenses de fonctionnement exécutées en 2025, classées par poste de dépense
 <!-- tableau id=p152-t090 pages=152 -->
 Dépenses de fonctionnement exécutées en 2025, classées par poste de dépenses et par ministère en € (2/4)
 
-| Ministère Type de dépense | Économie, finances et souveraineté industrielle, énergétique et numérique | Économie, finances et souveraineté industrielle, énergétique et numérique | Éducation nationale | Éducation nationale | Enseignement supérieur, recherche et espace | Enseignement supérieur, recherche et espace | Europe et affaires étrangères | Europe et affaires étrangères | Intérieur | Intérieur |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Achats de véhicules (données DAE) |  | 10 127 520,9 |  | 1 124 886,9 |  | - |  | 216 614,6 |  | 244 967 948,1 |
-| dont électrique |  | 2 172 567,4 |  | 584 494,3 |  | - |  | 76 529,7 |  | 13 335 796,9 |
-| dont hybride rechargeable |  | 162 337,7 |  | - |  | - |  | - |  | 1 032 974,6 |
-| dont thermique |  | 7 792 615,9 |  | 540 392,6 |  | - |  | 140 084,9 |  | 230 599 176,6 |
-| Autres énergies |  | - |  | 6 800,3 |  | 1 507,9 |  | 25 622,9 |  | 2 289 489,7 |
-| Carburants et huiles |  | 334 379,5 |  | 1 652 907,2 |  | 23 391,6 |  | 3 556 334,7 |  | 177 952 030,7 |
-| Chauffage urbain et réseaux de climatisation |  | 150 291,0 |  | 1 815 327,3 |  | 480 531,8 |  | 1 118 663,1 |  | 19 252 082,4 |
-| Collecte et traitement des déchets |  | 143 272,9 |  | 1 027 447,2 |  | 608 458,4 |  | 620 448,8 |  | 14 073 743,9 |
-| Eau |  | 114 346,3 |  | 812 776,9 |  | 33 710,7 |  | 1 379 937,2 |  | 29 607 225,7 |
-| Électricité non garantie d’originale renouvelable |  | 1 154 986,0 |  | 7 300 571,7 |  | 284 489,4 |  | 10 893 489,6 |  | 102 863 233,5 |
-| Électricité 100% garantie d’origine renouvelable |  | 95 076,4 |  | 1 121 413,1 |  | 43 699,3 |  | 3 063,7 |  | 40 860 991,3 |
-| Entretien des espaces verts |  | 33 696,3 |  | 1 191 035,8 |  | 153 968,7 |  | 3 495 238,9 |  | 11 258 525,3 |
-| Fioul |  | 10 164,5 |  | 46 815,2 |  | - |  | 375 996,1 |  | 2 121 410,4 |
-| Gaz |  | 159 448,5 |  | 3 081 027,4 |  | 161,8 |  | 1 260 584,6 |  | 53 219 413,0 |
-| Location de véhicules |  | 1 483 726,6 |  | 967 132,1 |  | 16 059,3 |  | 356 769,9 |  | 50 074 797,4 |
-| Transports de personnes |  | 1 283 341,8 |  | 15 885 156,2 |  | 879 952,2 |  | 6 141 623,1 |  | 103 305 642,1 |
-| dont aérien |  | 7 573,2 |  | 271 291,1 |  | 8 004,6 |  | 279 546,1 |  | 8 200 667,0 |
-| dont ferroviaire |  | 7 661,2 |  | 15 006,5 |  | - |  | 5 350,9 |  | 70 963 457,1 |
-| dont maritime |  | 2 368,0 |  | 78 765,4 |  | - |  |  |  | 6 486 789,0 |
-| dont médicalisé/handicap |  | - |  | 982 822,8 |  | - |  | 1 264 944,3 |  | 310 297,0 |
-| dont non identifié |  | 1 223 929,8 |  | 12 917 351,2 |  | 815 708,3 |  | 3 343 035,4 |  | 15 897 135,5 |
-| dont routier |  | 41 809,7 |  | 1 619 919,2 |  | 56 239,3 |  | 1 248 746,5 |  | 1 447 296,4 |
-| Transports de biens |  | 142 071,2 |  | 645 900,1 |  | - |  | 6 737 605,6 |  | 9 029 147,5 |
-| dont aérien |  | 87 685,2 |  | 133 173,5 |  | - |  | 3 798 903,4 |  | 2 187 371,5 |
-| dont ferroviaire |  | - |  | - |  | - |  |  |  | 215,6 |
-| dont maritime |  | 182,5 |  | 11 217,8 |  | - |  | 92 001,4 |  | 2 375 674,7 |
-| dont multimodal |  | 3 713,3 |  | 98 058,0 |  | - |  | 2 732 692,4 |  | 2 355 207,5 |
-| dont non identifié |  | - |  | - |  | - |  | - |  | 102 894,4 |
-| dont routier |  | 50 490,1 |  | 403 450,8 |  | - |  | 114 008,5 |  | 2 007 783,9 |
-| Vélos et motocycles |  | - |  | 7 185,7 |  | - |  | 28 717,8 |  | 744 493,1 |
-| Numérique |  | 69 685 868,6 |  | 174 358 282,5 |  | 12 613 945,8 |  | 71 123 727,0 |  | 663 534 156,6 |
-| dont terminaux |  | 1 102 020,1 |  | 23 747 298,0 |  | 16 487,2 |  | 1 859 715,6 |  | 67 644 795,0 |
-| dont serveurs / hébergement |  | 343 179,7 |  | 2 316 202,2 |  | 953 379,8 |  | 270 673,4 |  | 25 540 386,6 |
-| dont réseaux |  | 6 542 982,4 |  | 20 528 763,1 |  | 597 265,0 |  | 26 197 311,4 |  | 162 771 339,9 |
-| dont prestation de services informatiques et redevance pour logiciel |  | 54 764 507,0 |  | 109 578 917,2 |  | 10 683 320,7 |  | 40 395 509,7 |  | 327 649 082,5 |
-| dont entretien des logiciels |  | 1 129 054,8 |  | 4 999 139,3 |  | 88 507,4 |  | 419 182,1 |  | 20 860 917,7 |
-| dont entretien du matériel informatique |  | 2 555 525,4 |  | 9 348 124,0 |  | 206 963,9 |  | 922 151,1 |  | 35 302 659,0 |
-| dont location de matériel informatique |  | 3 248 599,3 |  | 3 839 838,8 |  | 68 021,8 |  | 1 059 183,8 |  | 23 764 975,9 |
-| Total |  | 84 918 190,5 |  | 211 044 665,7 |  | 15 139 876,8 |  | 107 334 437,7 |  | 1 525 154 330,7 |
+| Ministère Type de dépense | Économie, finances et souveraineté industrielle, énergétique et numérique | Éducation nationale | Enseignement supérieur, recherche et espace | Europe et affaires étrangères | Intérieur |
+| --- | --- | --- | --- | --- | --- |
+| Achats de véhicules (données DAE) | 10 127 520,9 | 1 124 886,9 | - | 216 614,6 | 244 967 948,1 |
+| dont électrique | 2 172 567,4 | 584 494,3 | - | 76 529,7 | 13 335 796,9 |
+| dont hybride rechargeable | 162 337,7 | - | - | - | 1 032 974,6 |
+| dont thermique | 7 792 615,9 | 540 392,6 | - | 140 084,9 | 230 599 176,6 |
+| Autres énergies | - | 6 800,3 | 1 507,9 | 25 622,9 | 2 289 489,7 |
+| Carburants et huiles | 334 379,5 | 1 652 907,2 | 23 391,6 | 3 556 334,7 | 177 952 030,7 |
+| Chauffage urbain et réseaux de climatisation | 150 291,0 | 1 815 327,3 | 480 531,8 | 1 118 663,1 | 19 252 082,4 |
+| Collecte et traitement des déchets | 143 272,9 | 1 027 447,2 | 608 458,4 | 620 448,8 | 14 073 743,9 |
+| Eau | 114 346,3 | 812 776,9 | 33 710,7 | 1 379 937,2 | 29 607 225,7 |
+| Électricité non garantie d’originale renouvelable | 1 154 986,0 | 7 300 571,7 | 284 489,4 | 10 893 489,6 | 102 863 233,5 |
+| Électricité 100% garantie d’origine renouvelable | 95 076,4 | 1 121 413,1 | 43 699,3 | 3 063,7 | 40 860 991,3 |
+| Entretien des espaces verts | 33 696,3 | 1 191 035,8 | 153 968,7 | 3 495 238,9 | 11 258 525,3 |
+| Fioul | 10 164,5 | 46 815,2 | - | 375 996,1 | 2 121 410,4 |
+| Gaz | 159 448,5 | 3 081 027,4 | 161,8 | 1 260 584,6 | 53 219 413,0 |
+| Location de véhicules | 1 483 726,6 | 967 132,1 | 16 059,3 | 356 769,9 | 50 074 797,4 |
+| Transports de personnes | 1 283 341,8 | 15 885 156,2 | 879 952,2 | 6 141 623,1 | 103 305 642,1 |
+| dont aérien | 7 573,2 | 271 291,1 | 8 004,6 | 279 546,1 | 8 200 667,0 |
+| dont ferroviaire | 7 661,2 | 15 006,5 | - | 5 350,9 | 70 963 457,1 |
+| dont maritime | 2 368,0 | 78 765,4 | - |  | 6 486 789,0 |
+| dont médicalisé/handicap | - | 982 822,8 | - | 1 264 944,3 | 310 297,0 |
+| dont non identifié | 1 223 929,8 | 12 917 351,2 | 815 708,3 | 3 343 035,4 | 15 897 135,5 |
+| dont routier | 41 809,7 | 1 619 919,2 | 56 239,3 | 1 248 746,5 | 1 447 296,4 |
+| Transports de biens | 142 071,2 | 645 900,1 | - | 6 737 605,6 | 9 029 147,5 |
+| dont aérien | 87 685,2 | 133 173,5 | - | 3 798 903,4 | 2 187 371,5 |
+| dont ferroviaire | - | - | - |  | 215,6 |
+| dont maritime | 182,5 | 11 217,8 | - | 92 001,4 | 2 375 674,7 |
+| dont multimodal | 3 713,3 | 98 058,0 | - | 2 732 692,4 | 2 355 207,5 |
+| dont non identifié | - | - | - | - | 102 894,4 |
+| dont routier | 50 490,1 | 403 450,8 | - | 114 008,5 | 2 007 783,9 |
+| Vélos et motocycles | - | 7 185,7 | - | 28 717,8 | 744 493,1 |
+| Numérique | 69 685 868,6 | 174 358 282,5 | 12 613 945,8 | 71 123 727,0 | 663 534 156,6 |
+| dont terminaux | 1 102 020,1 | 23 747 298,0 | 16 487,2 | 1 859 715,6 | 67 644 795,0 |
+| dont serveurs / hébergement | 343 179,7 | 2 316 202,2 | 953 379,8 | 270 673,4 | 25 540 386,6 |
+| dont réseaux | 6 542 982,4 | 20 528 763,1 | 597 265,0 | 26 197 311,4 | 162 771 339,9 |
+| dont prestation de services informatiques et redevance pour logiciel | 54 764 507,0 | 109 578 917,2 | 10 683 320,7 | 40 395 509,7 | 327 649 082,5 |
+| dont entretien des logiciels | 1 129 054,8 | 4 999 139,3 | 88 507,4 | 419 182,1 | 20 860 917,7 |
+| dont entretien du matériel informatique | 2 555 525,4 | 9 348 124,0 | 206 963,9 | 922 151,1 | 35 302 659,0 |
+| dont location de matériel informatique | 3 248 599,3 | 3 839 838,8 | 68 021,8 | 1 059 183,8 | 23 764 975,9 |
+| Total | 84 918 190,5 | 211 044 665,7 | 15 139 876,8 | 107 334 437,7 | 1 525 154 330,7 |
 <!-- /tableau -->
 
 <!-- p. 153 -->
@@ -4158,47 +4158,47 @@ Dépenses de fonctionnement exécutées en 2025, classées par poste de dépense
 <!-- tableau id=p154-t090 pages=154 -->
 Dépenses de fonctionnement exécutées en 2025, classées par poste de dépenses et par ministère en € (4/4)
 
-| Ministère Type de dépense | Transition écologique, biodiversité et négociations internationales sur le climat et la nature | Transition écologique, biodiversité et négociations internationales sur le climat et la nature | Transports | Transports | Travail et solidarités | Travail et solidarités | Ville et logement | Ville et logement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Achats de véhicules (données DAE) |  | 19 005 849,2 |  | - |  | - |  | - |
-| dont électrique |  | 7 639 385,4 |  | - |  | - |  | - |
-| dont hybride rechargeable |  | 233 870,8 |  | - |  | - |  | - |
-| dont thermique |  | 11 132 593,0 |  | - |  | - |  | - |
-| Autres énergies |  | 32 236,4 |  | 76 094,8 |  | - |  | - |
-| Carburants et huiles |  | 2 675 292,8 |  | 19 015 162,2 |  | 99 527,4 |  | - |
-| Chauffage urbain et réseaux de climatisation |  | 1 477 154,8 |  | 141 747,3 |  | 692 199,2 |  | - |
-| Collecte et traitement des déchets |  | 1 280 422,9 |  | 3 440 531,2 |  | 155 715,1 |  | 77 941,1 |
-| Eau |  | 340 153,7 |  | 1 304 611,4 |  | 129 019,9 |  |  |
-| Électricité non garantie d’originale renouvelable |  | 3 306 784,5 |  | 11 657 709,6 |  | 2 120 052,6 |  | 21 552,2 |
-| Électricité 100% garantie d’origine renouvelable |  | 662 895,1 |  | 2 336 964,5 |  | 55 497,8 |  | 4 320,5 |
-| Entretien des espaces verts |  | 1 928 360,9 |  | 10 435 490,9 |  | 141 127,5 |  | - |
-| Fioul |  | 95 629,2 |  | 214 968,2 |  | 6 857,1 |  | - |
-| Gaz |  | 459 114,6 |  | 1 621 862,8 |  | 12 130,7 |  | - |
-| Location de véhicules |  | 351 926,7 |  | 8 188 713,5 |  | 27 113,2 |  | 90 791,8 |
-| Transports de personnes |  | 4 957 473,0 |  | 738 039,9 |  | 2 351 943,8 |  | 506 186,4 |
-| dont aérien |  | 437 087,5 |  | 81 065,9 |  | 26 877,3 |  | 47 365,5 |
-| dont ferroviaire |  | 13 122,6 |  | 28 279,3 |  | 6 995,0 |  | 1 871,4 |
-| dont maritime |  | 44 529,8 |  | 13 454,0 |  | 440,0 |  | - |
-| dont médicalisé/handicap |  | 109 375,6 |  | 373,2 |  | 176 620,3 |  | - |
-| dont non identifié |  | 3 690 738,2 |  | 542 474,4 |  | 1 752 194,8 |  | 446 149,2 |
-| dont routier |  | 662 619,3 |  | 72 393,1 |  | 388 816,6 |  | 10 800,3 |
-| Transports de biens |  | 304 834,8 |  | 502 656,9 |  | 419,2 |  | 90 966,8 |
-| dont aérien |  | 14 162,9 |  | 44 073,4 |  | 149,4 |  | - |
-| dont ferroviaire |  | - |  |  |  | - |  | - |
-| dont maritime |  | 135 852,9 |  | 30 657,6 |  | 239,7 |  | - |
-| dont multimodal |  | 29 889,4 |  | 46 431,4 |  | - |  | - |
-| dont non identifié |  | - |  | - |  | - |  | - |
-| dont routier |  | 124 929,6 |  | 381 494,5 |  | 30,0 |  | 90 966,8 |
-| Vélos et motocycles |  | 6 929,9 |  | 541,0 |  |  |  | - |
-| Numérique |  | 93 882 950,3 |  | 50 458 704,8 |  | 125 325 708,7 |  | 22 735 051,2 |
-| dont terminaux |  | 3 206 969,4 |  | 1 425 029,4 |  | 822 820,0 |  | 18 939,3 |
-| dont serveurs / hébergement |  | 628 762,3 |  | 1 361 862,2 |  | 468 356,3 |  | 9 298,5 |
-| dont réseaux |  | 12 901 943,7 |  | 9 514 580,6 |  | 4 463 303,2 |  | 276 057,1 |
-| dont prestation de services informatiques et redevance pour logiciel |  | 73 300 059,4 |  | 36 860 990,3 |  | 118 469 882,7 |  | 22 324 484,1 |
-| dont entretien des logiciels |  | 2 486 192,3 |  | 490 171,5 |  | 29 797,7 |  | 99 471,4 |
-| dont entretien du matériel informatique |  | 846 902,6 |  | 471 412,6 |  | 815 690,7 |  | 6 312,0 |
-| dont location de matériel informatique |  | 512 120,7 |  | 334 658,3 |  | 255 858,0 |  | 489,0 |
-| Total |  | 130 768 008,6 |  | 110 133 798,9 |  | 131 117 312,1 |  | 23 526 810,0 |
+| Ministère Type de dépense | Transition écologique, biodiversité et négociations internationales sur le climat et la nature | Transports | Travail et solidarités | Ville et logement |
+| --- | --- | --- | --- | --- |
+| Achats de véhicules (données DAE) | 19 005 849,2 | - | - | - |
+| dont électrique | 7 639 385,4 | - | - | - |
+| dont hybride rechargeable | 233 870,8 | - | - | - |
+| dont thermique | 11 132 593,0 | - | - | - |
+| Autres énergies | 32 236,4 | 76 094,8 | - | - |
+| Carburants et huiles | 2 675 292,8 | 19 015 162,2 | 99 527,4 | - |
+| Chauffage urbain et réseaux de climatisation | 1 477 154,8 | 141 747,3 | 692 199,2 | - |
+| Collecte et traitement des déchets | 1 280 422,9 | 3 440 531,2 | 155 715,1 | 77 941,1 |
+| Eau | 340 153,7 | 1 304 611,4 | 129 019,9 |  |
+| Électricité non garantie d’originale renouvelable | 3 306 784,5 | 11 657 709,6 | 2 120 052,6 | 21 552,2 |
+| Électricité 100% garantie d’origine renouvelable | 662 895,1 | 2 336 964,5 | 55 497,8 | 4 320,5 |
+| Entretien des espaces verts | 1 928 360,9 | 10 435 490,9 | 141 127,5 | - |
+| Fioul | 95 629,2 | 214 968,2 | 6 857,1 | - |
+| Gaz | 459 114,6 | 1 621 862,8 | 12 130,7 | - |
+| Location de véhicules | 351 926,7 | 8 188 713,5 | 27 113,2 | 90 791,8 |
+| Transports de personnes | 4 957 473,0 | 738 039,9 | 2 351 943,8 | 506 186,4 |
+| dont aérien | 437 087,5 | 81 065,9 | 26 877,3 | 47 365,5 |
+| dont ferroviaire | 13 122,6 | 28 279,3 | 6 995,0 | 1 871,4 |
+| dont maritime | 44 529,8 | 13 454,0 | 440,0 | - |
+| dont médicalisé/handicap | 109 375,6 | 373,2 | 176 620,3 | - |
+| dont non identifié | 3 690 738,2 | 542 474,4 | 1 752 194,8 | 446 149,2 |
+| dont routier | 662 619,3 | 72 393,1 | 388 816,6 | 10 800,3 |
+| Transports de biens | 304 834,8 | 502 656,9 | 419,2 | 90 966,8 |
+| dont aérien | 14 162,9 | 44 073,4 | 149,4 | - |
+| dont ferroviaire | - |  | - | - |
+| dont maritime | 135 852,9 | 30 657,6 | 239,7 | - |
+| dont multimodal | 29 889,4 | 46 431,4 | - | - |
+| dont non identifié | - | - | - | - |
+| dont routier | 124 929,6 | 381 494,5 | 30,0 | 90 966,8 |
+| Vélos et motocycles | 6 929,9 | 541,0 |  | - |
+| Numérique | 93 882 950,3 | 50 458 704,8 | 125 325 708,7 | 22 735 051,2 |
+| dont terminaux | 3 206 969,4 | 1 425 029,4 | 822 820,0 | 18 939,3 |
+| dont serveurs / hébergement | 628 762,3 | 1 361 862,2 | 468 356,3 | 9 298,5 |
+| dont réseaux | 12 901 943,7 | 9 514 580,6 | 4 463 303,2 | 276 057,1 |
+| dont prestation de services informatiques et redevance pour logiciel | 73 300 059,4 | 36 860 990,3 | 118 469 882,7 | 22 324 484,1 |
+| dont entretien des logiciels | 2 486 192,3 | 490 171,5 | 29 797,7 | 99 471,4 |
+| dont entretien du matériel informatique | 846 902,6 | 471 412,6 | 815 690,7 | 6 312,0 |
+| dont location de matériel informatique | 512 120,7 | 334 658,3 | 255 858,0 | 489,0 |
+| Total | 130 768 008,6 | 110 133 798,9 | 131 117 312,1 | 23 526 810,0 |
 <!-- /tableau -->
 
 <!-- p. 155 -->
@@ -7405,34 +7405,34 @@ Néanmoins, le statut non coté de ces recettes ne signifie pas que l’impact e
 <!-- tableau id=p225-t098 pages=225 -->
 Tableau de cotation des taxes affectées (en M€)
 
-| Libellés | Libellés | Plafond 2024 | Plafond 2024 | Plafond 2025 | Plafond 2025 |  | Atténuation | climat |  | Adaptation | climat |  | Eau |  | Déchets |  | Pollutions |  | Biodiversité | Cotation globale |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Taxes affectées |  | 20 578 |  | 20 659 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Droit sur les produits bénéficiant d'une appellation d'origine, d'une indication géographique protégée ou d'un label rouge |  |  | 8 |  | 7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
-| Redevance pour contrôle vétérinaire |  |  | 2 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
-| Contributions additionnelles aux primes ou cotisations afférentes à certaines conventions d'assurance |  |  | 120 |  | 120 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
-| Taxe pour le développement de l'industrie de la conservation des produits agricoles (CTCPA) |  |  | 3 |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
-| Taxe additionnelle à la taxe foncière sur les propriétés non bâties, pour frais de chambres d'agriculture (TCA-TFPNB) |  |  | 322 |  | 335 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Défavorable |
-| Taxe sur la cession à titre onéreux des terrains nus ou des droits relatifs à des terrains nus rendus constructibles du fait de leur classement |  |  | 12 |  | 17 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
-| Indemnité de défrichement |  |  | 2 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
-| Taxe sur le transport aérien de passagers, tarif de solidarité (TAP, TS) |  |  | 252 |  | 270 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
-| Fraction des Prélèvements sociaux sur les jeux |  |  | 5 |  | 5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
-| Taxe sur les spectacles vivants, fraction perçue sur les spectacles d'art dramatique, lyrique et chorégraphique (TSV, ADLC) |  |  | 8 |  | 9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
-| Taxes spéciales d'équipement |  |  | 139 |  | 139 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 20 |  | 20 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 32 |  | 32 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 2 |  | 3 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 23 |  | 24 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 4 |  | 4 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 1 |  | 1 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 10 |  | 11 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 8 |  | 8 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 38 |  | 43 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 11 |  | 12 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 3 |  | 8 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 1 |  | 1 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxes spéciales d'équipement |  |  | 23 |  | 17 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
-| Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France |  |  | 718 |  | 782 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
+| Libellés | Libellés | Plafond 2024 | Plafond 2025 |  | Atténuation | climat |  | Adaptation | climat |  | Eau |  | Déchets |  | Pollutions |  | Biodiversité | Cotation globale |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Taxes affectées | 20 578 | 20 659 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Droit sur les produits bénéficiant d'une appellation d'origine, d'une indication géographique protégée ou d'un label rouge |  | 8 | 7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
+| Redevance pour contrôle vétérinaire |  | 2 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
+| Contributions additionnelles aux primes ou cotisations afférentes à certaines conventions d'assurance |  | 120 | 120 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
+| Taxe pour le développement de l'industrie de la conservation des produits agricoles (CTCPA) |  | 3 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
+| Taxe additionnelle à la taxe foncière sur les propriétés non bâties, pour frais de chambres d'agriculture (TCA-TFPNB) |  | 322 | 335 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Défavorable |
+| Taxe sur la cession à titre onéreux des terrains nus ou des droits relatifs à des terrains nus rendus constructibles du fait de leur classement |  | 12 | 17 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
+| Indemnité de défrichement |  | 2 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
+| Taxe sur le transport aérien de passagers, tarif de solidarité (TAP, TS) |  | 252 | 270 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
+| Fraction des Prélèvements sociaux sur les jeux |  | 5 | 5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
+| Taxe sur les spectacles vivants, fraction perçue sur les spectacles d'art dramatique, lyrique et chorégraphique (TSV, ADLC) |  | 8 | 9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
+| Taxes spéciales d'équipement |  | 139 | 139 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 20 | 20 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 32 | 32 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 2 | 3 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 23 | 24 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 4 | 4 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 1 | 1 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 10 | 11 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 8 | 8 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 38 | 43 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 11 | 12 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 3 | 8 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 1 | 1 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxes spéciales d'équipement |  | 23 | 17 | NC |  |  | NC |  |  | NC |  | NC |  | NC |  | NC |  | NC |
+| Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France |  | 718 | 782 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Favorable |
 <!-- /tableau -->
 
 <!-- p. 226 -->
@@ -7721,16 +7721,16 @@ Tableau de cotation des recettes fiscales nettes52 (en M€)
 <!-- tableau id=p234-t500 pages=234 -->
 Tableau de cotation des recettes non fiscales (RFN) (en M€)
 
-| Désignation des recettes | Désignation des recettes | Exécution 2024 | Exécution 2024 | Exécution 2025 | Exécution 2025 |  |  | Atténuation | climat |  | Adaptation | climat |  |  | Eau |  | Déchets |  |  | Pollutions |  |  | Biodiversité | Cotation globale |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Recettes non fiscales |  | 23 212 |  | 23 992 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Dividendes et recettes assimilées |  | 4 784 |  | 6 482 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Produits des participations de l'Etat dans des entreprises financières |  |  | 1 441 |  | 1 576 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Entités contrôlées : AFD (Agence française du développement) |  |  | 65 |  | 54 | NC |  |  |  | NC |  |  | NC |  |  | NC |  | NC |  |  | NC |  |  | NC |
-| Entités contrôlées : CCR (Caisse Centrale de Réassurance) |  |  | 6 |  | 16 | NC |  |  |  | NC |  |  | NC |  |  | NC |  | NC |  |  | NC |  |  | NC |
-| Entités non contrôlées : CDC (Caisse des Dépôts et Consignations) |  |  | 1 370 |  | 1 506 | NC |  |  |  | NC |  |  | NC |  |  | NC |  | NC |  |  | NC |  |  | NC |
-| Produits des participations de l'Etat dans des entreprises non financières et bénéfices des établissements publics non financiers |  |  | 2 492 |  | 4 740 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Entités contrôlées |  |  | 250 |  | 60 |  | NC |  |  |  | NC |  |  | NC |  | NC |  |  | NC |  |  | NC |  | NC |
+| Désignation des recettes | Désignation des recettes | Exécution 2024 | Exécution 2025 |  |  | Atténuation | climat |  | Adaptation | climat |  |  | Eau |  | Déchets |  |  | Pollutions |  |  | Biodiversité | Cotation globale |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Recettes non fiscales | 23 212 | 23 992 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Dividendes et recettes assimilées | 4 784 | 6 482 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Produits des participations de l'Etat dans des entreprises financières |  | 1 441 | 1 576 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Entités contrôlées : AFD (Agence française du développement) |  | 65 | 54 | NC |  |  |  | NC |  |  | NC |  |  | NC |  | NC |  |  | NC |  |  | NC |
+| Entités contrôlées : CCR (Caisse Centrale de Réassurance) |  | 6 | 16 | NC |  |  |  | NC |  |  | NC |  |  | NC |  | NC |  |  | NC |  |  | NC |
+| Entités non contrôlées : CDC (Caisse des Dépôts et Consignations) |  | 1 370 | 1 506 | NC |  |  |  | NC |  |  | NC |  |  | NC |  | NC |  |  | NC |  |  | NC |
+| Produits des participations de l'Etat dans des entreprises non financières et bénéfices des établissements publics non financiers |  | 2 492 | 4 740 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Entités contrôlées |  | 250 | 60 |  | NC |  |  |  | NC |  |  | NC |  | NC |  |  | NC |  |  | NC |  | NC |
 <!-- /tableau -->
 
 <!-- p. 235 -->

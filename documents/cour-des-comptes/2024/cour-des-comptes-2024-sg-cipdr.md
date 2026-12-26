@@ -1270,16 +1270,16 @@ Des regroupements successifs ont ensuite été effectués. Ainsi, en 2019, les c
 <!-- tableau id=p049-t281 pages=49 -->
 Tableau n° 3 :  Architecture du FIPD en programmes (2018 et 2022)
 
-| 2018 | 2022 | 2022 |
-| --- | --- | --- |
-| Programme A Délinquance | Programme D Délinquance |  |
-| Programme B Radicalisation | Programme K Sécurisation des sites sensibles |  |
-| Programme C Équipements des polices municipales | Programme R Radicalisation |  |
-| Programme D Sécurisation des établissements scolaires | Programme S Sécurisation (polices municipales, établissements scolaires, vidéoprotection) |  |
-| Programme E Vidéoprotection |  |  |
-| Programme Sites sensibles |  |  |
-| Programme F Sites culturels |  |  |
-| Programme G Amélioration des relations entre les forces de sécurité de l'État et la population |  |  |
+| 2018 | 2022 |
+| --- | --- |
+| Programme A Délinquance | Programme D Délinquance |
+| Programme B Radicalisation | Programme K Sécurisation des sites sensibles |
+| Programme C Équipements des polices municipales | Programme R Radicalisation |
+| Programme D Sécurisation des établissements scolaires | Programme S Sécurisation (polices municipales, établissements scolaires, vidéoprotection) |
+| Programme E Vidéoprotection |  |
+| Programme Sites sensibles |  |
+| Programme F Sites culturels |  |
+| Programme G Amélioration des relations entre les forces de sécurité de l'État et la population |  |
 <!-- /tableau -->
 
 Source : SG-CIPDR

@@ -2162,18 +2162,18 @@ L’ONaCVG perçoit une subvention pour charges de service public (SCSP) pour co
 <!-- tableau id=p057-t186 pages=57 -->
 \2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau |  | Description | LFI | Prévision FDC/ADP du PAP | AE › Engagements hors TF | AE › Engagements hors TF | Écart Utilisation / Prévisions | Écart Utilisation / Prévisions |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | -1 | -2 |  | -3 | (4) =(3) | - (1) - (2) |  |  |
-| › OB |  | Subventions de fonctionnement | 65 716 169 | 0 |  | 67 841 169 | 2 125 000 |  |  |  |
-| › OB |  | Subventions d’investissement | 650 000 | 0 |  | 650 000 |  | 0 |  |  |
-|  |  | Total | 66 366 169 | 0 |  | 68 491 169 | 2 125 000 |  |  |  |
-|  |  |  |  | CP |  |  |  |  |  |  |
-| › Niveau |  | Description | LFI | Prévision FDC/ADP du PAP |  | Consommation |  | Écart Consommation / Prévisions |  |  |
-| › |  |  | -1 | -2 |  | -3 |  | (4) = | (3) - (1) -(2) |  |
-| › OB |  | Subventions de fonctionnement | 65 716 169 | 0 |  | 67 841 | 169 | 2 | 125 000 |  |
-| › OB |  | Subventions d’investissement | 650 000 | 0 |  | 650 000 |  |  |  | 0 |
-|  | Total |  | 66 366 169 | 0 |  | 68 491 | 169 | 2 | 125 000 |  |
+| Niveau |  | Description | LFI | Prévision FDC/ADP du PAP | AE › Engagements hors TF | Écart Utilisation / Prévisions | Écart Utilisation / Prévisions |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | -1 | -2 | -3 | (4) =(3) | - (1) - (2) |  |  |
+| › OB |  | Subventions de fonctionnement | 65 716 169 | 0 | 67 841 169 | 2 125 000 |  |  |  |
+| › OB |  | Subventions d’investissement | 650 000 | 0 | 650 000 |  | 0 |  |  |
+|  |  | Total | 66 366 169 | 0 | 68 491 169 | 2 125 000 |  |  |  |
+|  |  |  |  | CP |  |  |  |  |  |
+| › Niveau |  | Description | LFI | Prévision FDC/ADP du PAP | Consommation |  | Écart Consommation / Prévisions |  |  |
+| › |  |  | -1 | -2 | -3 |  | (4) = | (3) - (1) -(2) |  |
+| › OB |  | Subventions de fonctionnement | 65 716 169 | 0 | 67 841 | 169 | 2 | 125 000 |  |
+| › OB |  | Subventions d’investissement | 650 000 | 0 | 650 000 |  |  |  | 0 |
+|  | Total |  | 66 366 169 | 0 | 68 491 | 169 | 2 | 125 000 |  |
 <!-- /tableau -->
 
 L’ONaCVG a reçu un complément de crédit au titre de la SCSP de 2,1 M€ en fin d’année 2025. Il visait principalement à sécuriser la trésorerie de l’établissement afin de lui permettre de couvrir ses charges incompressibles en début de gestion.
@@ -2720,18 +2720,18 @@ L’opération stratégique « Sépultures de guerre et lieux de mémoire » fin
 <!-- tableau id=p070-t314 pages=70 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | LFI |  | Prévision FDC/ADP du PAP |  | AE › Engagements hors TF |  | Écart Utilisation / Prévisions | Volume | Volume |  | Unité d’œuvre | Ratio |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | -1 |  | -2 |  | -3 |  | (4) =(3) - (1) - (2) |  |  |  |  |  |
-| › OB | Opérations « lieux de mémoire » réalisées par l’État | 2 350 | 000 |  | 73 000 | 2 084 830 |  | -338 670 |  | 230 000 | Nb sépultures |  | 9 |
-| › OB | Subventions et transferts | 14 286 | 192 |  | 0 | 10 197 400 |  | -4 088 792 |  | 850 000 | Nb sépultures |  | 8 |
-|  | Total | 16 636 | 192 |  | 73 000 | 12 281 730 |  | -4 427 462 |  |  |  |  |  |
-|  |  |  |  |  |  | CP |  |  |  |  |  |  |  |
-| › Niveau | Description | LFI | Prévision FDC/ADP du PAP |  | Consommation |  | Écart Consommation / Prévisions |  |  | Volume |  | Unité d’œuvre | Ratio |
-| › |  | -1 |  | -2 |  | -3 |  | (4) = (3) - (1) -(2) |  |  |  |  |  |
-| › OB | Opérations « lieux de mémoire » réalisées par l’État | 2 350 000 |  | 73 000 |  | 2 108 879 |  | -241 121 |  | 230 000 |  | Nb sépultures | 9 |
-| › OB | Subventions et transferts | 14 286 192 |  | 0 |  | 10 197 400 |  | -4 088 792 |  | 850 000 |  | Nb sépultures | 8 |
-|  | Total | 16 636 192 |  | 73 000 |  | 12 306 280 |  | -4 402 913 |  |  |  |  |  |
+| Niveau | Description | LFI |  | Prévision FDC/ADP du PAP |  | AE › Engagements hors TF |  | Écart Utilisation / Prévisions | Volume |  | Unité d’œuvre | Ratio |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | -1 |  | -2 |  | -3 |  | (4) =(3) - (1) - (2) |  |  |  |  |
+| › OB | Opérations « lieux de mémoire » réalisées par l’État | 2 350 | 000 |  | 73 000 | 2 084 830 |  | -338 670 | 230 000 | Nb sépultures |  | 9 |
+| › OB | Subventions et transferts | 14 286 | 192 |  | 0 | 10 197 400 |  | -4 088 792 | 850 000 | Nb sépultures |  | 8 |
+|  | Total | 16 636 | 192 |  | 73 000 | 12 281 730 |  | -4 427 462 |  |  |  |  |
+|  |  |  |  |  |  | CP |  |  |  |  |  |  |
+| › Niveau | Description | LFI | Prévision FDC/ADP du PAP |  | Consommation |  | Écart Consommation / Prévisions |  | Volume |  | Unité d’œuvre | Ratio |
+| › |  | -1 |  | -2 |  | -3 |  | (4) = (3) - (1) -(2) |  |  |  |  |
+| › OB | Opérations « lieux de mémoire » réalisées par l’État | 2 350 000 |  | 73 000 |  | 2 108 879 |  | -241 121 | 230 000 |  | Nb sépultures | 9 |
+| › OB | Subventions et transferts | 14 286 192 |  | 0 |  | 10 197 400 |  | -4 088 792 | 850 000 |  | Nb sépultures | 8 |
+|  | Total | 16 636 192 |  | 73 000 |  | 12 306 280 |  | -4 402 913 |  |  |  |  |
 <!-- /tableau -->
 
 ##### OB Opérations « lieux de mémoire » réalisées par l’État :

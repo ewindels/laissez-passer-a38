@@ -4595,9 +4595,9 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p112-t152 pages=112 -->
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
-| Catégorie | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Dotations en fonds propres COÛTS SYNTHÉTIQUES |  | 511 160 959 | 519 875 174 | 212 833 739 |  | 236 564 199 |
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Dotations en fonds propres COÛTS SYNTHÉTIQUES | 511 160 959 | 519 875 174 | 212 833 739 | 236 564 199 |
 <!-- /tableau -->
 
 ### VENTILATION DE LA DÉPENSE IMMOBILIÈRE
@@ -12847,12 +12847,12 @@ Le passage du PLF à la LFI se décompose de la manière suivante :
 <!-- tableau id=p273-t542 pages=273 -->
 Les mouvements réglementaires et législatifs intervenus au cours de la gestion 2012 se décomposent de la manière suivante :
 
-| Objet | Objet | Type de mouvement | Date | N° texte (JORF) | Montant › AE | Montant › CP | Montant › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Report de crédits |  | Report | 27/03/12 | - |  |  | 421.737 |
-| › | Taxation interministérielle | LFR | 16/08/12 | 2012-958 | -9.800.000 |  | -9.800.000 |
-| › | Fin de gestion | DA | 30/11/12 | 2012-1333 | -28.574.540 |  | -170.074.540 |
-| TOTAL |  |  |  |  | -38.374.540 |  | -179.452.803 |
+| Objet | Objet | Type de mouvement | Date | N° texte (JORF) | Montant › AE | Montant › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+| Report de crédits |  | Report | 27/03/12 | - |  | 421.737 |
+| › | Taxation interministérielle | LFR | 16/08/12 | 2012-958 | -9.800.000 | -9.800.000 |
+| › | Fin de gestion | DA | 30/11/12 | 2012-1333 | -28.574.540 | -170.074.540 |
+| TOTAL |  |  |  |  | -38.374.540 | -179.452.803 |
 <!-- /tableau -->
 
 <!-- p. 274 -->
@@ -26599,17 +26599,17 @@ Suite à une erreur de comptabilisation, la répartition des crédits entre les 
 <!-- tableau id=p640-t482 pages=640 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 70 475 | 53 085 |  |  | 27 985 | 151 545 |
-|  |  | 68 647 | 51 305 |  |  | 18 972 | 138 924 |
-|  | CONSOLIDATION DES EMPLOIS | DE L’OPÉRATEUR |  |  |  |  |  |
-|  |  |  | Réalisation 2011 (1) | Prévision 2012 (2) |  | Réalisation 2012 |  |
-| › Emplois (ETP) rémunérés par l'opérateur |  |  | 1 135 | 1 175 |  |  | 1 121 |
-| ›› - sous plafond |  |  | 1 135 | 1 175 |  |  | 1 118 |
-| ›› - hors plafond |  |  |  |  |  |  | 3 |
-| › Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  |  |  | 1 |
-| ›› - rémunérés par l'État par d’autres programmes |  |  |  |  |  |  | 1 |
+|  | Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 70 475 | 53 085 |  | 27 985 | 151 545 |
+|  |  | 68 647 | 51 305 |  | 18 972 | 138 924 |
+|  | CONSOLIDATION DES EMPLOIS | DE L’OPÉRATEUR |  |  |  |  |
+|  |  |  | Réalisation 2011 (1) | Prévision 2012 (2) | Réalisation 2012 |  |
+| › Emplois (ETP) rémunérés par l'opérateur |  |  | 1 135 | 1 175 |  | 1 121 |
+| ›› - sous plafond |  |  | 1 135 | 1 175 |  | 1 118 |
+| ›› - hors plafond |  |  |  |  |  | 3 |
+| › Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  |  | 1 |
+| ›› - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 1 |
 <!-- /tableau -->
 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012. L'exécution 2012 fait apparaître une sous-consommation de 57 ETPT du plafond d'emplois. Cet écart important s'explique par plusieurs facteurs. En premier lieu, l'établissement a choisi de privilégié l'intérim au recours aux CDD, la priorité donnée à l'intérim pour les besoins occasionnels s'est traduite en gestion par une moindre consommation du plafond d'emplois. Par ailleurs, l'établissement a souhaité modérer ses recrutements dès 2012 pour anticiper les efforts demandés par la suite, étant appelé à continuer à participer dans les prochaines années à l'effort de maîtrise de l'emploi public.

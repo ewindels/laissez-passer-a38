@@ -1726,11 +1726,11 @@ Le montant indiqué au titre des mesures catégorielles correspond à la mise en
 <!-- tableau id=p061-t316 pages=61 -->
 Le seul partenariat public privé (PPP) du programme 219 concerne l’opérateur INSEP.
 
-| Opération › Contrat de PPP INSEP Année de Opération livraison | Acteur public Pouvoir adjudicateur › Contrat de PPP INSEP Année de Opération livraison | Acteur public Pouvoir adjudicateur › Etat Ministère chargé des sports Investissement Dont (M€ TTC) Dont ODAC État incluant dédit | Acteur public Pouvoir adjudicateur › Etat Ministère chargé des sports Investissement Dont (M€ TTC) Dont ODAC État incluant dédit | Acteur public Pouvoir adjudicateur › Etat Ministère chargé des sports Investissement Dont (M€ TTC) Dont ODAC État incluant dédit | Type de contrat › Contrat de partenariat Dont APUL Dont Europe (CPER) (FEDER) | Type de contrat › Contrat de partenariat Dont APUL Dont Europe (CPER) (FEDER) | Partenaire Date de signature › Sport Partenariat Montant de la Dédit cession Dailly (M€ TTC) (M€ TTC) | Partenaire Date de signature › Sport Partenariat Montant de la Dédit cession Dailly (M€ TTC) (M€ TTC) | Partenaire Date de signature › 21/12/2006 Loyers moyens (M€ TTC) | Partenaire Date de signature › Nombre d’années |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contrat de PPP INSEP | 2010 | 87 | 87 |  |  |  | 11 | 33 | 13 / an | 30 |
-| Dont 1re tranche |  |  |  |  |  |  |  |  |  |  |
-| Dont 2e tranche |  |  |  |  |  |  |  |  |  |  |
+| Opération › Contrat de PPP INSEP Année de Opération livraison | Acteur public Pouvoir adjudicateur › Contrat de PPP INSEP Année de Opération livraison | Acteur public Pouvoir adjudicateur › Etat Ministère chargé des sports Investissement Dont (M€ TTC) Dont ODAC État incluant dédit | Acteur public Pouvoir adjudicateur › Etat Ministère chargé des sports Investissement Dont (M€ TTC) Dont ODAC État incluant dédit | Type de contrat › Contrat de partenariat Dont APUL Dont Europe (CPER) (FEDER) | Partenaire Date de signature › Sport Partenariat Montant de la Dédit cession Dailly (M€ TTC) (M€ TTC) | Partenaire Date de signature › Sport Partenariat Montant de la Dédit cession Dailly (M€ TTC) (M€ TTC) | Partenaire Date de signature › 21/12/2006 Loyers moyens (M€ TTC) | Partenaire Date de signature › Nombre d’années |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contrat de PPP INSEP | 2010 | 87 | 87 |  | 11 | 33 | 13 / an | 30 |
+| Dont 1re tranche |  |  |  |  |  |  |  |  |
+| Dont 2e tranche |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partenariat (à hauteur de 12 % pour Vinci Construction France et 88 % pour Barclays Infrastructure Funds au 1eroctobre 2011), est entré en vigueur le 9 janvier 2007 pour une durée de trente ans. Ce contrat porte sur le financement, la conception, la réhabilitation et l’exploitation technique de la partie Nord de l’Institut national du sport, de l’expertise et de la performance (INSEP) ainsi que sur la maintenance/service, la gestion partielle des bâtiments et la gestion des espaces extérieurs de l’ensemble du site de l’INSEP. Le loyer correspondant est financé sur le programme « Sport ».

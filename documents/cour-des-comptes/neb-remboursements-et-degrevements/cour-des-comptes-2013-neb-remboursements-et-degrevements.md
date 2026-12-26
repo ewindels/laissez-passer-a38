@@ -241,33 +241,33 @@ En sens inverse, les dépenses du programme 201 ont été supérieures à la pr�
 <!-- tableau id=p014-t255 pages=14 -->
 Crédits prévus en LFI pour le programme 200 (CP, millions d’euros)
 
-| Intitulé | Prévision révisée pour 2012 (PLF 2013) | Exécution 2012 | Exécution 2012 | Prévision 2013 (LFI 2013) |
-| --- | --- | --- | --- | --- |
-| Action 11 - mécanique de l'impôt |  |  |  |  |
-| › Remboursements d’excédents d’IS | 11 700 |  | 12 097 | 12 300 |
-| › Remboursements de crédits de TVA | 49 300 |  | 49 260 | 52 400 |
-| › Bouclier fiscal | 450 |  | 443 | 350 |
-| › Autres (Contribution sociale sur les bénéfices) |  |  |  | 0 |
-| Total | 61 450 |  | 61 801 | 65 050 |
-| Action 12 - politiques publiques |  |  |  |  |
-| › Prime pour l’emploi | 2 260 |  | 2 222 | 1 928 |
-| › IR | 1 900 |  | 1 794 | 1 053 |
-| › IS | 2 200 |  | 2 244 | 2 400 |
-| › TICPE | 794 |  | 825 | 704 |
-| › TICGN1 | 4 |  | 4 | 3 |
-| › Contribution pour l’audiovisuel public | 548 |  | 503 | 544 |
-| Total | 7 706 |  | 7 591 | 6 633 |
-| Action 13 - gestion de l'impôt |  |  |  |  |
-| › IR | 2 140 |  | 2 015 | 2 415 |
-| › IS | 865 |  | 1 071 | 915 |
-| › Autres impôts directs | 1 840 |  | 654 | 3 975 |
-| › TVA | 2 100 |  | 2 002 | 2 100 |
-| › Enregistrements, timbres, autres contributions indirectes | 552 |  | 656 | 552 |
-| › Autres | 1 100 |  | 938 | 720 |
-| › Admissions en non-valeur | 1 900 |  | 2 146 | 1 885 |
-| › Dations en paiement, intérêts moratoires, remises de débet | 664 |  | 221 | 996 |
-| Total | 11 161 |  | 9 701 | 13 558 |
-| Total mission | 80 302 |  | 79 093 | 85 241 |
+| Intitulé | Prévision révisée pour 2012 (PLF 2013) | Exécution 2012 | Prévision 2013 (LFI 2013) |
+| --- | --- | --- | --- |
+| Action 11 - mécanique de l'impôt |  |  |  |
+| › Remboursements d’excédents d’IS | 11 700 | 12 097 | 12 300 |
+| › Remboursements de crédits de TVA | 49 300 | 49 260 | 52 400 |
+| › Bouclier fiscal | 450 | 443 | 350 |
+| › Autres (Contribution sociale sur les bénéfices) |  |  | 0 |
+| Total | 61 450 | 61 801 | 65 050 |
+| Action 12 - politiques publiques |  |  |  |
+| › Prime pour l’emploi | 2 260 | 2 222 | 1 928 |
+| › IR | 1 900 | 1 794 | 1 053 |
+| › IS | 2 200 | 2 244 | 2 400 |
+| › TICPE | 794 | 825 | 704 |
+| › TICGN1 | 4 | 4 | 3 |
+| › Contribution pour l’audiovisuel public | 548 | 503 | 544 |
+| Total | 7 706 | 7 591 | 6 633 |
+| Action 13 - gestion de l'impôt |  |  |  |
+| › IR | 2 140 | 2 015 | 2 415 |
+| › IS | 865 | 1 071 | 915 |
+| › Autres impôts directs | 1 840 | 654 | 3 975 |
+| › TVA | 2 100 | 2 002 | 2 100 |
+| › Enregistrements, timbres, autres contributions indirectes | 552 | 656 | 552 |
+| › Autres | 1 100 | 938 | 720 |
+| › Admissions en non-valeur | 1 900 | 2 146 | 1 885 |
+| › Dations en paiement, intérêts moratoires, remises de débet | 664 | 221 | 996 |
+| Total | 11 161 | 9 701 | 13 558 |
+| Total mission | 80 302 | 79 093 | 85 241 |
 <!-- /tableau -->
 
 Dans la LFI 2013, la prévision de dépenses pour le programme 200 était supérieure de 4,9 Md€ à la prévision révisée pour l’exercice 2012. La prévision pour 2013 intégrait notamment :

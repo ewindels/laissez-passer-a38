@@ -4766,22 +4766,22 @@ Les données financières pour l'année 2015 présentées dans cette partie sont
 <!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p134-t114 pages=134 -->
-| Année de passage aux RCE | Établissements | Établissements | Subventions notifiées en AE en 2015 au titre des programmes 150 et 231 (en euros) | Subventions notifiées en AE en 2015 au titre des programmes 150 et 231 (en euros) | Subventions notifiées en CP en 2015 au titre des programmes 150 et 231 (en euros) | Subventions notifiées en CP en 2015 au titre des programmes 150 et 231 (en euros) | ETPT notifiés en 2015 | ETPT notifiés en 2015 | Recettes › Fonctionnement 2015 (en euros) | Recettes › Fonctionnement 2015 (en euros) | Recettes › Investissement 2015 (en euros) | Recettes › Investissement 2015 (en euros) | Dépenses › Fonctionnement 2015 (en euros) | Dépenses › Fonctionnement 2015 (en euros) | Dépenses › Investissement 2015 (en euros) | Dépenses › Investissement 2015 (en euros) | Fonds de roulement en nombre de jours de fonctionne ment | Fonds de roulement en nombre de jours de fonctionne ment | Nombre total d'étudiants inscrits à la rentrée 2014-2015 (Source : SIES) | Nombre total d'étudiants inscrits à la rentrée 2014-2015 (Source : SIES) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2010 | Paris XI |  |  | 277 055 238 |  | 277 175 238 |  | 4 019 |  | 365 032 077 |  | 28 437 693 |  | 353 176 194 |  | 37 136 949 | 39 |  |  | 28 242 |
-| 2011 | Evry-Val D'Essonne |  |  | 66 187 852 |  | 66 187 852 |  | 937 |  | 86 865 398 |  | 4 457 154 |  | 81 341 307 |  | 1 888 907 | 92 |  |  | 9 205 |
-| 2012 | Paris X |  |  | 161 248 635 |  | 161 432 920 |  | 2 157 |  | 186 163 168 |  | 2 499 169 |  | 182 639 117 |  | 13 502 019 | 67 |  |  | 31 459 |
-| 2010 | Paris XIII |  |  | 142 044 680 |  | 142 044 680 |  | 1 953 |  | 177 031 031 |  | 1 689 815 |  | 174 861 572 |  | 4 906 164 | 18 |  |  | 20 391 |
-| 2012 | Paris VIII |  |  | 116 328 415 |  | 116 328 415 |  | 1 529 |  | 130 414 316 |  | 48 327 |  | 127 180 258 |  | 3 434 002 | 53 |  |  | 21 802 |
-| 2010 | Paris XII |  |  | 188 663 593 |  | 188 663 593 |  | 2 504 |  | 234 288 990 |  | 3 685 457 |  | 230 679 315 |  | 9 633 121 | 44 |  |  | 29 271 |
-| 2009 | Cergy-Pontoise |  |  | 117 865 689 |  | 117 870 689 |  | 1 553 |  | 143 749 346 |  | 4 338 023 |  | 140 566 083 |  | 9 635 269 | 27 |  |  | 17 044 |
-| 2009 | Corse |  |  | 33 557 244 |  | 33 557 244 |  | 567 |  | 52 845 665 |  | 13 172 665 |  | 52 772 007 |  | 13 523 047 | 97 |  |  | 3 993 |
-| 2013 | Antilles |  |  | 78 765 252 |  | 78 765 252 |  | 940 |  | ND |  | ND |  | ND |  | ND | ND |  |  | 10 794 |
-| 2015 | Guyane |  |  | 16 215 375 |  | 16 215 375 |  | 203 |  | 19 619 286 |  | 464 452 |  | 18 069 255 |  | 1 263 541 | 31 |  |  | 2 536 |
-| 2013 | La Réunion |  |  | 89 362 083 |  | 89 516 368 |  | 949 |  | 106 615 979 |  | 10 466 771 |  | 102 088 666 |  | 11 904 533 | 30 |  |  | 13 109 |
-| 2011 | Nouvelle-Calédonie |  |  | 23 329 432 |  | 23 329 432 |  | 213 |  | 28 764 999 |  | 617 827 |  | 27 682 451 |  | 2 039 676 | 131 |  |  | 2 854 |
-| 2013 | Polynésie Française |  |  | 21 635 593 |  | 21 635 593 |  | 204 |  | 26 134 247 |  | 54 378 |  | 27 783 440 |  | 2 385 067 | 88 |  |  | 3 486 |
-|  |  | Totaux |  | 10441358019 |  | 10422051449 |  | 142626 |  | 13258815352 |  | 387063602 |  | 13169796003 |  | 783240647 |  | 3358 |  | 1518389 |
+| Année de passage aux RCE | Établissements | Établissements | Subventions notifiées en AE en 2015 au titre des programmes 150 et 231 (en euros) | Subventions notifiées en CP en 2015 au titre des programmes 150 et 231 (en euros) | ETPT notifiés en 2015 | Recettes › Fonctionnement 2015 (en euros) | Recettes › Investissement 2015 (en euros) | Dépenses › Fonctionnement 2015 (en euros) | Dépenses › Investissement 2015 (en euros) | Fonds de roulement en nombre de jours de fonctionne ment | Fonds de roulement en nombre de jours de fonctionne ment | Nombre total d'étudiants inscrits à la rentrée 2014-2015 (Source : SIES) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2010 | Paris XI |  | 277 055 238 | 277 175 238 | 4 019 | 365 032 077 | 28 437 693 | 353 176 194 | 37 136 949 | 39 |  | 28 242 |
+| 2011 | Evry-Val D'Essonne |  | 66 187 852 | 66 187 852 | 937 | 86 865 398 | 4 457 154 | 81 341 307 | 1 888 907 | 92 |  | 9 205 |
+| 2012 | Paris X |  | 161 248 635 | 161 432 920 | 2 157 | 186 163 168 | 2 499 169 | 182 639 117 | 13 502 019 | 67 |  | 31 459 |
+| 2010 | Paris XIII |  | 142 044 680 | 142 044 680 | 1 953 | 177 031 031 | 1 689 815 | 174 861 572 | 4 906 164 | 18 |  | 20 391 |
+| 2012 | Paris VIII |  | 116 328 415 | 116 328 415 | 1 529 | 130 414 316 | 48 327 | 127 180 258 | 3 434 002 | 53 |  | 21 802 |
+| 2010 | Paris XII |  | 188 663 593 | 188 663 593 | 2 504 | 234 288 990 | 3 685 457 | 230 679 315 | 9 633 121 | 44 |  | 29 271 |
+| 2009 | Cergy-Pontoise |  | 117 865 689 | 117 870 689 | 1 553 | 143 749 346 | 4 338 023 | 140 566 083 | 9 635 269 | 27 |  | 17 044 |
+| 2009 | Corse |  | 33 557 244 | 33 557 244 | 567 | 52 845 665 | 13 172 665 | 52 772 007 | 13 523 047 | 97 |  | 3 993 |
+| 2013 | Antilles |  | 78 765 252 | 78 765 252 | 940 | ND | ND | ND | ND | ND |  | 10 794 |
+| 2015 | Guyane |  | 16 215 375 | 16 215 375 | 203 | 19 619 286 | 464 452 | 18 069 255 | 1 263 541 | 31 |  | 2 536 |
+| 2013 | La Réunion |  | 89 362 083 | 89 516 368 | 949 | 106 615 979 | 10 466 771 | 102 088 666 | 11 904 533 | 30 |  | 13 109 |
+| 2011 | Nouvelle-Calédonie |  | 23 329 432 | 23 329 432 | 213 | 28 764 999 | 617 827 | 27 682 451 | 2 039 676 | 131 |  | 2 854 |
+| 2013 | Polynésie Française |  | 21 635 593 | 21 635 593 | 204 | 26 134 247 | 54 378 | 27 783 440 | 2 385 067 | 88 |  | 3 486 |
+|  |  | Totaux | 10441358019 | 10422051449 | 142626 | 13258815352 | 387063602 | 13169796003 | 783240647 |  | 3358 | 1518389 |
 <!-- /tableau -->
 
 *ND : non disponible. Les budgets présentés en ND concernent les établissements n'ayant pas pu procéder à la saisine de leurs données lors de l'enquête RAP 2015.

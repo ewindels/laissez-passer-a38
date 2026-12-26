@@ -528,15 +528,15 @@ Après une baisse importante en 2022, conséquence du contrecoup de l’octroi e
 <!-- tableau id=p024-t152 pages=24 -->
 du programme 200
 
-| Sous-action | Intitulé | Exécution 2023 | Exécution 2023 | Exécution 2024 | Exécution 2024 | évolution 2023-2024 › en Md€ | évolution 2023-2024 › en % |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 13-01 | IR |  | 2 390 |  | 3 669 | 1 279 | 54% |
-| 13-02 | IS |  | 860 |  | 1 234 | 374 | 43% |
-| 13-03 | AID |  | 2 135 |  | 2 393 | 258 | 12% |
-| 13-04 | TVA |  | 3 596 |  | 3 297 | -299 | -8% |
-| 13-05 | ENR |  | 654 |  | 993 | 339 | 52% |
-|  | Autres |  | 4 360 |  | 4 065 | -295 | -1 |
-| 200-13 | Total |  | 13 995 |  | 15 651 | 1 656 | 12% |
+| Sous-action | Intitulé | Exécution 2023 | Exécution 2024 | évolution 2023-2024 › en Md€ | évolution 2023-2024 › en % |
+| --- | --- | --- | --- | --- | --- |
+| 13-01 | IR | 2 390 | 3 669 | 1 279 | 54% |
+| 13-02 | IS | 860 | 1 234 | 374 | 43% |
+| 13-03 | AID | 2 135 | 2 393 | 258 | 12% |
+| 13-04 | TVA | 3 596 | 3 297 | -299 | -8% |
+| 13-05 | ENR | 654 | 993 | 339 | 52% |
+|  | Autres | 4 360 | 4 065 | -295 | -1 |
+| 200-13 | Total | 13 995 | 15 651 | 1 656 | 12% |
 <!-- /tableau -->
 
 Source : DGFiP

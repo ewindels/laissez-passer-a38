@@ -2215,17 +2215,17 @@ Les dérogations au principe d’assujettissement universel prennent trois forme
 <!-- tableau id=p074-t081 pages=74 -->
 \2. Exclusions ou réductions d’assiette prévues par la loi
 
-| Sommes exonérées de CSG par renvoi au L. 242-1 CSS ou autre dispositions légale expresse | Champ de l’exclusion ou de la réduction d’assiette | Champ de l’exclusion ou de la réduction d’assiette |
-| --- | --- | --- |
-| Prestations de sécurité sociale | Sont exclues de l’assiette de la CSG les prestations de sécurité sociale versées au bénéfice de leurs salariés, anciens salariés et de leurs ayants droit par l'entremise de l'employeur |  |
-| Frais professionnels | Sont exclues du champ des assiettes sociales les remboursements au titre de frais professionnels dans les conditions et au titre de frais d'atelier dans les limites fixées par arrêté interministériel. |  |
-| Travailleurs indépendants dans les départements d’outre-mer | Sont exclus de l’assiette de la CSG pendant vingt-quatre mois les bénéfices des personnes débutant l’exercice d’une activité non salariée non agricole dans les départements d’outre-mer |  |
-| Stock-options | Lorsque le rabais consenti lors de l’attribution des options est inférieur à 5 %, il est exclu de l’assiette des cotisations de sécurité sociale, de la CSG et de la CRDS. |  |
-| CESU préfinancé | Sont exclues de l’assiette de la CSG dans la limite de 1 830 € par an et par salarié les aides de l’entreprise ou du comité d’entreprise pour les services suivants : - les services à la personne (et notamment d’assistance aux personnes dépendantes) ; - les services de garde d’enfants (dont assistants maternels agréés ainsi que prestations de services fournies par les établissements d’accueil des enfants de moins de six ans, ou établissements organisant un accueil des enfants scolarisés en école maternelle ou élémentaire limité aux heures qui précèdent ou suivent la classe) ; - les prestations ou services fournis pas les émetteurs de titres. |  |
-| Chèques vacances versés par les CE | Exemption totale d’assiette au titre des activités sociales et culturelles. |  |
-| Transport domicile-travail | Est exclu de l’assiette de la CSG le remboursement des frais de carburant dans la limite de 200 € par salarié et par an. |  |
-| Rémunération du salarié au pair (pas de rémunération en espèces) | Sont exclus de l’assiette de la CSG les avantages en nature (logement, nourriture) versés en contrepartie des tâches réalisées à domicile par les personnes employées au pair par les stagiaires aides-familiaux étrangers. |  |
-| Remise gratuite de matériels informatiques | Sont exclus de l’assiette de la CSG les dons de matériels informatiques et de logiciels amortis réalisés par l’employeur pour le salarié, dans la limite d’un |  |
+| Sommes exonérées de CSG par renvoi au L. 242-1 CSS ou autre dispositions légale expresse | Champ de l’exclusion ou de la réduction d’assiette |
+| --- | --- |
+| Prestations de sécurité sociale | Sont exclues de l’assiette de la CSG les prestations de sécurité sociale versées au bénéfice de leurs salariés, anciens salariés et de leurs ayants droit par l'entremise de l'employeur |
+| Frais professionnels | Sont exclues du champ des assiettes sociales les remboursements au titre de frais professionnels dans les conditions et au titre de frais d'atelier dans les limites fixées par arrêté interministériel. |
+| Travailleurs indépendants dans les départements d’outre-mer | Sont exclus de l’assiette de la CSG pendant vingt-quatre mois les bénéfices des personnes débutant l’exercice d’une activité non salariée non agricole dans les départements d’outre-mer |
+| Stock-options | Lorsque le rabais consenti lors de l’attribution des options est inférieur à 5 %, il est exclu de l’assiette des cotisations de sécurité sociale, de la CSG et de la CRDS. |
+| CESU préfinancé | Sont exclues de l’assiette de la CSG dans la limite de 1 830 € par an et par salarié les aides de l’entreprise ou du comité d’entreprise pour les services suivants : - les services à la personne (et notamment d’assistance aux personnes dépendantes) ; - les services de garde d’enfants (dont assistants maternels agréés ainsi que prestations de services fournies par les établissements d’accueil des enfants de moins de six ans, ou établissements organisant un accueil des enfants scolarisés en école maternelle ou élémentaire limité aux heures qui précèdent ou suivent la classe) ; - les prestations ou services fournis pas les émetteurs de titres. |
+| Chèques vacances versés par les CE | Exemption totale d’assiette au titre des activités sociales et culturelles. |
+| Transport domicile-travail | Est exclu de l’assiette de la CSG le remboursement des frais de carburant dans la limite de 200 € par salarié et par an. |
+| Rémunération du salarié au pair (pas de rémunération en espèces) | Sont exclus de l’assiette de la CSG les avantages en nature (logement, nourriture) versés en contrepartie des tâches réalisées à domicile par les personnes employées au pair par les stagiaires aides-familiaux étrangers. |
+| Remise gratuite de matériels informatiques | Sont exclus de l’assiette de la CSG les dons de matériels informatiques et de logiciels amortis réalisés par l’employeur pour le salarié, dans la limite d’un |
 <!-- /tableau -->
 
 <!-- p. 75 -->

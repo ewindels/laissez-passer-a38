@@ -84,15 +84,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-| Régimes sociaux et de retraite des |  | Ministre de l’écologie, du développement et | 3 476 730 000 |  | 3 476 730 000 |
-| transports terrestres |  | de l’aménagement durables |  |  |  |
-| Régimes de retraite et de sécurité |  | Ministre de l’écologie, du développement et | 719 000 000 |  | 719 000 000 |
-| sociale des marins |  | de l’aménagement durables |  |  |  |
-| Régime de retraite des mines, de la |  | Ministre du budget, des comptes publics et | 928 050 000 |  | 928 050 000 |
-| SEITA et divers |  | de la fonction publique |  |  |  |
-| Totaux |  |  |  | 5 123 780 000 | 5 123 780 000 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| Régimes sociaux et de retraite des | Ministre de l’écologie, du développement et | 3 476 730 000 |  | 3 476 730 000 |
+| transports terrestres | de l’aménagement durables |  |  |  |
+| Régimes de retraite et de sécurité | Ministre de l’écologie, du développement et | 719 000 000 |  | 719 000 000 |
+| sociale des marins | de l’aménagement durables |  |  |  |
+| Régime de retraite des mines, de la | Ministre du budget, des comptes publics et | 928 050 000 |  | 928 050 000 |
+| SEITA et divers | de la fonction publique |  |  |  |
+| Totaux |  |  | 5 123 780 000 | 5 123 780 000 |
 <!-- /tableau -->
 
 <!-- p. 8 -->

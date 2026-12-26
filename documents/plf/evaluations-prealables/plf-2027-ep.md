@@ -9987,9 +9987,9 @@ b) Il est complété par un chapitre VII ainsi rédigé :
 <!-- tableau id=p235-t493 pages=235 -->
 « 1° Réduisent l’intensité carbone des carburants qu’ils fournissent dans une proportion au moins égale à celles fixées dans le tableau suivant :
 
-| « | « | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Niveau minimal de réduction de l’intensité carbone | 7,3 % | 8,5 % | 9,6 % | 10,7 % | 12,2 % | 13,7 % | 15,2 % | 16,6 % | 18,1 % |
+| « | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Niveau minimal de réduction de l’intensité carbone | 7,3 % | 8,5 % | 9,6 % | 10,7 % | 12,2 % | 13,7 % | 15,2 % | 16,6 % | 18,1 % |
 <!-- /tableau -->
 
 « 2° Mettent à la consommation une part minimale de biocarburants ou de biogaz, directement ou par incorporation à d’autres carburants, dans des proportions fixées par un arrêté des ministres chargés de l’énergie et des douanes pour chaque catégorie de carburant. Cette part minimale ne peut excéder l’objectif annuel de réduction de l’intensité carbone auquel l’obligé est soumis et tient compte du taux de réduction minimal des émissions de gaz à effet de serre des carburants éligibles défini aux chapitres Ier et II du présent titre ;

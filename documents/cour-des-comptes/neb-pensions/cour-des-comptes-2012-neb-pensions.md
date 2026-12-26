@@ -210,12 +210,12 @@ Les versements du budget général (3 697 M€) recouvrent deux types de finance
 <!-- tableau id=p011-t322 pages=11 -->
 Tableau n° 1 : Equilibre du CAS Pensions
 
-| En M€ | 2012 › Recettes › LFI | 2012 › Recettes › LFI | 2012 › Recettes › Exécution | 2012 › Recettes › Exécution | 2012 › Dépenses › LFI | 2012 › Dépenses › Exécution | 2012 › Solde prévu en LFI | 2012 › Solde à l'issue de l'exercice |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P.741 |  | 49 928,0 |  | 49 861,4 | 50 354,0 | 50 115,5 | - 426,0 | - 254,7 |
-| P. 742 |  | 1 827,5 |  | 1 896,2 | 1 827,5 | 1 878,2 | 0,0 | \+ 18,0 |
-| P. 743 |  | 2 454,7 |  | 2 439,2 | 2 454,7 | 2 437,6 | 0,0 | \+ 1,6 |
-| TOTAL |  | 54 210,3 |  | 54 196,1 | 54 636,3 | 54 431,3 | - 426,0 | - 235,2 |
+| En M€ | 2012 › Recettes › LFI | 2012 › Recettes › Exécution | 2012 › Dépenses › LFI | 2012 › Dépenses › Exécution | 2012 › Solde prévu en LFI | 2012 › Solde à l'issue de l'exercice |
+| --- | --- | --- | --- | --- | --- | --- |
+| P.741 | 49 928,0 | 49 861,4 | 50 354,0 | 50 115,5 | - 426,0 | - 254,7 |
+| P. 742 | 1 827,5 | 1 896,2 | 1 827,5 | 1 878,2 | 0,0 | \+ 18,0 |
+| P. 743 | 2 454,7 | 2 439,2 | 2 454,7 | 2 437,6 | 0,0 | \+ 1,6 |
+| TOTAL | 54 210,3 | 54 196,1 | 54 636,3 | 54 431,3 | - 426,0 | - 235,2 |
 <!-- /tableau -->
 
 Source : Cour des comptes
@@ -954,10 +954,10 @@ Tableau n°14 : Les effets de la réforme de 2010*
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 41 -->
 
 <!-- tableau id=p041-t175 pages=41 -->
-| Réalisé | Réalisé | Réalisé | Projections actualisées | Projections actualisées | Projections actualisées | Projections actualisées | Projections actualisées |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| en Mds€ courants Impacts en recette |  | 2011 | 2012 | 2013 | 2014 | 2015 |  |
-| Alignement taux de cotisation 0,16 0,32 0,48 0,64 0,8 |  |  |  |  |  |  |  |
+| Réalisé | Réalisé | Projections actualisées | Projections actualisées | Projections actualisées | Projections actualisées |
+| --- | --- | --- | --- | --- | --- |
+| en Mds€ courants Impacts en recette | 2011 | 2012 | 2013 | 2014 | 2015 |
+| Alignement taux de cotisation 0,16 0,32 0,48 0,64 0,8 |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : FPE : DGFIP – Service des retraites de l’Etat. * Hors effet de l’extension du dispositif de « retraite anticipée pour carrière longue » prévue par le décret n°2012-847 du 2 juillet 2012

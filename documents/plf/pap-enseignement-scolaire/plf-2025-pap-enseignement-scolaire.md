@@ -1925,17 +1925,17 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p055-t213 pages=55 -->
 01 – Enseignement pré-élémentaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 758 982 | 758 982 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 758 982 | 758 982 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 758 982 | 758 982 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 6 642 662 548 | 6 642 662 548 | 0 |  | 0 |
-| › Dépenses de personnel | 6 642 662 548 | 6 642 662 548 | 0 |  | 0 |
-| › Rémunérations d’activité | 3 652 375 275 | 3 652 375 275 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 2 943 853 969 | 2 943 853 969 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 46 433 304 | 46 433 304 | 0 |  | 0 |
-| Total | 6 643 421 530 | 6 643 421 530 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 758 982 | 758 982 | 0 | 0 |
+| › Dépenses de fonctionnement | 758 982 | 758 982 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 758 982 | 758 982 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 6 642 662 548 | 6 642 662 548 | 0 | 0 |
+| › Dépenses de personnel | 6 642 662 548 | 6 642 662 548 | 0 | 0 |
+| › Rémunérations d’activité | 3 652 375 275 | 3 652 375 275 | 0 | 0 |
+| › Cotisations et contributions sociales | 2 943 853 969 | 2 943 853 969 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 46 433 304 | 46 433 304 | 0 | 0 |
+| Total | 6 643 421 530 | 6 643 421 530 | 0 | 0 |
 <!-- /tableau -->
 
 La loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance, dont l’article 11 dispose que « l’instruction est obligatoire pour chaque enfant dès l’âge de trois ans et jusqu’à l’âge de seize ans », consacre la place de l’école maternelle au sein du système éducatif français et sa singularité pédagogique. Cette disposition vient reconnaître l’importance des missions assurées par les professeurs des écoles et les ATSEM, le rôle majeur de l’enseignement pré-élémentaire pour poser les bases des apprentissages ultérieurs et réduire l’impact des inégalités sociales sur les parcours scolaires. L’atteinte de ces missions est permise par la prise en compte du développement de l’enfant, de son bien-être et des acquisitions nécessaires à la maîtrise des savoirs fondamentaux (lire, écrire et compter) qui passe par un enseignement langagier avec une forte prévalence du lexique et de la compréhension ainsi qu’une bonne construction du concept du nombre et de ses usages. Cette même ambition de justice sociale a conduit le Président de la République à annoncer en avril 2019 le dédoublement des classes de grande section (GS) en éducation prioritaire (EP) ainsi que la limitation à 24 élèves des classes de GS hors EP. Amorcé à la rentrée 2020, le dédoublement des GS est en cours de finalisation et concerne 85 % des classes en éducation prioritaire à la rentrée 2024. Cette mesure a l’ambition de mieux répondre aux besoins de chaque élève, quelle que soit sa situation sociale ou familiale, afin de donner à tous les mêmes chances de réussite. L’abaissement à trois ans de l’âge de l’instruction obligatoire vient encore renforcer l’identité propre de l’école maternelle, véritable école tournée vers la préparation à l’acquisition des savoirs fondamentaux et l’épanouissement de l’enfant. Le programme d’enseignement de l’école maternelle, publié au BO n° 25 du 24 juin 2021, fixe les objectifs à atteindre et les compétences à construire avant le passage à l’école élémentaire. De nouveaux programmes en français et mathématiques de cycle 1 et cycle 2 ont été rédigés et présentés en conseil supérieur de l’éducation (CSE) le 6 juin 2024. Ils réaffirment la spécificité pédagogique de l’école maternelle et complètent, en les précisant, les objectifs, les contenus et les étapes de l’enseignement, principalement dans les domaines du vocabulaire et des premières compétences en mathématiques. Pour faciliter le travail des enseignants, des ressources d’accompagnement, régulièrement actualisées et enrichies, sont mises en ligne sur « Éduscol », le site du ministère destiné à l’information et à l’accompagnement des professionnels de l’éducation, afin de constituer des aides à la construction de leurs séquences pédagogiques, notamment en ce qui concerne l’apprentissage des fondamentaux. Ces nouveaux programmes seront appliqués à la rentrée 2025. L’école maternelle vise l’épanouissement de l’enfant en prenant en compte son développement psychomoteur. La recherche montre qu’une organisation scolaire structurée autour de ses besoins physiologiques (comme le sommeil), affectifs (comme le besoin de sécurité, de bienveillance, de confiance) favorise la réussite scolaire de chaque élève. L’école maternelle construit des passerelles avec les familles par la qualité de l’accueil et la coopération qu’elle entretient. Pour favoriser un passage sécurisant de l’enfant des différentes structures d’accueil de la petite enfance vers l’école, des partenariats sont encouragés. Ils permettent aux parents d’enfants de devenir parents d’élèves.
@@ -1973,19 +1973,19 @@ Cf. coûts synthétiques transversaux.
 <!-- tableau id=p057-t166 pages=57 -->
 02 – Enseignement élémentaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 17 207 878 | 17 207 878 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 8 321 908 | 8 321 908 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 8 321 908 | 8 321 908 | 0 |  | 0 |
-| › Dépenses d’intervention | 8 885 970 | 8 885 970 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 8 885 970 | 8 885 970 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 13 486 741 301 | 13 486 741 301 | 0 |  | 0 |
-| › Dépenses de personnel | 13 486 741 301 | 13 486 741 301 | 0 |  | 0 |
-| › Rémunérations d’activité | 7 415 496 439 | 7 415 496 439 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 5 976 970 321 | 5 976 970 321 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 94 274 541 | 94 274 541 | 0 |  | 0 |
-| Total | 13 503 949 179 | 13 503 949 179 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 17 207 878 | 17 207 878 | 0 | 0 |
+| › Dépenses de fonctionnement | 8 321 908 | 8 321 908 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 8 321 908 | 8 321 908 | 0 | 0 |
+| › Dépenses d’intervention | 8 885 970 | 8 885 970 | 0 | 0 |
+| › Transferts aux autres collectivités | 8 885 970 | 8 885 970 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 13 486 741 301 | 13 486 741 301 | 0 | 0 |
+| › Dépenses de personnel | 13 486 741 301 | 13 486 741 301 | 0 | 0 |
+| › Rémunérations d’activité | 7 415 496 439 | 7 415 496 439 | 0 | 0 |
+| › Cotisations et contributions sociales | 5 976 970 321 | 5 976 970 321 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 94 274 541 | 94 274 541 | 0 | 0 |
+| Total | 13 503 949 179 | 13 503 949 179 | 0 | 0 |
 <!-- /tableau -->
 
 L’école élémentaire correspond aux cinq années allant du CP au CM2 et les élèves âgés de 6 à 11 ans qui la fréquentent ont aujourd’hui presque tous suivi un cursus d’au moins trois ans à l’école maternelle.
@@ -2077,17 +2077,17 @@ Enfin, des subventions sont également versées à des associations qui prennent
 <!-- tableau id=p061-t172 pages=61 -->
 03 – Besoins éducatifs particuliers
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 752 844 | 4 752 844 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 752 844 | 4 752 844 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 752 844 | 4 752 844 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 2 305 498 911 | 2 305 498 911 | 0 |  | 0 |
-| › Dépenses de personnel | 2 305 498 911 | 2 305 498 911 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 267 646 393 | 1 267 646 393 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 021 736 701 | 1 021 736 701 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 16 115 817 | 16 115 817 | 0 |  | 0 |
-| Total | 2 310 251 755 | 2 310 251 755 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 752 844 | 4 752 844 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 752 844 | 4 752 844 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 752 844 | 4 752 844 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 2 305 498 911 | 2 305 498 911 | 0 | 0 |
+| › Dépenses de personnel | 2 305 498 911 | 2 305 498 911 | 0 | 0 |
+| › Rémunérations d’activité | 1 267 646 393 | 1 267 646 393 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 021 736 701 | 1 021 736 701 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 16 115 817 | 16 115 817 | 0 | 0 |
+| Total | 2 310 251 755 | 2 310 251 755 | 0 | 0 |
 <!-- /tableau -->
 
 Les élèves en situation de handicap, avec des troubles de la santé ou malades, avec des troubles spécifiques du langage et des apprentissages, en grande difficulté d’apprentissage ou d’adaptation, à haut potentiel, en situation familiale ou sociale difficile, nouvellement arrivés en France, les enfants du voyage ou les jeunes scolarisés en centre éducatif fermé, en milieu pénitentiaire, peuvent exprimer des besoins pédagogiques très diversifiés.
@@ -2188,17 +2188,17 @@ Frais de déplacement des personnels participant aux RASED et des enseignants-r�
 <!-- tableau id=p065-t172 pages=65 -->
 04 – Formation des personnels enseignants
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 22 732 185 | 22 732 185 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 22 732 185 | 22 732 185 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 22 732 185 | 22 732 185 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 991 648 873 | 991 648 873 | 0 |  | 0 |
-| › Dépenses de personnel | 991 648 873 | 991 648 873 | 0 |  | 0 |
-| › Rémunérations d’activité | 545 244 290 | 545 244 290 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 439 472 794 | 439 472 794 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 6 931 789 | 6 931 789 | 0 |  | 0 |
-| Total | 1 014 381 058 | 1 014 381 058 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 22 732 185 | 22 732 185 | 0 | 0 |
+| › Dépenses de fonctionnement | 22 732 185 | 22 732 185 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 22 732 185 | 22 732 185 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 991 648 873 | 991 648 873 | 0 | 0 |
+| › Dépenses de personnel | 991 648 873 | 991 648 873 | 0 | 0 |
+| › Rémunérations d’activité | 545 244 290 | 545 244 290 | 0 | 0 |
+| › Cotisations et contributions sociales | 439 472 794 | 439 472 794 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 6 931 789 | 6 931 789 | 0 | 0 |
+| Total | 1 014 381 058 | 1 014 381 058 | 0 | 0 |
 <!-- /tableau -->
 
 Assurer la réussite de tous les élèves implique de doter les enseignants d’une formation initiale et continue de qualité tout au long de leur carrière. La formation des enseignants doit répondre à cet impératif et permettre, face aux enjeux éducatifs et sociétaux, d’améliorer la capacité des futurs enseignants à former et à préparer les jeunes.
@@ -2298,14 +2298,14 @@ Les crédits prévus pour 2025 permettent de financer les formations liées aux 
 <!-- tableau id=p069-t172 pages=69 -->
 05 – Remplacement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 2 265 972 533 | 2 265 972 533 | 0 |  | 0 |
-| › Dépenses de personnel | 2 265 972 533 | 2 265 972 533 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 245 913 366 | 1 245 913 366 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 004 219 646 | 1 004 219 646 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 15 839 521 | 15 839 521 | 0 |  | 0 |
-| Total | 2 265 972 533 | 2 265 972 533 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 2 265 972 533 | 2 265 972 533 | 0 | 0 |
+| › Dépenses de personnel | 2 265 972 533 | 2 265 972 533 | 0 | 0 |
+| › Rémunérations d’activité | 1 245 913 366 | 1 245 913 366 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 004 219 646 | 1 004 219 646 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 15 839 521 | 15 839 521 | 0 | 0 |
+| Total | 2 265 972 533 | 2 265 972 533 | 0 | 0 |
 <!-- /tableau -->
 
 Assurer le remplacement des enseignants absents constitue une priorité pour le ministère de l’Éducation nationale et de la Jeunesse et fait partie des « réformes prioritaires » sur lesquelles le Président de la République s’est engagé. L’efficacité du remplacement des enseignants affecte en effet la continuité et la qualité du service public : c’est pourquoi des cibles territorialisées au niveau départemental ont été fixées aux académies.
@@ -2403,17 +2403,17 @@ Frais de déplacement : 6 878 529 € en AE=CP Cf. coûts synthétiques transver
 <!-- tableau id=p072-t172 pages=72 -->
 07 – Personnels en situations diverses
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 10 000 000 | 10 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 10 000 000 | 10 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 10 000 000 | 10 000 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 117 961 085 | 117 961 085 | 0 |  | 0 |
-| › Dépenses de personnel | 117 961 085 | 117 961 085 | 0 |  | 0 |
-| › Rémunérations d’activité | 64 859 256 | 64 859 256 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 52 277 262 | 52 277 262 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 824 567 | 824 567 | 0 |  | 0 |
-| Total | 127 961 085 | 127 961 085 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 10 000 000 | 10 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 10 000 000 | 10 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 10 000 000 | 10 000 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 117 961 085 | 117 961 085 | 0 | 0 |
+| › Dépenses de personnel | 117 961 085 | 117 961 085 | 0 | 0 |
+| › Rémunérations d’activité | 64 859 256 | 64 859 256 | 0 | 0 |
+| › Cotisations et contributions sociales | 52 277 262 | 52 277 262 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 824 567 | 824 567 | 0 | 0 |
+| Total | 127 961 085 | 127 961 085 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne essentiellement les personnels qui, en raison de leur état de santé, bénéficient de postes adaptés et, subsidiairement, des enseignants qui quittent leurs fonctions pour exercer temporairement ou définitivement de nouvelles activités au sein du système éducatif ou auprès d’organismes avec lesquels l’institution a conclu un partenariat (mises à disposition, missions exceptionnelles, etc.).
@@ -4008,20 +4008,20 @@ Polynésie Française : 3 191 087 € Cf. coûts synthétiques transversaux.
 <!-- tableau id=p117-t166 pages=117 -->
 02 – Enseignement général et technologique en lycée
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 17 822 517 | 17 822 517 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 970 182 | 4 970 182 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 970 182 | 4 970 182 | 0 |  | 0 |
-| › Dépenses d’intervention | 12 852 335 | 12 852 335 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 11 085 405 | 11 085 405 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 766 930 | 1 766 930 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 8 656 910 265 | 8 656 910 265 | 0 |  | 0 |
-| › Dépenses de personnel | 8 656 910 265 | 8 656 910 265 | 0 |  | 0 |
-| › Rémunérations d’activité | 4 969 143 397 | 4 969 143 397 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 3 640 671 223 | 3 640 671 223 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 47 095 645 | 47 095 645 | 0 |  | 0 |
-| Total | 8 674 732 782 | 8 674 732 782 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 17 822 517 | 17 822 517 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 970 182 | 4 970 182 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 970 182 | 4 970 182 | 0 | 0 |
+| › Dépenses d’intervention | 12 852 335 | 12 852 335 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 11 085 405 | 11 085 405 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 766 930 | 1 766 930 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 8 656 910 265 | 8 656 910 265 | 0 | 0 |
+| › Dépenses de personnel | 8 656 910 265 | 8 656 910 265 | 0 | 0 |
+| › Rémunérations d’activité | 4 969 143 397 | 4 969 143 397 | 0 | 0 |
+| › Cotisations et contributions sociales | 3 640 671 223 | 3 640 671 223 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 47 095 645 | 47 095 645 | 0 | 0 |
+| Total | 8 674 732 782 | 8 674 732 782 | 0 | 0 |
 <!-- /tableau -->
 
 Le lycée d’enseignement général et technologique a pour mission d’assurer la réussite de chaque élève et de favoriser la poursuite des études dans l’enseignement supérieur.
@@ -4261,17 +4261,17 @@ Cf. coûts synthétiques transversaux. Conventions pour dispositifs pédagogique
 <!-- tableau id=p124-t345 pages=124 -->
 04 – Apprentissage
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 623 513 | 623 513 | 0 |  | 0 |
-| › Dépenses d’intervention | 623 513 | 623 513 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 623 513 | 623 513 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 7 575 043 | 7 575 043 | 0 |  | 0 |
-| › Dépenses de personnel | 7 575 043 | 7 575 043 | 0 |  | 0 |
-| › Rémunérations d’activité | 4 348 142 | 4 348 142 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 3 185 691 | 3 185 691 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 41 210 | 41 210 | 0 |  | 0 |
-| Total | 8 198 556 | 8 198 556 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 623 513 | 623 513 | 0 | 0 |
+| › Dépenses d’intervention | 623 513 | 623 513 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 623 513 | 623 513 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 7 575 043 | 7 575 043 | 0 | 0 |
+| › Dépenses de personnel | 7 575 043 | 7 575 043 | 0 | 0 |
+| › Rémunérations d’activité | 4 348 142 | 4 348 142 | 0 | 0 |
+| › Cotisations et contributions sociales | 3 185 691 | 3 185 691 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 41 210 | 41 210 | 0 | 0 |
+| Total | 8 198 556 | 8 198 556 | 0 | 0 |
 <!-- /tableau -->
 
 L’apprentissage vise à faire acquérir à des jeunes de 16 à 30 ans une qualification professionnelle initiale par une formation se déroulant sous contrat de travail, pour partie dans une entreprise sous la responsabilité d’un maître d’apprentissage et pour partie dans un établissement de formation.
@@ -4352,20 +4352,20 @@ Ces crédits participent au fonctionnement de CFA, sections d’apprentissage et
 <!-- tableau id=p126-t466 pages=126 -->
 05 – Enseignement post-baccalauréat en lycée
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 193 465 | 3 193 465 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 100 000 | 2 100 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 100 000 | 2 100 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 093 465 | 1 093 465 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 1 046 855 | 1 046 855 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 46 610 | 46 610 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 2 521 886 368 | 2 521 886 368 | 0 |  | 0 |
-| › Dépenses de personnel | 2 521 886 368 | 2 521 886 368 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 447 585 179 | 1 447 585 179 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 060 581 529 | 1 060 581 529 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 13 719 660 | 13 719 660 | 0 |  | 0 |
-| Total | 2 525 079 833 | 2 525 079 833 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 193 465 | 3 193 465 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 100 000 | 2 100 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 100 000 | 2 100 000 | 0 | 0 |
+| › Dépenses d’intervention | 1 093 465 | 1 093 465 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 1 046 855 | 1 046 855 | 0 | 0 |
+| › Transferts aux autres collectivités | 46 610 | 46 610 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 2 521 886 368 | 2 521 886 368 | 0 | 0 |
+| › Dépenses de personnel | 2 521 886 368 | 2 521 886 368 | 0 | 0 |
+| › Rémunérations d’activité | 1 447 585 179 | 1 447 585 179 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 060 581 529 | 1 060 581 529 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 13 719 660 | 13 719 660 | 0 | 0 |
+| Total | 2 525 079 833 | 2 525 079 833 | 0 | 0 |
 <!-- /tableau -->
 
 La loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche entend favoriser la réussite étudiante et à permettre à au moins 50 % de chaque classe d’âge d’être diplômé de l’enseignement supérieur. La loi du 8 mars 2018 relative à l’orientation et à la réussite de étudiants a fixé un cadre pour accompagner cette évolution, organiser l’accompagnement des lycéens vers les études supérieures et améliorer durablement la réussite étudiante.
@@ -4443,18 +4443,18 @@ Polynésie Française : 324 389 € Cf. coûts synthétiques transversaux.
 <!-- tableau id=p129-t172 pages=129 -->
 06 – Besoins éducatifs particuliers
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 5 710 419 | 5 710 419 | 0 |  | 0 |
-| › Dépenses d’intervention | 5 710 419 | 5 710 419 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 2 913 192 | 2 913 192 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 797 227 | 2 797 227 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 1 514 963 405 | 1 514 963 405 | 0 |  | 0 |
-| › Dépenses de personnel | 1 514 963 405 | 1 514 963 405 | 0 |  | 0 |
-| › Rémunérations d’activité | 869 602 453 | 869 602 453 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 637 119 192 | 637 119 192 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 8 241 760 | 8 241 760 | 0 |  | 0 |
-| Total | 1 520 673 824 | 1 520 673 824 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 5 710 419 | 5 710 419 | 0 | 0 |
+| › Dépenses d’intervention | 5 710 419 | 5 710 419 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 2 913 192 | 2 913 192 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 797 227 | 2 797 227 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 1 514 963 405 | 1 514 963 405 | 0 | 0 |
+| › Dépenses de personnel | 1 514 963 405 | 1 514 963 405 | 0 | 0 |
+| › Rémunérations d’activité | 869 602 453 | 869 602 453 | 0 | 0 |
+| › Cotisations et contributions sociales | 637 119 192 | 637 119 192 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 8 241 760 | 8 241 760 | 0 | 0 |
+| Total | 1 520 673 824 | 1 520 673 824 | 0 | 0 |
 <!-- /tableau -->
 
 Les élèves en situation de handicap, avec des troubles de la santé ou malades, avec des troubles spécifiques du langage et des apprentissages, en grande difficulté d’apprentissage ou d’adaptation, à haut potentiel, en situation familiale ou sociale difficile, nouvellement arrivés en France, les enfants du voyage ou les jeunes scolarisés en centre éducatif fermé, en milieu pénitentiaire, peuvent exprimer des besoins pédagogiques très diversifiés.
@@ -4628,18 +4628,18 @@ Ce montant ne recouvre que les crédits alloués aux dispositifs relais et ne re
 <!-- tableau id=p135-t544 pages=135 -->
 07 – Aide à l'insertion professionnelle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 669 830 | 3 669 830 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 669 830 | 3 669 830 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 424 615 | 424 615 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 245 215 | 3 245 215 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 60 402 458 | 60 402 458 | 0 |  | 0 |
-| › Dépenses de personnel | 60 402 458 | 60 402 458 | 0 |  | 0 |
-| › Rémunérations d’activité | 34 671 547 | 34 671 547 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 25 402 307 | 25 402 307 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 328 604 | 328 604 | 0 |  | 0 |
-| Total | 64 072 288 | 64 072 288 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 669 830 | 3 669 830 | 0 | 0 |
+| › Dépenses d’intervention | 3 669 830 | 3 669 830 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 424 615 | 424 615 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 245 215 | 3 245 215 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 60 402 458 | 60 402 458 | 0 | 0 |
+| › Dépenses de personnel | 60 402 458 | 60 402 458 | 0 | 0 |
+| › Rémunérations d’activité | 34 671 547 | 34 671 547 | 0 | 0 |
+| › Cotisations et contributions sociales | 25 402 307 | 25 402 307 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 328 604 | 328 604 | 0 | 0 |
+| Total | 64 072 288 | 64 072 288 | 0 | 0 |
 <!-- /tableau -->
 
 Sortir du système éducatif après avoir obtenu le diplôme préparé demeure déterminant pour l’insertion des jeunes. En janvier 2022, six mois après leur sortie de formation, les diplômés du lycée professionnel ont un taux d’emploi de 44 % contre 32 % pour ceux qui n’ont pas obtenu le diplôme préparé, écart que l’on retrouve également un an après. C’est pourquoi l’enseignement secondaire public a vocation à offrir à tous les jeunes, avant leur sortie du système éducatif, l’accès au diplôme et à une certification professionnelle destinée à faciliter leur insertion professionnelle. Dans cette perspective, la lutte contre le décrochage scolaire constitue un enjeu primordial.
@@ -4716,17 +4716,17 @@ Une convention formalise le partenariat entre le ministère chargé de l’Éduc
 <!-- tableau id=p138-t378 pages=138 -->
 08 – Information et orientation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 238 411 | 2 238 411 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 238 411 | 2 238 411 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 238 411 | 2 238 411 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 382 154 202 | 382 154 202 | 0 |  | 0 |
-| › Dépenses de personnel | 382 154 202 | 382 154 202 | 0 |  | 0 |
-| › Rémunérations d’activité | 219 359 907 | 219 359 907 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 160 715 286 | 160 715 286 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 079 009 | 2 079 009 | 0 |  | 0 |
-| Total | 384 392 613 | 384 392 613 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 238 411 | 2 238 411 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 238 411 | 2 238 411 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 238 411 | 2 238 411 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 382 154 202 | 382 154 202 | 0 | 0 |
+| › Dépenses de personnel | 382 154 202 | 382 154 202 | 0 | 0 |
+| › Rémunérations d’activité | 219 359 907 | 219 359 907 | 0 | 0 |
+| › Cotisations et contributions sociales | 160 715 286 | 160 715 286 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 079 009 | 2 079 009 | 0 | 0 |
+| Total | 384 392 613 | 384 392 613 | 0 | 0 |
 <!-- /tableau -->
 
 L’orientation est une des grandes priorités du ministère de l’éducation nationale et de la jeunesse. L’accompagnement à l’orientation a été renforcé dans le cadre des transformations de l’enseignement secondaire, avec la mise en place d’heures dédiées dans l’emploi du temps des élèves en lien avec le rôle en matière d’information confié aux régions. En outre, des mesures ont été mises en place en 2019 pour assurer une orientation plus progressive et accompagnée tout au long de la scolarité (réforme du baccalauréat et du lycée général et technologique, transformation de la voie professionnelle, loi pour la liberté de choisir son avenir professionnel, loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance) dans la continuité de la loi n° 2018-166 du 8 mars 2018 relative à l’orientation et à la réussite des étudiants. L’axe désormais privilégié est de contribuer à ce que l’orientation soit un facteur d’égalité des chances.
@@ -4787,17 +4787,17 @@ Frais de déplacement (personnels d’orientation) : 2 238 411 € Cf. coûts sy
 <!-- tableau id=p141-t172 pages=141 -->
 09 – Formation continue des adultes et validation des acquis de l'expérience
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 900 000 | 2 900 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 900 000 | 2 900 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 900 000 | 2 900 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 145 387 966 | 145 387 966 | 0 |  | 0 |
-| › Dépenses de personnel | 145 387 966 | 145 387 966 | 0 |  | 0 |
-| › Rémunérations d’activité | 83 453 984 | 83 453 984 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 61 143 037 | 61 143 037 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 790 945 | 790 945 | 0 |  | 0 |
-| Total | 148 287 966 | 148 287 966 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 900 000 | 2 900 000 | 0 | 0 |
+| › Dépenses d’intervention | 2 900 000 | 2 900 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 900 000 | 2 900 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 145 387 966 | 145 387 966 | 0 | 0 |
+| › Dépenses de personnel | 145 387 966 | 145 387 966 | 0 | 0 |
+| › Rémunérations d’activité | 83 453 984 | 83 453 984 | 0 | 0 |
+| › Cotisations et contributions sociales | 61 143 037 | 61 143 037 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 790 945 | 790 945 | 0 | 0 |
+| Total | 148 287 966 | 148 287 966 | 0 | 0 |
 <!-- /tableau -->
 
 La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel modifie substantiellement le paysage de la formation professionnelle. Ce texte a en effet ouvert de nouveaux droits aux personnes afin de leur permettre de choisir leur vie professionnelle tout au long de leur carrière, en facilitant l’accès à la formation, autour des initiatives et des besoins des personnes, dans un souci d’équité et de liberté professionnelle, dans un cadre organisé collectivement et soutenable financièrement. Il vise aussi à renforcer l’investissement des entreprises dans les compétences de leurs salariés, par une simplification institutionnelle et réglementaire forte et le développement du dialogue social et économique. Le cadre fixé permet d’adapter les outils d’insertion professionnelle pour les publics les plus fragilisés, tout particulièrement les travailleurs handicapés et ouvre la possibilité pour les GRETA et les GIP FCIP de réaliser des prestations en apprentissage.
@@ -4843,19 +4843,19 @@ En outre, le ministère finance par convention les trois centres nationaux de re
 <!-- tableau id=p143-t172 pages=143 -->
 10 – Formation des personnels enseignants et d'orientation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 26 448 039 | 26 448 039 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 25 795 039 | 25 795 039 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 25 795 039 | 25 795 039 | 0 |  | 0 |
-| › Dépenses d’intervention | 653 000 | 653 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 653 000 | 653 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 757 305 410 | 757 305 410 | 0 |  | 0 |
-| › Dépenses de personnel | 757 305 410 | 757 305 410 | 0 |  | 0 |
-| › Rémunérations d’activité | 434 700 033 | 434 700 033 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 318 485 456 | 318 485 456 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 4 119 921 | 4 119 921 | 0 |  | 0 |
-| Total | 783 753 449 | 783 753 449 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 26 448 039 | 26 448 039 | 0 | 0 |
+| › Dépenses de fonctionnement | 25 795 039 | 25 795 039 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 25 795 039 | 25 795 039 | 0 | 0 |
+| › Dépenses d’intervention | 653 000 | 653 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 653 000 | 653 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 757 305 410 | 757 305 410 | 0 | 0 |
+| › Dépenses de personnel | 757 305 410 | 757 305 410 | 0 | 0 |
+| › Rémunérations d’activité | 434 700 033 | 434 700 033 | 0 | 0 |
+| › Cotisations et contributions sociales | 318 485 456 | 318 485 456 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 4 119 921 | 4 119 921 | 0 | 0 |
+| Total | 783 753 449 | 783 753 449 | 0 | 0 |
 <!-- /tableau -->
 
 Assurer la réussite de tous les élèves implique de doter les enseignants d’une formation initiale et continue de qualité tout au long de leur carrière. La réforme de la formation des enseignants répond à cet impératif et permet, face aux enjeux éducatifs et sociétaux, d’améliorer la capacité des futurs enseignants à former et à préparer les jeunes.
@@ -4967,14 +4967,14 @@ Les dépenses liées à des subventions versées à des associations, des établ
 <!-- tableau id=p147-t172 pages=147 -->
 11 – Remplacement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 1 724 472 355 | 1 724 472 355 | 0 |  | 0 |
-| › Dépenses de personnel | 1 724 472 355 | 1 724 472 355 | 0 |  | 0 |
-| › Rémunérations d’activité | 989 862 451 | 989 862 451 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 725 228 365 | 725 228 365 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 9 381 539 | 9 381 539 | 0 |  | 0 |
-| Total | 1 724 472 355 | 1 724 472 355 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 1 724 472 355 | 1 724 472 355 | 0 | 0 |
+| › Dépenses de personnel | 1 724 472 355 | 1 724 472 355 | 0 | 0 |
+| › Rémunérations d’activité | 989 862 451 | 989 862 451 | 0 | 0 |
+| › Cotisations et contributions sociales | 725 228 365 | 725 228 365 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 9 381 539 | 9 381 539 | 0 | 0 |
+| Total | 1 724 472 355 | 1 724 472 355 | 0 | 0 |
 <!-- /tableau -->
 
 La question du remplacement des enseignants constitue une préoccupation majeure du ministère de l’éducation nationale et de la jeunesse puisqu’elle touche à la continuité et à la qualité du service public. La bonne continuité des apprentissages impose au service public de l’éducation de veiller à ce que tout enseignant absent soit remplacé.
@@ -5139,17 +5139,17 @@ Cf. coûts synthétiques transversaux
 <!-- tableau id=p152-t172 pages=152 -->
 13 – Personnels en situations diverses
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 11 000 000 | 11 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 11 000 000 | 11 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 11 000 000 | 11 000 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 111 464 822 | 111 464 822 | 0 |  | 0 |
-| › Dépenses de personnel | 111 464 822 | 111 464 822 | 0 |  | 0 |
-| › Rémunérations d’activité | 63 981 798 | 63 981 798 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 46 876 629 | 46 876 629 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 606 395 | 606 395 | 0 |  | 0 |
-| Total | 122 464 822 | 122 464 822 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 11 000 000 | 11 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 11 000 000 | 11 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 11 000 000 | 11 000 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 111 464 822 | 111 464 822 | 0 | 0 |
+| › Dépenses de personnel | 111 464 822 | 111 464 822 | 0 | 0 |
+| › Rémunérations d’activité | 63 981 798 | 63 981 798 | 0 | 0 |
+| › Cotisations et contributions sociales | 46 876 629 | 46 876 629 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 606 395 | 606 395 | 0 | 0 |
+| Total | 122 464 822 | 122 464 822 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne notamment les personnels mis à disposition ou les personnels enseignants titulaires qui, principalement pour des raisons de santé, peuvent solliciter une affectation sur poste adapté. Ils quittent alors leurs fonctions premières pour exercer temporairement ou définitivement de nouvelles activités au sein du système scolaire ou auprès d’organismes avec lesquels l’institution a conclu un partenariat.
@@ -6336,19 +6336,19 @@ La dotation prévue au PLF 2025 au titre de la rémunération de ces personnels,
 <!-- tableau id=p189-t172 pages=189 -->
 02 – Santé scolaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 517 366 | 6 517 366 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 727 366 | 2 727 366 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 727 366 | 2 727 366 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 790 000 | 3 790 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 3 790 000 | 3 790 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 726 456 658 | 726 456 658 | 0 |  | 0 |
-| › Dépenses de personnel | 726 456 658 | 726 456 658 | 0 |  | 0 |
-| › Rémunérations d’activité | 492 694 293 | 492 694 293 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 229 000 559 | 229 000 559 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 4 761 806 | 4 761 806 | 0 |  | 0 |
-| Total | 732 974 024 | 732 974 024 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 517 366 | 6 517 366 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 727 366 | 2 727 366 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 727 366 | 2 727 366 | 0 | 0 |
+| › Dépenses d’intervention | 3 790 000 | 3 790 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 3 790 000 | 3 790 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 726 456 658 | 726 456 658 | 0 | 0 |
+| › Dépenses de personnel | 726 456 658 | 726 456 658 | 0 | 0 |
+| › Rémunérations d’activité | 492 694 293 | 492 694 293 | 0 | 0 |
+| › Cotisations et contributions sociales | 229 000 559 | 229 000 559 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 4 761 806 | 4 761 806 | 0 | 0 |
+| Total | 732 974 024 | 732 974 024 | 0 | 0 |
 <!-- /tableau -->
 
 L’École a des missions importantes en matière de santé considérée dans ses dimensions physique, psychique, sociale et environnementale, afin de favoriser la réussite scolaire des élèves et contribuer à la réduction des inégalités sociales et territoriales en matière de santé. La politique éducative de santé repose sur trois axes :
@@ -6495,19 +6495,19 @@ Cf. coûts synthétiques transversaux
 <!-- tableau id=p194-t512 pages=194 -->
 04 – Action sociale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 826 042 663 | 826 042 663 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 341 898 | 1 341 898 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 341 898 | 1 341 898 | 0 |  | 0 |
-| › Dépenses d’intervention | 824 700 765 | 824 700 765 | 0 |  | 0 |
-| › Transferts aux ménages | 824 700 765 | 824 700 765 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 250 036 060 | 250 036 060 | 0 |  | 0 |
-| › Dépenses de personnel | 250 036 060 | 250 036 060 | 0 |  | 0 |
-| › Rémunérations d’activité | 169 583 111 | 169 583 111 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 78 820 938 | 78 820 938 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 632 011 | 1 632 011 | 0 |  | 0 |
-| Total | 1 076 078 723 | 1 076 078 723 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 826 042 663 | 826 042 663 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 341 898 | 1 341 898 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 341 898 | 1 341 898 | 0 | 0 |
+| › Dépenses d’intervention | 824 700 765 | 824 700 765 | 0 | 0 |
+| › Transferts aux ménages | 824 700 765 | 824 700 765 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 250 036 060 | 250 036 060 | 0 | 0 |
+| › Dépenses de personnel | 250 036 060 | 250 036 060 | 0 | 0 |
+| › Rémunérations d’activité | 169 583 111 | 169 583 111 | 0 | 0 |
+| › Cotisations et contributions sociales | 78 820 938 | 78 820 938 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 632 011 | 1 632 011 | 0 | 0 |
+| Total | 1 076 078 723 | 1 076 078 723 | 0 | 0 |
 <!-- /tableau -->
 
 L’École a vocation de permettre la réussite de tous les élèves quelles que soient leurs situations sociales et territoriales. Elle doit pouvoir envisager l’enfant ou l’adolescent dans sa globalité et traiter les questions sociales en son sein et en lien avec ses partenaires, pour amorcer des pistes de solutions et, le cas échéant, proposer un accompagnement social à l’élève et sa famille.
@@ -6617,17 +6617,17 @@ Le montant dédié aux fonds sociaux s’élève à 49 M€ en 2025.
 <!-- tableau id=p198-t277 pages=198 -->
 05 – Politique de l'internat et établissements à la charge de l'Etat
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 21 126 800 | 31 126 800 | 0 |  | 0 |
-| › Dépenses d’intervention | 21 126 800 | 31 126 800 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 21 126 800 | 31 126 800 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 56 305 548 | 56 305 548 | 0 |  | 0 |
-| › Dépenses de personnel | 56 305 548 | 56 305 548 | 0 |  | 0 |
-| › Rémunérations d’activité | 38 072 650 | 38 072 650 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 17 695 878 | 17 695 878 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 537 020 | 537 020 | 0 |  | 0 |
-| Total | 77 432 348 | 87 432 348 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 21 126 800 | 31 126 800 | 0 | 0 |
+| › Dépenses d’intervention | 21 126 800 | 31 126 800 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 21 126 800 | 31 126 800 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 56 305 548 | 56 305 548 | 0 | 0 |
+| › Dépenses de personnel | 56 305 548 | 56 305 548 | 0 | 0 |
+| › Rémunérations d’activité | 38 072 650 | 38 072 650 | 0 | 0 |
+| › Cotisations et contributions sociales | 17 695 878 | 17 695 878 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 537 020 | 537 020 | 0 | 0 |
+| Total | 77 432 348 | 87 432 348 | 0 | 0 |
 <!-- /tableau -->
 
 L’internat est tout à la fois un lieu d’étude, d’éducation et de socialisation. Il répond à un enjeu social capital en réduisant les facteurs d’inégalité extrascolaires (l’environnement social, la situation familiale) qui peuvent peser sur la trajectoire scolaire des élèves, parfois de manière décisive. L’internat est un puissant vecteur de réduction des inégalités sociales et territoriales, tant à travers les conditions d’apprentissage et de vie qu’il offre aux élèves que par l’accès à une orientation choisie, puisqu’il permet aux élèves, notamment dans la voie professionnelle, d’accéder à des formations qui ne sont pas implantées à proximité de leur domicile.
@@ -6670,14 +6670,14 @@ Cette dotation intègre par ailleurs les crédits versés à une association d�
 <!-- tableau id=p199-t657 pages=199 -->
 06 – Actions éducatives complémentaires aux enseignements
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 185 870 830 | 185 870 830 | 0 |  | 0 |
-| › Dépenses d’intervention | 185 870 830 | 185 870 830 | 0 |  | 0 |
-| › Transferts aux entreprises | 71 871 785 | 71 871 785 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 46 166 030 | 46 166 030 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 67 833 015 | 67 833 015 | 0 |  | 0 |
-| Total | 185 870 830 | 185 870 830 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 185 870 830 | 185 870 830 | 0 | 0 |
+| › Dépenses d’intervention | 185 870 830 | 185 870 830 | 0 | 0 |
+| › Transferts aux entreprises | 71 871 785 | 71 871 785 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 46 166 030 | 46 166 030 | 0 | 0 |
+| › Transferts aux autres collectivités | 67 833 015 | 67 833 015 | 0 | 0 |
+| Total | 185 870 830 | 185 870 830 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 200 -->
@@ -6808,12 +6808,12 @@ Le pass Culture est le fruit d’un partenariat entre le ministère de l’Éduc
 <!-- tableau id=p204-t329 pages=204 -->
 07 – Scolarisation à 3 ans
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 45 207 989 | 45 207 989 | 0 |  | 0 |
-| › Dépenses d’intervention | 45 207 989 | 45 207 989 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 45 207 989 | 45 207 989 | 0 |  | 0 |
-| Total | 45 207 989 | 45 207 989 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 45 207 989 | 45 207 989 | 0 | 0 |
+| › Dépenses d’intervention | 45 207 989 | 45 207 989 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 45 207 989 | 45 207 989 | 0 | 0 |
+| Total | 45 207 989 | 45 207 989 | 0 | 0 |
 <!-- /tableau -->
 
 L’article 11 de la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance a instauré l’instruction obligatoire dès l’âge de trois ans. Cette extension de l’instruction obligatoire pour les enfants de trois à cinq ans constitue pour les communes une extension de compétences qui, en application des dispositions de l’article 72-2 de la Constitution, doit donner lieu à une attribution de ressources financières de la part de l’État.
@@ -8109,14 +8109,14 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p238-t213 pages=238 -->
 01 – Enseignement pré-élémentaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 605 729 727 | 605 729 727 | 0 |  | 0 |
-| › Dépenses de personnel | 605 729 727 | 605 729 727 | 0 |  | 0 |
-| › Rémunérations d’activité | 437 321 332 | 437 321 332 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 163 793 299 | 163 793 299 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 4 615 096 | 4 615 096 | 0 |  | 0 |
-| Total | 605 729 727 | 605 729 727 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 605 729 727 | 605 729 727 | 0 | 0 |
+| › Dépenses de personnel | 605 729 727 | 605 729 727 | 0 | 0 |
+| › Rémunérations d’activité | 437 321 332 | 437 321 332 | 0 | 0 |
+| › Cotisations et contributions sociales | 163 793 299 | 163 793 299 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 4 615 096 | 4 615 096 | 0 | 0 |
+| Total | 605 729 727 | 605 729 727 | 0 | 0 |
 <!-- /tableau -->
 
 La scolarisation pré-élémentaire concerne les enfants de moins de six ans (283 286 élèves à la rentrée 2022).
@@ -8159,14 +8159,14 @@ Champ : privé sous contrat, France métropolitaine + DROM y compris Mayotte.
 <!-- tableau id=p239-t574 pages=239 -->
 02 – Enseignement élémentaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 1 609 705 698 | 1 609 705 698 | 0 |  | 0 |
-| › Dépenses de personnel | 1 609 705 698 | 1 609 705 698 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 162 166 243 | 1 162 166 243 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 435 274 997 | 435 274 997 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 12 264 458 | 12 264 458 | 0 |  | 0 |
-| Total | 1 609 705 698 | 1 609 705 698 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 1 609 705 698 | 1 609 705 698 | 0 | 0 |
+| › Dépenses de personnel | 1 609 705 698 | 1 609 705 698 | 0 | 0 |
+| › Rémunérations d’activité | 1 162 166 243 | 1 162 166 243 | 0 | 0 |
+| › Cotisations et contributions sociales | 435 274 997 | 435 274 997 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 12 264 458 | 12 264 458 | 0 | 0 |
+| Total | 1 609 705 698 | 1 609 705 698 | 0 | 0 |
 <!-- /tableau -->
 
 L’école élémentaire privée sous contrat, qui correspond aux cinq années allant du CP au CM2, accueille 569 677 élèves de 6 à 11 ans, ayant presque tous suivi un cursus de trois ans à l’école maternelle.
@@ -8214,14 +8214,14 @@ Des moyens supplémentaires ont été alloués à l’enseignement public et, à
 <!-- tableau id=p241-t632 pages=241 -->
 03 – Enseignement en collège
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 2 269 594 296 | 2 269 594 296 | 0 |  | 0 |
-| › Dépenses de personnel | 2 269 594 296 | 2 269 594 296 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 638 588 892 | 1 638 588 892 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 613 713 211 | 613 713 211 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 17 292 193 | 17 292 193 | 0 |  | 0 |
-| Total | 2 269 594 296 | 2 269 594 296 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 2 269 594 296 | 2 269 594 296 | 0 | 0 |
+| › Dépenses de personnel | 2 269 594 296 | 2 269 594 296 | 0 | 0 |
+| › Rémunérations d’activité | 1 638 588 892 | 1 638 588 892 | 0 | 0 |
+| › Cotisations et contributions sociales | 613 713 211 | 613 713 211 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 17 292 193 | 17 292 193 | 0 | 0 |
+| Total | 2 269 594 296 | 2 269 594 296 | 0 | 0 |
 <!-- /tableau -->
 
 L’organisation des enseignements dans les classes de collège, définie par l’arrêté du 19 mai 2015 modifié, consiste à permettre à tous les élèves d’acquérir les savoirs fondamentaux et de développer les compétences indispensables à leur parcours de collégiens. Depuis la rentrée 2017, le cadre réglementaire de ces enseignements a été assoupli et l’offre scolaire enrichie selon les choix de chaque établissement pour mieux s’adapter aux profils de tous les élèves. Tous les élèves du collège bénéficient de 26 heures d’enseignements obligatoires auxquelles peuvent s’ajouter des enseignements facultatifs à l’initiative de l’établissement.
@@ -8330,14 +8330,14 @@ Champ : Effectifs d’élèves des divisions sous contrat des établissements pr
 <!-- tableau id=p245-t468 pages=245 -->
 04 – Enseignement général et technologique en lycée
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 1 512 648 765 | 1 512 648 765 | 0 |  | 0 |
-| › Dépenses de personnel | 1 512 648 765 | 1 512 648 765 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 092 093 625 | 1 092 093 625 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 409 030 166 | 409 030 166 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 11 524 974 | 11 524 974 | 0 |  | 0 |
-| Total | 1 512 648 765 | 1 512 648 765 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 1 512 648 765 | 1 512 648 765 | 0 | 0 |
+| › Dépenses de personnel | 1 512 648 765 | 1 512 648 765 | 0 | 0 |
+| › Rémunérations d’activité | 1 092 093 625 | 1 092 093 625 | 0 | 0 |
+| › Cotisations et contributions sociales | 409 030 166 | 409 030 166 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 11 524 974 | 11 524 974 | 0 | 0 |
+| Total | 1 512 648 765 | 1 512 648 765 | 0 | 0 |
 <!-- /tableau -->
 
 L’enseignement en lycée comprend deux voies de formation, générale et technologique, qui préparent aux baccalauréats généraux et aux baccalauréats technologiques en vue de poursuivre des études dans l’enseignement supérieur.
@@ -8423,17 +8423,17 @@ Champ : Effectifs des divisions sous contrat des établissements privés (France
 <!-- tableau id=p248-t172 pages=248 -->
 05 – Enseignement professionnel sous statut scolaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 62 594 111 | 62 594 111 | 0 |  | 0 |
-| › Dépenses d’intervention | 62 594 111 | 62 594 111 | 0 |  | 0 |
-| › Transferts aux ménages | 62 594 111 | 62 594 111 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 915 380 217 | 915 380 217 | 0 |  | 0 |
-| › Dépenses de personnel | 915 380 217 | 915 380 217 | 0 |  | 0 |
-| › Rémunérations d’activité | 660 881 047 | 660 881 047 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 247 524 826 | 247 524 826 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 6 974 344 | 6 974 344 | 0 |  | 0 |
-| Total | 977 974 328 | 977 974 328 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 62 594 111 | 62 594 111 | 0 | 0 |
+| › Dépenses d’intervention | 62 594 111 | 62 594 111 | 0 | 0 |
+| › Transferts aux ménages | 62 594 111 | 62 594 111 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 915 380 217 | 915 380 217 | 0 | 0 |
+| › Dépenses de personnel | 915 380 217 | 915 380 217 | 0 | 0 |
+| › Rémunérations d’activité | 660 881 047 | 660 881 047 | 0 | 0 |
+| › Cotisations et contributions sociales | 247 524 826 | 247 524 826 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 6 974 344 | 6 974 344 | 0 | 0 |
+| Total | 977 974 328 | 977 974 328 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe :
@@ -8528,14 +8528,14 @@ En 2025, le montant prévisionnel de la subvention qui sera versée à l’Agenc
 <!-- tableau id=p250-t546 pages=250 -->
 06 – Enseignement post-baccalauréat en lycée
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 307 684 675 | 307 684 675 | 0 |  | 0 |
-| › Dépenses de personnel | 307 684 675 | 307 684 675 | 0 |  | 0 |
-| › Rémunérations d’activité | 222 140 446 | 222 140 446 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 83 199 958 | 83 199 958 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 344 271 | 2 344 271 | 0 |  | 0 |
-| Total | 307 684 675 | 307 684 675 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 307 684 675 | 307 684 675 | 0 | 0 |
+| › Dépenses de personnel | 307 684 675 | 307 684 675 | 0 | 0 |
+| › Rémunérations d’activité | 222 140 446 | 222 140 446 | 0 | 0 |
+| › Cotisations et contributions sociales | 83 199 958 | 83 199 958 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 344 271 | 2 344 271 | 0 | 0 |
+| Total | 307 684 675 | 307 684 675 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits de rémunération des maîtres enseignant dans le cursus post-baccalauréat des lycées de l’enseignement privé sous contrat. Cela concerne 2 464 enseignants. Les structures pédagogiques et les programmes mis en œuvre dans l’enseignement privé sous contrat pour ce cursus sont les mêmes que dans l’enseignement public (cf. action 05 du programme 141 « Enseignement scolaire public du second degré »).
@@ -8579,14 +8579,14 @@ Champ : France métropolitaine+DOM, y compris Mayotte depuis la rentrée 2011.
 <!-- tableau id=p251-t588 pages=251 -->
 07 – Dispositifs spécifiques de scolarisation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 198 498 537 | 198 498 537 | 0 |  | 0 |
-| › Dépenses de personnel | 198 498 537 | 198 498 537 | 0 |  | 0 |
-| › Rémunérations d’activité | 143 310 854 | 143 310 854 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 53 675 309 | 53 675 309 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 512 374 | 1 512 374 | 0 |  | 0 |
-| Total | 198 498 537 | 198 498 537 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 198 498 537 | 198 498 537 | 0 | 0 |
+| › Dépenses de personnel | 198 498 537 | 198 498 537 | 0 | 0 |
+| › Rémunérations d’activité | 143 310 854 | 143 310 854 | 0 | 0 |
+| › Cotisations et contributions sociales | 53 675 309 | 53 675 309 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 512 374 | 1 512 374 | 0 | 0 |
+| Total | 198 498 537 | 198 498 537 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits de rémunération des maîtres participant aux dispositifs d’aides et d’accompagnement dont bénéficient les élèves identifiés par leurs besoins particuliers liés, selon les cas, à une situation de handicap ou de maladie, à des grandes difficultés d’apprentissage ou d’adaptation, à des décrochages scolaires, à l’absence de maîtrise de la langue de scolarisation, ou encore à une situation familiale ou sociale difficile.
@@ -8717,13 +8717,13 @@ La dotation pour 2025 s’élève à 4 456 180 €. Ces crédits, comparables à
 <!-- tableau id=p255-t365 pages=255 -->
 09 – Fonctionnement des établissements
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 736 682 251 | 736 682 251 | 0 |  | 0 |
-| › Dépenses d’intervention | 736 682 251 | 736 682 251 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 735 682 251 | 735 682 251 | 0 |  | 0 |
-| Total | 736 682 251 | 736 682 251 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 736 682 251 | 736 682 251 | 0 | 0 |
+| › Dépenses d’intervention | 736 682 251 | 736 682 251 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 1 000 000 | 1 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 735 682 251 | 735 682 251 | 0 | 0 |
+| Total | 736 682 251 | 736 682 251 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne les moyens financiers consacrés par l’État à l’organisation et aux actions scolaires des établissements privés sous contrat.
@@ -8841,19 +8841,19 @@ Le champ de ces conventions couvre l’ensemble de l’enseignement scolaire : l
 <!-- tableau id=p259-t172 pages=259 -->
 10 – Formation des personnels enseignants
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 34 938 795 | 34 938 795 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 544 359 | 1 544 359 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 544 359 | 1 544 359 | 0 |  | 0 |
-| › Dépenses d’intervention | 33 394 436 | 33 394 436 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 33 394 436 | 33 394 436 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 127 992 903 | 127 992 903 | 0 |  | 0 |
-| › Dépenses de personnel | 127 992 903 | 127 992 903 | 0 |  | 0 |
-| › Rémunérations d’activité | 92 407 594 | 92 407 594 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 34 610 122 | 34 610 122 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 975 187 | 975 187 | 0 |  | 0 |
-| Total | 162 931 698 | 162 931 698 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 34 938 795 | 34 938 795 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 544 359 | 1 544 359 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 544 359 | 1 544 359 | 0 | 0 |
+| › Dépenses d’intervention | 33 394 436 | 33 394 436 | 0 | 0 |
+| › Transferts aux autres collectivités | 33 394 436 | 33 394 436 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 127 992 903 | 127 992 903 | 0 | 0 |
+| › Dépenses de personnel | 127 992 903 | 127 992 903 | 0 | 0 |
+| › Rémunérations d’activité | 92 407 594 | 92 407 594 | 0 | 0 |
+| › Cotisations et contributions sociales | 34 610 122 | 34 610 122 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 975 187 | 975 187 | 0 | 0 |
+| Total | 162 931 698 | 162 931 698 | 0 | 0 |
 <!-- /tableau -->
 
 L’article L. 914-1 du code de l’éducation prévoit que les charges afférentes à la formation initiale et continue des maîtres de l’enseignement privé sont financées par l’État, aux mêmes niveaux et dans les mêmes limites que pour la formation initiale et continue des maîtres de l’enseignement public.
@@ -8890,14 +8890,14 @@ La dotation prévisionnelle au titre de la formation continue regroupée sous ce
 <!-- tableau id=p260-t661 pages=260 -->
 11 – Remplacement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 225 885 076 | 225 885 076 | 0 |  | 0 |
-| › Dépenses de personnel | 225 885 076 | 225 885 076 | 0 |  | 0 |
-| › Rémunérations d’activité | 163 083 233 | 163 083 233 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 61 080 809 | 61 080 809 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 721 034 | 1 721 034 | 0 |  | 0 |
-| Total | 225 885 076 | 225 885 076 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 225 885 076 | 225 885 076 | 0 | 0 |
+| › Dépenses de personnel | 225 885 076 | 225 885 076 | 0 | 0 |
+| › Rémunérations d’activité | 163 083 233 | 163 083 233 | 0 | 0 |
+| › Cotisations et contributions sociales | 61 080 809 | 61 080 809 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 721 034 | 1 721 034 | 0 | 0 |
+| Total | 225 885 076 | 225 885 076 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 261 -->
@@ -8926,17 +8926,17 @@ Par cette action, l’État tente de concilier deux impératifs :
 <!-- tableau id=p261-t512 pages=261 -->
 12 – Soutien
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 595 516 | 3 595 516 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 595 516 | 3 595 516 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 595 516 | 3 595 516 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 242 627 547 | 242 627 547 | 0 |  | 0 |
-| › Dépenses de personnel | 242 627 547 | 242 627 547 | 0 |  | 0 |
-| › Rémunérations d’activité | 175 170 868 | 175 170 868 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 65 608 083 | 65 608 083 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 848 596 | 1 848 596 | 0 |  | 0 |
-| Total | 246 223 063 | 246 223 063 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 595 516 | 3 595 516 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 595 516 | 3 595 516 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 595 516 | 3 595 516 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 242 627 547 | 242 627 547 | 0 | 0 |
+| › Dépenses de personnel | 242 627 547 | 242 627 547 | 0 | 0 |
+| › Rémunérations d’activité | 175 170 868 | 175 170 868 | 0 | 0 |
+| › Cotisations et contributions sociales | 65 608 083 | 65 608 083 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 848 596 | 1 848 596 | 0 | 0 |
+| Total | 246 223 063 | 246 223 063 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits relatifs aux prestations diverses versées à des enseignants :
@@ -10613,17 +10613,17 @@ L’enveloppe de 1,3 M€ est destinée à couvrir plus de 4 000 missions pour l
 <!-- tableau id=p305-t623 pages=305 -->
 03 – Communication
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 825 465 | 4 825 465 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 825 465 | 4 825 465 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 825 465 | 4 825 465 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 11 481 169 | 11 481 169 | 0 |  | 0 |
-| › Dépenses de personnel | 11 481 169 | 11 481 169 | 0 |  | 0 |
-| › Rémunérations d’activité | 7 019 151 | 7 019 151 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 4 160 141 | 4 160 141 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 301 877 | 301 877 | 0 |  | 0 |
-| Total | 16 306 634 | 16 306 634 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 825 465 | 4 825 465 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 825 465 | 4 825 465 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 825 465 | 4 825 465 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 11 481 169 | 11 481 169 | 0 | 0 |
+| › Dépenses de personnel | 11 481 169 | 11 481 169 | 0 | 0 |
+| › Rémunérations d’activité | 7 019 151 | 7 019 151 | 0 | 0 |
+| › Cotisations et contributions sociales | 4 160 141 | 4 160 141 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 301 877 | 301 877 | 0 | 0 |
+| Total | 16 306 634 | 16 306 634 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 306 -->
@@ -10656,17 +10656,17 @@ Les crédits dédiés à la communication du ministère s’élèvent à 4 825 4
 <!-- tableau id=p306-t482 pages=306 -->
 04 – Expertise juridique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 500 000 | 6 500 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 6 500 000 | 6 500 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 500 000 | 6 500 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 13 150 936 | 13 150 936 | 0 |  | 0 |
-| › Dépenses de personnel | 13 150 936 | 13 150 936 | 0 |  | 0 |
-| › Rémunérations d’activité | 8 039 983 | 8 039 983 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 4 765 172 | 4 765 172 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 345 781 | 345 781 | 0 |  | 0 |
-| Total | 19 650 936 | 19 650 936 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 500 000 | 6 500 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 6 500 000 | 6 500 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 500 000 | 6 500 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 13 150 936 | 13 150 936 | 0 | 0 |
+| › Dépenses de personnel | 13 150 936 | 13 150 936 | 0 | 0 |
+| › Rémunérations d’activité | 8 039 983 | 8 039 983 | 0 | 0 |
+| › Cotisations et contributions sociales | 4 765 172 | 4 765 172 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 345 781 | 345 781 | 0 | 0 |
+| Total | 19 650 936 | 19 650 936 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe :
@@ -10718,19 +10718,19 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 6 500 000 € en
 <!-- tableau id=p308-t172 pages=308 -->
 05 – Action internationale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 943 537 | 6 943 537 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 342 647 | 4 342 647 | 0 |  | 0 |
-| › Subventions pour charges de service public | 4 342 647 | 4 342 647 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 600 890 | 2 600 890 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 600 890 | 2 600 890 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 6 098 225 | 6 098 225 | 0 |  | 0 |
-| › Dépenses de personnel | 6 098 225 | 6 098 225 | 0 |  | 0 |
-| › Rémunérations d’activité | 3 728 223 | 3 728 223 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 2 209 660 | 2 209 660 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 160 342 | 160 342 | 0 |  | 0 |
-| Total | 13 041 762 | 13 041 762 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 943 537 | 6 943 537 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 342 647 | 4 342 647 | 0 | 0 |
+| › Subventions pour charges de service public | 4 342 647 | 4 342 647 | 0 | 0 |
+| › Dépenses d’intervention | 2 600 890 | 2 600 890 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 600 890 | 2 600 890 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 6 098 225 | 6 098 225 | 0 | 0 |
+| › Dépenses de personnel | 6 098 225 | 6 098 225 | 0 | 0 |
+| › Rémunérations d’activité | 3 728 223 | 3 728 223 | 0 | 0 |
+| › Cotisations et contributions sociales | 2 209 660 | 2 209 660 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 160 342 | 160 342 | 0 | 0 |
+| Total | 13 041 762 | 13 041 762 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe :
@@ -11065,14 +11065,14 @@ Cette mesure permet de compenser les coûts liés au transport interne (aérien 
 <!-- tableau id=p317-t428 pages=317 -->
 07 – Établissements d'appui de la politique éducative
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 151 442 114 | 151 442 114 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 150 087 264 | 150 087 264 | 0 |  | 0 |
-| › Subventions pour charges de service public | 150 087 264 | 150 087 264 | 0 |  | 0 |
-| › Dépenses d’investissement | 1 354 850 | 1 354 850 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 1 354 850 | 1 354 850 | 0 |  | 0 |
-| Total | 151 442 114 | 151 442 114 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 151 442 114 | 151 442 114 | 0 | 0 |
+| › Dépenses de fonctionnement | 150 087 264 | 150 087 264 | 0 | 0 |
+| › Subventions pour charges de service public | 150 087 264 | 150 087 264 | 0 | 0 |
+| › Dépenses d’investissement | 1 354 850 | 1 354 850 | 0 | 0 |
+| › Subventions pour charges d'investissement | 1 354 850 | 1 354 850 | 0 | 0 |
+| Total | 151 442 114 | 151 442 114 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe l’ensemble des subventions pour charges de service public versées aux établissements publics administratifs nationaux qui participent à la mise en œuvre de la politique éducative : d’une part, les établissements dont le programme 214 est chef de file, le Réseau de création et d’accompagnement pédagogiques (Réseau Canopé), le Centre national d’enseignement à distance (CNED), l’Office national d’information sur les enseignements et les professions (ONISEP), le Centre d’études et de recherches sur les qualifications (CEREQ), et d’autre part, l’Établissement public du palais de la Porte Dorée (EPPPD) qui est rattaché au programme 175 « Patrimoines » de la mission ministérielle « culture ».
@@ -11510,17 +11510,17 @@ La réalisation de ces opérations est prévue sur la période 2024-2028.
 <!-- tableau id=p329-t288 pages=329 -->
 09 – Certification
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 29 143 125 | 29 143 125 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 29 143 125 | 29 143 125 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 29 143 125 | 29 143 125 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 208 358 264 | 208 358 264 | 0 |  | 0 |
-| › Dépenses de personnel | 208 358 264 | 208 358 264 | 0 |  | 0 |
-| › Rémunérations d’activité | 127 382 337 | 127 382 337 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 75 497 517 | 75 497 517 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 5 478 410 | 5 478 410 | 0 |  | 0 |
-| Total | 237 501 389 | 237 501 389 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 29 143 125 | 29 143 125 | 0 | 0 |
+| › Dépenses de fonctionnement | 29 143 125 | 29 143 125 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 29 143 125 | 29 143 125 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 208 358 264 | 208 358 264 | 0 | 0 |
+| › Dépenses de personnel | 208 358 264 | 208 358 264 | 0 | 0 |
+| › Rémunérations d’activité | 127 382 337 | 127 382 337 | 0 | 0 |
+| › Cotisations et contributions sociales | 75 497 517 | 75 497 517 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 5 478 410 | 5 478 410 | 0 | 0 |
+| Total | 237 501 389 | 237 501 389 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits d’organisation des examens de l’enseignement général et technologique (brevet, baccalauréats général et technologique, brevet de technicien supérieur, etc.) et de l’enseignement professionnel (CAP, BEP, baccalauréat professionnel, etc.), ainsi que les indemnités de jury liées au déroulement de ces épreuves. Les principaux acteurs sont la direction générale de l’enseignement scolaire, la direction générale de l’enseignement supérieur et de l’insertion professionnelle, l’inspection générale de l’éducation, du sport et de la recherche, ainsi que les autorités déconcentrées chargées d’organiser les examens, notamment le service inter-académique des examens et concours (SIEC) pour les trois académies d’Île-de-France.
@@ -11543,12 +11543,12 @@ Les réformes pédagogiques, notamment concernant la voie professionnelle, ainsi
 <!-- tableau id=p330-t236 pages=330 -->
 10 – Transports scolaires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 322 845 | 3 322 845 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 322 845 | 3 322 845 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 3 322 845 | 3 322 845 | 0 |  | 0 |
-| Total | 3 322 845 | 3 322 845 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 322 845 | 3 322 845 | 0 | 0 |
+| › Dépenses d’intervention | 3 322 845 | 3 322 845 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 3 322 845 | 3 322 845 | 0 | 0 |
+| Total | 3 322 845 | 3 322 845 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits imputés sur cette action représentent la participation de l’État au financement des dépenses de transport scolaire (terrestre, aérien ou maritime) en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna.
@@ -11579,14 +11579,14 @@ Pour rappel, en 2023, le coût moyen par élève constaté est de 672 € pour l
 <!-- tableau id=p331-t186 pages=331 -->
 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 232 627 664 | 232 627 664 | 0 |  | 0 |
-| › Dépenses de personnel | 232 627 664 | 232 627 664 | 0 |  | 0 |
-| › Rémunérations d’activité | 142 219 727 | 142 219 727 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 84 291 406 | 84 291 406 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 6 116 531 | 6 116 531 | 0 |  | 0 |
-| Total | 232 627 664 | 232 627 664 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 232 627 664 | 232 627 664 | 0 | 0 |
+| › Dépenses de personnel | 232 627 664 | 232 627 664 | 0 | 0 |
+| › Rémunérations d’activité | 142 219 727 | 142 219 727 | 0 | 0 |
+| › Cotisations et contributions sociales | 84 291 406 | 84 291 406 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 6 116 531 | 6 116 531 | 0 | 0 |
+| Total | 232 627 664 | 232 627 664 | 0 | 0 |
 <!-- /tableau -->
 
 L’action « Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative » regroupe les crédits de rémunération des personnels affectés dans les directions de l’administration centrale et des services déconcentrés concourant aux politiques en faveur de la jeunesse et des sports. Une délégation régionale académique à la jeunesse, à l’engagement et aux sports (DRAJES) est créée dans chaque région académique (à l’exception de la Guyane), avec à leur tête un délégué. Un service départemental à la jeunesse, à l’engagement et aux sports est prévu dans chaque DSDEN. Le chef du service est le conseiller de l’inspecteur d’académie-directeur académique des services de l’éducation nationale (DASEN) en matière de jeunesse, d’engagement et de sports.
@@ -12790,20 +12790,20 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p366-t213 pages=366 -->
 01 – Mise en oeuvre de l'enseignement dans les établissements publics
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 43 003 701 | 43 003 701 | 0 |  | 0 |
-| › Dépenses d’intervention | 42 282 201 | 42 282 201 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 39 333 701 | 39 333 701 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 948 500 | 2 948 500 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 721 500 | 721 500 | 0 |  | 0 |
-| › Dotations en fonds propres | 721 500 | 721 500 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 822 320 953 | 822 320 953 | 0 |  | 0 |
-| › Dépenses de personnel | 822 320 953 | 822 320 953 | 0 |  | 0 |
-| › Rémunérations d’activité | 525 369 479 | 525 369 479 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 290 878 936 | 290 878 936 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 6 072 538 | 6 072 538 | 0 |  | 0 |
-| Total | 865 324 654 | 865 324 654 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 43 003 701 | 43 003 701 | 0 | 0 |
+| › Dépenses d’intervention | 42 282 201 | 42 282 201 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 39 333 701 | 39 333 701 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 948 500 | 2 948 500 | 0 | 0 |
+| › Dépenses d’opérations financières | 721 500 | 721 500 | 0 | 0 |
+| › Dotations en fonds propres | 721 500 | 721 500 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 822 320 953 | 822 320 953 | 0 | 0 |
+| › Dépenses de personnel | 822 320 953 | 822 320 953 | 0 | 0 |
+| › Rémunérations d’activité | 525 369 479 | 525 369 479 | 0 | 0 |
+| › Cotisations et contributions sociales | 290 878 936 | 290 878 936 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 6 072 538 | 6 072 538 | 0 | 0 |
+| Total | 865 324 654 | 865 324 654 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les moyens humains et financiers affectés à la mise en œuvre de la formation initiale scolaire dispensée dans les lycées publics d’enseignement général, technologique et professionnel agricole.
@@ -12896,17 +12896,17 @@ Les crédits alloués financent essentiellement la réparation des toitures, le 
 <!-- tableau id=p369-t302 pages=369 -->
 02 – Mise en oeuvre des enseignements dans les établissements privés
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 374 010 000 | 374 010 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 374 010 000 | 374 010 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 374 010 000 | 374 010 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 353 999 322 | 353 999 322 | 0 |  | 0 |
-| › Dépenses de personnel | 353 999 322 | 353 999 322 | 0 |  | 0 |
-| › Rémunérations d’activité | 226 165 269 | 226 165 269 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 125 219 898 | 125 219 898 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 614 155 | 2 614 155 | 0 |  | 0 |
-| Total | 728 009 322 | 728 009 322 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 374 010 000 | 374 010 000 | 0 | 0 |
+| › Dépenses d’intervention | 374 010 000 | 374 010 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 374 010 000 | 374 010 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 353 999 322 | 353 999 322 | 0 | 0 |
+| › Dépenses de personnel | 353 999 322 | 353 999 322 | 0 | 0 |
+| › Rémunérations d’activité | 226 165 269 | 226 165 269 | 0 | 0 |
+| › Cotisations et contributions sociales | 125 219 898 | 125 219 898 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 614 155 | 2 614 155 | 0 | 0 |
+| Total | 728 009 322 | 728 009 322 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe :
@@ -12964,13 +12964,13 @@ Les articles L. 813-10-2 et R. 813-56 à 59 du Code rural et de la pêche mariti
 <!-- tableau id=p371-t172 pages=371 -->
 03 – Aide sociale aux élèves et santé scolaire (enseignement public et privé)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 69 100 982 | 69 190 982 | 0 |  | 0 |
-| › Dépenses d’intervention | 69 100 982 | 69 190 982 | 0 |  | 0 |
-| › Transferts aux ménages | 47 023 030 | 47 113 030 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 22 077 952 | 22 077 952 | 0 |  | 0 |
-| Total | 69 100 982 | 69 190 982 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 69 100 982 | 69 190 982 | 0 | 0 |
+| › Dépenses d’intervention | 69 100 982 | 69 190 982 | 0 | 0 |
+| › Transferts aux ménages | 47 023 030 | 47 113 030 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 22 077 952 | 22 077 952 | 0 | 0 |
+| Total | 69 100 982 | 69 190 982 | 0 | 0 |
 <!-- /tableau -->
 
 ##### Bourses sur critères sociaux : AE 43 031 920 € CP 43 121 920 € en hors titre 2
@@ -13044,14 +13044,14 @@ Le montant estimé repose sur le nombre d’apprenants nécessitant un suivi mé
 <!-- tableau id=p373-t470 pages=373 -->
 04 – Mise en œuvre de l'enseignement agricole dans les territoires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 7 052 930 | 5 252 930 | 0 |  | 0 |
-| › Dépenses d’intervention | 7 052 930 | 5 252 930 | 0 |  | 0 |
-| › Transferts aux ménages | 758 187 | 758 187 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 1 237 543 | 1 237 543 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 5 057 200 | 3 257 200 | 0 |  | 0 |
-| Total | 7 052 930 | 5 252 930 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 7 052 930 | 5 252 930 | 0 | 0 |
+| › Dépenses d’intervention | 7 052 930 | 5 252 930 | 0 | 0 |
+| › Transferts aux ménages | 758 187 | 758 187 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 1 237 543 | 1 237 543 | 0 | 0 |
+| › Transferts aux autres collectivités | 5 057 200 | 3 257 200 | 0 | 0 |
+| Total | 7 052 930 | 5 252 930 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les moyens humains et financiers affectés à la mise en œuvre des missions confiées spécifiquement à l’enseignement agricole.
@@ -13166,15 +13166,15 @@ Dispositifs spécifiques pédagogiques et éducatifs : AE : 3 656 180 € CP : 1
 <!-- tableau id=p376-t612 pages=376 -->
 05 – Moyens communs à l'enseignement technique agricole (public et privé)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 63 365 246 | 63 275 246 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 10 970 417 | 10 970 417 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 10 970 417 | 10 970 417 | 0 |  | 0 |
-| › Dépenses d’intervention | 52 394 829 | 52 304 829 | 0 |  | 0 |
-| › Transferts aux ménages | 42 106 829 | 42 016 829 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 10 288 000 | 10 288 000 | 0 |  | 0 |
-| Total | 63 365 246 | 63 275 246 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 63 365 246 | 63 275 246 | 0 | 0 |
+| › Dépenses de fonctionnement | 10 970 417 | 10 970 417 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 10 970 417 | 10 970 417 | 0 | 0 |
+| › Dépenses d’intervention | 52 394 829 | 52 304 829 | 0 | 0 |
+| › Transferts aux ménages | 42 106 829 | 42 016 829 | 0 | 0 |
+| › Transferts aux autres collectivités | 10 288 000 | 10 288 000 | 0 | 0 |
+| Total | 63 365 246 | 63 275 246 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action commune à l’enseignement public et privé regroupe les moyens affectés à l’organisation des examens, à la délivrance des diplômes et au fonctionnement de l’Inspection de l’enseignement agricole.

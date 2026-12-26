@@ -503,22 +503,22 @@ Les dépenses d’intervention constituent l’essentiel des crédits de la miss
 <!-- tableau id=p023-t194 pages=23 -->
 Tableau n° 3 :  catégorisation des dépenses d’intervention en 2015
 
-| En M€ | 2015 à périmètre courant | 2015 à périmètre courant |
-| --- | --- | --- |
-| Dépenses de guichet |  |  |
-| P109 - Subvention de l’Etat au FNAL |  | 10 743,12 |
-| P177 - Hébergement et logement adapté |  | 834,77 |
-| Autres dépenses |  | 161,83 |
-| Total dépenses de guichet |  | 11 739,72 |
-| Dépenses discrétionnaires |  |  |
-| P135 - Aides à la pierre |  | 301,28 |
-| Autres dépenses |  | 59,95 |
-| Total dépenses discrétionnaires |  | 361,23 |
-| Dotations réglementées |  |  |
-| P177 - Centres d'hébergement et de réinsertion sociale |  | 636,81 |
-| Autres dépenses |  | 2,52 |
-| Total dotations réglementées |  | 639,33 |
-| Total dépenses d’intervention |  | 12 740,28 |
+| En M€ | 2015 à périmètre courant |
+| --- | --- |
+| Dépenses de guichet |  |
+| P109 - Subvention de l’Etat au FNAL | 10 743,12 |
+| P177 - Hébergement et logement adapté | 834,77 |
+| Autres dépenses | 161,83 |
+| Total dépenses de guichet | 11 739,72 |
+| Dépenses discrétionnaires |  |
+| P135 - Aides à la pierre | 301,28 |
+| Autres dépenses | 59,95 |
+| Total dépenses discrétionnaires | 361,23 |
+| Dotations réglementées |  |
+| P177 - Centres d'hébergement et de réinsertion sociale | 636,81 |
+| Autres dépenses | 2,52 |
+| Total dotations réglementées | 639,33 |
+| Total dépenses d’intervention | 12 740,28 |
 <!-- /tableau -->
 
 Source : DHUP, DGCS, retraitement Cour des comptes

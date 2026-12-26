@@ -1299,12 +1299,12 @@ Aucun CP n’est proposé pour cette action en 2025.
 <!-- tableau id=p046-t172 pages=46 -->
 ACTION 02 – Fonds national post-maturation "Frontier venture"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 100 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 0 | 100 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 0 | 100 000 000 | 0 |  | 0 |
-| Total | 0 | 100 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 100 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 0 | 100 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 0 | 100 000 000 | 0 | 0 |
+| Total | 0 | 100 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action, encadrée par la convention du 28 décembre 2017 modifiée entre l’État et Bpifrance, est dotée de 500 M€ en crédits de fonctionnement qui transitent par le compte d’affectation spéciale « Participations financières de l’État ».
@@ -1323,14 +1323,14 @@ Au 30 juin 2024, sur une enveloppe totale de 500 M€, 305 M€ avaient été en
 <!-- tableau id=p047-t172 pages=47 -->
 ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 115 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 0 | 100 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 0 | 100 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 15 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 0 | 15 000 000 | 0 |  | 0 |
-| Total | 0 | 115 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 115 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 0 | 100 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 0 | 100 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 15 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 0 | 15 000 000 | 0 | 0 |
+| Total | 0 | 115 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action, initialement dotée de 1 500 M€ (1 779,8 M€ après redéploiements), comporte trois volets : territoires d’innovation, démonstrateurs et nucléaire de demain. Elle est encadrée respectivement par la convention du 10 mai 2017 modifiée entre l’État et la Caisse des dépôts et consignations relative au volet « Territoires d’innovation de grande ambition », la convention du 29 décembre 2017 entre l’État et l’Agence de l’environnement et de la maîtrise de l’énergie relative au volet « Démonstrateurs » et la convention du 29 décembre 2017 entre l’État et l’Agence nationale de la recherche relative au volet « Nucléaire de demain ».
@@ -1411,14 +1411,14 @@ Au 30 juin 2024, 27,75 M€ avaient été engagés et 16 M€ décaissés sur l�
 <!-- tableau id=p050-t341 pages=50 -->
 ACTION 05 – Accélération du développement des écosystèmes d'innovation performants
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 28 200 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 23 200 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 23 200 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 0 | 5 000 000 | 0 |  | 0 |
-| › Prêts et avances | 0 | 5 000 000 | 0 |  | 0 |
-| Total | 0 | 28 200 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 28 200 000 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 23 200 000 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 23 200 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 0 | 5 000 000 | 0 | 0 |
+| › Prêts et avances | 0 | 5 000 000 | 0 | 0 |
+| Total | 0 | 28 200 000 | 0 | 0 |
 <!-- /tableau -->
 
 Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage du laboratoire de recherche à la commercialisation en continuant à alimenter les écosystèmes performants par des financements réguliers compétitifs alloués à des projets ambitieux. Cette action dotée de 960 M€ après redéploiements, est constituée de 4 volets, pilotés par 3 opérateurs du PIA 3. 1. Le volet « Accélération des SATT », régi par l’avenant n° 6 du 28 décembre 2017 à la convention du 29 juillet 2010 entre l’État et l’ANR relative à l’action « Fonds national de valorisation ». En 2022, à la suite des résultats de l’AAP dédié, 182,7 M€ ont été octroyés par décision du Premier ministre afin de permettre à 12 SATT de poursuivre leur autonomisation financière progressive après échéance du PIA 1 et de mener à bien leur mission de valorisation des inventions issues des laboratoires de recherche (maturation, transfert, prestations…). 135 M€ ont été décaissés au 30 juin 2024.
@@ -1781,14 +1781,14 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 <!-- tableau id=p063-t213 pages=63 -->
 ACTION 01 – Soutien à l'innovation collaborative
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 71 500 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 35 750 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 35 750 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 0 | 35 750 000 | 0 |  | 0 |
-| › Prêts et avances | 0 | 35 750 000 | 0 |  | 0 |
-| Total | 0 | 71 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 71 500 000 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 35 750 000 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 35 750 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 0 | 35 750 000 | 0 | 0 |
+| › Prêts et avances | 0 | 35 750 000 | 0 | 0 |
+| Total | 0 | 71 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’innovation collaborative, facteur déterminant de croissance et compétitivité, a un rôle important dans l’action du PIA dans le domaine de l’industrie, élargi aux services. En 2017, Premier ministre a affecté les crédits de l’action « Soutien à l’innovation collaborative » à l’action « Projets de recherche et développement structurants des pôles de compétitivité » (PSPC) des PIA 1 et 2 qui poursuit les mêmes objectifs et qui est encadrée par la convention du 13 octobre 2010 modifiée entre l’État et l’EPIC Bpifrance. A la suite des redéploiements opérés en 2018, l’enveloppe de l’action a été portée à 600 M€ (300 M€ en subventions et 300 M€ en avances remboursables).
@@ -1966,12 +1966,12 @@ Au 30 juin 2024, le MC3 a souscrit 586 M€ dans 22 fonds. Il est totalement eng
 <!-- tableau id=p069-t249 pages=69 -->
 ACTION 09 – Grands défis
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 100 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 0 | 100 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 0 | 100 000 000 | 0 |  | 0 |
-| Total | 0 | 100 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 100 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 0 | 100 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 0 | 100 000 000 | 0 | 0 |
+| Total | 0 | 100 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action « Grands défis » est à présent dotée de deux volets :
@@ -2412,13 +2412,13 @@ Les PEPR sont mis en œuvre à 2 niveaux :
 <!-- tableau id=p083-t491 pages=83 -->
 ACTION 02 – Maturation de technologies, R&D, valorisation de la recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 114 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 114 000 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 64 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 0 | 50 000 000 | 0 |  | 0 |
-| Total | 0 | 114 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 114 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 114 000 000 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 64 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 0 | 50 000 000 | 0 | 0 |
+| Total | 0 | 114 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action, dotée initialement dotée d’1,5 Md€, a été portée à 3 Md€ dans le cadre de France 2030. Elle est encadrée par la convention du 2 juin 2021 entre l’État, l’Agence nationale de la recherche, l’ADEME, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Maturation de technologies, R&D partenariale, valorisation de la recherche et transfert de technologies »). Elle a pour objet de soutenir :
@@ -2612,12 +2612,12 @@ Enfin, deux délégations de gestion, avec l’ANSSI et la DGA, sont en vigueur 
 <!-- tableau id=p088-t236 pages=88 -->
 ACTION 05 – Accélération de la croissance (fonds propres)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 810 005 899 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 0 | 810 005 899 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 0 | 810 005 899 | 0 |  | 0 |
-| Total | 0 | 810 005 899 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 810 005 899 | 0 | 0 |
+| › Dépenses de fonctionnement | 0 | 810 005 899 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 0 | 810 005 899 | 0 | 0 |
+| Total | 0 | 810 005 899 | 0 | 0 |
 <!-- /tableau -->
 
 Des investissements en fonds propres à hauteur de 2,5 Md€ viennent compléter les instruments subventionnels sur l’aval de chaîne. Les fonds propres du PIA sont souscrits par tranche et transitent par le compte d’affectation spéciale « participations financières de l’État ». Avec France 2030, l’enveloppe a été portée à 3,5 Md€. Elle se compose des instruments suivants :
@@ -3114,12 +3114,12 @@ Au total, les CP demandés au titre de l’action « Aides à l’innovation « 
 <!-- tableau id=p107-t658 pages=107 -->
 ACTION 03 – Aides à l’innovation « bottom-up » (fonds propres)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 195 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 0 | 195 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 0 | 195 000 000 | 0 |  | 0 |
-| Total | 0 | 195 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 195 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 0 | 195 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 0 | 195 000 000 | 0 | 0 |
+| Total | 0 | 195 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 03 « Aides à l’innovation « bottom-up » (fonds propres) a été créée en 2022 : elle permettra de soutenir la croissance de start-ups à tous les stades de leur développement et d’apporter un financement en fonds propres aux projets d’accélération des implantations de start-ups. Elle est dotée de 3 Md€.

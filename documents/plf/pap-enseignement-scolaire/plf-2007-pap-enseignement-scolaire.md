@@ -123,15 +123,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme |  | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement scolaire public du premier degré |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 16 132 574 728 |  | 16 132 574 728 |  | 334 024 |  |
-| Enseignement scolaire public du second degré |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 27 895 918 734 |  | 27 895 918 734 |  | 472 457 |  |
-| Vie de l’élève |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 5 332 700 986 |  | 5 332 700 986 |  | 104 062 |  |
-| Enseignement privé du premier et du second degrés |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 6 837 072 116 |  | 6 837 072 116 |  | 131 291 |  |
-| Soutien de la politique de l’éducation nationale |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 2 083 256 546 |  | 2 081 183 593 |  | 27 639 |  |
-|  | Enseignement technique agricole |  | Ministre de l’agriculture et de la pêche |  | 1 585 559 218 |  | 1 280 059 218 |  | 18 047 |
-|  | Totaux |  |  |  | 59 867 082 328 |  | 59 559 509 375 |  | 1 087 520 |
+| Programme |  | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement scolaire public du premier degré |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 16 132 574 728 |  | 16 132 574 728 |  | 334 024 |  |
+| Enseignement scolaire public du second degré |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 27 895 918 734 |  | 27 895 918 734 |  | 472 457 |  |
+| Vie de l’élève |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 5 332 700 986 |  | 5 332 700 986 |  | 104 062 |  |
+| Enseignement privé du premier et du second degrés |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 6 837 072 116 |  | 6 837 072 116 |  | 131 291 |  |
+| Soutien de la politique de l’éducation nationale |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 2 083 256 546 |  | 2 081 183 593 |  | 27 639 |  |
+|  | Enseignement technique agricole | Ministre de l’agriculture et de la pêche |  | 1 585 559 218 |  | 1 280 059 218 |  | 18 047 |
+|  | Totaux |  |  | 59 867 082 328 |  | 59 559 509 375 |  | 1 087 520 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

@@ -4827,10 +4827,10 @@ Tableau relatif au coût de revient de l’heure
 <!-- tableau id=p139-t707 pages=139 -->
 de formation en 2015 et 2016
 
-| Années 2015-2016 Nombre de jours | Jours 2015 2016 | Jours 2015 2016 | Jours 2015 2016 | Variation 2016/2015 |
-| --- | --- | --- | --- | --- |
-| Formation | 11,48 |  | 11,00 | -4,2% |
-| Formation ouverte à distance | 5,25 |  | 2,98 | -43,2% |
+| Années 2015-2016 Nombre de jours | Jours 2015 2016 | Jours 2015 2016 | Variation 2016/2015 |
+| --- | --- | --- | --- |
+| Formation | 11,48 | 11,00 | -4,2% |
+| Formation ouverte à distance | 5,25 | 2,98 | -43,2% |
 <!-- /tableau -->
 
 [^1]: [1] Le coût de revient est un coût complet économique national.

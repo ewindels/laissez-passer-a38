@@ -944,22 +944,22 @@ Au total en 2022, 1,35 Md€ ont été dépensés en CP pour répondre à la cri
 <!-- tableau id=p037-t227 pages=37 -->
 Tableau n° 7 : dispositifs de crise hors COVID en 2021 et 2022 (en M€)
 
-| Type de crise | Type de crise | Enveloppe | Enveloppe | CP exécutés › 2021 | CP exécutés › 2022 |
-| --- | --- | --- | --- | --- | --- |
-|  | Crises de la grippe aviaire |  | 1 100 | 52 | 378 |
-| › | Crise 2020/2021 |  | 178 | 52 | 67 |
-| › | Crise 2021/2022 |  | 922 | 0 | 311 |
-|  | Épisodes de gel de printemps |  | 707 | 69 | 184 |
-| › | Gel 4 au 14 avril 2021 |  | 557 | 69 | 143 |
-| › | Gel d’avril 2022 |  | 150 | 0 | 41 |
-|  | Plans de résilience |  | 586 | 0 | 542 |
-| › | Plan de résilience Ukraine |  | 548 | 0 | 532 |
-| › | Plan de résilience économique et social |  | 38 | 0 | 9 |
-|  | Autres |  | 392 | 1,5 | 243,5 |
-| › | Crise porcine |  | 270 | 0 | 215 |
-| › | Conséquences chlordécone |  | 1,5 | 1,5 | 0 |
-| › | Conséquences Brexit |  | 120 | 0 | 28,5 |
-|  | Total |  | 2 785 | 122,5 | 1 347,5 |
+| Type de crise | Type de crise | Enveloppe | CP exécutés › 2021 | CP exécutés › 2022 |
+| --- | --- | --- | --- | --- |
+|  | Crises de la grippe aviaire | 1 100 | 52 | 378 |
+| › | Crise 2020/2021 | 178 | 52 | 67 |
+| › | Crise 2021/2022 | 922 | 0 | 311 |
+|  | Épisodes de gel de printemps | 707 | 69 | 184 |
+| › | Gel 4 au 14 avril 2021 | 557 | 69 | 143 |
+| › | Gel d’avril 2022 | 150 | 0 | 41 |
+|  | Plans de résilience | 586 | 0 | 542 |
+| › | Plan de résilience Ukraine | 548 | 0 | 532 |
+| › | Plan de résilience économique et social | 38 | 0 | 9 |
+|  | Autres | 392 | 1,5 | 243,5 |
+| › | Crise porcine | 270 | 0 | 215 |
+| › | Conséquences chlordécone | 1,5 | 1,5 | 0 |
+| › | Conséquences Brexit | 120 | 0 | 28,5 |
+|  | Total | 2 785 | 122,5 | 1 347,5 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après CBCM

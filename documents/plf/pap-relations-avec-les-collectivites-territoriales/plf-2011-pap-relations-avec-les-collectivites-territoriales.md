@@ -2231,9 +2231,9 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 <!-- tableau id=p100-t701 pages=100 -->
 (du point de vue du citoyen)
 
-|  | Unité | 2005 Réalisation | 2006 Réalisation | 2008 Réalisation | 2009 Réalisation | 2009 Réalisation | 2010 Prévision | 2010 Réalisation | 2011 Cible |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions | % | -45,91 | -45,2 | -41,48 | -39,94 |  | -54 |  | -54 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2008 Réalisation | 2009 Réalisation | 2010 Prévision | 2010 Réalisation | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions | % | -45,91 | -45,2 | -41,48 | -39,94 | -54 |  | -54 |
 <!-- /tableau -->
 
 <!-- p. 101 -->

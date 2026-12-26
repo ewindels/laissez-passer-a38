@@ -2943,20 +2943,20 @@ Avertissement
 <!-- tableau id=p081-t174 pages=81 unite="(en milliers d’euros)" -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination |  | Personnel | Personnel | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision Consommation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  | 48 681 |  |  | 21 416 |  |  | 3 900 |  | 4 423 |  | 78 420 |
-| CONSOLIDATION DES EMPLOIS | DE | 49 401 L’OPÉRATEUR |  |  |  |  | 21 230 |  |  | 3 683 |  | 5 221 |  | 79 535 |
-|  |  |  | Réalisation 2012 |  |  |  | (1) | Prévision 2013 (2) |  |  |  | Réalisation 2013 |  |  |
-|  |  |  |  | ETP |  | ETPT |  |  | ETP | ETPT |  | ETP | ETPT |  |
-| › Emplois rémunérés par l'opérateur : |  |  |  | 930 |  |  |  |  | 940 |  |  | 928 |  |  |
-| ›› - sous plafond |  |  |  | 927 |  |  |  |  | 938 |  |  | 890 |  |  |
-| ›› - hors plafond |  |  |  | 3 |  |  |  |  | 2 |  |  | 38 |  |  |
-| › dont contrats aidés |  |  |  |  |  |  |  |  |  |  |  | 35 |  |  |
-| › Autres emplois en fonction dans l’opérateur : |  |  |  |  |  |  | 15 |  |  | 14 |  |  | 15 |  |
-| ›› - rémunérés par l'État par d’autres programmes |  |  |  |  |  |  | 10 |  |  | 10 |  |  | 10 |  |
-| ›› - rémunérés par d'autres collectivités ou organismes |  |  |  |  |  |  | 5 |  |  | 4 |  |  | 5 |  |
+| Destination |  | Personnel | Personnel | Personnel | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Prévision Consommation |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 48 681 |  | 21 416 |  |  | 3 900 | 4 423 |  | 78 420 |
+| CONSOLIDATION DES EMPLOIS | DE | 49 401 L’OPÉRATEUR |  |  |  | 21 230 |  |  | 3 683 | 5 221 |  | 79 535 |
+|  |  |  | Réalisation 2012 |  |  | (1) | Prévision 2013 (2) |  |  | Réalisation 2013 |  |  |
+|  |  |  |  | ETP | ETPT |  |  | ETP | ETPT | ETP | ETPT |  |
+| › Emplois rémunérés par l'opérateur : |  |  |  | 930 |  |  |  | 940 |  | 928 |  |  |
+| ›› - sous plafond |  |  |  | 927 |  |  |  | 938 |  | 890 |  |  |
+| ›› - hors plafond |  |  |  | 3 |  |  |  | 2 |  | 38 |  |  |
+| › dont contrats aidés |  |  |  |  |  |  |  |  |  | 35 |  |  |
+| › Autres emplois en fonction dans l’opérateur : |  |  |  |  |  | 15 |  |  | 14 |  | 15 |  |
+| ›› - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 10 |  |  | 10 |  | 10 |  |
+| ›› - rémunérés par d'autres collectivités ou organismes |  |  |  |  |  | 5 |  |  | 4 |  | 5 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. L'IFCE a réalisé en 2013 37 suppressions de postes. Compte tenu de la prise en compte dans la budgétisation d'une l'avance de 29 ETP réalisée en 2012, l'IFCE a réalisé 16 suppressions de postes de plus que prévu dans son budget initial en raison d'un rythme de départs lié aux réorganisations plus rapide que prévu. INAO - INSTITUT NATIONAL DE L’ORIGINE ET DE LA QUALITÉ

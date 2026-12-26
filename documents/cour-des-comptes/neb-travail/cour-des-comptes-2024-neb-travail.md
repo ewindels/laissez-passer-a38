@@ -738,9 +738,9 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 La direction du budget indique que la ventilation du décret d’annulation - en retenant une vision dépense - représente un effort supplémentaire de 2,87 M€ en AE et 1,64 M€ en CP par rapport à la programmation initiale du ministère, réserve de précaution incluse.
 
 <!-- tableau id=p033-t163 pages=33 -->
-| Dspositifs ANSES ANACT FACT Action 1 - Santé et sécurité au travail Formation des conseillers prud'hommes Défenseur syndical Action 2 - Qualité et effectivité du droit Représentativités syndicale et patronale Action 3 - Dialogue social et démocratie sociale TOTAL PROGRAMME 111 | Mesures d'économie AE CP 130 490 130 490 228 939 228 939 1 080 000 1 080 000 1 439 429 1 439 429 1 332 403 1 332 403 100 000 100 000 1 432 403 1 432 403 -1 230 596 0 -1 230 596 2 871 832 1 641 236 | Mesures d'économie AE CP 130 490 130 490 228 939 228 939 1 080 000 1 080 000 1 439 429 1 439 429 1 332 403 1 332 403 100 000 100 000 1 432 403 1 432 403 -1 230 596 0 -1 230 596 2 871 832 1 641 236 |
-| --- | --- | --- |
-|  |  | 100 000 1 432 403 -1 230 596 -1 230 596 1 641 236 |
+| Dspositifs ANSES ANACT FACT Action 1 - Santé et sécurité au travail Formation des conseillers prud'hommes Défenseur syndical Action 2 - Qualité et effectivité du droit Représentativités syndicale et patronale Action 3 - Dialogue social et démocratie sociale TOTAL PROGRAMME 111 | Mesures d'économie AE CP 130 490 130 490 228 939 228 939 1 080 000 1 080 000 1 439 429 1 439 429 1 332 403 1 332 403 100 000 100 000 1 432 403 1 432 403 -1 230 596 0 -1 230 596 2 871 832 1 641 236 |
+| --- | --- |
+|  | 100 000 1 432 403 -1 230 596 -1 230 596 1 641 236 |
 <!-- /tableau -->
 
 Source : CBCM

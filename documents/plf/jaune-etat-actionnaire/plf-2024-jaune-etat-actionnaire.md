@@ -913,17 +913,17 @@ Le soutien de long terme de l’État actionnaire a été particulièrement util
 <!-- tableau id=p033-t147 pages=33 -->
 Figure  6. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE (au 30 juin 2022)
 
-| SNCF | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 3 | Notation de crédit finale Aa3 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 3 | Notation de crédit finale AA- |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Groupe La Poste | BBB | 4 |  | A+ | - | - | - | BBB+ | 3 | A+ |
-| EDF | BB- | 4 |  | BBB | Ba1 | 3 | Baa1 | BBB- | 2 | BBB+ |
-| Orano | BB- | 3 |  | BBB- | - | - | - | - | - | - |
-| ADP | A- | 1 |  | A | - | - | - | BBB+ | - | BBB+ |
-| Airbus | A | - |  | A | A3 | 1 | A2 | A- | - | A- |
-| Thales | A- | - |  | A- | Baa1 | 2 | A2 | - | - | - |
-| Orange | BBB+ | - |  | BBB+ | Baa2 | 1 | Baa1 | BBB+ | - | BBB+ |
-| RATP | - | - |  | - | Aa2 | Même notation que l’État français | Aa2 | AA- | 4 | AA- |
-| Bpifrance | - | - |  | - | Aa2 | Même notation que l’État français | Aa2 | AA- | Même notation que l’État français | AA- |
+| SNCF | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 3 | Notation de crédit finale Aa3 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 3 | Notation de crédit finale AA- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Groupe La Poste | BBB | 4 | A+ | - | - | - | BBB+ | 3 | A+ |
+| EDF | BB- | 4 | BBB | Ba1 | 3 | Baa1 | BBB- | 2 | BBB+ |
+| Orano | BB- | 3 | BBB- | - | - | - | - | - | - |
+| ADP | A- | 1 | A | - | - | - | BBB+ | - | BBB+ |
+| Airbus | A | - | A | A3 | 1 | A2 | A- | - | A- |
+| Thales | A- | - | A- | Baa1 | 2 | A2 | - | - | - |
+| Orange | BBB+ | - | BBB+ | Baa2 | 1 | Baa1 | BBB+ | - | BBB+ |
+| RATP | - | - | - | Aa2 | Même notation que l’État français | Aa2 | AA- | 4 | AA- |
+| Bpifrance | - | - | - | Aa2 | Même notation que l’État français | Aa2 | AA- | Même notation que l’État français | AA- |
 <!-- /tableau -->
 
 * A noter que les critères pour accorder le soutien de l’État varient en fonction des agences, expliquant ainsi des différences notables entre les participations de l’APE.
@@ -4044,18 +4044,18 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- tableau id=p126-t537 pages=126 -->
-| Entreprises | Taux de féminisation des administrateurs | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
-| --- | --- | --- | --- | --- |
-| AIRBUS |  | 33 % | Non applicable | Droit NL |
-| › ADP |  | 42 % | AG 2017 | code de commerce 40 % |
-| › AIR FRANCE-KLM |  | 47 % | AG 2017 | code de commerce 40 % |
-| › ERAMET |  | 41 % | AG 2017 | code de commerce 40 % |
-| › ENGIE |  | 55 % | AG 2017 | code de commerce 40 % |
-| › FDJ |  | 50 % | AG 2017 | code de commerce 40 % |
-| › ORANGE |  | 42 % | AG 2017 | code de commerce 40 % |
-| › RENAULT |  | 33 % | AG 2017 | code de commerce 40 % |
-| › SAFRAN |  | 42 % | AG 2017 | code de commerce 40 % |
-| › THALES |  | 43 % | AG 2017 | code de commerce 40 % |
+| Entreprises | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
+| --- | --- | --- | --- |
+| AIRBUS | 33 % | Non applicable | Droit NL |
+| › ADP | 42 % | AG 2017 | code de commerce 40 % |
+| › AIR FRANCE-KLM | 47 % | AG 2017 | code de commerce 40 % |
+| › ERAMET | 41 % | AG 2017 | code de commerce 40 % |
+| › ENGIE | 55 % | AG 2017 | code de commerce 40 % |
+| › FDJ | 50 % | AG 2017 | code de commerce 40 % |
+| › ORANGE | 42 % | AG 2017 | code de commerce 40 % |
+| › RENAULT | 33 % | AG 2017 | code de commerce 40 % |
+| › SAFRAN | 42 % | AG 2017 | code de commerce 40 % |
+| › THALES | 43 % | AG 2017 | code de commerce 40 % |
 <!-- /tableau -->
 
 <!-- p. 127 -->

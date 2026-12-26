@@ -1687,32 +1687,32 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t071 pages=81 -->
-| Principale caractéristique / différence avec le système français |  | L’alternance est une filière | Comme pour l'Allemagne l'alternance fortement institutionnalisée du point de vue de son insertion dans le système éducatif, et au niveau de l’implication des partenaires sociaux dans la régulation de la formation en entreprise. | Comme pour l'Allemagne l'alternance fortement institutionnalisée du point de vue de son insertion dans le système éducatif, et au niveau de l’implication des partenaires sociaux dans la régulation de la formation en entreprise. | Système d'apprentissage accessible dans le cadre de la Formation professionnelle continue, marqué par un haut degré de flexibilité. | Système d'apprentissage accessible dans le cadre de la Formation professionnelle continue, marqué par un haut degré de flexibilité. |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  | à part entière du système éducatif fortement segmenté, et la plupart du temps la seule voie d’accès à certains métiers qualifiés. |  |  |  |  |
-|  |  | En 2012, la moitié des entreprises accréditées à proposer des formations dans le cadre du système dual ont accueilli un apprenti (38 % des petites entreprises concernées, 87 |  |  |  |  |
-|  |  | % des moyennes entreprises et la quasi-totalité des grandes entreprises). |  |  |  |  |
-| › Modalité de l’alternance | Système dual Accès à partir de 15 ans, pas de limite d'âge |  |  | Système dual | Système combinant une formation de base en centre d'apprentissage (12 parcours de base existent), suivie d'un parcours principal en alternance (125 parcours principaux existent). Accès aux jeunes à partir de 16 ans, sans limite d'âge. |  |
-| ›› |  |  |  | Entrée possible à partir de |  |  |
-| ››› |  |  |  | 15 ans, à l'issue du cursus scolaire obligatoire initial |  |  |
-| ››› |  |  |  | (de 9 années). |  |  |
-| ››› |  |  |  | Pas de restriction d'âge en entrée |  |  |
-| ››› |  |  |  | Le terme "apprentissage" est utilisé uniquement dans le cadre de la formation professionnelle initiale en alternance (80 |  |  |
-| ››› |  |  |  | % en entreprise, et 20 % en établissement d'enseignement professionnel) |  |  |
-| ››› Gouvernance |  | État / Landër / Partenaires |  | État / Landër / Partenaires | État / Partenaires sociaux |  |
-| ››› |  | sociaux |  | sociaux |  |  |
-| ››› État |  | Loi de 1969 sur la |  | Ministère de l'économie, |  | Le parlement définit la |
-| ››› |  | formation professionnelle |  | Ministère de l'éducation |  | structure générale de l'EFP. Le |
-| ››› |  | (BbiG) |  | L'ensemble des cursus en |  | ministère de l'éducation |
-| ››› |  | Au niveau fédéral, l'État |  | apprentissage sont soumis |  | supervise le Conseil de la |
-| ››› |  | définit les standards et |  | à des régulations à |  | formation professionnelle ainsi |
-| ››› |  | règles applicables en |  | l'échelle nationale, et |  | que des Comités de |
-| ››› |  | matière de formation. |  | préparent à des |  | développement (chargés d'une |
-| ››› |  | Les référentiels de |  | qualifications reconnues |  | mission de prospective pour |
-| ››› |  | formation sont élaborés et |  | et identiques à l'échelle |  | permettre une réactivité des |
-| ››› |  | actualisés au sein de |  | nationale. |  | programmes d'EFP en fonction |
-| ›› |  | l’institut fédéral de la |  | Le ministère de |  | des métiers émergents, et |
-| ›› |  | formation professionnelle |  | l'éducation est le principal |  | auxquels participe également le |
+| Principale caractéristique / différence avec le système français |  | L’alternance est une filière | Comme pour l'Allemagne l'alternance fortement institutionnalisée du point de vue de son insertion dans le système éducatif, et au niveau de l’implication des partenaires sociaux dans la régulation de la formation en entreprise. | Système d'apprentissage accessible dans le cadre de la Formation professionnelle continue, marqué par un haut degré de flexibilité. | Système d'apprentissage accessible dans le cadre de la Formation professionnelle continue, marqué par un haut degré de flexibilité. |
+| --- | --- | --- | --- | --- | --- |
+|  |  | à part entière du système éducatif fortement segmenté, et la plupart du temps la seule voie d’accès à certains métiers qualifiés. |  |  |  |
+|  |  | En 2012, la moitié des entreprises accréditées à proposer des formations dans le cadre du système dual ont accueilli un apprenti (38 % des petites entreprises concernées, 87 |  |  |  |
+|  |  | % des moyennes entreprises et la quasi-totalité des grandes entreprises). |  |  |  |
+| › Modalité de l’alternance | Système dual Accès à partir de 15 ans, pas de limite d'âge |  | Système dual | Système combinant une formation de base en centre d'apprentissage (12 parcours de base existent), suivie d'un parcours principal en alternance (125 parcours principaux existent). Accès aux jeunes à partir de 16 ans, sans limite d'âge. |  |
+| ›› |  |  | Entrée possible à partir de |  |  |
+| ››› |  |  | 15 ans, à l'issue du cursus scolaire obligatoire initial |  |  |
+| ››› |  |  | (de 9 années). |  |  |
+| ››› |  |  | Pas de restriction d'âge en entrée |  |  |
+| ››› |  |  | Le terme "apprentissage" est utilisé uniquement dans le cadre de la formation professionnelle initiale en alternance (80 |  |  |
+| ››› |  |  | % en entreprise, et 20 % en établissement d'enseignement professionnel) |  |  |
+| ››› Gouvernance |  | État / Landër / Partenaires | État / Landër / Partenaires | État / Partenaires sociaux |  |
+| ››› |  | sociaux | sociaux |  |  |
+| ››› État |  | Loi de 1969 sur la | Ministère de l'économie, |  | Le parlement définit la |
+| ››› |  | formation professionnelle | Ministère de l'éducation |  | structure générale de l'EFP. Le |
+| ››› |  | (BbiG) | L'ensemble des cursus en |  | ministère de l'éducation |
+| ››› |  | Au niveau fédéral, l'État | apprentissage sont soumis |  | supervise le Conseil de la |
+| ››› |  | définit les standards et | à des régulations à |  | formation professionnelle ainsi |
+| ››› |  | règles applicables en | l'échelle nationale, et |  | que des Comités de |
+| ››› |  | matière de formation. | préparent à des |  | développement (chargés d'une |
+| ››› |  | Les référentiels de | qualifications reconnues |  | mission de prospective pour |
+| ››› |  | formation sont élaborés et | et identiques à l'échelle |  | permettre une réactivité des |
+| ››› |  | actualisés au sein de | nationale. |  | programmes d'EFP en fonction |
+| ›› |  | l’institut fédéral de la | Le ministère de |  | des métiers émergents, et |
+| ›› |  | formation professionnelle | l'éducation est le principal |  | auxquels participe également le |
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -4289,19 +4289,19 @@ Par ailleurs, les OPCA peuvent demander à être habilités en qualité d’orga
 <!-- tableau id=p196-t492 pages=196-197 -->
 Depuis 2005, la part des dépenses de formation transitant chaque année par les OPCA est en augmentation. En 2016, plus de 7 Md€ ont été collectés par les OPCA (+ 3,5 % par rapport à 2015).
 
-| OPCA | OPCA | TOTAL COLLECTE FPC 2016 | TOTAL COLLECTE FPC 2016 | OPCA | TOTAL › COLLECTE FPC › 2016 |
-| --- | --- | --- | --- | --- | --- |
-|  | AGEFOS-PME |  | 969 570 216 € | FAFSEA | 286 668 581 € |
-| › | OPCAIM |  | 766 073 834 € | OPCALIM | 264 845 009 € |
-| › | OPCALIA |  | 643 869 514 € | FAF TT | 263 900 919 € |
-| › | UNIFAF |  | 414 646 309 € | ACTALIANS | 257 814 008 € |
-| › | CONSTRUCTYS |  | 377 183 823 € | INTERGROS | 238 782 254 € |
-| › | FAFIEC |  | 376 875 464 € | OPCABAIA | 212 524 080 € |
-| › | UNIFORMATION |  | 376 324 489 € | AFDAS | 193 692 097 € |
-| ›› OPCA | TRANSPORTS |  | 340 433 856 € | ANFA | 162 003 157 € |
-| › | OPCA DEFI |  | 319 025 070 € | FAFIH | 157 505 201 € |
-| › | FORCO |  | 296 916 708 € | OPCA 3+ | 107 115 499 € |
-|  |  |  |  | TOTAL | 7 025 770 088 € |
+| OPCA | OPCA | TOTAL COLLECTE FPC 2016 | OPCA | TOTAL › COLLECTE FPC › 2016 |
+| --- | --- | --- | --- | --- |
+|  | AGEFOS-PME | 969 570 216 € | FAFSEA | 286 668 581 € |
+| › | OPCAIM | 766 073 834 € | OPCALIM | 264 845 009 € |
+| › | OPCALIA | 643 869 514 € | FAF TT | 263 900 919 € |
+| › | UNIFAF | 414 646 309 € | ACTALIANS | 257 814 008 € |
+| › | CONSTRUCTYS | 377 183 823 € | INTERGROS | 238 782 254 € |
+| › | FAFIEC | 376 875 464 € | OPCABAIA | 212 524 080 € |
+| › | UNIFORMATION | 376 324 489 € | AFDAS | 193 692 097 € |
+| ›› OPCA | TRANSPORTS | 340 433 856 € | ANFA | 162 003 157 € |
+| › | OPCA DEFI | 319 025 070 € | FAFIH | 157 505 201 € |
+| › | FORCO | 296 916 708 € | OPCA 3+ | 107 115 499 € |
+|  |  |  | TOTAL | 7 025 770 088 € |
 <!-- /tableau -->
 
 <!-- p. 197 -->

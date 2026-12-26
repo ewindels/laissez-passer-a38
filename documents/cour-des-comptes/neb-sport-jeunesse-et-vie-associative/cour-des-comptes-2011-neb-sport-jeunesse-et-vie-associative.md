@@ -1101,25 +1101,25 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 51 Tableau n°7 : Ecart avec l'exécut
 <!-- tableau id=p053-t210 pages=53 -->
 Tableau n°8 : Ecart avec l'exécution du budget triennal 2001-2013
 
-| Mission Sport jeunesse et vie associative › En Md€ | 2011 | 2012 | 2012 | 2012 | 2013 | 2013 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Budget triennal | 409 385 800 |  | 423 352 832 |  |  | 459 590 106 |
-| Crédits disponibles (hors fonds de concours) | 431 547 782 |  |  |  |  |  |
-| Ecart 2011 - crédits alloués | 22 161 982 |  |  |  |  |  |
-| Dépenses de la mission (hors fonds de concours) | 419 776 938 |  |  |  |  |  |
-| Ecart 2011 - dépenses | 11 770 844 |  |  |  |  |  |
+| Mission Sport jeunesse et vie associative › En Md€ | 2011 | 2012 | 2013 |
+| --- | --- | --- | --- |
+| Budget triennal | 409 385 800 | 423 352 832 | 459 590 106 |
+| Crédits disponibles (hors fonds de concours) | 431 547 782 |  |  |
+| Ecart 2011 - crédits alloués | 22 161 982 |  |  |
+| Dépenses de la mission (hors fonds de concours) | 419 776 938 |  |  |
+| Ecart 2011 - dépenses | 11 770 844 |  |  |
 <!-- /tableau -->
 
 ###### Ecart avec l'exécution du budget triennal 2011-2013
 
 <!-- tableau id=p053-t328 pages=53 -->
-| Mission Sport jeunesse et vie associative › En Md€ | Crédits de paiement (CP) › 2011 | Crédits de paiement (CP) › 2012 | Crédits de paiement (CP) › 2012 | Crédits de paiement (CP) › 2012 | Crédits de paiement (CP) › 2013 | Crédits de paiement (CP) › 2013 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Budget triennal | 420 902 168 |  | 434 508 169 |  |  | 470 323 100 |
-| Crédits disponibles (hors fonds de concours) | 436 347 868 |  |  |  |  |  |
-| Ecart 2011 - crédits alloués | 15 445 700 |  |  |  |  |  |
-| Dépenses de la mission (hors fonds de concours) | 429 656 301 |  |  |  |  |  |
-| Ecart 2011 - dépenses | 6 691 567 |  |  |  |  |  |
+| Mission Sport jeunesse et vie associative › En Md€ | Crédits de paiement (CP) › 2011 | Crédits de paiement (CP) › 2012 | Crédits de paiement (CP) › 2013 |
+| --- | --- | --- | --- |
+| Budget triennal | 420 902 168 | 434 508 169 | 470 323 100 |
+| Crédits disponibles (hors fonds de concours) | 436 347 868 |  |  |
+| Ecart 2011 - crédits alloués | 15 445 700 |  |  |
+| Dépenses de la mission (hors fonds de concours) | 429 656 301 |  |  |
+| Ecart 2011 - dépenses | 6 691 567 |  |  |
 <!-- /tableau -->
 
 <!-- p. 54 -->

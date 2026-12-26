@@ -337,24 +337,24 @@ Les dépenses d’intervention constituent l’essentiel des crédits de la miss
 <!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 17 -->
 
 <!-- tableau id=p017-t173 pages=17 -->
-| En M€ | En M€ › Dépenses de guichet | Montant 2014 | Montant 2014 |
-| --- | --- | --- | --- |
-|  | Subvention de l’Etat au FNAL - P109 |  | 5 176,72 |
-|  | Hébergement et logement adapté - P177 |  | 763,82 |
-|  | Exonérations de cotisations en ZFU/ZRU - P147 |  | 92,41 |
-|  | Autres dépenses |  | 77,30 |
-|  | Total dépenses de guichet |  | 6 110,25 |
-|  | Dépenses discrétionnaires |  |  |
-| › | Aides à la pierre - P135 |  | 404,84 |
-| › | Dispositifs politique de la ville - P147 |  | 234,49 |
-| › | Autres dépenses |  | 81,71 |
-|  | Total dépenses discrétionnaires |  | 721,04 |
-|  | Dotations réglementées |  |  |
-| › | CHRS/CASF - P177 |  | 623,20 |
-| › | Adultes relais - P147 |  | 70,60 |
-| › | Autres dépenses |  | 3,03 |
-|  | Total dotations réglementées |  | 696,83 |
-| Total dépenses d’intervention |  |  | 7 528,12 |
+| En M€ | En M€ › Dépenses de guichet | Montant 2014 |
+| --- | --- | --- |
+|  | Subvention de l’Etat au FNAL - P109 | 5 176,72 |
+|  | Hébergement et logement adapté - P177 | 763,82 |
+|  | Exonérations de cotisations en ZFU/ZRU - P147 | 92,41 |
+|  | Autres dépenses | 77,30 |
+|  | Total dépenses de guichet | 6 110,25 |
+|  | Dépenses discrétionnaires |  |
+| › | Aides à la pierre - P135 | 404,84 |
+| › | Dispositifs politique de la ville - P147 | 234,49 |
+| › | Autres dépenses | 81,71 |
+|  | Total dépenses discrétionnaires | 721,04 |
+|  | Dotations réglementées |  |
+| › | CHRS/CASF - P177 | 623,20 |
+| › | Adultes relais - P147 | 70,60 |
+| › | Autres dépenses | 3,03 |
+|  | Total dotations réglementées | 696,83 |
+| Total dépenses d’intervention |  | 7 528,12 |
 <!-- /tableau -->
 
 Source : DHUP, DGCS, CGET et calculs Cour

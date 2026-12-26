@@ -7158,12 +7158,12 @@ DIS
 <!-- tableau id=p176-t651 pages=176 -->
 INFRA
 
-| Nivea u | Opérations | AEANE fin Retrait sur Affectations 2023 affectation AE 2024 | TOTAL | Engagemen t 2024 | Engagemen t 2024 | AEANE fin 2024 |
-| --- | --- | --- | --- | --- | --- | --- |
-| OB | Préparation opérationnell e du milieu | 125 573 301 12 819 811 12 350 061 | 125 103 486 |  | 21 529 807 | 103 573 679 |
-| EAC | maritime |  |  |  |  |  |
-| Nivea u | Description | AEAN Retrait sur Affectations E fin TOTAL affectation AE 2024 2023 | Engagemen t 2024 |  | AEANE fin 2024 |  |
-| › OP | EAC-AFAM | 0 166 104 0 -166 104 | -166 104 |  | 0 |  |
+| Nivea u | Opérations | AEANE fin Retrait sur Affectations 2023 affectation AE 2024 | TOTAL | Engagemen t 2024 | AEANE fin 2024 |
+| --- | --- | --- | --- | --- | --- |
+| OB | Préparation opérationnell e du milieu | 125 573 301 12 819 811 12 350 061 | 125 103 486 | 21 529 807 | 103 573 679 |
+| EAC | maritime |  |  |  |  |
+| Nivea u | Description | AEAN Retrait sur Affectations E fin TOTAL affectation AE 2024 2023 | Engagemen t 2024 | AEANE fin 2024 |  |
+| › OP | EAC-AFAM | 0 166 104 0 -166 104 | -166 104 | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 177 -->

@@ -1785,13 +1785,13 @@ Les remboursements et dégrèvements d’impôts locaux ont atteint 4,5 Md€ en
 <!-- tableau id=p059-t456 pages=59 -->
 Tableau n° 37 : programme 201 – écart des remboursements et dégrèvements entre la prévision en LFI et LFG 2025 et l’exécution 2025
 
-| Action | Intitulé | LFI 2025 | LFI 2025 | LFG 2025 | LFG 2025 | Exécution › 2025 | Écart à la LFI › (en Md€) | Écart à la LFI › (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 201-01 | CET |  | 1 422 |  | 1 217 | 1 263 | -159 | -11,2 |
-| 201-02 | TF |  | 2 069 |  | 2 111 | 1 895 | -174 | -8,4 |
-| 201-03 | TH |  | 771 |  | 792 | 754 | -17 | -2,2 |
-| 201-04 | ANV |  | 467 |  | 490 | 608 | 141 | 30,2 |
-| Total P. 201 |  |  | 4 729 |  | 4 610 | 4 520 | -209 | -4,4 |
+| Action | Intitulé | LFI 2025 | LFG 2025 | Exécution › 2025 | Écart à la LFI › (en Md€) | Écart à la LFI › (en %) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 201-01 | CET | 1 422 | 1 217 | 1 263 | -159 | -11,2 |
+| 201-02 | TF | 2 069 | 2 111 | 1 895 | -174 | -8,4 |
+| 201-03 | TH | 771 | 792 | 754 | -17 | -2,2 |
+| 201-04 | ANV | 467 | 490 | 608 | 141 | 30,2 |
+| Total P. 201 |  | 4 729 | 4 610 | 4 520 | -209 | -4,4 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après documents budgétaires

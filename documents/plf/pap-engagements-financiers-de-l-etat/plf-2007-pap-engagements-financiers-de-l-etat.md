@@ -95,15 +95,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Charge de la dette et trésorerie de l’État |  | Ministre de l’économie, des finances et de | 39 191 000 000 |  | 39 191 000 000 |  |
-|  | (crédits évaluatifs) |  | l’industrie |  |  |  |  |
-|  | Appels en garantie de l’État (crédits |  | Ministre de l’économie, des finances et de | 292 600 000 |  | 292 600 000 |  |
-|  | évaluatifs) |  | l’industrie |  |  |  |  |
-| › Épargne |  |  | Ministre de l’économie, des finances et de l’industrie | 1 149 000 000 |  | 1 149 000 000 |  |
-| › Majoration de rentes |  |  | Ministre de l’économie, des finances et de l’industrie | 230 000 000 |  | 230 000 000 |  |
-|  | Totaux |  |  |  | 40 862 600 000 |  | 40 862 600 000 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Charge de la dette et trésorerie de l’État | Ministre de l’économie, des finances et de | 39 191 000 000 |  | 39 191 000 000 |  |
+|  | (crédits évaluatifs) | l’industrie |  |  |  |  |
+|  | Appels en garantie de l’État (crédits | Ministre de l’économie, des finances et de | 292 600 000 |  | 292 600 000 |  |
+|  | évaluatifs) | l’industrie |  |  |  |  |
+| › Épargne |  | Ministre de l’économie, des finances et de l’industrie | 1 149 000 000 |  | 1 149 000 000 |  |
+| › Majoration de rentes |  | Ministre de l’économie, des finances et de l’industrie | 230 000 000 |  | 230 000 000 |  |
+|  | Totaux |  |  | 40 862 600 000 |  | 40 862 600 000 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

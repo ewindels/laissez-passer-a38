@@ -6129,10 +6129,10 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p155-t583 pages=155 -->
 DÉPENSES D’INTERVENTION
 
-| Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Transferts aux entreprises |  | 16 674 |  |  |  | 3 418 |
-| Transferts aux autres collectivités 161 268 088 SOUS-ACTION n° 10 : Définition du cadre d’emploi |  | 214 015 205 |  | 161 268 088 |  | 163 972 532 |
+| Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- |
+| Transferts aux entreprises | 16 674 |  | 3 418 |
+| Transferts aux autres collectivités 161 268 088 SOUS-ACTION n° 10 : Définition du cadre d’emploi | 214 015 205 | 161 268 088 | 163 972 532 |
 <!-- /tableau -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
@@ -10852,10 +10852,10 @@ BILAN FIN 2010
 <!-- tableau id=p266-t150 pages=266 -->
 ACTION n° 02 : Fonction de contrôle
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 27 329 846 | 1 244 622 |  | 28 574 468 |  | 21 580 129 |  | 1 159 664 |  | 22 739 793 |
-| Crédits de paiement 27 329 846 1 244 622 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 28 574 468 |  | 21 580 129 |  | 1 169 354 |  | 22 749 483 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 27 329 846 | 1 244 622 | 28 574 468 | 21 580 129 | 1 159 664 | 22 739 793 |
+| Crédits de paiement 27 329 846 1 244 622 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 28 574 468 | 21 580 129 | 1 169 354 | 22 749 483 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -19908,11 +19908,11 @@ AUTORISATIONS D'ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
 <!-- tableau id=p455-t132 pages=455 -->
 ECHEANCIERS DES PAIEMENTS
 
-| Engagements PLF (a) PLR (b) Ecart (b) - (a) Paiements associés | Reste à payer fin 2009 22 245,33 22 581,37 336,03 2010 | 2010 4 095,44 1 798,73 -2 296,71 2011 | Total 26 340,77 24 380,10 -1 960,68 2012 Après 2012 Total | Total 26 340,77 24 380,10 -1 960,68 2012 Après 2012 Total | Total 26 340,77 24 380,10 -1 960,68 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| PLF (a) | 4 056,25 | 4 122,28 | 3 932,47 | 14 229,77 |  |
-| PLR (b) | 3 825,26 | 3 793,72 | 4 062,68 | 12 698,43 |  |
-| Ecart (b) - (a) | -230,99 | -328,56 | 130,21 | -1 531,34 |  |
+| Engagements PLF (a) PLR (b) Ecart (b) - (a) Paiements associés | Reste à payer fin 2009 22 245,33 22 581,37 336,03 2010 | 2010 4 095,44 1 798,73 -2 296,71 2011 | Total 26 340,77 24 380,10 -1 960,68 2012 Après 2012 Total | Total 26 340,77 24 380,10 -1 960,68 2012 Après 2012 Total |
+| --- | --- | --- | --- | --- |
+| PLF (a) | 4 056,25 | 4 122,28 | 3 932,47 | 14 229,77 |
+| PLR (b) | 3 825,26 | 3 793,72 | 4 062,68 | 12 698,43 |
+| Ecart (b) - (a) | -230,99 | -328,56 | 130,21 | -1 531,34 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 56 : Frapper à distance - Missile de croisière naval (MDCN)

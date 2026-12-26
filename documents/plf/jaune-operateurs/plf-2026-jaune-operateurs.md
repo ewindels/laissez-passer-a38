@@ -5021,58 +5021,58 @@ Dotations en fonds propres
 <!-- entete-page: 136 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p136-t141 pages=136 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Titres et catégories de financement |  |  |  |  |  |  |  |
-| Transferts |  | 13 | 13 | 6 | 6 | 203 | 203 |
-| (titre 6) |  |  |  |  |  |  |  |
-| Subvention pour charges d'investissement |  |  |  |  |  | 50 | 50 |
-| (titre 5 – catégorie 53) |  |  |  |  |  |  |  |
-| MuCEM - Musée des civilisations de l'Europe et de la Méditerranée |  |  |  |  |  |  |  |
-| P175 - Patrimoines \| P224 - Soutien aux politiques du ministère de la démocratisation de la culture |  |  | culture \| P334 - Livre et industries |  | culturelles \| P361 - Transmission |  | des savoirs et |
-| Subventions pour charges de service public |  | 17 840 | 17 840 | 18 305 | 18 305 | 18 912 | 18 912 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
-| Dotations en fonds propres |  | 1 084 | 1 084 | 935 | 935 | 0 | 0 |
-| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
-| Transferts |  | 132 | 67 | 73 | 133 | 265 | 260 |
-| (titre 6) |  |  |  |  |  |  |  |
-| Subvention pour charges d'investissement |  |  |  |  |  | 382 | 338 |
-| (titre 5 – catégorie 53) |  |  |  |  |  |  |  |
-| Musée d'Orsay et musée de l'Orangerie |  |  |  |  |  |  |  |
-| P147 - Politique de la ville \| P175 - Patrimoines \| P224 - Soutien aux politiques du ministère de la culture \| P361 - Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |  |
-| Subventions pour charges de service public |  | 38 252 | 38 252 | 35 399 | 35 399 | 36 790 | 36 790 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
-| Dotations en fonds propres |  | 0 | 0 | 1 425 | 1 425 | 0 | 0 |
-| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
-| Transferts |  | 60 | 60 | 68 | 114 | 39 | 39 |
-| (titre 6) |  |  |  |  |  |  |  |
-| Subvention pour charges d'investissement |  |  |  |  |  | 1 450 | 1 424 |
-| (titre 5 – catégorie 53) |  |  |  |  |  |  |  |
-| Musée de l'air et de l'espace |  |  |  |  |  |  |  |
-| P148 - Fonction publique \| P212 - Soutien de la politique de la défense |  |  |  |  |  |  |  |
-| Subventions pour charges de service public |  | 7 747 | 7 747 | 7 783 | 7 783 | 10 679 | 10 679 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
-| Dotations en fonds propres |  | 4 891 | 10 991 | 13 162 | 13 162 | 800 | 800 |
-| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
-| Transferts |  | 1 | 1 | 0 | 0 | 4 | 0 |
-| (titre 6) |  |  |  |  |  |  |  |
-| Musée de l'armée |  |  |  |  |  |  |  |
-| P212 - Soutien de la politique de la défense |  |  |  |  |  |  |  |
-| Subventions pour charges de service public |  | 9 158 | 9 158 | 9 692 | 9 692 | 10 002 | 10 002 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
-| Dotations en fonds propres |  | 3 204 | 6 724 | 2 178 | 8 378 | 2 541 | 8 091 |
-| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
-| Transferts |  | 38 | 38 | 0 | 0 | 0 | 0 |
-| (titre 6) |  |  |  |  |  |  |  |
-| Musée des arts décoratifs |  |  |  |  |  |  |  |
-| P140 - Enseignement scolaire public du premier degré \| P175 - Patrimoines \| P224 - Soutien aux politiques du ministère |  |  |  |  |  | de la culture \| P361 - |  |
-| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |  |
-| Subventions pour charges de service public |  | 14 967 | 14 967 | 15 240 | 15 240 | 15 470 | 15 470 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
-| Dotations en fonds propres |  | 1 398 | 1 398 | 1 723 | 1 723 | 0 | 0 |
-| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
-| Transferts |  | 25 | 25 | 0 | 0 | 134 | 108 |
-| (titre 6) |  |  |  |  |  |  |  |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- |
+| Titres et catégories de financement |  |  |  |  |  |  |
+| Transferts | 13 | 13 | 6 | 6 | 203 | 203 |
+| (titre 6) |  |  |  |  |  |  |
+| Subvention pour charges d'investissement |  |  |  |  | 50 | 50 |
+| (titre 5 – catégorie 53) |  |  |  |  |  |  |
+| MuCEM - Musée des civilisations de l'Europe et de la Méditerranée |  |  |  |  |  |  |
+| P175 - Patrimoines \| P224 - Soutien aux politiques du ministère de la démocratisation de la culture |  | culture \| P334 - Livre et industries |  | culturelles \| P361 - Transmission |  | des savoirs et |
+| Subventions pour charges de service public | 17 840 | 17 840 | 18 305 | 18 305 | 18 912 | 18 912 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |
+| Dotations en fonds propres | 1 084 | 1 084 | 935 | 935 | 0 | 0 |
+| (titre 7 – catégorie 72) |  |  |  |  |  |  |
+| Transferts | 132 | 67 | 73 | 133 | 265 | 260 |
+| (titre 6) |  |  |  |  |  |  |
+| Subvention pour charges d'investissement |  |  |  |  | 382 | 338 |
+| (titre 5 – catégorie 53) |  |  |  |  |  |  |
+| Musée d'Orsay et musée de l'Orangerie |  |  |  |  |  |  |
+| P147 - Politique de la ville \| P175 - Patrimoines \| P224 - Soutien aux politiques du ministère de la culture \| P361 - Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |
+| Subventions pour charges de service public | 38 252 | 38 252 | 35 399 | 35 399 | 36 790 | 36 790 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |
+| Dotations en fonds propres | 0 | 0 | 1 425 | 1 425 | 0 | 0 |
+| (titre 7 – catégorie 72) |  |  |  |  |  |  |
+| Transferts | 60 | 60 | 68 | 114 | 39 | 39 |
+| (titre 6) |  |  |  |  |  |  |
+| Subvention pour charges d'investissement |  |  |  |  | 1 450 | 1 424 |
+| (titre 5 – catégorie 53) |  |  |  |  |  |  |
+| Musée de l'air et de l'espace |  |  |  |  |  |  |
+| P148 - Fonction publique \| P212 - Soutien de la politique de la défense |  |  |  |  |  |  |
+| Subventions pour charges de service public | 7 747 | 7 747 | 7 783 | 7 783 | 10 679 | 10 679 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |
+| Dotations en fonds propres | 4 891 | 10 991 | 13 162 | 13 162 | 800 | 800 |
+| (titre 7 – catégorie 72) |  |  |  |  |  |  |
+| Transferts | 1 | 1 | 0 | 0 | 4 | 0 |
+| (titre 6) |  |  |  |  |  |  |
+| Musée de l'armée |  |  |  |  |  |  |
+| P212 - Soutien de la politique de la défense |  |  |  |  |  |  |
+| Subventions pour charges de service public | 9 158 | 9 158 | 9 692 | 9 692 | 10 002 | 10 002 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |
+| Dotations en fonds propres | 3 204 | 6 724 | 2 178 | 8 378 | 2 541 | 8 091 |
+| (titre 7 – catégorie 72) |  |  |  |  |  |  |
+| Transferts | 38 | 38 | 0 | 0 | 0 | 0 |
+| (titre 6) |  |  |  |  |  |  |
+| Musée des arts décoratifs |  |  |  |  |  |  |
+| P140 - Enseignement scolaire public du premier degré \| P175 - Patrimoines \| P224 - Soutien aux politiques du ministère |  |  |  |  | de la culture \| P361 - |  |
+| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |
+| Subventions pour charges de service public | 14 967 | 14 967 | 15 240 | 15 240 | 15 470 | 15 470 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |
+| Dotations en fonds propres | 1 398 | 1 398 | 1 723 | 1 723 | 0 | 0 |
+| (titre 7 – catégorie 72) |  |  |  |  |  |  |
+| Transferts | 25 | 25 | 0 | 0 | 134 | 108 |
+| (titre 6) |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 137 -->

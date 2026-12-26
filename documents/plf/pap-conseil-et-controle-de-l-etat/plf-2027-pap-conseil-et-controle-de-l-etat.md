@@ -1304,14 +1304,14 @@ Le président de la section du contentieux fixe, en liaison avec le vice-présid
 <!-- tableau id=p044-t172 pages=44 -->
 02 – Fonction juridictionnelle : Cours administratives d'appel
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 66 198 820 | 66 198 820 | 0 |  | 0 |
-| › Dépenses de personnel | 66 198 820 | 66 198 820 | 0 |  | 0 |
-| › Rémunérations d’activité | 57 113 800 | 57 113 800 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 8 326 940 | 8 326 940 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 758 080 | 758 080 | 0 |  | 0 |
-| Total | 66 198 820 | 66 198 820 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 66 198 820 | 66 198 820 | 0 | 0 |
+| › Dépenses de personnel | 66 198 820 | 66 198 820 | 0 | 0 |
+| › Rémunérations d’activité | 57 113 800 | 57 113 800 | 0 | 0 |
+| › Cotisations et contributions sociales | 8 326 940 | 8 326 940 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 758 080 | 758 080 | 0 | 0 |
+| Total | 66 198 820 | 66 198 820 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 2 recouvre l’ensemble de l’activité contentieuse des cours administratives d’appel.
@@ -1331,14 +1331,14 @@ Les magistrats sont assistés par des agents de greffe qui assurent notamment la
 <!-- tableau id=p044-t637 pages=44 -->
 03 – Fonction juridictionnelle : Tribunaux administratifs
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 223 476 814 | 223 476 814 | 0 |  | 0 |
-| › Dépenses de personnel | 223 476 814 | 223 476 814 | 0 |  | 0 |
-| › Rémunérations d’activité | 192 807 214 | 192 807 214 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 28 110 442 | 28 110 442 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 559 158 | 2 559 158 | 0 |  | 0 |
-| Total | 223 476 814 | 223 476 814 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 223 476 814 | 223 476 814 | 0 | 0 |
+| › Dépenses de personnel | 223 476 814 | 223 476 814 | 0 | 0 |
+| › Rémunérations d’activité | 192 807 214 | 192 807 214 | 0 | 0 |
+| › Cotisations et contributions sociales | 28 110 442 | 28 110 442 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 559 158 | 2 559 158 | 0 | 0 |
+| Total | 223 476 814 | 223 476 814 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 3 recouvre l’ensemble de l’activité contentieuse des tribunaux administratifs.
@@ -1359,14 +1359,14 @@ Ils sont composés d’un président, de présidents de chambre, de premiers con
 <!-- tableau id=p045-t404 pages=45 -->
 04 – Fonction consultative
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 18 390 444 | 18 390 444 | 0 |  | 0 |
-| › Dépenses de personnel | 18 390 444 | 18 390 444 | 0 |  | 0 |
-| › Rémunérations d’activité | 15 866 569 | 15 866 569 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 2 313 276 | 2 313 276 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 210 599 | 210 599 | 0 |  | 0 |
-| Total | 18 390 444 | 18 390 444 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 18 390 444 | 18 390 444 | 0 | 0 |
+| › Dépenses de personnel | 18 390 444 | 18 390 444 | 0 | 0 |
+| › Rémunérations d’activité | 15 866 569 | 15 866 569 | 0 | 0 |
+| › Cotisations et contributions sociales | 2 313 276 | 2 313 276 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 210 599 | 210 599 | 0 | 0 |
+| Total | 18 390 444 | 18 390 444 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 4 recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs.
@@ -1389,14 +1389,14 @@ Les cours administratives d’appel et les tribunaux administratifs sont égalem
 <!-- tableau id=p046-t263 pages=46 -->
 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 11 764 894 | 11 764 894 | 0 |  | 0 |
-| › Dépenses de personnel | 11 764 894 | 11 764 894 | 0 |  | 0 |
-| › Rémunérations d’activité | 10 150 299 | 10 150 299 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 479 869 | 1 479 869 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 134 726 | 134 726 | 0 |  | 0 |
-| Total | 11 764 894 | 11 764 894 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 11 764 894 | 11 764 894 | 0 | 0 |
+| › Dépenses de personnel | 11 764 894 | 11 764 894 | 0 | 0 |
+| › Rémunérations d’activité | 10 150 299 | 10 150 299 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 479 869 | 1 479 869 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 134 726 | 134 726 | 0 | 0 |
+| Total | 11 764 894 | 11 764 894 | 0 | 0 |
 <!-- /tableau -->
 
 Cette fonction regroupe plusieurs missions dont peuvent être chargés les membres des juridictions administratives du fait de leur expertise en matière juridique et administrative et, plus globalement, de l’ensemble des problématiques liées à la gestion publique.
@@ -1485,14 +1485,14 @@ Le montant prévisionnel 2027 de ces dépenses s’élève à 12,28 M€ en AE e
 <!-- tableau id=p049-t172 pages=49 -->
 07 – Cour nationale du droit d'asile
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 50 808 235 | 50 808 235 | 0 |  | 0 |
-| › Dépenses de personnel | 50 808 235 | 50 808 235 | 0 |  | 0 |
-| › Rémunérations d’activité | 43 835 395 | 43 835 395 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 6 391 007 | 6 391 007 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 581 833 | 581 833 | 0 |  | 0 |
-| Total | 50 808 235 | 50 808 235 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 50 808 235 | 50 808 235 | 0 | 0 |
+| › Dépenses de personnel | 50 808 235 | 50 808 235 | 0 | 0 |
+| › Rémunérations d’activité | 43 835 395 | 43 835 395 | 0 | 0 |
+| › Cotisations et contributions sociales | 6 391 007 | 6 391 007 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 581 833 | 581 833 | 0 | 0 |
+| Total | 50 808 235 | 50 808 235 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 7 retrace l’activité de la Cour nationale du droit d’asile (CNDA).
@@ -1519,14 +1519,14 @@ La Cour comprend, en dehors de son siège de Montreuil, 7 chambres territoriales
 <!-- tableau id=p050-t172 pages=50 -->
 08 – Tribunal du stationnement payant
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 11 071 175 | 11 071 175 | 0 |  | 0 |
-| › Dépenses de personnel | 11 071 175 | 11 071 175 | 0 |  | 0 |
-| › Rémunérations d’activité | 9 551 785 | 9 551 785 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 392 608 | 1 392 608 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 126 782 | 126 782 | 0 |  | 0 |
-| Total | 11 071 175 | 11 071 175 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 11 071 175 | 11 071 175 | 0 | 0 |
+| › Dépenses de personnel | 11 071 175 | 11 071 175 | 0 | 0 |
+| › Rémunérations d’activité | 9 551 785 | 9 551 785 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 392 608 | 1 392 608 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 126 782 | 126 782 | 0 | 0 |
+| Total | 11 071 175 | 11 071 175 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 8 retrace l’activité du tribunal du stationnement payant (TSP), qui a remplacé au 1er janvier 2025 la commission du contentieux du stationnement payant.
@@ -2177,17 +2177,17 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p070-t213 pages=70 -->
 04 – Travaux consultatifs
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 402 380 | 3 402 380 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 402 380 | 3 402 380 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 402 380 | 3 402 380 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 10 639 255 | 10 639 255 | 0 |  | 0 |
-| › Dépenses de personnel | 10 639 255 | 10 639 255 | 0 |  | 0 |
-| › Rémunérations d’activité | 7 798 573 | 7 798 573 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 2 734 289 | 2 734 289 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 106 393 | 106 393 | 0 |  | 0 |
-| Total | 14 041 635 | 14 041 635 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 402 380 | 3 402 380 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 402 380 | 3 402 380 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 402 380 | 3 402 380 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 10 639 255 | 10 639 255 | 0 | 0 |
+| › Dépenses de personnel | 10 639 255 | 10 639 255 | 0 | 0 |
+| › Rémunérations d’activité | 7 798 573 | 7 798 573 | 0 | 0 |
+| › Cotisations et contributions sociales | 2 734 289 | 2 734 289 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 106 393 | 106 393 | 0 | 0 |
+| Total | 14 041 635 | 14 041 635 | 0 | 0 |
 <!-- /tableau -->
 
 S’agissant des travaux consultatifs, 2027 constitue la première année pleine de la mandature installée en 2026. Le CESE y poursuit un double objectif : renforcer l’utilité de ses travaux pour les pouvoirs publics et démontrer leur portée effective dans le débat législatif et les orientations gouvernementales.
@@ -2216,17 +2216,17 @@ Dans les enceintes multilatérales, le CESE poursuivra son engagement au sein de
 <!-- tableau id=p071-t622 pages=71 -->
 05 – Fonctions supports à l'institution
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 906 803 | 2 952 931 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 906 803 | 2 952 931 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 906 803 | 2 952 931 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 17 008 000 | 17 008 000 | 0 |  | 0 |
-| › Dépenses de personnel | 17 008 000 | 17 008 000 | 0 |  | 0 |
-| › Rémunérations d’activité | 13 661 910 | 13 661 910 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 3 178 785 | 3 178 785 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 167 305 | 167 305 | 0 |  | 0 |
-| Total | 19 914 803 | 19 960 931 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 906 803 | 2 952 931 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 906 803 | 2 952 931 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 906 803 | 2 952 931 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 17 008 000 | 17 008 000 | 0 | 0 |
+| › Dépenses de personnel | 17 008 000 | 17 008 000 | 0 | 0 |
+| › Rémunérations d’activité | 13 661 910 | 13 661 910 | 0 | 0 |
+| › Cotisations et contributions sociales | 3 178 785 | 3 178 785 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 167 305 | 167 305 | 0 | 0 |
+| Total | 19 914 803 | 19 960 931 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -3145,14 +3145,14 @@ Par ailleurs, un fonds de concours (0,04 M€) est attendu dans le cadre de la c
 <!-- tableau id=p098-t172 pages=98 -->
 22 – Contrôle des finances publiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 20 648 590 | 20 648 590 | 0 |  | 0 |
-| › Dépenses de personnel | 20 648 590 | 20 648 590 | 0 |  | 0 |
-| › Rémunérations d’activité | 13 480 932 | 13 480 932 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 7 044 560 | 7 044 560 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 123 098 | 123 098 | 0 |  | 0 |
-| Total | 20 648 590 | 20 648 590 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 20 648 590 | 20 648 590 | 0 | 0 |
+| › Dépenses de personnel | 20 648 590 | 20 648 590 | 0 | 0 |
+| › Rémunérations d’activité | 13 480 932 | 13 480 932 | 0 | 0 |
+| › Cotisations et contributions sociales | 7 044 560 | 7 044 560 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 123 098 | 123 098 | 0 | 0 |
+| Total | 20 648 590 | 20 648 590 | 0 | 0 |
 <!-- /tableau -->
 
 La Cour des comptes assiste le Parlement et le Gouvernement, aux termes de l’article 47-2 de la Constitution, dans le contrôle de l’exécution des lois de finances et de l’application des lois de financement de la sécurité sociale.
@@ -3170,14 +3170,14 @@ Pour leur part, les chambres régionales et territoriales des comptes rendent de
 <!-- tableau id=p098-t646 pages=98 -->
 23 – Contrôle des gestions publiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 77 047 699 | 77 047 699 | 0 |  | 0 |
-| › Dépenses de personnel | 77 047 699 | 77 047 699 | 0 |  | 0 |
-| › Rémunérations d’activité | 50 301 165 | 50 301 165 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 26 287 093 | 26 287 093 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 459 441 | 459 441 | 0 |  | 0 |
-| Total | 77 047 699 | 77 047 699 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 77 047 699 | 77 047 699 | 0 | 0 |
+| › Dépenses de personnel | 77 047 699 | 77 047 699 | 0 | 0 |
+| › Rémunérations d’activité | 50 301 165 | 50 301 165 | 0 | 0 |
+| › Cotisations et contributions sociales | 26 287 093 | 26 287 093 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 459 441 | 459 441 | 0 | 0 |
+| Total | 77 047 699 | 77 047 699 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action recouvre l’ensemble des contrôles effectués sur la régularité et la qualité de la gestion des collectivités et organismes publics par la Cour des comptes et les chambres régionales et territoriales des comptes. Il s’agit de la première activité des juridictions financières par le volume des moyens qu’elles y consacrent. À travers cette action, les juridictions financières visent à avoir un impact concret sur la qualité de la gestion et l’optimisation des moyens mis à la disposition des administrations publiques.
@@ -3196,14 +3196,14 @@ Par ailleurs, la Cour peut exercer sous certaines conditions des contrôles enve
 <!-- tableau id=p099-t391 pages=99 -->
 24 – Evaluation des politiques publiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 43 317 739 | 43 317 739 | 0 |  | 0 |
-| › Dépenses de personnel | 43 317 739 | 43 317 739 | 0 |  | 0 |
-| › Rémunérations d’activité | 28 248 651 | 28 248 651 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 14 806 702 | 14 806 702 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 262 386 | 262 386 | 0 |  | 0 |
-| Total | 43 317 739 | 43 317 739 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 43 317 739 | 43 317 739 | 0 | 0 |
+| › Dépenses de personnel | 43 317 739 | 43 317 739 | 0 | 0 |
+| › Rémunérations d’activité | 28 248 651 | 28 248 651 | 0 | 0 |
+| › Cotisations et contributions sociales | 14 806 702 | 14 806 702 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 262 386 | 262 386 | 0 | 0 |
+| Total | 43 317 739 | 43 317 739 | 0 | 0 |
 <!-- /tableau -->
 
 La Cour évalue les politiques publiques, en appréciant notamment l’efficience et l’efficacité par la confrontation de leurs résultats aux objectifs poursuivis et aux moyens mis en œuvre. Depuis la loi constitutionnelle du 23 juillet 2008, l’évaluation des politiques publiques participe des missions d’assistance au Parlement et au Gouvernement incombant à la Cour.
@@ -3222,14 +3222,14 @@ Dans le cadre de leurs orientations stratégiques pluriannuelles de la programma
 <!-- tableau id=p100-t172 pages=100 -->
 25 – Information des citoyens
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 9 193 796 | 9 193 796 | 0 |  | 0 |
-| › Dépenses de personnel | 9 193 796 | 9 193 796 | 0 |  | 0 |
-| › Rémunérations d’activité | 6 022 189 | 6 022 189 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 3 119 350 | 3 119 350 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 52 257 | 52 257 | 0 |  | 0 |
-| Total | 9 193 796 | 9 193 796 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 9 193 796 | 9 193 796 | 0 | 0 |
+| › Dépenses de personnel | 9 193 796 | 9 193 796 | 0 | 0 |
+| › Rémunérations d’activité | 6 022 189 | 6 022 189 | 0 | 0 |
+| › Cotisations et contributions sociales | 3 119 350 | 3 119 350 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 52 257 | 52 257 | 0 | 0 |
+| Total | 9 193 796 | 9 193 796 | 0 | 0 |
 <!-- /tableau -->
 
 Depuis la loi constitutionnelle du 23 juillet 2008, l’article 47-2 de la Constitution prévoit que la Cour des comptes, par ses rapports publics, « contribue à l’information des citoyens ». L’article L. 143-1 du code des juridictions financières permet à la Cour de rendre publics tous ses travaux, sous réserve du respect des secrets protégés par la loi.
@@ -3245,14 +3245,14 @@ L’action 25 recouvre l’activité de publication (pilotée par le rapporteur 
 <!-- tableau id=p100-t568 pages=100 -->
 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 6 188 523 | 6 188 523 | 0 |  | 0 |
-| › Dépenses de personnel | 6 188 523 | 6 188 523 | 0 |  | 0 |
-| › Rémunérations d’activité | 4 053 508 | 4 053 508 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 2 099 840 | 2 099 840 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 35 175 | 35 175 | 0 |  | 0 |
-| Total | 6 188 523 | 6 188 523 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 6 188 523 | 6 188 523 | 0 | 0 |
+| › Dépenses de personnel | 6 188 523 | 6 188 523 | 0 | 0 |
+| › Rémunérations d’activité | 4 053 508 | 4 053 508 | 0 | 0 |
+| › Cotisations et contributions sociales | 2 099 840 | 2 099 840 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 35 175 | 35 175 | 0 | 0 |
+| Total | 6 188 523 | 6 188 523 | 0 | 0 |
 <!-- /tableau -->
 
 La mise en jeu de la responsabilité des comptables et des gestionnaires publics reposent essentiellement sur le travail de contrôle réalisé par la Cour des comptes et les cours régionales et territoriales des comptes (CRTC). La chambre du contentieux de la Cour des comptes, composée de magistrats de la Cour et des CRTC, est le juge de première instance de ce régime de responsabilité unifié créé par l’ordonnance n° 2022-408 du 23 mars 2022. Les jugements rendus par cette chambre peuvent être contestés devant la cour d’appel financière composée de quatre conseillers d’État, de quatre conseillers maîtres à la Cour des comptes et de deux personnalités qualifiées. La cassation relève du Conseil d’État.
@@ -3427,14 +3427,14 @@ Les crédits d’intervention inscrits sur l’action 27 s’élèvent pour 2027
 <!-- tableau id=p105-t210 pages=105 -->
 28 – Gouvernance des Finances publiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 1 473 839 | 1 473 839 | 0 |  | 0 |
-| › Dépenses de personnel | 1 473 839 | 1 473 839 | 0 |  | 0 |
-| › Rémunérations d’activité | 980 143 | 980 143 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 487 202 | 487 202 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 6 494 | 6 494 | 0 |  | 0 |
-| Total | 1 473 839 | 1 473 839 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 1 473 839 | 1 473 839 | 0 | 0 |
+| › Dépenses de personnel | 1 473 839 | 1 473 839 | 0 | 0 |
+| › Rémunérations d’activité | 980 143 | 980 143 | 0 | 0 |
+| › Cotisations et contributions sociales | 487 202 | 487 202 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 6 494 | 6 494 | 0 | 0 |
+| Total | 1 473 839 | 1 473 839 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action recouvre l’activité du Haut Conseil des finances publiques (HCFP). Créé par une disposition de la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, le HCFP est un organisme indépendant du Gouvernement et du Parlement chargé d’une mission spécifique qui contribue à la bonne gouvernance des finances publiques. Le HCFP rend un avis sur les prévisions macro-économiques sur la base desquelles sont construits les projets de textes financiers et le projet de programme de stabilité ainsi que sur l’estimation de produit intérieur brut potentiel sur laquelle repose le projet de loi de programmation des finances publiques. Il apprécie ex-ante la cohérence des objectifs annuels présentés par le gouvernement par rapport à la trajectoire pluriannuelle de solde structurel définie dans la loi de programmation des finances publiques. Enfin, il identifie ex-post, le cas échéant, les écarts importants que font apparaître les résultats de l’année écoulée avec les objectifs de solde structurel

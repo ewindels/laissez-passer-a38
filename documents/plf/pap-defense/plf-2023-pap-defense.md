@@ -10833,10 +10833,10 @@ Autorisations d’engagement et crédits de paiement (en €) :
 <!-- tableau id=p251-t386 pages=251 -->
 À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires est la suivante :
 
-| TBF1n Niveau | Description | AE | AE | CP |
-| --- | --- | --- | --- | --- |
-| OB | Patrimoine et actions culturelles | 150 000 |  | 150 000 |
-| Total SYNTHÈSE ACTION 8 |  | 150 000 |  | 150 000 |
+| TBF1n Niveau | Description | AE | CP |
+| --- | --- | --- | --- |
+| OB | Patrimoine et actions culturelles | 150 000 | 150 000 |
+| Total SYNTHÈSE ACTION 8 |  | 150 000 | 150 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p251-t482 pages=251 -->
@@ -19653,23 +19653,23 @@ Le programme d’infrastructure « Accueil du VBCI » a été clos en 2018.
 <!-- tableau id=p419-t452 pages=419 -->
 II - CIBLE
 
-|  | Matériels |  | Initiale | Initiale |  |  |  | Actuelle |  |  |  | Raison de la modification | Raison de la modification |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VCI |  |  |  | 550 |  |  |  | 520 * |  |  |  | Adaptation de la cible par la LPM 2009-2014 |  |  |
-| VPC |  |  |  | 150 |  |  |  | 110 |  |  |  | Adaptation de la cible par la LPM 2009-2014 |  |  |
-|  | Opérations | Événements |  |  |  |  |  | Dates |  |  |  | Références initiales |  |  |
-|  |  | Lancement |  | du programme |  |  |  | décembre 2000 |  |  |  |  | 2000 |  |
-|  | VBCI | Livraison 1er |  |  | de série |  |  | juillet 2008 |  |  |  |  | 2006 |  |
-|  |  | Dernière livraison |  |  |  |  |  | mars 2015 |  |  |  |  | 2013 |  |
-| TBF1tf niveau | Libellé |  |  |  | Affectation sur TF |  |  | Engagement |  | HTF | Total d’AE |  | CP |  |
-| › ACT | VBCI (Véhicule blindé de combat d’infanterie) |  |  |  |  | - |  | - |  |  |  | - | 5 276 994 |  |
-| › ACT | Réaliser l’infrastructure d’accueil VBCI |  |  |  |  | - |  | - |  |  |  | - | - |  |
-|  | Total |  |  |  |  | - |  | - |  |  |  | - | 5 276 994 |  |
-| TBF2 Niveau | Opérations |  |  | AEANE fin 2022 |  |  | AE affectées 2023 |  | Total AE |  |  | Engagement AEANE fin 2023 2023 |  |  |
-| ACT | VBCI (Véhicule blindé d’infanterie) | de combat |  |  | 87,62 |  | - |  |  | 87,62 |  | 0,30 | 87,32 |  |
-| ACT | Réaliser l’infrastructure d’accueil VBCI |  |  |  | 1,05 |  | - |  |  | 1,05 |  | - | 1,05 |  |
-|  | Total |  |  |  | 88,67 |  | - |  |  | 88,67 |  | 0,30 | 88,37 |  |
-| TBF3 Opérations stratégique s | Niveau | Opérations |  |  |  | Engagements RàP à Eng Eng fin 2021 2022 2023 |  |  |  | 2022 | Paiements 2023 2024 2025 >2025 |  |  | Total |
+|  | Matériels |  | Initiale |  |  |  | Actuelle |  |  |  | Raison de la modification | Raison de la modification |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| VCI |  |  | 550 |  |  |  | 520 * |  |  |  | Adaptation de la cible par la LPM 2009-2014 |  |  |
+| VPC |  |  | 150 |  |  |  | 110 |  |  |  | Adaptation de la cible par la LPM 2009-2014 |  |  |
+|  | Opérations | Événements |  |  |  |  | Dates |  |  |  | Références initiales |  |  |
+|  |  | Lancement | du programme |  |  |  | décembre 2000 |  |  |  |  | 2000 |  |
+|  | VBCI | Livraison 1er |  | de série |  |  | juillet 2008 |  |  |  |  | 2006 |  |
+|  |  | Dernière livraison |  |  |  |  | mars 2015 |  |  |  |  | 2013 |  |
+| TBF1tf niveau | Libellé |  |  | Affectation sur TF |  |  | Engagement |  | HTF | Total d’AE |  | CP |  |
+| › ACT | VBCI (Véhicule blindé de combat d’infanterie) |  |  |  | - |  | - |  |  |  | - | 5 276 994 |  |
+| › ACT | Réaliser l’infrastructure d’accueil VBCI |  |  |  | - |  | - |  |  |  | - | - |  |
+|  | Total |  |  |  | - |  | - |  |  |  | - | 5 276 994 |  |
+| TBF2 Niveau | Opérations |  | AEANE fin 2022 |  |  | AE affectées 2023 |  | Total AE |  |  | Engagement AEANE fin 2023 2023 |  |  |
+| ACT | VBCI (Véhicule blindé d’infanterie) | de combat |  | 87,62 |  | - |  |  | 87,62 |  | 0,30 | 87,32 |  |
+| ACT | Réaliser l’infrastructure d’accueil VBCI |  |  | 1,05 |  | - |  |  | 1,05 |  | - | 1,05 |  |
+|  | Total |  |  | 88,67 |  | - |  |  | 88,67 |  | 0,30 | 88,37 |  |
+| TBF3 Opérations stratégique s | Niveau | Opérations |  |  | Engagements RàP à Eng Eng fin 2021 2022 2023 |  |  |  | 2022 | Paiements 2023 2024 2025 >2025 |  |  | Total |
 <!-- /tableau -->
 
 <!-- p. 420 -->

@@ -2301,17 +2301,17 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p064-t213 pages=64 -->
 01 – Traitement et jugement des contentieux civils
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 62 142 933 | 62 142 933 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 62 142 933 | 62 142 933 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 62 142 933 | 62 142 933 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 1 269 838 115 | 1 269 838 115 | 0 |  | 0 |
-| › Dépenses de personnel | 1 269 838 115 | 1 269 838 115 | 0 |  | 0 |
-| › Rémunérations d’activité | 780 596 283 | 780 596 283 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 483 839 505 | 483 839 505 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 5 402 327 | 5 402 327 | 0 |  | 0 |
-| Total | 1 331 981 048 | 1 331 981 048 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 62 142 933 | 62 142 933 | 0 | 0 |
+| › Dépenses de fonctionnement | 62 142 933 | 62 142 933 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 62 142 933 | 62 142 933 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 1 269 838 115 | 1 269 838 115 | 0 | 0 |
+| › Dépenses de personnel | 1 269 838 115 | 1 269 838 115 | 0 | 0 |
+| › Rémunérations d’activité | 780 596 283 | 780 596 283 | 0 | 0 |
+| › Cotisations et contributions sociales | 483 839 505 | 483 839 505 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 5 402 327 | 5 402 327 | 0 | 0 |
+| Total | 1 331 981 048 | 1 331 981 048 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne l’ensemble des moyens humains et budgétaires permettant aux services judiciaires de rendre des décisions en matière civile, commerciale ou sociale par la Cour de cassation, les cours d’appel, les tribunaux judiciaires, les tribunaux de proximité, les conseils de prud’hommes et les tribunaux de commerce. Les crédits hors titre 2 comprennent essentiellement les frais de justice et dans une moindre mesure des moyens de fonctionnement courant pour couvrir les menues dépenses des conciliateurs.
@@ -2405,14 +2405,14 @@ La hausse des frais de justice prend également en compte la hausse du tarif des
 <!-- tableau id=p066-t473 pages=66 -->
 03 – Cassation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 79 101 553 | 79 101 553 | 0 |  | 0 |
-| › Dépenses de personnel | 79 101 553 | 79 101 553 | 0 |  | 0 |
-| › Rémunérations d’activité | 48 625 394 | 48 625 394 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 30 139 634 | 30 139 634 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 336 525 | 336 525 | 0 |  | 0 |
-| Total | 79 101 553 | 79 101 553 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 79 101 553 | 79 101 553 | 0 | 0 |
+| › Dépenses de personnel | 79 101 553 | 79 101 553 | 0 | 0 |
+| › Rémunérations d’activité | 48 625 394 | 48 625 394 | 0 | 0 |
+| › Cotisations et contributions sociales | 30 139 634 | 30 139 634 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 336 525 | 336 525 | 0 | 0 |
+| Total | 79 101 553 | 79 101 553 | 0 | 0 |
 <!-- /tableau -->
 
 L’action couvre :
@@ -2431,14 +2431,14 @@ L’action couvre :
 <!-- tableau id=p067-t172 pages=67 -->
 05 – Enregistrement des décisions judiciaires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 12 639 826 | 12 639 826 | 0 |  | 0 |
-| › Dépenses de personnel | 12 639 826 | 12 639 826 | 0 |  | 0 |
-| › Rémunérations d’activité | 7 769 967 | 7 769 967 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 4 816 084 | 4 816 084 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 53 775 | 53 775 | 0 |  | 0 |
-| Total | 12 639 826 | 12 639 826 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 12 639 826 | 12 639 826 | 0 | 0 |
+| › Dépenses de personnel | 12 639 826 | 12 639 826 | 0 | 0 |
+| › Rémunérations d’activité | 7 769 967 | 7 769 967 | 0 | 0 |
+| › Cotisations et contributions sociales | 4 816 084 | 4 816 084 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 53 775 | 53 775 | 0 | 0 |
+| Total | 12 639 826 | 12 639 826 | 0 | 0 |
 <!-- /tableau -->
 
 L’action couvre l’ensemble des moyens humains permettant le fonctionnement du casier judiciaire national, service à compétence nationale implanté à Nantes.
@@ -2551,18 +2551,18 @@ S’agissant des contrats de partenariat public-privé (52,92 M€) :
 <!-- tableau id=p070-t172 pages=70 -->
 07 – Formation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 62 108 159 | 62 108 159 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 62 108 159 | 62 108 159 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 13 108 159 | 13 108 159 | 0 |  | 0 |
-| › Subventions pour charges de service public | 49 000 000 | 49 000 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 147 796 941 | 147 796 941 | 0 |  | 0 |
-| › Dépenses de personnel | 147 796 941 | 147 796 941 | 0 |  | 0 |
-| › Rémunérations d’activité | 90 853 898 | 90 853 898 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 56 314 264 | 56 314 264 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 628 779 | 628 779 | 0 |  | 0 |
-| Total | 209 905 100 | 209 905 100 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 62 108 159 | 62 108 159 | 0 | 0 |
+| › Dépenses de fonctionnement | 62 108 159 | 62 108 159 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 13 108 159 | 13 108 159 | 0 | 0 |
+| › Subventions pour charges de service public | 49 000 000 | 49 000 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 147 796 941 | 147 796 941 | 0 | 0 |
+| › Dépenses de personnel | 147 796 941 | 147 796 941 | 0 | 0 |
+| › Rémunérations d’activité | 90 853 898 | 90 853 898 | 0 | 0 |
+| › Cotisations et contributions sociales | 56 314 264 | 56 314 264 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 628 779 | 628 779 | 0 | 0 |
+| Total | 209 905 100 | 209 905 100 | 0 | 0 |
 <!-- /tableau -->
 
 L’action couvre l’ensemble des moyens humains et budgétaires permettant d’assurer la formation initiale et continue des magistrats et des fonctionnaires des greffes.
@@ -2598,14 +2598,14 @@ La formation initiale est dispensée au sein de deux écoles :
 <!-- tableau id=p071-t172 pages=71 -->
 08 – Support à l'accès au droit et à la justice
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 14 180 048 | 14 180 048 | 0 |  | 0 |
-| › Dépenses de personnel | 14 180 048 | 14 180 048 | 0 |  | 0 |
-| › Rémunérations d’activité | 8 720 243 | 8 720 243 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 5 399 518 | 5 399 518 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 60 287 | 60 287 | 0 |  | 0 |
-| Total | 14 180 048 | 14 180 048 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 14 180 048 | 14 180 048 | 0 | 0 |
+| › Dépenses de personnel | 14 180 048 | 14 180 048 | 0 | 0 |
+| › Rémunérations d’activité | 8 720 243 | 8 720 243 | 0 | 0 |
+| › Cotisations et contributions sociales | 5 399 518 | 5 399 518 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 60 287 | 60 287 | 0 | 0 |
+| Total | 14 180 048 | 14 180 048 | 0 | 0 |
 <!-- /tableau -->
 
 L’action porte sur la mise en œuvre de la politique de l’accès au droit et à la justice, qui se traduit notamment par le fonctionnement des bureaux d’aide juridictionnelle, des maisons de la justice et du droit, ainsi que par la gestion et l’animation des conseils départementaux de l’accès au droit.
@@ -4360,20 +4360,20 @@ L’action 1 ne contribue pas au plan de relance.
 <!-- tableau id=p119-t455 pages=119 -->
 02 – Accueil et accompagnement des personnes placées sous main de justice
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 485 767 501 | 790 410 504 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 470 744 871 | 775 387 874 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 470 744 871 | 775 387 874 | 0 |  | 0 |
-| › Dépenses d’intervention | 15 022 630 | 15 022 630 | 0 |  | 0 |
-| › Transferts aux ménages | 7 022 630 | 7 022 630 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 8 000 000 | 8 000 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 367 819 159 | 367 819 159 | 0 |  | 0 |
-| › Dépenses de personnel | 367 819 159 | 367 819 159 | 0 |  | 0 |
-| › Rémunérations d’activité | 213 467 412 | 213 467 412 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 151 640 281 | 151 640 281 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 711 466 | 2 711 466 | 0 |  | 0 |
-| Total | 853 586 660 | 1 158 229 663 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 485 767 501 | 790 410 504 | 0 | 0 |
+| › Dépenses de fonctionnement | 470 744 871 | 775 387 874 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 470 744 871 | 775 387 874 | 0 | 0 |
+| › Dépenses d’intervention | 15 022 630 | 15 022 630 | 0 | 0 |
+| › Transferts aux ménages | 7 022 630 | 7 022 630 | 0 | 0 |
+| › Transferts aux autres collectivités | 8 000 000 | 8 000 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 367 819 159 | 367 819 159 | 0 | 0 |
+| › Dépenses de personnel | 367 819 159 | 367 819 159 | 0 | 0 |
+| › Rémunérations d’activité | 213 467 412 | 213 467 412 | 0 | 0 |
+| › Cotisations et contributions sociales | 151 640 281 | 151 640 281 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 711 466 | 2 711 466 | 0 | 0 |
+| Total | 853 586 660 | 1 158 229 663 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 2 retrace l’ensemble des moyens nécessaires à l’accueil et à l’accompagnement des personnes placées sous main de justice. Cette action regroupe ainsi les crédits nécessaires au fonctionnement des établissements pénitentiaires, que leur gestion soit déléguée ou publique. Elle comprend notamment les crédits pour l’hébergement et la restauration des personnes détenues et l’entretien des bâtiments. Elle inclut, par ailleurs, l’ensemble des crédits dédiés à la réinsertion des personnes placées sous main de justice, qu’elles soient prises en charge en milieu fermé ou ouvert. Accueil / Entretien
@@ -6328,19 +6328,19 @@ UEAJ seront créées ou rénovées en vue d’améliorer les capacités de prise
 <!-- tableau id=p175-t236 pages=175 -->
 03 – Soutien
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 25 204 194 | 22 461 450 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 24 414 693 | 20 751 949 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 24 414 693 | 20 751 949 | 0 |  | 0 |
-| › Dépenses d’investissement | 789 501 | 1 709 501 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 789 501 | 1 709 501 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 110 506 457 | 110 506 457 | 0 |  | 0 |
-| › Dépenses de personnel | 110 506 457 | 110 506 457 | 0 |  | 0 |
-| › Rémunérations d’activité | 67 190 459 | 67 190 459 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 41 770 298 | 41 770 298 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 545 700 | 1 545 700 | 0 |  | 0 |
-| Total | 135 710 651 | 132 967 907 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 25 204 194 | 22 461 450 | 0 | 0 |
+| › Dépenses de fonctionnement | 24 414 693 | 20 751 949 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 24 414 693 | 20 751 949 | 0 | 0 |
+| › Dépenses d’investissement | 789 501 | 1 709 501 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 789 501 | 1 709 501 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 110 506 457 | 110 506 457 | 0 | 0 |
+| › Dépenses de personnel | 110 506 457 | 110 506 457 | 0 | 0 |
+| › Rémunérations d’activité | 67 190 459 | 67 190 459 | 0 | 0 |
+| › Cotisations et contributions sociales | 41 770 298 | 41 770 298 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 545 700 | 1 545 700 | 0 | 0 |
+| Total | 135 710 651 | 132 967 907 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits nécessaires à la fonction support de pilotage, de gestion, d’animation et de coordination avec les partenaires. Outre l’administration centrale de la PJJ, cette fonction comprend les deux échelons territoriaux constitués par les 9 directions interrégionales et les 55 directions territoriales (y compris la Polynésie française).
@@ -6414,21 +6414,21 @@ Ces crédits de titre 5 financent les opérations immobilières portant sur les 
 <!-- tableau id=p177-t402 pages=177 -->
 04 – Formation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 13 060 752 | 12 521 403 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 12 703 604 | 12 279 455 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 12 703 604 | 12 279 455 | 0 |  | 0 |
-| › Dépenses d’investissement | 307 148 | 191 948 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 307 148 | 191 948 | 0 |  | 0 |
-| › Dépenses d’intervention | 50 000 | 50 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 50 000 | 50 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 34 242 581 | 34 242 581 | 0 |  | 0 |
-| › Dépenses de personnel | 34 242 581 | 34 242 581 | 0 |  | 0 |
-| › Rémunérations d’activité | 20 828 397 | 20 828 397 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 12 935 509 | 12 935 509 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 478 675 | 478 675 | 0 |  | 0 |
-| Total | 47 303 333 | 46 763 984 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 13 060 752 | 12 521 403 | 0 | 0 |
+| › Dépenses de fonctionnement | 12 703 604 | 12 279 455 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 12 703 604 | 12 279 455 | 0 | 0 |
+| › Dépenses d’investissement | 307 148 | 191 948 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 307 148 | 191 948 | 0 | 0 |
+| › Dépenses d’intervention | 50 000 | 50 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 50 000 | 50 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 34 242 581 | 34 242 581 | 0 | 0 |
+| › Dépenses de personnel | 34 242 581 | 34 242 581 | 0 | 0 |
+| › Rémunérations d’activité | 20 828 397 | 20 828 397 | 0 | 0 |
+| › Cotisations et contributions sociales | 12 935 509 | 12 935 509 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 478 675 | 478 675 | 0 | 0 |
+| Total | 47 303 333 | 46 763 984 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action concerne la formation assurée par l’École nationale de protection judiciaire de la jeunesse (ENPJJ) ; service à compétence nationale depuis l’arrêté du 3 mai 2017 dont le site central est implanté à Roubaix, et ses neuf pôles territoriaux de formation (PTF) dans les directions interrégionales. Deux missions Outre-mer sont rattachées au PTF Île-de-France.
@@ -7117,15 +7117,15 @@ Les CP 2025 sur engagements antérieurs à 2025 et les CP 2026 sur engagements n
 <!-- tableau id=p199-t213 pages=199 -->
 01 – Aide juridictionnelle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 660 951 691 | 660 951 691 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 35 000 | 35 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 35 000 | 35 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 660 916 691 | 660 916 691 | 0 |  | 0 |
-| › Transferts aux ménages | 660 851 691 | 660 851 691 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 65 000 | 65 000 | 0 |  | 0 |
-| Total | 660 951 691 | 660 951 691 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 660 951 691 | 660 951 691 | 0 | 0 |
+| › Dépenses de fonctionnement | 35 000 | 35 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 35 000 | 35 000 | 0 | 0 |
+| › Dépenses d’intervention | 660 916 691 | 660 916 691 | 0 | 0 |
+| › Transferts aux ménages | 660 851 691 | 660 851 691 | 0 | 0 |
+| › Transferts aux autres collectivités | 65 000 | 65 000 | 0 | 0 |
+| Total | 660 951 691 | 660 951 691 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 1 recouvre l’ensemble des moyens permettant de favoriser une défense de qualité des justiciables aux ressources financières modestes, en avançant les dépenses afférentes aux instances, procédures ou actes, tout en maîtrisant le montant de l’effort financier consenti par l’État. Outre l’aide juridictionnelle, l’action inclut les aides à l’intervention de l’avocat dans les procédures non juridictionnelles (assistance d’une personne placée en garde à vue, entendue librement ou retenue ; assistance d’une personne présentée devant le procureur de la République ; intervention en matière de médiation ou de composition pénales ; assistance des détenus lors de procédures disciplinaires ou d’isolement) et l’aide à la médiation.
@@ -7232,15 +7232,15 @@ Les dépenses de fonctionnement concernent les prestations effectuées par l’A
 <!-- tableau id=p202-t444 pages=202 -->
 02 – Développement de l'accès au droit et du réseau judiciaire de proximité
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 14 486 858 | 14 486 858 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 586 000 | 586 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 586 000 | 586 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 13 900 858 | 13 900 858 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 235 000 | 235 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 13 665 858 | 13 665 858 | 0 |  | 0 |
-| Total | 14 486 858 | 14 486 858 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 14 486 858 | 14 486 858 | 0 | 0 |
+| › Dépenses de fonctionnement | 586 000 | 586 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 586 000 | 586 000 | 0 | 0 |
+| › Dépenses d’intervention | 13 900 858 | 13 900 858 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 235 000 | 235 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 13 665 858 | 13 665 858 | 0 | 0 |
+| Total | 14 486 858 | 14 486 858 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 2 tend à mettre en œuvre une politique publique d’aide à l’accès au droit tournée vers l’ensemble des usagers, à partir de structures et de dispositifs institués dans un cadre partenarial. Le renforcement de cette politique constitue un des objectifs de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle. Dans un contexte où les demandes d’accès au droit se développent et concernent des domaines de plus en plus variés et des populations parmi les plus démunies, cette politique s’appuie sur :
@@ -7315,13 +7315,13 @@ Enfin, le budget de l’action 03 continue de soutenir la mise en œuvre, au bé
 <!-- tableau id=p205-t428 pages=205 -->
 04 – Médiation et espaces de rencontre
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 14 231 364 | 14 231 364 | 0 |  | 0 |
-| › Dépenses d’intervention | 14 231 364 | 14 231 364 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 30 000 | 30 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 14 201 364 | 14 201 364 | 0 |  | 0 |
-| Total | 14 231 364 | 14 231 364 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 14 231 364 | 14 231 364 | 0 | 0 |
+| › Dépenses d’intervention | 14 231 364 | 14 231 364 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 30 000 | 30 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 14 201 364 | 14 201 364 | 0 | 0 |
+| Total | 14 231 364 | 14 231 364 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action tend, d’une part, à développer la résolution amiable des conflits dans le domaine familial et, d’autre part, à maintenir des liens entre parent(s) et enfant(s) grâce à des espaces de rencontre qui sont aménagés à cette fin. Elle participe notamment au développement des modes alternatifs de règlement des litiges que promeut la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice. Les crédits de l’action sont uniquement des crédits d’intervention destinés essentiellement à soutenir un réseau d’associations locales sur lesquelles repose la mise en œuvre de cette politique publique. Fin 2023, ce réseau était composé de 306 associations locales et 10 collectivités territoriales ou structures relevant d’une collectivité territoriale. Sur les 316 organismes subventionnés en 2023, 125 ont œuvré uniquement dans le domaine de la médiation, 83 uniquement au titre d’un espace de rencontre et 108 ont exercé une activité mixte.
@@ -9166,19 +9166,19 @@ Pour 2024, et au regard des prévisions d’exécution du programme, le solde de
 <!-- tableau id=p254-t213 pages=254 -->
 01 – État major
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 960 000 | 960 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 650 000 | 650 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 650 000 | 650 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 310 000 | 310 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 310 000 | 310 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 11 001 164 | 11 001 164 | 0 |  | 0 |
-| › Dépenses de personnel | 11 001 164 | 11 001 164 | 0 |  | 0 |
-| › Rémunérations d’activité | 6 920 053 | 6 920 053 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 3 942 710 | 3 942 710 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 138 401 | 138 401 | 0 |  | 0 |
-| Total | 11 961 164 | 11 961 164 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 960 000 | 960 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 650 000 | 650 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 650 000 | 650 000 | 0 | 0 |
+| › Dépenses d’intervention | 310 000 | 310 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 310 000 | 310 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 11 001 164 | 11 001 164 | 0 | 0 |
+| › Dépenses de personnel | 11 001 164 | 11 001 164 | 0 | 0 |
+| › Rémunérations d’activité | 6 920 053 | 6 920 053 | 0 | 0 |
+| › Cotisations et contributions sociales | 3 942 710 | 3 942 710 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 138 401 | 138 401 | 0 | 0 |
+| Total | 11 961 164 | 11 961 164 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 1 est le support des dépenses propres aux fonctions d’état-major du ministère, exercées par le garde des Sceaux, ministre de la justice, son cabinet et le bureau du cabinet qui leur apporte un appui administratif et logistique. Les moyens de l’action sont constitués de crédits de fonctionnement, d’intervention et de personnel.
@@ -9207,14 +9207,14 @@ Les montants hors titre 2 prévus dans le cadre du PLF 2025 restent stables et s
 <!-- tableau id=p255-t172 pages=255 -->
 02 – Activité normative
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 34 406 506 | 34 406 506 | 0 |  | 0 |
-| › Dépenses de personnel | 34 406 506 | 34 406 506 | 0 |  | 0 |
-| › Rémunérations d’activité | 20 518 720 | 20 518 720 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 13 477 412 | 13 477 412 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 410 374 | 410 374 | 0 |  | 0 |
-| Total | 34 406 506 | 34 406 506 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 34 406 506 | 34 406 506 | 0 | 0 |
+| › Dépenses de personnel | 34 406 506 | 34 406 506 | 0 | 0 |
+| › Rémunérations d’activité | 20 518 720 | 20 518 720 | 0 | 0 |
+| › Cotisations et contributions sociales | 13 477 412 | 13 477 412 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 410 374 | 410 374 | 0 | 0 |
+| Total | 34 406 506 | 34 406 506 | 0 | 0 |
 <!-- /tableau -->
 
 Le montant des crédits inscrits à cette action correspond aux rémunérations des personnels œuvrant à l’activité normative. L’action a pour finalité de regrouper les fonctions législatives et normatives en matière civile, pénale et de droit public, qu’elles soient exercées au plan national ou au plan international.
@@ -9235,22 +9235,22 @@ Le nombre d’emplois sur l’action 2 prévu pour 2025 est de 345,2 ETPT essent
 <!-- tableau id=p256-t172 pages=256 -->
 03 – Évaluation, contrôle, études et recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 611 268 | 2 771 268 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 687 385 | 1 847 385 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 580 532 | 740 532 | 0 |  | 0 |
-| › Subventions pour charges de service public | 1 106 853 | 1 106 853 | 0 |  | 0 |
-| › Dépenses d’investissement | 25 000 | 25 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 25 000 | 25 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 898 883 | 898 883 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 898 883 | 898 883 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 22 479 841 | 22 479 841 | 0 |  | 0 |
-| › Dépenses de personnel | 22 479 841 | 22 479 841 | 0 |  | 0 |
-| › Rémunérations d’activité | 13 730 892 | 13 730 892 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 8 474 331 | 8 474 331 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 274 618 | 274 618 | 0 |  | 0 |
-| Total | 25 091 109 | 25 251 109 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 611 268 | 2 771 268 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 687 385 | 1 847 385 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 580 532 | 740 532 | 0 | 0 |
+| › Subventions pour charges de service public | 1 106 853 | 1 106 853 | 0 | 0 |
+| › Dépenses d’investissement | 25 000 | 25 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 25 000 | 25 000 | 0 | 0 |
+| › Dépenses d’intervention | 898 883 | 898 883 | 0 | 0 |
+| › Transferts aux autres collectivités | 898 883 | 898 883 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 22 479 841 | 22 479 841 | 0 | 0 |
+| › Dépenses de personnel | 22 479 841 | 22 479 841 | 0 | 0 |
+| › Rémunérations d’activité | 13 730 892 | 13 730 892 | 0 | 0 |
+| › Cotisations et contributions sociales | 8 474 331 | 8 474 331 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 274 618 | 274 618 | 0 | 0 |
+| Total | 25 091 109 | 25 251 109 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les fonctions d’inspection générale et d’évaluation, les missions transversales d’études et de statistiques, les activités européennes et internationales ainsi que les actions menées sous l’égide et pour le compte du ministère dans le domaine de la recherche.
@@ -9367,19 +9367,19 @@ Le programme 310 « conduite et pilotage de la politique de la Justice » est é
 <!-- tableau id=p259-t410 pages=259 -->
 05 – Developpement des techniques d’enquetes numeriques judiciaires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 30 650 000 | 48 750 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 30 650 000 | 31 890 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 30 650 000 | 31 890 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 16 860 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 0 | 16 860 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 5 979 958 | 5 979 958 | 0 |  | 0 |
-| › Dépenses de personnel | 5 979 958 | 5 979 958 | 0 |  | 0 |
-| › Rémunérations d’activité | 4 477 354 | 4 477 354 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 413 057 | 1 413 057 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 89 547 | 89 547 | 0 |  | 0 |
-| Total | 36 629 958 | 54 729 958 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 30 650 000 | 48 750 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 30 650 000 | 31 890 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 30 650 000 | 31 890 000 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 16 860 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 0 | 16 860 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 5 979 958 | 5 979 958 | 0 | 0 |
+| › Dépenses de personnel | 5 979 958 | 5 979 958 | 0 | 0 |
+| › Rémunérations d’activité | 4 477 354 | 4 477 354 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 413 057 | 1 413 057 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 89 547 | 89 547 | 0 | 0 |
+| Total | 36 629 958 | 54 729 958 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action constitue le support budgétaire des crédits de l’Agence nationale des techniques d’enquêtes numériques judiciaires (ANTENJ) qui relève du secrétariat général. Ses moyens se composent essentiellement de crédits de personnel, de fonctionnement et d’investissement.
@@ -9437,19 +9437,19 @@ Ceux-ci visent à couvrir la participation du ministère à la coopération inte
 <!-- tableau id=p261-t172 pages=261 -->
 09 – Action informatique ministérielle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 210 707 315 | 235 227 656 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 210 707 315 | 217 207 656 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 210 707 315 | 217 207 656 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 18 020 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 0 | 18 020 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 55 698 619 | 55 698 619 | 0 |  | 0 |
-| › Dépenses de personnel | 55 698 619 | 55 698 619 | 0 |  | 0 |
-| › Rémunérations d’activité | 41 703 039 | 41 703 039 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 13 161 519 | 13 161 519 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 834 061 | 834 061 | 0 |  | 0 |
-| Total | 266 405 934 | 290 926 275 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 210 707 315 | 235 227 656 | 0 | 0 |
+| › Dépenses de fonctionnement | 210 707 315 | 217 207 656 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 210 707 315 | 217 207 656 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 18 020 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 0 | 18 020 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 55 698 619 | 55 698 619 | 0 | 0 |
+| › Dépenses de personnel | 55 698 619 | 55 698 619 | 0 | 0 |
+| › Rémunérations d’activité | 41 703 039 | 41 703 039 | 0 | 0 |
+| › Cotisations et contributions sociales | 13 161 519 | 13 161 519 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 834 061 | 834 061 | 0 | 0 |
+| Total | 266 405 934 | 290 926 275 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action constitue le support budgétaire des crédits de la direction du numérique (DNUM) qui relève du secrétariat général. Ses moyens se composent essentiellement de crédits de personnel, de fonctionnement et d’investissement.
@@ -10658,17 +10658,17 @@ Ils correspondent aux soldes suivants :
 <!-- tableau id=p295-t213 pages=295 -->
 01 – Conseil supérieur de la magistrature
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 362 523 | 2 445 316 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 362 523 | 2 445 316 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 362 523 | 2 445 316 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 3 469 933 | 3 469 933 | 0 |  | 0 |
-| › Dépenses de personnel | 3 469 933 | 3 469 933 | 0 |  | 0 |
-| › Rémunérations d’activité | 2 563 160 | 2 563 160 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 880 282 | 880 282 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 26 491 | 26 491 | 0 |  | 0 |
-| Total | 4 832 456 | 5 915 249 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 362 523 | 2 445 316 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 362 523 | 2 445 316 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 362 523 | 2 445 316 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 3 469 933 | 3 469 933 | 0 | 0 |
+| › Dépenses de personnel | 3 469 933 | 3 469 933 | 0 | 0 |
+| › Rémunérations d’activité | 2 563 160 | 2 563 160 | 0 | 0 |
+| › Cotisations et contributions sociales | 880 282 | 880 282 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 26 491 | 26 491 | 0 | 0 |
+| Total | 4 832 456 | 5 915 249 | 0 | 0 |
 <!-- /tableau -->
 
 Les dépenses du programme 335 sont présentées pour l’année 2025 à hauteur de 4 832 456 € en autorisations d’engagement (AE) et 5 915 249 € en crédits de paiement (CP). Ces dépenses sont réparties entre dépenses de personnel et dépenses de fonctionnement.

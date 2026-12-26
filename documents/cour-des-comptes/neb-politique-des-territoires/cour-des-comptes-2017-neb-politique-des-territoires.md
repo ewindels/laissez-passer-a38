@@ -860,16 +860,16 @@ En 2017, le rythme de déploiement du dispositif des maisons de service au publi
 <!-- tableau id=p041-t378 pages=41 -->
 Tableau n° 16 : Dépenses d’intervention du programme 112
 
-| (en M€) | (en M€) | LFI 2017 › AE | LFI 2017 › AE | LFI 2017 › CP | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › AE | Exécution 2017 › CP | Exécution 2017 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PAT |  |  | 20,00 |  | 19,00 |  | 18,50 |  | 17,98 |
-| CPER |  |  | 127,97 |  | 100,81 |  | 90,16 |  | 96,43 |
-| Pôles de compétitivité |  |  | 2,55 |  | 2,55 |  | 2,55 |  | 2,53 |
-| Restructurations de défense |  |  | 6,03 |  | 11,57 |  | 2,07 |  | 5,49 |
-| Maisons de services au public (hors FIO) |  |  | 15,49 |  | 15,49 |  | 17,64 |  | 18,00 |
-| Contrats de ruralité |  |  | 212,19 |  | 25,47 |  | 145,09 |  | 7,28 |
-| Pacte État-métropole |  |  | 20,00 |  | 4,23 |  | 18,97 |  | 3,71 |
-|  | Total |  | 404,23 |  | 179,12 |  | 294,93 |  | 151,39 |
+| (en M€) | (en M€) | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP |
+| --- | --- | --- | --- | --- | --- |
+| PAT |  | 20,00 | 19,00 | 18,50 | 17,98 |
+| CPER |  | 127,97 | 100,81 | 90,16 | 96,43 |
+| Pôles de compétitivité |  | 2,55 | 2,55 | 2,55 | 2,53 |
+| Restructurations de défense |  | 6,03 | 11,57 | 2,07 | 5,49 |
+| Maisons de services au public (hors FIO) |  | 15,49 | 15,49 | 17,64 | 18,00 |
+| Contrats de ruralité |  | 212,19 | 25,47 | 145,09 | 7,28 |
+| Pacte État-métropole |  | 20,00 | 4,23 | 18,97 | 3,71 |
+|  | Total | 404,23 | 179,12 | 294,93 | 151,39 |
 <!-- /tableau -->
 
 Source : Cour des comptes

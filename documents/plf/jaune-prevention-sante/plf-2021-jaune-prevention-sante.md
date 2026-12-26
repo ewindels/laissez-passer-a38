@@ -1429,12 +1429,12 @@ mis à disposition par l'INCa ;
 <!-- tableau id=p053-t227 pages=53 -->
 -Bien identifier le médecin à qui le résultat devra être transmis.
 
-| Contribuer au dépistage des cancers | Prendre en charge les invitations aux dépistages organisés du cancer en inter régimes (Expérimentation) | Prendre en charge les invitations aux dépistages organisés du cancer en inter régimes (Expérimentation) | Le premier palier d’IDOC a vocation à être mis en œuvre au |
-| --- | --- | --- | --- |
-|  |  |  | troisième trimestre 2020. Ce palier se caractérise par l’har-monisation des normes d’échanges des fichiers des dépis-tages envoyés par l’AM aux CRCDC |
-|  |  | Promouvoir la participation aux | 48 actions locales ont été financées au titre du FNPEIS en |
-|  |  | trois dépistages organisés par des | 2019 pour promouvoir la participation aux dépistages orga- |
-|  |  | actions ciblées et partenariales | nisés des cancers pour un montant de 268 500 € |
+| Contribuer au dépistage des cancers | Prendre en charge les invitations aux dépistages organisés du cancer en inter régimes (Expérimentation) | Le premier palier d’IDOC a vocation à être mis en œuvre au |
+| --- | --- | --- |
+|  |  | troisième trimestre 2020. Ce palier se caractérise par l’har-monisation des normes d’échanges des fichiers des dépis-tages envoyés par l’AM aux CRCDC |
+|  | Promouvoir la participation aux | 48 actions locales ont été financées au titre du FNPEIS en |
+|  | trois dépistages organisés par des | 2019 pour promouvoir la participation aux dépistages orga- |
+|  | actions ciblées et partenariales | nisés des cancers pour un montant de 268 500 € |
 <!-- /tableau -->
 
 La mise en œuvre des programmes nationaux de dépistages organisés des cancers (Cancers du sein, cancers colorectaux et cancers du col de l’utérus) s’appuie sur une importante mobilisation des centres régionaux de coordination des dépistages des cancers dans les régions. Leur action contribue au maintien d’un service de qualité et de proximité rendu à la population et aux professionnels de santé.
@@ -4760,25 +4760,25 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- tableau id=p202-t075 pages=202 -->
 3.2.22. PREVENTION & PROMOTION DE LA SANTE
 
-| ACTIONS / PROJETS | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Autres actions : | ANSP / Santé publique France | 2 943 867,08 € | 4 384 525,51 € | 3 519 032,08 € | 3 451 549,31 € | ° | ° | DSS |
-|  | Prévention des risques environnemen-taux |  |  |  |  |  |  |  |  |
-|  | Santé mentale |  |  |  |  |  |  |  |  |
-|  | Santé périnatale et soutien à la paren-talité |  |  |  |  |  |  |  |  |
-|  | Personnes âgées et populations vulné-rables |  |  |  |  |  |  |  |  |
-|  | Migrants. |  |  |  |  |  |  |  |  |
-|  | Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | 173 823,80 € | 174 946,40 € | 213 750,92 € | 218 523,89 € | 76 127,64 € | 76 127,64 € | Programme 204 |
-|  | 204-11 Pilotage de la politique de santé publique |  |  |  |  |  |  |  |  |
-|  | Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | 17 897,01 € | 32 128,21 € | 34 986,56 € | 39 788,36 € | ° | ° | Programme 204 |
-|  | 204-12 Accès à la santé et éducation à la santé |  |  |  |  |  |  |  |  |
-|  | Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | 24 593,94 € | 21 293,32 € | 134 900,00 € | 140 910,62 € | ° | 49 360,00 € | Programme 204 |
-|  | 204-15 Prévention des risques liés à l'environnement, au travail et à l'ali-mentation |  |  |  |  |  |  |  |  |
-|  | Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | 111 984,00 € | 111 984,00 € | ° | 40 322,00 € | ° | ° | Programme 204 |
-|  | 204-19 Modernisation de l'offre de soins |  |  |  |  |  |  |  |  |
-|  | Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | ° | ° | 640 000,00 € | 137 391,59 € | ° | 502 608,41 € | Programme 204 |
-|  | Actions qualifiées comme "Savoir" |  |  |  |  |  |  |  |  |
-|  | (Classification interne à la DGS) |  |  |  |  |  |  |  |  |
+| ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres actions : | ANSP / Santé publique France | 2 943 867,08 € | 4 384 525,51 € | 3 519 032,08 € | 3 451 549,31 € | ° | ° | DSS |
+| Prévention des risques environnemen-taux |  |  |  |  |  |  |  |  |
+| Santé mentale |  |  |  |  |  |  |  |  |
+| Santé périnatale et soutien à la paren-talité |  |  |  |  |  |  |  |  |
+| Personnes âgées et populations vulné-rables |  |  |  |  |  |  |  |  |
+| Migrants. |  |  |  |  |  |  |  |  |
+| Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | 173 823,80 € | 174 946,40 € | 213 750,92 € | 218 523,89 € | 76 127,64 € | 76 127,64 € | Programme 204 |
+| 204-11 Pilotage de la politique de santé publique |  |  |  |  |  |  |  |  |
+| Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | 17 897,01 € | 32 128,21 € | 34 986,56 € | 39 788,36 € | ° | ° | Programme 204 |
+| 204-12 Accès à la santé et éducation à la santé |  |  |  |  |  |  |  |  |
+| Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | 24 593,94 € | 21 293,32 € | 134 900,00 € | 140 910,62 € | ° | 49 360,00 € | Programme 204 |
+| 204-15 Prévention des risques liés à l'environnement, au travail et à l'ali-mentation |  |  |  |  |  |  |  |  |
+| Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | 111 984,00 € | 111 984,00 € | ° | 40 322,00 € | ° | ° | Programme 204 |
+| 204-19 Modernisation de l'offre de soins |  |  |  |  |  |  |  |  |
+| Programme 204 - Prévention, sécurité sanitaire et offre de soins : | INSERM | ° | ° | 640 000,00 € | 137 391,59 € | ° | 502 608,41 € | Programme 204 |
+| Actions qualifiées comme "Savoir" |  |  |  |  |  |  |  |  |
+| (Classification interne à la DGS) |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 203 -->

@@ -1570,19 +1570,19 @@ Eléments de construction des ONDAM 2009 à 2011
 <!-- tableau id=p064-t447 pages=64 -->
 En Md€
 
-|  | ONDAM | ONDAM |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Base (après changements de périmètre) |  |  | 152,57 |  | 157,62 |  |  |
-| + |  |  |  |  |  |  | 162,40 |
-| Evolution tendancielle |  | Taux | \+ 4,5% |  | \+ 4,3% |  | \+ 4,2% |
-| › |  | Montant | \+ 6,91 |  | \+ 6,73 |  | \+ 6,84 |
-| › Montant (avant provisions et économies) |  |  | 159,48 |  | 164,35 |  |  |
-| + |  |  |  |  |  |  | 169,24 |
-| › Dépenses |  |  |  | \+ 0,44 |  | \+ 0,43 | \+ 0,42 |
-| › Economies |  |  |  | -2,31 |  | -2,37 | -2,56 |
-| › Montant de l'objectif |  |  |  | 157,61 |  | 162,42 | 167,10 |
-| Evolution cible |  | Taux | \+ 3,3% |  | \+ 3,0% |  | \+ 2,9% |
-| › |  | Montant | \+5,04 |  | \+4,80 |  | \+4,70 |
+|  | ONDAM |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Base (après changements de périmètre) |  | 152,57 |  | 157,62 |  |  |
+| + |  |  |  |  |  | 162,40 |
+| Evolution tendancielle | Taux | \+ 4,5% |  | \+ 4,3% |  | \+ 4,2% |
+| › | Montant | \+ 6,91 |  | \+ 6,73 |  | \+ 6,84 |
+| › Montant (avant provisions et économies) |  | 159,48 |  | 164,35 |  |  |
+| + |  |  |  |  |  | 169,24 |
+| › Dépenses |  |  | \+ 0,44 |  | \+ 0,43 | \+ 0,42 |
+| › Economies |  |  | -2,31 |  | -2,37 | -2,56 |
+| › Montant de l'objectif |  |  | 157,61 |  | 162,42 | 167,10 |
+| Evolution cible | Taux | \+ 3,3% |  | \+ 3,0% |  | \+ 2,9% |
+| › | Montant | \+5,04 |  | \+4,80 |  | \+4,70 |
 <!-- /tableau -->
 
 Source :  Notes DSS de construction des ONDAM
@@ -1608,19 +1608,19 @@ Eléments de construction des ONDAM « soins de ville » 2009 à 2011
 <!-- tableau id=p065-t344 pages=65 -->
 En Md€
 
-|  | Soins de ville | Soins de ville |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Base (après changements de périmètre) |  |  | 71,02 |  | 73,22 |  |  |
-| + |  |  |  |  |  |  | 75,21 |
-| Evolution tendancielle |  | Taux | \+ 5,2% |  | \+ 5,0% |  | \+ 4,7% |
-| › |  | Montant | \+ 3,68 |  | \+ 3,66 |  | \+ 3,56 |
-| › Montant (avant provisions et économies) |  |  | 74,70 |  | 76,88 |  |  |
-| + |  |  |  |  |  |  | 78,77 |
-| › Dépenses |  |  |  | \+ 0,44 |  | \+ 0,36 | \+ 0,42 |
-| › Economies |  |  |  | -1,95 |  | -1,99 | -1,89 |
-| › Montant du sous-objectif |  |  |  | 73,19 |  | 75,24 | 77,30 |
-| Evolution cible |  | Taux | \+ 3,1% |  | \+ 2,8% |  | \+ 2,8% |
-| › |  | Montant | \+ 2,17 |  | \+ 2,02 |  | \+ 2,09 |
+|  | Soins de ville |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Base (après changements de périmètre) |  | 71,02 |  | 73,22 |  |  |
+| + |  |  |  |  |  | 75,21 |
+| Evolution tendancielle | Taux | \+ 5,2% |  | \+ 5,0% |  | \+ 4,7% |
+| › | Montant | \+ 3,68 |  | \+ 3,66 |  | \+ 3,56 |
+| › Montant (avant provisions et économies) |  | 74,70 |  | 76,88 |  |  |
+| + |  |  |  |  |  | 78,77 |
+| › Dépenses |  |  | \+ 0,44 |  | \+ 0,36 | \+ 0,42 |
+| › Economies |  |  | -1,95 |  | -1,99 | -1,89 |
+| › Montant du sous-objectif |  |  | 73,19 |  | 75,24 | 77,30 |
+| Evolution cible | Taux | \+ 3,1% |  | \+ 2,8% |  | \+ 2,8% |
+| › | Montant | \+ 2,17 |  | \+ 2,02 |  | \+ 2,09 |
 <!-- /tableau -->
 
 Source :  Notes DSS de construction des ONDAM
@@ -1653,19 +1653,19 @@ Eléments de construction des ONDAM hospitaliers - 2009 à 2011
 <!-- tableau id=p066-t374 pages=66 -->
 En Md€
 
-|  | Etablissements de santé | Etablissements de santé |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Base (après changements de périmètre) |  |  | 67,56 |  | 69,30 |  |  |
-| + |  |  |  |  |  |  | 70,92 |
-| Evolution tendancielle |  | Taux | \+ 3,5% |  | \+ 3,2% |  | \+ 3,3% |
-| › |  | Montant | \+ 2,36 |  | \+ 2,22 |  | \+ 2,34 |
-| › Montant (avant provisions et économies) |  |  | 69,92 |  | 71,52 |  |  |
-| + |  |  |  |  |  |  | 73,26 |
-| › Dépenses |  |  |  | 0,00 |  | 0,07 | 0,00 |
-| › Economies |  |  |  | \+ 0,30 |  | -0,38 | -0,37 |
-| › Montant des sous-objectifs |  |  |  | 69,62 |  | 71,21 | 72,89 |
-| Evolution cible |  | Taux | \+ 3,1% |  | \+ 2,8% |  | \+ 2,8% |
-| › |  | Montant | \+ 2,06 |  | \+ 1,91 |  | \+ 1,97 |
+|  | Etablissements de santé |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Base (après changements de périmètre) |  | 67,56 |  | 69,30 |  |  |
+| + |  |  |  |  |  | 70,92 |
+| Evolution tendancielle | Taux | \+ 3,5% |  | \+ 3,2% |  | \+ 3,3% |
+| › | Montant | \+ 2,36 |  | \+ 2,22 |  | \+ 2,34 |
+| › Montant (avant provisions et économies) |  | 69,92 |  | 71,52 |  |  |
+| + |  |  |  |  |  | 73,26 |
+| › Dépenses |  |  | 0,00 |  | 0,07 | 0,00 |
+| › Economies |  |  | \+ 0,30 |  | -0,38 | -0,37 |
+| › Montant des sous-objectifs |  |  | 69,62 |  | 71,21 | 72,89 |
+| Evolution cible | Taux | \+ 3,1% |  | \+ 2,8% |  | \+ 2,8% |
+| › | Montant | \+ 2,06 |  | \+ 1,91 |  | \+ 1,97 |
 <!-- /tableau -->
 
 Source :  Notes DSS de construction des ONDAM
@@ -1712,19 +1712,19 @@ Eléments de construction des ONDAM médico-sociaux - 2009 à 2011
 <!-- tableau id=p068-t286 pages=68 -->
 En Md€
 
-|  | Etablissements et services médico-sociaux | Etablissements et services médico-sociaux |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Base (après changements de périmètre) |  |  | 13,06 |  | 14,11 |  |  |
-| + |  |  |  |  |  |  | 15,23 |
-| Evolution tendancielle |  | Taux | \+ 6,3% |  | \+ 5,8% |  | \+ 5,8% |
-| › |  | Montant | \+ 0,81 |  | \+ 0,82 |  | \+ 0,88 |
-| › Montant (avant provisions et économies) |  |  | 13,87 |  | 14,93 |  |  |
-| + |  |  |  |  |  |  | 16,11 |
-| › Dépenses |  |  |  | 0,00 |  | 0,00 | 0,00 |
-| › Economies |  |  |  | 0,00 |  | 0,00 | -0,30 |
-| › Montant des sous-objectifs |  |  |  | 13,87 |  | 14,93 | 15,81 |
-| Evolution cible |  | Taux | \+ 6,3% |  | \+ 5,8% |  | \+ 3,8% |
-| › |  | Montant | \+ 0,81 |  | \+ 0,82 |  | \+ 0,58 |
+|  | Etablissements et services médico-sociaux |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Base (après changements de périmètre) |  | 13,06 |  | 14,11 |  |  |
+| + |  |  |  |  |  | 15,23 |
+| Evolution tendancielle | Taux | \+ 6,3% |  | \+ 5,8% |  | \+ 5,8% |
+| › | Montant | \+ 0,81 |  | \+ 0,82 |  | \+ 0,88 |
+| › Montant (avant provisions et économies) |  | 13,87 |  | 14,93 |  |  |
+| + |  |  |  |  |  | 16,11 |
+| › Dépenses |  |  | 0,00 |  | 0,00 | 0,00 |
+| › Economies |  |  | 0,00 |  | 0,00 | -0,30 |
+| › Montant des sous-objectifs |  |  | 13,87 |  | 14,93 | 15,81 |
+| Evolution cible | Taux | \+ 6,3% |  | \+ 5,8% |  | \+ 3,8% |
+| › | Montant | \+ 0,81 |  | \+ 0,82 |  | \+ 0,58 |
 <!-- /tableau -->
 
 Source :  Notes DSS de construction de l’ONDAM

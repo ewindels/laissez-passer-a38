@@ -8959,12 +8959,12 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 231 -->
 
 <!-- tableau id=p231-t133 pages=231 unite="(en euros)" -->
-|  | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État |  |  |
-| --- | --- | --- | --- | --- | --- |
-| Mission / Programme |  | Autorisations d’engagement |  | Crédits de paiement |  |
-|  |  | LFI 2022 | PLF 2023 | LFI 2022 | PLF 2023 |
-| Missions constituées de dotations |  |  |  |  |  |
-| Missions interministérielles |  |  |  |  |  |
+|  | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État |  |  |
+| --- | --- | --- | --- | --- |
+| Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
+|  | LFI 2022 | PLF 2023 | LFI 2022 | PLF 2023 |
+| Missions constituées de dotations |  |  |  |  |
+| Missions interministérielles |  |  |  |  |
 <!-- /tableau -->
 
 <!-- tableau id=p231-t285 pages=231 -->

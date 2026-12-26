@@ -16828,12 +16828,12 @@ RESSOURCES DE L’OPÉRATEUR
 <!-- tableau id=p533-t595 pages=533 -->
 DÉPENSES DE L’OPÉRATEUR
 
-| Prévision › Destination | Destination | Destination | Personnel | Personnel | Personnel | Fonctionnement | Fonctionnement | Investissement | Investissement | Total | (En milliers d’euros) › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Destination : accroître sécurité des personnes |  |  | 15 683 |  |  |  | 5 114 |  | 1 078 |  | 21 875 |
-| Destination : optimiser l’usage des réseaux de transport |  |  | 8 322 |  |  |  | 2 713 |  | 572 |  | 11 607 |
-| Destination : accroître la fiabilité et la durabilité des systèmes de transport |  |  | 8 002 |  |  |  | 2 609 |  | 550 |  | 11 161 |
-| Totaux Exécution Personnel Fonctionnement 32 205 8 802 |  |  | 32 007 Investissement 3 442 |  |  |  | 10 436 (En milliers d’euros) Total 44 449 |  | 2 200 |  | 44 643 |
+| Prévision › Destination | Destination | Personnel | Fonctionnement | Investissement | Total | (En milliers d’euros) › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Destination : accroître sécurité des personnes |  | 15 683 | 5 114 | 1 078 |  | 21 875 |
+| Destination : optimiser l’usage des réseaux de transport |  | 8 322 | 2 713 | 572 |  | 11 607 |
+| Destination : accroître la fiabilité et la durabilité des systèmes de transport |  | 8 002 | 2 609 | 550 |  | 11 161 |
+| Totaux Exécution Personnel Fonctionnement 32 205 8 802 |  | 32 007 Investissement 3 442 | 10 436 (En milliers d’euros) Total 44 449 | 2 200 |  | 44 643 |
 <!-- /tableau -->
 
 <!-- p. 534 -->

@@ -2240,16 +2240,16 @@ Le tableau ci-dessous présente le gain mensuel maximal induit par la mesure de
 <!-- tableau id=p088-t260 pages=88 -->
 revalorisation anticipée pour les allocataires de ces prestations
 
-|  | Avant revalorisation | Avant revalorisation | Après revalorisation | Après revalorisation | Gain maximal potentiel | Gain maximal potentiel |
-| --- | --- | --- | --- | --- | --- | --- |
-| Contrat d'engagement jeune |  | 500 € |  | 520 € |  | 20 € |
-| › Garantie jeune |  | 506 € |  | 527 € |  | 20 € |
-| › EPIDE |  | 500 € |  | 520 € |  | 20 € |
-| › RSFP |  | 685 € |  | 712 € |  | 27 € |
-| › ASS |  | 516 € |  | 537 € |  | 21 € |
-| › AER |  | 1 116 € |  | 1 161 € |  | 45 € |
-| ›› AER 09/10 |  | 969 € |  | 1 008 € |  | 39 € |
-| › ATA 1 (MIN) |  | 364 € |  | 378 € |  | 15 € |
+|  | Avant revalorisation | Après revalorisation | Gain maximal potentiel |
+| --- | --- | --- | --- |
+| Contrat d'engagement jeune | 500 € | 520 € | 20 € |
+| › Garantie jeune | 506 € | 527 € | 20 € |
+| › EPIDE | 500 € | 520 € | 20 € |
+| › RSFP | 685 € | 712 € | 27 € |
+| › ASS | 516 € | 537 € | 21 € |
+| › AER | 1 116 € | 1 161 € | 45 € |
+| ›› AER 09/10 | 969 € | 1 008 € | 39 € |
+| › ATA 1 (MIN) | 364 € | 378 € | 15 € |
 <!-- /tableau -->
 
 <!-- p. 89 -->

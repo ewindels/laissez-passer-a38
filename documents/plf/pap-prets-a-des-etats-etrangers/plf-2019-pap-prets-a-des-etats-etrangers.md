@@ -785,10 +785,10 @@ Les prévisions de dépenses sont établies à partir des hypothèses de traitem
 <!-- tableau id=p036-t476 pages=36 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 245 350 000 245 350 000 | 245 350 000 245 350 000 |
-| Total |  | 245 350 000 | 245 350 000 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 245 350 000 245 350 000 | 245 350 000 245 350 000 |
+| Total | 245 350 000 | 245 350 000 |
 <!-- /tableau -->
 
 Les montants d'AE et de CP demandés pour le PLF 2019 correspondent pour l'essentiel aux hypothèses actuelles de restructuration de dette qui pourraient être accordées par la France, dans le cadre du Club de Paris.

@@ -872,15 +872,15 @@ Sources des données : MESR/DGESIP-DGRI/Sous-direction des systèmes d’informa
 <!-- tableau id=p029-t137 pages=29 -->
 Historique des valeurs de l’indicateur
 
-|  | unité de mesure | réalisé › 2005 | réalisé › 2005 |  | réalisé › 2006 |  | réalisé › 2007 | réalisé › 2008 | réalisé › 2009 | réalisé › 2010 | réalisé › 2010 |  | réalisé › 2011 | réalisé › 2011 |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux de réussite en M2 | % | 76,3 |  |  | 75,8 |  | 77,0 | 77,2 | 76,5 |  | 77,8 | disponible au RAP 2012 |  |  |  |
-| INDICATEUR 2.5 : Réussite en D |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| (du point de vue du citoyen) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | Unité |  |  | 2010 Réalisation |  | 2011 Réalisation | 2012 Prévision PAP 2012 |  | 2012 Prévision actualisée |  |  | 2013 Prévision | 2015 Cible |
-| › Part des doctorats obtenus en moins de mois |  | 40 |  | % |  |  | 35,3 | 37,2 | 35,5 |  | 35,5 |  |  | 39 | 42 |
-| › Part des doctorats obtenus en moins de mois |  | 52 |  | % |  |  | 68,7 | 70 | 71 |  | 71 |  |  | 72 | 75 |
-| › Part des doctorats obtenus en moins de mois |  | 72 |  | % |  |  | 88,2 | 87,9 |  |  | - |  |  | 88 | 90 |
+|  | unité de mesure | réalisé › 2005 | réalisé › 2005 |  | réalisé › 2006 |  | réalisé › 2007 | réalisé › 2008 | réalisé › 2009 | réalisé › 2010 |  | réalisé › 2011 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de réussite en M2 | % | 76,3 |  |  | 75,8 |  | 77,0 | 77,2 | 76,5 | 77,8 | disponible au RAP 2012 |  |  |
+| INDICATEUR 2.5 : Réussite en D |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (du point de vue du citoyen) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Unité |  |  | 2010 Réalisation |  | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée |  | 2013 Prévision | 2015 Cible |
+| › Part des doctorats obtenus en moins de mois |  | 40 |  | % |  |  | 35,3 | 37,2 | 35,5 | 35,5 |  | 39 | 42 |
+| › Part des doctorats obtenus en moins de mois |  | 52 |  | % |  |  | 68,7 | 70 | 71 | 71 |  | 72 | 75 |
+| › Part des doctorats obtenus en moins de mois |  | 72 |  | % |  |  | 88,2 | 87,9 |  | - |  | 88 | 90 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -7967,9 +7967,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p180-t170 pages=180 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
-| --- | --- | --- | --- | --- | --- |
-| 22 852 478 |  | 2 184 950 211 | 2 175 195 675 |  | 24 172 000 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
+| --- | --- | --- | --- | --- |
+| 22 852 478 |  | 2 184 950 211 | 2 175 195 675 | 24 172 000 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -9545,9 +9545,9 @@ La France concourt à l’élaboration et au contrôle des budgets des organisat
 <!-- tableau id=p230-t170 pages=230 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
-| --- | --- | --- | --- | --- | --- |
-| 234 499 049 |  | 5 112 083 472 | 5 112 505 209 |  | 206 510 633 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
+| --- | --- | --- | --- | --- |
+| 234 499 049 |  | 5 112 083 472 | 5 112 505 209 | 206 510 633 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -11098,9 +11098,9 @@ En tant qu’opérateur intermédiaire (en milliers d’euros)
 <!-- tableau id=p269-t614 pages=269 -->
 En tant que bénéficiaire final (en milliers d’euros)
 
-| Montant cumulé de crédits reçus au 31/12/ 2011 (1) 907 200 Prévision de crédits au titre de 2012 (2) | Consommation réalisée cumulée au 31/12/ 2011 127 200 Prévision de consommation Prévision de crédits au titre Prévision de consommation en 2012 de 2013 (2) en 2013 | Consommation réalisée cumulée au 31/12/ 2011 127 200 Prévision de consommation Prévision de crédits au titre Prévision de consommation en 2012 de 2013 (2) en 2013 | Consommation réalisée cumulée au 31/12/ 2011 127 200 Prévision de consommation Prévision de crédits au titre Prévision de consommation en 2012 de 2013 (2) en 2013 |
-| --- | --- | --- | --- |
-|  | 224 000 |  |  |
+| Montant cumulé de crédits reçus au 31/12/ 2011 (1) 907 200 Prévision de crédits au titre de 2012 (2) | Consommation réalisée cumulée au 31/12/ 2011 127 200 Prévision de consommation Prévision de crédits au titre Prévision de consommation en 2012 de 2013 (2) en 2013 |
+| --- | --- |
+|  | 224 000 |
 <!-- /tableau -->
 
 (1) Somme des crédits encaissés par l’opérateur en 2010 et 2011 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). (2) Prévision du montant des crédits encaissés par l’opérateur en 2012 et 2013.

@@ -5636,16 +5636,16 @@ Les dépenses de fonctionnement autres que celles de personnel, non prévues en 
 <!-- tableau id=p157-t593 pages=157 -->
 DÉPENSES D’INVESTISSEMENT
 
-| Catégorie |  |  |  | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Crédits de paiement | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI | Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses pour immobilisations corporelles de l’État |  |  |  |  | 5 300 000 |  |  | 3 810 092 |  |  | 11 500 000 | 1 705 784 |
-|  |  | LFI |  |  |  | Exécution Chorus |  |  |  |  |  |  |
-| Act 01 T5 | AE |  | CP |  |  | AE |  | CP |  |  |  |  |
-| Opéra Comique |  |  |  | 4 000 000 |  |  |  | 800 000 |  |  |  |  |
-| Théâtre national de Chaillot | 4 000 | 000 |  | 3 500 000 |  | 4 000 | 000 |  |  |  |  |  |
-| Entretien autres bâtiments | 1 300 | 000 |  | 4 000 000 | - | 2 70 | 000 | 360 000 |  |  |  |  |
-| TNS |  |  |  |  |  | 80 | 092 | 545 784 |  |  |  |  |
-| Total T5 | 5 300 | 000 | 11 | 11 500 000 |  | 3 | 810 092 | 1 705 | 784 |  |  |  |
+| Catégorie |  |  |  | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Crédits de paiement | Crédits de paiement › Prévision LFI | Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses pour immobilisations corporelles de l’État |  |  |  |  | 5 300 000 |  |  | 3 810 092 |  | 11 500 000 | 1 705 784 |
+|  |  | LFI |  |  |  | Exécution Chorus |  |  |  |  |  |
+| Act 01 T5 | AE |  | CP |  |  | AE |  | CP |  |  |  |
+| Opéra Comique |  |  |  | 4 000 000 |  |  |  | 800 000 |  |  |  |
+| Théâtre national de Chaillot | 4 000 | 000 |  | 3 500 000 |  | 4 000 | 000 |  |  |  |  |
+| Entretien autres bâtiments | 1 300 | 000 |  | 4 000 000 | - | 2 70 | 000 | 360 000 |  |  |  |
+| TNS |  |  |  |  |  | 80 | 092 | 545 784 |  |  |  |
+| Total T5 | 5 300 | 000 | 11 | 11 500 000 |  | 3 | 810 092 | 1 705 | 784 |  |  |
 <!-- /tableau -->
 
 La consommation des crédits d’investissement s’élève à 3,81 M€ en AE et 1,71 M€ en CP, inférieure de 1,5 M€ en AE et 9,8 M€ en CP, principalement en raison des décalages intervenus au cours de l'année 2012 entre la prévision budgétaire et le calendrier opérationnel des travaux. Une fongibilité de 4 M€ en CP a ainsi été effectuée vers les dépenses d’intervention en investissement au titre du chantier de la Philharmonie de Paris.

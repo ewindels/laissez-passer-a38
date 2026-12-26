@@ -1514,28 +1514,28 @@ Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution b
 <!-- tableau id=p062-t168 pages=62 -->
 Annexe n° 2 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2023 et 2024 (en Md€)
 
-|  | Ventilation par objectifs et leviers France 2030 en Md€ | Ventilation par objectifs et leviers France 2030 en Md€ | Ventilation par objectifs et leviers France 2030 en Md€ | Programmation 2023 › Enveloppe au 31 décembre 2023 | Programmation 2023 › Engagement auprès des bénéficiaires finaux au 31 décembre 2023 | Programmation 2024 › Enveloppe au 31 décembre 2024 | Programmation 2024 › Engagement auprès des bénéficiaires finaux au 31 décembre 2024 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Objectifs |  | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 0,90 | 0,59 | 0,90 | 0,63 |
-| + |  | 2 | Faire de la France le leader de l'hydrogène décarboné et développer des technologies d’ENR à la pointe | 2,89 | 2,14 | 2,89 | 1,47 |
-| + |  | 3 | Décarboner notre industrie et la production d'intrants | 4,49 | 0,43 | 4,49 | 1,54 |
-| + |  | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1,60 | 0,80 | 1,60 | 0,80 |
-|  |  | 5 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 4,82 | 3,46 | 4,82 | 3,79 |
-|  |  | 6 | Innover pour une alimentation saine, durable et traçable | 1,82 | 0,70 | 1,82 | 1,28 |
-|  |  | 7 | Produire en France au moins 20 biomédicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 4,91 | 2,40 | 4,91 | 3,46 |
-|  |  | 8 | Placer la France à nouveau en tête de la production des contenus culturels et créatifs | 0,67 | 0,21 | 0,67 | 0,35 |
-|  |  | 9 | Prendre tout notre part à la nouvelle aventure spatiale | 1,34 | 0,49 | 1,34 | 1,05 |
-|  |  | 10 | Investir le champ des fonds marins | 0,27 | 0,05 | 0,27 | 0,16 |
-| Leviers |  | 1 | Sécuriser l'accès aux matières premières | 2,99 | 1,49 | 2,99 | 2,11 |
-| + |  | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 5,22 | 4,75 | 5,22 | 4,91 |
-| + |  | 3 | Développer les talents en construisant les formations de demain | 1,94 | 1,08 | 1,94 | 1,48 |
-| + |  | 4 | Souveraineté numérique | 2,77 | 1,17 | 2,78 | 2,07 |
-|  |  | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance (yc Fonds propres et FII) | 8,73 | 5,57 | 8,73 | 7,07 |
-|  |  | 6 | Soutien à l'écosystème d'enseignement sup., de recherche et d'innovation (yc IDNC)* | 6,09 | 4,18 | 6,09 | 4,65 |
-|  |  | 7 | France 2030 régionalisé | 0,50 | 0,41 | 0,50 | 0,41 |
-| Frais de gestion |  |  |  | 1,10 | 0,00 | 1,10 | 0,17 |
-| Evaluation |  |  |  | 0,05 | 0,00 | 0,05 | 0,00 |
-| Total |  |  |  | 53,10 | 29,93 | 53,10 | 37,65 |
+|  | Ventilation par objectifs et leviers France 2030 en Md€ | Ventilation par objectifs et leviers France 2030 en Md€ | Programmation 2023 › Enveloppe au 31 décembre 2023 | Programmation 2023 › Engagement auprès des bénéficiaires finaux au 31 décembre 2023 | Programmation 2024 › Enveloppe au 31 décembre 2024 | Programmation 2024 › Engagement auprès des bénéficiaires finaux au 31 décembre 2024 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Objectifs | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 0,90 | 0,59 | 0,90 | 0,63 |
+| + | 2 | Faire de la France le leader de l'hydrogène décarboné et développer des technologies d’ENR à la pointe | 2,89 | 2,14 | 2,89 | 1,47 |
+| + | 3 | Décarboner notre industrie et la production d'intrants | 4,49 | 0,43 | 4,49 | 1,54 |
+| + | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1,60 | 0,80 | 1,60 | 0,80 |
+|  | 5 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 4,82 | 3,46 | 4,82 | 3,79 |
+|  | 6 | Innover pour une alimentation saine, durable et traçable | 1,82 | 0,70 | 1,82 | 1,28 |
+|  | 7 | Produire en France au moins 20 biomédicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 4,91 | 2,40 | 4,91 | 3,46 |
+|  | 8 | Placer la France à nouveau en tête de la production des contenus culturels et créatifs | 0,67 | 0,21 | 0,67 | 0,35 |
+|  | 9 | Prendre tout notre part à la nouvelle aventure spatiale | 1,34 | 0,49 | 1,34 | 1,05 |
+|  | 10 | Investir le champ des fonds marins | 0,27 | 0,05 | 0,27 | 0,16 |
+| Leviers | 1 | Sécuriser l'accès aux matières premières | 2,99 | 1,49 | 2,99 | 2,11 |
+| + | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 5,22 | 4,75 | 5,22 | 4,91 |
+| + | 3 | Développer les talents en construisant les formations de demain | 1,94 | 1,08 | 1,94 | 1,48 |
+| + | 4 | Souveraineté numérique | 2,77 | 1,17 | 2,78 | 2,07 |
+|  | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance (yc Fonds propres et FII) | 8,73 | 5,57 | 8,73 | 7,07 |
+|  | 6 | Soutien à l'écosystème d'enseignement sup., de recherche et d'innovation (yc IDNC)* | 6,09 | 4,18 | 6,09 | 4,65 |
+|  | 7 | France 2030 régionalisé | 0,50 | 0,41 | 0,50 | 0,41 |
+| Frais de gestion |  |  | 1,10 | 0,00 | 1,10 | 0,17 |
+| Evaluation |  |  | 0,05 | 0,00 | 0,05 | 0,00 |
+| Total |  |  | 53,10 | 29,93 | 53,10 | 37,65 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données du SGPI.

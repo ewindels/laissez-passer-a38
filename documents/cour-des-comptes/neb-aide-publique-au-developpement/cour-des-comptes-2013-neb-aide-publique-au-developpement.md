@@ -713,13 +713,13 @@ Tableau n° 11 :  Evolution des dépenses d’intervention du programme 209
 <!-- tableau id=p028-t380 pages=28 -->
 entre 2010 et 2012
 
-| Catégorie 21 (en CP / en M€) | 2010 * | 2010 * | 2011 | 2011 | 2012 | 2012 | 2013 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de guichet |  | 55,21 |  | 15,59 |  | 7,98 | - |
-| Dépenses |  |  |  |  |  |  | 985,9 |
-| discrétionnaires |  | 1 092,46 |  | 1 116,64 |  | 1 027,12 |  |
-| Dotations réglementées |  | 908,8 |  | 686 |  | 576,46 | 637,47 |
-| Total des dépenses d'intervention |  | 2056,47 |  | 1818,23 |  | 1 611,56 | 1623,37 |
+| Catégorie 21 (en CP / en M€) | 2010 * | 2011 | 2012 | 2013 |
+| --- | --- | --- | --- | --- |
+| Dépenses de guichet | 55,21 | 15,59 | 7,98 | - |
+| Dépenses |  |  |  | 985,9 |
+| discrétionnaires | 1 092,46 | 1 116,64 | 1 027,12 |  |
+| Dotations réglementées | 908,8 | 686 | 576,46 | 637,47 |
+| Total des dépenses d'intervention | 2056,47 | 1818,23 | 1 611,56 | 1623,37 |
 <!-- /tableau -->
 
 (*) Données correspondant au périmètre antérieur au changement de maquette des programmes  185 et 209 intervenu en 2011.

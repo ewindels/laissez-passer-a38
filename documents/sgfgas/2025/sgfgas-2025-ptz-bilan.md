@@ -100,12 +100,12 @@ Le montant maximum du PTZ est défini par l’application d’une quotité régl
 <!-- tableau id=p004-t251 pages=4 -->
 Tableau 1a – Les quotités par tranches et opérations (de janvier à mars 2025)
 
-| Tranche de revenu | Quotité standard | Quotité standard | HLM | HLM |
-| --- | --- | --- | --- | --- |
-| 1 |  | 50% |  | 20% |
-| 2 |  | 40% |  | 20% |
-| 3 |  | 40% |  | 20% |
-| 4 |  | 20% |  | 20% |
+| Tranche de revenu | Quotité standard | HLM |
+| --- | --- | --- |
+| 1 | 50% | 20% |
+| 2 | 40% | 20% |
+| 3 | 40% | 20% |
+| 4 | 20% | 20% |
 <!-- /tableau -->
 
 # Tableau 1b – Les quotités par tranches et opérations (depuis le 1er avril 2025)
@@ -113,12 +113,12 @@ Tableau 1a – Les quotités par tranches et opérations (de janvier à mars 202
 <!-- tableau id=p004-t384 pages=4 -->
 Tableau 1b – Les quotités par tranches et opérations (depuis le 1er avril 2025)
 
-| Tranche de revenu | Tranche de revenu | Quotité standard | Quotité standard | Maison individuelle neuve (*) | HLM | HLM |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 1 |  | 50% | 30% |  | 20% |
-|  | 2 |  | 40% | 20% |  | 20% |
-|  | 3 |  | 40% | 20% |  | 20% |
-|  | 4 |  | 20% | 10% |  | 20% |
+| Tranche de revenu | Quotité standard | Maison individuelle neuve (*) | HLM |
+| --- | --- | --- | --- |
+| 1 | 50% | 30% | 20% |
+| 2 | 40% | 20% | 20% |
+| 3 | 40% | 20% | 20% |
+| 4 | 20% | 10% | 20% |
 <!-- /tableau -->
 
 (*) Opérations neuves individuelles sur l'ensemble du territoire, hors zones QPV/ANRU, hors BRS/location-accession et hors transformation de locaux en logement.
@@ -130,13 +130,13 @@ Les coûts d’opérations à prendre en compte sont plafonnés selon la zone et
 <!-- tableau id=p004-t584 pages=4 -->
 Tableau 2 - Les plafonds d’opération par taille de ménage
 
-| Taille de ménage | Zone A | Zone A | Zone B1 | Zone B1 | Zone B2 | Zone B2 | Zone C | Zone C |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 |  | 150 000 € |  | 135 000 € |  | 110 000 € |  | 100 000 € |
-| 2 |  | 225 000 € |  | 202 500 € |  | 165 000 € |  | 150 000 € |
-| 3 |  | 270 000 € |  | 243 000 € |  | 198 000 € |  | 180 000 € |
-| 4 |  | 315 000 € |  | 283 500 € |  | 231 000 € |  | 210 000 € |
-| 5 et plus |  | 360 000 € |  | 324 000 € |  | 264 000 € |  | 240 000 € |
+| Taille de ménage | Zone A | Zone B1 | Zone B2 | Zone C |
+| --- | --- | --- | --- | --- |
+| 1 | 150 000 € | 135 000 € | 110 000 € | 100 000 € |
+| 2 | 225 000 € | 202 500 € | 165 000 € | 150 000 € |
+| 3 | 270 000 € | 243 000 € | 198 000 € | 180 000 € |
+| 4 | 315 000 € | 283 500 € | 231 000 € | 210 000 € |
+| 5 et plus | 360 000 € | 324 000 € | 264 000 € | 240 000 € |
 <!-- /tableau -->
 
 Les conditions de remboursement du PTZ sont déterminées en fonction des ressources de l’emprunteur, de la taille du ménage et de la localisation du logement.
@@ -230,21 +230,21 @@ Le rebond de fin d’année s’explique non seulement par un marché dynamique 
 <!-- tableau id=p008-t075 pages=8 -->
 Tableau 5 - PTZ selon le type d’opération
 
-| Description | Description | Neuf 2024 | Neuf 2024 |  | Ancien avec travaux › 2024 | HLM 2024 | HLM 2024 | Neuf 2025 | Neuf 2025 |  | Ancien avec travaux › 2025 | HLM 2025 | HLM 2025 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Surface moyenne en m² | 68 |  | 99 |  | 75 |  | 77 |  | 99 |  | 76 |  |
-|  | Montant moyen d’opération (€) | 238 879 |  | 159 730 |  | 141 088 |  | 244 105 |  | 161 879 |  | 141 088 |  |
-|  | Prix au m² moyen | 3 789 |  | 1 695 |  | 1 944 |  | 3 494 |  | 1 711 |  | 1 975 |  |
-|  | RFR moyen (€) |  | 27 800 |  | 22 936 |  | 25 243 |  | 30 292 |  | 23 909 |  | 26 964 |
-|  | Taille moyenne du ménage | 2 |  | 2,2 |  | 2,2 |  | 2,1 |  | 2,2 |  | 2,2 |  |
-|  | % en zone A |  | 55% |  | 0% |  | 28% |  | 39% |  | 0% |  | 28% |
-|  | % en zone B1 |  | 30% |  | 0% |  | 39% |  | 28% |  | 0% |  | 39% |
-|  | % en zone B2 |  | 5% |  | 24% |  | 16% |  | 9% |  | 23% |  | 14% |
-|  | % en zone C |  | 10% |  | 76% |  | 17% |  | 24% |  | 77% |  | 19% |
-|  | % en tranche 1 * |  | 45% |  | 41% |  | 65% |  | 36% |  | 38% |  | 60% |
-|  | % en tranche 2 * |  | 23% |  | 28% |  | 19% |  | 28% |  | 31% |  | 20% |
-|  | % en tranche 3 * |  | 27% |  | 26% |  | 13% |  | 23% |  | 23% |  | 12% |
-|  | % en tranche 4 * |  | 5% |  | 5% |  | 4% |  | 13% |  | 9% |  | 7% |
+| Description | Neuf 2024 | Neuf 2024 |  | Ancien avec travaux › 2024 | HLM 2024 | HLM 2024 | Neuf 2025 | Neuf 2025 |  | Ancien avec travaux › 2025 | HLM 2025 | HLM 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Surface moyenne en m² | 68 |  | 99 |  | 75 |  | 77 |  | 99 |  | 76 |  |
+| Montant moyen d’opération (€) | 238 879 |  | 159 730 |  | 141 088 |  | 244 105 |  | 161 879 |  | 141 088 |  |
+| Prix au m² moyen | 3 789 |  | 1 695 |  | 1 944 |  | 3 494 |  | 1 711 |  | 1 975 |  |
+| RFR moyen (€) |  | 27 800 |  | 22 936 |  | 25 243 |  | 30 292 |  | 23 909 |  | 26 964 |
+| Taille moyenne du ménage | 2 |  | 2,2 |  | 2,2 |  | 2,1 |  | 2,2 |  | 2,2 |  |
+| % en zone A |  | 55% |  | 0% |  | 28% |  | 39% |  | 0% |  | 28% |
+| % en zone B1 |  | 30% |  | 0% |  | 39% |  | 28% |  | 0% |  | 39% |
+| % en zone B2 |  | 5% |  | 24% |  | 16% |  | 9% |  | 23% |  | 14% |
+| % en zone C |  | 10% |  | 76% |  | 17% |  | 24% |  | 77% |  | 19% |
+| % en tranche 1 * |  | 45% |  | 41% |  | 65% |  | 36% |  | 38% |  | 60% |
+| % en tranche 2 * |  | 23% |  | 28% |  | 19% |  | 28% |  | 31% |  | 20% |
+| % en tranche 3 * |  | 27% |  | 26% |  | 13% |  | 23% |  | 23% |  | 12% |
+| % en tranche 4 * |  | 5% |  | 5% |  | 4% |  | 13% |  | 9% |  | 7% |
 <!-- /tableau -->
 
 La figure ci-après illustre l’évolution de la production trimestrielle par type d’opérations. La réintroduction de l’éligibilité des maisons individuelles, comptabilisées ci-après dans les constructions avec/sans terrain, a dynamisé la production depuis avril 2025.

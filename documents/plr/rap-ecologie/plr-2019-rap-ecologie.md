@@ -19804,9 +19804,9 @@ L’option d’achat prévue dans le bail civil a été levée le 30 juin 2015
 <!-- tableau id=p504-t286 pages=504 -->
 Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contrat sur l’ensemble de la période est de 622,2 M€.
 
-| Opération › Crédit bail pour l’achat de la Tour Séquoia › Opération | Acteur public › État › Année de livraison | Investissement (M€ TTC) | Pouvoir adjudicateur › Ministère de la transition écologique et solidaire › Investissement (M€ TTC) | Type de contrat › Crédit-bail › Dont Dont Dont collectivités opérateurs État locales et agences (CPER) | Date de Partenaire signature › LPBCE 30 juin 2015 DP AG › Dont Dont Dont collectivités opérateurs État locales et agences (CPER) | Dont administrations de sécurité sociale | Dont administrations de sécurité sociale | Dont Europe (FEDER) | Dédit (M€ TTC) | Montant de la cession Dailly (M€ TTC) | Loyers moyens (M€ TTC) | Nombre d’années |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Crédit-bail | 2015* |  | 479,78 | 479,78 | 0 0 |  | 0 | 41,58 | 0 | 34 | 18 | Crédit-bail |
+| Opération › Crédit bail pour l’achat de la Tour Séquoia › Opération | Acteur public › État › Année de livraison | Investissement (M€ TTC) | Pouvoir adjudicateur › Ministère de la transition écologique et solidaire › Investissement (M€ TTC) | Type de contrat › Crédit-bail › Dont Dont Dont collectivités opérateurs État locales et agences (CPER) | Date de Partenaire signature › LPBCE 30 juin 2015 DP AG › Dont Dont Dont collectivités opérateurs État locales et agences (CPER) | Dont administrations de sécurité sociale | Dont Europe (FEDER) | Dédit (M€ TTC) | Montant de la cession Dailly (M€ TTC) | Loyers moyens (M€ TTC) | Nombre d’années |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Crédit-bail | 2015* |  | 479,78 | 479,78 | 0 0 | 0 | 41,58 | 0 | 34 | 18 | Crédit-bail |
 
 * Cette date constitue la livraison du bâtiment, l’échéancier des paiements s’étalant jusqu’en 2033.
 <!-- /tableau -->

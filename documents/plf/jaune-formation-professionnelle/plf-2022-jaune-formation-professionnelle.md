@@ -4560,51 +4560,51 @@ En 2019, 111 groupements d’établissements et 30 GIP FCIP (Groupement d’int�
 <!-- entete-page: 180 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2022 -->
 
 <!-- tableau id=p180-t114 pages=180 -->
-| Région | Région | Académie | Académie | Total produits financiers (en M€) | Total produits financiers (en M€) | Part des fonds publics (en %) | Part des fonds publics (en %) | Stagiaires (en milliers) | Stagiaires (en milliers) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Auvergne-Rhône-Alpes |  | Clermont-Ferrand |  | 18,7 |  | 66,8 |  | 10,2 |
-| Auvergne-Rhône-Alpes Grenoble |  |  |  | 32,5 |  | 58,3 |  | 16,5 |  |
-|  | Auvergne-Rhône-Alpes |  | Lyon |  | 21,2 |  | 55,2 |  | 12,2 |
-| Auvergne-Rhône-Alpes Auvergne-Rhône-A |  |  |  | 72,4 |  | 59,8 |  | 38,9 |  |
-|  | Bourgogne-Franche-Comté |  | Besançon |  | 11,5 |  | 79,1 |  | 9,8 |
-| Bourgogne-Franche-Comté Dijon |  |  |  | 24,3 |  | 64 |  | 18,1 |  |
-| Bourgogne-Franche-Comté |  |  | Bourgogne-Franche- | 35,8 |  | 68,9 |  | 27,9 |  |
-|  |  |  | Comté |  |  |  |  |  |  |
-| Bretagne Rennes |  |  |  | 20,5 |  | 73,6 |  | 16,3 |  |
-|  | Centre-Val de Loire |  | Orléans-Tours |  | 14,7 |  | 62,8 |  | 15,6 |
-| Corse Corse |  |  |  | 1,6 |  | 64,7 |  | 3,4 |  |
-|  | Grand Est |  | Nancy-Metz |  | 23 |  | 84,8 |  | 25,4 |
-| Grand Est Strasbourg |  |  |  | 13,7 |  | 68,8 |  | 11,9 |  |
-|  | Grand Est |  | Reims |  | 16,9 |  | 69,9 |  | 11,1 |
-| Grand Est Grand Est |  |  |  | 53,6 |  | 76,1 |  | 48,4 |  |
-|  | Hauts-de-France |  | Lille |  | 30,3 |  | 69,3 |  | 25,2 |
-| Hauts-de-France Amiens |  |  |  | 17,1 |  | 68,4 |  | 11,6 |  |
-|  | Hauts-de-France |  | Hauts-de-France |  | 47,4 |  | 69 |  | 36,9 |
-| Ile-de-France Paris |  |  |  | 18,5 |  | 32,2 |  | 7 |  |
-|  | Ile-de-France |  | Créteil |  | 41,8 |  | 49,2 |  | 24,2 |
-| Ile-de-France Versailles |  |  |  | 22,8 |  | 67,9 |  | 15,7 |  |
-|  | Ile-de-France |  | Ile-de-France |  | 83,1 |  | 50,6 |  | 46,8 |
-| Normandie Normandie |  |  |  | 38,9 |  | 65,5 |  | 23,2 |  |
-|  | Nouvelle-Aquitaine |  | Bordeaux |  | 22,3 |  | 44,8 |  | 18,7 |
-| Nouvelle-Aquitaine Poitiers |  |  |  | 9,7 |  | 75,3 |  | 9,6 |  |
-|  | Nouvelle-Aquitaine |  | Limoges |  | 8,6 |  | 72,3 |  | 8,8 |
-| Nouvelle-Aquitaine Nouvelle- Aquitaine |  |  |  | 40,6 |  | 58,3 |  | 37 |  |
-|  | Occitanie |  | Montpellier |  | 20,6 |  | 74,6 |  | 13,5 |
-| Occitanie Toulouse |  |  |  | 32,2 |  | 66,9 |  | 22,8 |  |
-|  | Occitanie |  | Occitanie |  | 52,8 |  | 69,8 |  | 36,3 |
-| Pays de la Loire Nantes |  |  |  | 21,1 |  | 56,3 |  | 12,6 |  |
-|  | Provence-Alpes-Côte d'Azur |  | Aix-Marseille |  | 29,5 |  | 78,6 |  | 14,1 |
-| Provence-Alpes-Côte d'Azur Nice |  |  |  | 21,2 |  | 57,6 |  | 9,9 |  |
-|  | Provence-Alpes-Côte d'Azur |  | Provence-Alpes-C |  | 50,7 |  | 70,6 |  | 24 |
-| France Métro France Métro |  |  |  | 533,3 |  | 64,4 |  | 367,3 |  |
-|  | Guadeloupe |  | Guadeloupe |  | 2,2 |  | 77,3 |  | 1,4 |
-| Guyane Guyane |  |  |  | 4,4 |  | 70,5 |  | 2 |  |
-|  | La Réunion |  | La Réunion |  | 2,9 |  | 53,6 |  | 4,8 |
-| Martinique Martinique |  |  |  | 2,1 |  | 60 |  | 1,9 |  |
-|  | Mayotte |  | Mayotte |  | 0,3 |  | 100 |  | 1,3 |
-| DROM DROM |  |  |  | 11,9 |  | 66,4 |  | 11,4 |  |
-| France métro + Drom |  |  | France métro + | 545,2 |  | 64,4 |  | 378,7 |  |
-|  |  |  | Drom |  |  |  |  |  |  |
+| Région | Région | Académie | Total produits financiers (en M€) | Total produits financiers (en M€) | Part des fonds publics (en %) | Part des fonds publics (en %) | Stagiaires (en milliers) | Stagiaires (en milliers) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Auvergne-Rhône-Alpes | Clermont-Ferrand |  | 18,7 |  | 66,8 |  | 10,2 |
+| Auvergne-Rhône-Alpes Grenoble |  |  | 32,5 |  | 58,3 |  | 16,5 |  |
+|  | Auvergne-Rhône-Alpes | Lyon |  | 21,2 |  | 55,2 |  | 12,2 |
+| Auvergne-Rhône-Alpes Auvergne-Rhône-A |  |  | 72,4 |  | 59,8 |  | 38,9 |  |
+|  | Bourgogne-Franche-Comté | Besançon |  | 11,5 |  | 79,1 |  | 9,8 |
+| Bourgogne-Franche-Comté Dijon |  |  | 24,3 |  | 64 |  | 18,1 |  |
+| Bourgogne-Franche-Comté |  | Bourgogne-Franche- | 35,8 |  | 68,9 |  | 27,9 |  |
+|  |  | Comté |  |  |  |  |  |  |
+| Bretagne Rennes |  |  | 20,5 |  | 73,6 |  | 16,3 |  |
+|  | Centre-Val de Loire | Orléans-Tours |  | 14,7 |  | 62,8 |  | 15,6 |
+| Corse Corse |  |  | 1,6 |  | 64,7 |  | 3,4 |  |
+|  | Grand Est | Nancy-Metz |  | 23 |  | 84,8 |  | 25,4 |
+| Grand Est Strasbourg |  |  | 13,7 |  | 68,8 |  | 11,9 |  |
+|  | Grand Est | Reims |  | 16,9 |  | 69,9 |  | 11,1 |
+| Grand Est Grand Est |  |  | 53,6 |  | 76,1 |  | 48,4 |  |
+|  | Hauts-de-France | Lille |  | 30,3 |  | 69,3 |  | 25,2 |
+| Hauts-de-France Amiens |  |  | 17,1 |  | 68,4 |  | 11,6 |  |
+|  | Hauts-de-France | Hauts-de-France |  | 47,4 |  | 69 |  | 36,9 |
+| Ile-de-France Paris |  |  | 18,5 |  | 32,2 |  | 7 |  |
+|  | Ile-de-France | Créteil |  | 41,8 |  | 49,2 |  | 24,2 |
+| Ile-de-France Versailles |  |  | 22,8 |  | 67,9 |  | 15,7 |  |
+|  | Ile-de-France | Ile-de-France |  | 83,1 |  | 50,6 |  | 46,8 |
+| Normandie Normandie |  |  | 38,9 |  | 65,5 |  | 23,2 |  |
+|  | Nouvelle-Aquitaine | Bordeaux |  | 22,3 |  | 44,8 |  | 18,7 |
+| Nouvelle-Aquitaine Poitiers |  |  | 9,7 |  | 75,3 |  | 9,6 |  |
+|  | Nouvelle-Aquitaine | Limoges |  | 8,6 |  | 72,3 |  | 8,8 |
+| Nouvelle-Aquitaine Nouvelle- Aquitaine |  |  | 40,6 |  | 58,3 |  | 37 |  |
+|  | Occitanie | Montpellier |  | 20,6 |  | 74,6 |  | 13,5 |
+| Occitanie Toulouse |  |  | 32,2 |  | 66,9 |  | 22,8 |  |
+|  | Occitanie | Occitanie |  | 52,8 |  | 69,8 |  | 36,3 |
+| Pays de la Loire Nantes |  |  | 21,1 |  | 56,3 |  | 12,6 |  |
+|  | Provence-Alpes-Côte d'Azur | Aix-Marseille |  | 29,5 |  | 78,6 |  | 14,1 |
+| Provence-Alpes-Côte d'Azur Nice |  |  | 21,2 |  | 57,6 |  | 9,9 |  |
+|  | Provence-Alpes-Côte d'Azur | Provence-Alpes-C |  | 50,7 |  | 70,6 |  | 24 |
+| France Métro France Métro |  |  | 533,3 |  | 64,4 |  | 367,3 |  |
+|  | Guadeloupe | Guadeloupe |  | 2,2 |  | 77,3 |  | 1,4 |
+| Guyane Guyane |  |  | 4,4 |  | 70,5 |  | 2 |  |
+|  | La Réunion | La Réunion |  | 2,9 |  | 53,6 |  | 4,8 |
+| Martinique Martinique |  |  | 2,1 |  | 60 |  | 1,9 |  |
+|  | Mayotte | Mayotte |  | 0,3 |  | 100 |  | 1,3 |
+| DROM DROM |  |  | 11,9 |  | 66,4 |  | 11,4 |  |
+| France métro + Drom |  | France métro + | 545,2 |  | 64,4 |  | 378,7 |  |
+|  |  | Drom |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Champ : France métropolitaine + DOM (y compris Mayotte), réseau des Greta et des GIP-FCIP.

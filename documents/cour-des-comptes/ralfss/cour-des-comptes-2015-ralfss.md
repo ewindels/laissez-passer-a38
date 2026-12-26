@@ -12188,11 +12188,11 @@ LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 <!-- tableau id=p547-t212 pages=547 -->
 3 millions 1,9 million
 
-|  | Pour une partie des salariés 24 Md€ | Pour une partie des salariés 24 Md€ | Pour tous les contractuels | Pour tous les contractuels | Régime des fonctionnaires 44 Md€ | Régimes des libéraux 4,7 Md€ | Régime des agriculteurs 2,8 Md€ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 11 Md€ |  |  |  |  |
-| › DRV : régime des salariés* 226 Md€ |  |  |  | Contractuels de la FP |  |  |  |
-| › « Mini-jobs » : couverture particulière |  | Mineurs, cheminots et marins 7,6 Md€ 1 million |  |  |  |  |  |
+|  | Pour une partie des salariés 24 Md€ | Pour tous les contractuels | Pour tous les contractuels | Régime des fonctionnaires 44 Md€ | Régimes des libéraux 4,7 Md€ | Régime des agriculteurs 2,8 Md€ |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 11 Md€ |  |  |  |  |
+| › DRV : régime des salariés* 226 Md€ |  |  | Contractuels de la FP |  |  |  |
+| › « Mini-jobs » : couverture particulière | Mineurs, cheminots et marins 7,6 Md€ 1 million |  |  |  |  |  |
 <!-- /tableau -->
 
 Commerçants et chefs d’entreprises

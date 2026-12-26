@@ -2446,27 +2446,27 @@ Au sein des formations destinées aux personnes en recherche d’emploi, on dist
 En 2025, les dépenses de fonctionnement des Régions en faveur des personnes en recherche d’emploi concernent majoritairement des formations certifiantes (65,9 %) (tableau 4) ; viennent ensuite les formations d’insertion sociale et professionnelle (27,4 %) puis les formations professionnalisantes (6,7 %). Tableau 4. Répartition par type de formation des dépenses de fonctionnement pour la formation professionnelle continue des personnes en recherche d’emploi en 2025
 
 <!-- tableau id=p089-t179 pages=89 -->
-| Région | Région | Montant des dépenses de fonctionnemen t en faveur des PRE | Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnel | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Ensemble | Répartition par type de formation (en %) › Ensemble |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | (en M€) |  |  | le |  |  |  |  |
-| Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  | 72,3 |  | 42,3 | 49,1 |  | 8,6 |  | 100 |
-| + |  | 79,5 |  | 56,0 | 42,0 |  | 2,0 |  | 100 |
-| + |  | 88,1 |  | 86,0 | 14,0 |  | 0,0 |  | 100 |
-| + |  | 61,5 |  | 67,6 | 31,3 |  | 1,1 |  | 100 |
-|  |  | 12,6 |  | 0,0 | 100,0 |  | 0,0 |  | 100 |
-|  |  | 113,9 |  | 77,3 | 16,2 |  | 6,5 |  | 100 |
-|  |  | 183,8 |  | 63,8 | 25,6 |  | 10,7 |  | 100 |
-|  |  | 182,4 |  | 70,2 | 25,1 |  | 4,8 |  | 100 |
-|  |  | 100,7 |  | 52,7 | 45,9 |  | 1,4 |  | 100 |
-|  |  | 139,4 |  | 76,5 | 18,9 |  | 4,6 |  | 100 |
-|  |  | 105,1 |  | 61,5 | 32,6 |  | 5,9 |  | 100 |
-|  |  | 52,7 |  | 73,6 | 21,9 |  | 4,6 |  | 100 |
-|  |  | 39,9 |  | 76,4 | 2,5 |  | 21,1 |  | 100 |
-| Guadeloupe Guyane La Réunion Martinique |  | 13,1 |  | 87,8 | 0,8 |  | 11,5 |  | 100 |
-| + |  | 2,1 |  | 0,0 | 9,5 |  | 90,5 |  | 100 |
-| + |  | 40,1 |  | 59,4 | 20,9 |  | 19,7 |  | 100 |
-| + |  | 19,0 |  | 33,5 | 28,8 |  | 37,7 |  | 100 |
-|  | Ensemble | 1 306,1 |  | 65,9 | 27,4 |  | 6,7 |  | 100 |
+| Région | Région | Montant des dépenses de fonctionnemen t en faveur des PRE | Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnel | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Ensemble |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | (en M€) |  |  | le |  |  |
+| Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  | 72,3 |  | 42,3 | 49,1 | 8,6 | 100 |
+| + |  | 79,5 |  | 56,0 | 42,0 | 2,0 | 100 |
+| + |  | 88,1 |  | 86,0 | 14,0 | 0,0 | 100 |
+| + |  | 61,5 |  | 67,6 | 31,3 | 1,1 | 100 |
+|  |  | 12,6 |  | 0,0 | 100,0 | 0,0 | 100 |
+|  |  | 113,9 |  | 77,3 | 16,2 | 6,5 | 100 |
+|  |  | 183,8 |  | 63,8 | 25,6 | 10,7 | 100 |
+|  |  | 182,4 |  | 70,2 | 25,1 | 4,8 | 100 |
+|  |  | 100,7 |  | 52,7 | 45,9 | 1,4 | 100 |
+|  |  | 139,4 |  | 76,5 | 18,9 | 4,6 | 100 |
+|  |  | 105,1 |  | 61,5 | 32,6 | 5,9 | 100 |
+|  |  | 52,7 |  | 73,6 | 21,9 | 4,6 | 100 |
+|  |  | 39,9 |  | 76,4 | 2,5 | 21,1 | 100 |
+| Guadeloupe Guyane La Réunion Martinique |  | 13,1 |  | 87,8 | 0,8 | 11,5 | 100 |
+| + |  | 2,1 |  | 0,0 | 9,5 | 90,5 | 100 |
+| + |  | 40,1 |  | 59,4 | 20,9 | 19,7 | 100 |
+| + |  | 19,0 |  | 33,5 | 28,8 | 37,7 | 100 |
+|  | Ensemble | 1 306,1 |  | 65,9 | 27,4 | 6,7 | 100 |
 <!-- /tableau -->
 
 Note : les données 2025 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les Régions. * La Corse ne ventile pas ses dépenses de fonctionnement par type de formation. Elle alloue l’intégralité de ses dépenses à la catégorie « formation d’insertion sociale et professionnelle ». Source : Comptes administratifs des Régions ; traitement Dares. Champ : France hors Mayotte. 2.3. Les dépenses des Régions pour les formations sanitaires et sociales
@@ -3388,16 +3388,16 @@ Tableau 3.  Les principales dépenses relatives à l’apprentissage (hors exon�
 <!-- tableau id=p123-t420 pages=123 -->
 Les montants sont exprimés en M€.
 
-| Type de dépenses | Type de dépenses | Source de financement | Source de financement | Exécution 2024 | Exécution 2024 › AE | Exécution 2024 | Exécution 2024 › CP | Exécution 2025 | Exécution 2025 › AE | Exécution 2025 | Exécution 2025 › CP |  | Programmation (LFI) › 2026 › AE |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Aides aux employeurs (AECA) |  | P103 |  | 3 805,2 |  | 3 834,5 |  | 3 285,9 |  | 3 469,7 |  | 2 254,7 |
-|  | Niveaux de prise en charge (NPEC) |  | Budget FC |  | 8 276 |  | 8 604,6 |  | 7 385 |  | 8 187,4 |  | 7 023,4 |
-|  | Frais annexes |  | Budget FC |  | 229 |  | 266,1 |  | 226 |  | 253,2 |  | 142,6 |
-|  | Maîtres d’apprentissage et financement des CFA (dits | Budget FC |  | 218 |  | 198 |  | 191 |  | 199,3 |  | 153 |  |
-|  | « emplois non éligibles ») |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Enveloppe régions pour le financement des CFA | Budget FC |  | 268 |  | 268 |  | 268 |  | 268 |  | 33 |  |
-|  | Aide au permis |  | Budget FC |  | 38 |  | 38 |  | 36 |  | 38,8 |  | 5 |
-|  | Total |  |  |  | 12 834 |  | 13 209 |  | 11 392 |  | 12 416 |  | 9 612 |
+| Type de dépenses | Source de financement | Source de financement | Exécution 2024 | Exécution 2024 › AE | Exécution 2024 | Exécution 2024 › CP | Exécution 2025 | Exécution 2025 › AE | Exécution 2025 | Exécution 2025 › CP |  | Programmation (LFI) › 2026 › AE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aides aux employeurs (AECA) |  | P103 |  | 3 805,2 |  | 3 834,5 |  | 3 285,9 |  | 3 469,7 |  | 2 254,7 |
+| Niveaux de prise en charge (NPEC) |  | Budget FC |  | 8 276 |  | 8 604,6 |  | 7 385 |  | 8 187,4 |  | 7 023,4 |
+| Frais annexes |  | Budget FC |  | 229 |  | 266,1 |  | 226 |  | 253,2 |  | 142,6 |
+| Maîtres d’apprentissage et financement des CFA (dits | Budget FC |  | 218 |  | 198 |  | 191 |  | 199,3 |  | 153 |  |
+| « emplois non éligibles ») |  |  |  |  |  |  |  |  |  |  |  |  |
+| Enveloppe régions pour le financement des CFA | Budget FC |  | 268 |  | 268 |  | 268 |  | 268 |  | 33 |  |
+| Aide au permis |  | Budget FC |  | 38 |  | 38 |  | 36 |  | 38,8 |  | 5 |
+| Total |  |  |  | 12 834 |  | 13 209 |  | 11 392 |  | 12 416 |  | 9 612 |
 <!-- /tableau -->
 
 Source : Budget France compétences (budget rectificatif d’avril 2026, comptes clos 2024 et 2025), Exécution 2024 - Rapport annuel de performance (RAP) 2024 du programme 103, Exécution 2025 - Rapport annuel de performance (RAP) 2025 du programme 103, données DARES Lecture : sur les dépenses appartenant au budget de France compétences, les données en crédits de paiement correspondent à ce que FC a effectivement payé aux OPCO en année n, sans distinction de millésime.

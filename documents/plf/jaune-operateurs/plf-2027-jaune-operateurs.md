@@ -4446,55 +4446,55 @@ Transferts
 <!-- entete-page: 126 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p126-t141 pages=126 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Titres et catégories de financement |  |  |  |  |  |  |  |  |
-| Transferts |  | 69 | 69 |  | 83 | 73 | 29 | 29 |
-| (titre 6) |  |  |  |  |  |  |  |  |
-| Subvention pour charges d'investissement |  |  |  |  |  |  | 5 420 | 3 535 |
-| (titre 5 – catégorie 53) |  |  |  |  |  |  |  |  |
-| ENSCI - Ecole nationale supérieure de création industrielle |  |  |  |  |  |  |  |  |
-| P141 - Enseignement scolaire public du second degré \| P147 économique et industrielle \| P224 - Soutien aux politiques du ministère de la culture \| P231 - Vie étudiante \| P361 - Transmission des savoirs et démocratisation de la culture |  | - Politique de la ville \| P192 - Recherche et enseignement supérieur en matière |  |  |  |  |  |  |
-| Subventions pour charges de service public |  | 6 001 | 6 001 |  | 6 163 | 6 163 | 6 011 | 6 011 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |  |
-| Dotations en fonds propres |  | 537 | 537 |  | 0 | 0 | 0 | 0 |
-| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |  |
-| Transferts |  | 115 | 155 |  | 44 | 39 | 45 | 45 |
-| (titre 6) |  |  |  |  |  |  |  |  |
-| Ensemble intercontemporain |  |  |  |  |  |  |  |  |
-| P131 - Création |  |  |  |  |  |  |  |  |
-| Subventions pour charges de service public |  | 4 070 | 4 070 |  | 4 554 | 4 554 | 4 394 | 4 394 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |  |
-| Dotations en fonds propres |  | 50 | 50 |  | 0 | 0 | 0 | 0 |
-| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |  |
-| Subvention pour charges d'investissement |  |  |  |  |  |  | 50 | 50 |
-| (titre 5 – catégorie 53) |  |  |  |  |  |  |  |  |
-| ENSM - Ecole nationale supérieure maritime |  |  |  |  |  |  |  |  |
-| P205 - Mer, pêche et aquaculture \| P362 - Ecologie – mise en |  | extinction du plan de relance |  |  |  |  |  |  |
-| Subventions pour charges de service public |  | 23 884 | 23 899 |  | 24 621 | 24 621 | 22 681 | 22 681 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |  |
-| Dotations en fonds propres |  | 3 162 | 0 |  | 0 | 0 | 0 | 0 |
-| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |  |
-| Transferts |  | 466 | 186 |  | 196 | 129 | 157 | 342 |
-| (titre 6) |  |  |  |  |  |  |  |  |
-| ENSMIS - Ecole nationale supérieure des métiers de l'image et du son |  |  |  |  |  |  |  |  |
-| P209 - Solidarité à l'égard des pays en développement \| P224 - Soutien aux politiques |  |  |  | du ministère de la culture \| P231 - Vie étudiante \| P361 - |  |  |  |  |
-| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |  |  |
-| Subventions pour charges de service public |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
-| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |  |
-| Transferts |  | 25 | 34 |  | 13 | 22 | 52 | 61 |
-| (titre 6) |  |  |  |  |  |  |  |  |
-| ENSPolice - Ecole nationale supérieure de la police |  |  |  |  |  |  |  |  |
-| P147 - Politique de la ville \| P148 - Fonction publique \| P152 - |  | Gendarmerie nationale \| |  | P176 | - Police nationale \| P231 - Vie étudiante |  |  |  |
-| › Subventions pour charges de service public |  | 30 500 | 30 500 |  | 25 754 | 25 754 | 30 500 | 30 500 |
-| › (titre 3 – catégorie 32) |  |  |  |  |  |  |  |  |
-| › Dotations en fonds propres |  | 766 | 766 |  | 0 | 0 | 0 | 0 |
-| › (titre 7 – catégorie 72) |  |  |  |  |  |  |  |  |
-| › Transferts |  | 690 | 301 |  | 102 | 460 | 493 | 580 |
-| › (titre 6) |  |  |  |  |  |  |  |  |
-| › Subvention pour charges d'investissement |  |  |  |  |  |  | 2 300 | 2 300 |
-| › (titre 5 – catégorie 53) |  |  |  |  |  |  |  |  |
-| ENSTA - Ecole nationale supérieure de techniques avancées |  |  |  |  |  |  |  |  |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Titres et catégories de financement |  |  |  |  |  |  |  |
+| Transferts | 69 | 69 |  | 83 | 73 | 29 | 29 |
+| (titre 6) |  |  |  |  |  |  |  |
+| Subvention pour charges d'investissement |  |  |  |  |  | 5 420 | 3 535 |
+| (titre 5 – catégorie 53) |  |  |  |  |  |  |  |
+| ENSCI - Ecole nationale supérieure de création industrielle |  |  |  |  |  |  |  |
+| P141 - Enseignement scolaire public du second degré \| P147 économique et industrielle \| P224 - Soutien aux politiques du ministère de la culture \| P231 - Vie étudiante \| P361 - Transmission des savoirs et démocratisation de la culture | - Politique de la ville \| P192 - Recherche et enseignement supérieur en matière |  |  |  |  |  |  |
+| Subventions pour charges de service public | 6 001 | 6 001 |  | 6 163 | 6 163 | 6 011 | 6 011 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
+| Dotations en fonds propres | 537 | 537 |  | 0 | 0 | 0 | 0 |
+| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
+| Transferts | 115 | 155 |  | 44 | 39 | 45 | 45 |
+| (titre 6) |  |  |  |  |  |  |  |
+| Ensemble intercontemporain |  |  |  |  |  |  |  |
+| P131 - Création |  |  |  |  |  |  |  |
+| Subventions pour charges de service public | 4 070 | 4 070 |  | 4 554 | 4 554 | 4 394 | 4 394 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
+| Dotations en fonds propres | 50 | 50 |  | 0 | 0 | 0 | 0 |
+| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
+| Subvention pour charges d'investissement |  |  |  |  |  | 50 | 50 |
+| (titre 5 – catégorie 53) |  |  |  |  |  |  |  |
+| ENSM - Ecole nationale supérieure maritime |  |  |  |  |  |  |  |
+| P205 - Mer, pêche et aquaculture \| P362 - Ecologie – mise en | extinction du plan de relance |  |  |  |  |  |  |
+| Subventions pour charges de service public | 23 884 | 23 899 |  | 24 621 | 24 621 | 22 681 | 22 681 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
+| Dotations en fonds propres | 3 162 | 0 |  | 0 | 0 | 0 | 0 |
+| (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
+| Transferts | 466 | 186 |  | 196 | 129 | 157 | 342 |
+| (titre 6) |  |  |  |  |  |  |  |
+| ENSMIS - Ecole nationale supérieure des métiers de l'image et du son |  |  |  |  |  |  |  |
+| P209 - Solidarité à l'égard des pays en développement \| P224 - Soutien aux politiques |  |  | du ministère de la culture \| P231 - Vie étudiante \| P361 - |  |  |  |  |
+| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |  |
+| Subventions pour charges de service public | 0 | 0 |  | 0 | 0 | 0 | 0 |
+| (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
+| Transferts | 25 | 34 |  | 13 | 22 | 52 | 61 |
+| (titre 6) |  |  |  |  |  |  |  |
+| ENSPolice - Ecole nationale supérieure de la police |  |  |  |  |  |  |  |
+| P147 - Politique de la ville \| P148 - Fonction publique \| P152 - | Gendarmerie nationale \| |  | P176 | - Police nationale \| P231 - Vie étudiante |  |  |  |
+| › Subventions pour charges de service public | 30 500 | 30 500 |  | 25 754 | 25 754 | 30 500 | 30 500 |
+| › (titre 3 – catégorie 32) |  |  |  |  |  |  |  |
+| › Dotations en fonds propres | 766 | 766 |  | 0 | 0 | 0 | 0 |
+| › (titre 7 – catégorie 72) |  |  |  |  |  |  |  |
+| › Transferts | 690 | 301 |  | 102 | 460 | 493 | 580 |
+| › (titre 6) |  |  |  |  |  |  |  |
+| › Subvention pour charges d'investissement |  |  |  |  |  | 2 300 | 2 300 |
+| › (titre 5 – catégorie 53) |  |  |  |  |  |  |  |
+| ENSTA - Ecole nationale supérieure de techniques avancées |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 P144 - Environnement et prospective de la politique de défense | P146 - Équipement des forces | P147 - Politique de la ville | P169 - Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | P231 - Vie étudiante

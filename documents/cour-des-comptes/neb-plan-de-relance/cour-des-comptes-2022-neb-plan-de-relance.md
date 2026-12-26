@@ -1561,19 +1561,19 @@ Le taux de consommation des crédits de paiement du programme est de 52 %, contr
 <!-- tableau id=p058-t123 pages=58 -->
 Tableau n° 7 : liste des 10 dispositifs financés par le P. 363 présentant la plus forte sous- consommation de CP fin 2022
 
-| Nom du dispositif et action budgétaire afférente | Nom du dispositif et action budgétaire afférente | CP non exécutés au 31/12/22 (M€) | CP non exécutés au 31/12/22 (M€) |
-| --- | --- | --- | --- |
-|  | Industrie du futur – action 4 |  | 511 |
-|  | Relocalisation : sécurisation des approvisionnements critiques – action 2 | 246 |  |
-|  | Renforcement des fonds propres TPE/PME/ETI - Dotation aux fonds régionaux d'investissement – action 1 | 222 |  |
-|  | Mise à niveau numérique de l'État - Nouveau poste de travail de l'agent public – action 4 | 160 |  |
-|  | Préservation de l'emploi de R&D privée – action 2 |  | 134 |
-|  | Mise à niveau numérique de l'État - Appels à projets interministériels – action 4 | 86 |  |
-|  | Renforcement des fonds propres TPE/PME/ETI - Garantie du label relance – action 1 | 75 |  |
-|  | Culture – Presse – action 5 |  | 65 |
-|  | Mise à niveau numérique de l'État - Continuité pédagogique – action 4 | 57 |  |
-|  | Mise à niveau numérique de l'État - Soutien à l'innovation et à la transformation numériques de l'État et des territoires (DINUM) – action 4 | 53 |  |
-|  | Spatial – action 2 |  | 50 |
+| Nom du dispositif et action budgétaire afférente | CP non exécutés au 31/12/22 (M€) | CP non exécutés au 31/12/22 (M€) |
+| --- | --- | --- |
+| Industrie du futur – action 4 |  | 511 |
+| Relocalisation : sécurisation des approvisionnements critiques – action 2 | 246 |  |
+| Renforcement des fonds propres TPE/PME/ETI - Dotation aux fonds régionaux d'investissement – action 1 | 222 |  |
+| Mise à niveau numérique de l'État - Nouveau poste de travail de l'agent public – action 4 | 160 |  |
+| Préservation de l'emploi de R&D privée – action 2 |  | 134 |
+| Mise à niveau numérique de l'État - Appels à projets interministériels – action 4 | 86 |  |
+| Renforcement des fonds propres TPE/PME/ETI - Garantie du label relance – action 1 | 75 |  |
+| Culture – Presse – action 5 |  | 65 |
+| Mise à niveau numérique de l'État - Continuité pédagogique – action 4 | 57 |  |
+| Mise à niveau numérique de l'État - Soutien à l'innovation et à la transformation numériques de l'État et des territoires (DINUM) – action 4 | 53 |  |
+| Spatial – action 2 |  | 50 |
 <!-- /tableau -->
 
 Source : Direction du budget, traitement Cour des comptes
@@ -2451,34 +2451,34 @@ ANNEXES
 <!-- tableau id=p091-t119 pages=91 -->
 Annexe n° 6. Taux de consommation des briques de la mission Plan de relance sur la période 2021-2022 (en M€)
 
-| Num. programm e | Montants en M€ › Num. programm e | Montants en M€ › Programme | Montants en M€ › Programme | Montants en M€ › Brique | Montants en M€ › Brique | Ressources AE 2021-2022 |  |  | AE consommées › 2021-2022 (dont | Taux consommation AE 2021-2022 | Ressource s CP 2021-2022 |  | CP consommées › 2021-2022 (dont | Taux consommation CP 2021-2022 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  | transferts) |  |  |  | transferts) |  |
-| 362 |  | Écologie |  |  | Rénovation énergétique - AAP | 1 345 |  | 1 578 |  | 117% | 926 | 788 |  | 85% |
-|  |  |  |  |  | État, opérateurs |  |  |  |  |  |  |  |  |  |
-| 362 |  | Écologie |  |  | Rénovation énergétique - AAP | 1 325 |  | 1 037 |  | 78% | 995 | 647 |  | 65% |
-|  |  |  |  |  | Enseignement supérieur et recherche |  |  |  |  |  |  |  |  |  |
-| 362 |  | Écologie |  |  | Rénovation énergétique des collectivités locales | 980 |  | 970 |  | 99% | 536 | 297 |  | 55% |
-| 362 |  | Écologie |  |  | Rénovation énergétique et réhabilitation lourde des logements sociaux | 500 |  | 500 |  | 100% | 27 | 230 |  | 83% |
-| 362 |  | Écologie |  |  | Rénovation énergétique de | 91 |  | 91 |  | 100% | 66 | 66 |  | 100% |
-|  |  |  |  |  | TPE/PME |  |  |  |  |  |  |  |  |  |
-| 362 |  | Écologie |  |  | Aide à la réhabilitation des logements privés | 2 000 |  | 2 000 |  | 100% | 1 681 | 1 459 |  | 87% |
-|  |  |  |  |  | (MaPrimRénov) |  |  |  |  |  |  |  |  |  |
-| 362 |  | Écologie |  |  | Densification et renouvellement urbain - Aide aux maires densificateurs | 316 |  | 326 |  | 103% | 350 | 277 |  | 79% |
-| 362 |  | Écologie |  |  | Densification et renouvellement urbain - Fonds de renouvellement friches | 681 |  | 680 |  | 100% | 223 | 211 |  | 95% |
-| 362 |  | Écologie |  |  | Densification et renouvellement urbain - Renouvellement d'anciens sites industriels pollués | 69 |  | 69 |  | 100% | 15 | 20 |  | 140% |
-| + | 362 |  | Écologie |  | Biodiversité sur les territoires |  | 252 |  | 252 | 100% | 139 |  | 104 | 75% |
-| 362 |  | Écologie |  |  | Biodiversité sur les territoires - | 20 |  | 20 |  | 100% | 18 | 7 |  | 38% |
-|  |  |  |  |  | Plan "risque sismique dans les |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | Antilles" |  |  |  |  |  |  |  |  |  |
-| 362 |  | Écologie |  |  | Réseaux d’eau et modernisation des stations d’assainissement - métropole | 248 |  | 248 |  | 100% | 165 | 165 |  | 100% |
-| 362 |  | Écologie |  |  | Réseaux d’eau et modernisation des stations d’assainissement - | 50 |  | 50 |  | 100% | 35 | 34 |  | 97% |
-|  |  |  |  |  | Outre-mer |  |  |  |  |  |  |  |  |  |
-|  | 362 |  | Écologie |  | Décarbonation de l'industrie |  | 1 009 |  | 1 004 | 100% | 585 |  | 167 | 28% |
-| 362 |  | Écologie |  |  | Économie circulaire et circuits courts | 488 |  | 488 |  | 100% | 198 | 175 |  | 88% |
-| 362 |  | Écologie |  |  | Structuration des filières, fonds bio, haies, bilan carbone | 134 |  | 149 |  | 111% | 124 | 71 |  | 58% |
-| + | 362 |  | Écologie |  | Action de communication |  | 12 |  | 13 | 109% | 7 |  | 12 | 182% |
-| 362 |  | Écologie |  |  | Alimentation durable, locale et de qualité | 149 |  | 165 |  | 110% | 190 | 95 |  | 50% |
+| Num. programm e | Montants en M€ › Num. programm e | Montants en M€ › Programme | Montants en M€ › Programme | Montants en M€ › Brique | Ressources AE 2021-2022 |  |  | AE consommées › 2021-2022 (dont | Taux consommation AE 2021-2022 | Ressource s CP 2021-2022 |  | CP consommées › 2021-2022 (dont | Taux consommation CP 2021-2022 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  | transferts) |  |  |  | transferts) |  |
+| 362 |  | Écologie |  | Rénovation énergétique - AAP | 1 345 |  | 1 578 |  | 117% | 926 | 788 |  | 85% |
+|  |  |  |  | État, opérateurs |  |  |  |  |  |  |  |  |  |
+| 362 |  | Écologie |  | Rénovation énergétique - AAP | 1 325 |  | 1 037 |  | 78% | 995 | 647 |  | 65% |
+|  |  |  |  | Enseignement supérieur et recherche |  |  |  |  |  |  |  |  |  |
+| 362 |  | Écologie |  | Rénovation énergétique des collectivités locales | 980 |  | 970 |  | 99% | 536 | 297 |  | 55% |
+| 362 |  | Écologie |  | Rénovation énergétique et réhabilitation lourde des logements sociaux | 500 |  | 500 |  | 100% | 27 | 230 |  | 83% |
+| 362 |  | Écologie |  | Rénovation énergétique de | 91 |  | 91 |  | 100% | 66 | 66 |  | 100% |
+|  |  |  |  | TPE/PME |  |  |  |  |  |  |  |  |  |
+| 362 |  | Écologie |  | Aide à la réhabilitation des logements privés | 2 000 |  | 2 000 |  | 100% | 1 681 | 1 459 |  | 87% |
+|  |  |  |  | (MaPrimRénov) |  |  |  |  |  |  |  |  |  |
+| 362 |  | Écologie |  | Densification et renouvellement urbain - Aide aux maires densificateurs | 316 |  | 326 |  | 103% | 350 | 277 |  | 79% |
+| 362 |  | Écologie |  | Densification et renouvellement urbain - Fonds de renouvellement friches | 681 |  | 680 |  | 100% | 223 | 211 |  | 95% |
+| 362 |  | Écologie |  | Densification et renouvellement urbain - Renouvellement d'anciens sites industriels pollués | 69 |  | 69 |  | 100% | 15 | 20 |  | 140% |
+| + | 362 |  | Écologie | Biodiversité sur les territoires |  | 252 |  | 252 | 100% | 139 |  | 104 | 75% |
+| 362 |  | Écologie |  | Biodiversité sur les territoires - | 20 |  | 20 |  | 100% | 18 | 7 |  | 38% |
+|  |  |  |  | Plan "risque sismique dans les |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Antilles" |  |  |  |  |  |  |  |  |  |
+| 362 |  | Écologie |  | Réseaux d’eau et modernisation des stations d’assainissement - métropole | 248 |  | 248 |  | 100% | 165 | 165 |  | 100% |
+| 362 |  | Écologie |  | Réseaux d’eau et modernisation des stations d’assainissement - | 50 |  | 50 |  | 100% | 35 | 34 |  | 97% |
+|  |  |  |  | Outre-mer |  |  |  |  |  |  |  |  |  |
+|  | 362 |  | Écologie | Décarbonation de l'industrie |  | 1 009 |  | 1 004 | 100% | 585 |  | 167 | 28% |
+| 362 |  | Écologie |  | Économie circulaire et circuits courts | 488 |  | 488 |  | 100% | 198 | 175 |  | 88% |
+| 362 |  | Écologie |  | Structuration des filières, fonds bio, haies, bilan carbone | 134 |  | 149 |  | 111% | 124 | 71 |  | 58% |
+| + | 362 |  | Écologie | Action de communication |  | 12 |  | 13 | 109% | 7 |  | 12 | 182% |
+| 362 |  | Écologie |  | Alimentation durable, locale et de qualité | 149 |  | 165 |  | 110% | 190 | 95 |  | 50% |
 <!-- /tableau -->
 
 <!-- p. 92 -->

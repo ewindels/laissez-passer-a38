@@ -3040,14 +3040,14 @@ Le second mouvement de fongibilité a consisté en une fongibilité asymétrique
 <!-- tableau id=p079-t148 pages=79 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2014 1 | Emplois (ETPT) | Emplois (ETPT) › Réalisation LFI + LFR 2014 2015 2 3 | Emplois (ETPT) › Réalisation LFI + LFR 2014 2015 2 3 |  | Emplois (ETPT) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) |  | Dépenses › Réalisation 2015 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hauts fonctionnaires |  |  |  |  | 1 | 1 | 1 0 |  |  |  | 207 694 |
-| Personnels administratifs |  |  |  |  | 42 | 46 | 46 0 |  |  |  | 3 738 061 |
-| Total Catégorie d’emplois |  | Mesures de périmètre en LFI 6 |  | 43 Mesures de transfert en LFI 7 |  | 47 Corrections techniques 8 |  | 47 Impact des schémas d’emplois pour 2015 (5-4)-(2-1)-(6+7+8) | 47 0 dont extension en année pleine des schémas d’emplois 2014 sur 2015 (9) | 3 945 755 dont impact des schémas d’emplois 2015 sur 2015 (10) |  |
-| Hauts fonctionnaires |  |  |  |  |  |  | 0 | 0 |  |  |  |
-| Personnels administratifs |  |  |  |  |  |  | \+4 | 0 | 0 |  |  |
-| Total |  |  |  |  |  |  | \+4 | 0 | 0 |  |  |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2014 1 | Emplois (ETPT) | Emplois (ETPT) › Réalisation LFI + LFR 2014 2015 2 3 |  | Emplois (ETPT) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) | Emplois (ETPT) › Transferts Réalisation Écart à de gestion LFI + LFR 2015 2015 2015 (après transferts de gestion) 4 5 5 - (3 + 4) |  | Dépenses › Réalisation 2015 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Hauts fonctionnaires |  |  |  | 1 | 1 | 1 0 |  |  |  | 207 694 |
+| Personnels administratifs |  |  |  | 42 | 46 | 46 0 |  |  |  | 3 738 061 |
+| Total Catégorie d’emplois |  | Mesures de périmètre en LFI 6 | 43 Mesures de transfert en LFI 7 |  | 47 Corrections techniques 8 |  | 47 Impact des schémas d’emplois pour 2015 (5-4)-(2-1)-(6+7+8) | 47 0 dont extension en année pleine des schémas d’emplois 2014 sur 2015 (9) | 3 945 755 dont impact des schémas d’emplois 2015 sur 2015 (10) |  |
+| Hauts fonctionnaires |  |  |  |  |  | 0 | 0 |  |  |  |
+| Personnels administratifs |  |  |  |  |  | \+4 | 0 | 0 |  |  |
+| Total |  |  |  |  |  | \+4 | 0 | 0 |  |  |
 <!-- /tableau -->
 
 Les ETPT du programme, rattachés à la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), appartiennent à l’action 3. Pour les autres actions du programme, les personnels sont rattachés aux programmes 216  « Conduite et pilotage des politiques de l’intérieur » et 307 « Administration territoriale ».

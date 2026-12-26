@@ -511,16 +511,16 @@ Au final les crédits (CP) disponibles du programme sont de 52,3 M€ inferieurs
 <!-- tableau id=p022-t439 pages=22 -->
 Dépenses 2012 par titres et catégories
 
-| Titre | Titre | Catégorie | Catégorie | Objet | Objet | Montant (en M€) | Montant (en M€) | % | % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 |  |  | 31 | Fonctionnement |  |  | 18,4 |  | 1,4% |
-|  | 3 |  | 32 |  | SCSP aux opérateurs |  | 324,8 |  | 24,7% |
-| Total titre 3 |  |  |  |  |  |  | 343,2 |  | 26,1% |
-|  | 6 |  | 61 |  | Transferts aux familles |  | 634,0 |  | 48,1% |
-|  |  | 62 et 63 |  | Transferts aux entreprises et aux CT |  |  | 0,4 |  | 0,0% |
-|  |  |  | 64 |  | Transferts aux autres collectivités |  | 339,7 |  | 25,8% |
-| Total titre 6 |  |  |  |  |  |  | 974,1 |  | 73,9% |
-| Total mission |  |  |  |  |  |  | 1 317,3 |  | 100,0% |
+| Titre | Titre | Catégorie | Catégorie | Objet | Objet | Montant (en M€) | % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3 |  |  | 31 | Fonctionnement |  | 18,4 | 1,4% |
+|  | 3 |  | 32 |  | SCSP aux opérateurs | 324,8 | 24,7% |
+| Total titre 3 |  |  |  |  |  | 343,2 | 26,1% |
+|  | 6 |  | 61 |  | Transferts aux familles | 634,0 | 48,1% |
+|  |  | 62 et 63 |  | Transferts aux entreprises et aux CT |  | 0,4 | 0,0% |
+|  |  |  | 64 |  | Transferts aux autres collectivités | 339,7 | 25,8% |
+| Total titre 6 |  |  |  |  |  | 974,1 | 73,9% |
+| Total mission |  |  |  |  |  | 1 317,3 | 100,0% |
 <!-- /tableau -->
 
 Source : Cour des comptes à partir de Chorus

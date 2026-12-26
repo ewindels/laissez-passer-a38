@@ -1071,14 +1071,14 @@ La sous-consommation des ETPT autorisés en LFI résulte de plusieurs facteurs :
 <!-- tableau id=p037-t504 pages=37 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- |
-|  |  |  | 160 |  |
-| › Effectifs gérants administrant et gérant | 5 |  |  |  |
-| › | 2 |  | 0,01 |  |
-| › organisant la formation consacrés aux conditions de travail | 1 |  | 0,01 |  |
-| › | 0 |  |  |  |
-| consacrés au pilotage et à la politique des compétences | 2 |  | 0,01 |  |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+|  |  | 160 |  |
+| › Effectifs gérants administrant et gérant | 5 |  |  |
+| › | 2 | 0,01 |  |
+| › organisant la formation consacrés aux conditions de travail | 1 | 0,01 |  |
+| › | 0 |  |  |
+| consacrés au pilotage et à la politique des compétences | 2 | 0,01 |  |
 <!-- /tableau -->
 
 En plus de ces activités de gestion, le Service des Ressources Humaines s’occupe également du reclassement et de la recherche de nouveaux postes pour les agents en fin de contrat et en fin de détachement.

@@ -908,26 +908,26 @@ Un soutien au travers de notre contribution volontaire à l’OIF est possible e
 <!-- tableau id=p032-t110 pages=32 -->
 Chapitre 6 : Ministère de la Justice (administration pénitentiaire et PJJ)
 
-| En M€ | En M€ | AE | Exécution 2025 | Exécution 2025 › CP | Exécution 2025 › CP | AE | LFI 2026 | LFI 2026 › CP | LFI 2026 › CP | AE | PLF 2027 › AE | PLF 2027 › CP | PLF 2027 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Ministère de la Justice |  | 50,53 |  | 50,58 |  | 54,06 |  | 54,07 |  | 54,39 |  | 54,40 |
-| Dont T2 |  |  | 44,91 |  | 44,91 |  | 47,10 |  | 47,10 |  | 47,38 |  | 47,38 |
-| Dont HT2 |  |  | 5,62 |  | 5,67 |  | 6,96 |  | 6,97 |  | 7,02 |  | 7,03 |
-| Programme 107 « Administration pénitentiaire » |  |  | 16,75 |  | 16,79 |  | 18,09 |  | 18,09 |  | 18,09 |  | 18,09 |
-| › Action 2 – Accueil et accompagnement des personnes placées sous-main de Justice (PPSMJ) |  |  | 16,75 |  | 16,79 |  | 18,09 |  | 18,09 |  | 18,09 |  | 18,09 |
-| Dont T2 |  |  | 13,39 |  | 13,39 |  | 13,49 |  | 13,49 |  | 13,49 |  | 13,49 |
-| Dont HT2 |  |  | 3,36 |  | 3,40 |  | 4,60 |  | 4,60 |  | 4,60 |  | 4,60 |
-| Programme 182 « Protection judiciaire de la jeunesse » |  |  | 33,28 |  | 33,29 |  | 35,44 |  | 35,45 |  | 35,78 |  | 35,78 |
-| › Action 1 – Mise en œuvre des décisions judiciaires |  |  | 33,27 |  | 33,28 |  | 35,43 |  | 35,44 |  | 35,76 |  | 35,78 |
-| › Action 3 – Soutien |  |  | 0,012 |  | 0,008 |  | 0,013 |  | 0,008 |  | 0,013 |  | 0,008 |
-| › Action 4 – Formation |  |  | 0,001 |  | 0,001 |  | 0,001 |  | 0,001 |  | 0,001 |  | 0,001 |
-| Dont T2 |  |  | 31,52 |  | 31,52 |  | 33,61 |  | 33,61 |  | 33,89 |  | 33,89 |
-| Dont HT2 |  |  | 1,76 |  | 1,77 |  | 1,83 |  | 1,84 |  | 1,89 |  | 1,89 |
-| Programme 310 « Conduite et pilotage de la politique de la justice » |  |  | 0,50 |  | 0,50 |  | 0,53 |  | 0,53 |  | 0,53 |  | 0,53 |
-| › Action 4 – Gestion de l'administration centrale |  |  | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |
-| › Action 10 – Politiques RH transverses |  |  | 0,50 |  | 0,50 |  | 0,53 |  | 0,53 |  | 0,53 |  | 0,53 |
-| Dont T2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Dont HT2 |  |  | 0,50 |  | 0,50 |  | 0,53 |  | 0,53 |  | 0,53 |  | 0,53 |
+| En M€ | En M€ | AE | Exécution 2025 | Exécution 2025 › CP | AE | LFI 2026 | LFI 2026 › CP | AE | PLF 2027 › AE | PLF 2027 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Ministère de la Justice |  | 50,53 | 50,58 |  | 54,06 | 54,07 |  | 54,39 | 54,40 |
+| Dont T2 |  |  | 44,91 | 44,91 |  | 47,10 | 47,10 |  | 47,38 | 47,38 |
+| Dont HT2 |  |  | 5,62 | 5,67 |  | 6,96 | 6,97 |  | 7,02 | 7,03 |
+| Programme 107 « Administration pénitentiaire » |  |  | 16,75 | 16,79 |  | 18,09 | 18,09 |  | 18,09 | 18,09 |
+| › Action 2 – Accueil et accompagnement des personnes placées sous-main de Justice (PPSMJ) |  |  | 16,75 | 16,79 |  | 18,09 | 18,09 |  | 18,09 | 18,09 |
+| Dont T2 |  |  | 13,39 | 13,39 |  | 13,49 | 13,49 |  | 13,49 | 13,49 |
+| Dont HT2 |  |  | 3,36 | 3,40 |  | 4,60 | 4,60 |  | 4,60 | 4,60 |
+| Programme 182 « Protection judiciaire de la jeunesse » |  |  | 33,28 | 33,29 |  | 35,44 | 35,45 |  | 35,78 | 35,78 |
+| › Action 1 – Mise en œuvre des décisions judiciaires |  |  | 33,27 | 33,28 |  | 35,43 | 35,44 |  | 35,76 | 35,78 |
+| › Action 3 – Soutien |  |  | 0,012 | 0,008 |  | 0,013 | 0,008 |  | 0,013 | 0,008 |
+| › Action 4 – Formation |  |  | 0,001 | 0,001 |  | 0,001 | 0,001 |  | 0,001 | 0,001 |
+| Dont T2 |  |  | 31,52 | 31,52 |  | 33,61 | 33,61 |  | 33,89 | 33,89 |
+| Dont HT2 |  |  | 1,76 | 1,77 |  | 1,83 | 1,84 |  | 1,89 | 1,89 |
+| Programme 310 « Conduite et pilotage de la politique de la justice » |  |  | 0,50 | 0,50 |  | 0,53 | 0,53 |  | 0,53 | 0,53 |
+| › Action 4 – Gestion de l'administration centrale |  |  | 0,00 | 0,00 |  | 0,00 | 0,00 |  | 0,00 | 0,00 |
+| › Action 10 – Politiques RH transverses |  |  | 0,50 | 0,50 |  | 0,53 | 0,53 |  | 0,53 | 0,53 |
+| Dont T2 |  |  |  |  |  |  |  |  |  |  |
+| Dont HT2 |  |  | 0,50 | 0,50 |  | 0,53 | 0,53 |  | 0,53 | 0,53 |
 <!-- /tableau -->
 
 ## Programme 107 – Administration pénitentiaire

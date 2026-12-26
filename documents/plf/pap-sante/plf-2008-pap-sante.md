@@ -90,13 +90,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-| Santé publique et prévention |  | Ministre de la santé, de la jeunesse et des sports | 290 272 040 |  | 290 272 040 |
-| Offre de soins et qualité du système de |  | Ministre de la santé, de la jeunesse et des | 115 332 131 |  | 113 497 131 |
-| soins |  | sports |  |  |  |
-| Drogue et toxicomanie |  | Ministre de la santé, de la jeunesse et des sports | 26 581 715 |  | 26 581 715 |
-| Totaux |  |  |  | 432 185 886 | 430 350 886 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| Santé publique et prévention | Ministre de la santé, de la jeunesse et des sports | 290 272 040 |  | 290 272 040 |
+| Offre de soins et qualité du système de | Ministre de la santé, de la jeunesse et des | 115 332 131 |  | 113 497 131 |
+| soins | sports |  |  |  |
+| Drogue et toxicomanie | Ministre de la santé, de la jeunesse et des sports | 26 581 715 |  | 26 581 715 |
+| Totaux |  |  | 432 185 886 | 430 350 886 |
 <!-- /tableau -->
 
 <!-- p. 8 -->

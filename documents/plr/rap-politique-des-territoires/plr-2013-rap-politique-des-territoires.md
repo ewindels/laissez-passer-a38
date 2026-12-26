@@ -1215,14 +1215,14 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p043-t245 pages=43 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gérants / effectifs gérés (Effectifs physiques ou ETP) | Ratios effectifs gérants / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- |
-|  |  |  | 138 | 0 |
-| › Effectifs gérants administrant et gérant | 5 |  | 4 % | 0 |
-| › | 2,7 |  | 2 % | 0 |
-| › organisant la formation consacrés aux conditions de travail | 0,8 |  | 1 % | 0 |
-| › | 0 |  | 0 % | 0 |
-| consacrés au pilotage et à la politique des compétences | 1,5 |  | 1 % | 0 |
+| Ratios effectifs gérants / effectifs gérés (Effectifs physiques ou ETP) | Ratios effectifs gérants / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+|  |  | 138 | 0 |
+| › Effectifs gérants administrant et gérant | 5 | 4 % | 0 |
+| › | 2,7 | 2 % | 0 |
+| › organisant la formation consacrés aux conditions de travail | 0,8 | 1 % | 0 |
+| › | 0 | 0 % | 0 |
+| consacrés au pilotage et à la politique des compétences | 1,5 | 1 % | 0 |
 <!-- /tableau -->
 
 En plus de ces activités, le service des ressources humaines de la DATAR prend en charge les activités de reclassement et d’aide à la recherche de nouveaux postes pour les agents en fin de contrat et en fin de détachement. Il est à noter par ailleurs que le service des ressources humaines intervient à des degrés différents dans la gestion administrative des agents. En effet, la gestion administrative des agents titulaires est effectuée partiellement par la DATAR, en liaison avec la direction des services administratifs et financiers du Premier ministre, dans la mesure où les fonctionnaires en poste à la DATAR appartiennent aux différents corps de fonctionnaires des services du Premier ministre, ou y sont accueillis en détachement. En revanche, les agents contractuels en poste à la DATAR sont gérés intégralement par le service des ressources humaines de la DATAR.
@@ -2548,21 +2548,21 @@ Les engagements non couverts par des crédits de paiement au 31 décembre 2013 s
 Le montant de consommation d’AE s’élève à 62,5 M€, montant légèrement supérieur à la consommation affichée précédemment, compte tenu du fait que cette dernière intègre en consommation négative les retraits d’engagements sur années antérieures. La répartition des dépenses, corrigée des erreurs d’imputation et précisée dans la justification au premier euro de chaque action, est présentée pour information ci-après. En AE, la consommation des crédits est nette des retraits d’AE sur engagements des années antérieures.
 
 <!-- tableau id=p084-t391 pages=84 -->
-|  | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Autorisations d’engagement | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 |  | Eau - Agriculture en Bretagne |  |  | 11 363 017 |  |  | 9 905 202 |
-| + |  |  |  |  | 4 591 704 |  |  | 5 894 279 |
-| 04 |  | Programme exceptionnel d’investissements en faveur de la Corse |  |  | 52 157 256 |  |  | 48 156 007 |
-| + |  |  |  |  | 50 706 833 |  |  | 45 245 830 |
-| 06 |  | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes |  |  | 4 763 795 |  |  | 5 113 866 |
-| + |  |  |  |  | 4 379 380 |  |  | 4 682 559 |
-| 08 |  | Plan chlordécone en Martinique et en Guadeloupe |  |  | 2 908 505 |  |  | 2 908 476 |
-| + |  |  |  |  | 2 868 795 |  |  | 2 359 912 |
-| Total des crédits prévus en LFI |  |  |  |  | 71 192 573 |  |  | 66 083 551 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  | \+27 294 820 |  |  | \+56 009 903 |
-| Total des crédits ouverts |  |  |  |  | 68 487 393 |  |  | 97 093 454 |
-| Total des crédits consommés |  |  |  |  | 62 546 712 |  |  | 58 182 580 |
-| Crédits ouverts – crédits consommés |  |  |  |  | \+5 940 681 |  |  | \+38 910 874 |
+|  | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Autorisations d’engagement | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Eau - Agriculture en Bretagne |  |  | 11 363 017 |  |  | 9 905 202 |
+| + |  |  |  | 4 591 704 |  |  | 5 894 279 |
+| 04 | Programme exceptionnel d’investissements en faveur de la Corse |  |  | 52 157 256 |  |  | 48 156 007 |
+| + |  |  |  | 50 706 833 |  |  | 45 245 830 |
+| 06 | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes |  |  | 4 763 795 |  |  | 5 113 866 |
+| + |  |  |  | 4 379 380 |  |  | 4 682 559 |
+| 08 | Plan chlordécone en Martinique et en Guadeloupe |  |  | 2 908 505 |  |  | 2 908 476 |
+| + |  |  |  | 2 868 795 |  |  | 2 359 912 |
+| Total des crédits prévus en LFI |  |  |  | 71 192 573 |  |  | 66 083 551 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+27 294 820 |  |  | \+56 009 903 |
+| Total des crédits ouverts |  |  |  | 68 487 393 |  |  | 97 093 454 |
+| Total des crédits consommés |  |  |  | 62 546 712 |  |  | 58 182 580 |
+| Crédits ouverts – crédits consommés |  |  |  | \+5 940 681 |  |  | \+38 910 874 |
 <!-- /tableau -->
 
 <!-- p. 85 -->

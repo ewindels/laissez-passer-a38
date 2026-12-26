@@ -2329,10 +2329,10 @@ De plus, la contribution française au financement des services de télécommuni
 <!-- tableau id=p063-t620 pages=63 -->
 ACTION n° 03 : Coordination de la politique européenne
 
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 10 736 894 |  | 4 495 467 |  | 15 232 361 | 10 304 529 |  | 5 847 925 |  | 16 152 454 |
-| Crédits de paiement EFFECTIFS |  | 10 736 894 |  | 4 495 467 |  | 15 232 361 | 10 304 529 |  | 5 911 129 |  | 16 215 658 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 10 736 894 | 4 495 467 | 15 232 361 | 10 304 529 | 5 847 925 | 16 152 454 |
+| Crédits de paiement EFFECTIFS | 10 736 894 | 4 495 467 | 15 232 361 | 10 304 529 | 5 911 129 | 16 215 658 |
 <!-- /tableau -->
 
 L’évolution de l’exécution est constituée principalement des :
@@ -2413,10 +2413,10 @@ Les principales dépenses de fonctionnement courant sont les suivantes :
 <!-- tableau id=p065-t531 pages=65 -->
 ACTION n° 05 : Administration territoriale
 
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 105 375 136 | 600 000 | 105 975 136 | 98 272 163 | 301 017 | 98 573 180 |
-| Crédits de paiement EFFECTIFS |  | 105 375 136 | 600 000 | 105 975 136 | 98 272 163 | 287 960 | 98 560 123 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 105 375 136 | 600 000 | 105 975 136 | 98 272 163 | 301 017 | 98 573 180 |
+| Crédits de paiement EFFECTIFS | 105 375 136 | 600 000 | 105 975 136 | 98 272 163 | 287 960 | 98 560 123 |
 <!-- /tableau -->
 
 La consommation en titre 2 sur l’action 05 s’est élevée à 98 272 163 € pour une dotation en LFI de 105 375 136 €. Par ailleurs, 800 ETPT ont été consommés pour une dotation de 838 ETPT. Cette consommation en emplois et en crédits légèrement inférieure aux prévisions s’explique principalement par des vacances frictionnelles pour les recrutements des directeurs et directeurs adjoints des directions départementales interministérielles (DDI) et pour les chargés de mission auprès des secrétaires généraux pour les affaires régionales (SGAR). En fin de gestion 2012, 4 273 919 € de crédits hors CAS Pensions ont été annulés par le décret d’avance n° 2012-3011 du 1er décembre 2012, ainsi que 1 528 911 € de crédits de CAS Pensions par le décret de transfert n° 2012-1812 du 19 décembre 2012.

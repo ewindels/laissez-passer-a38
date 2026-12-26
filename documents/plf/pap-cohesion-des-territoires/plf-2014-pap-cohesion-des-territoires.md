@@ -1603,9 +1603,9 @@ Le programme 109 porte les crédits destinés au financement des aides personnel
 <!-- tableau id=p058-t170 pages=58 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-|  |  | 4 892 952 897 | 4 892 952 897 |  | 0 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+|  |  | 4 892 952 897 | 4 892 952 897 | 0 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -3700,13 +3700,13 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p128-t365 pages=128 unite="(En milliers d’euros)" -->
 Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | CONSOLIDATION DES EMPLOIS | 9 678 DE L’OPÉRATEUR |  |  | 7 665 |  |  | 429 920 |  | 663 |  | 447 926 |
-| › |  |  | Réalisation | 2012 | (1) | LFI 2013 (2) |  |  |  | PLF 2014 |  |  |
-|  |  |  | ETP | ETPT |  |  | ETP | ETPT |  | ETP | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  |  | 119 |  | 119 |  | 120 | 120 |  | 118 | 118 |  |
-| - sous plafond |  |  | 119 |  | 119 |  | 120 | 120 |  | 118 | 118 |  |
+|  | Destination | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement |  | Intervention | Intervention | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | CONSOLIDATION DES EMPLOIS | 9 678 DE L’OPÉRATEUR |  |  | 7 665 |  |  | 429 920 | 663 |  | 447 926 |
+| › |  |  | Réalisation | 2012 | (1) | LFI 2013 (2) |  |  | PLF 2014 |  |  |
+|  |  |  | ETP | ETPT |  |  | ETP | ETPT | ETP | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  |  | 119 |  | 119 |  | 120 | 120 | 118 | 118 |  |
+| - sous plafond |  |  | 119 |  | 119 |  | 120 | 120 | 118 | 118 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. Ces effectifs ne comprennent pas les agents des directions départementales des territoires (DDT) instruisant les dossiers de demande d’aide présentés par les propriétaires et ceux en directions régionales de l’environnement, de l’aménagement et du logement (DREAL) chargés des activités de programmation opérationnelle des crédits de l’Anah. Les effectifs concernés, estimés à plus de 600 ETP, sont rattachés au plafond d’emplois du programme 337 « Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville », action 1, qui est l’action miroir portant notamment les effectifs du programme 135 « Urbanisme, territoires et amélioration de l’habitat ».
@@ -4629,9 +4629,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p156-t170 pages=156 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-| 1 654 859 658 |  | 503 604 867 | 511 900 954 |  | 9 227 132 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+| 1 654 859 658 |  | 503 604 867 | 511 900 954 | 9 227 132 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR

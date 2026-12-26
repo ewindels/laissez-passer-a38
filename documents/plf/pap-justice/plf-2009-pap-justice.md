@@ -1287,14 +1287,14 @@ Cette action couvre uniquement les moyens humains permettant d’assurer le trai
 <!-- tableau id=p047-t553 pages=47 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) intégralement | Effectifs gérés (inclus dans le plafond d'emplois) intégralement |
-| --- | --- | --- | --- |
-|  |  |  | 29 091 |
-| › Effectifs gérants administrant et gérant | 965 |  | 3,33 % |
-| › | 195 |  | 0,68 % |
-| › organisant la formation consacrés aux conditions de travail | 33 |  | 0,12 % |
-| › | 670 |  | 2,30 % |
-| consacrés au pilotage et à la politique des compétences | 67 |  | 0,23 % |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) intégralement |
+| --- | --- | --- |
+|  |  | 29 091 |
+| › Effectifs gérants administrant et gérant | 965 | 3,33 % |
+| › | 195 | 0,68 % |
+| › organisant la formation consacrés aux conditions de travail | 33 | 0,12 % |
+| › | 670 | 2,30 % |
+| consacrés au pilotage et à la politique des compétences | 67 | 0,23 % |
 <!-- /tableau -->
 
 Les précisions suivantes doivent être apportées s’agissant du périmètre pris en considération. En ce qui concerne les effectifs gérants, doit être comptabilisé l’ensemble des agents des services contribuant à des missions de ressources humaines, y compris le responsable du service et son secrétariat. A cet égard, sont inclus les personnels consacrant la majeure partie de leur temps de travail à la gestion de personnels qu'ils n'encadrent pas directement et ceux qui sont affectés à des fonctions de support dans les services de gestion du personnel.

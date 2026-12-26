@@ -5395,9 +5395,9 @@ Source des données : Les données relatives aux contrôles de l’utilisation d
 <!-- tableau id=p164-t416 pages=164 -->
 INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
-| (du point de vue du citoyen) | (du point de vue du citoyen) |
-| --- | --- |
-|  | indicateur de la mission |
+| (du point de vue du citoyen) |
+| --- |
+| indicateur de la mission |
 <!-- /tableau -->
 
 <!-- tableau id=p164-t433 pages=164 -->

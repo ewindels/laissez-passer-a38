@@ -2306,11 +2306,11 @@ Par ailleurs, UBIFRANCE perçoit des subventions destinées à financer des acti
 <!-- tableau id=p055-t160 pages=55 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.168.112.529 |  | 1.118.242.257 |  | 49.870.272 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 211.031.421 |  | 44.411.772 |  | 166.619.649 |
-|  | Total pour le programme | 1.379.143.950 |  | 1.162.654.029 |  | 216.489.921 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.168.112.529 |  | 1.118.242.257 | 49.870.272 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 211.031.421 |  | 44.411.772 | 166.619.649 |
+|  | Total pour le programme | 1.379.143.950 |  | 1.162.654.029 | 216.489.921 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3090,16 +3090,16 @@ INDUSTRIEL
 <!-- tableau id=p071-t106 pages=71 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Politique de l’énergie et des matières premières |  |  | 69.685.121 | -70.498 | \+4.267.827 |  | 73.882.450 |
-| Développement des PME, du commerce, de l’artisanat et des professions libérales |  |  | 291.292.879 | 0 | \+6.914.265 |  | 298.207.144 |
-| Environnement et compétitivité des entreprises industrielles |  |  | 148.622.327 | -7.557.428 | -115.738 |  | 140.949.161 |
-| Développement des télécommunications, des postes et de la société de l’information |  |  | 214.155.623 | \+4.596.080 | \+2.160.271 |  | 220.911.974 |
-| Offre de formation aux entreprises |  |  | 161.543.714 | \+245.353 | \+994.624 |  | 162.783.691 |
-| Accompagnement des mutations industrielles |  |  | 34.440.000 | \+2.786.493 | \+1.304.994 |  | 38.531.487 |
-| Développement international de l’économie française |  |  | 242.914.365 | 0 | \+9.706.343 |  | 252.620.708 |
-|  | Total |  | 1.162.654.029 | 0 | \+25.232.586 |  | 1.187.886.615 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Politique de l’énergie et des matières premières |  | 69.685.121 | -70.498 | \+4.267.827 | 73.882.450 |
+| Développement des PME, du commerce, de l’artisanat et des professions libérales |  | 291.292.879 | 0 | \+6.914.265 | 298.207.144 |
+| Environnement et compétitivité des entreprises industrielles |  | 148.622.327 | -7.557.428 | -115.738 | 140.949.161 |
+| Développement des télécommunications, des postes et de la société de l’information |  | 214.155.623 | \+4.596.080 | \+2.160.271 | 220.911.974 |
+| Offre de formation aux entreprises |  | 161.543.714 | \+245.353 | \+994.624 | 162.783.691 |
+| Accompagnement des mutations industrielles |  | 34.440.000 | \+2.786.493 | \+1.304.994 | 38.531.487 |
+| Développement international de l’économie française |  | 242.914.365 | 0 | \+9.706.343 | 252.620.708 |
+|  | Total | 1.162.654.029 | 0 | \+25.232.586 | 1.187.886.615 |
 <!-- /tableau -->
 
 <!-- tableau id=p071-t374 pages=71 -->
@@ -4220,13 +4220,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p096-t507 pages=96 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A+ |  |  | 85 | 85 |  | 0 | 8.717.264 |
-| Catégorie A |  |  | 718 | 718 |  | 0 | 54.083.568 |
-| Catégorie B |  |  | 932 | 913 |  | -19 | 47.691.199 |
-| Catégorie C |  |  | 746 | 727 |  | -19 | 29.072.852 |
-|  | Total |  | 2.481 | 2.443 |  | -38 | 139.564.883 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  |  | 85 | 85 | 0 | 8.717.264 |
+| Catégorie A |  |  | 718 | 718 | 0 | 54.083.568 |
+| Catégorie B |  |  | 932 | 913 | -19 | 47.691.199 |
+| Catégorie C |  |  | 746 | 727 | -19 | 29.072.852 |
+|  | Total |  | 2.481 | 2.443 | -38 | 139.564.883 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -4859,11 +4859,11 @@ Sur cette base, la budgétisation en AE est de 2,30 M€ en 2006 et celle des CP
 <!-- tableau id=p109-t285 pages=109 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 271.795.796 |  | 209.808.146 |  | 61.987.650 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 50.840.000 |  | 50.840.000 |  | 0 |
-|  | Total pour le programme | 322.635.796 |  | 260.648.146 |  | 61.987.650 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 271.795.796 |  | 209.808.146 | 61.987.650 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 50.840.000 |  | 50.840.000 | 0 |
+|  | Total pour le programme | 322.635.796 |  | 260.648.146 | 61.987.650 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
@@ -5117,14 +5117,14 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p115-t130 pages=115 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévention des nuisances et des risques industriels |  |  |  | \+32.851.605 | -11.487.932 |  | 21.363.673 |
-| Contrôles techniques de sécurité et de métrologie |  |  | 51.709.835 | \+20.931.471 | \+3.438.116 |  | 76.079.422 |
-| Contrôle de la sûreté nucléaire et de la radioprotection |  |  | 34.166.586 | \+3.187.443 | \+11.105.400 |  | 48.459.429 |
-| Développement industriel |  |  | 93.038.456 | \+6.481.717 | \+1.009.154 |  | 100.529.327 |
-| Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement |  |  | 81.733.269 | -63.452.236 |  |  | 18.281.033 |
-|  | Total |  | 260.648.146 | 0 | \+4.064.738 |  | 264.712.884 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Prévention des nuisances et des risques industriels |  |  | \+32.851.605 | -11.487.932 | 21.363.673 |
+| Contrôles techniques de sécurité et de métrologie |  | 51.709.835 | \+20.931.471 | \+3.438.116 | 76.079.422 |
+| Contrôle de la sûreté nucléaire et de la radioprotection |  | 34.166.586 | \+3.187.443 | \+11.105.400 | 48.459.429 |
+| Développement industriel |  | 93.038.456 | \+6.481.717 | \+1.009.154 | 100.529.327 |
+| Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement |  | 81.733.269 | -63.452.236 |  | 18.281.033 |
+|  | Total | 260.648.146 | 0 | \+4.064.738 | 264.712.884 |
 <!-- /tableau -->
 
 <!-- tableau id=p115-t339 pages=115 -->
@@ -7590,11 +7590,11 @@ Ces coûts représentent des ratios indicatifs des frais de fonctionnement néce
 <!-- tableau id=p167-t181 pages=167 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.874.518.610 |  | 1.836.706.611 |  | 37.811.999 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 54.967.330 |  | 24.461.999 |  | 30.505.331 |
-|  | Total pour le programme | 1.929.485.940 |  | 1.861.168.610 |  | 68.317.330 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.874.518.610 |  | 1.836.706.611 | 37.811.999 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 54.967.330 |  | 24.461.999 | 30.505.331 |
+|  | Total pour le programme | 1.929.485.940 |  | 1.861.168.610 | 68.317.330 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
@@ -7755,18 +7755,18 @@ Soutien
 <!-- tableau id=p171-t136 pages=171 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Régulation concurrentielle des marchés |  |  | 55.088.527 | \+19.553.955 | \+5.077.320 |  | 79.719.802 |
-| Protection économique du consommateur |  |  | 106.202.566 | \+33.713.717 | \+8.754.000 |  | 148.670.283 |
-| Maîtrise et régulation des flux de marchandises |  |  | 750.345.197 | \+102.816.370 | \+17.400.712 |  | 870.562.279 |
-| Protection de l’espace national et européen |  |  | 525.381.266 | \+151.028.417 | \+25.560.151 |  | 701.969.834 |
-| Sécurité du consommateur |  |  | 39.019.069 | \+14.159.761 | \+3.676.680 |  | 56.855.510 |
-| Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) |  |  | 11.430.205 | 0 | 0 |  | 11.430.205 |
-| Régulation et contrôle des marchés de l’énergie (CRE) |  |  | 17.659.819 | 0 | 0 |  | 17.659.819 |
-| Régulation des communications électroniques et des postes (ARCEP) |  |  | 21.114.306 | 0 | 0 |  | 21.114.306 |
-| Soutien |  |  | 334.927.655 | -321.272.220 | -13.655.435 |  | 0 |
-|  | Total |  | 1.861.168.610 | 0 | \+46.813.428 |  | 1.907.982.038 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Régulation concurrentielle des marchés |  | 55.088.527 | \+19.553.955 | \+5.077.320 | 79.719.802 |
+| Protection économique du consommateur |  | 106.202.566 | \+33.713.717 | \+8.754.000 | 148.670.283 |
+| Maîtrise et régulation des flux de marchandises |  | 750.345.197 | \+102.816.370 | \+17.400.712 | 870.562.279 |
+| Protection de l’espace national et européen |  | 525.381.266 | \+151.028.417 | \+25.560.151 | 701.969.834 |
+| Sécurité du consommateur |  | 39.019.069 | \+14.159.761 | \+3.676.680 | 56.855.510 |
+| Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) |  | 11.430.205 | 0 | 0 | 11.430.205 |
+| Régulation et contrôle des marchés de l’énergie (CRE) |  | 17.659.819 | 0 | 0 | 17.659.819 |
+| Régulation des communications électroniques et des postes (ARCEP) |  | 21.114.306 | 0 | 0 | 21.114.306 |
+| Soutien |  | 334.927.655 | -321.272.220 | -13.655.435 | 0 |
+|  | Total | 1.861.168.610 | 0 | \+46.813.428 | 1.907.982.038 |
 <!-- /tableau -->
 
 <!-- tableau id=p171-t435 pages=171 -->
@@ -8841,11 +8841,11 @@ La somme de 19 668 000 € versée à la CNIEG en 2006 au titre de la prise en c
 <!-- tableau id=p193-t432 pages=193 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 675.118.453 |  | 672.118.453 |  | 3.000.000 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 672.118.453 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 675.118.453 |  | 672.118.453 | 3.000.000 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 672.118.453 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -9117,13 +9117,13 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p200-t130 pages=200 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Gestion de l’après-mines |  |  | 74.444.453 | 0 | \+1.439.182 |  | 75.883.635 |
-| Indemnisation liée aux sinistres de l’après-mines |  |  | 500.000 | 0 | \+151.825 |  | 651.825 |
-| Travaux de sécurité dans les mines et expropriations sur les sites miniers |  |  | 11.000.000 | 0 | \+505.889 |  | 11.505.889 |
-| Prestations à certains retraités des mines |  |  | 586.174.000 | 0 | \+322.598 |  | 586.496.598 |
-|  | Total |  | 672.118.453 | 0 | \+2.419.494 |  | 674.537.947 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Gestion de l’après-mines |  | 74.444.453 | 0 | \+1.439.182 | 75.883.635 |
+| Indemnisation liée aux sinistres de l’après-mines |  | 500.000 | 0 | \+151.825 | 651.825 |
+| Travaux de sécurité dans les mines et expropriations sur les sites miniers |  | 11.000.000 | 0 | \+505.889 | 11.505.889 |
+| Prestations à certains retraités des mines |  | 586.174.000 | 0 | \+322.598 | 586.496.598 |
+|  | Total | 672.118.453 | 0 | \+2.419.494 | 674.537.947 |
 <!-- /tableau -->
 
 <!-- tableau id=p200-t305 pages=200 -->

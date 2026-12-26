@@ -2235,14 +2235,14 @@ L’article L. 131-6-4 du code de la sécurité sociale doit être modifié.
 <!-- tableau id=p068-t490 pages=68 -->
 c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
-| Départements et Régions d'Outre-mer | Départements et Régions d'Outre-mer | Départements et Régions d'Outre-mer |
-| --- | --- | --- |
-| Guadeloupe, Guyane, Martinique, La Réunion | Mesure non applicable |  |
-| Mayotte | Mesure non applicable |  |
-| Collectivités d'Outre mer |  |  |
-| › Saint-Martin et Saint-Barthélémy | Mesure non applicable |  |
-| › Saint-Pierre-et-Miquelon | Mesure non applicable |  |
-| Autres (Polynésie française, Nouvelle Calédonie, Wallis-et-Futuna, TAAF) | Mesure non applicable |  |
+| Départements et Régions d'Outre-mer | Départements et Régions d'Outre-mer |
+| --- | --- |
+| Guadeloupe, Guyane, Martinique, La Réunion | Mesure non applicable |
+| Mayotte | Mesure non applicable |
+| Collectivités d'Outre mer |  |
+| › Saint-Martin et Saint-Barthélémy | Mesure non applicable |
+| › Saint-Pierre-et-Miquelon | Mesure non applicable |
+| Autres (Polynésie française, Nouvelle Calédonie, Wallis-et-Futuna, TAAF) | Mesure non applicable |
 <!-- /tableau -->
 
 ## IV. Evaluation des impacts
@@ -9744,12 +9744,12 @@ Chaque prise en charge exceptionnelle fera l’objet d’un suivi par les organi
 <!-- tableau id=p299-t088 pages=299 -->
 Annexe : version consolidée des articles modifiés
 
-| Code de la sécurité sociale | Code de la sécurité sociale |
-| --- | --- |
-|  | Chapitre 9 bis nouveau |
-|  | Dispositions applicables à la prise en charge des assurés en cas de risque sanitaire grave et exceptionnel |
-|  | Article L. 169-14 nouveau du code de la sécurité sociale |
-|  | Lorsque la protection de la santé publique le justifie, en cas de risque sanitaire grave et exceptionnel, notamment d’épidémie, des règles de prise en charge renforcée des frais de santé ainsi que des conditions adaptées pour le bénéfice des prestations en espèce, dérogatoires au droit commun, peuvent être prévues par décret, pour une durée limitée qui ne peut excéder une année. Dans les conditions et limites fixées par ce décret, les dérogations mises en œuvre en application du premier alinéa peuvent porter, en fonction de la nature du risque en cause, sur : 1° La participation de l’assuré, la participation forfaitaire et la franchise mentionnées respectivement au premier alinéa du I de l’article L. 160-13, au premier alinéa du II du même article et au premier alinéa du III du même article ; 2° Le forfait journalier mentionné à l’article L. 174-4 ; 3° Les dépassements d’honoraires pour les actes et prestations inscrits sur la liste prévue à l’article L. 162-1-7 ; 4° Les dépassements de tarifs pour les produits et prestations inscrits sur la liste prévue à l’article L. 165-1 et pour les prothèses dentaires inscrites sur la liste prévue à l’article L. 162-1-7 ; 5° Certaines conditions dans lesquelles sont limitées à diverses situations la prise en charge par l’assurance maladie obligatoire de prestations ou produits de santé prévues par les articles L. 162-1-7, L. 162-14-1, L. 162-16, L. 165-1 et L. 322-5 ; 6° Les conditions mentionnées aux articles L. 313-1 et L. 622-3, en tant qu’elles concernent les indemnités journalières mentionnées aux articles L. 321-1, L. 331-3, L. 331-7, L. 331-8, L. 622-1, L. 622-2, L. 623-1 du code de la sécurité sociale et à l’article L. 732-4 du code rural et de la pêche maritime, ainsi que le capital prévu aux articles L. 361-1 et L. 632-1 du présent code ; 7° Le délai mentionné au premier alinéa de l’article L. 323-1 du code de la sécurité sociale, au cinquième |
+| Code de la sécurité sociale |
+| --- |
+| Chapitre 9 bis nouveau |
+| Dispositions applicables à la prise en charge des assurés en cas de risque sanitaire grave et exceptionnel |
+| Article L. 169-14 nouveau du code de la sécurité sociale |
+| Lorsque la protection de la santé publique le justifie, en cas de risque sanitaire grave et exceptionnel, notamment d’épidémie, des règles de prise en charge renforcée des frais de santé ainsi que des conditions adaptées pour le bénéfice des prestations en espèce, dérogatoires au droit commun, peuvent être prévues par décret, pour une durée limitée qui ne peut excéder une année. Dans les conditions et limites fixées par ce décret, les dérogations mises en œuvre en application du premier alinéa peuvent porter, en fonction de la nature du risque en cause, sur : 1° La participation de l’assuré, la participation forfaitaire et la franchise mentionnées respectivement au premier alinéa du I de l’article L. 160-13, au premier alinéa du II du même article et au premier alinéa du III du même article ; 2° Le forfait journalier mentionné à l’article L. 174-4 ; 3° Les dépassements d’honoraires pour les actes et prestations inscrits sur la liste prévue à l’article L. 162-1-7 ; 4° Les dépassements de tarifs pour les produits et prestations inscrits sur la liste prévue à l’article L. 165-1 et pour les prothèses dentaires inscrites sur la liste prévue à l’article L. 162-1-7 ; 5° Certaines conditions dans lesquelles sont limitées à diverses situations la prise en charge par l’assurance maladie obligatoire de prestations ou produits de santé prévues par les articles L. 162-1-7, L. 162-14-1, L. 162-16, L. 165-1 et L. 322-5 ; 6° Les conditions mentionnées aux articles L. 313-1 et L. 622-3, en tant qu’elles concernent les indemnités journalières mentionnées aux articles L. 321-1, L. 331-3, L. 331-7, L. 331-8, L. 622-1, L. 622-2, L. 623-1 du code de la sécurité sociale et à l’article L. 732-4 du code rural et de la pêche maritime, ainsi que le capital prévu aux articles L. 361-1 et L. 632-1 du présent code ; 7° Le délai mentionné au premier alinéa de l’article L. 323-1 du code de la sécurité sociale, au cinquième |
 <!-- /tableau -->
 
 <!-- p. 300 -->
@@ -12930,10 +12930,10 @@ Barème du CMG applicable au titre d’un enfant né ou adopté à compter du 1e
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 393 -->
 
 <!-- tableau id=p393-t051 pages=393 -->
-| Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche |
-| --- | --- | --- | --- | --- |
-|  | Enfant de moins de 3 ans | 854,69 € | 736,77 € | 618,89 € |
-|  | Enfant de 3 à 6 ans | 427,35 € | 368,39 € | 309,45 € |
+| Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche |
+| --- | --- | --- | --- |
+| Enfant de moins de 3 ans | 854,69 € | 736,77 € | 618,89 € |
+| Enfant de 3 à 6 ans | 427,35 € | 368,39 € | 309,45 € |
 <!-- /tableau -->
 
 Montants de CMG en vigueur au 1er avril 2018

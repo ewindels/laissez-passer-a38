@@ -1304,10 +1304,10 @@ pr mémoire
 <!-- tableau id=p045-t662 pages=45 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 283 330 563 283 330 563 | 283 330 563 283 330 563 |
-| Total |  | 283 330 563 | 283 330 563 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 283 330 563 283 330 563 | 283 330 563 283 330 563 |
+| Total | 283 330 563 | 283 330 563 |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1832,10 +1832,10 @@ N.B. : le rappel du plan d’affaires du COM 2015-2019 pour l’année 2019, pr�
 <!-- tableau id=p062-t722 pages=62 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 604 707 670 604 707 670 | 604 707 670 604 707 670 |
-| Total |  | 604 707 670 | 604 707 670 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 604 707 670 604 707 670 | 604 707 670 604 707 670 |
+| Total | 604 707 670 | 604 707 670 |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2445,10 +2445,10 @@ Au regard des objectifs de la politique d’influence française et du contexte 
 <!-- tableau id=p083-t696 pages=83 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 261 529 150 261 529 150 | 261 529 150 261 529 150 |
-| Total |  | 261 529 150 | 261 529 150 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 261 529 150 261 529 150 | 261 529 150 261 529 150 |
+| Total | 261 529 150 | 261 529 150 |
 <!-- /tableau -->
 
 <!-- p. 85 -->

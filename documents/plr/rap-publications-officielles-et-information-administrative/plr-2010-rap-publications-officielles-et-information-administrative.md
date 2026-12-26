@@ -149,35 +149,35 @@ Les préconisations du rapport Riester sur la rationalisation des sites internet
 ## TABLEAU D’ÉQUILIBRE
 
 <!-- tableau id=p010-t172 pages=10 -->
-| Dépenses |  | Recettes | Recettes | Recettes |  |
-| --- | --- | --- | --- | --- | --- |
-| Section des opérations courantes |  |  |  |  |  |
-| Achats | 51 240 467 |  |  | Ventes de produits fabriqués, prestations de | 204 553 822 |
-| Variations des stocks |  |  |  | services, marchandises Variation des stocks (production stockée) |  |
-| Services extérieurs | 12 469 891 |  |  | Production immobilisée |  |
-| Autres services extérieurs | 19 545 529 |  |  | Subventions d’exploitation |  |
-| Impôts, taxes et versements assimilés | 49 521 |  | Autres produits de gestion courante |  |  |
-| Charges de personnel (*) | 72 126 288 |  | Produits financiers |  |  |
-| Autres charges de gestion courante | 1 444 673 |  | Produits exceptionnels |  | 1 676 510 |
-| Charges financières |  |  | Reprises sur amortissements et provisions |  |  |
-| Charges exceptionnelles | 206 680 |  | Autres recettes |  |  |
-| Dotations aux amortissements |  |  |  |  |  |
-| Dotations aux provisions |  |  |  |  |  |
-| Résultat d’exploitation | 49 147 284 |  | Déficit d’exploitation |  |  |
-| Total brut de la 1re section | 206 230 333 |  |  | Total brut de la 1re section | 206 230 333 |
-| SECTION DES OPERATIONS EN CAPITAL |  |  |  |  |  |
-| Amortissement financier |  |  |  | Reprise du résultat d’exploitation | 49 147 284 |
-| Acquisition d’immobilisations | 14 130 513 |  |  | Dotations aux amortissements |  |
-| Augmentation de stocks constatée en gestion |  |  |  | Produit brut des emprunts |  |
-| Excédent reversé au Trésor |  |  |  | Autres recettes en capital |  |
-| Utilisation et reprises sur provisions |  |  |  | Diminution de stocks constatée en fin de gestion |  |
-| Autres dépenses en capital |  |  |  |  |  |
-| Augmentation du fonds de roulement | 35 016 771 |  |  | Prélèvement sur le fonds de roulement |  |
-| Total brut de la 2e section | 49 147 284 |  |  | Total brut de la 2e section | 49 147 284 |
-| Total brut | 255 377 617 |  |  | Total brut | 255 377 617 |
-| A déduire (dépenses pour ordre) | 49 147 284 |  |  | A déduire (dépenses pour ordre) | 49 147 284 |
-| Total net | 206 230 333 |  |  | Total net | 206 230 333 |
-| Rappel évaluation fonds de concours |  |  | Rappel évaluation fonds de concours |  |  |
+| Dépenses |  | Recettes | Recettes |  |
+| --- | --- | --- | --- | --- |
+| Section des opérations courantes |  |  |  |  |
+| Achats | 51 240 467 |  | Ventes de produits fabriqués, prestations de | 204 553 822 |
+| Variations des stocks |  |  | services, marchandises Variation des stocks (production stockée) |  |
+| Services extérieurs | 12 469 891 |  | Production immobilisée |  |
+| Autres services extérieurs | 19 545 529 |  | Subventions d’exploitation |  |
+| Impôts, taxes et versements assimilés | 49 521 | Autres produits de gestion courante |  |  |
+| Charges de personnel (*) | 72 126 288 | Produits financiers |  |  |
+| Autres charges de gestion courante | 1 444 673 | Produits exceptionnels |  | 1 676 510 |
+| Charges financières |  | Reprises sur amortissements et provisions |  |  |
+| Charges exceptionnelles | 206 680 | Autres recettes |  |  |
+| Dotations aux amortissements |  |  |  |  |
+| Dotations aux provisions |  |  |  |  |
+| Résultat d’exploitation | 49 147 284 | Déficit d’exploitation |  |  |
+| Total brut de la 1re section | 206 230 333 |  | Total brut de la 1re section | 206 230 333 |
+| SECTION DES OPERATIONS EN CAPITAL |  |  |  |  |
+| Amortissement financier |  |  | Reprise du résultat d’exploitation | 49 147 284 |
+| Acquisition d’immobilisations | 14 130 513 |  | Dotations aux amortissements |  |
+| Augmentation de stocks constatée en gestion |  |  | Produit brut des emprunts |  |
+| Excédent reversé au Trésor |  |  | Autres recettes en capital |  |
+| Utilisation et reprises sur provisions |  |  | Diminution de stocks constatée en fin de gestion |  |
+| Autres dépenses en capital |  |  |  |  |
+| Augmentation du fonds de roulement | 35 016 771 |  | Prélèvement sur le fonds de roulement |  |
+| Total brut de la 2e section | 49 147 284 |  | Total brut de la 2e section | 49 147 284 |
+| Total brut | 255 377 617 |  | Total brut | 255 377 617 |
+| A déduire (dépenses pour ordre) | 49 147 284 |  | A déduire (dépenses pour ordre) | 49 147 284 |
+| Total net | 206 230 333 |  | Total net | 206 230 333 |
+| Rappel évaluation fonds de concours |  | Rappel évaluation fonds de concours |  |  |
 <!-- /tableau -->
 
 (*) dont 520 942 € de charges de personnel comptabilisés en fonctionnement.

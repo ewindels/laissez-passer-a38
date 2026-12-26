@@ -115,11 +115,11 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Veille et sécurité sanitaires |  | Ministre de la santé et des solidarités |  | 104.062.592 |  | 103.639.500 |  |  |
-|  | Sécurité et qualité sanitaires de l’alimentation | Ministre de l’agriculture et de la pêche |  | 837.280.265 |  | 538.312.612 |  | 5.218 |  |
-|  | Totaux |  |  |  | 941.342.857 |  | 641.952.112 |  | 5.218 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Veille et sécurité sanitaires |  | Ministre de la santé et des solidarités |  | 104.062.592 |  | 103.639.500 |  |  |
+| Sécurité et qualité sanitaires de l’alimentation | Ministre de l’agriculture et de la pêche |  | 837.280.265 |  | 538.312.612 |  | 5.218 |  |
+| Totaux |  |  |  | 941.342.857 |  | 641.952.112 |  | 5.218 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1300,11 +1300,11 @@ Les crédits d’intervention inscrits sur cette action servent au financement d
 <!-- tableau id=p031-t332 pages=31 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 104.062.592 |  | 103.639.500 |  | 423.092 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 104.062.592 |  | 103.639.500 |  | 423.092 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 104.062.592 |  | 103.639.500 | 423.092 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 104.062.592 |  | 103.639.500 | 423.092 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1344,14 +1344,14 @@ Consolidation des emplois
 <!-- tableau id=p032-t574 pages=32 -->
 Dans les tableaux de cette partie, les emplois sont exprimés en effectifs budgétaires (CDI et CDD).
 
-| Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETP | Emplois en ETP |
-| --- | --- | --- |
-| AFSSAPS |  | 992 |
-| INVS |  | 333 |
-| ABM |  | 128 |
-| EFS |  | 6788 |
-| INTS |  | 103 |
-| Total général |  | 8344 |
+| Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETP |
+| --- | --- |
+| AFSSAPS | 992 |
+| INVS | 333 |
+| ABM | 128 |
+| EFS | 6788 |
+| INTS | 103 |
+| Total général | 8344 |
 <!-- /tableau -->
 
 Les chiffres de consolidation des emplois correspondent, en ce qui concerne les effectifs de l’EFS et de l’INTS, à des données estimatives.
@@ -1825,11 +1825,11 @@ Un contrat d’objectifs et de moyens est en cours de finalisation entre la tute
 <!-- tableau id=p041-t103 pages=41 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense › Action n° : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Subventions pour charges de service public |  | 9.150.000 |  | 9.150.000 | 9.150.000 |  |  | 9.150.000 |  |  |  |  |
-| Transferts ou dotations |  |  |  |  |  |  |  |  | 4.511.566.000 |  | 4.511.566.000 |  |
-| Total |  | 9.150.000 |  | 9.150.000 | 9.150.000 |  |  | 9.150.000 | 4.511.566.000 |  | 4.511.566.000 |  |
+| Action intéressée / nature de la dépense › Action n° : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Subventions pour charges de service public |  | 9.150.000 |  | 9.150.000 | 9.150.000 |  |  | 9.150.000 |  |  |  |
+| Transferts ou dotations |  |  |  |  |  |  |  |  | 4.511.566.000 |  | 4.511.566.000 |
+| Total |  | 9.150.000 |  | 9.150.000 | 9.150.000 |  |  | 9.150.000 | 4.511.566.000 |  | 4.511.566.000 |
 <!-- /tableau -->
 
 Les crédits versés par l’État participent au financement du coût lié au traitement des contentieux transfusionnels et l’indemnisation des victimes dont la loi a transféré la charge à l’EFS.
@@ -1943,13 +1943,13 @@ Information et formation
 <!-- tableau id=p044-t136 pages=44 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Veille, surveillance, expertise et alerte |  |  | 51.576.140 |  | \+93.234.040 |  | 144.810.180 |
-| Gestion des urgences, des situations exceptionnelles et des crises |  |  | 7.879.296 |  | \+14.243.381 |  | 22.122.677 |
-| Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs |  |  | 32.050.642 |  | \+57.937.552 |  | 89.988.194 |
-| Information et formation |  |  | 12.133.422 |  | \+21.933.853 |  | 34.067.275 |
-|  | Total |  | 103.639.500 |  | \+187.348.826 |  | 290.988.326 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Veille, surveillance, expertise et alerte |  | 51.576.140 |  | \+93.234.040 | 144.810.180 |
+| Gestion des urgences, des situations exceptionnelles et des crises |  | 7.879.296 |  | \+14.243.381 | 22.122.677 |
+| Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs |  | 32.050.642 |  | \+57.937.552 | 89.988.194 |
+| Information et formation |  | 12.133.422 |  | \+21.933.853 | 34.067.275 |
+|  | Total | 103.639.500 |  | \+187.348.826 | 290.988.326 |
 <!-- /tableau -->
 
 <!-- tableau id=p044-t311 pages=44 -->
@@ -3660,11 +3660,11 @@ Crédits de paiement
 <!-- tableau id=p081-t414 pages=81 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 837.280.265 |  | 379.646.366 |  | 457.633.899 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 189.226.000 |  | 158.666.246 |  | 30.559.754 |
-|  | Total pour le programme | 1.026.506.265 |  | 538.312.612 |  | 488.193.653 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 837.280.265 |  | 379.646.366 | 457.633.899 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 189.226.000 |  | 158.666.246 | 30.559.754 |
+|  | Total pour le programme | 1.026.506.265 |  | 538.312.612 | 488.193.653 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3744,17 +3744,17 @@ L’agence s’appuie sur ses laboratoires qui exercent des activités de recher
 <!-- tableau id=p083-t579 pages=83 -->
 Financements de l’État
 
-| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MAP (Action n°4) |  |  |  | 1 450 00 30 206 411 |  |  |  |  |  | 48 079 526 |  | 47 218 302 |  |
-| › Subventions pour charges de service public |  |  |  |  | 1 450 000 |  |  | 30 206 411 |  | 43 518 802 |  | 41 555 849 |  |
-| › Transfert ou dotations |  |  |  |  | 0 |  |  | 0 |  | 4 560 724 |  | 5 662 453 |  |
-| Ex-BCRD (*) |  |  |  |  | 2 818 000 |  |  | 8 992 023 |  | 0 |  | 0 |  |
-| › Subventions pour charges de service public |  |  |  |  | 2 818 000 |  |  | 8 992 023 |  | 0 |  | 0 |  |
-| Consommation |  |  |  |  | 0 |  |  | 3 772 279 |  | 0 |  | 0 |  |
-| › Subventions pour charges de service public |  |  |  |  | 0 |  |  | 3 772 279 |  | 0 |  | 0 |  |
-| Programme n°206 Sécurité et qualité sanitaire de l’alimentation |  |  |  |  | 4 268 000 |  |  | 42 970 013 |  | 48 079 526 |  | 47 218 302 |  |
-| Programme n°228 Veille et |  |  |  |  | 0 |  |  | 5 889 668 |  | 6 012 228 |  | 6 012 228 |  |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MAP (Action n°4) |  |  |  | 1 450 00 30 206 411 |  |  |  |  |  | 48 079 526 |  | 47 218 302 |
+| › Subventions pour charges de service public |  |  |  |  | 1 450 000 |  |  | 30 206 411 |  | 43 518 802 |  | 41 555 849 |
+| › Transfert ou dotations |  |  |  |  | 0 |  |  | 0 |  | 4 560 724 |  | 5 662 453 |
+| Ex-BCRD (*) |  |  |  |  | 2 818 000 |  |  | 8 992 023 |  | 0 |  | 0 |
+| › Subventions pour charges de service public |  |  |  |  | 2 818 000 |  |  | 8 992 023 |  | 0 |  | 0 |
+| Consommation |  |  |  |  | 0 |  |  | 3 772 279 |  | 0 |  | 0 |
+| › Subventions pour charges de service public |  |  |  |  | 0 |  |  | 3 772 279 |  | 0 |  | 0 |
+| Programme n°206 Sécurité et qualité sanitaire de l’alimentation |  |  |  |  | 4 268 000 |  |  | 42 970 013 |  | 48 079 526 |  | 47 218 302 |
+| Programme n°228 Veille et |  |  |  |  | 0 |  |  | 5 889 668 |  | 6 012 228 |  | 6 012 228 |
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -3884,16 +3884,16 @@ BIODIVERSITÉ
 <!-- tableau id=p087-t106 pages=87 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévention et gestion des risques inhérents à la production végétale |  |  | 17.510.000 | \+48.189 | \+35.744.736 |  | 53.302.925 |
-| Lutte contre les maladies animales et protection des animaux |  |  | 99.715.011 | \+66.403.872 | \+15.134.404 |  | 181.253.287 |
-| Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  |  | 19.638.560 | \+178.532.189 | \+38.739.670 |  | 236.910.419 |
-| Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires |  |  | 47.218.302 | \+3.164.911 | \+162.403 |  | 50.545.616 |
-| Elimination des farines et des coproduits animaux |  |  | 99.000.000 | 0 | \+206.714 |  | 99.206.714 |
-| Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation |  |  | 255.230.739 | -258.725.090 | \+3.494.351 |  | 0 |
-| Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  | \+10.575.929 | -10.575.929 |  | 0 |
-|  | Total |  | 538.312.612 | 0 | \+82.906.349 |  | 621.218.961 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Prévention et gestion des risques inhérents à la production végétale |  | 17.510.000 | \+48.189 | \+35.744.736 | 53.302.925 |
+| Lutte contre les maladies animales et protection des animaux |  | 99.715.011 | \+66.403.872 | \+15.134.404 | 181.253.287 |
+| Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 19.638.560 | \+178.532.189 | \+38.739.670 | 236.910.419 |
+| Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 47.218.302 | \+3.164.911 | \+162.403 | 50.545.616 |
+| Elimination des farines et des coproduits animaux |  | 99.000.000 | 0 | \+206.714 | 99.206.714 |
+| Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation |  | 255.230.739 | -258.725.090 | \+3.494.351 | 0 |
+| Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  | \+10.575.929 | -10.575.929 | 0 |
+|  | Total | 538.312.612 | 0 | \+82.906.349 | 621.218.961 |
 <!-- /tableau -->
 
 <!-- tableau id=p087-t402 pages=87 -->

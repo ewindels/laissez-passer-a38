@@ -1402,11 +1402,11 @@ Le secteur associatif du champ du sport constitue une réserve potentielle d’e
 <!-- tableau id=p040-t284 pages=40 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 264.960.500 |  | 168.490.108 |  | 96.470.392 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 90.000.000 |  | 23.910.000 |  | 66.090.000 |
-|  | Total pour le programme | 354.960.500 |  | 192.400.108 |  | 162.560.392 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 264.960.500 |  | 168.490.108 | 96.470.392 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 90.000.000 |  | 23.910.000 | 66.090.000 |
+|  | Total pour le programme | 354.960.500 |  | 192.400.108 | 162.560.392 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Pour l’essentiel, l’écart entre les AE (264,9 M€) et les CP (192,4 M€) demandés en 2006 provient, d’une part, de l’étalement sur 2 ans du soutien du ministère à l’organisation de la Coupe du monde de rugby de 2007 (1,28 M€ en 2006 et 1,28 M€ en 2007) et, d’autre part, de l’échéancier prévisionnel des crédits d’équipements (investissements) sportifs et notamment ceux demandés pour la modernisation et la rénovation de l’INSEP (AE=87,5 M€ ; CP=10,3 M€).
 <!-- /tableau -->
@@ -1541,10 +1541,10 @@ Il devrait être intégré à la future Agence française de lutte contre le dop
 <!-- tableau id=p043-t696 pages=43 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Programme 219 Sport : |  | 4 364 671 | 4 364 671 |  | 4 617 257 |  | 4 617 257 |  |
-| Action 03 : Prévention par le sport et protection des sportifs |  | 4 364 671 | 4 364 671 |  | 4 617 257 |  | 4 617 257 |  |
+| Action intéressée / nature de la dépense | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Programme 219 Sport : |  | 4 364 671 | 4 364 671 |  | 4 617 257 |  | 4 617 257 |
+| Action 03 : Prévention par le sport et protection des sportifs |  | 4 364 671 | 4 364 671 |  | 4 617 257 |  | 4 617 257 |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1737,13 +1737,13 @@ Promotion des métiers du sport
 <!-- tableau id=p048-t536 pages=48 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Promotion du sport pour le plus grand nombre |  |  | 48.539.196 |  | \+111.261.620 |  | 159.800.816 |
-| Développement du sport de haut niveau |  |  | 112.295.280 |  | \+79.472.586 |  | 191.767.866 |
-| Prévention par le sport et protection des sportifs |  |  | 15.407.585 |  | \+31.789.034 |  | 47.196.619 |
-| Promotion des métiers du sport |  |  | 16.158.047 |  | \+95.367.103 |  | 111.525.150 |
-|  | Total |  | 192.400.108 |  | \+317.890.343 |  | 510.290.451 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Promotion du sport pour le plus grand nombre |  | 48.539.196 |  | \+111.261.620 | 159.800.816 |
+| Développement du sport de haut niveau |  | 112.295.280 |  | \+79.472.586 | 191.767.866 |
+| Prévention par le sport et protection des sportifs |  | 15.407.585 |  | \+31.789.034 | 47.196.619 |
+| Promotion des métiers du sport |  | 16.158.047 |  | \+95.367.103 | 111.525.150 |
+|  | Total | 192.400.108 |  | \+317.890.343 | 510.290.451 |
 <!-- /tableau -->
 
 <!-- p. 49 -->
@@ -3121,11 +3121,11 @@ Une mesure de 240 000 € pour la formation des animateurs  qui  se décompose d
 <!-- tableau id=p080-t439 pages=80 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 121.976.651 |  | 120.384.151 |  | 1.592.500 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 9.077.000 |  | 4.808.000 |  | 4.269.000 |
-|  | Total pour le programme | 131.053.651 |  | 125.192.151 |  | 5.861.500 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 121.976.651 |  | 120.384.151 | 1.592.500 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 9.077.000 |  | 4.808.000 | 4.269.000 |
+|  | Total pour le programme | 131.053.651 |  | 125.192.151 | 5.861.500 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Le financement de l’ensemble des dispositifs inscrits au programme « jeunesse & vie associative » correspond à un montant de crédits de paiement identique au montant des autorisations d’engagement. Deux dispositifs font toutefois figure d’exceptions: les études et expérimentations commandées par le conseil du développement de la vie associative (action 1) et la rénovation des centres de vacances et des centres de loisirs (action 4).
 <!-- /tableau -->
@@ -3329,14 +3329,14 @@ Promotion de l’animation et de l’encadrement associatif
 <!-- tableau id=p086-t136 pages=86 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement de la vie associative |  |  | 12.678.000 |  | \+8.320.695 |  | 20.998.695 |
-| Promotion des actions en faveur de la jeunesse |  |  | 52.908.140 |  | \+36.403.040 |  | 89.311.180 |
-| Promotion des actions en faveur de l’éducation populaire |  |  | 45.544.591 |  | \+16.641.390 |  | 62.185.981 |
-| Protection des jeunes |  |  | 5.140.000 |  | \+27.042.258 |  | 32.182.258 |
-| Promotion de l’animation et de l’encadrement associatif |  |  | 8.921.420 |  | \+15.601.302 |  | 24.522.722 |
-|  | Total |  | 125.192.151 |  | \+104.008.685 |  | 229.200.836 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Développement de la vie associative |  | 12.678.000 |  | \+8.320.695 | 20.998.695 |
+| Promotion des actions en faveur de la jeunesse |  | 52.908.140 |  | \+36.403.040 | 89.311.180 |
+| Promotion des actions en faveur de l’éducation populaire |  | 45.544.591 |  | \+16.641.390 | 62.185.981 |
+| Protection des jeunes |  | 5.140.000 |  | \+27.042.258 | 32.182.258 |
+| Promotion de l’animation et de l’encadrement associatif |  | 8.921.420 |  | \+15.601.302 | 24.522.722 |
+|  | Total | 125.192.151 |  | \+104.008.685 | 229.200.836 |
 <!-- /tableau -->
 
 <!-- tableau id=p086-t326 pages=86 -->
@@ -4401,11 +4401,11 @@ Le ministère envisage donc de regrouper l’ensemble des services de la DRDJS e
 <!-- tableau id=p109-t528 pages=109 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 422.613.028 |  | 416.238.028 |  | 6.375.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 10.287.000 |  | 5.661.000 |  | 4.626.000 |
-|  | Total pour le programme | 432.900.028 |  | 421.899.028 |  | 11.001.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 422.613.028 |  | 416.238.028 | 6.375.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 10.287.000 |  | 5.661.000 | 4.626.000 |
+|  | Total pour le programme | 432.900.028 |  | 421.899.028 | 11.001.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. L’échéancier des crédits de paiement pour la partie relative au titre V a été calculé sur la base d’un échéancier théorique de 25% des autorisations d’engagement la première année, de 25 % la deuxième année et de 50% la dernière année.
 <!-- /tableau -->
@@ -4564,14 +4564,14 @@ Logistique, investissements et moyens généraux de l’administration centrale,
 <!-- tableau id=p113-t136 pages=113 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Personnels du programme "Sport" |  |  | 188.466.586 |  | -188.466.586 |  | 0 |
-| Personnels du programme "Jeunesse et vie associative" |  |  | 37.335.841 |  | -37.335.841 |  | 0 |
-| Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" |  |  | 135.840.115 | -135.840.115 |  |  | 0 |
-| Recrutement, formation et action sociale |  |  | 4.863.926 | \+1.358.401 | -6.222.327 |  | 0 |
-| Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements |  |  | 55.392.560 | \+134.481.714 | -189.874.274 |  | 0 |
-|  | Total |  | 421.899.028 | 0 | -421.899.028 |  | 0 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Personnels du programme "Sport" |  | 188.466.586 |  | -188.466.586 | 0 |
+| Personnels du programme "Jeunesse et vie associative" |  | 37.335.841 |  | -37.335.841 | 0 |
+| Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" |  | 135.840.115 | -135.840.115 |  | 0 |
+| Recrutement, formation et action sociale |  | 4.863.926 | \+1.358.401 | -6.222.327 | 0 |
+| Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements |  | 55.392.560 | \+134.481.714 | -189.874.274 | 0 |
+|  | Total | 421.899.028 | 0 | -421.899.028 | 0 |
 <!-- /tableau -->
 
 <!-- tableau id=p113-t363 pages=113 -->

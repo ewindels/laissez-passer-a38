@@ -1008,24 +1008,24 @@ Effets calendaires et autres
 <!-- tableau id=p032-t462 pages=32 -->
 En milliards d’euros
 
-|  |  | 2006 2006 (PLF) (réalisé) | 2006 2006 (PLF) (réalisé) | 2006 2006 (PLF) (réalisé) | 2007 2007 LFI (réalisé) | 2007 2007 LFI (réalisé) | 2007 2007 LFI (réalisé) | 2008 (LFI) | 2008 (LFI) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Besoin de financement |  | 133,4 | 115,8 |  | 114,9 | 104,9 |  | 146 |
-| › Amortissement dette à long terme |  |  | 44,1 | 43,2 |  | 32,5 | 31,9 |  | 41,3 |
-| › Amortissement dette à moyen terme |  |  | 39,9 | 34,4 |  | 40,3 | 37,2 |  | 61,5 |
-| › Engagements de l’État |  |  | 2,5 | 2,8 |  | 0,1 |  |  |  |
-| › Amortissement de dette reprise par l’État |  |  |  |  | 0,6**** |  |  |  | 2,3 |
-| › Variation des dépôts de garantie |  |  |  |  | 0,5** |  |  |  |  |
-| › Variation d’autres besoins de trésorerie |  |  |  |  |  |  | 0,1 |  |  |
-| › Impact en trésorerie du solde de la gestion 2007 |  |  | 46,9 | 35,4 | 42 34,6* |  |  |  | 41,7 |
-|  | Ressources de financement |  | 133,4 | 115,8 |  | 114,9 | 104,9 |  | 146,9 |
-| › Émissions de moyen et long terme (OAT et BTAN) nettes des rachats |  |  | 125,0 | 104,1 | 106,5 97,6*** |  |  |  | 119,5 |
-| › Annulation de titres de l’Etat par la CDP |  |  |  | 7,8 |  | 8,1 | 0 |  | 3,7 |
-| › Variation des BTF |  |  | 2,5 | -29,1 |  | 12 | 12,2 |  | 24,3 |
-| › Variation des dépôts des correspondants |  |  | 5,5 | 5,1 |  | -4,2 | 2,6 |  | -2,7 |
-| › Variation d’avances de Trésorerie |  |  |  |  |  |  | 0,1 |  |  |
-| › Variation du compte du Trésor |  |  | 0,4 | 27,8 | -7,5 -8,1***** |  |  |  | 2,1 |
-| › Autres ressources de trésorerie***** |  |  |  |  |  |  | 0,5 |  |  |
+|  |  | 2006 2006 (PLF) (réalisé) | 2006 2006 (PLF) (réalisé) | 2007 2007 LFI (réalisé) | 2007 2007 LFI (réalisé) | 2007 2007 LFI (réalisé) | 2008 (LFI) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Besoin de financement | 133,4 | 115,8 |  | 114,9 | 104,9 | 146 |
+| › Amortissement dette à long terme |  | 44,1 | 43,2 |  | 32,5 | 31,9 | 41,3 |
+| › Amortissement dette à moyen terme |  | 39,9 | 34,4 |  | 40,3 | 37,2 | 61,5 |
+| › Engagements de l’État |  | 2,5 | 2,8 |  | 0,1 |  |  |
+| › Amortissement de dette reprise par l’État |  |  |  | 0,6**** |  |  | 2,3 |
+| › Variation des dépôts de garantie |  |  |  | 0,5** |  |  |  |
+| › Variation d’autres besoins de trésorerie |  |  |  |  |  | 0,1 |  |
+| › Impact en trésorerie du solde de la gestion 2007 |  | 46,9 | 35,4 | 42 34,6* |  |  | 41,7 |
+|  | Ressources de financement | 133,4 | 115,8 |  | 114,9 | 104,9 | 146,9 |
+| › Émissions de moyen et long terme (OAT et BTAN) nettes des rachats |  | 125,0 | 104,1 | 106,5 97,6*** |  |  | 119,5 |
+| › Annulation de titres de l’Etat par la CDP |  |  | 7,8 |  | 8,1 | 0 | 3,7 |
+| › Variation des BTF |  | 2,5 | -29,1 |  | 12 | 12,2 | 24,3 |
+| › Variation des dépôts des correspondants |  | 5,5 | 5,1 |  | -4,2 | 2,6 | -2,7 |
+| › Variation d’avances de Trésorerie |  |  |  |  |  | 0,1 |  |
+| › Variation du compte du Trésor |  | 0,4 | 27,8 | -7,5 -8,1***** |  |  | 2,1 |
+| › Autres ressources de trésorerie***** |  |  |  |  |  | 0,5 |  |
 
 * Les flux retracés dans le tableau de financement et le tableau des flux de trésorerie recouvrent les mêmes opérations. Toutefois, les périmètres différents entre les lignes du plan comptable de l’État et celles du tableau de financement font obstacle à toute comparaison directe. Le rapprochement entre les deux documents et en particulier le rapprochement de l’impact en trésorerie du solde de la gestion issu du tableau de financement et du tableau des flux de trésorerie nécessitent des retraitements qui mobilisent des données extracomptables. ** Le rapprochement avec le tableau des flux de trésorerie demande à également retraiter la variation des dépôts de garantie sur pensions livrées et instruments financiers à terme qui constitue la contrepartie des flux financiers intégrés à ce titre dans la variation du solde du compte unique. *** Ce montant se décompose en émissions brutes pour un montant de 107,6Mds€ et 10,1Mds€.
 <!-- /tableau -->

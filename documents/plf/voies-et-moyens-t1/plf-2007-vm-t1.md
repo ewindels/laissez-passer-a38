@@ -578,9 +578,9 @@ Aménagement des droits -1 392 000
 <!-- tableau id=p026-t122 pages=26 unite="(en milliers d'euros)" -->
 \2. Autres impôts directs perçus par voie d’émission de rôles
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2006 | Evaluations révisées pour 2006 | Ecarts entre les évaluations révisées pour 2006 et proposées pour 2007 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2006 et proposées pour 2007 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2007 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1201 | Autres impôts directs perçus par voie d’émission de rôles Autres impôts directs perçus par voie d’émission de rôles | 7 240 000 7 240 000 | 6 080 000 6 080 000 | 120 000 120 000 |  | 6 200 000 6 200 000 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2006 | Evaluations révisées pour 2006 | Ecarts entre les évaluations révisées pour 2006 et proposées pour 2007 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 1201 | Autres impôts directs perçus par voie d’émission de rôles Autres impôts directs perçus par voie d’émission de rôles | 7 240 000 7 240 000 | 6 080 000 6 080 000 | 120 000 120 000 | 6 200 000 6 200 000 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -2714,9 +2714,9 @@ Afin d’accompagner les départements dans leur politique de retour à l’empl
 <!-- tableau id=p094-t115 pages=94 unite="(en milliers d'euros)" -->
 \2. Prélèvements sur les recettes de l’État au profit des Communautés européennes
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2006 | Evaluations révisées pour 2006 | Ecarts entre les évaluations révisées pour 2006 et proposées pour 2007 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2006 et proposées pour 2007 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2007 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 3201 | Prélèvements sur les recettes de l’État au profit des Communautés européennes Prélèvement sur les recettes de l’État au profit du budget des Communautés européennes | 17 995 000 17 995 000 | 17 791 000 17 791 000 | 905 000 905 000 |  | 18 696 000 18 696 000 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2006 | Evaluations révisées pour 2006 | Ecarts entre les évaluations révisées pour 2006 et proposées pour 2007 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 3201 | Prélèvements sur les recettes de l’État au profit des Communautés européennes Prélèvement sur les recettes de l’État au profit du budget des Communautés européennes | 17 995 000 17 995 000 | 17 791 000 17 791 000 | 905 000 905 000 | 18 696 000 18 696 000 |
 <!-- /tableau -->
 
 <!-- p. 95 -->

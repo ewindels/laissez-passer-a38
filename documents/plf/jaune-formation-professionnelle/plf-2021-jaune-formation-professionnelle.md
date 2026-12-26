@@ -3573,13 +3573,13 @@ Pour mieux mesurer l’appui qu’il fournit aux collectivités et à leurs agen
 <!-- tableau id=p106-t598 pages=106 -->
 Répartition de l’activité de formation par catégorie en JFS
 
-|  | 2019 | Part dans l'activité du CNFPT › Global | Part dans l'activité du CNFPT › Hors autre | Poids des effectifs FPT au 31/12/2017* hors emplois aidés | Poids des effectifs FPT au 31/12/2017* hors emplois aidés |
-| --- | --- | --- | --- | --- | --- |
-| A | 289 203 | 11,4% | 12,8% |  | 9,5% |
-| B | 411 778 | 16,2% | 18,3% |  | 14,2% |
-| C | 1 550 917 | 61,2% | 68,9% |  | 75,5% |
-| Autre | 282 350 | 11,1% |  |  | 0,9% |
-| TOTAL | 2 534 249 | 100,0% | 100,0% |  | 100,0% |
+|  | 2019 | Part dans l'activité du CNFPT › Global | Part dans l'activité du CNFPT › Hors autre | Poids des effectifs FPT au 31/12/2017* hors emplois aidés |
+| --- | --- | --- | --- | --- |
+| A | 289 203 | 11,4% | 12,8% | 9,5% |
+| B | 411 778 | 16,2% | 18,3% | 14,2% |
+| C | 1 550 917 | 61,2% | 68,9% | 75,5% |
+| Autre | 282 350 | 11,1% |  | 0,9% |
+| TOTAL | 2 534 249 | 100,0% | 100,0% | 100,0% |
 <!-- /tableau -->
 
 Source : rapport d’activité du CNFPT 2019, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autre : emplois aidés et inconnu

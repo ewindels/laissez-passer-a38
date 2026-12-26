@@ -22496,20 +22496,20 @@ AE CP
 <!-- tableau id=p510-t426 pages=510 -->
 BILAN FIN 2008
 
-| Engagements |  | Reste à payer fin 2007* | Reste à payer fin 2007* | Engagement 2008 | Engagement 2008 | Engagement 2008 |  |  |  |  |  |  |  |  |  |  |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PLF (a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › PLR (b) |  | 97,6 |  |  |  | -14,8 |  |  |  |  |  |  |  |  |  |  |  | 82,8 |
-| Écart (b) – (a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › • | Engagements – paiements effectués au |  |  |  |  |  | 31/12/2007 |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  |  | 2008 |  |  |  | 2009 |  |  | 2010 |  | Ult. |  | Total |
-| ›› PLF | Paiements associés aux engagements à fin 2008 (a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› PLR | Paiements associés aux engagements à fin 2008 (b) |  |  |  |  |  |  | 16,4 |  |  |  | 19,5 |  |  | 12,1 |  | 34,7 | 82,8 |
-| ›› Ecart | (b) - (a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | PAIEMENTS |  |  |  | ASSOCIES |  |  | AUX ENGAGEMENTS |  |  |  |  |  |
-|  |  |  | 40 35 30 25 20 15 10 5 0 |  |  |  |  |  |  | A FIN 2008 |  |  | (en M€) |  |  |  |  |  |
-|  |  |  |  |  |  | 2008 |  |  |  | 2009 |  |  |  | 2010 |  | Ult. |  |  |
-|  |  |  |  |  | Besoins |  |  | PAP | 2008 |  |  |  | Besoins |  | recalés | fin 2008 |  |  |
+| Engagements |  | Reste à payer fin 2007* | Reste à payer fin 2007* | Engagement 2008 | Engagement 2008 |  |  |  |  |  |  |  |  |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PLF (a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › PLR (b) |  | 97,6 |  |  | -14,8 |  |  |  |  |  |  |  |  |  |  |  | 82,8 |
+| Écart (b) – (a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › • | Engagements – paiements effectués au |  |  |  |  | 31/12/2007 |  |  |  |  |  |  |  |  |  |  |  |
+| ›› |  |  |  |  |  | 2008 |  |  |  | 2009 |  |  | 2010 |  | Ult. |  | Total |
+| ›› PLF | Paiements associés aux engagements à fin 2008 (a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ›› PLR | Paiements associés aux engagements à fin 2008 (b) |  |  |  |  |  | 16,4 |  |  |  | 19,5 |  |  | 12,1 |  | 34,7 | 82,8 |
+| ›› Ecart | (b) - (a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | PAIEMENTS |  |  |  | ASSOCIES |  |  | AUX ENGAGEMENTS |  |  |  |  |  |
+|  |  |  | 40 35 30 25 20 15 10 5 0 |  |  |  |  |  | A FIN 2008 |  |  | (en M€) |  |  |  |  |  |
+|  |  |  |  |  | 2008 |  |  |  | 2009 |  |  |  | 2010 |  | Ult. |  |  |
+|  |  |  |  | Besoins |  |  | PAP | 2008 |  |  |  | Besoins |  | recalés | fin 2008 |  |  |
 <!-- /tableau -->
 
 <!-- p. 511 -->

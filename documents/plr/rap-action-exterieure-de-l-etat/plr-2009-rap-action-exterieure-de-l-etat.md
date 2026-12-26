@@ -2283,10 +2283,10 @@ Le solde des engagements non couverts par des paiements au 31/12/2009 correspond
 <!-- tableau id=p064-t207 pages=64 -->
 ACTION n° 01 : Coordination de l’action diplomatique
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 59 157 137 | 45 609 550 |  | 104 766 687 |  | 60 080 290 |  | 42 922 792 |  | 103 003 082 |
-| Crédits de paiement 59 157 137 45 189 550 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 104 346 687 |  | 60 080 290 |  | 39 857 122 |  | 99 937 412 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 59 157 137 | 45 609 550 | 104 766 687 | 60 080 290 | 42 922 792 | 103 003 082 |
+| Crédits de paiement 59 157 137 45 189 550 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 104 346 687 | 60 080 290 | 39 857 122 | 99 937 412 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT
@@ -2668,10 +2668,10 @@ Ce contexte a incité la DCSD à recentrer son effort sur les pays correspondant
 <!-- tableau id=p075-t424 pages=75 -->
 ACTION n° 06 : Soutien
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 98 233 092 | 117 540 334 |  | 215 773 426 |  | 98 368 200 |  | 232 491 567 |  | 330 859 767 |
-| Crédits de paiement 98 233 092 134 975 644 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 233 208 736 |  | 98 368 200 |  | 138 764 974 |  | 237 133 174 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 98 233 092 | 117 540 334 | 215 773 426 | 98 368 200 | 232 491 567 | 330 859 767 |
+| Crédits de paiement 98 233 092 134 975 644 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 233 208 736 | 98 368 200 | 138 764 974 | 237 133 174 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT
@@ -2891,14 +2891,14 @@ Projets applicatifs L’année 2009 se caractérise par la consolidation d’un 
 <!-- tableau id=p082-t409 pages=82 -->
 DÉPENSES D’INVESTISSEMENT
 
-| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Consommation | Consommation |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses pour immobilisations corporelles de l’État | 9 148 000 | 98 032 762 | 16 796 860 |  | 20 227 605 |
-| Dépenses pour immobilisations incorporelles de l’État |  | 2 741 378 |  |  | 2 888 756 |
-| FDC et ADP prévus | 333 000 |  | 333 000 |  |  |
-|  |  | LFI 2009 | Exécution 2009 |  |  |
-|  | AE | CP | AE |  | CP |
-| parc automobile | 0,2 | 0,2 | 1,0 |  | 1,0 |
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Consommation |
+| --- | --- | --- | --- | --- |
+| Dépenses pour immobilisations corporelles de l’État | 9 148 000 | 98 032 762 | 16 796 860 | 20 227 605 |
+| Dépenses pour immobilisations incorporelles de l’État |  | 2 741 378 |  | 2 888 756 |
+| FDC et ADP prévus | 333 000 |  | 333 000 |  |
+|  |  | LFI 2009 | Exécution 2009 |  |
+|  | AE | CP | AE | CP |
+| parc automobile | 0,2 | 0,2 | 1,0 | 1,0 |
 <!-- /tableau -->
 
 <!-- tableau id=p082-t632 pages=82 -->

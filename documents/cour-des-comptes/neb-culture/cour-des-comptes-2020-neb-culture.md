@@ -469,13 +469,13 @@ La même circulaire prévoyait un taux de gel pondéré pour les opérateurs pre
 <!-- tableau id=p025-t415 pages=25 -->
 Tableau n° 2 : Évolution de la réserve de précaution au cours de l’année (en M€)
 
-| Mouvements sur crédits gelés | P 224 HT2 › AE | P 224 HT2 › AE | P 224 HT2 › CP | P 224 HT2 › CP | P 224 T2 › AE | P 224 T2 › AE | P 224 T2 › CP | P 224 T2 › CP | P 131 › AE | P 131 › AE | P 131 › CP | P 131 › CP | P175 › AE | P175 › AE | P175 › CP | P175 › CP | AE | Total › Mission › Culture | Total › Mission › Culture › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mise en réserve initiale |  | 17,1 |  | 16,9 |  | 3,3 |  | 3,3 |  | 28,2 |  | 27,1 |  | 29,8 |  | 29,7 |  | 78,5 | 77,1 |
-| Dégel anticipé (juillet 2020) |  |  |  |  |  |  |  |  |  | -28,2 |  | -27,1 |  | -29,8 | -29, 7 |  |  | -58,0 | -56,9 |
-| Dégel de fin de gestion |  | -3,6 |  | -3,6 |  |  |  |  |  |  |  |  |  |  |  |  |  | -3,6 | -3,6 |
-| Annulation crédits LFR |  | -13,5 |  | -13,3 |  | -10,0 |  | -10,0 |  |  |  |  |  |  |  |  |  | -23,6 | -23,3 |
-| Total |  | 0 |  | 0 |  | -6,7 |  | -6,7 |  | 0 |  | 0 |  | 0 |  | 0 |  | -6,7 | -6,7 |
+| Mouvements sur crédits gelés | P 224 HT2 › AE | P 224 HT2 › CP | P 224 T2 › AE | P 224 T2 › CP | P 131 › AE | P 131 › CP | P175 › AE | P175 › CP | P175 › CP | AE | Total › Mission › Culture | Total › Mission › Culture › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mise en réserve initiale | 17,1 | 16,9 | 3,3 | 3,3 | 28,2 | 27,1 | 29,8 |  | 29,7 |  | 78,5 | 77,1 |
+| Dégel anticipé (juillet 2020) |  |  |  |  | -28,2 | -27,1 | -29,8 | -29, 7 |  |  | -58,0 | -56,9 |
+| Dégel de fin de gestion | -3,6 | -3,6 |  |  |  |  |  |  |  |  | -3,6 | -3,6 |
+| Annulation crédits LFR | -13,5 | -13,3 | -10,0 | -10,0 |  |  |  |  |  |  | -23,6 | -23,3 |
+| Total | 0 | 0 | -6,7 | -6,7 | 0 | 0 | 0 |  | 0 |  | -6,7 | -6,7 |
 <!-- /tableau -->
 
 Source : ministère de la Culture – retraitement Cour des comptes.
@@ -2198,22 +2198,22 @@ Annexe n° 3 : Programmation et exécution des crédits en 2020
 <!-- tableau id=p099-t202 pages=99 -->
 Annexe n° 4 : Mouvements de transferts du titre 2
 
-| Gestion 2020 | Gestion 2020 | T2 › AE=CP | T2 › AE=CP | T2 › AE=CP | T2 › AE=CP | AE=CP | Dont T2 hors CAS › AE=CP | Don t T2 CAS › AE= › CP | Justification |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | LFI |  | 661 067 751 € |  | 661 067 751 € |  | 467 129 832 € | 193 937 919 € |  |  |
-| › Réserve de précaution |  |  | -3 301 206 € |  | -3 301 206 € |  | -2 331 516 € | -969 690 € |  |  |
-| ›› Annulation crédits frais |  |  | -3 418 670 € |  | -3 418 670 € |  | -184 120 € | -3 234 550 € |  |  |
-|  | Total crédits disponibles |  | 654 347 875€ |  | 654 347 875€ |  | 464 614 196 € | 733 679 € |  |  |
-| › |  |  |  |  |  |  |  |  |  | Décret à destination du programme 217 remboursement des |
-| › | Retro - transfert MTES D 2020-1449 |  | -986 081 € |  | -986 081 € |  | -751 912 € | -234 169 € |  | agents du ministère de la transition écologique mis à disposition au MC dans les services territoriaux de l'architecture et du patrimoine et dans les écoles d'architecture. |
-| ›› | Transfert de crédits |  |  |  |  |  |  |  |  | Décret à destination des programmes 175 et 334 au titre de l’accompagnement de la mise en œuvre du plan de rattrapage |
-| › | catégoriels D. 2020-1016 |  | -1 268 516 € |  | -1 268 516 € |  | -1 268 516 € |  |  | indemnitaire par les établissements publics du musée du Louvre, du musée d’Orsay et de l’Orangerie, du Château, du musée et du domaine national de Versailles, du Centre des monuments nationaux et de la Bibliothèque nationale de France. |
-| ›› Transfert complémentaire de crédits catégoriels D. 2020-1449 |  |  | -53 518 € |  | -53 518 € |  | -53 518 € |  | Décret à destination des programmes 175 « Patrimoine » et 334 « Livre et industries culturelles » au titre de l’accompagnement de la mise en œuvre du plan de rattrapage indemnitaire par les établissements publics du musée du Louvre, du musée d’Orsay et de l’Orangerie, et de la Bibliothèque nationale de France. |  |
-| ›› Retro-transfert « Sauvadet » D.2020-1016 |  |  | -367 581 € |  | -367 581 € | -367 581 € |  |  | Décret à destination du programme 175 « Patrimoine » au titre de la loi dite « Sauvadet » |  |
-| › Transfert - P 354 D. 2020-1448 |  |  | -255 457 € |  | -255 457 € | -183 966 € |  | -71 491 € | Décret à destination du programme 354 « Administration territoriale de l'État » au titre de la constitution de secrétariats généraux communs aux préfectures et aux directions départementales interministérielles dans le cadre de la réforme territoriale de l’ État. |  |
-| ›› | Transfert - Programme |  |  |  |  |  |  |  |  | Décret virement en provenance du programme 352 « Innovation |
-| ›› | EIG D. 2020-1448 |  | 108 000 € |  | 108 000 € |  | 108 000 € |  |  | et transformations numériques » dans le cadre du programme « Entrepreneurs d'Intérêt Général (EIG) » |
-| › Transfert de crédits Prime Covid - 19 |  |  | -268 490 € |  | -268 490 € | -268 490 € |  |  | Décret à destination des programmes 175 224 et 334 au titre du versement de la prime exceptionnelle Covid - 19 par |  |
+| Gestion 2020 | Gestion 2020 | T2 › AE=CP | T2 › AE=CP | AE=CP | Dont T2 hors CAS › AE=CP | Don t T2 CAS › AE= › CP | Justification |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | LFI | 661 067 751 € | 661 067 751 € |  | 467 129 832 € | 193 937 919 € |  |  |
+| › Réserve de précaution |  | -3 301 206 € | -3 301 206 € |  | -2 331 516 € | -969 690 € |  |  |
+| ›› Annulation crédits frais |  | -3 418 670 € | -3 418 670 € |  | -184 120 € | -3 234 550 € |  |  |
+|  | Total crédits disponibles | 654 347 875€ | 654 347 875€ |  | 464 614 196 € | 733 679 € |  |  |
+| › |  |  |  |  |  |  |  | Décret à destination du programme 217 remboursement des |
+| › | Retro - transfert MTES D 2020-1449 | -986 081 € | -986 081 € |  | -751 912 € | -234 169 € |  | agents du ministère de la transition écologique mis à disposition au MC dans les services territoriaux de l'architecture et du patrimoine et dans les écoles d'architecture. |
+| ›› | Transfert de crédits |  |  |  |  |  |  | Décret à destination des programmes 175 et 334 au titre de l’accompagnement de la mise en œuvre du plan de rattrapage |
+| › | catégoriels D. 2020-1016 | -1 268 516 € | -1 268 516 € |  | -1 268 516 € |  |  | indemnitaire par les établissements publics du musée du Louvre, du musée d’Orsay et de l’Orangerie, du Château, du musée et du domaine national de Versailles, du Centre des monuments nationaux et de la Bibliothèque nationale de France. |
+| ›› Transfert complémentaire de crédits catégoriels D. 2020-1449 |  | -53 518 € | -53 518 € |  | -53 518 € |  | Décret à destination des programmes 175 « Patrimoine » et 334 « Livre et industries culturelles » au titre de l’accompagnement de la mise en œuvre du plan de rattrapage indemnitaire par les établissements publics du musée du Louvre, du musée d’Orsay et de l’Orangerie, et de la Bibliothèque nationale de France. |  |
+| ›› Retro-transfert « Sauvadet » D.2020-1016 |  | -367 581 € | -367 581 € | -367 581 € |  |  | Décret à destination du programme 175 « Patrimoine » au titre de la loi dite « Sauvadet » |  |
+| › Transfert - P 354 D. 2020-1448 |  | -255 457 € | -255 457 € | -183 966 € |  | -71 491 € | Décret à destination du programme 354 « Administration territoriale de l'État » au titre de la constitution de secrétariats généraux communs aux préfectures et aux directions départementales interministérielles dans le cadre de la réforme territoriale de l’ État. |  |
+| ›› | Transfert - Programme |  |  |  |  |  |  | Décret virement en provenance du programme 352 « Innovation |
+| ›› | EIG D. 2020-1448 | 108 000 € | 108 000 € |  | 108 000 € |  |  | et transformations numériques » dans le cadre du programme « Entrepreneurs d'Intérêt Général (EIG) » |
+| › Transfert de crédits Prime Covid - 19 |  | -268 490 € | -268 490 € | -268 490 € |  |  | Décret à destination des programmes 175 224 et 334 au titre du versement de la prime exceptionnelle Covid - 19 par |  |
 <!-- /tableau -->
 
 <!-- p. 100 -->

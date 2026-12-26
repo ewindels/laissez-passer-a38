@@ -1781,56 +1781,56 @@ Source : Commission des comptes de la sécurité sociale (CCSS) de juin 2026 et 
 <!-- tableau id=p058-t054 pages=58 -->
 Tableau 27 ● Branche accidents du travail et maladies professionnelles – Effet des mesures inscrites en PLFSS pour 2027 sur le coût prévisionnel des allègements généraux, des exonérations ciblées et non compensées – champs ROBSS
 
-| Branche accidents du travail et maladies professionnelles En M€, en droits constatés | Branche accidents du travail et maladies professionnelles En M€, en droits constatés | 2027 (p) avant mesures | 2027 (p) Evolution après en % mesures | 2027 (p) Evolution après en % mesures |
-| --- | --- | --- | --- | --- |
-| ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX |  | 119 | 73 | -39% |
-| Réduction du taux de cotisations d'assurance maladie pour les salariés dont la rémunération annuelle n'excède pas 2,5 SMIC |  | 0 | 0 | - |
-| Réduction du taux de cotisations d’allocations familiales pour les salariés dont la rémunération annuelle n’excède 3,5 SMIC |  | 0 | 0 | - |
-| Réduction générale des cotisations et contributions sociales à la charge des employeurs |  | 119 | 73 | -39% |
-| EXONÉRATIONS CIBLÉES COMPENSÉES ET NON COMPENSÉES |  | 156 | 156 | 0% |
-| EXONÉRATIONS CIBLÉES COMPENSÉES |  | 156 | 156 | 0% |
-| MISSION TRAVAIL-EMPLOI |  | 142 | 142 | 0% |
-| › Aide à domicile employée par un particulier fragile (emploi direct ou mandataire) |  | 0 | 0 | - |
-| › Aide à domicile employée par une association ou une entreprise auprès d’une personne fragile (prestataire) |  | 2 | 2 | 0% |
-| › Aide à la création et à la reprise d’entreprise (ACRE) |  | 0 | 0 | - |
-| › Ateliers et chantiers d'insertion |  | 0 | 0 | - |
-| › Bassin d’emploi à redynamiser (BER) |  | 0 | 0 | - |
-| › Contrats d’apprentissage |  | 0 | 0 | 0% |
-| › Contrats uniques d’insertion sous forme de contrats d’accompagnement dans l’emploi |  | 0 | 0 | - |
-| › Correspondants locaux de presse |  | 0 | 0 | - |
-| › Création d’emplois en zone France ruralités revitalisation (ZFRR) ou zones de revitalisation rurale (ZRR) |  | 0 | 0 | - |
-| › Déduction forfaitaire pour les particuliers employeurs |  | 24 | 24 | 0% |
-| › Déductions forfaitaires des cotisations patronales au titre des heures supplémentaires effectuées dans les entreprises |  | 115 | 115 | 0% |
-| › Organismes d’intérêt général et associations en ZRR |  | 0 | 0 | - |
-| › Réduction des cotisations salariales sur les rémunérations dues au titre des heures supplémentaires et complémentaires et des 0 journées de réduction du temps de travail (RTT) rachetées par l’employeur |  |  | 0 | - |
-| › Structure de réinsertion socio-professionnelle |  | 0 | 0 | - |
-| › Zones de restructuration de la défense (ZRD) |  | 0 | 0 | - |
-| MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES |  | 9 | 9 | 0% |
-| › Exonération pour l’emploi de travailleurs occasionnels agricoles |  | 9 | 9 | 0% |
-| MISSION OUTRE-MER |  | 5 | 5 | 0% |
-| › Déduction forfaitaire pour les particuliers employeurs en outre-mer |  | 2 | 2 | 0% |
-| › Réduction de cotisations pour les entreprises implantées en outre-mer (LODEOM) |  | 3 | 3 | 0% |
-| › Réduction de cotisations pour les entreprises implantées en outre-mer (LOPOM) |  | 0 | 0 | - |
-| › Réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer |  | 0 | 0 | - |
-| MISSION CULTURE |  | 0 | 0 | - |
-| › Prise en charge d'une fraction des cotisations vieillesse pour les artistes-auteurs |  | 0 | 0 | - |
-| MISSION MÉDIAS, LIVRES ET INDUSTRIES CULTURELLES |  | 0 | 0 | - |
-| › Vendeurs colporteurs de presse et porteurs de presse |  | 0 | 0 | - |
-| MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES |  | 0 | 0 | - |
-| › Marins : exonération de cotisations patronales |  | 0 | 0 | - |
-| MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR |  | 0 | 0 | - |
-| › Jeunes entreprises innovantes dont JEC et JEII |  | 0 | 0 | - |
-| › Jeunes entreprises universitaires |  | 0 | 0 | - |
-| MISSION COHÉSION DES TERRITOIRES |  | 0 | 0 | - |
-| › Zones franches urbaines (ZFU) |  | 0 | 0 | - |
-| MISSION SPORT |  | 0 | 0 | 0% |
-| › Arbitres et juges sportifs |  | 0 | 0 | 0% |
-| MISSION SÉCURITÉS |  | 0 | 0 | 0% |
-| › Sapeurs pompiers volontaires |  | 0 | 0 | 0% |
-| EXONÉRATIONS NON COMPENSÉES |  | 0 | 0 | - |
-| › Exonération en faveur des jeunes chefs d’exploitation ou d’entreprise agricole |  | 0 | 0 | - |
-| TOTAL |  | 275 | 229 | -17% |
-| Dispositif concerné par une mesure en PLFSS pour 2027 |  |  |  |  |
+| Branche accidents du travail et maladies professionnelles En M€, en droits constatés | 2027 (p) avant mesures | 2027 (p) Evolution après en % mesures | 2027 (p) Evolution après en % mesures |
+| --- | --- | --- | --- |
+| ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | 119 | 73 | -39% |
+| Réduction du taux de cotisations d'assurance maladie pour les salariés dont la rémunération annuelle n'excède pas 2,5 SMIC | 0 | 0 | - |
+| Réduction du taux de cotisations d’allocations familiales pour les salariés dont la rémunération annuelle n’excède 3,5 SMIC | 0 | 0 | - |
+| Réduction générale des cotisations et contributions sociales à la charge des employeurs | 119 | 73 | -39% |
+| EXONÉRATIONS CIBLÉES COMPENSÉES ET NON COMPENSÉES | 156 | 156 | 0% |
+| EXONÉRATIONS CIBLÉES COMPENSÉES | 156 | 156 | 0% |
+| MISSION TRAVAIL-EMPLOI | 142 | 142 | 0% |
+| › Aide à domicile employée par un particulier fragile (emploi direct ou mandataire) | 0 | 0 | - |
+| › Aide à domicile employée par une association ou une entreprise auprès d’une personne fragile (prestataire) | 2 | 2 | 0% |
+| › Aide à la création et à la reprise d’entreprise (ACRE) | 0 | 0 | - |
+| › Ateliers et chantiers d'insertion | 0 | 0 | - |
+| › Bassin d’emploi à redynamiser (BER) | 0 | 0 | - |
+| › Contrats d’apprentissage | 0 | 0 | 0% |
+| › Contrats uniques d’insertion sous forme de contrats d’accompagnement dans l’emploi | 0 | 0 | - |
+| › Correspondants locaux de presse | 0 | 0 | - |
+| › Création d’emplois en zone France ruralités revitalisation (ZFRR) ou zones de revitalisation rurale (ZRR) | 0 | 0 | - |
+| › Déduction forfaitaire pour les particuliers employeurs | 24 | 24 | 0% |
+| › Déductions forfaitaires des cotisations patronales au titre des heures supplémentaires effectuées dans les entreprises | 115 | 115 | 0% |
+| › Organismes d’intérêt général et associations en ZRR | 0 | 0 | - |
+| › Réduction des cotisations salariales sur les rémunérations dues au titre des heures supplémentaires et complémentaires et des 0 journées de réduction du temps de travail (RTT) rachetées par l’employeur |  | 0 | - |
+| › Structure de réinsertion socio-professionnelle | 0 | 0 | - |
+| › Zones de restructuration de la défense (ZRD) | 0 | 0 | - |
+| MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES | 9 | 9 | 0% |
+| › Exonération pour l’emploi de travailleurs occasionnels agricoles | 9 | 9 | 0% |
+| MISSION OUTRE-MER | 5 | 5 | 0% |
+| › Déduction forfaitaire pour les particuliers employeurs en outre-mer | 2 | 2 | 0% |
+| › Réduction de cotisations pour les entreprises implantées en outre-mer (LODEOM) | 3 | 3 | 0% |
+| › Réduction de cotisations pour les entreprises implantées en outre-mer (LOPOM) | 0 | 0 | - |
+| › Réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer | 0 | 0 | - |
+| MISSION CULTURE | 0 | 0 | - |
+| › Prise en charge d'une fraction des cotisations vieillesse pour les artistes-auteurs | 0 | 0 | - |
+| MISSION MÉDIAS, LIVRES ET INDUSTRIES CULTURELLES | 0 | 0 | - |
+| › Vendeurs colporteurs de presse et porteurs de presse | 0 | 0 | - |
+| MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES | 0 | 0 | - |
+| › Marins : exonération de cotisations patronales | 0 | 0 | - |
+| MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR | 0 | 0 | - |
+| › Jeunes entreprises innovantes dont JEC et JEII | 0 | 0 | - |
+| › Jeunes entreprises universitaires | 0 | 0 | - |
+| MISSION COHÉSION DES TERRITOIRES | 0 | 0 | - |
+| › Zones franches urbaines (ZFU) | 0 | 0 | - |
+| MISSION SPORT | 0 | 0 | 0% |
+| › Arbitres et juges sportifs | 0 | 0 | 0% |
+| MISSION SÉCURITÉS | 0 | 0 | 0% |
+| › Sapeurs pompiers volontaires | 0 | 0 | 0% |
+| EXONÉRATIONS NON COMPENSÉES | 0 | 0 | - |
+| › Exonération en faveur des jeunes chefs d’exploitation ou d’entreprise agricole | 0 | 0 | - |
+| TOTAL | 275 | 229 | -17% |
+| Dispositif concerné par une mesure en PLFSS pour 2027 |  |  |  |
 <!-- /tableau -->
 
 Source : Commission des comptes de la sécurité sociale (CCSS) de juin 2026 et données transmises par les régimes

@@ -2119,28 +2119,28 @@ Finalité L’objet de cet indicateur est de mesurer les écarts entre les caiss
 <!-- tableau id=p064-t244 pages=64 -->
 Résultats Les résultats sont exprimés en pourcentage du nombre total de dossiers éventuellement concernés par une sous ou sur-reconnaissance :
 
-| Année |  | 2012 | 2013 |  |  | 2014 | 2015 | 2015 |  | 2016 | 2017 |  |  |  | 2018 |  |  | Objectif | Objectif |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accidents du travail |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Indicateur sous-reconnaissance |  | 0,50% | 0,58% |  |  | 0,57% | 0,65% |  |  | 0,66% | 0,63% |  |  |  | 0,54% |  |  |  |  |
-| › Indicateur sur-reconnaissance |  | 0,44% | 0,52% |  |  | 0,51% | 0,56% |  |  | 0,56% | 0,57% |  |  |  | 0,51% |  |  |  |  |
-| Total |  | 0,94% | 1,09% |  |  | 1,08% | 1,20% |  | 1,22% |  | 1,20% |  |  |  | 1,04% |  | Réduction de |  |  |
-| Accidents de trajet |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | la dispersion |  |  |
-| › Indicateur sous-reconnaissance |  | 0,55% | 0,65% |  |  | 0,63% | 0,70% |  |  | 0,70% | 0,62% |  |  |  | 0,48% |  |  |  |  |
-| Indicateur sur-reconnaissance |  | 0,43% | 0,44% |  |  | 0,44% | 0,45% |  |  | 0,47% | 0,43% |  |  |  | 0,32% |  |  |  |  |
-| Total |  | 0,98% | 1,09% |  |  | 1,06% | 1,15% |  | 1,16% |  | 1,05% |  |  |  | 0,80% |  |  |  |  |
-| Note de lecture : un intervalle de confiance est construit à |  |  |  |  | partir de | la distribution observée du |  |  | nombre de décisions favorables |  |  |  |  |  | rapportée au nombre de |  |  |  |  |
-| décisions prises par l’ensemble des comme « atypique ». |  | CPAM-CGSS. Une |  | CPAM-CGSS ne se situant pas dans cet intervalle au seuil |  |  |  |  |  |  |  | de confiance de 99% |  |  |  | est considérée |  |  |  |
-| Source : CNAM – Direction des Risques Professionnels. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Evolution des indicateurs de sous-reconnaissance et de sur-reconnaissance |  |  |  |  |  |  |  |  |  |  |  |  | de 2012 à 2018 |  |  |  |  |  |  |
-| › |  | Accidents du travail |  |  |  |  |  |  |  |  |  | Accidents de trajet |  |  |  |  |  |  |  |
-| › 1,4% |  |  |  |  |  |  | 1,4% |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 1,2% |  |  |  |  |  |  | 1,2% |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 1,0% |  |  |  |  |  |  | 1,0% |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 0,8% |  |  |  |  |  |  | 0,8% |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 0,6% |  |  |  |  |  |  | 0,6% |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0,4% 0,2% 0,0% 2012 2013 | 2014 2015 |  | 2016 |  | 2017 | 2018 | 0,4% 0,2% 0,0% 2012 |  | 2013 2014 |  |  |  | 2015 |  | 2016 | 2017 |  |  | 2018 |
-| Indicateur sous-reconnaissance Indicateur sur-reconnaissance |  |  |  |  |  |  |  | Indicateur |  | sous-reconnaissance |  |  |  | Indicateur sur-reconnaissance |  |  |  |  |  |
+| Année |  | 2012 | 2013 |  |  | 2014 | 2015 | 2015 |  | 2016 | 2017 |  |  |  | 2018 |  |  | Objectif |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accidents du travail |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Indicateur sous-reconnaissance |  | 0,50% | 0,58% |  |  | 0,57% | 0,65% |  |  | 0,66% | 0,63% |  |  |  | 0,54% |  |  |  |
+| › Indicateur sur-reconnaissance |  | 0,44% | 0,52% |  |  | 0,51% | 0,56% |  |  | 0,56% | 0,57% |  |  |  | 0,51% |  |  |  |
+| Total |  | 0,94% | 1,09% |  |  | 1,08% | 1,20% |  | 1,22% |  | 1,20% |  |  |  | 1,04% |  | Réduction de |  |
+| Accidents de trajet |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | la dispersion |  |
+| › Indicateur sous-reconnaissance |  | 0,55% | 0,65% |  |  | 0,63% | 0,70% |  |  | 0,70% | 0,62% |  |  |  | 0,48% |  |  |  |
+| Indicateur sur-reconnaissance |  | 0,43% | 0,44% |  |  | 0,44% | 0,45% |  |  | 0,47% | 0,43% |  |  |  | 0,32% |  |  |  |
+| Total |  | 0,98% | 1,09% |  |  | 1,06% | 1,15% |  | 1,16% |  | 1,05% |  |  |  | 0,80% |  |  |  |
+| Note de lecture : un intervalle de confiance est construit à |  |  |  |  | partir de | la distribution observée du |  |  | nombre de décisions favorables |  |  |  |  |  | rapportée au nombre de |  |  |  |
+| décisions prises par l’ensemble des comme « atypique ». |  | CPAM-CGSS. Une |  | CPAM-CGSS ne se situant pas dans cet intervalle au seuil |  |  |  |  |  |  |  | de confiance de 99% |  |  |  | est considérée |  |  |
+| Source : CNAM – Direction des Risques Professionnels. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Evolution des indicateurs de sous-reconnaissance et de sur-reconnaissance |  |  |  |  |  |  |  |  |  |  |  |  | de 2012 à 2018 |  |  |  |  |  |
+| › |  | Accidents du travail |  |  |  |  |  |  |  |  |  | Accidents de trajet |  |  |  |  |  |  |
+| › 1,4% |  |  |  |  |  |  | 1,4% |  |  |  |  |  |  |  |  |  |  |  |
+| › 1,2% |  |  |  |  |  |  | 1,2% |  |  |  |  |  |  |  |  |  |  |  |
+| › 1,0% |  |  |  |  |  |  | 1,0% |  |  |  |  |  |  |  |  |  |  |  |
+| › 0,8% |  |  |  |  |  |  | 0,8% |  |  |  |  |  |  |  |  |  |  |  |
+| › 0,6% |  |  |  |  |  |  | 0,6% |  |  |  |  |  |  |  |  |  |  |  |
+| 0,4% 0,2% 0,0% 2012 2013 | 2014 2015 |  | 2016 |  | 2017 | 2018 | 0,4% 0,2% 0,0% 2012 |  | 2013 2014 |  |  |  | 2015 |  | 2016 | 2017 |  | 2018 |
+| Indicateur sous-reconnaissance Indicateur sur-reconnaissance |  |  |  |  |  |  |  | Indicateur |  | sous-reconnaissance |  |  |  | Indicateur sur-reconnaissance |  |  |  |  |
 <!-- /tableau -->
 
 Source : CNAM – Direction des Risques Professionnels.

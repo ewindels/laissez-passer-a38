@@ -645,11 +645,11 @@ Seul le programme 209 est concerné par les dépenses de titre 2 et la consommat
 <!-- tableau id=p026-t505 pages=26 -->
 Tableau n° 6 :  Exécution 2012
 
-| 2012 | 2012 | P. 209 | P. 209 |
-| --- | --- | --- | --- |
-|  | LFI |  | 222 400 283 |
-|  | Exécution |  | 213 230 125 |
-|  | Ecart |  | - 9 170 158 |
+| 2012 | P. 209 |
+| --- | --- |
+| LFI | 222 400 283 |
+| Exécution | 213 230 125 |
+| Ecart | - 9 170 158 |
 <!-- /tableau -->
 
 Source : MAE.

@@ -378,14 +378,14 @@ Près de la moitié de la croissance spontanée des recettes fiscales en 2022 r�
 <!-- tableau id=p016-t147 pages=16 -->
 Tableau n° 3 : croissance des principaux impôts en 2022 (en Md€ sauf indication contraire)
 
-|  | 2021 | 2021 | Évolution spontanée › Md€ | Évolution spontanée › % | Mesures nouvelles | 2022 | 2022 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| IR |  | 78,7 | 11,2 | 14,2% | -0,8 |  | 89,0 |
-| IS |  | 46,3 | 14,6 | 31,5% | 1,2 |  | 62,1 |
-| TICPE |  | 18,3 | 0 | 0% | -0,3 |  | 18,0 |
-| TVA |  | 95,5 | 8,7 | 9,1% | -3,4 |  | 100,8 |
-| Autres RFN |  | 56,9 | 1,8 | 3,1% | -5,3 |  | 53,4 |
-| Total |  | 295,7 | 36,1 | 12,2% | -8,6 |  | 323,3 |
+|  | 2021 | Évolution spontanée › Md€ | Évolution spontanée › % | Mesures nouvelles | 2022 |
+| --- | --- | --- | --- | --- | --- |
+| IR | 78,7 | 11,2 | 14,2% | -0,8 | 89,0 |
+| IS | 46,3 | 14,6 | 31,5% | 1,2 | 62,1 |
+| TICPE | 18,3 | 0 | 0% | -0,3 | 18,0 |
+| TVA | 95,5 | 8,7 | 9,1% | -3,4 | 100,8 |
+| Autres RFN | 56,9 | 1,8 | 3,1% | -5,3 | 53,4 |
+| Total | 295,7 | 36,1 | 12,2% | -8,6 | 323,3 |
 <!-- /tableau -->
 
 Source : ministère de l’économie, des finances et de la relance
@@ -1569,21 +1569,21 @@ A contrario, les droits de succession augmentent spontanément (+4,8 %), tirés 
 <!-- tableau id=p057-t202 pages=57 -->
 Tableau n° 27 :  principales autres recettes fiscales (en Md€ sauf indication contraire)
 
-| Libellé | Libellé | 2021 | 2021 | 2022 | 2022 |  | Évolution spontanée › En Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 1,0 |  | 1,0 |  | 0 |  | 0 % |  |
-|  | Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 5,2 |  | 4,0 |  | -1,2 |  | -22,3 % |  |
-|  | Impôt sur la fortune immobilière |  | 2,1 |  | 2,4 |  | 0,3 |  | 11,9 % |
-|  | Prélèvement de solidarité |  | 11,8 |  | 13,2 |  | 1,6 |  | 13,3 % |
-|  | Droits de donation |  | 3,9 |  | 3,4 |  | -0,5 |  | -13,4 % |
-|  | Droits de succession |  | 14,8 |  | 15,3 |  | \+0,7 |  | \+4,8 % |
-|  | Taxe intérieure sur les consommations de gaz naturel | 2,3 |  | 2,3 |  | 0 |  | 0 % |  |
-|  | (TICGN) |  |  |  |  |  |  |  |  |
-|  | Taxe intérieure sur la consommation finale d’ électricité TICFE) | 7,4 |  | 2,5 |  | 0 |  | 0 % |  |
-|  | Produits des jeux exploités par La Française des jeux | 2,7 |  | 2,8 |  | 0,2 |  | 6,0 % |  |
-|  | (hors paris sportifs) |  |  |  |  |  |  |  |  |
-|  | Prélèvements sur le produit des jeux dans les casinos |  | 0,4 |  | 0,9 |  | \+0,5 |  | \+121,7 % |
-|  | Total |  | 56,9 |  | 53,4 |  | 1,8 |  | \+3,1 % |
+| Libellé | 2021 | 2021 | 2022 | 2022 |  | Évolution spontanée › En Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 1,0 |  | 1,0 |  | 0 |  | 0 % |  |
+| Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 5,2 |  | 4,0 |  | -1,2 |  | -22,3 % |  |
+| Impôt sur la fortune immobilière |  | 2,1 |  | 2,4 |  | 0,3 |  | 11,9 % |
+| Prélèvement de solidarité |  | 11,8 |  | 13,2 |  | 1,6 |  | 13,3 % |
+| Droits de donation |  | 3,9 |  | 3,4 |  | -0,5 |  | -13,4 % |
+| Droits de succession |  | 14,8 |  | 15,3 |  | \+0,7 |  | \+4,8 % |
+| Taxe intérieure sur les consommations de gaz naturel | 2,3 |  | 2,3 |  | 0 |  | 0 % |  |
+| (TICGN) |  |  |  |  |  |  |  |  |
+| Taxe intérieure sur la consommation finale d’ électricité TICFE) | 7,4 |  | 2,5 |  | 0 |  | 0 % |  |
+| Produits des jeux exploités par La Française des jeux | 2,7 |  | 2,8 |  | 0,2 |  | 6,0 % |  |
+| (hors paris sportifs) |  |  |  |  |  |  |  |  |
+| Prélèvements sur le produit des jeux dans les casinos |  | 0,4 |  | 0,9 |  | \+0,5 |  | \+121,7 % |
+| Total |  | 56,9 |  | 53,4 |  | 1,8 |  | \+3,1 % |
 <!-- /tableau -->
 
 Source : ministère de l’économie, des finances et de la relance

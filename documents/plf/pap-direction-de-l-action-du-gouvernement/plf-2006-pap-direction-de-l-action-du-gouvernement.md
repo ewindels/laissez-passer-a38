@@ -115,11 +115,11 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Coordination du travail gouvernemental |  | Premier ministre | 397.238.051 | 396.518.051 | 2.954 |
-|  | Fonction publique |  | Premier ministre | 138.404.749 | 138.404.749 | 0 |
-|  | Totaux |  |  | 535.642.800 | 534.922.800 | 2.954 |
+| Programme | Ministre intéressé | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- |
+| Coordination du travail gouvernemental | Premier ministre | 397.238.051 | 396.518.051 | 2.954 |
+| Fonction publique | Premier ministre | 138.404.749 | 138.404.749 | 0 |
+| Totaux |  | 535.642.800 | 534.922.800 | 2.954 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1356,10 +1356,10 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 <!-- pied-page: 32 -->
 
 <!-- tableau id=p032-t078 pages=32 -->
-| 1) (NT=non titulaire) | A+ | SOCLE 2005 en ETPT | SOCLE 2005 en ETPT › A | SOCLE 2005 en ETPT › A | SOCLE 2005 en ETPT › B | SOCLE 2005 en ETPT › B | SOCLE 2005 en ETPT › C | SOCLE 2005 en ETPT › C | SOCLE 2005 en ETPT › NT sur emplois | SOCLE 2005 en ETPT › NT sur emplois | SOCLE 2005 en ETPT › NT sur crédits | SOCLE 2005 en ETPT › NT sur crédits | SOCLE 2005 en ETPT › Vacat aires | SOCLE 2005 en ETPT › Vacat aires | Total 2005 | Total 2005 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Commissariat général du Plan |  | 3 |  | 1 |  | 18 |  | 27,4 |  | 141,6 |  |  |  |  |  | 191 |
-| Total programme 1 - SOCLE 2005 |  | 259,82 |  | 461,56 |  | 320,43 |  | 875,43 |  | 495,36 |  | 454,40 |  | 53 |  | 2 920 |
+| 1) (NT=non titulaire) | A+ | SOCLE 2005 en ETPT | SOCLE 2005 en ETPT › A | SOCLE 2005 en ETPT › B | SOCLE 2005 en ETPT › C | SOCLE 2005 en ETPT › NT sur emplois | SOCLE 2005 en ETPT › NT sur crédits | SOCLE 2005 en ETPT › Vacat aires | Total 2005 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Commissariat général du Plan |  | 3 | 1 | 18 | 27,4 | 141,6 |  |  | 191 |
+| Total programme 1 - SOCLE 2005 |  | 259,82 | 461,56 | 320,43 | 875,43 | 495,36 | 454,40 | 53 | 2 920 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1402,27 +1402,27 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 <!-- pied-page: 34 -->
 
 <!-- tableau id=p034-t078 pages=34 -->
-| 2) (NT=non titulaire) administratifs | A+ | PLAFOND 2006 en ETPT | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › Vacat aires | PLAFOND 2006 en ETPT › Vacat aires | Total 2006 | Total 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action 06 : Instances indépendantes |  |  |  | 4 |  | 6 |  | 6 |  | 2 |  | 35 |  |  |  | 53 |
-| › Commission d’indemnisation des victimes de spoliation |  |  |  | 2 |  |  |  | 2 |  |  |  | 34 |  |  |  | 38 |
-| › Commission nationale consultative des droits de l’Homme |  |  |  | 1 |  |  |  | 2 |  | 1 |  | 1 |  |  |  | 5 |
-| › Commission d’accès aux documents administratifs |  |  |  | 1 |  | 6 |  | 2 |  | 1 |  |  |  |  |  | 10 |
-| › Comité consultatif national d’éthique |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| › Commission de vérification des fonds spéciaux |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Action 07 : Médiateur |  | 2 |  | 3 |  |  |  | 4 |  |  |  | 24 |  |  |  | 33 |
-| › Médiateur |  | 2 |  | 3 |  |  |  | 4 |  |  |  | 24 |  |  |  | 33 |
-| Action 08 : Défense et protection des libertés |  | 4 |  | 1 |  |  |  | 5 |  |  |  |  |  |  |  | 10 |
-| › CNCIS |  | 2 |  |  |  |  |  | 4 |  |  |  |  |  |  |  | 6 |
-| › CCSDN |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |
-| › CNDS |  | 1 |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  | 3 |
-| Action 09 : Conseil supérieur de l’audiovisuel |  | 30,32 |  | 122,56 |  | 50,43 |  | 39,53 |  |  |  | 27,4 |  |  |  | 270,24 |
-| Action 10 : Soutien |  | 60,5 |  | 82 |  | 93 |  | 299,5 |  | 66,76 |  | 24 |  | 36 |  | 661,76 |
-| › Direction des services administratifs et financiers |  | 35,5 |  | 82 |  | 93 |  | 299,5 |  | 40,76 |  | 24 |  | 36 |  | 610,76 |
-| › Secrétariats généraux aux affaires régionales |  | 25 |  |  |  |  |  |  |  | 26 |  |  |  |  |  | 51 |
-| Action 11 : Stratégie et prospective |  | 3 |  | 2 |  | 18 |  | 27,4 |  | 141,6 |  |  |  |  |  | 192 |
-| › Commissariat général du Plan |  | 3 |  | 2 |  | 18 |  | 27,4 |  | 141,6 |  |  |  |  |  | 192 |
-| Total programme 1 - PLAFOND 2006 |  | 237,82 |  | 492,06 |  | 344,43 |  | 898,43 |  | 474,86 |  | 454,40 |  | 52 |  | 2 954 |
+| 2) (NT=non titulaire) administratifs | A+ | PLAFOND 2006 en ETPT | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › Vacat aires | Total 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action 06 : Instances indépendantes |  |  | 4 | 6 | 6 | 2 | 35 |  | 53 |
+| › Commission d’indemnisation des victimes de spoliation |  |  | 2 |  | 2 |  | 34 |  | 38 |
+| › Commission nationale consultative des droits de l’Homme |  |  | 1 |  | 2 | 1 | 1 |  | 5 |
+| › Commission d’accès aux documents administratifs |  |  | 1 | 6 | 2 | 1 |  |  | 10 |
+| › Comité consultatif national d’éthique |  |  |  |  |  |  |  |  | 0 |
+| › Commission de vérification des fonds spéciaux |  |  |  |  |  |  |  |  | 0 |
+| Action 07 : Médiateur |  | 2 | 3 |  | 4 |  | 24 |  | 33 |
+| › Médiateur |  | 2 | 3 |  | 4 |  | 24 |  | 33 |
+| Action 08 : Défense et protection des libertés |  | 4 | 1 |  | 5 |  |  |  | 10 |
+| › CNCIS |  | 2 |  |  | 4 |  |  |  | 6 |
+| › CCSDN |  | 1 |  |  |  |  |  |  | 1 |
+| › CNDS |  | 1 | 1 |  | 1 |  |  |  | 3 |
+| Action 09 : Conseil supérieur de l’audiovisuel |  | 30,32 | 122,56 | 50,43 | 39,53 |  | 27,4 |  | 270,24 |
+| Action 10 : Soutien |  | 60,5 | 82 | 93 | 299,5 | 66,76 | 24 | 36 | 661,76 |
+| › Direction des services administratifs et financiers |  | 35,5 | 82 | 93 | 299,5 | 40,76 | 24 | 36 | 610,76 |
+| › Secrétariats généraux aux affaires régionales |  | 25 |  |  |  | 26 |  |  | 51 |
+| Action 11 : Stratégie et prospective |  | 3 | 2 | 18 | 27,4 | 141,6 |  |  | 192 |
+| › Commissariat général du Plan |  | 3 | 2 | 18 | 27,4 | 141,6 |  |  | 192 |
+| Total programme 1 - PLAFOND 2006 |  | 237,82 | 492,06 | 344,43 | 898,43 | 474,86 | 454,40 | 52 | 2 954 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -2238,11 +2238,11 @@ Le Protocole d’ethnologie des organisations souscrit avec la Maison des Scienc
 <!-- tableau id=p051-t125 pages=51 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 397.238.051 |  | 356.353.708 |  | 40.884.343 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 40.164.343 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 396.518.051 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 397.238.051 |  | 356.353.708 | 40.884.343 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 40.164.343 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 396.518.051 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -2381,20 +2381,20 @@ AMENAGEMENT DU TERRITOIRE
 <!-- tableau id=p055-t135 pages=55 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Coordination du travail gouvernemental |  |  | 74.148.499 | \+23.928.758 | -180.000 |  | 97.897.257 |
-| Coordination de la sécurité et de la défense |  |  | 119.977.023 |  |  |  | 119.977.023 |
-| Coordination de la politique européenne |  |  | 8.277.910 |  |  |  | 8.277.910 |
-| Coordination sectorielle |  |  | 18.869.274 | \+10.552.959 | -3.738.003 |  | 25.684.230 |
-| Information administrative |  |  | 30.478.463 | \+7.656.028 |  |  | 38.134.491 |
-| Instances indépendantes |  |  | 4.089.825 | \+694.163 | -2.626.782 |  | 2.157.206 |
-| Médiateur |  |  | 8.433.067 |  |  |  | 8.433.067 |
-| Défense et protection des libertés |  |  | 3.866.732 | \+166.585 |  |  | 4.033.317 |
-| Conseil supérieur de l’audiovisuel |  |  | 34.200.955 |  |  |  | 34.200.955 |
-| Soutien |  |  | 75.162.705 | -42.998.493 | -140.000 |  | 32.024.212 |
-| Stratégie et prospective |  |  | 19.013.598 |  |  |  | 19.013.598 |
-|  | Total |  | 396.518.051 | 0 | -6.684.785 |  | 389.833.266 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Coordination du travail gouvernemental |  | 74.148.499 | \+23.928.758 | -180.000 | 97.897.257 |
+| Coordination de la sécurité et de la défense |  | 119.977.023 |  |  | 119.977.023 |
+| Coordination de la politique européenne |  | 8.277.910 |  |  | 8.277.910 |
+| Coordination sectorielle |  | 18.869.274 | \+10.552.959 | -3.738.003 | 25.684.230 |
+| Information administrative |  | 30.478.463 | \+7.656.028 |  | 38.134.491 |
+| Instances indépendantes |  | 4.089.825 | \+694.163 | -2.626.782 | 2.157.206 |
+| Médiateur |  | 8.433.067 |  |  | 8.433.067 |
+| Défense et protection des libertés |  | 3.866.732 | \+166.585 |  | 4.033.317 |
+| Conseil supérieur de l’audiovisuel |  | 34.200.955 |  |  | 34.200.955 |
+| Soutien |  | 75.162.705 | -42.998.493 | -140.000 | 32.024.212 |
+| Stratégie et prospective |  | 19.013.598 |  |  | 19.013.598 |
+|  | Total | 396.518.051 | 0 | -6.684.785 | 389.833.266 |
 <!-- /tableau -->
 
 <!-- tableau id=p055-t420 pages=55 -->
@@ -3240,11 +3240,11 @@ CREDITS DE PAIEMENT  (CP)
 <!-- tableau id=p075-t147 pages=75 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 138.404.749 |  | 138.404.749 |  | 0 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 138.404.749 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 138.404.749 |  | 138.404.749 | 0 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 138.404.749 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -3546,11 +3546,11 @@ Action sociale interministérielle
 <!-- tableau id=p083-t146 pages=83 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation des fonctionnaires |  |  | 70.566.463 |  | \+2.520.979 |  | 73.087.442 |
-| Action sociale interministérielle |  |  | 67.838.286 |  | \+1.217.024 |  | 69.055.310 |
-|  | Total |  | 138.404.749 |  | \+3.738.003 |  | 142.142.752 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Formation des fonctionnaires |  | 70.566.463 |  | \+2.520.979 | 73.087.442 |
+| Action sociale interministérielle |  | 67.838.286 |  | \+1.217.024 | 69.055.310 |
+|  | Total | 138.404.749 |  | \+3.738.003 | 142.142.752 |
 <!-- /tableau -->
 
 <!-- tableau id=p083-t262 pages=83 -->

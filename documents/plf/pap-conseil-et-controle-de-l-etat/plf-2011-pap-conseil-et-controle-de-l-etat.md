@@ -2031,9 +2031,9 @@ Le nombre de réunions de sections et de plénières est déduit de l’indicate
 <!-- tableau id=p068-t684 pages=68 -->
 INDICATEUR 1.3 : Relations avec le Parlement
 
-| (du point de vue du citoyen) | (du point de vue du citoyen) |
-| --- | --- |
-|  | indicateur de la mission |
+| (du point de vue du citoyen) |
+| --- |
+| indicateur de la mission |
 <!-- /tableau -->
 
 <!-- tableau id=p068-t702 pages=68 -->

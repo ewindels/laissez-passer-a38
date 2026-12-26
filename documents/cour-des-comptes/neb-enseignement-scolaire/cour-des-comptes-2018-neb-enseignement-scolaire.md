@@ -592,28 +592,28 @@ En 2018, l’exécution est de nouveau marquée par une sous-réalisation du pla
 <!-- tableau id=p029-t205 pages=29 -->
 Tableau n° 9 : Consommation du plafond d’emplois 2017 et 2018
 
-| Programmes | 2017 › LFI 2017 | 2017 › Réalisation | LFI 2018 | Mvts en gestion | Mvts en gestion | 2018 › LFR Total | Réalisation | Ecart à la LFI | Δ2017-2018 › Prévision | Δ2017-2018 › Réalisation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 140 - 1er degré | public 336 211 | 333 708 | 339 904 |  | 12 | -1369 338 547 | 336 789 | -3 115 | 1,09% | 0,92% |
-| 141 - 2nd degré public 461 546 |  | 451 893 | 463 644 |  | 20 | -1952 461 712 | 453 966 | -9 678 | 0,45% | 0,46% |
-| 230 - vie de l'élève l'élève | 47 997 | 46 577 | 55 598 |  | 3 | 0 55 601 | 54 759 | -839 | 13,67% | 17,57% |
-| 139 - ens privé 1er & 2nd de 134 123 |  | 132 417 | 134 790 |  | 0 | -62 134 728 | 132 717 | -2 073 | 0,49% | 0,23% |
-| 214 - soutien de la politique 27 702 |  | 26 092 | 27 785 |  | 0 | -83 27 702 | 26 205 | -1 580 | 0,30% | 0,43% |
-| S/total MEN | 1 007 579 | 990 687 | 1 021 721 |  | 35 | -3 466 1 018 290 | 1 004 436 | -17 285 | 1,38% | 1,39% |
-| 143 - ens.tech.agricole | 15 274 | 15 352 | 15 355 |  | 0 | 0 15 355 | 15 414 | 59 | 0,53% | 0,40% |
-| Total MIES | 1 022 853 | 1 006 039 | 1 037 076 |  | 35 | -3 466 1 033 645 | 1 019 850 | -17 226 | 1,37% | 1,37% |
-| Source : MENJ et MAA |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | Tx de consommation des emplois |  |  |  |  |
-|  | Programmes |  |  |  | Consommation / Consomation / LFI plafond 2018 |  |  |  |  |  |
-|  | 140 - 1er degré public |  |  |  |  | 99,08% |  | 99,48% |  |  |
-|  | 141 - 2nd degré public |  |  |  |  | 97,91% |  | 98,32% |  |  |
-|  | 230 - vie de l'élève |  |  |  |  | 98,49% |  | 98,49% |  |  |
-|  | 139 - ens privé 1er & 2nd |  | degrés |  |  | 98,46% |  | 98,51% |  |  |
-|  | 214 - soutien de la politique |  |  |  |  | 94,31% |  | 94,60% |  |  |
-|  | S/total MEN |  |  |  |  | 98,31% |  | 98,64% |  |  |
-|  | 143 - ens.tech.agricole |  |  |  |  | 100,38% |  | 100,38% |  |  |
-|  | Total MIES |  |  |  |  | 98,34% |  | 98,67% |  |  |
-|  | Source : MENJ et MAA |  |  |  |  |  |  |  |  |  |
+| Programmes | 2017 › LFI 2017 | 2017 › Réalisation | LFI 2018 | Mvts en gestion | 2018 › LFR Total | Réalisation | Ecart à la LFI | Δ2017-2018 › Prévision | Δ2017-2018 › Réalisation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 140 - 1er degré | public 336 211 | 333 708 | 339 904 | 12 | -1369 338 547 | 336 789 | -3 115 | 1,09% | 0,92% |
+| 141 - 2nd degré public 461 546 |  | 451 893 | 463 644 | 20 | -1952 461 712 | 453 966 | -9 678 | 0,45% | 0,46% |
+| 230 - vie de l'élève l'élève | 47 997 | 46 577 | 55 598 | 3 | 0 55 601 | 54 759 | -839 | 13,67% | 17,57% |
+| 139 - ens privé 1er & 2nd de 134 123 |  | 132 417 | 134 790 | 0 | -62 134 728 | 132 717 | -2 073 | 0,49% | 0,23% |
+| 214 - soutien de la politique 27 702 |  | 26 092 | 27 785 | 0 | -83 27 702 | 26 205 | -1 580 | 0,30% | 0,43% |
+| S/total MEN | 1 007 579 | 990 687 | 1 021 721 | 35 | -3 466 1 018 290 | 1 004 436 | -17 285 | 1,38% | 1,39% |
+| 143 - ens.tech.agricole | 15 274 | 15 352 | 15 355 | 0 | 0 15 355 | 15 414 | 59 | 0,53% | 0,40% |
+| Total MIES | 1 022 853 | 1 006 039 | 1 037 076 | 35 | -3 466 1 033 645 | 1 019 850 | -17 226 | 1,37% | 1,37% |
+| Source : MENJ et MAA |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | Tx de consommation des emplois |  |  |  |  |
+|  | Programmes |  |  | Consommation / Consomation / LFI plafond 2018 |  |  |  |  |  |
+|  | 140 - 1er degré public |  |  |  | 99,08% |  | 99,48% |  |  |
+|  | 141 - 2nd degré public |  |  |  | 97,91% |  | 98,32% |  |  |
+|  | 230 - vie de l'élève |  |  |  | 98,49% |  | 98,49% |  |  |
+|  | 139 - ens privé 1er & 2nd |  | degrés |  | 98,46% |  | 98,51% |  |  |
+|  | 214 - soutien de la politique |  |  |  | 94,31% |  | 94,60% |  |  |
+|  | S/total MEN |  |  |  | 98,31% |  | 98,64% |  |  |
+|  | 143 - ens.tech.agricole |  |  |  | 100,38% |  | 100,38% |  |  |
+|  | Total MIES |  |  |  | 98,34% |  | 98,67% |  |  |
+|  | Source : MENJ et MAA |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 ###### Concernant le programme 143, la situation est particulière :

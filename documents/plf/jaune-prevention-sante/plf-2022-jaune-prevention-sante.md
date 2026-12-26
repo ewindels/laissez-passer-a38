@@ -617,14 +617,14 @@ Le périmètre des métiers retenus dans la valorisation est le suivant :
 Placé sous l’autorité du chef d’état-major des armées (CEMA), le programme 178 « Préparation et emploi des forces » recouvre l’ensemble des ressources nécessaires à la préparation et à l'emploi opérationnel des armées, directions et services interarmées. Il constitue le cœur de l’activité du ministère des Armées.
 
 <!-- tableau id=p022-t378 pages=22 -->
-| Numéro et intitulé de l’action | AE | Exécution 2020 | Exécution 2020 › CP | Exécution 2020 › CP | AE | LFI 2021 | LFI 2021 › CP | LFI 2021 › CP | AE | PLF 2022 › AE | PLF 2022 › CP | PLF 2022 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Planification des moyens |  | 54 969 |  | 44 772 |  | 131 000 |  | 135 000 |  | 131 000 |  | 135 000 |
-| 02 Préparation des forces terrestres |  | 100 000 |  | 100 000 |  | 102 000 |  | 102 000 |  | 200 000 |  | 200 000 |
-| 03 Préparation des forces navales |  | 1 756 000 |  | 1 756 000 |  | 1 351 000 |  | 1 351 000 |  | 1 861 000 |  | 1 861 000 |
-| 04 Préparation des forces aériennes |  | 127 313 |  | 124 013 |  | 192 261 |  | 195 291 |  | 192 261 |  | 195 291 |
-| 05 Logistique et soutien interarmées |  | 46 458 721 |  | 44 858 633 |  | 16 535 864 |  | 16 173 403 |  | 16 593 039 |  | 16 214 879 |
-| TOTAL |  | 48 497 003 |  | 46 883 418 |  | 18 312 125 |  | 17 956 694 |  | 18 977 300 |  | 18 606 171 |
+| Numéro et intitulé de l’action | AE | Exécution 2020 | Exécution 2020 › CP | AE | LFI 2021 | LFI 2021 › CP | AE | PLF 2022 › AE | PLF 2022 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 Planification des moyens |  | 54 969 | 44 772 |  | 131 000 | 135 000 |  | 131 000 | 135 000 |
+| 02 Préparation des forces terrestres |  | 100 000 | 100 000 |  | 102 000 | 102 000 |  | 200 000 | 200 000 |
+| 03 Préparation des forces navales |  | 1 756 000 | 1 756 000 |  | 1 351 000 | 1 351 000 |  | 1 861 000 | 1 861 000 |
+| 04 Préparation des forces aériennes |  | 127 313 | 124 013 |  | 192 261 | 195 291 |  | 192 261 | 195 291 |
+| 05 Logistique et soutien interarmées |  | 46 458 721 | 44 858 633 |  | 16 535 864 | 16 173 403 |  | 16 593 039 | 16 214 879 |
+| TOTAL |  | 48 497 003 | 46 883 418 |  | 18 312 125 | 17 956 694 |  | 18 977 300 | 18 606 171 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -6711,9 +6711,9 @@ Présentation des crédits Assurance maladie concourant à la politique transver
 #### CNRACL Présentation des crédits Assurance maladie concourant à la politique transversale
 
 <!-- tableau id=p222-t600 pages=222 -->
-| EXECUTIONS 2020 › Numéro et intitulé des actions du programme concourant à la politique transversale | EXECUTIONS 2020 | EXECUTIONS 2020 › Thématique AE Santé | EXECUTIONS 2020 › Thématique AE Santé | EXECUTIONS 2020 | EXECUTIONS 2020 › CP | PREVISION 2021 › AE | PREVISION 2021 › CP | PREVISION 2022 › AE | PREVISION 2022 | PREVISION 2022 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RISQUE, VEILLE Soutien direct aux employeurs ET SECURITE territoriaux et hospitaliers SANITAIRE |  |  |  |  |  | 13 200 000 € |  | 13 200 000 € |  |  |
+| EXECUTIONS 2020 › Numéro et intitulé des actions du programme concourant à la politique transversale | EXECUTIONS 2020 | EXECUTIONS 2020 › Thématique AE Santé | EXECUTIONS 2020 | EXECUTIONS 2020 › CP | PREVISION 2021 › AE | PREVISION 2021 › CP | PREVISION 2022 › AE | PREVISION 2022 | PREVISION 2022 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RISQUE, VEILLE Soutien direct aux employeurs ET SECURITE territoriaux et hospitaliers SANITAIRE |  |  |  |  | 13 200 000 € |  | 13 200 000 € |  |  |
 <!-- /tableau -->
 
 <!-- p. 223 -->

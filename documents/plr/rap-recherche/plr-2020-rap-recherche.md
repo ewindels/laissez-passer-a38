@@ -3831,9 +3831,9 @@ NB : le tableau comporte des différences par rapport aux données du RAP 2019,
 <!-- tableau id=p104-t659 pages=104 -->
 05 – Bibliothèques et documentation
 
-|  | Autorisations d'engagement | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement | Crédits de paiement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Action / Sous-action Titre 2 Prévision LFI y.c. FdC et AdP ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  | Autres titres | Total | Titre 2 |  | Autres titres | Total |
+|  | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- |
+| Action / Sous-action Titre 2 Prévision LFI y.c. FdC et AdP ÉLÉMENTS DE LA DÉPENSE PAR NATURE | Autres titres | Total | Titre 2 | Autres titres | Total |
 <!-- /tableau -->
 
 <!-- tableau id=p104-t728 pages=104-105 -->

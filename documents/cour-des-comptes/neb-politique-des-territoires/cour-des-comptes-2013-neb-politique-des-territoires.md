@@ -412,18 +412,18 @@ Des discordances de données d’exécution, notamment en matière d’engagemen
 <!-- tableau id=p016-t476 pages=16 -->
 Ecart sur les crédits consommés en AE entre les données de consommation réelles et celles restituées par Chorus
 
-| AE M€ | AE M€ | Programme | Programme | Mission | Mission |
-| --- | --- | --- | --- | --- | --- |
-|  |  | 112 | 162 |  |  |
-| 2011 | Crédits consommés DATAR et M Intérieur | 326,99 | 90,57 |  | 417,56 |
-|  | Crédits consommés Chorus | 312,61 | 87,7 |  | 400,31 |
-|  | Ecart crédits consommés | 14,38 | 2,87 |  | 17,25 |
-| 2012 | Crédits consommés DATAR et M Intérieur | 245,32 | 73,70 |  | 319,05 |
-|  | Crédits consommés Chorus | 189,90 | 73,70 |  | 263,60 |
-|  | Ecart crédits consommés | 55,42 | 0,00 |  | 55,45 |
-| 2013 | Crédits consommés DATAR et M Intérieur | 285,37 | 62,50 |  | 347,87 |
-|  | Crédits consommés Chorus | 245,85 | 56,05 |  | 301,90 |
-|  | Ecart crédits consommés | 39,52 | 6,45 |  | 45,97 |
+| AE M€ | AE M€ | Programme | Programme | Mission |
+| --- | --- | --- | --- | --- |
+|  |  | 112 | 162 |  |
+| 2011 | Crédits consommés DATAR et M Intérieur | 326,99 | 90,57 | 417,56 |
+|  | Crédits consommés Chorus | 312,61 | 87,7 | 400,31 |
+|  | Ecart crédits consommés | 14,38 | 2,87 | 17,25 |
+| 2012 | Crédits consommés DATAR et M Intérieur | 245,32 | 73,70 | 319,05 |
+|  | Crédits consommés Chorus | 189,90 | 73,70 | 263,60 |
+|  | Ecart crédits consommés | 55,42 | 0,00 | 55,45 |
+| 2013 | Crédits consommés DATAR et M Intérieur | 285,37 | 62,50 | 347,87 |
+|  | Crédits consommés Chorus | 245,85 | 56,05 | 301,90 |
+|  | Ecart crédits consommés | 39,52 | 6,45 | 45,97 |
 <!-- /tableau -->
 
 Source : Cour des comptes - données Chorus, DATAR et ministère de l'intérieur

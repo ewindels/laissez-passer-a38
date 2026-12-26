@@ -676,19 +676,19 @@ Les flux détaillés ci-après comptabilisent les flux de départs définitifs (
 <!-- tableau id=p028-t140 pages=28 -->
 2 - Prévisions d’entrées en 2011
 
-| Personnes physiques | Recrutements › PAP 2010 PAP 2011 | Recrutements › PAP 2010 PAP 2011 | Autres entrées (1) Dont changement de Total des autres entrées › PAP 2010 PAP 2011 | Autres entrées (1) Dont changement de Total des autres entrées › PAP 2010 PAP 2011 | Autres entrées (1) Dont changement de Total des autres entrées › programmes PAP 2010 PAP 2011 | Autres entrées (1) Dont changement de Total des autres entrées › programmes PAP 2010 PAP 2011 | Total › PAP 2010 PAP 2011 | Total › PAP 2010 PAP 2011 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Civils | 5 | 33 | 17 | 59 |  | 32 | 22 | 92 |
-| › Catégorie A | 1 | 1 | 3 | 1 |  | 0 | 4 | 2 |
-| › Catégorie B | 1 | 9 | 10 | 23 |  | 0 | 11 | 32 |
-| › Catégorie C | 3 | 23 | 1 | 35 |  | 32 | 4 | 58 |
-| › Ouvriers d’État | 0 | 0 | 3 | 0 |  | 0 | 3 | 0 |
-| Militaires | 0 | 0 | 0 | 5 |  | 0 | 0 | 5 |
-| › Officiers | 0 | 0 | 0 | 0 |  | 0 | 0 | 0 |
-| › Sous-officiers | 0 | 0 | 0 | 1 |  | 0 | 0 | 1 |
-| › Militaires du rang | 0 | 0 | 0 | 3 |  | 0 | 0 | 3 |
-| › Volontaires | 0 | 0 | 0 | 1 |  | 0 | 0 | 1 |
-| Total | 5 | 33 | 17 | 64 |  | 32 | 22 | 97 |
+| Personnes physiques | Recrutements › PAP 2010 PAP 2011 | Recrutements › PAP 2010 PAP 2011 | Autres entrées (1) Dont changement de Total des autres entrées › PAP 2010 PAP 2011 | Autres entrées (1) Dont changement de Total des autres entrées › PAP 2010 PAP 2011 | Autres entrées (1) Dont changement de Total des autres entrées › programmes PAP 2010 PAP 2011 | Total › PAP 2010 PAP 2011 | Total › PAP 2010 PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Civils | 5 | 33 | 17 | 59 | 32 | 22 | 92 |
+| › Catégorie A | 1 | 1 | 3 | 1 | 0 | 4 | 2 |
+| › Catégorie B | 1 | 9 | 10 | 23 | 0 | 11 | 32 |
+| › Catégorie C | 3 | 23 | 1 | 35 | 32 | 4 | 58 |
+| › Ouvriers d’État | 0 | 0 | 3 | 0 | 0 | 3 | 0 |
+| Militaires | 0 | 0 | 0 | 5 | 0 | 0 | 5 |
+| › Officiers | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › Sous-officiers | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| › Militaires du rang | 0 | 0 | 0 | 3 | 0 | 0 | 3 |
+| › Volontaires | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| Total | 5 | 33 | 17 | 64 | 32 | 22 | 97 |
 <!-- /tableau -->
 
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non-rémunérés et des transferts entre les programmes. Une forte diminution du nombre d'entrées était prévue en 2010 en raison de la réorganisation de la direction du service national. Les prévisions d'entrées pour 2011 témoignent d'une légère reprise du recrutement civil, à laquelle s’ajoute une augmentation des « autres entrées » due notamment aux changements de périmètre du programme (transfert d'effectifs des personnels recrutés locaux employés à l’entretien des lieux de mémoire en provenance du programme 169 : + 32 ETPT).

@@ -741,12 +741,12 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p027-t213 pages=27 -->
 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 10 000 000 000 | 10 000 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 10 000 000 000 | 10 000 000 000 | 0 |  | 0 |
-| › Prêts et avances | 10 000 000 000 | 10 000 000 000 | 0 |  | 0 |
-| Total | 10 000 000 000 | 10 000 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 10 000 000 000 | 10 000 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 10 000 000 000 | 10 000 000 000 | 0 | 0 |
+| › Prêts et avances | 10 000 000 000 | 10 000 000 000 | 0 | 0 |
+| Total | 10 000 000 000 | 10 000 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Le montant de crédits ouverts pour l’exercice 2025 pour le préfinancement des aides agricoles de l’Union européenne s’élève à 10 milliards d’euros. Ce montant est stable par rapport aux crédits ouverts depuis 2020.
@@ -918,12 +918,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p035-t213 pages=35 -->
 01 – Avances à des organismes distincts de l'État et gérant des services publics
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 260 000 000 | 260 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 260 000 000 | 260 000 000 | 0 |  | 0 |
-| › Prêts et avances | 260 000 000 | 260 000 000 | 0 |  | 0 |
-| Total | 260 000 000 | 260 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 260 000 000 | 260 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 260 000 000 | 260 000 000 | 0 | 0 |
+| › Prêts et avances | 260 000 000 | 260 000 000 | 0 | 0 |
+| Total | 260 000 000 | 260 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Ainsi qu’exposé dans la présentation stratégique du présent programme, les crédits inscrits sur cette action sont soit destinés à faire face à des situations d’urgence (quelle que soit la nature de l’organisme dès lors qu’il gère des services publics), soit destinés au financement d’organismes publics entrant dans le champ de l’article 23 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027. Il est proposé d’ouvrir des crédits pour un montant plafonné à 260,0 M€ sur ce programme. Ce montant correspond aux besoins suivants :
@@ -1111,12 +1111,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p043-t213 pages=43 -->
 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens »
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 73 164 171 | 73 164 171 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 73 164 171 | 73 164 171 | 0 |  | 0 |
-| › Prêts et avances | 73 164 171 | 73 164 171 | 0 |  | 0 |
-| Total | 73 164 171 | 73 164 171 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 73 164 171 | 73 164 171 | 0 | 0 |
+| › Dépenses d’opérations financières | 73 164 171 | 73 164 171 | 0 | 0 |
+| › Prêts et avances | 73 164 171 | 73 164 171 | 0 | 0 |
+| Total | 73 164 171 | 73 164 171 | 0 | 0 |
 <!-- /tableau -->
 
 Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploitation aériens » bénéficie de prêts du Trésor. De 2015 à 2019, le BACEA a suivi une trajectoire de désendettement, qui s’est traduite par une diminution du stock de prêts. Ainsi, les crédits ouverts en 2020 (50,0 M€) au titre des prêts s’inscrivaient en baisse par rapport au montant voté en 2019 (59,7 M€) et en 2018 (87,2 M€). La baisse du trafic aérien en lien avec la crise de la Covid-19 a toutefois provoqué en 2020 un besoin de financement de 1 250 M€, couvert par 50 M€ de crédits ouverts en loi de finances initiale ainsi que 500 M€ ouverts en première loi de finances rectificative et 700 M€ ouverts en deuxième loi de finances rectificative, puis en 2021 un besoin de financement de 1 100,6 M€, couvert par 1 060,6 M€ de crédits ouverts en loi de finances initiale ainsi que 40 M€ ouverts en loi de finances rectificative. En 2022 et en 2023, le besoin de financement a fortement diminué. Les montants de 352 M€ et 50 M€ ont été couverts par les crédits ouverts en loi de finances initiale. Le montant de crédits ouverts en 2024 s’établit à 238,2 M€. Pour 2025, les prévisions du trafic aérien se situent à un niveau supérieur à celui d’avant la crise sanitaire. Dans ce contexte, la hausse prévisionnelle de recettes du BACEA engendre un besoin global de recours à l’emprunt en baisse par rapport à 2024, estimé à 73,2 M€. Compte tenu des remboursements prévus, l’encours total de dette du BACEA à fin 2025 devrait diminuer de 292 M€.
@@ -1292,12 +1292,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p051-t213 pages=51 -->
 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 15 000 000 | 15 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 15 000 000 | 15 000 000 | 0 |  | 0 |
-| › Prêts et avances | 15 000 000 | 15 000 000 | 0 |  | 0 |
-| Total | 15 000 000 | 15 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 15 000 000 | 15 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 15 000 000 | 15 000 000 | 0 | 0 |
+| › Prêts et avances | 15 000 000 | 15 000 000 | 0 | 0 |
+| Total | 15 000 000 | 15 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Le montant inscrit correspond à une estimation du plafond permettant de financer les besoins de trésorerie de l’ONIAM dans l’éventualité où il assurerait l’indemnisation des victimes du Benfluorex. En 2025, le montant de crédits ouverts s’établit à 15 M€.
@@ -1454,9 +1454,9 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p059-t227 pages=59 -->
 ACTION 01 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Des crédits ont été ouverts en troisième loi de finances rectificative pour 2020 en vue de l’octroi d’avances au profit des exploitants d’aérodromes métropolitains et ultramarins, pour un montant global de 300 M€. La loi de finances pour 2021 a ouvert 250 M€. La loi de finances pour 2022 a ouvert 150 M€. Ces avances ont permis un soutien des aéroports dans le cadre du financement des missions régaliennes de sécurité et de sûreté aéroportuaire qui sont généralement financées par le tarif de sûreté et de sécurité de la taxe sur le transport aérien de passagers, ex-taxe d’aéroport, acquitté par les compagnies aériennes. La forte réduction du nombre de vols consécutive à la crise sanitaire a entraîné une baisse de rendement de la taxe d’aéroport plus importante que la baisse des coûts des missions régaliennes de sûreté et de sécurité aéroportuaires. Il n’est pas prévu d’ouvrir des crédits en 2025 au regard des perspectives de retour de trafic aérien en 2024 à son niveau de 2019.
@@ -1632,9 +1632,9 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p068-t227 pages=68 -->
 ACTION 01 – Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l’épidémie de la covid-19
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 La quatrième loi de finances rectificative pour 2020 a ouvert des crédits pour un montant de 1 175 M€ afin d’octroyer un prêt au profit d’Île-de-France Mobilités. La deuxième loi de finances rectificative pour 2021 du 1er décembre 2021 a ouvert une enveloppe pour un montant total de 800 M€. Ces prêts ont permis à IDFM de faire face à la chute de ses recettes en 2020 et 2021, tout en les remboursant sur le long terme. Il s’agit ainsi de préserver le niveau de service et le programme d’investissement nécessaire à l’attractivité du réseau de transport public francilien et à l’aménagement du territoire francilien. Il n’est pas prévu d’ouvrir des crédits en 2025. Le remboursement du capital des prêts a débuté en 2023 et sera étalé jusqu’en 2036 selon les échéanciers établis chaque année au titre des facultés d’amortissement accordées à l’organisme.
@@ -1867,9 +1867,9 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p077-t227 pages=77 -->
 ACTION 01 – Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l’épidémie de la covid-19
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Les dépenses de ce programme temporaire ayant fait l’objet d’un versement aux AOM en 2021, aucun crédit n’est ouvert pour l’année 2025.
@@ -2043,12 +2043,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p085-t213 pages=85 -->
 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 70 000 000 | 70 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 70 000 000 | 70 000 000 | 0 |  | 0 |
-| › Prêts et avances | 70 000 000 | 70 000 000 | 0 |  | 0 |
-| Total | 70 000 000 | 70 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 70 000 000 | 70 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 70 000 000 | 70 000 000 | 0 | 0 |
+| › Prêts et avances | 70 000 000 | 70 000 000 | 0 | 0 |
+| Total | 70 000 000 | 70 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Ainsi qu’exposé dans la présentation stratégique du présent programme, les crédits inscrits sur cette action sont destinés au préfinancement des aides européennes versées à FranceAgriMer, organisme public entrant dans le champ de l’article 23 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027. Il est proposé d’ouvrir des crédits pour un montant plafonné à 70 M€ sur ce programme. Ce montant correspond aux besoins suivants :

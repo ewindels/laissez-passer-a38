@@ -96,15 +96,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration territoriale |  | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 1 771 550 484 |  | 1 657 078 484 | 28 473 |  |
-| Administration territoriale : |  | Ministre de l’intérieur, de l’outre-mer et des | 105 365 714 |  | 105 365 714 | 2 086 |  |
-| expérimentations Chorus |  | collectivités territoriales |  |  |  |  |  |
-| Vie politique, cultuelle et associative |  | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 361 669 682 |  | 361 669 682 | 1 434 |  |
-| Conduite et pilotage des politiques de |  | Ministre de l’intérieur, de l’outre-mer et des | 539 852 894 |  | 532 544 614 | 3 734 |  |
-| l’intérieur |  | collectivités territoriales |  |  |  |  |  |
-| Totaux |  |  |  | 2 778 438 774 | 2 656 658 494 |  | 35 727 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Administration territoriale | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 1 771 550 484 |  | 1 657 078 484 | 28 473 |  |
+| Administration territoriale : | Ministre de l’intérieur, de l’outre-mer et des | 105 365 714 |  | 105 365 714 | 2 086 |  |
+| expérimentations Chorus | collectivités territoriales |  |  |  |  |  |
+| Vie politique, cultuelle et associative | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 361 669 682 |  | 361 669 682 | 1 434 |  |
+| Conduite et pilotage des politiques de | Ministre de l’intérieur, de l’outre-mer et des | 539 852 894 |  | 532 544 614 | 3 734 |  |
+| l’intérieur | collectivités territoriales |  |  |  |  |  |
+| Totaux |  |  | 2 778 438 774 | 2 656 658 494 |  | 35 727 |
 <!-- /tableau -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois

@@ -100,17 +100,17 @@ Insee Première l n° 2103 l Mai 2026 végétation (jardins) augmente dans les c
 <!-- entete-page: La part des sols perméables avec de la 4. Surface bâtie selon l’usage et le niveau de densité des communes en 2021 -->
 
 <!-- tableau id=p003-t067 pages=3 -->
-| Résidentiel individuel | Résidentiel collectif Primaire | Secondaire | Secondaire |  | Tertiaire | Tertiaire | Tertiaire |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Grands centres urbains |  |  |  |  |  |  |  |
-| Centres urbains intermédiaires |  |  |  |  |  |  |  |
-| Petites villes |  |  |  |  |  |  |  |
-| Ceintures urbaines |  |  |  |  |  |  |  |
-| Bourgs ruraux |  |  |  |  |  |  |  |
-| Rural à habitat dispersé |  |  |  |  |  |  |  |
-| Rural à habitat très dispersé |  |  |  |  |  |  |  |
-| France (hors Guyane et Mayotte) |  |  |  |  |  |  |  |
-| › | 0 10 20 30 40 50 60 |  | 70 | 80 |  | 90 | 100 en % |
+| Résidentiel individuel | Résidentiel collectif Primaire | Secondaire |  | Tertiaire | Tertiaire |
+| --- | --- | --- | --- | --- | --- |
+| Grands centres urbains |  |  |  |  |  |
+| Centres urbains intermédiaires |  |  |  |  |  |
+| Petites villes |  |  |  |  |  |
+| Ceintures urbaines |  |  |  |  |  |
+| Bourgs ruraux |  |  |  |  |  |
+| Rural à habitat dispersé |  |  |  |  |  |
+| Rural à habitat très dispersé |  |  |  |  |  |
+| France (hors Guyane et Mayotte) |  |  |  |  |  |
+| › | 0 10 20 30 40 50 60 | 70 | 80 | 90 | 100 en % |
 <!-- /tableau -->
 
 # Le bâti dédié au résidentiel individuel prédomine même en zone dense

@@ -3613,19 +3613,19 @@ Sur la formation professionnelle des enseignants, en revanche, il n’a pas ét�
 <!-- tableau id=p114-t663 pages=114-115 -->
 Évolution de la formation de 2005 à 2014 aux ministères de l'enseignement
 
-|  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2011 | 2012 | 2013 | 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation initiale/statutaire(1) |  |  |  |  |  |  |  |  |  |  |  |
-| › nombre de stagiaires (en milliers) | 67,7 | 61,7 | 56,2 | 54,7 | 48,5 | 43,6 |  |  | 186,0 | 198,8 | 167,4 |
-| › nombre de jours (en milliers) | 7 680,8 | 7 208,9 | 6 340,2 | 6 234,1 | 5 715,2 | 4 907,2 |  |  | 1 011,9 | 1 075,1 | 1 040,9 |
-| › nombre de jours par agent | 6,9 | 6,5 | 5,8 | 6,0 | 5,7 | 4,9 |  |  | 1,0 | 1,1 | 1,0 |
-| Formation continue/professionnelle(1) |  |  |  |  |  |  |  |  |  |  |  |
-| › nombre de stagiaires (en milliers) | 1 048,7 | 1 063,5 | 1 011,9 | 1 034,6 | 1 199,0 | 1 203,0 |  | 1 269,0 | 1 363,0 | 1 476,8 | 1 437,8 |
-| › nombre de jours (en milliers) | 3 241,7 | 3 164,3 | 3 534,8 | 3 738,7 | 3 998,4 | 3 886,1 |  | 3 885,2 | 3 761,3 | 2 995,0 | 2 921,8 |
-| › nombre de jours par agent | 2,9 | 2,8 | 3,2 | 3,6 | 4,0 | 3,9 |  | 3,7 | 3,7 | 3,0 | 2,9 |
-| Ensemble des formations |  |  |  |  |  |  |  |  |  |  |  |
-| › nombre de stagiaires (en | 1 116,4 | 1 125,2 | 1 068,0 | 1 089,3 | 1 247,4 | 1 246,5 |  |  | 1 549,0 | 1 675,6 | 1 605,2 |
-| › milliers) nombre de jours (en milliers) nombre de jours par agent | 10 922,5 9,8 | 10 373,2 9,3 | 9 875,0 9,0 | 9 972,8 9,6 | 9 713,6 9,7 | 8 793,2 8,8 |  |  | 4 773,3 4,7 | 4 070,1 4,1 | 3 962,7 4,0 |
+|  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation initiale/statutaire(1) |  |  |  |  |  |  |  |  |  |  |
+| › nombre de stagiaires (en milliers) | 67,7 | 61,7 | 56,2 | 54,7 | 48,5 | 43,6 |  | 186,0 | 198,8 | 167,4 |
+| › nombre de jours (en milliers) | 7 680,8 | 7 208,9 | 6 340,2 | 6 234,1 | 5 715,2 | 4 907,2 |  | 1 011,9 | 1 075,1 | 1 040,9 |
+| › nombre de jours par agent | 6,9 | 6,5 | 5,8 | 6,0 | 5,7 | 4,9 |  | 1,0 | 1,1 | 1,0 |
+| Formation continue/professionnelle(1) |  |  |  |  |  |  |  |  |  |  |
+| › nombre de stagiaires (en milliers) | 1 048,7 | 1 063,5 | 1 011,9 | 1 034,6 | 1 199,0 | 1 203,0 | 1 269,0 | 1 363,0 | 1 476,8 | 1 437,8 |
+| › nombre de jours (en milliers) | 3 241,7 | 3 164,3 | 3 534,8 | 3 738,7 | 3 998,4 | 3 886,1 | 3 885,2 | 3 761,3 | 2 995,0 | 2 921,8 |
+| › nombre de jours par agent | 2,9 | 2,8 | 3,2 | 3,6 | 4,0 | 3,9 | 3,7 | 3,7 | 3,0 | 2,9 |
+| Ensemble des formations |  |  |  |  |  |  |  |  |  |  |
+| › nombre de stagiaires (en | 1 116,4 | 1 125,2 | 1 068,0 | 1 089,3 | 1 247,4 | 1 246,5 |  | 1 549,0 | 1 675,6 | 1 605,2 |
+| › milliers) nombre de jours (en milliers) nombre de jours par agent | 10 922,5 9,8 | 10 373,2 9,3 | 9 875,0 9,0 | 9 972,8 9,6 | 9 713,6 9,7 | 8 793,2 8,8 |  | 4 773,3 4,7 | 4 070,1 4,1 | 3 962,7 4,0 |
 <!-- /tableau -->
 
 <!-- p. 115 -->

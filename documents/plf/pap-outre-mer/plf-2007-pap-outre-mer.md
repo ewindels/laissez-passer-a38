@@ -93,12 +93,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Emploi outre-mer |  | Ministre de l’outre-mer |  | 1 162 503 548 |  | 1 158 333 548 | 3 715 |
-|  | Conditions de vie outre-mer |  | Ministre de l’outre-mer |  | 459 682 437 |  | 392 182 437 |  |
-|  | Intégration et valorisation de l’outre-mer |  | Ministre de l’outre-mer |  | 409 033 146 |  | 412 431 146 | 1 180 |
-|  | Totaux |  |  |  | 2 031 219 131 |  | 1 962 947 131 | 4 895 |
+| Programme | Ministre intéressé | Autorisations d’engagement | Crédits de paiement | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- |
+| Emploi outre-mer | Ministre de l’outre-mer | 1 162 503 548 | 1 158 333 548 | 3 715 |
+| Conditions de vie outre-mer | Ministre de l’outre-mer | 459 682 437 | 392 182 437 |  |
+| Intégration et valorisation de l’outre-mer | Ministre de l’outre-mer | 409 033 146 | 412 431 146 | 1 180 |
+| Totaux |  | 2 031 219 131 | 1 962 947 131 | 4 895 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

@@ -88,12 +88,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Presse |  | Premier ministre |  | 274 000 000 |  | 274 000 000 |
-|  | Chaîne française d’information internationale | Premier ministre |  | 70 000 000 |  | 70 000 000 |  |
-|  | Audiovisuel extérieur |  | Ministre des affaires étrangères |  | 160 240 000 |  | 160 240 000 |
-|  | Totaux |  |  |  | 504 240 000 |  | 504 240 000 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- |
+| Presse |  | Premier ministre |  | 274 000 000 |  | 274 000 000 |
+| Chaîne française d’information internationale | Premier ministre |  | 70 000 000 |  | 70 000 000 |  |
+| Audiovisuel extérieur |  | Ministre des affaires étrangères |  | 160 240 000 |  | 160 240 000 |
+| Totaux |  |  |  | 504 240 000 |  | 504 240 000 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

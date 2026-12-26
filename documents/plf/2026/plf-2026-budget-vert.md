@@ -3336,12 +3336,12 @@ Détail des classifications environnementales
 <!-- pied-page: 117 -->
 
 <!-- tableau id=p118-t071 pages=118 -->
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Dépenses fiscales Exec 24 LFI 25 PLF 26 Classification Agriculture 11,0 M€ 11,0 M€ 11,0 M€ Programme 123 : Conditions de vie outre-mer Exonération partielle des terres agricoles situées dans les 11,0 M€ 11,0 M€ 11,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable départements d'outre-mer Transports 1 516,0 M€ 1 516,0 M€ 1 521,0 M€ Programme 123 : Conditions de vie outre-mer Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes ε ε - ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable effectuant une croisière Réduction du champ de l'accise sur les produits énergétiques à usage carburants, dans les collectivités régies par l'article 73 1 466,0 M€ 1 466,0 M€ 1 466,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable de la Constitution, aux seuls essences et gazoles et faculté pour ces collectivités de minorer les tarifs Programme 138 : Emploi outre-mer Exonération de certains produits et matières premières ainsi que des produits pétroliers en Guadeloupe, en Martinique et à 50,0 M€ 50,0 M€ 55,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable La Réunion | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Dépenses fiscales Exec 24 LFI 25 PLF 26 Classification Agriculture 11,0 M€ 11,0 M€ 11,0 M€ Programme 123 : Conditions de vie outre-mer Exonération partielle des terres agricoles situées dans les 11,0 M€ 11,0 M€ 11,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable départements d'outre-mer Transports 1 516,0 M€ 1 516,0 M€ 1 521,0 M€ Programme 123 : Conditions de vie outre-mer Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes ε ε - ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable effectuant une croisière Réduction du champ de l'accise sur les produits énergétiques à usage carburants, dans les collectivités régies par l'article 73 1 466,0 M€ 1 466,0 M€ 1 466,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable de la Constitution, aux seuls essences et gazoles et faculté pour ces collectivités de minorer les tarifs Programme 138 : Emploi outre-mer Exonération de certains produits et matières premières ainsi que des produits pétroliers en Guadeloupe, en Martinique et à 50,0 M€ 50,0 M€ 55,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable La Réunion |
-| --- | --- |
-|  | Favorable |
-|  | Défavorable |
-|  | Défavorable |
-|  | Défavorable |
+| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Dépenses fiscales Exec 24 LFI 25 PLF 26 Classification Agriculture 11,0 M€ 11,0 M€ 11,0 M€ Programme 123 : Conditions de vie outre-mer Exonération partielle des terres agricoles situées dans les 11,0 M€ 11,0 M€ 11,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable départements d'outre-mer Transports 1 516,0 M€ 1 516,0 M€ 1 521,0 M€ Programme 123 : Conditions de vie outre-mer Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes ε ε - ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable effectuant une croisière Réduction du champ de l'accise sur les produits énergétiques à usage carburants, dans les collectivités régies par l'article 73 1 466,0 M€ 1 466,0 M€ 1 466,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable de la Constitution, aux seuls essences et gazoles et faculté pour ces collectivités de minorer les tarifs Programme 138 : Emploi outre-mer Exonération de certains produits et matières premières ainsi que des produits pétroliers en Guadeloupe, en Martinique et à 50,0 M€ 50,0 M€ 55,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable La Réunion |
+| --- |
+| Favorable |
+| Défavorable |
+| Défavorable |
+| Défavorable |
 <!-- /tableau -->
 
 <!-- p. 119 -->
@@ -4363,47 +4363,47 @@ Dépenses de fonctionnement exécutées en 2024, classées par poste de dépense
 <!-- tableau id=p148-t090 pages=148 -->
 Dépenses de fonctionnement exécutées en 2024, classées par poste de dépenses et par ministère en € (3/3)
 
-| Ministère Type de dépense | Outre-Mer | Outre-Mer | Services du Premier ministre | Services du Premier ministre | Sports, jeunesse et vie associative | Sports, jeunesse et vie associative | Transition écologique, biodiversité, forêt, mer et pêche | Transition écologique, biodiversité, forêt, mer et pêche | Travail, santé, solidarités et des familles | Travail, santé, solidarités et des familles |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Achats de véhicules (données DAE) |  | - |  | 520 285,6 |  | - |  | 14 120 594,9 |  | 55 651,9 |
-| dont électrique |  | - |  | 230 657,4 |  | - |  | 4 632 250,0 |  | 55 651,9 |
-| dont hybride rechargeable |  | - |  | 36 886,7 |  | - |  | 36 424,0 |  | - |
-| dont thermique |  | - |  | 252 741,6 |  | - |  | 9 451 920,9 |  | - |
-| Autres énergies |  | 40 289,9 |  | 312 874,4 |  | 96,9 |  | 25 817,0 |  | - |
-| Carburants et huiles |  | 1 122 468,1 |  | 408 186,9 |  | 86 216,7 |  | 3 020 333,9 |  | 94 107,2 |
-| Chauffage urbain et réseaux de climatisation |  | 2 460,6 |  | 2 190 013,4 |  | 16 008,6 |  | 13 922,3 |  | 680 454,7 |
-| Collecte et traitement des déchets |  | 898 242,4 |  | 644 086,3 |  | 3 334,0 |  | 995 215,1 |  | 237 983,5 |
-| Eau |  | 2 467 338,5 |  | 308 684,0 |  | 3 093,1 |  | 88 988,5 |  | 130 696,0 |
-| Électricité sans garantie d'origine renouvelable |  | 2 919 397,5 |  | 10 357 601,4 |  | - |  | 1 462 738,4 |  | 2 613 679,7 |
-| dont garantie d'origine renouvelable |  | 780 607 |  | 149 664 |  | - |  | 224 946 |  | 60 038 |
-| Entretien des espaces verts |  | 667 001,5 |  | 722 517,3 |  | - |  | 1 471 227,2 |  | 101 534,8 |
-| Fioul |  | - |  | 12 888,5 |  | - |  | 120 617,5 |  | 8 483,8 |
-| Gaz |  | 157 758,0 |  | 967 566,4 |  | - |  | 312 743,5 |  | 2 130,3 |
-| Location de véhicules |  | 1 084 819,3 |  | 1 250 542,3 |  | 583 338,8 |  | 370 261,1 |  | 25 566,7 |
-| Transports de personnes |  | 2 515 202,5 |  | 7 951 668,1 |  | 13 892 665,7 |  | 3 101 370,0 |  | 2 728 935,4 |
-| dont aérien |  | 761 087,8 |  | 56 797,9 |  | 42 713,9 |  | 507 426,3 |  | 44 481,1 |
-| dont ferroviaire |  | - |  | 1 987,8 |  | 7 021,0 |  | 4 285,9 |  | 2 899,7 |
-| dont maritime |  | 8 551,0 |  | 1 508,0 |  | 21 769,5 |  | 71 670,3 |  | 146,0 |
-| dont médicalisé/handicap |  | - |  | 1 621,0 |  | - |  | - |  | 308 942,7 |
-| dont non identifié |  | 654 333,9 |  | 7 096 335,1 |  | 12 794 632,2 |  | 2 379 285,6 |  | 2 014 244,7 |
-| dont routier |  | 1 091 229,9 |  | 793 418,3 |  | 1 026 529,0 |  | 138 702,0 |  | 358 221,3 |
-| Transports de biens |  | 14 808 536,3 |  | 84 162,5 |  | 22 561,6 |  | 430 729,2 |  | 2 858,2 |
-| dont aérien |  | 25 069,8 |  | 11 649,0 |  | 812,5 |  | 24 437,2 |  |  |
-| dont ferroviaire |  | - |  | - |  | - |  | - |  | - |
-| dont maritime |  | 4 167 557,1 |  | 390,1 |  | 6 039,0 |  | 84 388,3 |  | 1 165,5 |
-| dont multimodal |  | 5 192 402,9 |  | 4 590,4 |  | 325,2 |  | 167 039,8 |  | 1 512,3 |
-| dont non identifié |  | 5 133 690,9 |  | 10 470,9 |  | - |  | 11 292,8 |  | - |
-| dont routier |  | 289 815,7 |  | 57 062,1 |  | 15 384,9 |  | 143 571,1 |  | 180,4 |
-| Vélos et motocycles |  | 2 396,6 |  | 25 237,8 |  | - |  | 9 636,3 |  | 233,0 |
-| Numérique |  | 6 884 392,7 |  | 203 198 665,4 |  | 9 818 247,0 |  | 56 613 388,3 |  | 172 141 406,8 |
-| dont terminaux |  | 685 739,5 |  | 6 161 782,4 |  | 45 795,1 |  | 1 341 107,2 |  | 2 011 758,8 |
-| dont serveurs / hébergement |  | 5 553,0 |  | 3 386 996,1 |  | - |  | 236 925,6 |  | 1 780 539,6 |
-| dont réseaux |  | 1 044 965,6 |  | 58 462 670,3 |  | 103 840,7 |  | 6 347 102,4 |  | 5 602 194,7 |
-| dont prestation de services informatiques et redevance pour logiciel |  | 3 691 285,5 |  | 125 194 012,1 |  | 9 400 589,8 |  | 47 357 979,3 |  | 160 625 112,8 |
-| dont entretien des logiciels |  | 31 093,3 |  | 4 968 679,8 |  | 255 630,3 |  | 881 908,2 |  | 2 794,0 |
-| dont entretien du matériel informatique |  | 1 116 734,2 |  | 4 232 507,1 |  | 1 761,8 |  | 270 755,6 |  | 1 924 871,6 |
-| dont location de matériel informatique |  | 309 021,8 |  | 792 017,6 |  | 10 629,2 |  | 177 610,0 |  | 194 135,4 |
-| Total |  | 33 570 303,9 |  | 228 954 980,2 |  | 24 425 562,4 |  | 82 157 583,1 |  | 178 823 721,9 |
+| Ministère Type de dépense | Outre-Mer | Services du Premier ministre | Sports, jeunesse et vie associative | Transition écologique, biodiversité, forêt, mer et pêche | Travail, santé, solidarités et des familles |
+| --- | --- | --- | --- | --- | --- |
+| Achats de véhicules (données DAE) | - | 520 285,6 | - | 14 120 594,9 | 55 651,9 |
+| dont électrique | - | 230 657,4 | - | 4 632 250,0 | 55 651,9 |
+| dont hybride rechargeable | - | 36 886,7 | - | 36 424,0 | - |
+| dont thermique | - | 252 741,6 | - | 9 451 920,9 | - |
+| Autres énergies | 40 289,9 | 312 874,4 | 96,9 | 25 817,0 | - |
+| Carburants et huiles | 1 122 468,1 | 408 186,9 | 86 216,7 | 3 020 333,9 | 94 107,2 |
+| Chauffage urbain et réseaux de climatisation | 2 460,6 | 2 190 013,4 | 16 008,6 | 13 922,3 | 680 454,7 |
+| Collecte et traitement des déchets | 898 242,4 | 644 086,3 | 3 334,0 | 995 215,1 | 237 983,5 |
+| Eau | 2 467 338,5 | 308 684,0 | 3 093,1 | 88 988,5 | 130 696,0 |
+| Électricité sans garantie d'origine renouvelable | 2 919 397,5 | 10 357 601,4 | - | 1 462 738,4 | 2 613 679,7 |
+| dont garantie d'origine renouvelable | 780 607 | 149 664 | - | 224 946 | 60 038 |
+| Entretien des espaces verts | 667 001,5 | 722 517,3 | - | 1 471 227,2 | 101 534,8 |
+| Fioul | - | 12 888,5 | - | 120 617,5 | 8 483,8 |
+| Gaz | 157 758,0 | 967 566,4 | - | 312 743,5 | 2 130,3 |
+| Location de véhicules | 1 084 819,3 | 1 250 542,3 | 583 338,8 | 370 261,1 | 25 566,7 |
+| Transports de personnes | 2 515 202,5 | 7 951 668,1 | 13 892 665,7 | 3 101 370,0 | 2 728 935,4 |
+| dont aérien | 761 087,8 | 56 797,9 | 42 713,9 | 507 426,3 | 44 481,1 |
+| dont ferroviaire | - | 1 987,8 | 7 021,0 | 4 285,9 | 2 899,7 |
+| dont maritime | 8 551,0 | 1 508,0 | 21 769,5 | 71 670,3 | 146,0 |
+| dont médicalisé/handicap | - | 1 621,0 | - | - | 308 942,7 |
+| dont non identifié | 654 333,9 | 7 096 335,1 | 12 794 632,2 | 2 379 285,6 | 2 014 244,7 |
+| dont routier | 1 091 229,9 | 793 418,3 | 1 026 529,0 | 138 702,0 | 358 221,3 |
+| Transports de biens | 14 808 536,3 | 84 162,5 | 22 561,6 | 430 729,2 | 2 858,2 |
+| dont aérien | 25 069,8 | 11 649,0 | 812,5 | 24 437,2 |  |
+| dont ferroviaire | - | - | - | - | - |
+| dont maritime | 4 167 557,1 | 390,1 | 6 039,0 | 84 388,3 | 1 165,5 |
+| dont multimodal | 5 192 402,9 | 4 590,4 | 325,2 | 167 039,8 | 1 512,3 |
+| dont non identifié | 5 133 690,9 | 10 470,9 | - | 11 292,8 | - |
+| dont routier | 289 815,7 | 57 062,1 | 15 384,9 | 143 571,1 | 180,4 |
+| Vélos et motocycles | 2 396,6 | 25 237,8 | - | 9 636,3 | 233,0 |
+| Numérique | 6 884 392,7 | 203 198 665,4 | 9 818 247,0 | 56 613 388,3 | 172 141 406,8 |
+| dont terminaux | 685 739,5 | 6 161 782,4 | 45 795,1 | 1 341 107,2 | 2 011 758,8 |
+| dont serveurs / hébergement | 5 553,0 | 3 386 996,1 | - | 236 925,6 | 1 780 539,6 |
+| dont réseaux | 1 044 965,6 | 58 462 670,3 | 103 840,7 | 6 347 102,4 | 5 602 194,7 |
+| dont prestation de services informatiques et redevance pour logiciel | 3 691 285,5 | 125 194 012,1 | 9 400 589,8 | 47 357 979,3 | 160 625 112,8 |
+| dont entretien des logiciels | 31 093,3 | 4 968 679,8 | 255 630,3 | 881 908,2 | 2 794,0 |
+| dont entretien du matériel informatique | 1 116 734,2 | 4 232 507,1 | 1 761,8 | 270 755,6 | 1 924 871,6 |
+| dont location de matériel informatique | 309 021,8 | 792 017,6 | 10 629,2 | 177 610,0 | 194 135,4 |
+| Total | 33 570 303,9 | 228 954 980,2 | 24 425 562,4 | 82 157 583,1 | 178 823 721,9 |
 <!-- /tableau -->
 
 <!-- p. 149 -->

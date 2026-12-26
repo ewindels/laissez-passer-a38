@@ -6407,20 +6407,20 @@ Cinq millions d'euros seront répartis sur des actions prioritaires, telles que 
 <!-- tableau id=p194-t339 pages=194 -->
 INDICATEURS IMMOBILIERS
 
-| Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Services déconcentrés | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 1 | SHON du parc | m2 |  | 484.239 |  |  |  |  |
-|  | 2 | SUB du parc | m2 |  | 381.214 |  |  |  |  |
-| Surface (1) | 3 | SUN du parc | m2 |  | 203.996 |  |  |  |  |
-| + | 4 | SUB du parc domanial | m2 |  | 272.008 |  |  |  |  |
-| + | 5 | Ratio SUB / SHON | % |  | 80 |  |  |  |  |
-| + | 6 | Effectif (2) | nb |  | 14.341 |  |  |  | 14.341 |
-| Occupation | 7 | Ratio SUN / Poste de travail | m2 / PT |  | 14,2 |  |  |  |  |
-| + | 8 | Coût de l’entretien courant (3) | € |  | 16,0 M€ |  |  |  | 16M€ |
-| + | 9 | Ratio entretien courant / SUB | € / m2 |  | 42,0 |  |  |  |  |
-| + | 10 | Coût de l’entretien lourd (4) (parc domanial et quasi-propriété) | € | AE CP | 18,8 M€ 18,2 M€ | AE CP |  | AE CP | 18,8M€ 18,2M€ |
-| Entretien lourd | 11 | Ratio entretien lourd / SUB (5) (parc domanial et quasi-propriété) | € / m2 | AE CP | 69,1 66,9 | AE CP |  | AE CP |  |
-| + | 12 | Coût des travaux structurants (6) | € | AE CP | Sans objet Sans objet | AE CP |  | AE CP |  |
+| Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 1 | SHON du parc | m2 |  | 484.239 |  |  |  |
+|  | 2 | SUB du parc | m2 |  | 381.214 |  |  |  |
+| Surface (1) | 3 | SUN du parc | m2 |  | 203.996 |  |  |  |
+| + | 4 | SUB du parc domanial | m2 |  | 272.008 |  |  |  |
+| + | 5 | Ratio SUB / SHON | % |  | 80 |  |  |  |
+| + | 6 | Effectif (2) | nb |  | 14.341 |  |  | 14.341 |
+| Occupation | 7 | Ratio SUN / Poste de travail | m2 / PT |  | 14,2 |  |  |  |
+| + | 8 | Coût de l’entretien courant (3) | € |  | 16,0 M€ |  |  | 16M€ |
+| + | 9 | Ratio entretien courant / SUB | € / m2 |  | 42,0 |  |  |  |
+| + | 10 | Coût de l’entretien lourd (4) (parc domanial et quasi-propriété) | € | AE CP | 18,8 M€ 18,2 M€ | AE CP | AE CP | 18,8M€ 18,2M€ |
+| Entretien lourd | 11 | Ratio entretien lourd / SUB (5) (parc domanial et quasi-propriété) | € / m2 | AE CP | 69,1 66,9 | AE CP | AE CP |  |
+| + | 12 | Coût des travaux structurants (6) | € | AE CP | Sans objet Sans objet | AE CP | AE CP |  |
 <!-- /tableau -->
 
 Périmètre : les chiffres mentionnés ici concernent le périmètre de l’administration centrale des ministères économique et financier (immeubles domaniaux et locatifs, sauf mention contraire), non compris les implantations relevant du champ Emploi. Au-delà de cet effet de périmètre, la variation des surfaces SHON et SUB s’explique également par les changements de baux prévus dans le cadre du schéma d’implantation défini pour l’administration centrale. (1) Surfaces : les surfaces SHON (surface hors œuvre nette), SUB (surface utile brute) et SUN (surface utile nette) sont calculées conformément aux notes du service France Domaine concernant les définitions des surfaces, mesurages d’occupation et ratios. (2) Effectif : effectif physique logé dans l’ensemble du parc concerné, y compris prestataires, hors agents techniques des services généraux. (3) L’entretien courant est de la responsabilité de l’administration occupante. Il recouvre ici l’exploitation-maintenance (préventive et corrective) relevant de l’occupant, les travaux d’aménagement et les travaux courants, pour l’ensemble des bâtiments domaniaux et locatifs gérés par l’administration centrale des ministères économique et financier. (4) L’entretien lourd est de la responsabilité de l’État propriétaire. Il correspond ici aux opérations au profit d’immeubles domaniaux imputées sur le programme 309 « Entretien des bâtiments de l’État » (hors plan de relance). (5) Les crédits affectés pour l’entretien lourd du parc domanial sont inscrits sur le programme 309. En raison de la prise en compte du parc domanial seul, le ratio entretien / SUB est logiquement différent de celui indiqué à l’indicateur 5.4 du volet performance qui comptabilise tout le parc. (6) Les travaux structurants sont ceux qui ont pour objet de changer radicalement l’usage d’un immeuble.

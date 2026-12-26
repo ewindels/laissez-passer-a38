@@ -693,12 +693,12 @@ PARTIE I : ENJEUX FINANCIERS
 <!-- tableau id=p019-t143 pages=19 -->
 La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
 
-| Engagements en Md€ 2017 | Engagements en Md€ 2017 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
-| --- | --- | --- | --- | --- | --- |
-|  |  | -0,55 % | 0,00 % | 1,00 % | 1,50 % |
-|  |  | 44 Md€ | 41 Md€ | 36 Md€ | 34 Md€ |
-|  | dont retraités | 31 Md€ | 29 Md€ | 26 Md€ | 25 Md€ |
-|  | dont actifs | 13 Md€ | 12 Md€ | 10 Md€ | 9 Md€ |
+| Engagements en Md€ 2017 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
+| --- | --- | --- | --- | --- |
+|  | -0,55 % | 0,00 % | 1,00 % | 1,50 % |
+|  | 44 Md€ | 41 Md€ | 36 Md€ | 34 Md€ |
+| dont retraités | 31 Md€ | 29 Md€ | 26 Md€ | 25 Md€ |
+| dont actifs | 13 Md€ | 12 Md€ | 10 Md€ | 9 Md€ |
 <!-- /tableau -->
 
 Source : Paragraphe 35.3 de l’annexe au Compte général de l’État (CGE) 2017
@@ -1067,26 +1067,26 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 <!-- tableau id=p030-t256 pages=30 -->
 Tableau 14 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
 
-| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2001 |  |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2002 |  |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2003 |  |  |  |  |  |  | 26,50 % | 24,00 % | 15,50 % |
-| 2004 |  |  |  |  |  |  | 26,90 % | 24,00 % | 15,50 % |
-| 2005 |  |  |  |  |  |  | 27,30 % | 24,00 % | 15,50 % |
-| 2006 | 49,90 % |  |  | 0,30 % |  | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
-| 2007 | 50,74 % |  |  | 0,31 % |  | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
-| 2008 | 55,71 % |  |  | 0,31 % |  | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
-| 2009 | 60,14 % |  |  | 0,32 % |  | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
-| 2010 | 62,14 % |  |  | 0,33 % |  | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
-| 2011 | 65,39 % |  |  | 0,33 % |  | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
-| 2012 | 68,59 % |  |  | 0,33 % |  | 121,55 % |  | 33,00 % * | 15,60 % * |
-| 2013 | 71,78 %** |  |  | 0,32 % |  | 126,07 % | 27 30 % 28,85 % | 33,23 % | 15,70 % |
-| › 2014 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
-| › 2015 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
-| › 2016 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
-| › 2017 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| 2018 | 74,28 % |  |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16.30 % |
+| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2001 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2002 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2003 |  |  |  | 26,50 % | 24,00 % | 15,50 % |
+| 2004 |  |  |  | 26,90 % | 24,00 % | 15,50 % |
+| 2005 |  |  |  | 27,30 % | 24,00 % | 15,50 % |
+| 2006 | 49,90 % | 0,30 % | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
+| 2007 | 50,74 % | 0,31 % | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
+| 2008 | 55,71 % | 0,31 % | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
+| 2009 | 60,14 % | 0,32 % | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
+| 2010 | 62,14 % | 0,33 % | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
+| 2011 | 65,39 % | 0,33 % | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
+| 2012 | 68,59 % | 0,33 % | 121,55 % |  | 33,00 % * | 15,60 % * |
+| 2013 | 71,78 %** | 0,32 % | 126,07 % | 27 30 % 28,85 % | 33,23 % | 15,70 % |
+| › 2014 | 74,28 % | 0,32 % | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
+| › 2015 | 74,28 % | 0,32 % | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
+| › 2016 | 74,28 % | 0,32 % | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
+| › 2017 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| 2018 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16.30 % |
 
 * Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
 <!-- /tableau -->
@@ -2051,9 +2051,9 @@ Ce régime se caractérise par la baisse progressive de l’effectif des cotisan
 <!-- tableau id=p055-t744 pages=55 -->
 Le FSPOEIE compte, au 31 décembre 2017, 378 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
-| défense | défense | équipement, logement et transport | anciens combattants | anciens combattants | intérieur | intérieur | industrie | industrie | économie et finances | économie et finances | autres | autres |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 158 | 172 |  | 8 |  | 15 |  | 2 |  | 14 |  | 9 |
+| défense | équipement, logement et transport | anciens combattants | intérieur | industrie | économie et finances | autres |
+| --- | --- | --- | --- | --- | --- | --- |
+| 158 | 172 | 8 | 15 | 2 | 14 | 9 |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -2155,16 +2155,16 @@ Les taux de cotisation applicables sont fonction de la tranche et sont répartis
 <!-- tableau id=p059-t128 pages=59 -->
 Tableau 26 : Taux de cotisation selon la tranche entre 1992 et 2018
 
-| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| du 01/01/1992 au 31/12/2010 |  |  | 2,25% |  |  | 3,38% |  | 5,95% |  |  | 11,55% |
-| › du 01/01/2011 au 31/12/2011 |  |  | 2,28% |  |  | 3,41% |  | 6,00% |  |  | 11,60% |
-| › du 01/01/2012 au 31/12/2012 |  |  | 2,35% |  |  | 3,53% |  | 6,10% |  |  | 11,70% |
-| › du 01/01/2013 au 31/12/2013 |  |  | 2,45% |  |  | 3,68% |  | 6,23% |  |  | 11,83% |
-| › du 01/01/2014 au 31/12/2014 |  |  | 2,54% |  |  | 3,80% |  | 6,38% |  |  | 11,98% |
-| › du 01/01/2015 au 31/12/2015 |  |  | 2,64% |  |  | 3,96% |  | 6,58% |  |  | 12,18% |
-| › du 01/01/2016 au 31/12/2016 |  |  | 2,72% |  |  | 4,08% |  | 6,75% |  |  | 12,35% |
-| › Depuis le 01/01/2017 |  |  | 2,80% |  |  | 4,20% |  | 6,95% |  |  | 12,55% |
+| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
+| --- | --- | --- | --- | --- |
+| du 01/01/1992 au 31/12/2010 | 2,25% | 3,38% | 5,95% | 11,55% |
+| › du 01/01/2011 au 31/12/2011 | 2,28% | 3,41% | 6,00% | 11,60% |
+| › du 01/01/2012 au 31/12/2012 | 2,35% | 3,53% | 6,10% | 11,70% |
+| › du 01/01/2013 au 31/12/2013 | 2,45% | 3,68% | 6,23% | 11,83% |
+| › du 01/01/2014 au 31/12/2014 | 2,54% | 3,80% | 6,38% | 11,98% |
+| › du 01/01/2015 au 31/12/2015 | 2,64% | 3,96% | 6,58% | 12,18% |
+| › du 01/01/2016 au 31/12/2016 | 2,72% | 4,08% | 6,75% | 12,35% |
+| › Depuis le 01/01/2017 | 2,80% | 4,20% | 6,95% | 12,55% |
 <!-- /tableau -->
 
 L’Ircantec étant un régime complémentaire par points, les cotisations sont transformées en unités de compte appelées points de retraite en fonction de la valeur d’achat du point, également appelée salaire de référence.
@@ -2317,12 +2317,12 @@ Tableau 30 : Répartition des effectifs en fonction des différentes périodicit
 <!-- tableau id=p063-t206 pages=63 -->
 flux de nouveaux retraités 2017
 
-| Périodicité Mensuelle | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Trimestrielle | 761 906 |  | 36,9% |  | 31 203 |  |  | 15,5% |
-| Annuelle | 816 048 |  | 39,5% |  | 45 243 |  |  | 22,4% |
-| Capital unique |  |  |  |  | 103 700 |  |  | 51,4% |
-| Total | 2 066 381 |  | 100,0% |  | 201 665 |  |  | 100,0% |
+| Périodicité Mensuelle | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% |
+| --- | --- | --- | --- | --- |
+| Trimestrielle | 761 906 | 36,9% | 31 203 | 15,5% |
+| Annuelle | 816 048 | 39,5% | 45 243 | 22,4% |
+| Capital unique |  |  | 103 700 | 51,4% |
+| Total | 2 066 381 | 100,0% | 201 665 | 100,0% |
 
 * inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
 <!-- /tableau -->
@@ -2658,14 +2658,14 @@ L’âge légal de départ à la retraite, ou âge d’ouverture des droits (AOD
 À l’issue de la phase transitoire, en 2017, l’âge d’ouverture des droits des fonctionnaires appartenant à la catégorie dite sédentaire est désormais, pour les générations 1955 et suivantes, de 62 ans, comme pour les salariés du secteur privé (cf. tableau ci-dessous).
 
 <!-- tableau id=p073-t508 pages=73 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Age d’ouverture du droit | Age d’ouverture du droit |
-| --- | --- | --- | --- |
-|  | avant le 01/07/1951 |  | 60 ans |
-|  | entre le 01/07/1951 au 31/12/1951 |  | 60 ans et 4 mois |
-|  | en 1952 |  | 60 ans et 9 mois |
-|  | en 1953 |  | 61 ans et 2 mois |
-|  | en 1954 |  | 61 ans et 7 mois |
-|  | en 1955 ou après |  | 62 ans |
+| Agent de la catégorie sédentaire né… | Age d’ouverture du droit |
+| --- | --- |
+| avant le 01/07/1951 | 60 ans |
+| entre le 01/07/1951 au 31/12/1951 | 60 ans et 4 mois |
+| en 1952 | 60 ans et 9 mois |
+| en 1953 | 61 ans et 2 mois |
+| en 1954 | 61 ans et 7 mois |
+| en 1955 ou après | 62 ans |
 <!-- /tableau -->
 
 Pour les fonctionnaires appartenant à la catégorie active, c'est-à-dire appartenant à un corps dont l’âge d’ouverture des droits était, avant l’entrée en vigueur de la loi du 9 novembre 2010, inférieur à 60 ans, l’âge d’ouverture des droits a été relevé de deux ans dans les mêmes conditions que pour les fonctionnaires de la catégorie sédentaire. L’âge d’ouverture des droits des fonctionnaires dits « super-actifs », autrefois fixé à 50 ans, est désormais de 52 ans à compter de 2017 (génération 1965 et suivantes) ; l’âge d’ouverture des droits des fonctionnaires dits actifs, autrefois fixé à 55 ans, est désormais de 57 ans (générations 1960 et suivantes).
@@ -2704,14 +2704,14 @@ Quelle que soit leur catégorie, la limite d’âge des fonctionnaires connaît 
 Pour la catégorie sédentaire, cette limite d’âge est augmentée de 4 mois à compter de la génération née après le 1er juillet 1951, puis de 5 mois supplémentaire par génération, pour les générations nées après le 1er janvier 1952. Elle est désormais de 67 ans pour les générations 1955 et suivantes.
 
 <!-- tableau id=p074-t490 pages=74 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Limite d’âge |
-| --- | --- | --- |
-|  | avant le 01/07/1951 | 65 ans |
-|  | entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
-|  | en 1952 | 65 ans et 9 mois |
-|  | en 1953 | 66 ans et 2 mois |
-|  | en 1954 | 66 ans et 7 mois |
-|  | en 1955 ou après | 67 ans |
+| Agent de la catégorie sédentaire né… | Limite d’âge |
+| --- | --- |
+| avant le 01/07/1951 | 65 ans |
+| entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
+| en 1952 | 65 ans et 9 mois |
+| en 1953 | 66 ans et 2 mois |
+| en 1954 | 66 ans et 7 mois |
+| en 1955 ou après | 67 ans |
 <!-- /tableau -->
 
 De même, pour les catégories actives, leur limite d’âge connaît la même évolution que l’âge d’ouverture des droits. Ainsi, lorsque la limite d’âge était auparavant de 60 ans, elle est augmentée de 4 mois à compter de la génération née après le 1er juillet 1956, puis de 5 mois chaque année à compter de la génération née après le 1er janvier 1957. Elle est désormais de 62 ans pour les générations 1960 et suivantes. De même, pour certains fonctionnaires de la police nationale et de l’administration pénitentiaire, la limite d’âge a été portée à 57 ans à partir de la génération 1965 (cf. tableaux ci-dessous).
@@ -7806,14 +7806,14 @@ Au total, et compte tenu de la déformation de la structure du flux126, l’âge
 <!-- tableau id=p187-t542 pages=187 -->
 Tableau 163: Age moyen au départ, par année et par type de départ à la CNRACL
 
-| Type de départs Carrière longue | 2004 - | 2004 - | 2005 59,2 | 2005 59,2 | 2006 58,7 | 2006 58,7 | 2007 58,5 | 2007 58,5 | 2008 57,8 | 2008 57,8 | 2009 58,4 | 2009 58,4 | 2010 58,6 | 2010 58,6 | 2011 59,1 | 2011 59,1 | 2012 59,8 | 2012 59,8 | 2013 60,0 | 2013 60,0 | 2014 60,4 | 2015 60,6 | 2016 60,8 | 2017 61,0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sédentaires | 60,6 |  | 60,7 |  | 60,6 |  | 60,8 |  | 60,9 |  | 60,9 |  | 61,0 |  | 61,4 |  | 62,0 |  | 62,1 |  | 62,8 | 63,1 | 63,1 | 63,2 |
-| Actifs | 56,0 |  | 56,2 |  | 56,4 |  | 56,5 |  | 56,5 |  | 56,9 |  | 56,9 |  | 57,2 |  | 57,8 |  | 58,0 |  | 58,5 | 58,9 | 59,0 | 59,1 |
-| Insalubres | 52,4 |  | 52,6 |  | 53,0 |  | 53,3 |  | 52,8 |  | 53,2 |  | 53,6 |  | 54,7 |  | 55,3 |  | 55,9 |  | 56,4 | 57,0 | 56,6 | 56,3 |
-| Parents de 3 49,9 enfants |  |  | 50,1 |  | 50,8 |  | 51,1 |  | 52,0 |  | 54,3 |  | 54,3 |  | 51,8 |  | 57,9 |  | 58,8 |  | 59,1 | 60,1 | 60,3 | 60,3 |
-| Handicapés | - |  | - |  | - |  | - |  | 57,6 |  | 57,8 |  | 57,4 |  | 57,4 |  | 58,0 |  | 58,6 |  | 58,6 | 58,9 | 58,7 | 59,1 |
-| Total vieillesse | 57,6 |  | 57,4 |  | 58,0 |  | 57,9 |  | 57,8 |  | 58,4 |  | 58,4 |  | 57,0 |  | 60,1 |  | 60,3 |  | 60,7 | 61,0 | 61,0 | 61,2 |
+| Type de départs Carrière longue | 2004 - | 2005 59,2 | 2006 58,7 | 2007 58,5 | 2008 57,8 | 2009 58,4 | 2010 58,6 | 2011 59,1 | 2012 59,8 | 2013 60,0 | 2014 60,4 | 2015 60,6 | 2016 60,8 | 2017 61,0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sédentaires | 60,6 | 60,7 | 60,6 | 60,8 | 60,9 | 60,9 | 61,0 | 61,4 | 62,0 | 62,1 | 62,8 | 63,1 | 63,1 | 63,2 |
+| Actifs | 56,0 | 56,2 | 56,4 | 56,5 | 56,5 | 56,9 | 56,9 | 57,2 | 57,8 | 58,0 | 58,5 | 58,9 | 59,0 | 59,1 |
+| Insalubres | 52,4 | 52,6 | 53,0 | 53,3 | 52,8 | 53,2 | 53,6 | 54,7 | 55,3 | 55,9 | 56,4 | 57,0 | 56,6 | 56,3 |
+| Parents de 3 49,9 enfants |  | 50,1 | 50,8 | 51,1 | 52,0 | 54,3 | 54,3 | 51,8 | 57,9 | 58,8 | 59,1 | 60,1 | 60,3 | 60,3 |
+| Handicapés | - | - | - | - | 57,6 | 57,8 | 57,4 | 57,4 | 58,0 | 58,6 | 58,6 | 58,9 | 58,7 | 59,1 |
+| Total vieillesse | 57,6 | 57,4 | 58,0 | 57,9 | 57,8 | 58,4 | 58,4 | 57,0 | 60,1 | 60,3 | 60,7 | 61,0 | 61,0 | 61,2 |
 <!-- /tableau -->
 
 Source : CNRACL
@@ -7958,11 +7958,11 @@ Par ailleurs, la surcote permet de compenser en partie l’effet de la baisse de
 <!-- tableau id=p190-t513 pages=190 -->
 Tableau 168: Pourcentage de liquidation des nouveaux retraités civils radiés des cadres pour ancienneté
 
-| 2003 % de liquidation sans surcote 70,28 ou décote | 2003 % de liquidation sans surcote 70,28 ou décote | 2004 69,82 | 2005 69,32 | 2006 68,63 | 2007 68,33 | 2008 67,66 | 2009 67,99 | 2010 67,72 | 2011 67,32 | 2012 67,17 | 2013 68,52 | 2014 68,47 | 2015 68,50 | 2016 68,68 | 2017 68,49 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % de liquidation avec surcote 70,28 ou décote |  | 70,01 | 69,80 | 69,24 | 69,14 | 68,58 | 68,95 | 68,95 | 69,26 | 69,79 | 70,70 | 70,85 | 70,93 | 70,59 | 69,98 |
-| % de liquidation avec surcote |  |  |  | 74,26 | 74,16 | 74,45 | 75,91 | 77,08 | 77,56 | 78,86 | 78,89 | 79,46 | 78,93 | 77,92 | 77,37 |
-| % de liquidation avec décote |  |  |  | 66,23 | 65,19 | 64,40 | 63,70 | 62,80 | 61,37 | 59,60 | 58,35 | 57,72 | 58,10 | 57,34 | 56,73 |
+| 2003 % de liquidation sans surcote 70,28 ou décote | 2004 69,82 | 2005 69,32 | 2006 68,63 | 2007 68,33 | 2008 67,66 | 2009 67,99 | 2010 67,72 | 2011 67,32 | 2012 67,17 | 2013 68,52 | 2014 68,47 | 2015 68,50 | 2016 68,68 | 2017 68,49 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| % de liquidation avec surcote 70,28 ou décote | 70,01 | 69,80 | 69,24 | 69,14 | 68,58 | 68,95 | 68,95 | 69,26 | 69,79 | 70,70 | 70,85 | 70,93 | 70,59 | 69,98 |
+| % de liquidation avec surcote |  |  | 74,26 | 74,16 | 74,45 | 75,91 | 77,08 | 77,56 | 78,86 | 78,89 | 79,46 | 78,93 | 77,92 | 77,37 |
+| % de liquidation avec décote |  |  | 66,23 | 65,19 | 64,40 | 63,70 | 62,80 | 61,37 | 59,60 | 58,35 | 57,72 | 58,10 | 57,34 | 56,73 |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l'État, bases des pensions 2004 à 2017.
@@ -8932,37 +8932,37 @@ Complément d’explication pour la compréhension des tableaux B3 et B5 : Dans 
 <!-- tableau id=p213-t160 pages=213 -->
 Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2017
 
-| Âge à la date d'effet de la pension Total | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Total 59 518 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| < 40 ans | 0 | 0 | 0 | 0 | 0 | 0 | 47 | 20 | 27 |  | 0 | 0 | 0 | 0 | 0 | 0 | 47 | 20 | 27 |  | 47 |
-| 40 ans | 0 | 0 | 0 | 0 | 0 | 0 | 14 | 9 | 5 |  | 0 | 0 | 0 | 0 | 0 | 0 | 14 | 9 | 5 |  | 14 |
-| 41 ans | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 8 | 7 |  | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 9 | 8 |  | 17 |
-| 42 ans | 1 | 0 | 1 | 0 | 1 | 0 | 20 | 7 | 13 |  | 1 | 0 | 1 | 0 | 1 | 0 | 21 | 8 | 13 |  | 22 |
-| 43 ans | 0 | 0 | 0 | 0 | 0 | 0 | 18 | 5 | 13 |  | 0 | 0 | 0 | 0 | 0 | 0 | 18 | 5 | 13 |  | 18 |
-| 44 ans | 5 | 0 | 5 | 0 | 5 | 0 | 15 | 7 | 8 |  | 5 | 0 | 5 | 0 | 5 | 0 | 17 | 9 | 8 |  | 22 |
-| 45 ans | 3 | 0 | 3 | 0 | 3 | 0 | 34 | 12 | 22 |  | 4 | 1 | 3 | 0 | 4 | 0 | 36 | 12 | 24 |  | 40 |
-| 46 ans | 7 | 1 | 6 | 0 | 7 | 0 | 29 | 12 | 17 |  | 9 | 1 | 8 | 0 | 9 | 0 | 34 | 13 | 21 |  | 43 |
-| 47 ans | 14 | 0 | 14 | 0 | 14 | 0 | 26 | 9 | 17 |  | 16 | 0 | 16 | 0 | 16 | 0 | 28 | 11 | 17 |  | 44 |
-| 48 ans | 9 | 0 | 9 | 0 | 9 | 0 | 41 | 13 | 28 |  | 9 | 0 | 9 | 0 | 9 | 0 | 50 | 19 | 31 |  | 59 |
-| 49 ans | 15 | 0 | 15 | 0 | 15 | 0 | 54 | 19 | 35 |  | 16 | 0 | 16 | 0 | 16 | 0 | 62 | 23 | 39 |  | 78 |
-| 50 ans | 13 | 0 | 13 | 0 | 13 | 0 | 69 | 24 | 45 |  | 14 | 0 | 14 | 0 | 14 | 0 | 79 | 30 | 49 |  | 93 |
-| 51 ans | 28 | 1 | 27 | 0 | 27 | 0 | 65 | 20 | 45 |  | 29 | 1 | 28 | 0 | 28 | 0 | 76 | 25 | 51 |  | 105 |
-| 52 ans | 126 | 90 | 36 | 0 | 32 | 94 | 74 | 22 | 52 |  | 126 | 90 | 36 | 0 | 32 | 94 | 98 | 31 | 67 |  | 224 |
-| 53 ans | 162 | 105 | 57 | 0 | 46 | 116 | 69 | 31 | 38 |  | 167 | 105 | 62 | 0 | 51 | 116 | 91 | 43 | 48 |  | 258 |
-| 54 ans | 350 | 268 | 82 | 0 | 72 | 278 | 100 | 38 | 62 |  | 355 | 268 | 87 | 0 | 77 | 278 | 128 | 55 | 73 |  | 483 |
-| 55 ans | 887 | 745 | 142 | 0 | 95 | 781 | 134 | 52 | 82 |  | 917 | 761 | 156 | 0 | 119 | 787 | 179 | 84 | 95 |  | 1 096 |
-| 56 ans | 690 | 487 | 203 | 0 | 162 | 520 | 141 | 48 | 93 |  | 710 | 492 | 218 | 0 | 177 | 524 | 195 | 76 | 119 |  | 905 |
-| 57 ans | 2 434 | 1 029 | 1 405 | 0 | 328 | 2 085 | 199 | 59 | 140 |  | 3 114 | 1 486 | 1 628 | 0 | 353 | 2 736 | 268 | 100 | 168 |  | 3 382 |
-| 58 ans | 2 018 | 773 | 1 245 | 6 | 320 | 1 680 | 193 | 67 | 126 |  | 2 527 | 1 157 | 1 370 | 7 | 360 | 2 145 | 289 | 118 | 171 |  | 2 816 |
-| 59 ans | 2 238 | 994 | 1 244 | 26 | 345 | 1 859 | 224 | 78 | 146 |  | 3 079 | 1 723 | 1 356 | 30 | 384 | 2 653 | 322 | 138 | 184 |  | 3 401 |
-| 60 ans | 6 621 | 2 746 | 3 875 | 4 678 | 428 | 1 337 | 273 | 108 | 165 |  | 9 799 | 4 883 | 4 916 | 7 095 | 464 | 2 004 | 374 | 165 | 209 |  | 10 173 |
-| 61 ans | 2 799 | 1 113 | 1 686 | 1 784 | 326 | 644 | 277 | 91 | 186 |  | 3 810 | 1 768 | 2 042 | 2 490 | 368 | 898 | 364 | 145 | 219 |  | 4 174 |
-| 62 ans | 11 644 | 4 252 | 7 392 | 0 | 612 | 529 | 223 | 90 | 133 |  | 16 501 | 6 924 | 9 577 | 0 | 673 | 815 | 294 | 132 | 162 |  | 16 795 |
-| 63 ans | 4 314 | 1 841 | 2 473 | 0 | 319 | 268 | 103 | 28 | 75 |  | 5 016 | 2 285 | 2 731 | 0 | 342 | 394 | 139 | 48 | 91 |  | 5 155 |
-| 64 ans | 3 118 | 1 364 | 1 754 | 0 | 207 | 169 | 86 | 33 | 53 |  | 3 507 | 1 622 | 1 885 | 0 | 223 | 244 | 110 | 45 | 65 |  | 3 617 |
-| 65 ans | 3 899 | 1 783 | 2 116 | 0 | 240 | 210 | 58 | 18 | 40 |  | 4 213 | 2 001 | 2 212 | 0 | 248 | 281 | 71 | 30 | 41 |  | 4 284 |
-| > 65 ans | 2 104 | 1 208 | 896 | 0 | 155 | 29 | 4 | 3 | 1 |  | 2 149 | 1 240 | 909 | 0 | 158 | 37 | 4 | 3 | 1 |  | 2 153 |
-| Âge moyen | 61,7 | 61,6 | 61,8 | 60,6 | 60,5 | 58,9 | 57,1 | 56,9 | 57,2 |  | 61,6 | 61,5 | 61,7 | 60,6 | 60,5 | 59,1 | 57,5 | 57,5 | 57,4 |  | 61,4 |
+| Âge à la date d'effet de la pension Total | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Total 59 518 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| < 40 ans | 0 | 0 | 0 | 0 | 0 | 0 | 47 | 20 | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 47 | 20 | 27 | 47 |
+| 40 ans | 0 | 0 | 0 | 0 | 0 | 0 | 14 | 9 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 14 | 9 | 5 | 14 |
+| 41 ans | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 8 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 9 | 8 | 17 |
+| 42 ans | 1 | 0 | 1 | 0 | 1 | 0 | 20 | 7 | 13 | 1 | 0 | 1 | 0 | 1 | 0 | 21 | 8 | 13 | 22 |
+| 43 ans | 0 | 0 | 0 | 0 | 0 | 0 | 18 | 5 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 18 | 5 | 13 | 18 |
+| 44 ans | 5 | 0 | 5 | 0 | 5 | 0 | 15 | 7 | 8 | 5 | 0 | 5 | 0 | 5 | 0 | 17 | 9 | 8 | 22 |
+| 45 ans | 3 | 0 | 3 | 0 | 3 | 0 | 34 | 12 | 22 | 4 | 1 | 3 | 0 | 4 | 0 | 36 | 12 | 24 | 40 |
+| 46 ans | 7 | 1 | 6 | 0 | 7 | 0 | 29 | 12 | 17 | 9 | 1 | 8 | 0 | 9 | 0 | 34 | 13 | 21 | 43 |
+| 47 ans | 14 | 0 | 14 | 0 | 14 | 0 | 26 | 9 | 17 | 16 | 0 | 16 | 0 | 16 | 0 | 28 | 11 | 17 | 44 |
+| 48 ans | 9 | 0 | 9 | 0 | 9 | 0 | 41 | 13 | 28 | 9 | 0 | 9 | 0 | 9 | 0 | 50 | 19 | 31 | 59 |
+| 49 ans | 15 | 0 | 15 | 0 | 15 | 0 | 54 | 19 | 35 | 16 | 0 | 16 | 0 | 16 | 0 | 62 | 23 | 39 | 78 |
+| 50 ans | 13 | 0 | 13 | 0 | 13 | 0 | 69 | 24 | 45 | 14 | 0 | 14 | 0 | 14 | 0 | 79 | 30 | 49 | 93 |
+| 51 ans | 28 | 1 | 27 | 0 | 27 | 0 | 65 | 20 | 45 | 29 | 1 | 28 | 0 | 28 | 0 | 76 | 25 | 51 | 105 |
+| 52 ans | 126 | 90 | 36 | 0 | 32 | 94 | 74 | 22 | 52 | 126 | 90 | 36 | 0 | 32 | 94 | 98 | 31 | 67 | 224 |
+| 53 ans | 162 | 105 | 57 | 0 | 46 | 116 | 69 | 31 | 38 | 167 | 105 | 62 | 0 | 51 | 116 | 91 | 43 | 48 | 258 |
+| 54 ans | 350 | 268 | 82 | 0 | 72 | 278 | 100 | 38 | 62 | 355 | 268 | 87 | 0 | 77 | 278 | 128 | 55 | 73 | 483 |
+| 55 ans | 887 | 745 | 142 | 0 | 95 | 781 | 134 | 52 | 82 | 917 | 761 | 156 | 0 | 119 | 787 | 179 | 84 | 95 | 1 096 |
+| 56 ans | 690 | 487 | 203 | 0 | 162 | 520 | 141 | 48 | 93 | 710 | 492 | 218 | 0 | 177 | 524 | 195 | 76 | 119 | 905 |
+| 57 ans | 2 434 | 1 029 | 1 405 | 0 | 328 | 2 085 | 199 | 59 | 140 | 3 114 | 1 486 | 1 628 | 0 | 353 | 2 736 | 268 | 100 | 168 | 3 382 |
+| 58 ans | 2 018 | 773 | 1 245 | 6 | 320 | 1 680 | 193 | 67 | 126 | 2 527 | 1 157 | 1 370 | 7 | 360 | 2 145 | 289 | 118 | 171 | 2 816 |
+| 59 ans | 2 238 | 994 | 1 244 | 26 | 345 | 1 859 | 224 | 78 | 146 | 3 079 | 1 723 | 1 356 | 30 | 384 | 2 653 | 322 | 138 | 184 | 3 401 |
+| 60 ans | 6 621 | 2 746 | 3 875 | 4 678 | 428 | 1 337 | 273 | 108 | 165 | 9 799 | 4 883 | 4 916 | 7 095 | 464 | 2 004 | 374 | 165 | 209 | 10 173 |
+| 61 ans | 2 799 | 1 113 | 1 686 | 1 784 | 326 | 644 | 277 | 91 | 186 | 3 810 | 1 768 | 2 042 | 2 490 | 368 | 898 | 364 | 145 | 219 | 4 174 |
+| 62 ans | 11 644 | 4 252 | 7 392 | 0 | 612 | 529 | 223 | 90 | 133 | 16 501 | 6 924 | 9 577 | 0 | 673 | 815 | 294 | 132 | 162 | 16 795 |
+| 63 ans | 4 314 | 1 841 | 2 473 | 0 | 319 | 268 | 103 | 28 | 75 | 5 016 | 2 285 | 2 731 | 0 | 342 | 394 | 139 | 48 | 91 | 5 155 |
+| 64 ans | 3 118 | 1 364 | 1 754 | 0 | 207 | 169 | 86 | 33 | 53 | 3 507 | 1 622 | 1 885 | 0 | 223 | 244 | 110 | 45 | 65 | 3 617 |
+| 65 ans | 3 899 | 1 783 | 2 116 | 0 | 240 | 210 | 58 | 18 | 40 | 4 213 | 2 001 | 2 212 | 0 | 248 | 281 | 71 | 30 | 41 | 4 284 |
+| > 65 ans | 2 104 | 1 208 | 896 | 0 | 155 | 29 | 4 | 3 | 1 | 2 149 | 1 240 | 909 | 0 | 158 | 37 | 4 | 3 | 1 | 2 153 |
+| Âge moyen | 61,7 | 61,6 | 61,8 | 60,6 | 60,5 | 58,9 | 57,1 | 56,9 | 57,2 | 61,6 | 61,5 | 61,7 | 60,6 | 60,5 | 59,1 | 57,5 | 57,5 | 57,4 | 61,4 |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l'État. (1) Les départs anticipés pour motifs familiaux sont ouverts dans trois situations :

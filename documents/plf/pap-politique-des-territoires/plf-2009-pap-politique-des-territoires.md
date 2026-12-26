@@ -924,14 +924,14 @@ Le programme Aménagement du territoire comprend 160 ETPT répartis dans l’act
 <!-- tableau id=p040-t137 pages=40 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  | 160 |  | 0 |
-| › Effectifs gérants administrant et gérant | 5 |  | 0,03 |  | 0 |
-| › | 2 |  | 0,01 |  | 0 |
-| › organisant la formation consacrés aux conditions de travail | 1 |  | 0,01 |  | 0 |
-| › | 0 |  | 0 |  | 0 |
-| consacrés au pilotage et à la politique des compétences | 2 |  | 0,01 |  | 0 |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+|  |  | 160 | 0 |
+| › Effectifs gérants administrant et gérant | 5 | 0,03 | 0 |
+| › | 2 | 0,01 | 0 |
+| › organisant la formation consacrés aux conditions de travail | 1 | 0,01 | 0 |
+| › | 0 | 0 | 0 |
+| consacrés au pilotage et à la politique des compétences | 2 | 0,01 | 0 |
 <!-- /tableau -->
 
 En plus de ces activités, le Service des Ressources Humaines s’occupe du reclassement et de la recherche de nouveaux postes pour les agents en fin de contrat et en fin de détachement.

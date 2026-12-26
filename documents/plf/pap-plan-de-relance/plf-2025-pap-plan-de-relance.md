@@ -1684,15 +1684,15 @@ Le Plan de relance apporte un soutien financier aux entreprises, en particulier 
 <!-- tableau id=p058-t186 pages=58 -->
 ACTION 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 15 724 552 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 0 | 7 040 176 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 0 | 7 040 176 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 8 684 376 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 0 | 1 793 295 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 0 | 6 891 081 | 0 |  | 0 |
-| Total | 0 | 15 724 552 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 15 724 552 | 0 | 0 |
+| › Dépenses de fonctionnement | 0 | 7 040 176 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 0 | 7 040 176 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 8 684 376 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 0 | 1 793 295 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 0 | 6 891 081 | 0 | 0 |
+| Total | 0 | 15 724 552 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 04 regroupe à la fois les crédits destinés à l’accompagnement au numérique des TPE, des PME et des ETI pour favoriser leur montée en gamme et leur compétitivité, et les crédits destinés à la transformation numérique de l’État et des territoires dans une perspective d’amélioration des services publics.
@@ -1777,12 +1777,12 @@ Grâce aux crédits du plan France Relance, les actions suivantes ont pu être m
 <!-- tableau id=p061-t172 pages=61 -->
 ACTION 06 – Commandes militaires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 39 738 112 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 39 738 112 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 0 | 39 738 112 | 0 |  | 0 |
-| Total | 0 | 39 738 112 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 39 738 112 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 39 738 112 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 0 | 39 738 112 | 0 | 0 |
+| Total | 0 | 39 738 112 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 6 « commandes militaires » porte 39,7 M€ en CP en 2025 (titre 5). Ces crédits doivent permettre la poursuite du plan d’acquisition d’hélicoptères par la gendarmerie nationale afin de renforcer la capacité aérienne des forces.

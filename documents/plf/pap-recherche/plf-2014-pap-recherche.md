@@ -5324,13 +5324,13 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p134-t174 pages=134 unite="(En milliers d’euros)" -->
 Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement |  | Intervention | Intervention |  | Investissement | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 114 | - Immobilier CONSOLIDATION DES EMPLOIS | 5 075 DE L’OPÉRATEUR |  |  | 27 015 |  |  |  |  |  |  | 181 897 |  | 213 987 |
-|  |  |  | Réalisation | 2012 | (1) | LFI 2013 (2) |  |  |  |  | PLF 2014 |  |  |  |
-|  |  |  | ETP | ETPT |  |  | ETP | ETPT |  |  |  | ETP | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  |  | 63 |  | 63 |  | 69 |  | 69 |  |  | 69 | 69 |  |
-| - sous plafond |  |  | 63 |  | 63 |  | 69 |  | 69 |  |  | 69 | 69 |  |
+|  | Destination | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement |  | Intervention | Intervention |  | Investissement | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 114 | - Immobilier CONSOLIDATION DES EMPLOIS | 5 075 DE L’OPÉRATEUR |  |  | 27 015 |  |  |  |  |  | 181 897 |  | 213 987 |
+|  |  |  | Réalisation | 2012 | (1) | LFI 2013 (2) |  |  |  | PLF 2014 |  |  |  |
+|  |  |  | ETP | ETPT |  |  | ETP | ETPT |  |  | ETP | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  |  | 63 |  | 63 |  | 69 |  | 69 |  | 69 | 69 |  |
+| - sous plafond |  |  | 63 |  | 63 |  | 69 |  | 69 |  | 69 | 69 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. CAMPUS FRANCE - AGENCE DE PROMOTION DES FORMATIONS ET DES ÉCHANGES ÉDUCATIFS ET SCIENTIFIQUES (EGIDE + CAMPUS FRANCE)
@@ -12995,9 +12995,9 @@ Génération CPER 2007-2013
 <!-- tableau id=p366-t170 pages=366 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-|  |  | 1 413 022 207 | 1 413 022 207 |  | 0 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+|  |  | 1 413 022 207 | 1 413 022 207 | 0 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -15050,9 +15050,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p436-t170 pages=436 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-| 527 455 880 |  | 1 625 041 177 | 1 586 576 330 |  | 552 293 904 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+| 527 455 880 |  | 1 625 041 177 | 1 586 576 330 | 552 293 904 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -17482,9 +17482,9 @@ Les écoles des mines ont été autorisées à contractualiser 15 M€ dans le c
 <!-- tableau id=p510-t170 pages=510 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-| 1 057 408 104 |  | 851 313 664 | 905 859 384 |  | 1 002 862 384 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+| 1 057 408 104 |  | 851 313 664 | 905 859 384 | 1 002 862 384 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -19045,12 +19045,12 @@ Les financements, AE et CP,  sont du Titre 3. L’action ne recourt pas aux tran
 <!-- tableau id=p552-t486 pages=552 -->
 ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
-| Description | Engagements (€) › Eng restant à payer à fin 2012 | Engagements (€) › Eng 2013 | Engagements (€) › Eng 2014 | Paiements (€) | Paiements (€) | Paiements (€) | Paiements (€) | Paiements (€) | Paiements (€) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Recherche duale |  | 18 021 634 |  | 18 021 634 |  |  |  |  | 18 021 634 |
-|  |  |  | 18 137 844 |  | 18 137 844 |  |  |  | 18 137 844 |
-| Total |  | 18 021 634 | 18 137 844 | 18 021 634 | 18 137 844 |  |  |  | 36 159 478 |
-| Somme des Engagements : |  |  | 36 159 478 | Somme des Paiements : |  |  |  |  | 36 159 478 |
+| Description | Engagements (€) › Eng restant à payer à fin 2012 | Engagements (€) › Eng 2013 | Engagements (€) › Eng 2014 | Paiements (€) | Paiements (€) | Paiements (€) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Recherche duale |  | 18 021 634 |  | 18 021 634 |  | 18 021 634 |
+|  |  |  | 18 137 844 |  | 18 137 844 | 18 137 844 |
+| Total |  | 18 021 634 | 18 137 844 | 18 021 634 | 18 137 844 | 36 159 478 |
+| Somme des Engagements : |  |  | 36 159 478 | Somme des Paiements : |  | 36 159 478 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -20004,17 +20004,17 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p584-t339 pages=584 unite="(En milliers d’euros)" -->
 Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination |  | Personnel |  | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement |  | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| total CONSOLIDATION DES EMPLOIS |  | 71 090 57 DE L’OPÉRATEUR |  |  |  | 638 |  |  |  |  | 20 461 |  |  | 149 189 |
-|  |  |  | Réalisation |  | 2012 (1) |  | LFI 2013 (2) |  |  |  | PLF 2014 |  |  |  |
-|  |  |  | ETP |  | ETPT |  |  | ETP | ETPT |  | ETP | ETPT |  |  |
-| Emplois rémunérés par l'opérateur : |  |  | 1 121 |  |  |  |  | 1 155 |  |  | 1 126 |  |  |  |
-| › - sous plafond |  |  | 1 118 |  |  |  |  | 1 151 |  |  | 1 121 |  |  |  |
-| › - hors plafond |  |  |  | 3 |  |  |  | 4 |  |  | 5 |  |  |  |
-| dont contrats aidés |  |  |  |  |  |  |  | 4 |  |  | 5 |  |  |  |
-| Autres emplois en fonction dans l’opérateur | : |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| › - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
+| Destination |  | Personnel |  | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| total CONSOLIDATION DES EMPLOIS |  | 71 090 57 DE L’OPÉRATEUR |  |  |  | 638 |  |  |  | 20 461 |  | 149 189 |
+|  |  |  | Réalisation |  | 2012 (1) |  | LFI 2013 (2) |  |  | PLF 2014 |  |  |
+|  |  |  | ETP |  | ETPT |  |  | ETP | ETPT | ETP | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  |  | 1 121 |  |  |  |  | 1 155 |  | 1 126 |  |  |
+| › - sous plafond |  |  | 1 118 |  |  |  |  | 1 151 |  | 1 121 |  |  |
+| › - hors plafond |  |  |  | 3 |  |  |  | 4 |  | 5 |  |  |
+| dont contrats aidés |  |  |  |  |  |  |  | 4 |  | 5 |  |  |
+| Autres emplois en fonction dans l’opérateur | : |  |  |  |  | 1 |  |  |  |  |  |  |
+| › - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 1 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. L’évolution entre la LFI 2013 et le PLF 2014 s'explique par une baisse de 30 ETP correspondant à une répartition par le ministère de la culture des emplois entre opérateurs rattachés à sa tutelle dans un contexte de maîtrise de l'emploi public.
@@ -20738,9 +20738,9 @@ La dotation permettra le soutien au financement de 22 bourses de thèses en acco
 <!-- tableau id=p606-t170 pages=606 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-| 8 595 690 |  | 207 403 667 | 120 443 667 |  | 3 402 863 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+| 8 595 690 |  | 207 403 667 | 120 443 667 | 3 402 863 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -21241,16 +21241,16 @@ Les ressources de l'État indiquées dans les budgets prévisionnels tiennent co
 <!-- tableau id=p620-t298 pages=620 unite="(En milliers d’euros)" -->
 Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination |  | Personnel | Personnel | Personnel | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | CONSOLIDATION DES EMPLOIS |  | 55 913 90 723 DE L’OPÉRATEUR |  |  |  |  |  |  | 9 191 |  |  | 28 967 |  | 184 794 |
-|  |  |  |  | Réalisation |  |  | 2012 (1) | LFI 2013 (2) |  |  |  | PLF 2014 |  |  |  |
-|  |  |  |  |  | ETP |  | ETPT |  | ETP | ETPT |  |  | ETP | ETPT |  |
-| › Emplois rémunérés par l'opérateur : |  |  |  |  | 1 | 463 |  |  | 1 255 |  |  |  | 1 463 |  |  |
-| ›› - sous plafond |  |  |  |  |  | 929 |  |  | 929 |  |  |  | 929 |  |  |
-| ›› - hors plafond |  |  |  |  |  | 534 |  |  | 326 |  |  |  | 534 |  |  |
-| › Autres emplois en fonction dans l’opérateur |  | : |  |  |  |  | 2 652 |  |  | 2 652 |  |  |  | 2 672 |  |
-| ›› - rémunérés par l'État par ce programme |  |  |  |  |  |  | 2 652 |  |  | 2 652 |  |  |  | 2 672 |  |
+|  | Destination |  | Personnel | Personnel | Personnel | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | CONSOLIDATION DES EMPLOIS |  | 55 913 90 723 DE L’OPÉRATEUR |  |  |  |  |  |  | 9 191 |  | 28 967 |  | 184 794 |
+|  |  |  |  | Réalisation |  |  | 2012 (1) | LFI 2013 (2) |  |  | PLF 2014 |  |  |  |
+|  |  |  |  |  | ETP |  | ETPT |  | ETP | ETPT |  | ETP | ETPT |  |
+| › Emplois rémunérés par l'opérateur : |  |  |  |  | 1 | 463 |  |  | 1 255 |  |  | 1 463 |  |  |
+| ›› - sous plafond |  |  |  |  |  | 929 |  |  | 929 |  |  | 929 |  |  |
+| ›› - hors plafond |  |  |  |  |  | 534 |  |  | 326 |  |  | 534 |  |  |
+| › Autres emplois en fonction dans l’opérateur |  | : |  |  |  |  | 2 652 |  |  | 2 652 |  |  | 2 672 |  |
+| ›› - rémunérés par l'État par ce programme |  |  |  |  |  |  | 2 652 |  |  | 2 652 |  |  | 2 672 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. INRA - INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE

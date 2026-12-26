@@ -2484,25 +2484,25 @@ L’aide sociale départementale représente un montant global de 39 Md€ en 20
 <!-- tableau id=p133-t342 pages=133 -->
 Tableau n° 16 : dépenses brutes d’aide sociale départementale, de 2001 à 2016 (en M€)
 
-| En M€ courants | 2001 | 2005 | 2010 |  | 2015 | 2016 | 2016 | Évolution (%) › 2015 / › 2016 | Évolution (%) |  | Évolution (%) › 2005 / › 2016 |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Insertion (RSA, RMI et RSO), dont : Dépenses d’allocation Dépenses d’insertion | 745 | 6 749 |  | 8 550 |  |  | 11 468 |  | 11 777 |  |  | 3 % |  | 74 % |
-| + | - | 5 865 |  | 7 394 |  |  | 10 414 |  | 10 739 |  |  | 3 % |  | 83 % |
-| + | 745 | 885 |  | 1 155 |  |  | 1 053 |  | 1 038 |  |  | - 1 % |  | 17 % |
-| Aide sociale aux personnes âgées, dont : APA ASH en établissement et famille d’accueil | 2 625 | 6 182 |  | 7 804 |  |  | 8 209 |  | 8 316 |  |  | 1 % |  | 35 % |
-| + | - | 4 043 |  | 5 296 |  |  | 5 622 |  | 5 784 |  |  | 3 % |  | 43 % |
-| + | 1 759 | 1 866 |  | 2 221 |  |  | 2 304 |  | 2 237 |  |  | - 3 % |  | 20 % |
-| Aide sociale aux |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| personnes handicapées, | 3 110 | 4 136 |  |  | 6 417 |  | 7 905 |  |  | 8 115 |  |  | 3 % | 96 % |
-| dont : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ACTP | 697 | 753 |  |  | 559 |  | 447 |  |  | 429 |  |  | - 4 % | - 43 % |
-| PCH | - | - |  |  | 1 094 |  | 1 724 |  |  | 1 836 |  |  | 6 % | - |
-| Accueil et hébergement en établissement | 2 271 | 3 070 |  |  | 4 142 |  | 4 975 |  |  | 5 077 |  |  | 2 % | 65 % |
-| ASE, dont : Enfants accueillis à l’ASE Actions éducatives | 4 591 | 5 459 |  | 6 841 |  |  | 7 741 |  | 7 779 |  |  | 0 % |  | 43 % |
-| + | 3 154 | 4 185 |  | 5 251 |  |  | 6 067 |  | 6 112 |  |  | 1 % |  | 46 % |
-| + | 270 | 355 |  | 408 |  |  | 465 |  | 461 |  |  | - 1 % |  | 30 % |
-| Fonctionnement | 1 747 | 2 342 |  |  | 3 156 |  | 3 374 |  | 3 339 |  |  |  | - 1 % | 43 % |
-| Total | 12 817 | 24 869 |  |  | 32 767 |  | 38 696 |  | 39 326 |  |  |  | 2 % | 58 % |
+| En M€ courants | 2001 | 2005 | 2010 |  | 2015 | 2016 | Évolution (%) › 2015 / › 2016 | Évolution (%) |  | Évolution (%) › 2005 / › 2016 |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Insertion (RSA, RMI et RSO), dont : Dépenses d’allocation Dépenses d’insertion | 745 | 6 749 |  | 8 550 |  | 11 468 |  | 11 777 |  |  | 3 % |  | 74 % |
+| + | - | 5 865 |  | 7 394 |  | 10 414 |  | 10 739 |  |  | 3 % |  | 83 % |
+| + | 745 | 885 |  | 1 155 |  | 1 053 |  | 1 038 |  |  | - 1 % |  | 17 % |
+| Aide sociale aux personnes âgées, dont : APA ASH en établissement et famille d’accueil | 2 625 | 6 182 |  | 7 804 |  | 8 209 |  | 8 316 |  |  | 1 % |  | 35 % |
+| + | - | 4 043 |  | 5 296 |  | 5 622 |  | 5 784 |  |  | 3 % |  | 43 % |
+| + | 1 759 | 1 866 |  | 2 221 |  | 2 304 |  | 2 237 |  |  | - 3 % |  | 20 % |
+| Aide sociale aux |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| personnes handicapées, | 3 110 | 4 136 |  |  | 6 417 | 7 905 |  |  | 8 115 |  |  | 3 % | 96 % |
+| dont : |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ACTP | 697 | 753 |  |  | 559 | 447 |  |  | 429 |  |  | - 4 % | - 43 % |
+| PCH | - | - |  |  | 1 094 | 1 724 |  |  | 1 836 |  |  | 6 % | - |
+| Accueil et hébergement en établissement | 2 271 | 3 070 |  |  | 4 142 | 4 975 |  |  | 5 077 |  |  | 2 % | 65 % |
+| ASE, dont : Enfants accueillis à l’ASE Actions éducatives | 4 591 | 5 459 |  | 6 841 |  | 7 741 |  | 7 779 |  |  | 0 % |  | 43 % |
+| + | 3 154 | 4 185 |  | 5 251 |  | 6 067 |  | 6 112 |  |  | 1 % |  | 46 % |
+| + | 270 | 355 |  | 408 |  | 465 |  | 461 |  |  | - 1 % |  | 30 % |
+| Fonctionnement | 1 747 | 2 342 |  |  | 3 156 | 3 374 |  | 3 339 |  |  |  | - 1 % | 43 % |
+| Total | 12 817 | 24 869 |  |  | 32 767 | 38 696 |  | 39 326 |  |  |  | 2 % | 58 % |
 <!-- /tableau -->
 
 Source : DREES, L’aide et l’action sociale en France, édition 2018. Les dépenses incluent les financements reçus par les départements de la CNSA pour la PCH.
@@ -2683,31 +2683,31 @@ Entre 1967 et 1980, les Pays-Bas ont connu une période d’augmentation excepti
 <!-- tableau id=p142-t262 pages=142 -->
 Tableau n° 19 : principales caractéristiques des allocataires de l’AAH (2017)
 
-| Caractéristiques | AAH-1 | Allocataires de l'AAH | Allocataires de l'AAH › AAH-2 | Allocataires de l'AAH › AAH-2 | Allocataires de l'AAH › Ensemble | Allocataires de l'AAH › Ensemble | Ensemble de la population âgée de 20 ans |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | ou plus |
-| Effectifs (en nombre) |  | 639 700 |  | 523 100 | 1 163 1001 |  | 49 258 000 |
-| Sexe |  |  |  |  |  |  |  |
-| › Femme |  | 48 % |  | 49 % |  | 48 % | 52 % |
-| › Homme |  | 52 % |  | 51 % |  | 52 % | 48 % |
-| Âge |  |  |  |  |  | 0 % | 0 % |
-| › 20 à 29 ans |  | 11 % |  | 15 % |  | 13 % | 15 % |
-| › 30 à 39 ans |  | 16 % |  | 18 % |  | 17 % | 16 % |
-| › 40 à 49 ans |  | 24 % |  | 25 % |  | 25 % | 18 % |
-| › 50 à 59 ans |  | 31 % |  | 34 % |  | 32 % | 18 % |
-| › 60 ans ou plus |  | 18 % |  | 8 % |  | 13 % | 33 % |
-| Situation familiale2 |  |  |  |  |  |  |  |
-| › Seul sans enfant |  | 76 % |  | 66 % |  | 72 % | 22 % |
-| › Seul avec enfant(s) |  | 4 % |  | 8 % |  | 6 % | 8 % |
-| › Couple sans enfant |  | 13 % |  | 14 % |  | 13 % | 32 % |
-| › Couple avec enfant(s) |  | 7 % |  | 12 % |  | 9 % | 38 % |
-| Taux de perception de l’AAH |  |  |  |  |  |  |  |
-| › Taux plein |  | 61 % |  | 61 % |  | 61 % | - |
-| › Taux réduit |  | 39 % |  | 39 % |  | 39 % | - |
-| Compléments d’AAH |  |  |  | Non éligibles |  | 14 % | - |
-| › Allocataires avec la majoration pour la vie autonome |  | 25 % |  | Non éligibles |  | 6 % | - |
-| › Allocataires avec le complément de ressources |  | 11 % |  |  |  |  |  |
-| Inscrits à Pôle emploi |  | 6 % |  | 19 % |  | 12 % | - |
+| Caractéristiques | AAH-1 | Allocataires de l'AAH | Allocataires de l'AAH › AAH-2 | Allocataires de l'AAH › Ensemble | Allocataires de l'AAH › Ensemble | Ensemble de la population âgée de 20 ans |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | ou plus |
+| Effectifs (en nombre) |  | 639 700 | 523 100 | 1 163 1001 |  | 49 258 000 |
+| Sexe |  |  |  |  |  |  |
+| › Femme |  | 48 % | 49 % |  | 48 % | 52 % |
+| › Homme |  | 52 % | 51 % |  | 52 % | 48 % |
+| Âge |  |  |  |  | 0 % | 0 % |
+| › 20 à 29 ans |  | 11 % | 15 % |  | 13 % | 15 % |
+| › 30 à 39 ans |  | 16 % | 18 % |  | 17 % | 16 % |
+| › 40 à 49 ans |  | 24 % | 25 % |  | 25 % | 18 % |
+| › 50 à 59 ans |  | 31 % | 34 % |  | 32 % | 18 % |
+| › 60 ans ou plus |  | 18 % | 8 % |  | 13 % | 33 % |
+| Situation familiale2 |  |  |  |  |  |  |
+| › Seul sans enfant |  | 76 % | 66 % |  | 72 % | 22 % |
+| › Seul avec enfant(s) |  | 4 % | 8 % |  | 6 % | 8 % |
+| › Couple sans enfant |  | 13 % | 14 % |  | 13 % | 32 % |
+| › Couple avec enfant(s) |  | 7 % | 12 % |  | 9 % | 38 % |
+| Taux de perception de l’AAH |  |  |  |  |  |  |
+| › Taux plein |  | 61 % | 61 % |  | 61 % | - |
+| › Taux réduit |  | 39 % | 39 % |  | 39 % | - |
+| Compléments d’AAH |  |  | Non éligibles |  | 14 % | - |
+| › Allocataires avec la majoration pour la vie autonome |  | 25 % | Non éligibles |  | 6 % | - |
+| › Allocataires avec le complément de ressources |  | 11 % |  |  |  |  |
+| Inscrits à Pôle emploi |  | 6 % | 19 % |  | 12 % | - |
 <!-- /tableau -->
 
 Source : DREES, minima sociaux et prestations sociales, 2019

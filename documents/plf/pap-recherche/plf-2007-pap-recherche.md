@@ -11558,15 +11558,15 @@ Ces activités ont trait, notamment, à :
 Dans le domaine de la lutte contre les risques de prolifération nucléaire, l’adoption du nouveau règlement EURATOM, et l’entrée en vigueur du protocole additionnel au Traité de non prolifération impliquent un accroissement de cette activité et le développement d’outils nouveaux. La prochaine signature de l’amendement à la Convention internationale sur la Protection Physique des Matières Nucléaires et le renforcement en 2005 du jeu des menaces de référence à prendre en compte en France dans les études de sécurité et les plans particuliers de protection justifient les moyens de l’expertise de l’IRSN pour répondre aux demandes des pouvoirs publics dans les domaines de la prévention, de la détection, et de la réponse aux actions malveillantes.
 
 <!-- tableau id=p402-t353 pages=402 -->
-| Action 3* |  | AE 2007 | AE 2007 | CP 2007 |
-| --- | --- | --- | --- | --- |
-| Sous-action n°3.1 Recherche et missions de service public |  |  | 138 012 000 | 138 012 000 |
-| Sous-action n°3.2 Appui technique aux pouvoirs publics |  |  | 16 255 000 | 16 255 000 |
-| Sous-action n°3.3 Appui à l’autorité de sûreté nucléaire |  |  | 65 000 000 | 65 000 000 |
-| Sous-action n°3.4 Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires et protection contre la malveillance |  |  | 17 512 400 | 17 512 400 |
-|  | Total |  | 236 779 400 | 236 779 400 |
-| AE 2007 CP 2007 | CP 2007 sur AE antérieures |  | CP 2007 sur AE nouvelles |  |
-| › 236 779 400 236 779 400 |  |  |  | 236 779 400 |
+| Action 3* |  | AE 2007 | CP 2007 |
+| --- | --- | --- | --- |
+| Sous-action n°3.1 Recherche et missions de service public |  | 138 012 000 | 138 012 000 |
+| Sous-action n°3.2 Appui technique aux pouvoirs publics |  | 16 255 000 | 16 255 000 |
+| Sous-action n°3.3 Appui à l’autorité de sûreté nucléaire |  | 65 000 000 | 65 000 000 |
+| Sous-action n°3.4 Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires et protection contre la malveillance |  | 17 512 400 | 17 512 400 |
+|  | Total | 236 779 400 | 236 779 400 |
+| AE 2007 CP 2007 | CP 2007 sur AE antérieures | CP 2007 sur AE nouvelles |  |
+| › 236 779 400 236 779 400 |  |  | 236 779 400 |
 <!-- /tableau -->
 
 #### ACTION n° 04 : Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie
@@ -11751,15 +11751,15 @@ L'Institut de radioprotection et de sûreté nucléaire (IRSN) est un établisse
 <!-- tableau id=p409-t154 pages=409 -->
 Opérateur financé par un seul programme :
 
-| Programme ou action intéressé / nature de la dépense | Exécution 2005 › Autorisations d’engagement |  | Exécution 2005 › Crédits de paiement |  | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | LFI 2006 › Crédits de paiement |  | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 03 : Evaluation et prévention des risques nucléaires |  | 236 779 400 |  | 236 779 400 | 236 779 400 |  |  | 236 779 400 | 236 779 400 |  | 236 779 400 |
-| Subventions pour charges de service public |  | 236 779 400 |  | 236 779 400 | 236 779 400 |  |  | 236 779 400 | 236 779 400 |  | 236 779 400 |
-| Totaux |  | 236 779 400 |  | 236 779 400 | 236 779 400 |  |  | 236 779 400 | 236 779 400 |  | 236 779 400 |
-| Budget de l’opérateur |  |  |  |  |  |  |  |  |  |  |  |
-| Budget prévisionnel 2006 |  |  | Ressources de l’opérateur |  |  |  |  |  |  |  |  |
-| (en milliers d’euros) |  |  | Subventions de l’Etat |  | Autres subventions et dotations |  | Ressources fiscales (1) |  | Ressources propres et autres (2) | Total (HT) |  |
-| Total |  |  |  | 236 779 |  |  |  | 4 000 | 50 352 |  | 291 131 |
+| Programme ou action intéressé / nature de la dépense | Exécution 2005 › Autorisations d’engagement |  | Exécution 2005 › Crédits de paiement |  | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement |  | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 03 : Evaluation et prévention des risques nucléaires |  | 236 779 400 |  | 236 779 400 | 236 779 400 |  | 236 779 400 | 236 779 400 |  | 236 779 400 |
+| Subventions pour charges de service public |  | 236 779 400 |  | 236 779 400 | 236 779 400 |  | 236 779 400 | 236 779 400 |  | 236 779 400 |
+| Totaux |  | 236 779 400 |  | 236 779 400 | 236 779 400 |  | 236 779 400 | 236 779 400 |  | 236 779 400 |
+| Budget de l’opérateur |  |  |  |  |  |  |  |  |  |  |
+| Budget prévisionnel 2006 |  |  | Ressources de l’opérateur |  |  |  |  |  |  |  |
+| (en milliers d’euros) |  |  | Subventions de l’Etat |  | Autres subventions et dotations | Ressources fiscales (1) |  | Ressources propres et autres (2) | Total (HT) |  |
+| Total |  |  |  | 236 779 |  |  | 4 000 | 50 352 |  | 291 131 |
 <!-- /tableau -->
 
 (1) affectation partielle de la taxe sur les INB (2) Ces ressources incluent les participations aux contrats de recherche versées notamment par l'Union européenne Source : EPRD initial 2006 - Le budget de l'opérateur est établi HT.

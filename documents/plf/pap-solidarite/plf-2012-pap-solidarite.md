@@ -929,18 +929,18 @@ La prévision de recettes pour 2011 s’élève à 1160 M€ au lieu de 1068 M�
 La subvention État inscrite au programme 304 vient compléter les recettes de la contribution additionnelle 1,1 %. Elle s’élèvera à 528,8 M€ en 2012 et permettra l’équilibre du fonds en complément de la mobilisation d’une fraction de l’excédent constitué en 2011. Le tableau ci-dessous détaille les prévisions de recettes et dépenses du FNSA :
 
 <!-- tableau id=p039-t488 pages=39 -->
-| en M€ | en M€ | Prévision 2012 | Prévision 2012 |
-| --- | --- | --- | --- |
-|  | Dépenses |  | 1 975 |
-| RSA activité |  |  | 1 559 |
-| RSA jeunes |  |  | 69 |
-| RSA DOM + RSTA + Mayotte aide personnalisée de retour à l’emploi |  |  | 190 |
-| + |  |  | 98 |
-| frais de gestion |  |  | 59 |
-|  | Ressources |  | 1 975 |
-| contribution État (programme 304) |  |  | 528,8 |
-| contribution additionnelle de 1,1% produits financiers |  |  | 1 235 |
-| Prélèvement sur la trésorerie |  |  | 211 |
+| en M€ | en M€ | Prévision 2012 |
+| --- | --- | --- |
+|  | Dépenses | 1 975 |
+| RSA activité |  | 1 559 |
+| RSA jeunes |  | 69 |
+| RSA DOM + RSTA + Mayotte aide personnalisée de retour à l’emploi |  | 190 |
+| + |  | 98 |
+| frais de gestion |  | 59 |
+|  | Ressources | 1 975 |
+| contribution État (programme 304) |  | 528,8 |
+| contribution additionnelle de 1,1% produits financiers |  | 1 235 |
+| Prélèvement sur la trésorerie |  | 211 |
 <!-- /tableau -->
 
 <!-- p. 40 -->

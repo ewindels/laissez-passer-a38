@@ -694,13 +694,13 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p027-t213 pages=27 -->
 11 – Remboursements et restitutions liés à la mécanique de l'impôt
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 110 182 426 821 | 110 182 426 821 | 0 |  | 0 |
-| › Dépenses d’intervention | 110 182 426 821 | 110 182 426 821 | 0 |  | 0 |
-| › Transferts aux ménages | 13 823 116 458 | 13 823 116 458 | 0 |  | 0 |
-| › Transferts aux entreprises | 96 359 310 363 | 96 359 310 363 | 0 |  | 0 |
-| Total | 110 182 426 821 | 110 182 426 821 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 110 182 426 821 | 110 182 426 821 | 0 | 0 |
+| › Dépenses d’intervention | 110 182 426 821 | 110 182 426 821 | 0 | 0 |
+| › Transferts aux ménages | 13 823 116 458 | 13 823 116 458 | 0 | 0 |
+| › Transferts aux entreprises | 96 359 310 363 | 96 359 310 363 | 0 | 0 |
+| Total | 110 182 426 821 | 110 182 426 821 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les dépenses relevant des modalités de prélèvement de l’impôt, telles que les restitutions de trop-versé par rapport à l’impôt effectivement dû. Plusieurs impôts peuvent impliquer des excédents de versement, et donc des dépenses au titre de l’action 11, qui est structurée en sous-actions retraçant chacune des dépenses au titre d’impôts ou de mécanismes différents.
@@ -777,14 +777,14 @@ En 2023, la dépense de la sous-action 11-06 s’élève à 0,5 Md€. Elle est 
 <!-- tableau id=p030-t172 pages=30 -->
 12 – Remboursements et dégrèvements liées à des politiques publiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 18 821 030 379 | 18 821 030 379 | 0 |  | 0 |
-| › Dépenses d’intervention | 18 821 030 379 | 18 821 030 379 | 0 |  | 0 |
-| › Transferts aux ménages | 7 981 000 000 | 7 981 000 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 8 449 797 814 | 8 449 797 814 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 390 232 565 | 2 390 232 565 | 0 |  | 0 |
-| Total | 18 821 030 379 | 18 821 030 379 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 18 821 030 379 | 18 821 030 379 | 0 | 0 |
+| › Dépenses d’intervention | 18 821 030 379 | 18 821 030 379 | 0 | 0 |
+| › Transferts aux ménages | 7 981 000 000 | 7 981 000 000 | 0 | 0 |
+| › Transferts aux entreprises | 8 449 797 814 | 8 449 797 814 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 390 232 565 | 2 390 232 565 | 0 | 0 |
+| Total | 18 821 030 379 | 18 821 030 379 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits d’impôt et autres mécanismes incitatifs de nature fiscale mis en place par l’État dans la poursuite de politiques publiques diverses.
@@ -873,15 +873,15 @@ Cette sous-action correspond à des transferts aux organismes sociaux. Elle comp
 <!-- tableau id=p032-t667 pages=32 -->
 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 13 738 513 644 | 13 738 513 644 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 657 999 724 | 3 657 999 724 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 657 999 724 | 3 657 999 724 | 0 |  | 0 |
-| › Dépenses d’intervention | 10 080 513 920 | 10 080 513 920 | 0 |  | 0 |
-| › Transferts aux ménages | 3 400 000 000 | 3 400 000 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 6 680 513 920 | 6 680 513 920 | 0 |  | 0 |
-| Total | 13 738 513 644 | 13 738 513 644 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 13 738 513 644 | 13 738 513 644 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 657 999 724 | 3 657 999 724 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 657 999 724 | 3 657 999 724 | 0 | 0 |
+| › Dépenses d’intervention | 10 080 513 920 | 10 080 513 920 | 0 | 0 |
+| › Transferts aux ménages | 3 400 000 000 | 3 400 000 000 | 0 | 0 |
+| › Transferts aux entreprises | 6 680 513 920 | 6 680 513 920 | 0 | 0 |
+| Total | 13 738 513 644 | 13 738 513 644 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1280,12 +1280,12 @@ La dépense 2025 est elle-aussi attendue à 1,4 Md€, avec 1,1 Md€ de plafonn
 <!-- tableau id=p046-t313 pages=46 -->
 02 – Taxes foncières
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 069 000 000 | 2 069 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 069 000 000 | 2 069 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 2 069 000 000 | 2 069 000 000 | 0 |  | 0 |
-| Total | 2 069 000 000 | 2 069 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 069 000 000 | 2 069 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 2 069 000 000 | 2 069 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 2 069 000 000 | 2 069 000 000 | 0 | 0 |
+| Total | 2 069 000 000 | 2 069 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION
@@ -1303,12 +1303,12 @@ La dépense de l’action 02 s’est élevée à 2,1 Md€ en 2023. Relativement
 <!-- tableau id=p046-t697 pages=46 -->
 03 – Taxe d'habitation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 441 000 000 | 441 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 441 000 000 | 441 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 441 000 000 | 441 000 000 | 0 |  | 0 |
-| Total | 441 000 000 | 441 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 441 000 000 | 441 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 441 000 000 | 441 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 441 000 000 | 441 000 000 | 0 | 0 |
+| Total | 441 000 000 | 441 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1331,12 +1331,12 @@ Ainsi, la dépense de l’action 03 passerait de 0,7 Md€ en 2023 à 1,2 Md€ 
 <!-- tableau id=p047-t438 pages=47 -->
 04 – Admission en non valeur d'impôts locaux
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 466 825 000 | 466 825 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 466 825 000 | 466 825 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 466 825 000 | 466 825 000 | 0 |  | 0 |
-| Total | 466 825 000 | 466 825 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 466 825 000 | 466 825 000 | 0 | 0 |
+| › Dépenses d’intervention | 466 825 000 | 466 825 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 466 825 000 | 466 825 000 | 0 | 0 |
+| Total | 466 825 000 | 466 825 000 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION

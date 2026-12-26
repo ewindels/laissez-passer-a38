@@ -530,45 +530,45 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 <!-- entete-page: – 20 – -->
 
 <!-- tableau id=p020-t080 pages=20 -->
-| Désignation des produits (numéros du tarif des douanes) | Indice d’identification | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 | Tarif (en euros) › À compter de 2022 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ---sous condition d’emploi ; | 31 bis | 100 kg nets | 15,90 | 19,01 | 22,11 | 25,22 |  |  | 28,32 |
-| ---autres ; | 31 ter | 100 kg nets | 20,71 | 23,82 | 26,92 | 30,03 |  |  | 33,13 |
-| -- destinés à être utilisés pour d’autres usages que comme carburant (y compris le mélange spécial de butane et de propane dans lequel le butane représente au moins 50 % en poids). | 32 | 100 kg nets | 6,63 | 13,25 | 19,9 | 26,5 |  |  | 33,13 |
-| 2711-14 Éthylène, propylène, butylène et butadiène. | 33 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |  |
-| 2711-19 Autres gaz de pétrole liquéfiés : |  |  |  |  |  |  |  |  |  |
-| --destinés à être utilisés comme carburant : |  |  |  |  |  |  |  |  |  |
-| › ---sous condition d’emploi ; | 33 bis | 100 kg nets | 15,90 | 19,01 | 22,11 |  | 25,22 |  | 28,32 |
-| › ---autres. | 34 | 100 kg nets | 20,71 | 23,82 | 26,92 |  | 30,03 |  | 33,13 |
-| › 2711-21 Gaz naturel à l’état gazeux : |  |  |  |  |  |  |  |  |  |
-| › --destiné à être utilisé comme carburant ; | 36 | 100 m³ | 5,80 | 5,80 | 5,80 |  | 5,80 |  | 5,80 |
-| › --destiné, sous condition d’emploi, à alimenter des moteurs stationnaires, y compris dans le cadre d’essais. | 36 bis | 100 m³ | 9,50 | 11,72 | 13,93 |  | 16,15 |  | 18,36 |
-| › 2711-29 Autres gaz de pétrole et autres hydrocarbures présentés à l’état gazeux : |  |  |  |  |  |  |  |  |  |
-| › --destinés à être utilisés comme carburant ; | 38 bis | Taxe intérieure de consommation applicable aux produits mentionnés aux indices 36 et 36 bis, selon qu’ils sont ou non utilisés sous condition d’emploi |  |  |  |  |  |  |  |
-| › --destinés à d’autres usages, autres que le biogaz et le biométhane mentionnés au code NC 2711-29. | 39 | Exemption |  |  |  |  |  |  |  |
-| › 2712-10 Vaseline. | 40 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |  |
-| › 2712-20 Paraffine contenant en poids moins de 0,75 % d’huile. | 41 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |  |
-| › Ex 2712-90 Paraffine (autre que celle mentionnée au 2712-20), cires de pétrole et résidus paraffineux, même colorés. | 42 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |  |
-| › 2713-20 Bitumes de pétrole. | 46 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |  |
-| › 2713-90 Autres résidus des huiles de pétrole ou de minéraux bitumineux. | 46 bis | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |  |
-| › 2715-00 Mélanges bitumeux à base d’asphalte ou de bitume naturel, de bitume de pétrole, de goudrons minéraux ou de brai de goudron minéral. | 47 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |  |
+| Désignation des produits (numéros du tarif des douanes) | Indice d’identification | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ---sous condition d’emploi ; | 31 bis | 100 kg nets | 15,90 | 19,01 | 22,11 | 25,22 |  | 28,32 |
+| ---autres ; | 31 ter | 100 kg nets | 20,71 | 23,82 | 26,92 | 30,03 |  | 33,13 |
+| -- destinés à être utilisés pour d’autres usages que comme carburant (y compris le mélange spécial de butane et de propane dans lequel le butane représente au moins 50 % en poids). | 32 | 100 kg nets | 6,63 | 13,25 | 19,9 | 26,5 |  | 33,13 |
+| 2711-14 Éthylène, propylène, butylène et butadiène. | 33 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
+| 2711-19 Autres gaz de pétrole liquéfiés : |  |  |  |  |  |  |  |  |
+| --destinés à être utilisés comme carburant : |  |  |  |  |  |  |  |  |
+| › ---sous condition d’emploi ; | 33 bis | 100 kg nets | 15,90 | 19,01 | 22,11 |  | 25,22 | 28,32 |
+| › ---autres. | 34 | 100 kg nets | 20,71 | 23,82 | 26,92 |  | 30,03 | 33,13 |
+| › 2711-21 Gaz naturel à l’état gazeux : |  |  |  |  |  |  |  |  |
+| › --destiné à être utilisé comme carburant ; | 36 | 100 m³ | 5,80 | 5,80 | 5,80 |  | 5,80 | 5,80 |
+| › --destiné, sous condition d’emploi, à alimenter des moteurs stationnaires, y compris dans le cadre d’essais. | 36 bis | 100 m³ | 9,50 | 11,72 | 13,93 |  | 16,15 | 18,36 |
+| › 2711-29 Autres gaz de pétrole et autres hydrocarbures présentés à l’état gazeux : |  |  |  |  |  |  |  |  |
+| › --destinés à être utilisés comme carburant ; | 38 bis | Taxe intérieure de consommation applicable aux produits mentionnés aux indices 36 et 36 bis, selon qu’ils sont ou non utilisés sous condition d’emploi |  |  |  |  |  |  |
+| › --destinés à d’autres usages, autres que le biogaz et le biométhane mentionnés au code NC 2711-29. | 39 | Exemption |  |  |  |  |  |  |
+| › 2712-10 Vaseline. | 40 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
+| › 2712-20 Paraffine contenant en poids moins de 0,75 % d’huile. | 41 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
+| › Ex 2712-90 Paraffine (autre que celle mentionnée au 2712-20), cires de pétrole et résidus paraffineux, même colorés. | 42 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
+| › 2713-20 Bitumes de pétrole. | 46 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
+| › 2713-90 Autres résidus des huiles de pétrole ou de minéraux bitumineux. | 46 bis | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
+| › 2715-00 Mélanges bitumeux à base d’asphalte ou de bitume naturel, de bitume de pétrole, de goudrons minéraux ou de brai de goudron minéral. | 47 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: – 21 – -->
 
 <!-- tableau id=p021-t080 pages=21 -->
-| Désignation des produits (numéros du tarif des douanes) | Indice d’identification | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 | Tarif (en euros) › À compter de 2022 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3403-11 Préparations pour le traitement des matières textiles, du cuir, des pelleteries ou d’autres matières, contenant moins de 70 % en poids d’huiles de pétrole ou de minéraux bitumeux. | 48 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
-| Ex 3403-19 Préparations lubrifiantes contenant moins de 70 % en poids d’huiles de pétrole ou de minéraux bitumeux. | 49 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
-| 3811-21 Additifs pour huiles lubrifiantes contenant des huiles de pétrole ou de minéraux bitumeux. | 51 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |  |
-| Ex 3824-90-97 Émulsion d’eau dans du gazole stabilisée par des agents tensio-actifs, dont la teneur en eau est égale ou supérieure à 7 % en volume sans dépasser 20 % en volume, destinée à être utilisée comme carburant : |  |  |  |  |  |  |  |  |
-| --sous condition d’emploi ; | 52 | Hectolitre | 10,33 | 12,61 | 14,89 | 17,16 |  | 19,44 |
-| --autres. | 53 | Hectolitre | 36,94 | 39,22 | 41,50 | 43,77 |  | 46,05 |
-| Ex 3824-90-97 Superéthanol E 85 destiné à être utilisé comme carburant. | 55 | Hectolitre | 11,83 | 13,61 | 15,39 | 17,17 |  | 18,95 |
-| Ex 2207-20 Carburant constitué d’un mélange d’au minimum 90 % d’alcool éthylique d’origine agricole, d’eau et d’additifs favorisant l’auto-inflammation et la lubrification, destiné à l’alimentation des moteurs thermiques à allumage par compression. | 56 | Hectolitre | 6,43 | 7,93 | 9,43 | 10,93 |  | 12,43 |
-| Ex 3826 Carburant constitué à 100 % d’esters méthyliques d’acides gras (B100). | 57 | Hectolitre | 11,83 | 13,31 | 15,39 | 17,17 |  | 18,95 |
+| Désignation des produits (numéros du tarif des douanes) | Indice d’identification | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3403-11 Préparations pour le traitement des matières textiles, du cuir, des pelleteries ou d’autres matières, contenant moins de 70 % en poids d’huiles de pétrole ou de minéraux bitumeux. | 48 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |
+| Ex 3403-19 Préparations lubrifiantes contenant moins de 70 % en poids d’huiles de pétrole ou de minéraux bitumeux. | 49 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |
+| 3811-21 Additifs pour huiles lubrifiantes contenant des huiles de pétrole ou de minéraux bitumeux. | 51 | Taxe intérieure de consommation applicable conformément au 3 du présent article |  |  |  |  |  |
+| Ex 3824-90-97 Émulsion d’eau dans du gazole stabilisée par des agents tensio-actifs, dont la teneur en eau est égale ou supérieure à 7 % en volume sans dépasser 20 % en volume, destinée à être utilisée comme carburant : |  |  |  |  |  |  |  |
+| --sous condition d’emploi ; | 52 | Hectolitre | 10,33 | 12,61 | 14,89 | 17,16 | 19,44 |
+| --autres. | 53 | Hectolitre | 36,94 | 39,22 | 41,50 | 43,77 | 46,05 |
+| Ex 3824-90-97 Superéthanol E 85 destiné à être utilisé comme carburant. | 55 | Hectolitre | 11,83 | 13,61 | 15,39 | 17,17 | 18,95 |
+| Ex 2207-20 Carburant constitué d’un mélange d’au minimum 90 % d’alcool éthylique d’origine agricole, d’eau et d’additifs favorisant l’auto-inflammation et la lubrification, destiné à l’alimentation des moteurs thermiques à allumage par compression. | 56 | Hectolitre | 6,43 | 7,93 | 9,43 | 10,93 | 12,43 |
+| Ex 3826 Carburant constitué à 100 % d’esters méthyliques d’acides gras (B100). | 57 | Hectolitre | 11,83 | 13,31 | 15,39 | 17,17 | 18,95 |
 <!-- /tableau -->
 
 » ;

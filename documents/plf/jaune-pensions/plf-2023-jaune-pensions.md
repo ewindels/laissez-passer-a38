@@ -631,12 +631,12 @@ La valeur des engagements dépend de façon sensible du taux d’actualisation r
 <!-- tableau id=p018-t516 pages=18 -->
 Tableau 7 : Montants des engagements selon quatre hypothèses différentes de taux d’actualisation
 
-| En Milliards d’euros 2021 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
-| --- | --- | --- | --- | --- | --- |
-| Engagements au |  | -1,37% | 0,00 % | 1,00 % | 1,50 % |
-| › 31/12/2021 |  | 2 534 | 1 889 | 1 563 | 1 432 |
-| › dont retraités |  | 1 296 | 1 055 | 922 | 867 |
-| › dont actifs |  | 1 238 | 834 | 641 | 565 |
+| En Milliards d’euros 2021 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
+| --- | --- | --- | --- | --- |
+| Engagements au | -1,37% | 0,00 % | 1,00 % | 1,50 % |
+| › 31/12/2021 | 2 534 | 1 889 | 1 563 | 1 432 |
+| › dont retraités | 1 296 | 1 055 | 922 | 867 |
+| › dont actifs | 1 238 | 834 | 641 | 565 |
 <!-- /tableau -->
 
 Source : Paragraphe 25.1.1 de l’annexe au Compte général de l’État (CGE) 2021
@@ -720,12 +720,12 @@ La valeur des engagements dépend de façon sensible du taux d’actualisation r
 <!-- tableau id=p021-t175 pages=21 -->
 Tableaux 10 : Sensibilité des engagements et du besoin de financement aux taux d’actualisation
 
-| En Milliards d’euros 2021 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
-| --- | --- | --- | --- | --- | --- |
-| Engagements au |  | -1,37 % | 0,00 % | 1,00 % | 1,50 % |
-| › 31/12/2021 |  | 50,5 | 40,8 | 35,4 | 33,2 |
-| › dont retraités |  | 33,5 | 28,6 | 25,7 | 24,4 |
-| › dont actifs |  | 17,0 | 12,2 | 9,7 | 8,7 |
+| En Milliards d’euros 2021 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
+| --- | --- | --- | --- | --- |
+| Engagements au | -1,37 % | 0,00 % | 1,00 % | 1,50 % |
+| › 31/12/2021 | 50,5 | 40,8 | 35,4 | 33,2 |
+| › dont retraités | 33,5 | 28,6 | 25,7 | 24,4 |
+| › dont actifs | 17,0 | 12,2 | 9,7 | 8,7 |
 <!-- /tableau -->
 
 Source : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2021
@@ -872,29 +872,29 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 <!-- tableau id=p028-t227 pages=28 -->
 Tableau 13 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
 
-| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2001 |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2002 |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2003 |  |  |  |  |  | 26,50 % | 24,00 % | 15,50 % |
-| 2004 |  |  |  |  |  | 26,90 % | 24,00 % | 15,50 % |
-| 2005 |  |  |  |  |  | 27,30 % | 24,00 % | 15,50 % |
-| 2006 | 49,90 % |  | 0,30 % |  | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
-| 2007 | 50,74 % |  | 0,31 % |  | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
-| 2008 | 55,71 % |  | 0,31 % |  | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
-| 2009 | 60,14 % |  | 0,32 % |  | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
-| 2010 | 62,14 % |  | 0,33 % |  | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
-| 2011 | 65,39 % |  | 0,33 % |  | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
-| 2012 | 68,59 % |  | 0,33 % |  | 121,55 % | 27,30 % * | 33,00 % * | 15,60 % * |
-| 2013 | 71,78 %** |  | 0,32 % |  | 126,07 % | 28,85 % | 33,23 % | 15,70 % |
-| › 2014 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
-| › 2015 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
-| › 2016 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
-| › 2017 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| › 2018 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| › 2019 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
-| › 2020 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
-| 2021 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2001 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2002 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2003 |  |  |  | 26,50 % | 24,00 % | 15,50 % |
+| 2004 |  |  |  | 26,90 % | 24,00 % | 15,50 % |
+| 2005 |  |  |  | 27,30 % | 24,00 % | 15,50 % |
+| 2006 | 49,90 % | 0,30 % | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
+| 2007 | 50,74 % | 0,31 % | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
+| 2008 | 55,71 % | 0,31 % | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
+| 2009 | 60,14 % | 0,32 % | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
+| 2010 | 62,14 % | 0,33 % | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
+| 2011 | 65,39 % | 0,33 % | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
+| 2012 | 68,59 % | 0,33 % | 121,55 % | 27,30 % * | 33,00 % * | 15,60 % * |
+| 2013 | 71,78 %** | 0,32 % | 126,07 % | 28,85 % | 33,23 % | 15,70 % |
+| › 2014 | 74,28 % | 0,32 % | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
+| › 2015 | 74,28 % | 0,32 % | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
+| › 2016 | 74,28 % | 0,32 % | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
+| › 2017 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| › 2018 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| › 2019 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| › 2020 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| 2021 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
 
 * Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
 <!-- /tableau -->
@@ -1753,9 +1753,9 @@ Ce régime se caractérise notamment par la baisse progressive de l’effectif d
 <!-- tableau id=p050-t731 pages=50 -->
 Le FSPOEIE compte, au 31 décembre 2021, 365 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
-| Armées | Armées | Transition écologique | Anciens combattants | Intérieur | Intérieur | Industrie | Industrie | Economie et Finances | Autres | Autres |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 149 | 177 | 4 |  | 15 |  | 2 | 11 |  | 7 |
+| Armées | Transition écologique | Anciens combattants | Intérieur | Industrie | Economie et Finances | Autres |
+| --- | --- | --- | --- | --- | --- | --- |
+| 149 | 177 | 4 | 15 | 2 | 11 | 7 |
 <!-- /tableau -->
 
 [^54]: 54 Retenues à la charge des ouvriers et contribution des établissements employeurs 55 Le décret n° 2013-1290 du 27 décembre 2013 modifiant les taux de cotisations d’assurance vieillesse de divers régimes de sécurité sociale et des cotisations familiales
@@ -1858,16 +1858,16 @@ Les taux de cotisation applicables sont fonction de ces deux tranches et sont r�
 <!-- tableau id=p054-t111 pages=54 -->
 Tableau 24 : Taux de cotisation réels depuis 1992
 
-| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| du 01/01/1992 au 31/12/2010 |  |  | 2,25% |  |  | 3,38% |  | 5,95% |  |  | 11,55% |
-| › du 01/01/2011 au 31/12/2011 |  |  | 2,28% |  |  | 3,41% |  | 6,00% |  |  | 11,60% |
-| › du 01/01/2012 au 31/12/2012 |  |  | 2,35% |  |  | 3,53% |  | 6,10% |  |  | 11,70% |
-| › du 01/01/2013 au 31/12/2013 |  |  | 2,45% |  |  | 3,68% |  | 6,23% |  |  | 11,83% |
-| › du 01/01/2014 au 31/12/2014 |  |  | 2,54% |  |  | 3,80% |  | 6,38% |  |  | 11,98% |
-| › du 01/01/2015 au 31/12/2015 |  |  | 2,64% |  |  | 3,96% |  | 6,58% |  |  | 12,18% |
-| › du 01/01/2016 au 31/12/2016 |  |  | 2,72% |  |  | 4,08% |  | 6,75% |  |  | 12,35% |
-| › Depuis le 01/01/2017 |  |  | 2,80% |  |  | 4,20% |  | 6,95% |  |  | 12,55% |
+| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
+| --- | --- | --- | --- | --- |
+| du 01/01/1992 au 31/12/2010 | 2,25% | 3,38% | 5,95% | 11,55% |
+| › du 01/01/2011 au 31/12/2011 | 2,28% | 3,41% | 6,00% | 11,60% |
+| › du 01/01/2012 au 31/12/2012 | 2,35% | 3,53% | 6,10% | 11,70% |
+| › du 01/01/2013 au 31/12/2013 | 2,45% | 3,68% | 6,23% | 11,83% |
+| › du 01/01/2014 au 31/12/2014 | 2,54% | 3,80% | 6,38% | 11,98% |
+| › du 01/01/2015 au 31/12/2015 | 2,64% | 3,96% | 6,58% | 12,18% |
+| › du 01/01/2016 au 31/12/2016 | 2,72% | 4,08% | 6,75% | 12,35% |
+| › Depuis le 01/01/2017 | 2,80% | 4,20% | 6,95% | 12,55% |
 <!-- /tableau -->
 
 L’Ircantec étant un régime complémentaire par points, les cotisations versées par les affiliés sont transformées en points de retraite en fonction de la valeur d’achat du point, également appelée salaire de référence.
@@ -2102,12 +2102,12 @@ Tableau 29 : Répartition des effectifs en fonction des différentes périodicit
 <!-- tableau id=p058-t516 pages=58 -->
 flux de nouveaux retraités 2021
 
-| Périodicité Mensuelle | Stock des retraités à fin 2021 Effectifs % 529 100 23,7% | Stock des retraités à fin 2021 Effectifs % 529 100 23,7% | Stock des retraités à fin 2021 Effectifs % 529 100 23,7% | Flux nouveaux retraités 2021* Effectifs % 24 200 10,4% | Flux nouveaux retraités 2021* Effectifs % 24 200 10,4% | Flux nouveaux retraités 2021* Effectifs % 24 200 10,4% |
-| --- | --- | --- | --- | --- | --- | --- |
-| Trimestrielle | 792 700 |  | 35,5% | 35 900 |  | 15,4% |
-| Annuelle | 911 100 |  | 40,8% | 49 300 |  | 21,2% |
-| Capital unique |  |  |  | 123 500 |  | 53,0% |
-| Total | 2 232 900 |  | 100,0% | 232 900 |  | 100,0% |
+| Périodicité Mensuelle | Stock des retraités à fin 2021 Effectifs % 529 100 23,7% | Stock des retraités à fin 2021 Effectifs % 529 100 23,7% | Flux nouveaux retraités 2021* Effectifs % 24 200 10,4% | Flux nouveaux retraités 2021* Effectifs % 24 200 10,4% |
+| --- | --- | --- | --- | --- |
+| Trimestrielle | 792 700 | 35,5% | 35 900 | 15,4% |
+| Annuelle | 911 100 | 40,8% | 49 300 | 21,2% |
+| Capital unique |  |  | 123 500 | 53,0% |
+| Total | 2 232 900 | 100,0% | 232 900 | 100,0% |
 
 * inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
 <!-- /tableau -->
@@ -2122,11 +2122,11 @@ La rente moyenne annuelle versée par l’Ircantec s’élève à 1 552 €, ave
 <!-- tableau id=p059-t123 pages=59 -->
 Tableau 30 : Effectifs de pensionnés du régime à fin 2021 et montant moyen annuelle de la pension
 
-| Effectifs Catégorie | Effectifs Catégorie | Effectifs Catégorie | Nb moyen de points | Pension moy. annuelle 2021 |
-| --- | --- | --- | --- | --- |
-| Droits propres |  | 1 974 900 | 3 344 | 1 629 € |
-| Droits dérivés |  | 258 000 | 1 975 | 962 € |
-| Ensemble |  | 2 232 900 | 3 186 | 1 552 € |
+| Effectifs Catégorie | Effectifs Catégorie | Nb moyen de points | Pension moy. annuelle 2021 |
+| --- | --- | --- | --- |
+| Droits propres | 1 974 900 | 3 344 | 1 629 € |
+| Droits dérivés | 258 000 | 1 975 | 962 € |
+| Ensemble | 2 232 900 | 3 186 | 1 552 € |
 <!-- /tableau -->
 
 Cependant, ces montants cachent de profondes disparités puisque près de 5 % de retraités concentrent 50 % des montants versés. Ces disparités reflètent la diversité des populations et des carrières cotisées au sein du régime.
@@ -2166,24 +2166,24 @@ I. Données juridiques
 <!-- tableau id=p060-t432 pages=60 -->
 III. Paramètres du régime et données financières
 
-| Âge d’ouverture des droits et conditions › Dépenses (2021) | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › pour la génération 1955. Toutefois, la pension peut être liquidée coefficient de minoration. Ce coefficient de minoration ne s’applique › 3 719 M€ de dépenses totales dont 3 587 M€ de charges techniques, 25 M€ de charges financières et 104 M€ de charges de gestion administrative. | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › pas en cas de liquidation de la Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 › En euros | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | atteindre 62 application d’un retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | application d’un › 2021 | ans application d’un › 2021 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Recettes (2021) | 4 721 M€ de recettes, dont 4 346 M€ de produits techniques et 361 M€ de produits financiers et 14 M€ de produits de gestion courante. |  | Valeur 4,766 4,904 d’acquisition Valeur de 0,47507 0,47507 service |  | 4,943 0,47887 | 4,958 0,48031 | 5,008 0,48511 | 5,028 0,48705 |  |
-| › Règles d’acquisition annuelle des points | Rémunération brute annuelle * taux de cotisation (salarial + patronal) / taux d’appel / salaire de référence de l’année Nota : la rémunération exclut les éléments de rémunérations à caractère familial, les indemnités représentatives de frais et les prestations familiales, tandis qu’elle est augmentée le cas |  | Rendement technique 9,97 % 9,69 % théorique* Rendement technique 7,97 % 7,75 % réel** |  | 9,69 % 7,75 % | 9,69 % 7,75 % | 9,69 % 7,75 % | 9,69 % 7,75 % |  |
-| › | échéant de la valeur représentative des avantages en nature |  | * le rendement technique théorique |  | est égal au quotient de la valeur |  |  | de service |  |
-| › Formule de | Sortie en rente (> 300 points) : nombre de points * valeur de |  | du point par le salaire de référence. |  |  |  |  |  |  |
-| ›› calcul de la | service du point |  | ** le taux de rendement réel est |  | égal au quotient du rendement théorique |  |  |  |  |
-| ›› pension | Sortie en capital (< 300 points) : nombre de points * valeur |  | susmentionné par le taux d'appel des cotisations (125 %). |  |  |  |  |  |  |
-| ›› Revalorisation des pensions | d’acquisition du point de l’année précédant la liquidation. Le taux de revalorisation des pensions est décidé par le conseil d’administration chaque année, dans le respect du plan |  | Évolution des taux de cotisations réels Tranche A Tranche B |  |  |  |  |  |  |
-| ›› | quadriennal. |  | Agent |  | Employeur Agent |  | Employeur |  |  |
-|  |  |  | De 1992 à 2010 2,25% |  | 3,38% | 5,95% | 11,55% |  |  |
-| › Pension | - pension du stock à fin 2021 : 1 552 € |  | 2011 2,28% |  | 3,41% | 6,00% | 11,60% |  |  |
-| ›› moyenne annuelle | - pension du flux 2021 : 1 745 € (hors capitaux uniques) (Champ : ayants droit, pension principale + accessoires). |  | 2012 2,35% 2013 2,45% |  | 3,53% 6,10% 3,68% 6,23% |  | 11,70% 11,83% |  |  |
-| ››› Règles prudentielles | - disposer d’une réserve de précaution d’au moins une année et |  | 2014 2,54% |  | 3,80% | 6,38% | 11,98% |  |  |
-| ›› | demie de prestations à l’horizon de 20 ans. |  | 2015 2,64% |  | 3,96% | 6,58% | 12,18% |  |  |
-| ››› de constitution | - garantir le paiement des pensions à l’horizon de 30 ans par les |  | 2016 2,72% |  | 4,08% | 6,75% | 12,35% |  |  |
-| › | cotisations futures et les réserves du régime. |  | Depuis le 01/01/2017 2,80% |  | 4,20% | 6,95% | 12,55% |  |  |
-| › de réserves |  |  |  |  |  |  |  |  |  |
+| Âge d’ouverture des droits et conditions › Dépenses (2021) | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › pour la génération 1955. Toutefois, la pension peut être liquidée coefficient de minoration. Ce coefficient de minoration ne s’applique › 3 719 M€ de dépenses totales dont 3 587 M€ de charges techniques, 25 M€ de charges financières et 104 M€ de charges de gestion administrative. | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › pas en cas de liquidation de la Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 › En euros | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | atteindre 62 application d’un retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | application d’un › 2021 | ans application d’un › 2021 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Recettes (2021) | 4 721 M€ de recettes, dont 4 346 M€ de produits techniques et 361 M€ de produits financiers et 14 M€ de produits de gestion courante. |  | Valeur 4,766 4,904 d’acquisition Valeur de 0,47507 0,47507 service | 4,943 0,47887 | 4,958 0,48031 | 5,008 0,48511 | 5,028 0,48705 |  |
+| › Règles d’acquisition annuelle des points | Rémunération brute annuelle * taux de cotisation (salarial + patronal) / taux d’appel / salaire de référence de l’année Nota : la rémunération exclut les éléments de rémunérations à caractère familial, les indemnités représentatives de frais et les prestations familiales, tandis qu’elle est augmentée le cas |  | Rendement technique 9,97 % 9,69 % théorique* Rendement technique 7,97 % 7,75 % réel** | 9,69 % 7,75 % | 9,69 % 7,75 % | 9,69 % 7,75 % | 9,69 % 7,75 % |  |
+| › | échéant de la valeur représentative des avantages en nature |  | * le rendement technique théorique | est égal au quotient de la valeur |  |  | de service |  |
+| › Formule de | Sortie en rente (> 300 points) : nombre de points * valeur de |  | du point par le salaire de référence. |  |  |  |  |  |
+| ›› calcul de la | service du point |  | ** le taux de rendement réel est | égal au quotient du rendement théorique |  |  |  |  |
+| ›› pension | Sortie en capital (< 300 points) : nombre de points * valeur |  | susmentionné par le taux d'appel des cotisations (125 %). |  |  |  |  |  |
+| ›› Revalorisation des pensions | d’acquisition du point de l’année précédant la liquidation. Le taux de revalorisation des pensions est décidé par le conseil d’administration chaque année, dans le respect du plan |  | Évolution des taux de cotisations réels Tranche A Tranche B |  |  |  |  |  |
+| ›› | quadriennal. |  | Agent | Employeur Agent |  | Employeur |  |  |
+|  |  |  | De 1992 à 2010 2,25% | 3,38% | 5,95% | 11,55% |  |  |
+| › Pension | - pension du stock à fin 2021 : 1 552 € |  | 2011 2,28% | 3,41% | 6,00% | 11,60% |  |  |
+| ›› moyenne annuelle | - pension du flux 2021 : 1 745 € (hors capitaux uniques) (Champ : ayants droit, pension principale + accessoires). |  | 2012 2,35% 2013 2,45% | 3,53% 6,10% 3,68% 6,23% |  | 11,70% 11,83% |  |  |
+| ››› Règles prudentielles | - disposer d’une réserve de précaution d’au moins une année et |  | 2014 2,54% | 3,80% | 6,38% | 11,98% |  |  |
+| ›› | demie de prestations à l’horizon de 20 ans. |  | 2015 2,64% | 3,96% | 6,58% | 12,18% |  |  |
+| ››› de constitution | - garantir le paiement des pensions à l’horizon de 30 ans par les |  | 2016 2,72% | 4,08% | 6,75% | 12,35% |  |  |
+| › | cotisations futures et les réserves du régime. |  | Depuis le 01/01/2017 2,80% | 4,20% | 6,95% | 12,55% |  |  |
+| › de réserves |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -2294,10 +2294,10 @@ Tableau 34 : Durée d’assurance requise pour atteindre le taux plein par gén�
 <!-- tableau id=p064-t510 pages=64 -->
 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | Année de naissance | De 1958 à 1960 | De 1961 à 1963 | De 1964 à 1966 | De 1967 à 1969 | De 1970 à 1972 | >1972 | >1972 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Durée minimale |  | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 |  | 43 |
-| › | e | n trimestres | 167 | 168 | 169 | 170 | 171 |  | 172 |
+| Année de naissance | Année de naissance | Année de naissance | De 1958 à 1960 | De 1961 à 1963 | De 1964 à 1966 | De 1967 à 1969 | De 1970 à 1972 | >1972 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Durée minimale |  | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 | 43 |
+| › | e | n trimestres | 167 | 168 | 169 | 170 | 171 | 172 |
 <!-- /tableau -->
 
 ##### 2) La revalorisation des pensions en fonction de l’évolution des prix, comme pour les retraites du régime général
@@ -2489,14 +2489,14 @@ L’âge légal de départ à la retraite, ou âge d’ouverture des droits (AOD
 À l’issue de la phase transitoire, en 2017, l’AOD des fonctionnaires appartenant à la catégorie dite sédentaire est désormais, pour les générations 1955 et suivantes, de 62 ans, comme pour les salariés du secteur privé (cf. tableau ci-dessous).
 
 <!-- tableau id=p069-t475 pages=69 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Age d’ouverture du droit | Age d’ouverture du droit |
-| --- | --- | --- | --- |
-|  | avant le 01/07/1951 |  | 60 ans |
-|  | entre le 01/07/1951 au 31/12/1951 |  | 60 ans et 4 mois |
-|  | en 1952 |  | 60 ans et 9 mois |
-|  | en 1953 |  | 61 ans et 2 mois |
-|  | en 1954 |  | 61 ans et 7 mois |
-|  | en 1955 ou après |  | 62 ans |
+| Agent de la catégorie sédentaire né… | Age d’ouverture du droit |
+| --- | --- |
+| avant le 01/07/1951 | 60 ans |
+| entre le 01/07/1951 au 31/12/1951 | 60 ans et 4 mois |
+| en 1952 | 60 ans et 9 mois |
+| en 1953 | 61 ans et 2 mois |
+| en 1954 | 61 ans et 7 mois |
+| en 1955 ou après | 62 ans |
 <!-- /tableau -->
 
 Pour les fonctionnaires appartenant à la catégorie active, c'est-à-dire appartenant à un corps dont l’AOD était, avant l’entrée en vigueur de la loi du 9 novembre 2010, inférieur à 60 ans, l’âge d’ouverture des droits a été relevé de deux ans dans les mêmes conditions que pour les fonctionnaires de la catégorie sédentaire. L’AOD des fonctionnaires dits « super actifs », autrefois fixé à 50 ans, est désormais de 52 ans à compter de 2017 (génération 1965 et suivantes) ; l’AOD des fonctionnaires dits actifs, autrefois fixé à 55 ans, est désormais de 57 ans (générations 1960 et suivantes).
@@ -2535,14 +2535,14 @@ Quelle que soit leur catégorie, la limite d’âge des fonctionnaires connaît 
 Pour la catégorie sédentaire, cette limite d’âge est augmentée de 4 mois à compter de la génération née après le 1er juillet 1951, puis de 5 mois supplémentaires par génération, pour les générations nées après le 1er janvier 1952. Elle est désormais de 67 ans pour les générations 1955 et suivantes.
 
 <!-- tableau id=p070-t545 pages=70 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Limite d’âge |
-| --- | --- | --- |
-|  | avant le 01/07/1951 | 65 ans |
-|  | entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
-|  | en 1952 | 65 ans et 9 mois |
-|  | en 1953 | 66 ans et 2 mois |
-|  | en 1954 | 66 ans et 7 mois |
-|  | en 1955 ou après | 67 ans |
+| Agent de la catégorie sédentaire né… | Limite d’âge |
+| --- | --- |
+| avant le 01/07/1951 | 65 ans |
+| entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
+| en 1952 | 65 ans et 9 mois |
+| en 1953 | 66 ans et 2 mois |
+| en 1954 | 66 ans et 7 mois |
+| en 1955 ou après | 67 ans |
 <!-- /tableau -->
 
 De même, pour les catégories actives, leur limite d’âge connaît la même évolution que l’AOD. Ainsi, lorsque la limite d’âge était auparavant de 60 ans, elle est augmentée de 4 mois à compter de la génération née après le 1er juillet 1956, puis de 5 mois chaque année à compter de la génération née après le 1er janvier 1957. Elle est désormais de 62 ans pour les générations 1960 et suivantes. De même, pour certains fonctionnaires de la police nationale et de l’administration pénitentiaire, la limite d’âge a été portée à 57 ans à partir de la génération 1965 (cf. tableaux ci-dessous).
@@ -2577,16 +2577,16 @@ De même, pour les catégories actives, leur limite d’âge connaît la même �
 La limite d’âge des ingénieurs du contrôle de la navigation aérienne (ICNA) a évolué selon un rythme spécifique dans la mesure où l’écart entre leur AOD et leur limite d’âge était de sept ans et non de cinq ans, comme les autres personnels relevant de la catégorie active. Le tableau ci-dessous rappelle ces paramètres.
 
 <!-- tableau id=p071-t476 pages=71 -->
-| Année de naissance | Année de naissance | Ancien AOD | Année d’atteinte de l’ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année d’atteinte |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| de la nouvelle |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  | limite d’âge |
-|  | avant le | 50 ans |  | avant le | \+0 mois |  | 57 ans |  | 2018 au plus tard |  |
-|  | 01/07/1961 |  |  | 01/07/2011 |  |  |  |  |  |  |
-|  | du 01/07/1961 au | 50 ans |  | du 01/07/2011 au | \+4 mois |  | 57 ans et 4 mois |  | 2018 ou 2019 |  |
-|  | 31/12/1961 |  |  | 31/12/2011 |  |  |  |  |  |  |
-|  | 1962 | 50 ans |  | 2012 |  | \+9 mois |  | 57 ans et 9 mois |  | 2019 |
-|  | 1963 ou après | 50 ans |  | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
+| Année de naissance | Année de naissance | Ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année d’atteinte |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| de la nouvelle |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | limite d’âge |
+|  | avant le | 50 ans | avant le | \+0 mois |  | 57 ans |  | 2018 au plus tard |  |
+|  | 01/07/1961 |  | 01/07/2011 |  |  |  |  |  |  |
+|  | du 01/07/1961 au | 50 ans | du 01/07/2011 au | \+4 mois |  | 57 ans et 4 mois |  | 2018 ou 2019 |  |
+|  | 31/12/1961 |  | 31/12/2011 |  |  |  |  |  |  |
+|  | 1962 | 50 ans | 2012 |  | \+9 mois |  | 57 ans et 9 mois |  | 2019 |
+|  | 1963 ou après | 50 ans | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -2622,22 +2622,22 @@ S’agissant des catégories actives, l’âge d’annulation de la décote conn
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 73 -->
 
 <!-- tableau id=p073-t098 pages=73 -->
-| Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 |
-| --- | --- | --- |
-|  | Agent de la catégorie active né… | Age d’annulation de la décote |
-|  | entre le 01/01/1956 et le 30/06/1956 | 57 ans et 9 mois |
-|  | entre le 01/07/1956 au 31/08/1956 | 58 ans et 1 mois |
-|  | entre le 01/09/1956 au 31/12/1956 | 58 ans et 4 mois |
-|  | entre le 01/01/1957 au 31/03/1957 | 58 ans et 9 mois |
-|  | entre le 01/04/1957 au 31/12/1957 | 59 ans |
-|  | entre le 01/01/1958 au 31/10/1958 | 59 ans et 8 mois |
-|  | entre le 01/11/1958 au 31/12/1958 | 59 ans et 11 mois |
-|  | entre le 01/01/1959 au 31/05/1959 | 60 ans et 4 mois |
-|  | entre le 01/06/1959 au 31/12/1959 | 60 ans et 7 mois |
-|  | en 1960 | 61 ans et 3 mois |
-|  | en 1961 | 61 ans et 6 mois |
-|  | en 1962 | 61 ans et 9 mois |
-|  | en 1963 ou après | 62 ans |
+| Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 |
+| --- | --- |
+| Agent de la catégorie active né… | Age d’annulation de la décote |
+| entre le 01/01/1956 et le 30/06/1956 | 57 ans et 9 mois |
+| entre le 01/07/1956 au 31/08/1956 | 58 ans et 1 mois |
+| entre le 01/09/1956 au 31/12/1956 | 58 ans et 4 mois |
+| entre le 01/01/1957 au 31/03/1957 | 58 ans et 9 mois |
+| entre le 01/04/1957 au 31/12/1957 | 59 ans |
+| entre le 01/01/1958 au 31/10/1958 | 59 ans et 8 mois |
+| entre le 01/11/1958 au 31/12/1958 | 59 ans et 11 mois |
+| entre le 01/01/1959 au 31/05/1959 | 60 ans et 4 mois |
+| entre le 01/06/1959 au 31/12/1959 | 60 ans et 7 mois |
+| en 1960 | 61 ans et 3 mois |
+| en 1961 | 61 ans et 6 mois |
+| en 1962 | 61 ans et 9 mois |
+| en 1963 ou après | 62 ans |
 <!-- /tableau -->
 
 <!-- tableau id=p073-t383 pages=73 -->
@@ -4074,14 +4074,14 @@ Tableau 62 : Nombre total de pensionnés des régimes de retraite de la fonction
 <!-- tableau id=p110-t243 pages=110 -->
 de la fonction publique) et des ouvriers d’État en 1990, 2000, 2010 et 2021
 
-| Année | FPE : civils | FPE : civils | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : militaires | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | TOTAL 3FP | FSPOEIE (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1990 | 954 387 | 49% |  | n.d. | - |  | 580 242 | 30% |  | 403 208 | 21% |  | 1 937 837 | n.d. |
-| › 2000 | 1 254 005 | 51% |  | 1 159 092 | 47% |  | 562 933 | 23% |  | 642 939 | 26% |  | 2 459 877 | 112 691 |
-| › 2010 | 1 721 550 | 52% |  | 1 488 035 | 45% |  | 548 365 | 17% |  | 1 009 644 | 31% |  | 3 279 559 | 106 647 |
-| › 2021 | 1 954 098 | 49% |  | 1 615 844 | 40% |  | 546 582 | 14% |  | 1 489 555 | 37% |  | 3 990 235 | 95 372 |
-| › Progression 2021/2000, en moyenne par an | \+2,1% |  | \+1,6% |  |  | -0,1% |  |  |  | \+4,1% |  |  | \+2,3% | -0,8% |
-| › Progression 2021/1990, en moyenne par an | \+2,3% |  |  | n.d. |  | -0,2% |  |  |  | \+4,3% |  |  | \+2,4% | n.d. |
+| Année | FPE : civils | FPE : civils | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : militaires | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | FSPOEIE (*) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1990 | 954 387 | 49% |  | n.d. | - |  | 580 242 | 30% | 403 208 | 21% | 1 937 837 | n.d. |
+| › 2000 | 1 254 005 | 51% |  | 1 159 092 | 47% |  | 562 933 | 23% | 642 939 | 26% | 2 459 877 | 112 691 |
+| › 2010 | 1 721 550 | 52% |  | 1 488 035 | 45% |  | 548 365 | 17% | 1 009 644 | 31% | 3 279 559 | 106 647 |
+| › 2021 | 1 954 098 | 49% |  | 1 615 844 | 40% |  | 546 582 | 14% | 1 489 555 | 37% | 3 990 235 | 95 372 |
+| › Progression 2021/2000, en moyenne par an | \+2,1% |  | \+1,6% |  |  | -0,1% |  |  | \+4,1% |  | \+2,3% | -0,8% |
+| › Progression 2021/1990, en moyenne par an | \+2,3% |  |  | n.d. |  | -0,2% |  |  | \+4,3% |  | \+2,4% | n.d. |
 <!-- /tableau -->
 
 Sources : DGFiP (SRE), CDC (CNRACL, FSPOEIE). Champ : Nombre d’ayants droit (pension de droit direct) et d’ayants cause (pension de réversion) au 31 décembre de l’année. FPE : bénéficiaires d’une pension de retraite civile ou militaire (y compris soldes de réserve) hors allocation temporaire d’invalidité (ATI) ; CNRACL : bénéficiaire d’une pension du régime de retraite des fonctions publiques territoriale et hospitalière. (*) Pour le régime des ouvriers d’État, ici assimilé à un régime de la fonction publique : pensions définitives uniquement.
@@ -4362,11 +4362,11 @@ Pour les titulaires, l'âge à l'entrée en paiement de la pension peut, dans ce
 <!-- tableau id=p119-t514 pages=119 -->
 Tableau 75 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation en 2021
 
-|  |  |  | Fonction publique territoriale | Fonction publique territoriale | Fonction publique hospitalière | Fonction publique hospitalière |
-| --- | --- | --- | --- | --- | --- | --- |
-| Fonction publique d'État |  |  |  |  |  |  |
-| › Titulaires civils (*) | Militaires | Ouvriers d'État (**) |  | Titulaires |  | Titulaires |
-| › 97,5% | 97,7% | 80,0% |  | 97,9% |  | 95,8% |
+|  |  |  | Fonction publique territoriale | Fonction publique hospitalière |
+| --- | --- | --- | --- | --- |
+| Fonction publique d'État |  |  |  |  |
+| › Titulaires civils (*) | Militaires | Ouvriers d'État (**) | Titulaires | Titulaires |
+| › 97,5% | 97,7% | 80,0% | 97,9% | 95,8% |
 <!-- /tableau -->
 
 (*) Y compris anciens agents d’Orange et de La Poste. (**) Y compris pensions payées sous avance. Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations. Champ : Flux de pensionnés de droit direct dont la pension est entrée en paiement en 2021.
@@ -4698,12 +4698,12 @@ Pensions portées au minimum garanti
 
 Tableau 87 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2021
 
-|  | Indice majoré moyen | Indice majoré moyen | Taux de liquidation normal moyen (avant calcul du minimum garanti) | Taux de liquidation normal moyen (avant calcul du minimum garanti) | Montant mensuel moyen normal de pension avant application du minimum garanti | Montant mensuel moyen normal de pension avant application du minimum garanti | Montant mensuel moyen de pension après application du minimum garanti | Montant mensuel moyen de pension après application du minimum garanti | Gain | Gain |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FPE Civils |  | 389 |  | 41,6% |  | 773 € |  | 892 € |  | 119 € (15,4%) |
-| FPE Militaires |  | 342 |  | 19,5% |  | 328 € |  | 381 € |  | 53 € (16,1%) |
-| FPT |  | 381 |  | 39,2% |  | 716 € |  | 847 € |  | 131 € (18,3%) |
-| FPH |  | 373 |  | 40,7% |  | 730 € |  | 869 € |  | 139 € (19,1%) |
+|  | Indice majoré moyen | Taux de liquidation normal moyen (avant calcul du minimum garanti) | Montant mensuel moyen normal de pension avant application du minimum garanti | Montant mensuel moyen de pension après application du minimum garanti | Gain |
+| --- | --- | --- | --- | --- | --- |
+| FPE Civils | 389 | 41,6% | 773 € | 892 € | 119 € (15,4%) |
+| FPE Militaires | 342 | 19,5% | 328 € | 381 € | 53 € (16,1%) |
+| FPT | 381 | 39,2% | 716 € | 847 € | 131 € (18,3%) |
+| FPH | 373 | 40,7% | 730 € | 869 € | 139 € (19,1%) |
 <!-- /tableau -->
 
 Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2021. Montant de pension incluant principal, accessoires et majoration pour enfants.
@@ -6396,25 +6396,25 @@ PARTIE V : PERSPECTIVES
 <!-- tableau id=p156-t113 pages=156 -->
 Tableau 113 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité
 
-|  | Taux de revalorisation des pensions de retraite | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
-| --- | --- | --- | --- | --- | --- | --- |
-| Date d'effet de la revalorisation des pensions de retraite |  |  |  |  |  |  |
-| › 01/04/2010 |  | 0,90% |  | 01/04/2010 |  | 0,90% |
-| ›› 01/04/2011 |  | 2,10% |  | 01/04/2011 |  | 2,10% |
-| ›› 01/04/2012 |  | 2,10% |  | 01/04/2012 |  | 2,10% |
-| › 01/04/2013 |  | 1,30% |  | 01/04/2013 |  | 1,30% |
-| ›› 01/04/2014 |  | - |  | 01/04/2014 |  | 0,60% |
-| › 01/10/2015 |  | 0,10% |  | 01/04/2015 |  | - |
-| ›› 01/01/2016 |  | - |  | 01/04/2016 |  | 0,10% |
-| › 01/10/2017 |  | 0,80% |  | 01/04/2017 |  | 0,30% |
-| ›› - |  | - |  | 01/04/2018 |  | 1,00% |
-| ›› 01/01/2019 |  | 0,30% |  | 01/04/2019 |  | 0,30% |
-| › |  | 1 % si pension < 2 000 € bruts | 01/04/2020 |  |  | 0,90 % si pension < 2 000 € bruts |
-| 01/01/2020 |  |  |  |  |  |  |
-|  |  | 0,30 % si pension > 2 000 € bruts |  |  |  | 0,30 % si pension > 2 000 € bruts |
-| › 01/01/2021 |  | 0,40% |  | 01/04/2021 |  | 0,10% |
-| ›› 01/01/2022 |  | 1,10% |  | 01/04/2022 |  | 1,80% |
-| › 01/07/2022 |  | 4,00% |  | 01/07/2022 |  | 4,00% |
+|  | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
+| --- | --- | --- | --- | --- |
+| Date d'effet de la revalorisation des pensions de retraite |  |  |  |  |
+| › 01/04/2010 | 0,90% |  | 01/04/2010 | 0,90% |
+| ›› 01/04/2011 | 2,10% |  | 01/04/2011 | 2,10% |
+| ›› 01/04/2012 | 2,10% |  | 01/04/2012 | 2,10% |
+| › 01/04/2013 | 1,30% |  | 01/04/2013 | 1,30% |
+| ›› 01/04/2014 | - |  | 01/04/2014 | 0,60% |
+| › 01/10/2015 | 0,10% |  | 01/04/2015 | - |
+| ›› 01/01/2016 | - |  | 01/04/2016 | 0,10% |
+| › 01/10/2017 | 0,80% |  | 01/04/2017 | 0,30% |
+| ›› - | - |  | 01/04/2018 | 1,00% |
+| ›› 01/01/2019 | 0,30% |  | 01/04/2019 | 0,30% |
+| › | 1 % si pension < 2 000 € bruts | 01/04/2020 |  | 0,90 % si pension < 2 000 € bruts |
+| 01/01/2020 |  |  |  |  |
+|  | 0,30 % si pension > 2 000 € bruts |  |  | 0,30 % si pension > 2 000 € bruts |
+| › 01/01/2021 | 0,40% |  | 01/04/2021 | 0,10% |
+| ›› 01/01/2022 | 1,10% |  | 01/04/2022 | 1,80% |
+| › 01/07/2022 | 4,00% |  | 01/07/2022 | 4,00% |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l’État

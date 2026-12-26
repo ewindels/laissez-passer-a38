@@ -5444,19 +5444,19 @@ La consommation énergétique globale des logements, corrigée des variations cl
 <!-- tableau id=p178-t587 pages=178 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 946 521 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT | 2009 | LFI › 2009 | LFI › 2009 | LFI › 2009 | 2009 | Transferts de gestion › 2009 | Réalisation › 2009 | Écart à la LFI › 2009 (après transferts) | Évolution des effectifs entre › 2008 et 2009 (périmètre | Dépenses › Réalisation › 2009 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  | constant 2009) |  |
-|  | 1 | 2 |  |  |  | 3 |  |  | 4 | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
-| Catégorie A | -942 |  |  |  |  |  | 1 | 312 | -1 103 |  | -209 | \+161 |  |
-| Catégorie B | -1 228 |  |  |  |  |  | 1 | 234 | -1 286 |  | \+52 | \+58 |  |
-| Catégorie C | -963 |  |  |  |  |  |  | 959 | -960 |  | \+1 | -3 |  |
-| Total | -3 133 |  |  |  |  |  | 3 | 505 | -3 349 |  | -156 | \+216 |  |
-| Catégorie |  | Prévision | LFI |  |  |  |  | Consommation |  |  |  |  |  |
-|  |  | (AE = CP) |  |  |  |  |  | (AE | = CP) |  |  |  |  |
-| › Rémunérations d’activité |  | 122 922 358 |  |  |  |  |  |  |  |  |  |  |  |
-| › Cotisations et contributions sociales |  | 61 324 941 |  |  |  |  |  |  |  |  |  |  |  |
-| › Prestations sociales et allocations diverses |  | 1 686 528 |  |  |  |  |  |  |  |  |  |  |  |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT | 2009 | LFI › 2009 | LFI › 2009 | 2009 | Transferts de gestion › 2009 | Réalisation › 2009 | Écart à la LFI › 2009 (après transferts) | Évolution des effectifs entre › 2008 et 2009 (périmètre | Dépenses › Réalisation › 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  | constant 2009) |  |
+|  | 1 | 2 |  |  | 3 |  |  | 4 | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
+| Catégorie A | -942 |  |  |  |  | 1 | 312 | -1 103 |  | -209 | \+161 |  |
+| Catégorie B | -1 228 |  |  |  |  | 1 | 234 | -1 286 |  | \+52 | \+58 |  |
+| Catégorie C | -963 |  |  |  |  |  | 959 | -960 |  | \+1 | -3 |  |
+| Total | -3 133 |  |  |  |  | 3 | 505 | -3 349 |  | -156 | \+216 |  |
+| Catégorie |  | Prévision | LFI |  |  |  | Consommation |  |  |  |  |  |
+|  |  | (AE = CP) |  |  |  |  | (AE | = CP) |  |  |  |  |
+| › Rémunérations d’activité |  | 122 922 358 |  |  |  |  |  |  |  |  |  |  |
+| › Cotisations et contributions sociales |  | 61 324 941 |  |  |  |  |  |  |  |  |  |  |
+| › Prestations sociales et allocations diverses |  | 1 686 528 |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 179 -->

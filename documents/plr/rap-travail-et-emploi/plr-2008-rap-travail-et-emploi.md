@@ -7195,14 +7195,14 @@ En 2008, la mission Travail et Emploi a bénéficié d’une ressource humaine d
 <!-- tableau id=p226-t301 pages=226 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) intégralement | Effectifs gérés (inclus dans le plafond d'emplois) intégralement |
-| --- | --- | --- | --- |
-|  |  |  | 6 365 |
-| › Effectifs gérants administrant et gérant | 176,52 |  | 2,77% |
-| › | 130,95 |  | 2,06% |
-| › organisant la formation consacrés aux conditions de travail | 19,75 |  | 0,31% |
-| › | 2,98 |  | 0,05% |
-| consacrés au pilotage et à la politique des compétences | 22,84 |  | 0,36% |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) intégralement |
+| --- | --- | --- |
+|  |  | 6 365 |
+| › Effectifs gérants administrant et gérant | 176,52 | 2,77% |
+| › | 130,95 | 2,06% |
+| › organisant la formation consacrés aux conditions de travail | 19,75 | 0,31% |
+| › | 2,98 | 0,05% |
+| consacrés au pilotage et à la politique des compétences | 22,84 | 0,36% |
 <!-- /tableau -->
 
 Le ratio 2008 (2,77%) est en diminution par rapport à 2007 (2,96%), conformément à l'orientation visant à améliorer l'efficience de la gestion des principales fonctions RH. A noter qu’un certain nombre de corps communs sont gérés par une autre direction de moyen, la DAGPB.

@@ -2206,16 +2206,16 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p071-t213 pages=71 -->
 11 – Accueil des étrangers primo arrivants
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 268 366 632 | 268 366 632 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 241 898 652 | 241 898 652 | 0 |  | 0 |
-| › Subventions pour charges de service public | 241 898 652 | 241 898 652 | 0 |  | 0 |
-| › Dépenses d’investissement | 9 450 000 | 9 450 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 9 450 000 | 9 450 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 17 017 980 | 17 017 980 | 0 |  | 0 |
-| › Transferts aux ménages | 17 017 980 | 17 017 980 | 0 |  | 0 |
-| Total | 268 366 632 | 268 366 632 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 268 366 632 | 268 366 632 | 0 | 0 |
+| › Dépenses de fonctionnement | 241 898 652 | 241 898 652 | 0 | 0 |
+| › Subventions pour charges de service public | 241 898 652 | 241 898 652 | 0 | 0 |
+| › Dépenses d’investissement | 9 450 000 | 9 450 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 9 450 000 | 9 450 000 | 0 | 0 |
+| › Dépenses d’intervention | 17 017 980 | 17 017 980 | 0 | 0 |
+| › Transferts aux ménages | 17 017 980 | 17 017 980 | 0 | 0 |
+| Total | 268 366 632 | 268 366 632 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 11 porte le financement de la subvention pour charge de service public (SCSP) et de la subvention pour charge d’investissement (SCI) de l’Office français de l’immigration et de l’intégration (OFII), ainsi que ses dépenses d’intervention. Les missions qui relèvent de la politique de l’asile ont pris une place croissante dans l’activité de l’OFII. Elles comprennent notamment la gestion des flux d’entrée et de sortie dans les dispositifs d’hébergement des demandeurs d’asile. Cette gestion s’organise selon le schéma national d’accueil et s’appuie sur l’orientation directive des demandeurs d’asile dans le dispositif national d’accueil (DNA). Ces missions incluent le pilotage du premier accueil des demandeurs d’asile, le versement d’une allocation unique aux demandeurs d’asile (ADA), ainsi que la primo-évaluation (détection des vulnérabilités) des demandeurs d’asile afin de déterminer leurs besoins particuliers en matière d’accueil et de traitement de leur demande par l’OFPRA. L’OFII est également chargé de l’intégration des étrangers en situation régulière pendant leurs premières années de séjour en France et de l’accueil des primo-arrivants qui souhaitent s’installer durablement sur le territoire national. Cet accueil trouve sa formalisation dans la signature d’un contrat d’intégration républicaine (CIR), lequel marque l’engagement de l’étranger dans un parcours d’intégration républicaine. Construit dans l’objectif de réunir les conditions d’une intégration réussie, le CIR comprend, outre un entretien d’orientation, des cours de langue française et une formation civique.
@@ -2300,12 +2300,12 @@ Par ailleurs, 458 500 € (AE/CP) correspondent à la participation de l’Agenc
 <!-- tableau id=p074-t342 pages=74 -->
 14 – Accès à la nationalité française
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 364 409 | 1 311 966 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 364 409 | 1 311 966 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 364 409 | 1 311 966 | 0 |  | 0 |
-| Total | 1 364 409 | 1 311 966 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 364 409 | 1 311 966 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 364 409 | 1 311 966 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 364 409 | 1 311 966 | 0 | 0 |
+| Total | 1 364 409 | 1 311 966 | 0 | 0 |
 <!-- /tableau -->
 
 Pour de nombreux étrangers, l’acquisition de la nationalité française constitue l’aboutissement d’un parcours d’intégration réussi. L’action 14 a pour finalité de garantir une réponse efficace à la demande d’acquisition de la nationalité française en assurant les moyens de fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF) au sein de la direction de l’intégration et de l’accès à la nationalité du ministère de l’Intérieur.

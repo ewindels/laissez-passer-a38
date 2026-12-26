@@ -8772,22 +8772,22 @@ d) participation de la douane au développement d’un SIRH ministériel : à la
 <!-- tableau id=p236-t318 pages=236 -->
 INDICATEURS IMMOBILIERS
 
-| Nature | Repère | Libellé | Unité |  | Administration centrale (*) | Administration centrale (*) |  | Services déconcentrés | Services déconcentrés | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Indicateurs et ratios de surface (1) | 1 | SHON du parc (1) | m2 | s.o. |  |  | 516 363 |  |  | 516 363 |  |
-| + | 2 | SHON du parc domanial | m2 | s.o. |  |  | 329 216 |  |  | 329 216 |  |
-| + | 3 | SUB du parc (2) | m² | s.o. |  |  | 422 667 |  |  | 422 667 |  |
-| + | 4 | SUN du parc (3) | m² | s.o. |  |  | 198 478 |  |  | 198 478 |  |
-|  | 5 | SUN du parc domanial | m2 | s.o. |  |  | 113 784 |  |  | 113 784 |  |
-|  | 6 | Ratio SUN / SHON | % | s.o. |  |  | 38,44 % |  |  | 38,44 % |  |
-| Indicateurs et ratios d’occupation | 7 | Effectif ETP (4) | nb | s.o. |  |  | 15 476 |  |  | 15 476 |  |
-| + | 8 | Ratio SUN / Effectifs (5) | m2/ effectif | s.o. |  |  | 12,82 |  |  | 12,82 |  |
-| + | 9 | Coût de l’entretien courant | € | s.o. |  |  | 3 633 673 |  |  | 3 633 673 |  |
-| + | 10 | Ratio entretien courant / SUB | € / m2 | s.o. |  |  | 8,6 |  |  | 8,6 |  |
-|  | 11 | Coût de l’entretien lourd (6) (parc domanial et quasi-propriété) | € | AE |  | s.o. | AE |  | 2 354 290 | AE | 2 354 290 |
-|  |  |  |  | CP |  | s.o. | CP |  | 2 661 407 | CP | 2 661 407 |
-| Indicateurs et ratios d’entretien lourd | 12 | Ratio entretien lourd / SHON (parc domanial et quasi-propriété) (6) | € / m2 | AE |  | s.o. | AE |  | 7,15 | AE | 7,15 |
-| + |  |  |  | CP |  | s.o. | CP |  | 8,08 | CP | 8,08 |
+| Nature | Repère | Libellé | Unité |  | Administration centrale (*) |  | Services déconcentrés | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Indicateurs et ratios de surface (1) | 1 | SHON du parc (1) | m2 | s.o. |  | 516 363 |  | 516 363 |  |
+| + | 2 | SHON du parc domanial | m2 | s.o. |  | 329 216 |  | 329 216 |  |
+| + | 3 | SUB du parc (2) | m² | s.o. |  | 422 667 |  | 422 667 |  |
+| + | 4 | SUN du parc (3) | m² | s.o. |  | 198 478 |  | 198 478 |  |
+|  | 5 | SUN du parc domanial | m2 | s.o. |  | 113 784 |  | 113 784 |  |
+|  | 6 | Ratio SUN / SHON | % | s.o. |  | 38,44 % |  | 38,44 % |  |
+| Indicateurs et ratios d’occupation | 7 | Effectif ETP (4) | nb | s.o. |  | 15 476 |  | 15 476 |  |
+| + | 8 | Ratio SUN / Effectifs (5) | m2/ effectif | s.o. |  | 12,82 |  | 12,82 |  |
+| + | 9 | Coût de l’entretien courant | € | s.o. |  | 3 633 673 |  | 3 633 673 |  |
+| + | 10 | Ratio entretien courant / SUB | € / m2 | s.o. |  | 8,6 |  | 8,6 |  |
+|  | 11 | Coût de l’entretien lourd (6) (parc domanial et quasi-propriété) | € | AE | s.o. | AE | 2 354 290 | AE | 2 354 290 |
+|  |  |  |  | CP | s.o. | CP | 2 661 407 | CP | 2 661 407 |
+| Indicateurs et ratios d’entretien lourd | 12 | Ratio entretien lourd / SHON (parc domanial et quasi-propriété) (6) | € / m2 | AE | s.o. | AE | 7,15 | AE | 7,15 |
+| + |  |  |  | CP | s.o. | CP | 8,08 | CP | 8,08 |
 
 * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État".
 <!-- /tableau -->

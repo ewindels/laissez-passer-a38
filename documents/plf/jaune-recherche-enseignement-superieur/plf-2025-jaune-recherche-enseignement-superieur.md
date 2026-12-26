@@ -7251,16 +7251,16 @@ La plus forte progression constatée concerne les établissements RCE, dont le t
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 229 -->
 
 <!-- tableau id=p229-t115 pages=229 -->
-| Année de l'enquête › Date d'observation des effectifs | Année de l'enquête › Date d'observation des effectifs | 2020 › 01/01/2019 | 2020 › 01/01/2019 | 2021 › 31/12/2020 | 2021 › 31/12/2020 | 2022 › 31/12/2021 | 2022 › 31/12/2021 | 2023 › 31/12/2022 | 2023 › 31/12/2022 | 2024 › 31/12/2023 | 2024 › 31/12/2023 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux d'emploi direct | Etablissements RCE* |  | 3,64 % |  | 3,82 % |  | 3,95% |  | 4,20% |  | 4,51% |
-| › | Etablissements non RCE Titre 2 (DOETH ministérielle)** |  | 2,99 % |  | 3,65 % |  | 4,21% |  | 4,14% |  | 4,21% |
-| › | Taux d'emploi des établissements d'enseignement supérieur |  | 3,62 % |  | 3,82 % |  | 3,95% |  | 4,18% |  | 4,49% |
-| ›› | Taux d'emploi de l'enseignement supérieur*** |  |  |  |  |  |  |  |  |  | 4,49%** |
-| ›› Nombre de BOE recensés | Etablissements RCE* |  | 6 022 |  | 6 656 |  | 6 870 |  | 7316 |  | 8 076 |
-| ›› | Etablissements non RCE Titre 2 (DOETH ministérielle)** |  |  |  |  |  |  |  | 165 |  | 171 |
-| ›› | Recensement BOE des établissements d'enseignement supérieur |  | 6223 |  | 6881 |  | 7038 |  | 7580 |  | 8 307 |
-| ›› | Recensement BOE de l'enseignement supérieur*** |  |  |  |  |  |  |  |  |  | 8 329 |
+| Année de l'enquête › Date d'observation des effectifs | Année de l'enquête › Date d'observation des effectifs | 2020 › 01/01/2019 | 2021 › 31/12/2020 | 2022 › 31/12/2021 | 2023 › 31/12/2022 | 2024 › 31/12/2023 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Taux d'emploi direct | Etablissements RCE* | 3,64 % | 3,82 % | 3,95% | 4,20% | 4,51% |
+| › | Etablissements non RCE Titre 2 (DOETH ministérielle)** | 2,99 % | 3,65 % | 4,21% | 4,14% | 4,21% |
+| › | Taux d'emploi des établissements d'enseignement supérieur | 3,62 % | 3,82 % | 3,95% | 4,18% | 4,49% |
+| ›› | Taux d'emploi de l'enseignement supérieur*** |  |  |  |  | 4,49%** |
+| ›› Nombre de BOE recensés | Etablissements RCE* | 6 022 | 6 656 | 6 870 | 7316 | 8 076 |
+| ›› | Etablissements non RCE Titre 2 (DOETH ministérielle)** |  |  |  | 165 | 171 |
+| ›› | Recensement BOE des établissements d'enseignement supérieur | 6223 | 6881 | 7038 | 7580 | 8 307 |
+| ›› | Recensement BOE de l'enseignement supérieur*** |  |  |  |  | 8 329 |
 
 *intègre en 2024 les établissements non RCE Hors titre 2
 
@@ -14899,21 +14899,21 @@ Données non communiquées
 <!-- /tableau -->
 
 <!-- tableau id=p467-t492 pages=467 -->
-|  | Secteur public | Secteur privé | Secteur privé | Total |
-| --- | --- | --- | --- | --- |
-| AGRICULTURE, SOUVERAINTE ALIMENTAIRE ET FORÊT |  |  |  |  |
-| Écoles ou instituts | 9 338 |  | - | 9 338 |
-| AgroParisTech - institut national des sciences et industries du vivant et de l'environnement | 1 287 |  |  | 1 287 |
-| Institut Agro Montpellier (ex Montpellier Sup Agro) - école interne de l'institut Agro | 644 |  |  | 644 |
-| Institut Agro Rennes-Angers (ex Agro campus Ouest) - école interne de l'institut Agro | 1 288 |  |  | 1 288 |
-| Institut Agro Dijon (ex AgroSup Dijon) – école interne de l'institut Agro | 819 |  |  | 819 |
-| ONIRIS - école nationale vétérinaire, agroalimentaire et de l'alimentation, Nantes-Atlantique | 1 145 |  |  | 1 145 |
-| Vet Agro Sup - Institut d'enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l'environnement | 1 251 |  |  | 1 251 |
-| École nationale vétérinaire Maisons-Alfort | 869 |  |  | 869 |
-| École nationale vétérinaire de Toulouse | 850 |  |  | 850 |
-| Bordeaux Sciences Agro - École nationale supérieure des sciences agronomiques de Bordeaux Aquitaine | 490 |  |  | 490 |
-| École nationale supérieure de paysage | 243 |  |  | 243 |
-| École nationale du génie de l'eau et de l'environnement de Strasbourg | 418 |  |  | 418 |
+|  | Secteur public | Secteur privé | Total |
+| --- | --- | --- | --- |
+| AGRICULTURE, SOUVERAINTE ALIMENTAIRE ET FORÊT |  |  |  |
+| Écoles ou instituts | 9 338 | - | 9 338 |
+| AgroParisTech - institut national des sciences et industries du vivant et de l'environnement | 1 287 |  | 1 287 |
+| Institut Agro Montpellier (ex Montpellier Sup Agro) - école interne de l'institut Agro | 644 |  | 644 |
+| Institut Agro Rennes-Angers (ex Agro campus Ouest) - école interne de l'institut Agro | 1 288 |  | 1 288 |
+| Institut Agro Dijon (ex AgroSup Dijon) – école interne de l'institut Agro | 819 |  | 819 |
+| ONIRIS - école nationale vétérinaire, agroalimentaire et de l'alimentation, Nantes-Atlantique | 1 145 |  | 1 145 |
+| Vet Agro Sup - Institut d'enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l'environnement | 1 251 |  | 1 251 |
+| École nationale vétérinaire Maisons-Alfort | 869 |  | 869 |
+| École nationale vétérinaire de Toulouse | 850 |  | 850 |
+| Bordeaux Sciences Agro - École nationale supérieure des sciences agronomiques de Bordeaux Aquitaine | 490 |  | 490 |
+| École nationale supérieure de paysage | 243 |  | 243 |
+| École nationale du génie de l'eau et de l'environnement de Strasbourg | 418 |  | 418 |
 <!-- /tableau -->
 
 <!-- p. 468 -->

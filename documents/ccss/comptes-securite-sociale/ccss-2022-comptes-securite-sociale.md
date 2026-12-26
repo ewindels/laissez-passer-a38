@@ -1713,37 +1713,37 @@ Si la majeure partie des cotisations repose sur les salaires du secteur privé (
 <!-- tableau id=p047-t078 pages=47 -->
 Tableau 2 ● Décomposition de la croissance des cotisations sur les salaires du secteur privé
 
-| en points |  |  |  | 2020 | 2020 |  |  |  | Bouclage sur 2021 |  | produits bruts | produits bruts | produits bruts › 2022 (p) | produits bruts › 2022 (p) |  |  | en points | 2023 (p) | 2023 (p) | en points › 2023 (p) | en points | en points | en points |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Croissance des cotisations du secteur privé | (1) |  |  | -5,4 |  |  |  |  | 8,7 |  |  |  |  | 7,8 |  |  |  |  | 4,6 |  |  |  |  |  |  |
-| Croissance de la masse salariale du secteur privé | (2) |  |  | -5,7 |  |  |  |  | 8,9 |  |  |  |  | 8,4 |  |  |  |  | 4,8 |  |  |  |  |  |  |
-| Ecart à exliquer | (1)-(2) |  |  | 0,3 |  |  |  |  | -0,2 |  |  |  |  | -0,7 |  |  |  |  | -0,2 |  |  |  |  |  |  |
-| Effet chômage partiel comptabilisé en 2021 |  |  |  |  |  |  |  |  | 0,3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Effet des exonérations |  |  |  | 0,7 |  |  |  |  | -1,0 |  |  |  |  | -0,4 |  |  |  |  | -0,7 |  |  |  |  |  |  |
-| › Réduction générale de cotisations patronales |  |  |  | 1,4 |  |  |  |  | -0,6 |  |  |  |  | -1,1 |  |  |  |  | -0,8 |  |  |  |  |  |  |
-| › Baisse des taux des cotisations patronale maladie et famille |  |  |  | 0,2 |  |  |  |  | -0,2 |  |  |  |  | 0,1 |  |  |  |  | -0,2 |  |  |  |  |  |  |
-| › Exonérations ciblées |  |  |  | -0,8 |  |  |  |  | -0,1 |  |  |  |  | 0,8 |  |  |  |  | 0,3 |  |  |  |  |  |  |
-| dont exonérations COVID |  |  |  | -0,8 |  |  |  |  | 0,0 |  |  |  |  | 0,9 |  |  |  |  | 0,0 |  |  |  |  |  |  |
-| › Exonérations non compensées |  |  |  | 0,0 |  |  |  |  | 0,0 |  |  |  |  | -0,1 |  |  |  |  | 0,0 |  |  |  |  |  |  |
-| Effet plafond |  |  |  | -0,6 |  |  |  |  | 0,0 |  |  |  |  | -0,3 |  |  |  |  | 0,7 |  |  |  |  |  |  |
-| Effet allongement congé paternité |  |  |  |  |  |  |  |  | 0,0 |  |  |  |  | -0,1 |  |  |  |  | 0,0 |  |  |  |  |  |  |
-| Effets comptables |  |  |  | 0,3 |  |  |  |  | 0,4 |  |  |  |  | 0,0 |  |  |  |  | 0,0 |  |  |  |  |  |  |
-| Evolution résiduelle |  |  |  | 0,0 |  |  |  |  | 0,1 |  |  |  |  | 0,0 |  |  |  |  | -0,1 |  |  |  |  |  |  |
-| ) Certaines déclarations tardives de chômage partiel pour des périodes |  | d’emploi de 2020 n’ont pas été intégrées |  |  |  |  |  |  |  |  |  | à l’évolution de |  |  |  | la | masse salariale publiée |  |  |  |  |  |  |  | pour 202 |
-| ,7%), venant ainsi minorer l’évolution de la masse salariale publiée pour 2021 à hauteur de 0,3 point. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ource : DSS/SDEPF/6A. Champ : secteur privé hors EPM et régimes spéciaux d’entreprises |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Encadré 2 ● Valeurs de point de cotisation |  |  |  | Graphique 3 ● |  |  |  |  |  | Evolution de l’emploi et de |  |  |  |  |  |  |  |  |  |  |  |  |  | la |  |
-| › des actifs des régimes de base |  |  |  | masse salariale |  |  |  |  |  | du secteur privé |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ces valeurs représentent le rendement théorique d’une augmentation d'un point du taux de cotisation. Elles supposent une compensation intégrale de la hausse des exonérations compensées induites par la hausse de taux (y compris des allègements généraux sur les bas salaires). |  |  |  | 25,0% 20,0% 15,0% 10,0% 5,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  | 0,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| en millions d’euros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 2021 |  |  |  | -5,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Secteur privé 6 050 |  |  |  | -10,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Secteur public 1 500 |  |  |  | -15,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Travailleurs indépendants 880 Salariés agricoles 160 Exploitants agricoles 70 Particuliers employeurs 120 |  |  |  | -20,0% | 01/03/2008 01/09/2008 | 01/03/2009 | 01/09/2009 | 01/03/2010 | 01/09/2010 01/03/2011 01/09/2011 | 01/03/2012 01/09/2012 01/03/2013 01/09/2013 Emploi |  |  | 01/03/2014 | 01/09/2014 01/03/2015 01/09/2015 SMPT | 01/03/2016 01/09/2016 01/03/2017 MS |  |  | 01/09/2017 01/03/2018 01/09/2018 |  | 01/03/2019 01/09/2019 | 01/03/2020 | 01/09/2020 | 01/03/2021 | 01/09/2021 |  |
-| Autres actifs 110 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total 8 890 |  |  | Source : Urssaf Caisse nationale, Champ : régime général cotisants privés, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | compris grandes |  |  |  |  |  | entreprises nationales |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| en points |  |  |  | 2020 | 2020 |  |  |  | Bouclage sur 2021 |  | produits bruts | produits bruts › 2022 (p) | produits bruts › 2022 (p) |  |  | en points | 2023 (p) | 2023 (p) | en points › 2023 (p) | en points | en points | en points |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Croissance des cotisations du secteur privé | (1) |  |  | -5,4 |  |  |  |  | 8,7 |  |  |  | 7,8 |  |  |  |  | 4,6 |  |  |  |  |  |  |
+| Croissance de la masse salariale du secteur privé | (2) |  |  | -5,7 |  |  |  |  | 8,9 |  |  |  | 8,4 |  |  |  |  | 4,8 |  |  |  |  |  |  |
+| Ecart à exliquer | (1)-(2) |  |  | 0,3 |  |  |  |  | -0,2 |  |  |  | -0,7 |  |  |  |  | -0,2 |  |  |  |  |  |  |
+| Effet chômage partiel comptabilisé en 2021 |  |  |  |  |  |  |  |  | 0,3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Effet des exonérations |  |  |  | 0,7 |  |  |  |  | -1,0 |  |  |  | -0,4 |  |  |  |  | -0,7 |  |  |  |  |  |  |
+| › Réduction générale de cotisations patronales |  |  |  | 1,4 |  |  |  |  | -0,6 |  |  |  | -1,1 |  |  |  |  | -0,8 |  |  |  |  |  |  |
+| › Baisse des taux des cotisations patronale maladie et famille |  |  |  | 0,2 |  |  |  |  | -0,2 |  |  |  | 0,1 |  |  |  |  | -0,2 |  |  |  |  |  |  |
+| › Exonérations ciblées |  |  |  | -0,8 |  |  |  |  | -0,1 |  |  |  | 0,8 |  |  |  |  | 0,3 |  |  |  |  |  |  |
+| dont exonérations COVID |  |  |  | -0,8 |  |  |  |  | 0,0 |  |  |  | 0,9 |  |  |  |  | 0,0 |  |  |  |  |  |  |
+| › Exonérations non compensées |  |  |  | 0,0 |  |  |  |  | 0,0 |  |  |  | -0,1 |  |  |  |  | 0,0 |  |  |  |  |  |  |
+| Effet plafond |  |  |  | -0,6 |  |  |  |  | 0,0 |  |  |  | -0,3 |  |  |  |  | 0,7 |  |  |  |  |  |  |
+| Effet allongement congé paternité |  |  |  |  |  |  |  |  | 0,0 |  |  |  | -0,1 |  |  |  |  | 0,0 |  |  |  |  |  |  |
+| Effets comptables |  |  |  | 0,3 |  |  |  |  | 0,4 |  |  |  | 0,0 |  |  |  |  | 0,0 |  |  |  |  |  |  |
+| Evolution résiduelle |  |  |  | 0,0 |  |  |  |  | 0,1 |  |  |  | 0,0 |  |  |  |  | -0,1 |  |  |  |  |  |  |
+| ) Certaines déclarations tardives de chômage partiel pour des périodes |  | d’emploi de 2020 n’ont pas été intégrées |  |  |  |  |  |  |  |  | à l’évolution de |  |  |  | la | masse salariale publiée |  |  |  |  |  |  |  | pour 202 |
+| ,7%), venant ainsi minorer l’évolution de la masse salariale publiée pour 2021 à hauteur de 0,3 point. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ource : DSS/SDEPF/6A. Champ : secteur privé hors EPM et régimes spéciaux d’entreprises |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Encadré 2 ● Valeurs de point de cotisation |  |  |  | Graphique 3 ● |  |  |  |  |  | Evolution de l’emploi et de |  |  |  |  |  |  |  |  |  |  |  |  | la |  |
+| › des actifs des régimes de base |  |  |  | masse salariale |  |  |  |  |  | du secteur privé |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ces valeurs représentent le rendement théorique d’une augmentation d'un point du taux de cotisation. Elles supposent une compensation intégrale de la hausse des exonérations compensées induites par la hausse de taux (y compris des allègements généraux sur les bas salaires). |  |  |  | 25,0% 20,0% 15,0% 10,0% 5,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 0,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| en millions d’euros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2021 |  |  |  | -5,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Secteur privé 6 050 |  |  |  | -10,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Secteur public 1 500 |  |  |  | -15,0% |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Travailleurs indépendants 880 Salariés agricoles 160 Exploitants agricoles 70 Particuliers employeurs 120 |  |  |  | -20,0% | 01/03/2008 01/09/2008 | 01/03/2009 | 01/09/2009 | 01/03/2010 | 01/09/2010 01/03/2011 01/09/2011 | 01/03/2012 01/09/2012 01/03/2013 01/09/2013 Emploi |  | 01/03/2014 | 01/09/2014 01/03/2015 01/09/2015 SMPT | 01/03/2016 01/09/2016 01/03/2017 MS |  |  | 01/09/2017 01/03/2018 01/09/2018 |  | 01/03/2019 01/09/2019 | 01/03/2020 | 01/09/2020 | 01/03/2021 | 01/09/2021 |  |
+| Autres actifs 110 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Total 8 890 |  |  | Source : Urssaf Caisse nationale, Champ : régime général cotisants privés, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | compris grandes |  |  |  |  |  | entreprises nationales |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A

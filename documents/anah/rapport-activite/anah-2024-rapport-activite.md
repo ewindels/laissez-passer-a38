@@ -1713,18 +1713,18 @@ Nombre de logements aidés en place des Pactes Territoriaux explique cette baiss
 <!-- tableau id=p090-t400 pages=90 -->
 Les aides accordées par public en secteurs programmé et diffus
 
-| Profil des bénéficiaires |  | Secteur diffus en M€ | Secteur programmé en M€ | TOTAL en M€ | Part des aides accordées › en secteur diffus | Part des aides accordées › en secteur diffus | Part des aides accordées › en secteur programmé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2024 | 824 | 997,9 | 1821,9 |  | 45 % | 55 % |
-| Propriétaires occupants | 2023 | 147,3 | 436,8 | 584,1 |  | 25 % | 75 % |
-| Propriétaires bailleurs privés et institutionnels | 2024 | 34,2 | 66,9 | 101,1 |  | 34 % | 66 |
-| + | 2023 | 14,7 | 74,8 | 89,5 |  | 16 % | 84 % |
-| Syndicats de copropriétaires | 2024 | 312,2 | 230,1 | 542,3 |  | 58 % | 42 % |
-| + | 2023 | 196,3 | 149,5 | 345,8 |  | 57 % | 43 % |
-| Communes (travaux d’office) | 2024 | 0,4 | 0,9 | 1,3 |  | 29 % | 71 % |
-| + | 2023 | 1,5 | 0,1 | 1,6 |  | 94 % | 6 % |
-| + | 2024 | 1170,8 | 1295,8 | 2466,6 |  | 47 % | 53 % |
-| TOTAL | 2023 | 359,9 | 661,2 | 1 021,10 |  | 35 % | 65 % |
+| Profil des bénéficiaires |  | Secteur diffus en M€ | Secteur programmé en M€ | TOTAL en M€ | Part des aides accordées › en secteur diffus | Part des aides accordées › en secteur programmé |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 2024 | 824 | 997,9 | 1821,9 | 45 % | 55 % |
+| Propriétaires occupants | 2023 | 147,3 | 436,8 | 584,1 | 25 % | 75 % |
+| Propriétaires bailleurs privés et institutionnels | 2024 | 34,2 | 66,9 | 101,1 | 34 % | 66 |
+| + | 2023 | 14,7 | 74,8 | 89,5 | 16 % | 84 % |
+| Syndicats de copropriétaires | 2024 | 312,2 | 230,1 | 542,3 | 58 % | 42 % |
+| + | 2023 | 196,3 | 149,5 | 345,8 | 57 % | 43 % |
+| Communes (travaux d’office) | 2024 | 0,4 | 0,9 | 1,3 | 29 % | 71 % |
+| + | 2023 | 1,5 | 0,1 | 1,6 | 94 % | 6 % |
+| + | 2024 | 1170,8 | 1295,8 | 2466,6 | 47 % | 53 % |
+| TOTAL | 2023 | 359,9 | 661,2 | 1 021,10 | 35 % | 65 % |
 <!-- /tableau -->
 
 <!-- p. 91 -->

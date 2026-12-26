@@ -116,17 +116,17 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement de l’emploi |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 1 254 914 000 |  | 1 254 914 000 |  |  |  |
-| › Accès et retour à l’emploi |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 5 951 254 000 |  | 6 157 224 000 |  |  |  |
-|  | Accompagnement des mutations |  | Ministre de l’emploi, de la cohésion sociale | 4 411 691 363 |  | 4 399 691 363 |  |  |  |
-|  | économiques, sociales et démographiques |  | et du logement |  |  |  |  |  |  |
-|  | Amélioration de la qualité de l’emploi et |  | Ministre de l’emploi, de la cohésion sociale | 62 950 000 |  | 83 370 000 |  |  |  |
-|  | des relations du travail |  | et du logement |  |  |  |  |  |  |
-|  | Conception, gestion et évaluation des |  | Ministre de l’emploi, de la cohésion sociale | 769 809 694 |  | 741 747 694 |  | 10 457 |  |
-|  | politiques de l’emploi et du travail |  | et du logement |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 12 450 619 057 |  | 12 636 947 057 |  | 10 457 |
+| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Développement de l’emploi |  | Ministre de l’emploi, de la cohésion sociale et du logement | 1 254 914 000 |  | 1 254 914 000 |  |  |  |
+| › Accès et retour à l’emploi |  | Ministre de l’emploi, de la cohésion sociale et du logement | 5 951 254 000 |  | 6 157 224 000 |  |  |  |
+|  | Accompagnement des mutations | Ministre de l’emploi, de la cohésion sociale | 4 411 691 363 |  | 4 399 691 363 |  |  |  |
+|  | économiques, sociales et démographiques | et du logement |  |  |  |  |  |  |
+|  | Amélioration de la qualité de l’emploi et | Ministre de l’emploi, de la cohésion sociale | 62 950 000 |  | 83 370 000 |  |  |  |
+|  | des relations du travail | et du logement |  |  |  |  |  |  |
+|  | Conception, gestion et évaluation des | Ministre de l’emploi, de la cohésion sociale | 769 809 694 |  | 741 747 694 |  | 10 457 |  |
+|  | politiques de l’emploi et du travail | et du logement |  |  |  |  |  |  |
+|  | Totaux |  |  | 12 450 619 057 |  | 12 636 947 057 |  | 10 457 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -3779,28 +3779,28 @@ Les crédits prévus au titre de la reconnaissance des compétences acquises par
 Les dotations de décentralisation qui compensent aux régions les compétences qui leur ont été transférées en matière de formation professionnelle sont actualisées en PLF 2007 selon un taux prévisionnel de 2,5019 %. Enfin, la compensation des charges résultant de l’application de la loi n°83-8 du 7 janvier 1983 transférant aux régions la compétence de droit commun en matière d’apprentissage et de la loi n°87-572 du 23 juillet 1987 portant rénovation de l’apprentissage ne figure plus sur le budget de l’État ; elle est en effet  assurée en 2007 à part entière par l'affectation aux régions du produit de la contribution au développement de l'apprentissage créée en LFI 2005 et dont le taux est fixé en 2007 à 0,18 % de la masse salariale soumise à la taxe d’apprentissage.
 
 <!-- tableau id=p136-t249 pages=136 -->
-| Compétences transférées | LFI 2006 (1) | LFI 2006 (1) | Crédits prévus en PLF 2007 (1) * (1+2,5019%) | Crédits prévus en PLF 2007 (1) * (1+2,5019%) | Crédits prévus en PLF 2007 (1) * (1+2,5019%) |
-| --- | --- | --- | --- | --- | --- |
-| Application de la loi de décentralisation du 7 janvier 1983 (apprentissage) | 196 | 469 295 |  | sans objet* |  |
-| Application de la loi de décentralisation du 23 juillet 1987 portant rénovation de l’apprentissage | 6 | 530 705 |  | sans objet* |  |
-| Enveloppe de rééquilibrage au titre de l’aménagement du territoire | 10 | 179 780 |  | 10 434 468 |  |
-| Primes d'apprentissage (loi du 27 février 2002) | 765 092 155 ** |  |  | 783 233 | 995 ** |
-| Compensation de la revalorisation de la rémunération des stagiaires | 8 | 816 779 |  | 9 037 366 |  |
-| Apprentissage – Mayotte |  | 248 212 |  |  | 254 422 |
-| Actions qualifiantes (loi quinquennale du 20 décembre 1993) | 338 | 068 825 |  | 346 526 968 |  |
-| Actions décentralisées en faveur des jeunes (loi quinquennale du 20 décembre 1993) | 483 | 804 817 |  | 495 909 130 |  |
-| Frais de gestion du CNASEA liés à la décentralisation des actions qualifiantes et pré qualifiantes (loi quinquennale du 20 décembre 1993) | 4 | 843 942 |  | 4 965 133 |  |
-| TOTAL | 1 814 | 054 510 |  | 1 651 361 482 |  |
-| * compte tenu de l’affectation aux régions du produit de la contribution au développement de l'apprentissage |  |  |  |  |  |
-| ** compte tenu de la fin de la montée en charge de la compensation |  |  |  |  |  |
-| ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT |  |  |  |  |  |
-| › Autorisations d’engagement Crédits de paiement |  |  |  | Différence |  |
-| Affectées Engagements LFI 2006 Demandées LFI 2006 | Demandés | Demandés |  |  |  |
-| non engagées sur années + reports pour 2007 + reports | sur | sur |  |  |  |
-| au 31/12/2005 antérieures non | autorisations | autorisations |  |  |  |
-| couverts par | d’engagement | d’engagement |  |  |  |
-| des paiements au 31/12/2005 | antérieures | nouvelles |  |  |  |
-| › 26 391 729 0 4 672 007 168 4 411 691 363 4 662 067 168 | 609 513 | 4 399 081 850 |  | 48 331 729 |  |
+| Compétences transférées | LFI 2006 (1) | LFI 2006 (1) | Crédits prévus en PLF 2007 (1) * (1+2,5019%) | Crédits prévus en PLF 2007 (1) * (1+2,5019%) |
+| --- | --- | --- | --- | --- |
+| Application de la loi de décentralisation du 7 janvier 1983 (apprentissage) | 196 | 469 295 | sans objet* |  |
+| Application de la loi de décentralisation du 23 juillet 1987 portant rénovation de l’apprentissage | 6 | 530 705 | sans objet* |  |
+| Enveloppe de rééquilibrage au titre de l’aménagement du territoire | 10 | 179 780 | 10 434 468 |  |
+| Primes d'apprentissage (loi du 27 février 2002) | 765 092 155 ** |  | 783 233 | 995 ** |
+| Compensation de la revalorisation de la rémunération des stagiaires | 8 | 816 779 | 9 037 366 |  |
+| Apprentissage – Mayotte |  | 248 212 |  | 254 422 |
+| Actions qualifiantes (loi quinquennale du 20 décembre 1993) | 338 | 068 825 | 346 526 968 |  |
+| Actions décentralisées en faveur des jeunes (loi quinquennale du 20 décembre 1993) | 483 | 804 817 | 495 909 130 |  |
+| Frais de gestion du CNASEA liés à la décentralisation des actions qualifiantes et pré qualifiantes (loi quinquennale du 20 décembre 1993) | 4 | 843 942 | 4 965 133 |  |
+| TOTAL | 1 814 | 054 510 | 1 651 361 482 |  |
+| * compte tenu de l’affectation aux régions du produit de la contribution au développement de l'apprentissage |  |  |  |  |
+| ** compte tenu de la fin de la montée en charge de la compensation |  |  |  |  |
+| ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT |  |  |  |  |
+| › Autorisations d’engagement Crédits de paiement |  |  | Différence |  |
+| Affectées Engagements LFI 2006 Demandées LFI 2006 | Demandés | Demandés |  |  |
+| non engagées sur années + reports pour 2007 + reports | sur | sur |  |  |
+| au 31/12/2005 antérieures non | autorisations | autorisations |  |  |
+| couverts par | d’engagement | d’engagement |  |  |
+| des paiements au 31/12/2005 | antérieures | nouvelles |  |  |
+| › 26 391 729 0 4 672 007 168 4 411 691 363 4 662 067 168 | 609 513 | 4 399 081 850 | 48 331 729 |  |
 <!-- /tableau -->
 
 (*) Rappel : A l’ouverture de la gestion 2006, le montant des engagements pris au titre des autorisations d’engagement des années antérieures s’élevait à : 58.154387.
@@ -4902,19 +4902,19 @@ M€ Prévision d’AE
 <!-- tableau id=p173-t307 pages=173 -->
 2007 Prévision CP 2007
 
-| Engagements juridiques antérieurs à 2007 | Engagements juridiques antérieurs à 2007 | Engagements juridiques antérieurs à 2007 |
-| --- | --- | --- |
-| Subvention CGT |  | 5,56 |
-| Subvention CFE-CGC |  | 2,67 |
-| Subvention CFDT |  | 5,37 |
-| Subvention CGT-FO |  | 5,37 |
-| Subvention CFTC |  | 2,90 |
-| Subvention UNSA |  | 2,22 |
-| Subventions IT |  | 1,39 |
-| Subvention IREO Lille |  | 0,07 |
-| Subvention INFA-CCO |  | 0,04 |
-| Études ou subventions |  | 0,02 |
-| TOTAL |  | 25,61 |
+| Engagements juridiques antérieurs à 2007 | Engagements juridiques antérieurs à 2007 |
+| --- | --- |
+| Subvention CGT | 5,56 |
+| Subvention CFE-CGC | 2,67 |
+| Subvention CFDT | 5,37 |
+| Subvention CGT-FO | 5,37 |
+| Subvention CFTC | 2,90 |
+| Subvention UNSA | 2,22 |
+| Subventions IT | 1,39 |
+| Subvention IREO Lille | 0,07 |
+| Subvention INFA-CCO | 0,04 |
+| Études ou subventions | 0,02 |
+| TOTAL | 25,61 |
 <!-- /tableau -->
 
 Négociation collective : Au niveau national  0,74 M€ sont prévus pour :

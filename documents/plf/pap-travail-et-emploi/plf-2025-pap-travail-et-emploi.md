@@ -1565,17 +1565,17 @@ L’AER a été rétablie à titre exceptionnel en 2009, puis en 2010, afin de t
 <!-- tableau id=p045-t538 pages=45 -->
 02 – Structures de mise en oeuvre de la politique de l'emploi
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 199 512 009 | 2 087 211 785 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 410 911 441 | 1 410 911 441 | 0 |  | 0 |
-| › Subventions pour charges de service public | 1 410 911 441 | 1 410 911 441 | 0 |  | 0 |
-| › Dépenses d’investissement | 22 155 263 | 22 155 263 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 22 155 263 | 22 155 263 | 0 |  | 0 |
-| › Dépenses d’intervention | 766 445 305 | 654 145 081 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 168 000 000 | 162 199 776 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 598 445 305 | 491 945 305 | 0 |  | 0 |
-| Total | 2 199 512 009 | 2 087 211 785 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 199 512 009 | 2 087 211 785 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 410 911 441 | 1 410 911 441 | 0 | 0 |
+| › Subventions pour charges de service public | 1 410 911 441 | 1 410 911 441 | 0 | 0 |
+| › Dépenses d’investissement | 22 155 263 | 22 155 263 | 0 | 0 |
+| › Subventions pour charges d'investissement | 22 155 263 | 22 155 263 | 0 | 0 |
+| › Dépenses d’intervention | 766 445 305 | 654 145 081 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 168 000 000 | 162 199 776 | 0 | 0 |
+| › Transferts aux autres collectivités | 598 445 305 | 491 945 305 | 0 | 0 |
+| Total | 2 199 512 009 | 2 087 211 785 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -1723,13 +1723,13 @@ Pour information, le tableau ci-dessous retrace les montants de l’ensemble des
 <!-- tableau id=p049-t664 pages=49 -->
 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 813 371 277 | 2 344 509 658 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 813 371 277 | 2 344 509 658 | 0 |  | 0 |
-| › Transferts aux entreprises | 1 046 396 151 | 866 080 735 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 766 975 126 | 1 478 428 923 | 0 |  | 0 |
-| Total | 2 813 371 277 | 2 344 509 658 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 813 371 277 | 2 344 509 658 | 0 | 0 |
+| › Dépenses d’intervention | 2 813 371 277 | 2 344 509 658 | 0 | 0 |
+| › Transferts aux entreprises | 1 046 396 151 | 866 080 735 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 766 975 126 | 1 478 428 923 | 0 | 0 |
+| Total | 2 813 371 277 | 2 344 509 658 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -2117,17 +2117,17 @@ Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 <!-- tableau id=p061-t166 pages=61 -->
 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 963 931 292 | 980 189 640 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 86 736 679 | 86 736 679 | 0 |  | 0 |
-| › Subventions pour charges de service public | 86 736 679 | 86 736 679 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 044 356 | 18 302 704 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 2 044 356 | 18 302 704 | 0 |  | 0 |
-| › Dépenses d’intervention | 875 150 257 | 875 150 257 | 0 |  | 0 |
-| › Transferts aux ménages | 839 730 257 | 839 730 257 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 35 420 000 | 35 420 000 | 0 |  | 0 |
-| Total | 963 931 292 | 980 189 640 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 963 931 292 | 980 189 640 | 0 | 0 |
+| › Dépenses de fonctionnement | 86 736 679 | 86 736 679 | 0 | 0 |
+| › Subventions pour charges de service public | 86 736 679 | 86 736 679 | 0 | 0 |
+| › Dépenses d’investissement | 2 044 356 | 18 302 704 | 0 | 0 |
+| › Subventions pour charges d'investissement | 2 044 356 | 18 302 704 | 0 | 0 |
+| › Dépenses d’intervention | 875 150 257 | 875 150 257 | 0 | 0 |
+| › Transferts aux ménages | 839 730 257 | 839 730 257 | 0 | 0 |
+| › Transferts aux autres collectivités | 35 420 000 | 35 420 000 | 0 | 0 |
+| Total | 963 931 292 | 980 189 640 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION
@@ -3590,15 +3590,15 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p103-t213 pages=103 -->
 01 – Développement des compétences par l'alternance
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 558 707 411 | 4 806 239 241 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 373 951 | 373 951 | 0 |  | 0 |
-| › Subventions pour charges de service public | 373 951 | 373 951 | 0 |  | 0 |
-| › Dépenses d’intervention | 4 558 333 460 | 4 805 865 290 | 0 |  | 0 |
-| › Transferts aux entreprises | 4 556 719 128 | 4 804 013 458 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 614 332 | 1 851 832 | 0 |  | 0 |
-| Total | 4 558 707 411 | 4 806 239 241 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 558 707 411 | 4 806 239 241 | 0 | 0 |
+| › Dépenses de fonctionnement | 373 951 | 373 951 | 0 | 0 |
+| › Subventions pour charges de service public | 373 951 | 373 951 | 0 | 0 |
+| › Dépenses d’intervention | 4 558 333 460 | 4 805 865 290 | 0 | 0 |
+| › Transferts aux entreprises | 4 556 719 128 | 4 804 013 458 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 614 332 | 1 851 832 | 0 | 0 |
+| Total | 4 558 707 411 | 4 806 239 241 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION
@@ -3744,15 +3744,15 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 <!-- tableau id=p107-t589 pages=107 -->
 02 – Formation professionnelle des demandeurs d'emploi
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 941 243 862 | 1 158 461 173 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 118 243 862 | 118 243 862 | 0 |  | 0 |
-| › Subventions pour charges de service public | 118 243 862 | 118 243 862 | 0 |  | 0 |
-| › Dépenses d’intervention | 823 000 000 | 1 040 217 311 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 249 271 000 | 370 793 103 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 573 729 000 | 669 424 208 | 0 |  | 0 |
-| Total | 941 243 862 | 1 158 461 173 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 941 243 862 | 1 158 461 173 | 0 | 0 |
+| › Dépenses de fonctionnement | 118 243 862 | 118 243 862 | 0 | 0 |
+| › Subventions pour charges de service public | 118 243 862 | 118 243 862 | 0 | 0 |
+| › Dépenses d’intervention | 823 000 000 | 1 040 217 311 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 249 271 000 | 370 793 103 | 0 | 0 |
+| › Transferts aux autres collectivités | 573 729 000 | 669 424 208 | 0 | 0 |
+| Total | 941 243 862 | 1 158 461 173 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -3891,14 +3891,14 @@ L’ANLCI sera financée à hauteur de 3,24 M€ en autorisations d’engagement
 <!-- tableau id=p111-t394 pages=111 -->
 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 311 324 378 | 351 805 310 | 0 |  | 0 |
-| › Dépenses d’intervention | 311 324 378 | 351 805 310 | 0 |  | 0 |
-| › Transferts aux ménages | 2 300 000 | 2 300 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 166 762 654 | 165 729 544 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 142 261 724 | 183 775 766 | 0 |  | 0 |
-| Total | 311 324 378 | 351 805 310 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 311 324 378 | 351 805 310 | 0 | 0 |
+| › Dépenses d’intervention | 311 324 378 | 351 805 310 | 0 | 0 |
+| › Transferts aux ménages | 2 300 000 | 2 300 000 | 0 | 0 |
+| › Transferts aux entreprises | 166 762 654 | 165 729 544 | 0 | 0 |
+| › Transferts aux autres collectivités | 142 261 724 | 183 775 766 | 0 | 0 |
+| Total | 311 324 378 | 351 805 310 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION
@@ -4041,14 +4041,14 @@ Le dispositif « Transitions collectives » (Transco) est un dispositif co-const
 <!-- tableau id=p116-t172 pages=116 -->
 04 – Financement des structures de la formation professionnelle et de l'emploi
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 089 618 912 | 2 089 795 288 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 035 372 238 | 2 035 372 238 | 0 |  | 0 |
-| › Subventions pour charges de service public | 2 035 372 238 | 2 035 372 238 | 0 |  | 0 |
-| › Dépenses d’intervention | 54 246 674 | 54 423 050 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 54 246 674 | 54 423 050 | 0 |  | 0 |
-| Total | 2 089 618 912 | 2 089 795 288 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 089 618 912 | 2 089 795 288 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 035 372 238 | 2 035 372 238 | 0 | 0 |
+| › Subventions pour charges de service public | 2 035 372 238 | 2 035 372 238 | 0 | 0 |
+| › Dépenses d’intervention | 54 246 674 | 54 423 050 | 0 | 0 |
+| › Transferts aux autres collectivités | 54 246 674 | 54 423 050 | 0 | 0 |
+| Total | 2 089 618 912 | 2 089 795 288 | 0 | 0 |
 <!-- /tableau -->
 
 DÉPENSES DE FONCTIONNEMENT
@@ -4159,13 +4159,13 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 <!-- tableau id=p119-t604 pages=119 -->
 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 820 936 367 | 3 912 370 982 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 820 936 367 | 3 912 370 982 | 0 |  | 0 |
-| › Transferts aux ménages | 1 421 196 854 | 1 421 196 854 | 0 |  | 0 |
-| › Transferts aux entreprises | 2 399 739 513 | 2 491 174 128 | 0 |  | 0 |
-| Total | 3 820 936 367 | 3 912 370 982 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 820 936 367 | 3 912 370 982 | 0 | 0 |
+| › Dépenses d’intervention | 3 820 936 367 | 3 912 370 982 | 0 | 0 |
+| › Transferts aux ménages | 1 421 196 854 | 1 421 196 854 | 0 | 0 |
+| › Transferts aux entreprises | 2 399 739 513 | 2 491 174 128 | 0 | 0 |
+| Total | 3 820 936 367 | 3 912 370 982 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -5389,15 +5389,15 @@ Au 31 décembre 2024, les engagements non couverts par des paiements, à hauteur
 <!-- tableau id=p159-t213 pages=159 -->
 01 – Santé et sécurité au travail
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 24 982 187 | 25 282 187 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 19 290 000 | 19 290 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 19 290 000 | 19 290 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 5 692 187 | 5 992 187 | 0 |  | 0 |
-| › Transferts aux entreprises | 2 400 000 | 2 400 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 292 187 | 3 592 187 | 0 |  | 0 |
-| Total | 24 982 187 | 25 282 187 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 24 982 187 | 25 282 187 | 0 | 0 |
+| › Dépenses de fonctionnement | 19 290 000 | 19 290 000 | 0 | 0 |
+| › Subventions pour charges de service public | 19 290 000 | 19 290 000 | 0 | 0 |
+| › Dépenses d’intervention | 5 692 187 | 5 992 187 | 0 | 0 |
+| › Transferts aux entreprises | 2 400 000 | 2 400 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 292 187 | 3 592 187 | 0 | 0 |
+| Total | 24 982 187 | 25 282 187 | 0 | 0 |
 <!-- /tableau -->
 
 La protection de la santé au travail implique la sensibilisation de l’ensemble des acteurs : entreprises, branches, organisations syndicales et patronales, partenaires institutionnels de la prévention.
@@ -5520,14 +5520,14 @@ Pour l’année 2024, le montant des dépenses relatives au défenseur syndical 
 <!-- tableau id=p162-t507 pages=162 -->
 03 – Dialogue social et démocratie sociale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 143 428 | 45 191 981 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 365 913 | 7 244 469 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 365 913 | 7 244 469 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 777 515 | 37 947 512 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 777 515 | 37 947 512 | 0 |  | 0 |
-| Total | 6 143 428 | 45 191 981 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 143 428 | 45 191 981 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 365 913 | 7 244 469 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 365 913 | 7 244 469 | 0 | 0 |
+| › Dépenses d’intervention | 1 777 515 | 37 947 512 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 777 515 | 37 947 512 | 0 | 0 |
+| Total | 6 143 428 | 45 191 981 | 0 | 0 |
 <!-- /tableau -->
 
 La politique du travail ne peut se construire et s’appliquer sans la participation active des partenaires sociaux, qui doivent être associés à sa conception et sont en outre appelés à jouer un rôle croissant dans sa mise en œuvre, avec une importance nouvelle conférée au droit conventionnel ou d’origine conventionnelle par rapport à l’intervention unilatérale de l’État.
@@ -6914,12 +6914,12 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p201-t213 pages=201 -->
 01 – Soutien au plan d'investissement dans les compétences
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 10 200 000 | 10 200 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 10 200 000 | 10 200 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 10 200 000 | 10 200 000 | 0 |  | 0 |
-| Total | 10 200 000 | 10 200 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 10 200 000 | 10 200 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 10 200 000 | 10 200 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 10 200 000 | 10 200 000 | 0 | 0 |
+| Total | 10 200 000 | 10 200 000 | 0 | 0 |
 <!-- /tableau -->
 
 Le ministère du Travail porte un nouveau plan d’investissement dans les compétences » 2024-2027 (PIC) qui a pour objectif de former et inclure les demandeurs d’emploi éloignés de l’emploi ou de la formation accompagnés par France Travail, et répondre aux besoins des entreprises, en particulier celles avec des métiers en tension. Doté de crédits répartis sur les programmes 102 « accès et retour à l’emploi », 103 « Accompagnement des mutations économiques et développement de l’emploi » et 155, le PIC 2024-2027 a pour objectif de contribuer au plein emploi en augmentant les formations mises à disposition des demandeurs d’emploi et des entreprises (formations avant embauche) financées par les régions sur leur budget propre. Le PIC est un effort additionnel de l’État à l’effort financier premier des régions sur la formation des demandeurs d’emploi, dont c’est la compétence. Le programme 155 accompagne le déploiement du PIC.
@@ -6995,14 +6995,14 @@ Ces crédits doivent également permettre, pour 3,2 M€, en titre 2, de rémun�
 <!-- tableau id=p203-t289 pages=203 -->
 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 201 214 756 | 201 214 756 | 0 |  | 0 |
-| › Dépenses de personnel | 201 214 756 | 201 214 756 | 0 |  | 0 |
-| › Rémunérations d’activité | 128 812 466 | 128 812 466 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 70 711 269 | 70 711 269 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 691 021 | 1 691 021 | 0 |  | 0 |
-| Total | 201 214 756 | 201 214 756 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 201 214 756 | 201 214 756 | 0 | 0 |
+| › Dépenses de personnel | 201 214 756 | 201 214 756 | 0 | 0 |
+| › Rémunérations d’activité | 128 812 466 | 128 812 466 | 0 | 0 |
+| › Cotisations et contributions sociales | 70 711 269 | 70 711 269 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 691 021 | 1 691 021 | 0 | 0 |
+| Total | 201 214 756 | 201 214 756 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de titre 2 de l’action 20 couvrent la rémunération des effectifs mettant en œuvre les politiques de l’emploi et de la formation professionnelle en administration centrale et dans les services déconcentrés.
@@ -7023,14 +7023,14 @@ Enfin, l’action 20 intègre 60 agents contractuels affectés majoritairement e
 <!-- tableau id=p204-t172 pages=204 -->
 21 – Personnels mettant en œuvre les politiques sociales et de la santé
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 322 244 477 | 322 244 477 | 0 |  | 0 |
-| › Dépenses de personnel | 322 244 477 | 322 244 477 | 0 |  | 0 |
-| › Rémunérations d’activité | 206 328 423 | 206 328 423 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 112 844 004 | 112 844 004 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 3 072 050 | 3 072 050 | 0 |  | 0 |
-| Total | 322 244 477 | 322 244 477 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 322 244 477 | 322 244 477 | 0 | 0 |
+| › Dépenses de personnel | 322 244 477 | 322 244 477 | 0 | 0 |
+| › Rémunérations d’activité | 206 328 423 | 206 328 423 | 0 | 0 |
+| › Cotisations et contributions sociales | 112 844 004 | 112 844 004 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 3 072 050 | 3 072 050 | 0 | 0 |
+| Total | 322 244 477 | 322 244 477 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 21 couvrent la rémunération des agents affectés en administration centrale et en services déconcentrés et qui mettent en œuvre les politiques publiques de la cohésion sociale (prévention et lutte contre les exclusions, protection des personnes vulnérables, contrôle et inspection des établissements et services sociaux, inclusion des personnes en situation de handicap, protection de l’enfance, accès à l’hébergement et au logement des personnes en situation d’exclusion, participation à la politique de la ville), les politiques publiques de la santé et qui assurent le pilotage de la sécurité sociale.
@@ -7044,14 +7044,14 @@ Leur nombre est estimé à 3 836,44 ETPT, soit 30,1 % du plafond d’emplois aut
 <!-- tableau id=p204-t530 pages=204 -->
 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 370 534 972 | 370 534 972 | 0 |  | 0 |
-| › Dépenses de personnel | 370 534 972 | 370 534 972 | 0 |  | 0 |
-| › Rémunérations d’activité | 224 371 173 | 224 371 173 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 142 561 083 | 142 561 083 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 3 602 716 | 3 602 716 | 0 |  | 0 |
-| Total | 370 534 972 | 370 534 972 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 370 534 972 | 370 534 972 | 0 | 0 |
+| › Dépenses de personnel | 370 534 972 | 370 534 972 | 0 | 0 |
+| › Rémunérations d’activité | 224 371 173 | 224 371 173 | 0 | 0 |
+| › Cotisations et contributions sociales | 142 561 083 | 142 561 083 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 3 602 716 | 3 602 716 | 0 | 0 |
+| Total | 370 534 972 | 370 534 972 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 22 couvrent la rémunération des agents qui participent à l’action de l’État en matière de santé et de sécurité au travail, d’amélioration de la qualité et de l’effectivité du droit, de développement du dialogue social et de démocratie sociale, ainsi qu’en matière de lutte contre le travail illégal. Les agents concernés relèvent de la direction générale du travail (DGT) et des services déconcentrés ; il s’agit notamment des effectifs de l’inspection du travail affectés dans les unités de contrôle. Les crédits de l’action 22 couvrent également la rémunération d’une partie des agents qui participent aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement de travaux de recherche et d’études. En administration centrale, ces agents sont affectés à la direction de l’animation de la recherche, des études et des statistiques (DARES) et dans les services des services déconcentrés, ils sont chargés des études, des évaluations et des statistiques.
@@ -7068,14 +7068,14 @@ Le nombre d’agents rémunérés sur l’action 22 est estimé à 4 407,53 ETPT
 <!-- tableau id=p205-t250 pages=205 -->
 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 16 086 344 | 16 086 344 | 0 |  | 0 |
-| › Dépenses de personnel | 16 086 344 | 16 086 344 | 0 |  | 0 |
-| › Rémunérations d’activité | 10 122 277 | 10 122 277 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 5 804 893 | 5 804 893 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 159 174 | 159 174 | 0 |  | 0 |
-| Total | 16 086 344 | 16 086 344 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 16 086 344 | 16 086 344 | 0 | 0 |
+| › Dépenses de personnel | 16 086 344 | 16 086 344 | 0 | 0 |
+| › Rémunérations d’activité | 10 122 277 | 10 122 277 | 0 | 0 |
+| › Cotisations et contributions sociales | 5 804 893 | 5 804 893 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 159 174 | 159 174 | 0 | 0 |
+| Total | 16 086 344 | 16 086 344 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 23 couvrent la rémunération des agents qui mettent en œuvre les politiques pour les droits des femmes et pour l’égalité entre les femmes et les hommes, en administration centrale et en services déconcentrés.
@@ -7089,14 +7089,14 @@ Leur nombre est estimé à 171 ETPT, soit 1,3 % du plafond d’emplois autorisé
 <!-- tableau id=p205-t530 pages=205 -->
 24 – Personnels transversaux et de soutien
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 161 989 385 | 161 989 385 | 0 |  | 0 |
-| › Dépenses de personnel | 161 989 385 | 161 989 385 | 0 |  | 0 |
-| › Rémunérations d’activité | 104 840 553 | 104 840 553 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 55 851 611 | 55 851 611 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 297 221 | 1 297 221 | 0 |  | 0 |
-| Total | 161 989 385 | 161 989 385 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 161 989 385 | 161 989 385 | 0 | 0 |
+| › Dépenses de personnel | 161 989 385 | 161 989 385 | 0 | 0 |
+| › Rémunérations d’activité | 104 840 553 | 104 840 553 | 0 | 0 |
+| › Cotisations et contributions sociales | 55 851 611 | 55 851 611 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 297 221 | 1 297 221 | 0 | 0 |
+| Total | 161 989 385 | 161 989 385 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 24 couvrent la rémunération des agents qui concourent aux fonctions transversales et de soutien, en administration centrale et en services déconcentrés.
@@ -7113,14 +7113,14 @@ Leur nombre est estimé à 1 928,75 ETPT, soit 15,1 % du plafond d’emplois aut
 <!-- tableau id=p206-t172 pages=206 -->
 31 – Affaires immobilières
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 34 800 000 | 117 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 28 605 075 | 50 976 985 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 28 605 075 | 50 976 985 | 0 |  | 0 |
-| › Dépenses d’investissement | 6 194 925 | 66 023 015 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 6 194 925 | 66 023 015 | 0 |  | 0 |
-| Total | 34 800 000 | 117 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 34 800 000 | 117 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 28 605 075 | 50 976 985 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 28 605 075 | 50 976 985 | 0 | 0 |
+| › Dépenses d’investissement | 6 194 925 | 66 023 015 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 6 194 925 | 66 023 015 | 0 | 0 |
+| Total | 34 800 000 | 117 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de cette action financent l’ensemble des dépenses immobilières de l’administration centrale des ministères sociaux et de la direction de la cohésion sociale, du travail, de l’emploi et de la population de Saint-Pierre-et-Miquelon. Il s’agit des loyers privés, de la maintenance, de la mise en conformité et de la remise en état des locaux, des charges locatives, des taxes, de l’installation d’équipements techniques, des dépenses d’entretien et des dépenses de construction du second grand site d’administration centrale à Malakoff.
@@ -7180,14 +7180,14 @@ La quasi-totalité des crédits immobiliers des services déconcentrés des mini
 <!-- tableau id=p208-t172 pages=208 -->
 32 – Affaires européennes et internationales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 480 000 | 3 480 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 230 000 | 230 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 230 000 | 230 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 250 000 | 3 250 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 250 000 | 3 250 000 | 0 |  | 0 |
-| Total | 3 480 000 | 3 480 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 480 000 | 3 480 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 230 000 | 230 000 | 0 | 0 |
+| › Subventions pour charges de service public | 230 000 | 230 000 | 0 | 0 |
+| › Dépenses d’intervention | 3 250 000 | 3 250 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 250 000 | 3 250 000 | 0 | 0 |
+| Total | 3 480 000 | 3 480 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits nécessaires aux missions de coopérations bilatérales et d’activités multilatérales européennes et internationales, consistant notamment à :
@@ -7228,12 +7228,12 @@ Les crédits d’intervention de l’action 32 couvrent le financement d’actio
 <!-- tableau id=p209-t261 pages=209 -->
 33 – Financement des agences régionales de santé
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 623 000 000 | 623 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 623 000 000 | 623 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 623 000 000 | 623 000 000 | 0 |  | 0 |
-| Total | 623 000 000 | 623 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 623 000 000 | 623 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 623 000 000 | 623 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 623 000 000 | 623 000 000 | 0 | 0 |
+| Total | 623 000 000 | 623 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action recouvre la subvention pour charges de service public versée aux agences régionales de santé (ARS). La subvention pour charges de service public versée aux ARS permet de financer les dépenses de personnel et de fonctionnement des agences. En plus de la subvention versée par l’État, les ARS reçoivent, pour leur fonctionnement, des contributions des régimes obligatoires de l’assurance-maladie. Leur budget et leurs missions sont présentés dans la partie « Opérateurs ». Au regard de l’instruction du 20 décembre 2023 de la Direction générale des Finances publiques relative aux « modalités d’imputation des subventions pour charges d’investissement, catégorie budgétaire 53 », il apparaît que les ARS n’ont pas vocation à réaliser d’investissement consécutif à l’exécution de politiques publiques confiées par l’État. Par conséquent, en conformité avec cette instruction, les montants estimatifs inscrits à titre informatif au PLF 2024 n’ont pas été confirmés puisque seule une subvention pour charges de service public a été versée. Ainsi, comme pour l’an passé, une subvention unique pour charges de service public sera versée en 2025.
@@ -7247,13 +7247,13 @@ Son montant inscrit en projet de loi de finances pour 2025 s’établit à 623 0
 <!-- tableau id=p209-t670 pages=209 -->
 34 – Politique des ressources humaines
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 49 412 794 | 49 339 213 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 49 412 794 | 49 339 213 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 36 262 794 | 36 189 213 | 0 |  | 0 |
-| › Subventions pour charges de service public | 13 150 000 | 13 150 000 | 0 |  | 0 |
-| Total | 49 412 794 | 49 339 213 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 49 412 794 | 49 339 213 | 0 | 0 |
+| › Dépenses de fonctionnement | 49 412 794 | 49 339 213 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 36 262 794 | 36 189 213 | 0 | 0 |
+| › Subventions pour charges de service public | 13 150 000 | 13 150 000 | 0 | 0 |
+| Total | 49 412 794 | 49 339 213 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 210 -->
@@ -7305,12 +7305,12 @@ Par ailleurs, ces crédits permettent de contribuer au financement des projets d
 <!-- tableau id=p211-t404 pages=211 -->
 35 – Fonctionnement des services
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 16 042 526 | 16 193 281 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 16 042 526 | 16 193 281 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 16 042 526 | 16 193 281 | 0 |  | 0 |
-| Total | 16 042 526 | 16 193 281 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 16 042 526 | 16 193 281 | 0 | 0 |
+| › Dépenses de fonctionnement | 16 042 526 | 16 193 281 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 16 042 526 | 16 193 281 | 0 | 0 |
+| Total | 16 042 526 | 16 193 281 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de fonctionnement des services portés par l’action 35 sont destinés à couvrir :
@@ -7404,12 +7404,12 @@ Depuis la création de la délégation du numérique en santé (DNS), les dispos
 <!-- tableau id=p213-t475 pages=213 -->
 36 – Systèmes d'information
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 92 387 043 | 91 958 814 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 92 387 043 | 91 958 814 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 92 387 043 | 91 958 814 | 0 |  | 0 |
-| Total | 92 387 043 | 91 958 814 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 92 387 043 | 91 958 814 | 0 | 0 |
+| › Dépenses de fonctionnement | 92 387 043 | 91 958 814 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 92 387 043 | 91 958 814 | 0 | 0 |
+| Total | 92 387 043 | 91 958 814 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 36 permet de financer les dépenses nécessaires aux systèmes d’information des ministères sociaux, de façon à assurer leur sécurité, leur bon fonctionnement et à renforcer l’impact et l’efficience des politiques publiques ministérielles.
@@ -7514,12 +7514,12 @@ Pour mémoire, les crédits numériques liés au PIC sont inscrits, en budgétis
 <!-- tableau id=p216-t172 pages=216 -->
 37 – Communication
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 18 730 000 | 18 730 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 18 730 000 | 18 730 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 18 730 000 | 18 730 000 | 0 |  | 0 |
-| Total | 18 730 000 | 18 730 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 18 730 000 | 18 730 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 18 730 000 | 18 730 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 18 730 000 | 18 730 000 | 0 | 0 |
+| Total | 18 730 000 | 18 730 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 37 porte les dépenses de communication se rapportant aux champs de compétences des ministères sociaux hors crédits de communication destinés au Plan d’investissement dans les compétences (PIC) inscrits sur l’action 1.
@@ -7580,12 +7580,12 @@ Dans les domaines du travail et de l’emploi, ces dépenses permettront notamme
 <!-- tableau id=p217-t548 pages=217 -->
 38 – Etudes, statistiques, évaluation et recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 20 135 198 | 20 058 024 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 20 135 198 | 20 058 024 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 20 135 198 | 20 058 024 | 0 |  | 0 |
-| Total | 20 135 198 | 20 058 024 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 20 135 198 | 20 058 024 | 0 | 0 |
+| › Dépenses de fonctionnement | 20 135 198 | 20 058 024 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 20 135 198 | 20 058 024 | 0 | 0 |
+| Total | 20 135 198 | 20 058 024 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 38 porte les dépenses de d’études, statistiques, évaluation et recherche se rapportant aux champs de compétences des ministères sociaux.

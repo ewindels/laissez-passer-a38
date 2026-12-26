@@ -7646,19 +7646,19 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- tableau id=p209-t420 pages=209 unite="(En milliers d’euros)" -->
 dépréciations d’actifs.
 
-| Destination | Personnel |  |  | Fonctionnement | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de l'opérateur | 7 293 |  |  |  | 8 893 | 833 |  | 2 450 |  | 19 469 |
-| Total | 7 293 |  |  |  | 8 893 | 833 |  | 2 450 |  | 19 469 |
-| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |  |
-|  | Réalisation | 2014 (1) |  |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
-|  | ETP |  |  |  | ETPT | ETPT |  | ETPT |  |  |
-| › Emplois rémunérés par l'opérateur : |  | 91 |  |  | 91 |  | 95 |  | 95 |  |
-| ›› - sous plafond |  | 90 |  |  | 90 |  | 93 |  | 93 |  |
-| ›› - hors plafond |  |  | 1 |  | 1 |  | 2 |  | 2 |  |
-| › dont contrats aidés |  |  |  |  |  |  | 2 |  | 2 |  |
-| › Autres emplois en fonction dans l’opérateur : |  |  |  |  |  |  | 1 |  | 1 |  |
-| ›› - rémunérés par l'État par d’autres programmes |  |  |  |  |  |  | 1 |  | 1 |  |
+| Destination | Personnel |  |  | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de l'opérateur | 7 293 |  |  | 8 893 | 833 |  | 2 450 |  | 19 469 |
+| Total | 7 293 |  |  | 8 893 | 833 |  | 2 450 |  | 19 469 |
+| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |
+|  | Réalisation | 2014 (1) |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
+|  | ETP |  |  | ETPT | ETPT |  | ETPT |  |  |
+| › Emplois rémunérés par l'opérateur : |  | 91 |  | 91 |  | 95 |  | 95 |  |
+| ›› - sous plafond |  | 90 |  | 90 |  | 93 |  | 93 |  |
+| ›› - hors plafond |  |  | 1 | 1 |  | 2 |  | 2 |  |
+| › dont contrats aidés |  |  |  |  |  | 2 |  | 2 |  |
+| › Autres emplois en fonction dans l’opérateur : |  |  |  |  |  | 1 |  | 1 |  |
+| ›› - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 1 |  | 1 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014.

@@ -3392,26 +3392,26 @@ MODAL 2017 est un modèle de répartition théorique des crédits et des emplois
 <!-- tableau id=p095-t139 pages=95 -->
 Décomposition des crédits par enveloppe (en valeurs relatives et absolues)
 
-| Crédits du modèle (776 M€) › Enseignement | Crédits du modèle (776 M€) › dont 294 503 › Enseignement | 268 € à l’activité et à l’incitation | 268 € à l’activité et à l’incitation | 268 € à l’activité et à l’incitation › Recherche |  |
-| --- | --- | --- | --- | --- | --- |
-| 65,0 % |  |  |  | 35,0 % |  |
-| › 191 427 124 € |  |  |  | 103 076 144 € |  |
-| › Activité | Incitation |  | Activité |  | Incitation |
-| ›› 52,0 % | 13,0 % |  |  | 28,0 % | 7,0 % |
-| › 153 141 699 € | 38 285 425 € |  | 82 460 915 € 20 615 229 € |  |  |
-| ›› dont diplômés | 10,0 % |  |  | dont thèses soutenues | 3,5 % |
-|  | 29 450 327 € |  |  |  | 10 307 614 € |
-| › dont apprentissage | 2,1 % |  |  | dont PCRD | 3,0 % |
-|  | 6 184 569 € |  |  |  | 8 835 098 € |
-| › dont ouverture sociale | 0,5 % |  |  | dont IUF | 0,5 % |
-|  | 1 472 516 € |  |  |  | 1 472 516 € |
-| › dont formation continue | 0,4 % |  |  |  |  |
-| › | 1 178 013 € |  |  |  |  |
-|  | Enseignement |  |  | Recherche |  |
-| › Indicateur n°1 Activité Nombre d’inscrits pondérés |  |  |  | Indicateur n°2 Nombre d’enseignants-chercheurs pondérés |  |
-| › | Indicateur n°3 |  |  | Indicateur n°4 |  |
-| › Nombre | de diplômés pondérés |  |  | Nombre de thèses soutenues |  |
-| › Incitation Indicateur n°5 Taux d’atteinte en étudiants boursiers | Indicateur n°6 Indicateur n°7 Taux Taux d’atteinte d’atteinte en heures en étudiants de form. continue apprentis |  |  | Indicateur n°8 Taux d’atteinte en membres de l’IUF | Indicateur n°9 Taux d’atteinte en contribution au PCRD |
+| Crédits du modèle (776 M€) › Enseignement | Crédits du modèle (776 M€) › dont 294 503 › Enseignement | 268 € à l’activité et à l’incitation | 268 € à l’activité et à l’incitation › Recherche |  |
+| --- | --- | --- | --- | --- |
+| 65,0 % |  |  | 35,0 % |  |
+| › 191 427 124 € |  |  | 103 076 144 € |  |
+| › Activité | Incitation | Activité |  | Incitation |
+| ›› 52,0 % | 13,0 % |  | 28,0 % | 7,0 % |
+| › 153 141 699 € | 38 285 425 € | 82 460 915 € 20 615 229 € |  |  |
+| ›› dont diplômés | 10,0 % |  | dont thèses soutenues | 3,5 % |
+|  | 29 450 327 € |  |  | 10 307 614 € |
+| › dont apprentissage | 2,1 % |  | dont PCRD | 3,0 % |
+|  | 6 184 569 € |  |  | 8 835 098 € |
+| › dont ouverture sociale | 0,5 % |  | dont IUF | 0,5 % |
+|  | 1 472 516 € |  |  | 1 472 516 € |
+| › dont formation continue | 0,4 % |  |  |  |
+| › | 1 178 013 € |  |  |  |
+|  | Enseignement |  | Recherche |  |
+| › Indicateur n°1 Activité Nombre d’inscrits pondérés |  |  | Indicateur n°2 Nombre d’enseignants-chercheurs pondérés |  |
+| › | Indicateur n°3 |  | Indicateur n°4 |  |
+| › Nombre | de diplômés pondérés |  | Nombre de thèses soutenues |  |
+| › Incitation Indicateur n°5 Taux d’atteinte en étudiants boursiers | Indicateur n°6 Indicateur n°7 Taux Taux d’atteinte d’atteinte en heures en étudiants de form. continue apprentis |  | Indicateur n°8 Taux d’atteinte en membres de l’IUF | Indicateur n°9 Taux d’atteinte en contribution au PCRD |
 <!-- /tableau -->
 
 La transparence et la lisibilité des principes et des critères retenus sont des conditions indispensables à sa mise en œuvre. C’est pourquoi une enquête dite de « partage des données » a lieu en octobre chaque année, afin d’échanger avec les établissements sur l’ensemble des données du modèle. Par ailleurs, en annexe de sa notification initiale, chaque école d’ingénieurs reçoit une fiche explicative individuelle des résultats de MODAL, recensant notamment les données prises en compte et le positionnement relatif de l’école pour chaque indicateur. En outre, un rapport de présentation détaillé sur MODAL (principes, mécanismes et résultats) a été mis à disposition des établissements en 2015. Un supplément annuel de ce rapport présente les nouveaux résultats, les changements de périmètre ainsi que les nouveaux indicateurs (introduction en 2017 d’un indicateur d’ouverture sociale des formations).

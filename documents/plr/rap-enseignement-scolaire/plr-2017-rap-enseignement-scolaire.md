@@ -2164,11 +2164,11 @@ ACTION N° 05 Remplacement
 <!-- tableau id=p062-t473 pages=62 -->
 ACTION N° 06
 
-| Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  | Réalisation |  |  |
-| › (y.c. FDC et ADP) | Titre 2 | Autres titres |  | Total | Titre 2 | Autres titres | Total |
-| › Autorisations d’engagement 1 275 298 779 6 540 000 Crédits de paiement 1 275 298 779 6 540 000 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 1 281 838 779 1 281 838 779 | 1 195 115 722 1 195 115 722 | 6 615 711 6 603 369 | 1 201 731 433 1 201 719 091 |
+| Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique | Pilotage et encadrement pédagogique |
+| --- | --- | --- | --- | --- | --- | --- |
+| Prévision LFI |  |  |  | Réalisation |  |  |
+| › (y.c. FDC et ADP) | Titre 2 | Autres titres | Total | Titre 2 | Autres titres | Total |
+| › Autorisations d’engagement 1 275 298 779 6 540 000 Crédits de paiement 1 275 298 779 6 540 000 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 1 281 838 779 1 281 838 779 | 1 195 115 722 1 195 115 722 | 6 615 711 6 603 369 | 1 201 731 433 1 201 719 091 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT

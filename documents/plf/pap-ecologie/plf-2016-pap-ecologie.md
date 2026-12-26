@@ -7154,24 +7154,24 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- tableau id=p219-t348 pages=219 unite="(En milliers d’euros)" -->
 dépréciations d’actifs.
 
-| Destination | Personnel | Fonctionnement | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activités d'accompagnement | 1 065 |  | 385 | 0 |  | 79 |  | 1 529 |
-| Activités de soutien et de management | 2 124 |  | 767 | 0 |  | 158 |  | 3 049 |
-| Ingénierie de gestion | 1 799 |  | 1 939 | 0 |  | 853 |  | 4 591 |
-| Interventions foncières | 1 876 |  | 1 967 | 0 |  | 18 261 |  | 22 104 |
-| Restauration et aménagement | 2 538 |  | 2 205 | 0 |  | 9 075 |  | 13 818 |
-| Total | 9 402 |  | 7 263 | 0 |  | 28 426 |  | 45 091 |
-| CONSOLIDATION DES EMPLOIS DE | L’OPÉRATEUR |  |  |  |  |  |  |  |
-|  | Réalisation 2014 (1) |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
-|  | ETP |  | ETPT | ETPT |  | ETPT |  |  |
-| › Emplois rémunérés par l'opérateur : | 151 |  | 154 | 156 |  |  | 174 |  |
-| ›› - sous plafond | 125 |  | 130 | 135 |  |  | 140 |  |
-| ›› - hors plafond | 26 |  | 24 |  | 21 |  | 34 |  |
-| › dont contrats aidés | 15 |  | 15 |  | 17 |  | 23 |  |
-| › Autres emplois en fonction dans l’opérateur : |  |  | 24 |  | 24 |  | 21 |  |
-| ›› - rémunérés par l'État par d’autres programmes |  |  | 3 |  | 3 |  |  |  |
-| ›› - rémunérés par d'autres collectivités ou organismes |  |  | 21 |  | 21 |  | 21 |  |
+| Destination | Personnel | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Activités d'accompagnement | 1 065 | 385 | 0 |  | 79 |  | 1 529 |
+| Activités de soutien et de management | 2 124 | 767 | 0 |  | 158 |  | 3 049 |
+| Ingénierie de gestion | 1 799 | 1 939 | 0 |  | 853 |  | 4 591 |
+| Interventions foncières | 1 876 | 1 967 | 0 |  | 18 261 |  | 22 104 |
+| Restauration et aménagement | 2 538 | 2 205 | 0 |  | 9 075 |  | 13 818 |
+| Total | 9 402 | 7 263 | 0 |  | 28 426 |  | 45 091 |
+| CONSOLIDATION DES EMPLOIS DE | L’OPÉRATEUR |  |  |  |  |  |  |
+|  | Réalisation 2014 (1) |  | LFI 2015 (2) |  | PLF 2016 |  |  |
+|  | ETP | ETPT | ETPT |  | ETPT |  |  |
+| › Emplois rémunérés par l'opérateur : | 151 | 154 | 156 |  |  | 174 |  |
+| ›› - sous plafond | 125 | 130 | 135 |  |  | 140 |  |
+| ›› - hors plafond | 26 | 24 |  | 21 |  | 34 |  |
+| › dont contrats aidés | 15 | 15 |  | 17 |  | 23 |  |
+| › Autres emplois en fonction dans l’opérateur : |  | 24 |  | 24 |  | 21 |  |
+| ›› - rémunérés par l'État par d’autres programmes |  | 3 |  | 3 |  |  |  |
+| ›› - rémunérés par d'autres collectivités ou organismes |  | 21 |  | 21 |  | 21 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014.
@@ -7293,21 +7293,21 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- tableau id=p222-t246 pages=222 unite="(En milliers d’euros)" -->
 dépréciations d’actifs.
 
-| Destination | Personnel |  | Fonctionnement | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale et logistique | 609 |  |  | 156 |  |  | 21 |  | 786 |
-| Biodiversité |  |  |  | 359 | 800 |  | 153 |  | 1 312 |
-| Gestion de l'eau |  |  |  | 236 | 1 435 |  | 409 |  | 2 080 |
-| Total | 609 |  |  | 751 | 2 235 |  | 583 |  | 4 178 |
-| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |
-|  | Réalisation | 2014 (1) |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
-|  | ETP |  |  | ETPT | ETPT |  | ETPT |  |  |
-| › Emplois rémunérés par l'opérateur : |  | 12 |  | 9 |  | 9 |  | 9 |  |
-| ›› - sous plafond |  | 8 |  | 8 |  | 8 |  | 8 |  |
-| ›› - hors plafond |  | 4 |  | 1 |  | 1 |  | 1 |  |
-| › dont contrats aidés |  | 0 |  |  |  | 1 |  | 1 |  |
-| › Autres emplois en fonction dans l’opérateur : |  |  |  | 1 |  |  |  | 1 |  |
-| ›› - rémunérés par l'État par d’autres programmes |  |  |  | 1 |  |  |  | 1 |  |
+| Destination | Personnel |  | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale et logistique | 609 |  | 156 |  |  | 21 |  | 786 |
+| Biodiversité |  |  | 359 | 800 |  | 153 |  | 1 312 |
+| Gestion de l'eau |  |  | 236 | 1 435 |  | 409 |  | 2 080 |
+| Total | 609 |  | 751 | 2 235 |  | 583 |  | 4 178 |
+| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |
+|  | Réalisation | 2014 (1) |  | LFI 2015 (2) |  | PLF 2016 |  |  |
+|  | ETP |  | ETPT | ETPT |  | ETPT |  |  |
+| › Emplois rémunérés par l'opérateur : |  | 12 | 9 |  | 9 |  | 9 |  |
+| ›› - sous plafond |  | 8 | 8 |  | 8 |  | 8 |  |
+| ›› - hors plafond |  | 4 | 1 |  | 1 |  | 1 |  |
+| › dont contrats aidés |  | 0 |  |  | 1 |  | 1 |  |
+| › Autres emplois en fonction dans l’opérateur : |  |  | 1 |  |  |  | 1 |  |
+| ›› - rémunérés par l'État par d’autres programmes |  |  | 1 |  |  |  | 1 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014.
@@ -7389,23 +7389,23 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- tableau id=p224-t184 pages=224 unite="(En milliers d’euros)" -->
 dépréciations d’actifs.
 
-| Destination |  | Personnel |  |  | Fonctionnement | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communications / éditions |  |  |  |  |  | 171 |  |  |  |  | 171 |
-| Formations/métiers |  |  |  |  |  | 875 |  |  |  |  | 875 |
-| Moyens Généraux |  | 1 362 |  |  |  | 957 |  |  | 55 |  | 2 374 |
-| Plate-formes thématiques |  |  |  |  |  | 183 |  |  |  |  | 183 |
-| Services expertises |  |  |  |  |  | 142 |  |  |  |  | 142 |
-| Total |  | 1 362 |  |  |  | 2 328 |  |  | 55 |  | 3 745 |
-| CONSOLIDATION DES EMPLOIS DE | L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |  |
-|  |  | Réalisation | 2014 (1) |  |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
-|  |  | ETP |  |  |  | ETPT | ETPT |  | ETPT |  |  |
-| › Emplois rémunérés par l'opérateur : |  |  | 21 |  |  | 21 |  | 23 |  | 29 |  |
-| ›› - sous plafond |  |  | 16 |  |  | 17 |  | 19 |  | 19 |  |
-| ›› - hors plafond |  |  |  | 5 |  | 4 |  | 4 |  | 10 |  |
-| › dont contrats aidés |  |  |  |  |  |  |  | 0 |  | 4 |  |
-| › Autres emplois en fonction dans l’opérateur : |  |  |  |  |  | 12 |  | 9 |  | 9 |  |
-| ›› - rémunérés par d'autres collectivités ou organismes |  |  |  |  |  | 12 |  | 9 |  | 9 |  |
+| Destination |  | Personnel |  |  | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Communications / éditions |  |  |  |  | 171 |  |  |  |  | 171 |
+| Formations/métiers |  |  |  |  | 875 |  |  |  |  | 875 |
+| Moyens Généraux |  | 1 362 |  |  | 957 |  |  | 55 |  | 2 374 |
+| Plate-formes thématiques |  |  |  |  | 183 |  |  |  |  | 183 |
+| Services expertises |  |  |  |  | 142 |  |  |  |  | 142 |
+| Total |  | 1 362 |  |  | 2 328 |  |  | 55 |  | 3 745 |
+| CONSOLIDATION DES EMPLOIS DE | L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |
+|  |  | Réalisation | 2014 (1) |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
+|  |  | ETP |  |  | ETPT | ETPT |  | ETPT |  |  |
+| › Emplois rémunérés par l'opérateur : |  |  | 21 |  | 21 |  | 23 |  | 29 |  |
+| ›› - sous plafond |  |  | 16 |  | 17 |  | 19 |  | 19 |  |
+| ›› - hors plafond |  |  |  | 5 | 4 |  | 4 |  | 10 |  |
+| › dont contrats aidés |  |  |  |  |  |  | 0 |  | 4 |  |
+| › Autres emplois en fonction dans l’opérateur : |  |  |  |  | 12 |  | 9 |  | 9 |  |
+| ›› - rémunérés par d'autres collectivités ou organismes |  |  |  |  | 12 |  | 9 |  | 9 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014.
@@ -11150,27 +11150,27 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- tableau id=p327-t184 pages=327 unite="(En milliers d’euros)" -->
 dépréciations d’actifs.
 
-| Destination | Personnel | Fonctionnement | Fonctionnement | Intervention | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres actions | 3 600 |  | 49 424 | 78 908 |  | 568 | 132 500 |
-| Bâtiments économes en énergie | 0 |  | 1 903 | 31 881 |  | 14 | 33 798 |
-| Budget de moyens | 74 350 |  | 18 788 |  |  | 3 999 | 97 137 |
-| Chaleur renouvelable | 0 |  | 3 303 | 172 920 |  | 1 067 | 177 290 |
-| Déchets et économie circulaire | 0 |  | 11 951 | 146 455 |  | 1 351 | 159 757 |
-| Ressources propres | 2 600 |  | 3 919 | 41 656 |  | 0 | 48 175 |
-| Total | 80 550 |  | 89 288 | 471 820 |  | 6 999 | 648 657 |
-| es différences entre les montants des postes « fonctionnement » et |  |  |  | « intervention |  | » du tableau « dépe |  |
-| estination » et de celui relatif au compte de | résultat de l’ADEME |  | s’expliquent par la déduction des charges ca |  |  |  |  |
-| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |
-|  | Réalisation 2014 (1) |  |  | LFI 2015 (2) |  | PLF 2016 |  |
-|  | ETP |  | ETPT | ETPT |  | ETPT |  |
-| › Emplois rémunérés par l'opérateur : | 1 144 |  | 1 145 | 1 166 |  | 1 | 1 147 |
-| ›› - sous plafond | 937 |  | 936 | 926 |  |  | 907 |
-| ›› - hors plafond | 207 |  | 209 | 240 |  |  | 240 |
-| › dont contrats aidés | 8 |  | 4 | 23 |  |  | 23 |
-| › Autres emplois en fonction dans l’opérateur : |  |  | 30 | 38 |  |  | 38 |
-| ›› - rémunérés par l'État par d’autres programmes |  |  | 27 | 36 |  |  | 35 |
-| ›› - rémunérés par d'autres collectivités ou organismes |  |  | 3 |  | 2 |  | 3 |
+| Destination | Personnel | Fonctionnement | Intervention | Investissement | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autres actions | 3 600 | 49 424 | 78 908 |  | 568 | 132 500 |
+| Bâtiments économes en énergie | 0 | 1 903 | 31 881 |  | 14 | 33 798 |
+| Budget de moyens | 74 350 | 18 788 |  |  | 3 999 | 97 137 |
+| Chaleur renouvelable | 0 | 3 303 | 172 920 |  | 1 067 | 177 290 |
+| Déchets et économie circulaire | 0 | 11 951 | 146 455 |  | 1 351 | 159 757 |
+| Ressources propres | 2 600 | 3 919 | 41 656 |  | 0 | 48 175 |
+| Total | 80 550 | 89 288 | 471 820 |  | 6 999 | 648 657 |
+| es différences entre les montants des postes « fonctionnement » et |  |  | « intervention |  | » du tableau « dépe |  |
+| estination » et de celui relatif au compte de | résultat de l’ADEME | s’expliquent par la déduction des charges ca |  |  |  |  |
+| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |
+|  | Réalisation 2014 (1) |  | LFI 2015 (2) |  | PLF 2016 |  |
+|  | ETP | ETPT | ETPT |  | ETPT |  |
+| › Emplois rémunérés par l'opérateur : | 1 144 | 1 145 | 1 166 |  | 1 | 1 147 |
+| ›› - sous plafond | 937 | 936 | 926 |  |  | 907 |
+| ›› - hors plafond | 207 | 209 | 240 |  |  | 240 |
+| › dont contrats aidés | 8 | 4 | 23 |  |  | 23 |
+| › Autres emplois en fonction dans l’opérateur : |  | 30 | 38 |  |  | 38 |
+| ›› - rémunérés par l'État par d’autres programmes |  | 27 | 36 |  |  | 35 |
+| ›› - rémunérés par d'autres collectivités ou organismes |  | 3 |  | 2 |  | 3 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014.

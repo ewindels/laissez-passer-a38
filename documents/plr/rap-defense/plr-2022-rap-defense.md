@@ -19375,22 +19375,22 @@ Il combine à la fois des opérations lourdes, selon un mode d’action traditio
 <!-- tableau id=p436-t276 pages=436 -->
 II – CIBLE
 
-| Étape 3 (reste à faire) Matériels | Étape 3 (reste à faire) Matériels | Initiale | Initiale | PAP 2022 | PAP 2022 | Actuelle | Actuelle | Raison de la modification |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ARS (centre ACCS) |  |  | 3 | 1 |  | 1 |  | Réactualisation 2003 |
-| Contrôles locaux d’aérodromes (CLA) Étape 4 phase 1 Matériels |  | 31 Initiale |  | 26 PAP 2022 |  | 26 Actuelle |  | Mis en cohérence avec les décisions de la LPM 2014-2019 Raison de la modification |
-| Rénovation de radars haute et moyenne altitudes |  |  | 10 | 10 |  | 10 |  |  |
-|  |  |  |  |  |  |  |  | adaptation du périmètre |
-| Radars d’atterrissage |  |  | 6 | 2 |  | 2 |  | en cohérence avec les travaux de programmation. |
-| Radars fixes (Nice et Lyon) Étape 4 phase 2 Matériels |  |  | 1 Initiale | 2 PAP 2022 |  | 2 Actuelle |  | Remplacement anticipé du radar de Lyon car impossibilité de prolonger la vie du radar actuel Raison de la modification |
-| Radars fixes moyenne et basse altitude 3D |  |  | 12 | 12 |  | 12 |  |  |
-| Radars fixes d’approche 2D |  |  | 3 | 3 |  | 3 |  |  |
-| Radars tactiques 3D |  |  | 4 | 4 |  | 4 |  |  |
-| Centre ACCS de remplacement Étape 5 incrément Matériels |  | 1 22 Initiale |  | 1 1 PAP 2022 Actuelle Raison de la modification |  |  |  |  |
-| Radars d’approche |  |  | 7 | Non définie lors du PAP 2022 |  | 7 |  |  |
-| Radars tactiques 3D |  |  | 4 | Non définie lors du PAP 2022 |  | 4 |  |  |
-| Radars d’approche et d’aide à l’atterrissage |  |  | 4 | Non définie lors du PAP 2022 |  | 4 |  |  |
-| ACCS Standard 1 |  |  | 1 | Non définie lors du PAP 2022 |  | 1 |  |  |
+| Étape 3 (reste à faire) Matériels | Initiale | Initiale | PAP 2022 | Actuelle | Raison de la modification |
+| --- | --- | --- | --- | --- | --- |
+| ARS (centre ACCS) |  | 3 | 1 | 1 | Réactualisation 2003 |
+| Contrôles locaux d’aérodromes (CLA) Étape 4 phase 1 Matériels | 31 Initiale |  | 26 PAP 2022 | 26 Actuelle | Mis en cohérence avec les décisions de la LPM 2014-2019 Raison de la modification |
+| Rénovation de radars haute et moyenne altitudes |  | 10 | 10 | 10 |  |
+|  |  |  |  |  | adaptation du périmètre |
+| Radars d’atterrissage |  | 6 | 2 | 2 | en cohérence avec les travaux de programmation. |
+| Radars fixes (Nice et Lyon) Étape 4 phase 2 Matériels |  | 1 Initiale | 2 PAP 2022 | 2 Actuelle | Remplacement anticipé du radar de Lyon car impossibilité de prolonger la vie du radar actuel Raison de la modification |
+| Radars fixes moyenne et basse altitude 3D |  | 12 | 12 | 12 |  |
+| Radars fixes d’approche 2D |  | 3 | 3 | 3 |  |
+| Radars tactiques 3D |  | 4 | 4 | 4 |  |
+| Centre ACCS de remplacement Étape 5 incrément Matériels | 1 22 Initiale |  | 1 1 PAP 2022 Actuelle Raison de la modification |  |  |
+| Radars d’approche |  | 7 | Non définie lors du PAP 2022 | 7 |  |
+| Radars tactiques 3D |  | 4 | Non définie lors du PAP 2022 | 4 |  |
+| Radars d’approche et d’aide à l’atterrissage |  | 4 | Non définie lors du PAP 2022 | 4 |  |
+| ACCS Standard 1 |  | 1 | Non définie lors du PAP 2022 | 1 |  |
 <!-- /tableau -->
 
 <!-- p. 437 -->

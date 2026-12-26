@@ -11076,24 +11076,24 @@ La commande de 2005 a été fractionnée (3ème lot en cours de création) et le
 <!-- tableau id=p295-t369 pages=295 -->
 La commande de 2005 a été fractionnée (3ème lot en cours de création) et les livraisons ont été ré-échelonnées. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements |  |  | Avant 2006 | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MIDS et suivi service | en | PAP |  |  | 229,51 | 2,56 |  | 232,07 |  |  |  |  |  |
-|  |  | RAP |  |  | 2,67 | 17,31 |  | 19,98 |  |  |  |  |  |
-| › Terminaux MIDS terre |  | PAP |  |  | 55,14 | 10,6 |  | 65,74 |  |  |  |  |  |
-|  |  | RAP |  |  | 54,62 | 25,17 |  | 79,79 |  |  |  |  |  |
-| Total |  | PAP (a) RAP (b) |  |  | 284,65 57,29 | 13,16 42,48 |  | 297,81 99,77 |  |  |  |  |  |
-|  |  | Écart (b) – (a) |  |  | -227,36 | 29,32 |  | -198,04 |  |  |  |  |  |
-| Paiements |  |  | sur engagements antérieurs à 2006 |  |  |  |  | sur engagements 2006 |  |  | sur total des engagements fin 2006 |  |  |
-|  |  |  | Avant 2006 |  | 2006 | Après Total 2006 |  | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total |
-| › MIDS et suivi en service | PAP |  | 195,94 |  | 11,09 | 22,48 | 229,51 | 1,63 | 232,07 | 2,56 | 10,38 | 25,75 | 232,07 |
-|  | RAP |  | 2,52 |  |  |  |  |  |  |  | 9,34 | 8,12 | 19,98 |
-| › terminaux | PAP |  | 49,20 |  | 3,26 | 2,68 | 55,14 | 5,01 | 65,74 | 10,6 | 10,60 | 5,94 | 65,74 |
-| › MIDS terre | RAP |  | 45,24 |  |  |  |  |  |  |  | 13,30 | 21,25 | 79,79 |
-|  | PAP (a) |  | 245,14 |  | 14,35 | 25,16 | 284,65 | 6,64 | 297,81 | 13,16 | 20,99 | 31,68 | 297,81 |
-| Total |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | RAP (b) |  | 47,76 |  |  |  |  |  |  |  | 22,63 | 29,38 | 99,77 |
-| › | Ecart (b) – (a) |  | -197,38 |  |  |  |  |  |  |  | 1,64 | -2,30 | -198,04 |
+| Engagements | Engagements |  |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MIDS et suivi service | en | PAP |  | 229,51 | 2,56 |  | 232,07 |  |  |  |  |  |
+|  |  | RAP |  | 2,67 | 17,31 |  | 19,98 |  |  |  |  |  |
+| › Terminaux MIDS terre |  | PAP |  | 55,14 | 10,6 |  | 65,74 |  |  |  |  |  |
+|  |  | RAP |  | 54,62 | 25,17 |  | 79,79 |  |  |  |  |  |
+| Total |  | PAP (a) RAP (b) |  | 284,65 57,29 | 13,16 42,48 |  | 297,81 99,77 |  |  |  |  |  |
+|  |  | Écart (b) – (a) |  | -227,36 | 29,32 |  | -198,04 |  |  |  |  |  |
+| Paiements |  |  | sur engagements antérieurs à 2006 |  |  |  | sur engagements 2006 |  |  | sur total des engagements fin 2006 |  |  |
+|  |  |  | Avant 2006 | 2006 | Après Total 2006 |  | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total |
+| › MIDS et suivi en service | PAP |  | 195,94 | 11,09 | 22,48 | 229,51 | 1,63 | 232,07 | 2,56 | 10,38 | 25,75 | 232,07 |
+|  | RAP |  | 2,52 |  |  |  |  |  |  | 9,34 | 8,12 | 19,98 |
+| › terminaux | PAP |  | 49,20 | 3,26 | 2,68 | 55,14 | 5,01 | 65,74 | 10,6 | 10,60 | 5,94 | 65,74 |
+| › MIDS terre | RAP |  | 45,24 |  |  |  |  |  |  | 13,30 | 21,25 | 79,79 |
+|  | PAP (a) |  | 245,14 | 14,35 | 25,16 | 284,65 | 6,64 | 297,81 | 13,16 | 20,99 | 31,68 | 297,81 |
+| Total |  |  |  |  |  |  |  |  |  |  |  |  |
+| › | RAP (b) |  | 47,76 |  |  |  |  |  |  | 22,63 | 29,38 | 99,77 |
+| › | Ecart (b) – (a) |  | -197,38 |  |  |  |  |  |  | 1,64 | -2,30 | -198,04 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 18 : C4ISR
@@ -11423,18 +11423,18 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p301-t484 pages=301 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements |  |  |  | Avant 2006 | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | PAP |  |  | 646,40 | 40,07 |  | 686,47 |  |  |  |  |  |
-|  |  | RAP |  |  | 649,39 | 10,60 |  | 659,99 |  |  |  |  |  |
-|  |  | Écart (b) – (a) |  |  | 2,99 | -29,47 |  | -26,48 |  |  |  |  |  |
-| › L’écart sur | les engagements est |  |  |  | dû à des | retards industriels sur l’industrialisation. |  |  |  |  |  |  |  |
-| ›› Paiements |  |  | sur engagements antérieurs à 2006 |  |  |  |  | sur engagements 2006 |  |  | sur total des engagements fin 2006 |  |  |
-| ›› |  |  | Avant 2006 |  | 2006 | Après Total 2006 |  | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total |
-| ›› | PAP (a) |  | 603,70 |  | 17,2 | 25,50 | 646,40 | 3,34 | 36,73 | 40,07 | 20,54 | 62,23 | 686,47 |
-| Total |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | RAP (b) |  | 592,03 |  |  |  |  |  |  |  | 22,82 | 45,14 | 659,99 |
-| ›› | Ecart (b) – (a) |  | -11,67 |  |  |  |  |  |  |  | 2,28 | -20,49 | -29,48 |
+| Engagements |  |  |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | PAP |  | 646,40 | 40,07 |  | 686,47 |  |  |  |  |  |
+|  |  | RAP |  | 649,39 | 10,60 |  | 659,99 |  |  |  |  |  |
+|  |  | Écart (b) – (a) |  | 2,99 | -29,47 |  | -26,48 |  |  |  |  |  |
+| › L’écart sur | les engagements est |  |  | dû à des | retards industriels sur l’industrialisation. |  |  |  |  |  |  |  |
+| ›› Paiements |  |  | sur engagements antérieurs à 2006 |  |  |  | sur engagements 2006 |  |  | sur total des engagements fin 2006 |  |  |
+| ›› |  |  | Avant 2006 | 2006 | Après Total 2006 |  | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total |
+| ›› | PAP (a) |  | 603,70 | 17,2 | 25,50 | 646,40 | 3,34 | 36,73 | 40,07 | 20,54 | 62,23 | 686,47 |
+| Total |  |  |  |  |  |  |  |  |  |  |  |  |
+| › | RAP (b) |  | 592,03 |  |  |  |  |  |  | 22,82 | 45,14 | 659,99 |
+| ›› | Ecart (b) – (a) |  | -11,67 |  |  |  |  |  |  | 2,28 | -20,49 | -29,48 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 22 : Aéromobilité - TIGRE
@@ -11567,11 +11567,11 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p304-t394 pages=304 -->
 Commentaires :  Cf. § 5.2. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Avant 2006 | 2006 | Total |
-| --- | --- | --- | --- | --- |
-|  | PAP | 1 662,85 | 111,41 | 1 774,26 |
-|  | RAP | 1 446,13 | 50,92 | 1 497,05 |
-|  | Écart (b) – (a) | -216,72 | -60,49 | -277,21 |
+| Engagements | Avant 2006 | 2006 | Total |
+| --- | --- | --- | --- |
+| PAP | 1 662,85 | 111,41 | 1 774,26 |
+| RAP | 1 446,13 | 50,92 | 1 497,05 |
+| Écart (b) – (a) | -216,72 | -60,49 | -277,21 |
 <!-- /tableau -->
 
 <!-- tableau id=p304-t486 pages=304 -->
@@ -12450,18 +12450,18 @@ Commentaires : cf §4.1 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagemen
 <!-- tableau id=p322-t278 pages=322 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements |  | Avant 2006 | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | PAP (a) |  |  | 188,2 | 48,06 |  | 236,26 |  |  |  |  |  |
-| Total |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | RAP (b) |  |  | 188,42 | 29,37 |  | 217,79 |  |  |  |  |  |
-| › | Écart (b) – (a) |  |  | 0,22 | -18,69 |  | -18,47 |  |  |  |  |  |
-| ›› Paiements |  | sur engagements antérieurs à 2006 |  |  |  |  | sur engagements 2006 |  |  | sur total des engagements fin 2006 |  |  |
-| ›› |  | Avant 2006 |  | 2006 | Après Total 2006 |  | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total |
-| › | PAP (a) | 156,45 |  | 14,64 | 17,11 | 188,2 | 2,5 | 45,56 | 48,06 | 17,14 | 62,67 | 236,26 |
-| Total |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | RAP (b) | 152,77 |  |  |  |  |  |  |  | 13,16 | 51,86 | 217,79 |
-| › | Ecart (b) – (a) | -3,68 |  |  |  |  |  |  |  | -3,98 | -10,81 | -18,47 |
+| Engagements | Engagements |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | PAP (a) |  | 188,2 | 48,06 |  | 236,26 |  |  |  |  |  |
+| Total |  |  |  |  |  |  |  |  |  |  |  |
+| › | RAP (b) |  | 188,42 | 29,37 |  | 217,79 |  |  |  |  |  |
+| › | Écart (b) – (a) |  | 0,22 | -18,69 |  | -18,47 |  |  |  |  |  |
+| ›› Paiements |  | sur engagements antérieurs à 2006 |  |  |  | sur engagements 2006 |  |  | sur total des engagements fin 2006 |  |  |
+| ›› |  | Avant 2006 | 2006 | Après Total 2006 |  | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total |
+| › | PAP (a) | 156,45 | 14,64 | 17,11 | 188,2 | 2,5 | 45,56 | 48,06 | 17,14 | 62,67 | 236,26 |
+| Total |  |  |  |  |  |  |  |  |  |  |  |
+| › | RAP (b) | 152,77 |  |  |  |  |  |  | 13,16 | 51,86 | 217,79 |
+| › | Ecart (b) – (a) | -3,68 |  |  |  |  |  |  | -3,98 | -10,81 | -18,47 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 35 : Systèmes d’information et de communication - PR4G
@@ -14170,15 +14170,15 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- tableau id=p356-t493 pages=356 -->
 Commentaires : Des crédits supplémentaires ont été ouverts par LFR, comme prévu dans le PAP 2006. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements | Engagements | Engagements |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | PAP (a) |  | 4601,75 | 23,33 |  | 4625,08 |  |  |  |  |
-|  |  | RAP (b) |  | 4601,17 | 23,33 |  | 4624,5 |  |  |  |  |
-|  |  | Écart (b) – (a) |  | -0,58 | 0 |  | -0,58 |  |  |  |  |
-|  |  |  | Paiements sur engagements antérieurs à 2006 |  |  |  | Paiements sur engagements 2006 |  |  | Paiements sur total des engagements fin 2006 |  |
-|  |  |  | Avant 2006 | 2006 | Après Total 2006 |  | 2006 | Après 2006 | Total | 2006 Après 2006 | Total |
-| › Total | PAP (a) RAP (b) |  | 72,9 199,32 57 |  | 4329,53 4601,75 |  | 0 | 23,33 | 23,33 | 199,32 4352,86 403,6 4163,9 | 4625,08 4624,5 |
-|  | Ecart (b) – (a) |  | -15,9 |  |  |  |  |  |  | 204,28 -188,96 | -0,58 |
+| Engagements | Engagements | Engagements |  | Avant 2006 | 2006 | Total |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total |  | PAP (a) |  | 4601,75 | 23,33 | 4625,08 |  |  |  |  |
+|  |  | RAP (b) |  | 4601,17 | 23,33 | 4624,5 |  |  |  |  |
+|  |  | Écart (b) – (a) |  | -0,58 | 0 | -0,58 |  |  |  |  |
+|  |  |  | Paiements sur engagements antérieurs à 2006 |  |  | Paiements sur engagements 2006 |  |  | Paiements sur total des engagements fin 2006 |  |
+|  |  |  | Avant 2006 | 2006 | Après Total 2006 | 2006 | Après 2006 | Total | 2006 Après 2006 | Total |
+| › Total | PAP (a) RAP (b) |  | 72,9 199,32 57 |  | 4329,53 4601,75 | 0 | 23,33 | 23,33 | 199,32 4352,86 403,6 4163,9 | 4625,08 4624,5 |
+|  | Ecart (b) – (a) |  | -15,9 |  |  |  |  |  | 204,28 -188,96 | -0,58 |
 <!-- /tableau -->
 
 Commentaires : Cf. 5.1. SOUS-ACTION n° 55 : Lutte sur mer contre menaces aériennes, maritimes et sous-marines - PAAMS
@@ -17027,16 +17027,16 @@ L’écart entre la LFI et les dépenses effectivement constatées recouvre nota
 <!-- tableau id=p416-t143 pages=416 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
-| Engagements |  |  |  | Avant 2006 | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | PAP (a) RAP (b) |  |  | N.C. | 883,84 9,91 |  | 883,84 9,91 |  |  |  |  |  |
-|  |  | Écart (b) – (a) |  |  |  | -873,93 |  | -873,93 |  |  |  |  |  |
-| Paiements |  |  | sur engagements antérieurs à 2006 |  |  |  |  | sur engagements 2006 |  |  | sur total des engagements fin 2006 |  |  |
-|  |  |  | Avant 2006 |  | 2006 | Après Total 2006 |  | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total |
-|  | PAP (a) |  |  |  |  |  |  |  |  |  | 925,65 |  | 925,65 |
-| Total |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | RAP (b) |  |  |  |  |  |  |  |  |  | 7,86 | 2,05 | 9,91 |
-| › | Ecart (b) – (a) |  |  |  |  |  |  |  |  |  | -917,79 | 2,05 | -915,74 |
+| Engagements |  |  |  | Avant 2006 | 2006 | Total |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total |  | PAP (a) RAP (b) |  | N.C. | 883,84 9,91 | 883,84 9,91 |  |  |  |  |  |
+|  |  | Écart (b) – (a) |  |  | -873,93 | -873,93 |  |  |  |  |  |
+| Paiements |  |  | sur engagements antérieurs à 2006 |  |  | sur engagements 2006 |  |  | sur total des engagements fin 2006 |  |  |
+|  |  |  | Avant 2006 | 2006 | Après Total 2006 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total |
+|  | PAP (a) |  |  |  |  |  |  |  | 925,65 |  | 925,65 |
+| Total |  |  |  |  |  |  |  |  |  |  |  |
+| › | RAP (b) |  |  |  |  |  |  |  | 7,86 | 2,05 | 9,91 |
+| › | Ecart (b) – (a) |  |  |  |  |  |  |  | -917,79 | 2,05 | -915,74 |
 <!-- /tableau -->
 
 ### COÛTS SYNTHÉTIQUES

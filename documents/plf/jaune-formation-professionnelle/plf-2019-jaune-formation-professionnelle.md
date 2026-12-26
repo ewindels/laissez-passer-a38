@@ -4061,29 +4061,29 @@ Formations commandées et rémunérées (ou avec prise en charge de la protectio
 <!-- tableau id=p124-t244 pages=124 -->
 par les Conseils régionaux en 2017
 
-|  |  | Total des entrées | Total des entrées | Rémunération publique de stage (RPS) versée par les régions › Effectif | Rémunération publique de stage (RPS) versée par les régions › Effectif | Rémunération publique de stage (RPS) versée par les régions › % du total | Rémunération publique de stage (RPS) versée par les régions › % du total | Prise en charge de la protection sociale par les régions › Effectif | Prise en charge de la protection sociale par les régions › Effectif | Prise en charge de la protection sociale par les régions › % du total | Prise en charge de la protection sociale par les régions › % du total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Auvergne-Rhône-Alpes |  |  | 17 986 |  | 14 028 |  | 78,0 |  | 3 958 |  | 22,0 |
-| Bourgogne-Franche-Comté |  |  | 8 146 |  | 7 644 |  | 93,8 |  | 502 |  | 6,2 |
-| Bretagne |  |  | 13 760 |  | 13 003 |  | 94,5 |  | 757 |  | 5,5 |
-| Centre-Val de Loire |  |  | 9 926 |  | 9 132 |  | 92,0 |  | 794 |  | 8,0 |
-| Corse |  |  | 1 008 |  | 1 007 |  | 99,9 |  | 1 |  | 0,1 |
-| Grand Est |  |  | 20 337 |  | 14 187 |  | 69,8 |  | 6 150 |  | 30,2 |
-| Hauts-de-France |  |  | 22 197 |  | 19 667 |  | 88,6 |  | 2 530 |  | 11,4 |
-| Ile-de-France |  |  | 26 626 |  | 23 596 |  | 88,6 |  | 3 030 |  | 11,4 |
-| Normandie |  |  | 11 379 |  | 9 866 |  | 86,7 |  | 1 513 |  | 13,3 |
-| Nouvelle Aquitaine |  |  | 26 206 |  | 22 399 |  | 85,5 |  | 3 807 |  | 14,5 |
-| Occitanie |  |  | 31 760 |  | 28 492 |  | 89,7 |  | 3 268 |  | 10,3 |
-| Pays-de-la-Loire (1) |  |  | 11 982 |  | 6 377 |  | 53,2 |  | 5 605 |  | 46,8 |
-|  | Provence-Alpes-Côte d'Azur |  | 15 293 |  | 13 949 |  | 91,2 |  | 1 344 |  | 8,8 |
-| France métropolitaine |  |  | 216 606 |  | 183 347 |  | 84,7 |  | 33 259 |  | 15,4 |
-| Guadeloupe |  |  | 45 |  | 42 |  | 93,3 |  | 3 |  | 6,7 |
-| Guyane |  |  | 143 |  | 6 |  | 4,2 |  | 137 |  | 95,8 |
-| La Réunion |  |  | 4 070 |  | 3 320 |  | 81,6 |  | 750 |  | 18,4 |
-| Martinique |  |  | 1 275 |  | 1 275 |  | 100,0 |  | - |  | - |
-| Mayotte |  |  | 782 |  | 782 |  | 100,0 |  | - |  | - |
-| DROM |  |  | 6 315 |  | 5 425 |  | 85,9 |  | 890 |  | 14,1 |
-| France entière |  |  | 222 921 |  | 188 772 |  | 84,7 |  | 34 149 |  | 15,3 |
+|  |  | Total des entrées | Rémunération publique de stage (RPS) versée par les régions › Effectif | Rémunération publique de stage (RPS) versée par les régions › % du total | Prise en charge de la protection sociale par les régions › Effectif | Prise en charge de la protection sociale par les régions › % du total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Auvergne-Rhône-Alpes |  | 17 986 | 14 028 | 78,0 | 3 958 | 22,0 |
+| Bourgogne-Franche-Comté |  | 8 146 | 7 644 | 93,8 | 502 | 6,2 |
+| Bretagne |  | 13 760 | 13 003 | 94,5 | 757 | 5,5 |
+| Centre-Val de Loire |  | 9 926 | 9 132 | 92,0 | 794 | 8,0 |
+| Corse |  | 1 008 | 1 007 | 99,9 | 1 | 0,1 |
+| Grand Est |  | 20 337 | 14 187 | 69,8 | 6 150 | 30,2 |
+| Hauts-de-France |  | 22 197 | 19 667 | 88,6 | 2 530 | 11,4 |
+| Ile-de-France |  | 26 626 | 23 596 | 88,6 | 3 030 | 11,4 |
+| Normandie |  | 11 379 | 9 866 | 86,7 | 1 513 | 13,3 |
+| Nouvelle Aquitaine |  | 26 206 | 22 399 | 85,5 | 3 807 | 14,5 |
+| Occitanie |  | 31 760 | 28 492 | 89,7 | 3 268 | 10,3 |
+| Pays-de-la-Loire (1) |  | 11 982 | 6 377 | 53,2 | 5 605 | 46,8 |
+|  | Provence-Alpes-Côte d'Azur | 15 293 | 13 949 | 91,2 | 1 344 | 8,8 |
+| France métropolitaine |  | 216 606 | 183 347 | 84,7 | 33 259 | 15,4 |
+| Guadeloupe |  | 45 | 42 | 93,3 | 3 | 6,7 |
+| Guyane |  | 143 | 6 | 4,2 | 137 | 95,8 |
+| La Réunion |  | 4 070 | 3 320 | 81,6 | 750 | 18,4 |
+| Martinique |  | 1 275 | 1 275 | 100,0 | - | - |
+| Mayotte |  | 782 | 782 | 100,0 | - | - |
+| DROM |  | 6 315 | 5 425 | 85,9 | 890 | 14,1 |
+| France entière |  | 222 921 | 188 772 | 84,7 | 34 149 | 15,3 |
 <!-- /tableau -->
 
 (1) En Pays-de-la-Loire, les AFC sont des formations commandées par le Conseil régional et cofinancées par Pôle emploi. Elles sont comptabilisées au sein des formations financées par Pôle emploi. La Région co-finance également des POEC avec les Opca (ces formations sont comptabilisées à part).
@@ -4852,51 +4852,51 @@ La part des fonds publics dans le financement des actions des Greta est majorita
 <!-- tableau id=p153-t144 pages=153 -->
 Répartition du chiffre d'affaires (CA) par région académique et académie selon l'origine du financement en 2016, en milliers d'euros.
 
-| Académies et régions académiques | Académies et régions académiques | CA fonds publics | CA fonds publics | CA fonds privés | % fonds publics | Total CA | Total CA | % CA total | % CA total | CA hors › GIP › FCIP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Clermont-Ferrand |  |  | 10 315 | 5 747 | 64,2 |  | 16 062 |  | 454,7 | 15 990 |
-| Grenoble |  |  | 19 528 | 10 766 | 64,5 |  | 30 294 |  | 857,6 | 29 361 |
-| Lyon |  |  | 10 899 | 8 603 | 55,9 |  | 19 502 |  | 552,1 | 18 582 |
-| Auvergne-Rhône-Alpes |  |  | 40 742 | 25 116 | 61,9 |  | 65 858 |  | 1864,4 | 63 932 |
-| Besançon |  |  | 6 592 | 2 580 | 71,9 |  | 9 173 |  | 259,7 | 8 529 |
-| Dijon |  |  | 5 880 | 10 865 | 35,1 |  | 16 745 |  | 474,1 | 15 939 |
-| Bourgogne-Franche-Comté |  |  | 12 472 | 13 446 | 48,1 |  | 25 918 |  | 733,7 | 24 468 |
-| Bretagne (Rennes) |  |  | 12 366 | 7 145 | 63,4 |  | 19 511 |  | 552,3 | 19 032 |
-| Centre-Val de Loire (Orléans-Tours) |  |  | 10 147 | 6 438 | 61,2 |  | 16 584 |  | 469,5 | 13 506 |
-| Corse |  |  | 1 290 | 555 | 69,9 |  | 1 845 |  | 52,2 | 1 752 |
-| Nancy-Metz |  |  | 17 156 | 5 484 | 75,8 |  | 22 640 |  | 640,9 | 17 250 |
-| Reims |  |  | 8 901 | 4 904 | 64,5 |  | 13 805 |  | 390,8 | 12 983 |
-| Strasbourg |  |  | 7 972 | 4 246 | 65,2 |  | 12 219 |  | 345,9 | 9 389 |
-| Grand Est |  |  | 34 029 | 14 634 | 69,9 |  | 48 664 |  | 1377,7 | 39 621 |
-| Amiens |  |  | 10 785 | 4 623 | 70,0 |  | 15 408 |  | 436,2 | 15 070 |
-| Lille |  |  | 14 419 | 8 905 | 61,8 |  | 23 324 |  | 660,3 | 22 530 |
-| Hauts-de-France |  |  | 25 204 | 13 527 | 65,1 |  | 38 732 |  | 1096,5 | 37 600 |
-| Créteil |  |  | 24 392 | 14 815 | 62,2 |  | 39 207 |  | 1110,0 | 37 490 |
-| Paris |  |  | 8 987 | 17 866 | 33,5 |  | 26 853 |  | 760,2 | 22 229 |
-| Versailles |  |  | 18 431 | 7 569 | 70,9 |  | 25 999 |  | 736,0 | 25 148 |
-| Île-de-France |  |  | 51 810 | 40 250 | 56,3 |  | 92 060 |  | 2606,2 | 84 866 |
-| Caen |  |  | 8 066 | 5 389 | 59,9 |  | 13 454 |  | 380,9 | 12 561 |
-| Rouen |  |  | 12 933 | 7 123 | 64,5 |  | 20 055 |  | 567,8 | 19 434 |
-| Normandie |  |  | 20 998 | 12 511 | 62,7 |  | 33 509 |  | 948,6 | 31 994 |
-| Bordeaux |  |  | 8 764 | 12 097 | 42,0 |  | 20 861 |  | 590,6 | 20 094 |
-| Limoges |  |  | 5 789 | 2 348 | 71,1 |  | 8 137 |  | 230,4 | 8 006 |
-| Poitiers |  |  | 8 133 | 1 912 | 81,0 |  | 10 045 |  | 284,4 | 9 852 |
-| Nouvelle-Aquitaine |  |  | 22 686 | 16 358 | 58,1 |  | 39 044 |  | 1105,3 | 37 953 |
-| Montpellier |  |  | 18 292 | 6 906 | 72,6 |  | 25 198 |  | 713,3 | 23 502 |
-| Toulouse |  |  | 14 621 | 9 267 | 61,2 |  | 23 888 |  | 676,3 | 23 384 |
-| Occitanie |  |  | 32 913 | 16 172 | 67,1 |  | 49 086 |  | 1389,6 | 46 885 |
-| Pays de la Loire (Nantes) |  |  | 12 078 | 7 599 | 61,4 |  | 19 677 |  | 557,0 | 18 476 |
-| Aix-Marseille |  |  | 15 832 | 6 769 | 70,1 |  | 22 601 |  | 639,8 | 22 103 |
-| Nice |  |  | 8 134 | 4 097 | 66,5 |  | 12 231 |  | 346,3 | 11 403 |
-| Provence-Alpes-Côte d'Azur |  |  | 23 966 | 10 866 | 68,8 |  | 34 832 |  | 986,1 | 33 505 |
-|  | France métropolitaine |  | 300 701 | 184 618 | 62,0 |  | 485 319 |  | 13739,2 | 453 591 |
-| Guadeloupe |  |  | 2 578 | 456 | 85,0 |  | 3 034 |  | 85,9 | 2 694 |
-| Guyane |  |  | 1 720 | 437 | 79,7 |  | 2 158 |  | 61,1 | 1 902 |
-| Martinique |  |  | 875 | 1 316 | 39,9 |  | 2 192 |  | 62,1 | 1 930 |
-| Mayotte |  |  | 174 | 35 | 83,3 |  | 209 |  | 5,9 | 209 |
-| La Réunion |  |  | 2 476 | 1 057 | 70,1 |  | 3 532 |  | 100,0 | 2 384 |
-|  | DOM |  | 7 823 | 3 302 | 70,3 |  | 11 125 |  | 314,9 | 9 120 |
-|  | France métropolitaine + DOM |  | 308 524 | 187 920 | 62,1 |  | 496 444 |  | 14054,2 | 462 711 |
+| Académies et régions académiques | Académies et régions académiques | CA fonds publics | CA fonds privés | % fonds publics | Total CA | % CA total | CA hors › GIP › FCIP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Clermont-Ferrand |  | 10 315 | 5 747 | 64,2 | 16 062 | 454,7 | 15 990 |
+| Grenoble |  | 19 528 | 10 766 | 64,5 | 30 294 | 857,6 | 29 361 |
+| Lyon |  | 10 899 | 8 603 | 55,9 | 19 502 | 552,1 | 18 582 |
+| Auvergne-Rhône-Alpes |  | 40 742 | 25 116 | 61,9 | 65 858 | 1864,4 | 63 932 |
+| Besançon |  | 6 592 | 2 580 | 71,9 | 9 173 | 259,7 | 8 529 |
+| Dijon |  | 5 880 | 10 865 | 35,1 | 16 745 | 474,1 | 15 939 |
+| Bourgogne-Franche-Comté |  | 12 472 | 13 446 | 48,1 | 25 918 | 733,7 | 24 468 |
+| Bretagne (Rennes) |  | 12 366 | 7 145 | 63,4 | 19 511 | 552,3 | 19 032 |
+| Centre-Val de Loire (Orléans-Tours) |  | 10 147 | 6 438 | 61,2 | 16 584 | 469,5 | 13 506 |
+| Corse |  | 1 290 | 555 | 69,9 | 1 845 | 52,2 | 1 752 |
+| Nancy-Metz |  | 17 156 | 5 484 | 75,8 | 22 640 | 640,9 | 17 250 |
+| Reims |  | 8 901 | 4 904 | 64,5 | 13 805 | 390,8 | 12 983 |
+| Strasbourg |  | 7 972 | 4 246 | 65,2 | 12 219 | 345,9 | 9 389 |
+| Grand Est |  | 34 029 | 14 634 | 69,9 | 48 664 | 1377,7 | 39 621 |
+| Amiens |  | 10 785 | 4 623 | 70,0 | 15 408 | 436,2 | 15 070 |
+| Lille |  | 14 419 | 8 905 | 61,8 | 23 324 | 660,3 | 22 530 |
+| Hauts-de-France |  | 25 204 | 13 527 | 65,1 | 38 732 | 1096,5 | 37 600 |
+| Créteil |  | 24 392 | 14 815 | 62,2 | 39 207 | 1110,0 | 37 490 |
+| Paris |  | 8 987 | 17 866 | 33,5 | 26 853 | 760,2 | 22 229 |
+| Versailles |  | 18 431 | 7 569 | 70,9 | 25 999 | 736,0 | 25 148 |
+| Île-de-France |  | 51 810 | 40 250 | 56,3 | 92 060 | 2606,2 | 84 866 |
+| Caen |  | 8 066 | 5 389 | 59,9 | 13 454 | 380,9 | 12 561 |
+| Rouen |  | 12 933 | 7 123 | 64,5 | 20 055 | 567,8 | 19 434 |
+| Normandie |  | 20 998 | 12 511 | 62,7 | 33 509 | 948,6 | 31 994 |
+| Bordeaux |  | 8 764 | 12 097 | 42,0 | 20 861 | 590,6 | 20 094 |
+| Limoges |  | 5 789 | 2 348 | 71,1 | 8 137 | 230,4 | 8 006 |
+| Poitiers |  | 8 133 | 1 912 | 81,0 | 10 045 | 284,4 | 9 852 |
+| Nouvelle-Aquitaine |  | 22 686 | 16 358 | 58,1 | 39 044 | 1105,3 | 37 953 |
+| Montpellier |  | 18 292 | 6 906 | 72,6 | 25 198 | 713,3 | 23 502 |
+| Toulouse |  | 14 621 | 9 267 | 61,2 | 23 888 | 676,3 | 23 384 |
+| Occitanie |  | 32 913 | 16 172 | 67,1 | 49 086 | 1389,6 | 46 885 |
+| Pays de la Loire (Nantes) |  | 12 078 | 7 599 | 61,4 | 19 677 | 557,0 | 18 476 |
+| Aix-Marseille |  | 15 832 | 6 769 | 70,1 | 22 601 | 639,8 | 22 103 |
+| Nice |  | 8 134 | 4 097 | 66,5 | 12 231 | 346,3 | 11 403 |
+| Provence-Alpes-Côte d'Azur |  | 23 966 | 10 866 | 68,8 | 34 832 | 986,1 | 33 505 |
+|  | France métropolitaine | 300 701 | 184 618 | 62,0 | 485 319 | 13739,2 | 453 591 |
+| Guadeloupe |  | 2 578 | 456 | 85,0 | 3 034 | 85,9 | 2 694 |
+| Guyane |  | 1 720 | 437 | 79,7 | 2 158 | 61,1 | 1 902 |
+| Martinique |  | 875 | 1 316 | 39,9 | 2 192 | 62,1 | 1 930 |
+| Mayotte |  | 174 | 35 | 83,3 | 209 | 5,9 | 209 |
+| La Réunion |  | 2 476 | 1 057 | 70,1 | 3 532 | 100,0 | 2 384 |
+|  | DOM | 7 823 | 3 302 | 70,3 | 11 125 | 314,9 | 9 120 |
+|  | France métropolitaine + DOM | 308 524 | 187 920 | 62,1 | 496 444 | 14054,2 | 462 711 |
 <!-- /tableau -->
 
 © DEPP

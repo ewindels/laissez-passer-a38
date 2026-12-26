@@ -1445,19 +1445,19 @@ Les dépenses de pensions civiles, y compris pensionnés du secteur de l’ex-PT
 - effets cumulés de la réforme des retraites de 2010 et du décret du 2 juillet 2012 sur l’extension de l’accès à la retraite anticipée pour carrières longues : - 262 M€.
 
 <!-- tableau id=p044-t540 pages=44 -->
-| en M€ | en M€ | N = 2013 (RAP) | N = 2013 (RAP) | N = 2014 (prévision actualisée) | N = 2015 (PAP) | N = 2015 (PAP) |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Dépenses N-1 |  | 39 328 | 40 501 |  | 41 300 |
-|  | Dépenses non reconduites : sortants N-1 et rappels au titre des révisions N-1 |  | - 552 | - 550 |  | - 593 |
-|  | Dépenses non reconduites : sortants N-1 |  | - 502 | - 515 |  | - 550 |
-|  | Dépenses non reconduites : rappels au titre des révisions N-1 |  | - 50 | - 35 |  | - 43 |
-|  | Extension année pleine des liquidants N-1 |  | 963 | 916 |  | 930 |
-|  | Flux de nouveaux retraités N |  | 808 | 870 |  | 867 |
-|  | Sortants N |  | - 447 | - 458 |  | - 488 |
-|  | Revalorisations annuelles des pensions (L. 28 et L. 16) |  | 587 | 141 |  | 98 |
-|  | Rappels au titre des révisions N |  | 35 | 43 |  | 41 |
-| Effet réforme des retraites 2010 + extension RALC (retraite anticipée pour longue carrière) |  |  | - 221 | - 163 |  | - 262 |
-|  | Dépenses N |  | 40 501 | 41 300 |  | 41 893 |
+| en M€ | en M€ | N = 2013 (RAP) | N = 2014 (prévision actualisée) | N = 2015 (PAP) |
+| --- | --- | --- | --- | --- |
+|  | Dépenses N-1 | 39 328 | 40 501 | 41 300 |
+|  | Dépenses non reconduites : sortants N-1 et rappels au titre des révisions N-1 | - 552 | - 550 | - 593 |
+|  | Dépenses non reconduites : sortants N-1 | - 502 | - 515 | - 550 |
+|  | Dépenses non reconduites : rappels au titre des révisions N-1 | - 50 | - 35 | - 43 |
+|  | Extension année pleine des liquidants N-1 | 963 | 916 | 930 |
+|  | Flux de nouveaux retraités N | 808 | 870 | 867 |
+|  | Sortants N | - 447 | - 458 | - 488 |
+|  | Revalorisations annuelles des pensions (L. 28 et L. 16) | 587 | 141 | 98 |
+|  | Rappels au titre des révisions N | 35 | 43 | 41 |
+| Effet réforme des retraites 2010 + extension RALC (retraite anticipée pour longue carrière) |  | - 221 | - 163 | - 262 |
+|  | Dépenses N | 40 501 | 41 300 | 41 893 |
 <!-- /tableau -->
 
 La prévision d’effectifs entrants pour 2014 comme pour 2015 tient compte des comportements de départs observés en 2013 et des observations des premiers mois de l’année 2014. Les prévisions d’effectifs utilisées pour estimer l’impact financier des nouvelles entrées tiennent compte des effets de la réforme des retraites de 2010, à savoir principalement la mesure d’âge, la mise en extinction des départs de parents de trois enfants et la suppression du traitement continué. Elles incluent aussi les effets du décret n° 2012-847 du 2 juillet 2012 étendant l’accès au dispositif carrières longues. Ce sont ainsi 54 100 entrées en paiement de pensions qui sont prévues pour 2014 (contre une prévision de 52 500 lors du PAP 2014) et 49 280 pour 2015. L’impact des décès des civils sur la dépense pour 2015 est estimée à - 488 M€ : cette évolution repose sur une prévision de 51 700 sorties9 de pensions. Les règles de liquidation des pensions de retraite des titulaires de la fonction publique d’État, et les évolutions de moyen terme des effectifs de pensionnés et de la dépense sont présentées en détail dans le Rapport sur les pensions de retraite de la fonction publique annexé au PLF, dit Jaune Pensions. Les dépenses de compensations démographiques pour le personnel civil sont estimées à 532 M€ en 2014. Pour 2015, l’estimation de ces dépenses s’établit à 418,8 M€. Il s’agit de transferts entre les régimes de retraite du système de retraite français permettant d’équilibrer en partie les différences de ratios démographiques. Le régime de retraite de l’État est contributeur net, aussi bien pour la partie personnel civil que pour la partie personnel militaire. Les dépenses de transfert entre l’État et la Caisse nationale de retraites des agents des collectivités locales (CNRACL) au titre de l’article 108 de la loi du 13 août 2004, fixant le cadre du dispositif de neutralisation financière des effets de la décentralisation entre la CNRACL et le régime de la fonction publique d’État et correspondant au remboursement pour l’année 2015 des pensions et des dépenses de compensation démographique au titre des agents de l’État ayant opté pour le statut de fonctionnaire territorial sont prévues à 253 M€. Les dépenses relatives aux affiliations rétroactives (AFR) aux régimes de droit commun des fonctionnaires civils radiés des cadres avant d’avoir accompli la durée de services minimale pour bénéficier d’une retraite de fonctionnaires, durée prévue aux articles L. 4 et R. 4-1 du code des pensions civiles et militaires de retraite, soit quinze années de services pour les fonctionnaires radiés des cadres jusqu’au 31 décembre 2010 et deux années de services pour les fonctionnaires radiés des cadres à compter du 1er janvier 2011. Ces dépenses correspondent au transfert du CAS Pensions vers les régimes de retraite d’accueil (CNAVTS pour la retraite de base, Ircantec pour la retraite complémentaire) des cotisations salariales et contributions employeurs correspondant aux périodes concernées. La dépense relative à ces affiliations rétroactives est estimée, pour 2015, à 12 M€. Enfin, les autres dépenses (remboursements aux agents des cotisations salariales acquittées à tort, remboursements aux employeurs des contributions acquittées à tort, frais de justice et intérêts moratoires) sont prévues à 6 M€, prévision basée sur l’exécution des années précédentes. ÉLÉMENTS DE LA DÉPENSE PAR NATURE

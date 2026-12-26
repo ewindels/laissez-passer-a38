@@ -6129,12 +6129,12 @@ Pour accompagner les professionnels du terrain, la circulaire n° 2016-117 du 8
 Dans le premier degré (public et privé), 41 713 élèves en situation de handicap ont été scolarisés en 2017-2018 en enseignement préélémentaire et 139 445 en élémentaire. 130 506 élèves sont en classe ordinaire et 50 652 élèves (28 %) en ULIS école (unité localisée pour l’inclusion scolaire).
 
 <!-- tableau id=p169-t676 pages=169 -->
-| Premier degré 2006 public et privé | Premier degré 2006 public et privé | 2007 | 2007 | 2008 | 2008 | 2009 | 2009 | 2010 | 2010 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 |  | 2015 | 2016 | 2017 | Évolution r2006-r2017 Effectifs % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| nombre 89 d'élèves | 045 | 101 | 507 | 109 | 121 | 115 951 |  | 123 213 |  | 130 517 |  | 136 421 |  | 141 565 |  | 151 412 | 160 043 | 172 081 | 181 158 | 92 113 103,45% |
-| Mode de scolarisation | r2006 |  | r2007 |  | r2008 |  | r2009 |  | r2010 | r2011 |  | r2012 |  | r2013 |  | r2014 | r2015 | r2016 | r2017 | Évolution r2006-r2017 |
-| Public et privé |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | effectifs % |
-| classe | 53 650 |  | 62 127 |  | 68 985 |  | 74 964 |  | 80 299 | 86 089 |  | 90 900 |  | 94 782 |  | 103 908 111 682 122 807 130 506 76 856 143,3% |  |  |  |  |
+| Premier degré 2006 public et privé | Premier degré 2006 public et privé | 2007 | 2007 | 2008 | 2008 | 2009 | 2009 | 2010 | 2010 | 2011 | 2012 | 2013 | 2014 |  | 2015 | 2016 | 2017 | Évolution r2006-r2017 Effectifs % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| nombre 89 d'élèves | 045 | 101 | 507 | 109 | 121 | 115 951 |  | 123 213 |  | 130 517 | 136 421 | 141 565 |  | 151 412 | 160 043 | 172 081 | 181 158 | 92 113 103,45% |
+| Mode de scolarisation | r2006 |  | r2007 |  | r2008 |  | r2009 |  | r2010 | r2011 | r2012 | r2013 |  | r2014 | r2015 | r2016 | r2017 | Évolution r2006-r2017 |
+| Public et privé |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | effectifs % |
+| classe | 53 650 |  | 62 127 |  | 68 985 |  | 74 964 |  | 80 299 | 86 089 | 90 900 | 94 782 |  | 103 908 111 682 122 807 130 506 76 856 143,3% |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 170 -->

@@ -5229,26 +5229,26 @@ Détermination de son crédit d’impôt
 <!-- tableau id=p178-t071 pages=178 -->
 Soit une société startup avec les agrégats suivants
 
-| Année |  | Chiffre d’affaires (en M$) | Dépenses de R&D (M $) | Dépenses de R&D (M $) |
-| --- | --- | --- | --- | --- |
-| 2013 |  | 30 |  | 35 |
-| 2014 |  | 42 |  | 40 |
-| 2015 |  | 55 |  | 45 |
-| 2016 |  | 60 |  | 55 |
-| 2017 |  | 210 |  | 65 |
-| 2018 |  | 305 |  | 73 |
-| 2019 |  | 400 |  | 82 |
-| 2020 |  | 475 |  | 90 |
-| 2021 |  | 600 |  | 110 |
-| Détermination de son crédit d’impôt |  |  |  |  |
-|  | Détermination de son pourcentage de base fixe pour sa 9ème année d’existence (2/3 x |  |  |  |
-| A |  |  |  | 14.9 % |
-|  | Dépenses 2017-2020/CA 2017-2020) |  |  |  |
-| › B | CA moyen entre 2017-2020 |  |  | 347,5 |
-| › C | Le montant de base = BxA |  |  | 52 |
-| › D | Montant dépensé en 2021 |  |  | 110 |
-| › E | Assiette = D/2 (car C ≤ D/2) |  |  | 55 |
-| F | Crédit d’impôt Ex0.2 |  |  | 11 M$ |
+| Année |  | Chiffre d’affaires (en M$) | Dépenses de R&D (M $) |
+| --- | --- | --- | --- |
+| 2013 |  | 30 | 35 |
+| 2014 |  | 42 | 40 |
+| 2015 |  | 55 | 45 |
+| 2016 |  | 60 | 55 |
+| 2017 |  | 210 | 65 |
+| 2018 |  | 305 | 73 |
+| 2019 |  | 400 | 82 |
+| 2020 |  | 475 | 90 |
+| 2021 |  | 600 | 110 |
+| Détermination de son crédit d’impôt |  |  |  |
+|  | Détermination de son pourcentage de base fixe pour sa 9ème année d’existence (2/3 x |  |  |
+| A |  |  | 14.9 % |
+|  | Dépenses 2017-2020/CA 2017-2020) |  |  |
+| › B | CA moyen entre 2017-2020 |  | 347,5 |
+| › C | Le montant de base = BxA |  | 52 |
+| › D | Montant dépensé en 2021 |  | 110 |
+| › E | Assiette = D/2 (car C ≤ D/2) |  | 55 |
+| F | Crédit d’impôt Ex0.2 |  | 11 M$ |
 <!-- /tableau -->
 
 <!-- tableau id=p178-t334 pages=178 -->

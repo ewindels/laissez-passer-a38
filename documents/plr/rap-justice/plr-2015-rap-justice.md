@@ -11653,23 +11653,23 @@ La réserve de précaution a évolué de la manière suivante avant l'interventi
 <!-- tableau id=p295-t148 pages=295 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 | \+ LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  |  | 2 |  |  | 3 |  |  | 4 |  |  | 5 |  | 5 - (3 + 4) |  |
-| Magistrats de l'ordre judiciaire |  |  |  |  |  |  | 3 |  |  | 3 |  |  |  |  |  | 3 | 0 | 182 323 |
-| Personnels d'encadrement |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |  |  | 2 | 0 | 121 548 |
-| B métiers du greffe, de l'insertion et de l'éducatif |  |  |  |  |  |  | 6 |  |  | 6 |  |  |  |  |  | 5 | -1 | 322 103 |
-| B administratifs et techniques |  |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  | 1 | 0 | 68 675 |
-| C administratifs et techniques |  |  |  |  |  |  | 6 |  |  | 10 |  |  |  |  |  | 7 | -3 | 450 945 |
-| Total |  |  |  |  |  |  | 18 |  |  | 22 |  |  |  |  | 18 |  | -4 | 1 145 594 |
-| Catégorie d’emplois |  |  | Mesures de périmètre en LFI |  |  |  | Mesures de transfert en LFI |  |  | Corrections techniques |  |  | Impact des schémas d’emplois pour 2015 |  |  | dont extension en année pleine des schémas d’emplois 2014 sur 2015 |  | dont impact des schémas d’emplois 2015 sur 2015 |
-|  |  |  |  | 6 |  |  |  | 7 |  |  | 8 |  | (5-4)-(2-1)-(6+7+8) |  |  |  | (9) | (10) |
-| Magistrats de l'ordre judiciaire |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  | 0 |  |
-| Personnels d'encadrement |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |
-| B métiers du greffe, de l'insertion et de l'éducatif B administratifs et techniques |  |  |  |  |  |  |  |  |  |  | -1 |  |  | 0 |  |  | \+1 | -1 |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  | 0 |  |
-| C administratifs et techniques |  |  |  |  |  |  |  |  |  |  | \+2 |  |  | -1 |  |  | -1 |  |
-| Total |  |  |  |  |  |  |  |  |  |  | \+1 |  |  | -1 |  |  | 0 | -1 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 | \+ LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 1 |  |  | 2 |  |  | 3 |  |  | 4 |  |  | 5 |  | 5 - (3 + 4) |  |
+| Magistrats de l'ordre judiciaire |  |  |  |  |  | 3 |  |  | 3 |  |  |  |  |  | 3 | 0 | 182 323 |
+| Personnels d'encadrement |  |  |  |  |  | 2 |  |  | 2 |  |  |  |  |  | 2 | 0 | 121 548 |
+| B métiers du greffe, de l'insertion et de l'éducatif |  |  |  |  |  | 6 |  |  | 6 |  |  |  |  |  | 5 | -1 | 322 103 |
+| B administratifs et techniques |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  | 1 | 0 | 68 675 |
+| C administratifs et techniques |  |  |  |  |  | 6 |  |  | 10 |  |  |  |  |  | 7 | -3 | 450 945 |
+| Total |  |  |  |  |  | 18 |  |  | 22 |  |  |  |  | 18 |  | -4 | 1 145 594 |
+| Catégorie d’emplois |  |  | Mesures de périmètre en LFI |  |  | Mesures de transfert en LFI |  |  | Corrections techniques |  |  | Impact des schémas d’emplois pour 2015 |  |  | dont extension en année pleine des schémas d’emplois 2014 sur 2015 |  | dont impact des schémas d’emplois 2015 sur 2015 |
+|  |  |  |  | 6 |  |  | 7 |  |  | 8 |  | (5-4)-(2-1)-(6+7+8) |  |  |  | (9) | (10) |
+| Magistrats de l'ordre judiciaire |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  | 0 |  |
+| Personnels d'encadrement |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |
+| B métiers du greffe, de l'insertion et de l'éducatif B administratifs et techniques |  |  |  |  |  |  |  |  |  | -1 |  |  | 0 |  |  | \+1 | -1 |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  | 0 |  |
+| C administratifs et techniques |  |  |  |  |  |  |  |  |  | \+2 |  |  | -1 |  |  | -1 |  |
+| Total |  |  |  |  |  |  |  |  |  | \+1 |  |  | -1 |  |  | 0 | -1 |
 <!-- /tableau -->
 
 Les corrections techniques apportées en colonne 8 tiennent compte du mode de calcul, arrondi à zéro décimale, de l’impact du schéma d’emplois de 2015 sur 2015 et des extensions en année pleine sur 2015 du schéma d’emplois de 2014.

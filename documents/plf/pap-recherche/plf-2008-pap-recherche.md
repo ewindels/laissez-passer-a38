@@ -17474,12 +17474,12 @@ Conformément à la nature des crédits et à l’exécution 2006, la subvention
 <!-- tableau id=p605-t630 pages=605 -->
 DÉPENSES D’INTERVENTION
 
-| Catégorie Transferts aux autres collectivités | Autorisations d’engagement 376 510 | Crédits de paiement 376 510 AE CP | Crédits de paiement 376 510 AE CP | Crédits de paiement 376 510 AE CP |
-| --- | --- | --- | --- | --- |
-| DAP : appels à projets annuels dans le domaine de l’art contemporain |  |  | 0,1 | 0,1 |
-| DMDTS : soutien aux laboratoires de recherche sur la création musicale (Institut national polytechnique de Grenoble, laboratoire SCRIME) et sur le spectacle |  |  | 0,15 | 0,15 |
-| DAPA : valorisation et publication de la recherche |  |  | 0,13 | 0,13 |
-| TOTAL |  |  | 0,38 | 0,38 |
+| Catégorie Transferts aux autres collectivités | Autorisations d’engagement 376 510 | Crédits de paiement 376 510 AE CP | Crédits de paiement 376 510 AE CP |
+| --- | --- | --- | --- |
+| DAP : appels à projets annuels dans le domaine de l’art contemporain |  | 0,1 | 0,1 |
+| DMDTS : soutien aux laboratoires de recherche sur la création musicale (Institut national polytechnique de Grenoble, laboratoire SCRIME) et sur le spectacle |  | 0,15 | 0,15 |
+| DAPA : valorisation et publication de la recherche |  | 0,13 | 0,13 |
+| TOTAL |  | 0,38 | 0,38 |
 <!-- /tableau -->
 
 <!-- p. 606 -->

@@ -1531,23 +1531,23 @@ L’augmentation sur le programme 235 N Sûreté nucléaire et radioprotection O
 <!-- pied-page: 46 -->
 
 <!-- tableau id=p047-t171 pages=47 -->
-| Répartitions | Répartitions | Répartitions | Répartitions | Fonds de concours et attributions de produits | Fonds de concours et attributions de produits | Modifications de crédits liées à des plus-values de recettes | Modifications de crédits liées à des plus-values de recettes | Recyclage d'AE | Recyclage d'AE | Crédits ouverts | Crédits ouverts | Reports à la gestion suivante | Reports à la gestion suivante | Situation avant l'intervention du projet de loi relatif aux résultats de la geston et portant approbations des comptes de l'année | Situation avant l'intervention du projet de loi relatif aux résultats de la geston et portant approbations des comptes de l'année |  | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| gestion et portant approbation des comptes de l'année |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ouvertures |  | Annulations |  |  |  |  |  |  |  |  |  |  |  |  |  | Consommation |  | Ajustements de crédits |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Ouvertures |  | Annulations |  |
-|  | 107 |  | - 107 |  | 8 007 |  |  |  |  | 666 434 140 466 |  |  | - 53 978 | 612 456 140 466 |  | 591 344 136 846 |  |  |  | - 21 112 - 3 620 |  |
-|  | 107 |  | - 107 |  | 8 007 |  | 0 |  | 0 |  | 525 968 |  | - 53 978 |  | 471 990 |  | 454 498 |  | 0 |  | - 17 492 |
-|  |  |  |  |  | 22 |  |  |  | 6 |  | 2 659 |  | - 141 |  | 2 519 |  | 2 509 |  | 0 |  | - 10 |
-|  |  |  |  |  | 1 |  |  |  |  | 81 116 147 485 |  | - 2 264 - 25 |  | 78 852 147 460 |  | 75 517 140 955 |  |  |  | - 3 336 - 6 504 |  |
-|  | 0 |  | 0 |  | 1 |  | 0 |  | 0 |  | 228 601 |  | - 2 289 |  | 226 312 |  | 216 472 |  |  |  | - 9 840 |
-|  | 107 |  | - 107 |  | 8 030 |  | 0 |  | 6 |  | 757 229 |  | - 56 408 |  | 700 820 |  | 673 479 |  | 0 |  | - 27 341 |
-|  | 76 |  | - 76 |  | 7 167 |  |  |  |  | 591 452 140 466 |  |  | - 6 890 | 584 563 140 466 |  | 578 039 136 844 |  |  | 0 | - 6 524 - 3 621 |  |
-|  | 76 |  | - 76 |  | 7 167 |  | 0 |  | 0 |  | 450 987 |  | - 6 890 |  | 444 097 |  | 441 194 |  | 0 |  | - 2 903 |
-|  |  |  |  |  | 22 |  |  |  |  |  | 2 474 |  | - 21 |  | 2 453 |  | 2 442 |  | 0 |  | - 12 |
-|  |  |  |  |  | 1 |  |  |  |  | 81 544 146 760 564 - 96 |  | - 2 854 - 25 |  | 78 690 146 735 564 - 96 |  | 75 381 142 046 -175 - 69 |  |  |  | - 3 309 - 4 689 |  |
-|  | 0 |  | 0 |  | 1 |  | 0 |  |  |  | 228 772 |  | - 2 879 |  | 225 894 |  | 217 183 |  |  |  | - 7 999 |
-|  | 76 |  | - 76 |  | 7 189 |  | 0 |  |  |  | 682 233 |  | - 9 789 |  | 672 444 |  | 660 819 |  | 0 |  | - 10 913 |
+| Répartitions | Répartitions | Répartitions | Répartitions | Fonds de concours et attributions de produits | Modifications de crédits liées à des plus-values de recettes | Recyclage d'AE | Crédits ouverts | Crédits ouverts | Reports à la gestion suivante | Reports à la gestion suivante | Situation avant l'intervention du projet de loi relatif aux résultats de la geston et portant approbations des comptes de l'année | Situation avant l'intervention du projet de loi relatif aux résultats de la geston et portant approbations des comptes de l'année |  | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| gestion et portant approbation des comptes de l'année |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ouvertures |  | Annulations |  |  |  |  |  |  |  |  |  |  | Consommation |  | Ajustements de crédits |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Ouvertures |  | Annulations |  |
+|  | 107 |  | - 107 | 8 007 |  |  | 666 434 140 466 |  |  | - 53 978 | 612 456 140 466 |  | 591 344 136 846 |  |  |  | - 21 112 - 3 620 |  |
+|  | 107 |  | - 107 | 8 007 | 0 | 0 |  | 525 968 |  | - 53 978 |  | 471 990 |  | 454 498 |  | 0 |  | - 17 492 |
+|  |  |  |  | 22 |  | 6 |  | 2 659 |  | - 141 |  | 2 519 |  | 2 509 |  | 0 |  | - 10 |
+|  |  |  |  | 1 |  |  | 81 116 147 485 |  | - 2 264 - 25 |  | 78 852 147 460 |  | 75 517 140 955 |  |  |  | - 3 336 - 6 504 |  |
+|  | 0 |  | 0 | 1 | 0 | 0 |  | 228 601 |  | - 2 289 |  | 226 312 |  | 216 472 |  |  |  | - 9 840 |
+|  | 107 |  | - 107 | 8 030 | 0 | 6 |  | 757 229 |  | - 56 408 |  | 700 820 |  | 673 479 |  | 0 |  | - 27 341 |
+|  | 76 |  | - 76 | 7 167 |  |  | 591 452 140 466 |  |  | - 6 890 | 584 563 140 466 |  | 578 039 136 844 |  |  | 0 | - 6 524 - 3 621 |  |
+|  | 76 |  | - 76 | 7 167 | 0 | 0 |  | 450 987 |  | - 6 890 |  | 444 097 |  | 441 194 |  | 0 |  | - 2 903 |
+|  |  |  |  | 22 |  |  |  | 2 474 |  | - 21 |  | 2 453 |  | 2 442 |  | 0 |  | - 12 |
+|  |  |  |  | 1 |  |  | 81 544 146 760 564 - 96 |  | - 2 854 - 25 |  | 78 690 146 735 564 - 96 |  | 75 381 142 046 -175 - 69 |  |  |  | - 3 309 - 4 689 |  |
+|  | 0 |  | 0 | 1 | 0 |  |  | 228 772 |  | - 2 879 |  | 225 894 |  | 217 183 |  |  |  | - 7 999 |
+|  | 76 |  | - 76 | 7 189 | 0 |  |  | 682 233 |  | - 9 789 |  | 672 444 |  | 660 819 |  | 0 |  | - 10 913 |
 <!-- /tableau -->
 
 <!-- p. 48 -->

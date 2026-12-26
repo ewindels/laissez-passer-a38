@@ -7098,17 +7098,17 @@ VPH : Véhicules pour personnes en situation de handicap. Source > Drees, compte
 <!-- tableau id=p164-t314 pages=164 -->
 En milliards d’euros
 
-|  | Lieu de dispensation | Lieu de dispensation |  | Liste |  | Dépenses brutes |  | Remises |  | Dépenses nettes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ambulatoire |  |  | Non remboursable |  | 0,4 |  | 0,0 |  | 0,4 |  |
-|  |  |  | Remboursable |  | 11,4 |  | -0,2 |  | 11,1 |  |
-| Secteur hospitalier privé |  |  | Intra-GHS |  | 1,1 |  | 0,0 |  | 1,1 |  |
-| › |  |  | Liste en sus et accès dérogatoire |  | 1,1 |  | 0,0 |  | 1,0 |  |
-| Secteur hospitalier public |  |  | Intra-GHS |  | 3,6 |  | 0,0 |  | 3,6 |  |
-|  |  |  | Liste en sus et accès dérogatoire |  | 1,4 |  | 0,0 |  | 1,4 |  |
-| Ensemble |  |  |  |  |  | 19,0 |  | -0,3 |  | 18,6 |
-| remises sur dispositifs médicaux dans le secteur hospitalier s’élèvent au total à 0,1 milliard d’euros en 2025 |  |  |  |  |  |  |  |  |  |  |
-| Source > |  | Drees, comptes de la santé. |  |  |  |  |  |  |  |  |
+|  | Lieu de dispensation |  | Liste |  | Dépenses brutes |  | Remises |  | Dépenses nettes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ambulatoire |  | Non remboursable |  | 0,4 |  | 0,0 |  | 0,4 |  |
+|  |  | Remboursable |  | 11,4 |  | -0,2 |  | 11,1 |  |
+| Secteur hospitalier privé |  | Intra-GHS |  | 1,1 |  | 0,0 |  | 1,1 |  |
+| › |  | Liste en sus et accès dérogatoire |  | 1,1 |  | 0,0 |  | 1,0 |  |
+| Secteur hospitalier public |  | Intra-GHS |  | 3,6 |  | 0,0 |  | 3,6 |  |
+|  |  | Liste en sus et accès dérogatoire |  | 1,4 |  | 0,0 |  | 1,4 |  |
+| Ensemble |  |  |  |  | 19,0 |  | -0,3 |  | 18,6 |
+| remises sur dispositifs médicaux dans le secteur hospitalier s’élèvent au total à 0,1 milliard d’euros en 2025 |  |  |  |  |  |  |  |  |  |
+| Source > | Drees, comptes de la santé. |  |  |  |  |  |  |  |  |
 
 Note > Les dépenses de dispositifs médicaux intra-GHS sont estimées à partir de données provisoires. Les dépenses des dispositifs médicaux inscrits sur la liste en sus ou bénéficiant d'un accès dérogatoire sont mesurées ici selon les rembourse-ments de l'Assurance maladie. Le partage par lieu des remises n'est pas un résultat comptable, mais une estimation. Les
 <!-- /tableau -->
@@ -8119,11 +8119,11 @@ des montants sensiblement différents. Cf SHA guide-lines
 <!-- pied-page: Les dépenses de santé en 2025 > Édition 2026 > Drees 191 -->
 
 <!-- tableau id=p193-t002 pages=193 -->
-| En % de la DCSi | Slovaquie Roumanie Pologne Lituanie Lettonie Hongrie Estonie Croatie Bulgarie Portugal Italie Grèce Espagne Chypre Suède Pays-Bas Luxembourg Irlande Finlande Danemark Belgique Autriche Allemagne Est Sud |  | omp cture › S c à e e e rk e | araiso de la oins ourant l'hôpit | ns inte DCSi s › S c s e al d | rnati elon oins ouran n cab e ville | onales la fonc ts inet | de la tion d Médica › Méd | de la tion d Médica | dépens e la dép ments | e courante ense en 2 Dispositifs médicaux | e courante ense en 2 Dispositifs médicaux | de santé en 2024 et 2025 024 (partie CSBM) Autres Total dépenses CSBM CSBM 10 73 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | rd-Franc | e e g s e e e e ie al |  | 29 |  | 17 |  | 1 | 1 |  | 5 | 10 |
-|  | ovaque Slovénie Tchéquie Canada Islande hors-UE Royaume-Uni Suisse États-Unis Union européenne 28 |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | 24 |  |  |  |  |  |  |
+| En % de la DCSi | Slovaquie Roumanie Pologne Lituanie Lettonie Hongrie Estonie Croatie Bulgarie Portugal Italie Grèce Espagne Chypre Suède Pays-Bas Luxembourg Irlande Finlande Danemark Belgique Autriche Allemagne Est Sud |  | omp cture › S c à e e e rk e | araiso de la oins ourant l'hôpit | ns inte DCSi s › S c s e al d | rnati elon oins ouran n cab e ville | onales la fonc ts inet | de la tion d Médica › Méd | de la tion d Médica | dépens e la dép ments | e courante ense en 2 Dispositifs médicaux | de santé en 2024 et 2025 024 (partie CSBM) Autres Total dépenses CSBM CSBM 10 73 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | rd-Franc | e e g s e e e e ie al |  | 29 |  | 17 |  | 1 | 1 | 5 | 10 |
+|  | ovaque Slovénie Tchéquie Canada Islande hors-UE Royaume-Uni Suisse États-Unis Union européenne 28 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | 24 |  |  |  |  |  |
 <!-- /tableau -->
 
 \1. Moyenne calculée sur la base des pays pour lesquels les données sont disponibles. Note > Malte n’est pas représenté car les données ne sont pas disponibles. Les autres dépenses CSBM (consommation de soins et de biens médicaux) correspondent aux services auxiliaires et aux soins courants à domicile (annexe 1). La CSBM dans la DCSi caractérise les dépenses de santé qui concourent directement au traitement d’une perturbation de l’état de santé : elle comprend les soins courants (à l’hôpital, en cabinet de ville ou à domicile), les biens médicaux et les services auxiliaires. Lecture > En France, en 2024, en pourcentage de la DCSi, la CSBM se décompose comme suit : 29 % pour les soins courants à l’hôpital, 17 % pour les soins en cabinet de ville, 11 % pour les médicaments, 5 % pour les dispositifs médicaux et 10 % pour les autres dépenses de la CSBM (soins auxiliaires et soins courants à domicile), pour une CSBM totale de 73 % de la DCSi. Source > Drees, comptes de la santé pour la France ; Eurostat et OMS, Système international des comptes de la santé (SHA) pour les autres pays.

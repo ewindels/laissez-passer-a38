@@ -3564,29 +3564,29 @@ ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À 
 <!-- entete-page: — 150 — -->
 
 <!-- tableau id=p150-t071 pages=150-151 -->
-|  | Projet de loi |  | Dispositions en vigueur modifiées | Dispositions en vigueur modifiées |
-| --- | --- | --- | --- | --- |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 3-1, 9, 15-1, 17-1, 18, 20-6, 20-7, 26, 27, 28-1, 29, 29-1, 30, 30-1, 30-3, 30-4, 30-6, 30-7, 31, 41-4, 42-2, 42-3, 42-4, 42-6, 43-7, 58, 61 et 70-1 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 28, 33-1-1 et 42-3 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 17 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 20, 30-2 et 43-7 |
-|  |  | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 21 |
-|  |  | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 22 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 26 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 28-4, 33-1-1 et 34 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 30-1 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 30 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 42-5 et 70-1 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 70 |
-|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 49 |
-|  | 18 | L’annexe à la loi n° 2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des autorités publiques indépendantes |  | 5 |
-|  | 18 | L’annexe à la loi n° 2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des autorités publiques indépendantes |  | 19 à 24 [abrogés] |
-|  | 18 | Code général des impôts |  | 248 F |
-|  | 18 | Code général des impôts |  | 1136 |
-| 18 bis |  | Code la propriété intellectuelle |  | L. 113-7 |
-|  | 21 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication |  | 108 |
-|  | 21 | Code de la propriété intellectuelle |  | L. 811-1-1 |
-|  | 21 | Ordonnance n° 2019-1169 du 13 novembre 2019 relative aux marques de produits ou de services |  | 11 et 12 |
+|  | Projet de loi |  | Dispositions en vigueur modifiées |
+| --- | --- | --- | --- |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 3-1, 9, 15-1, 17-1, 18, 20-6, 20-7, 26, 27, 28-1, 29, 29-1, 30, 30-1, 30-3, 30-4, 30-6, 30-7, 31, 41-4, 42-2, 42-3, 42-4, 42-6, 43-7, 58, 61 et 70-1 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 28, 33-1-1 et 42-3 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 17 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 20, 30-2 et 43-7 |
+|  |  | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 21 |
+|  |  | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 22 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 26 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 28-4, 33-1-1 et 34 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 30-1 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 30 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 42-5 et 70-1 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 70 |
+|  | 18 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 49 |
+|  | 18 | L’annexe à la loi n° 2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des autorités publiques indépendantes | 5 |
+|  | 18 | L’annexe à la loi n° 2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des autorités publiques indépendantes | 19 à 24 [abrogés] |
+|  | 18 | Code général des impôts | 248 F |
+|  | 18 | Code général des impôts | 1136 |
+| 18 bis |  | Code la propriété intellectuelle | L. 113-7 |
+|  | 21 | Loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication | 108 |
+|  | 21 | Code de la propriété intellectuelle | L. 811-1-1 |
+|  | 21 | Ordonnance n° 2019-1169 du 13 novembre 2019 relative aux marques de produits ou de services | 11 et 12 |
 <!-- /tableau -->
 
 <!-- p. 151 -->

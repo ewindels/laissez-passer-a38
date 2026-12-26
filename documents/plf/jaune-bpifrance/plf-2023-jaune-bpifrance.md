@@ -2172,38 +2172,38 @@ FGKP TRANCHE 4 546 21 7 413 6 566 1 -15 1 429
 <!-- pied-page: 63 -->
 
 <!-- tableau id=p063-t094 pages=63 -->
-| Fonds de garantie | Fonds de garantie › AFT (Agence France Trésor) | Produits financiers et honoraires nets | Produits financiers et honoraires nets | Participations aux plus-values et récupérations | Participations aux plus-values et récupérations | Commissions | Commissions | Provisions contentieuses | Provisions contentieuses | Charges contentieuses nettes | Charges contentieuses nettes | Provisons Pré-contentieuses | Provisons Pré-contentieuses | Résultats | Résultats |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | INTERNATIONAL DEVELOPPEMENT |  | 20 |  | 0 |  | 288 |  | 701 |  | 0 |  | -1 162 |  | 769 |
-|  | - T4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | DROM |  | 654 |  | 107 |  | 151 |  | -1 130 |  | 0 |  | -256 |  | 2 299 |
-|  | CDC (Caisse des Dépôts et |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Consignations) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | FRANCE INVESTISSEMENT |  | 0 |  | 3 194 |  | 291 |  | 9 615 |  | 6 |  | 0 |  | -6 136 |
-| › | GARANTIE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | PRÊT TOURISME |  | 0 |  | 0 |  | 858 |  | 50 |  | 0 |  | 7 080 |  | -6 272 |
-|  | Autres fonds |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | BEI - DEV. TECHNOLOGIQUE |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
-| › | GARANTIE FONDS PROPRES - |  | 0 |  | 0 |  | 1 |  | 0 |  | 0 |  | 0 |  | 1 |
-| › | FEDER IDF |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | GARANTIE DE VALEUR |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
-| › | LIQUIDATIVE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | UIMM |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
-| › | PPD UIMM MIDI-PYRENEES |  | 0 |  | 0 |  | 0 |  | 89 |  | 0 |  | 113 |  | -202 |
-| › | RESEAU ENTREPRENDRE |  | 0 |  | 0 |  | 19 |  | 150 |  | 0 |  | 41 |  | -171 |
-| › | CROISSANCE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | UIMM MEDITERRANEE |  | 0 |  | 0 |  | 0 |  | 53 |  | 0 |  | 37 |  | -90 |
-| › | UIMM LIM PCH |  | 0 |  | 0 |  | 0 |  | -8 |  | 0 |  | -7 |  | 15 |
-| › | CCI INNOVATION PDL |  | 0 |  | 0 |  | 1 |  | 0 |  | 0 |  | 0 |  | 1 |
-| › | BEST WESTERN |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
-| › | FEDERATION NATIONALE DE |  | 0 |  | 0 |  | 1 |  | 17 |  | 0 |  | -35 |  | 20 |
-| › | L'HABILLEMENT |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | PPD UIMM GRAND NORD EST |  | 0 |  | 0 |  | 0 |  | 162 |  | 0 |  | -1 |  | -161 |
-| › | PPD UIMM NATIONAL |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 111 |  | -111 |
-| › | PPD UIMM NATIONAL 2 |  | 0 |  | 0 |  | 0 |  | 202 |  | 0 |  | -320 |  | 118 |
-| › | UIMM FRENCH FAB |  | 0 |  | 0 |  | 0 |  | 67 |  | 0 |  | -148 |  | 81 |
-| › | Autres gestions(*) |  | 0 |  | 57 |  | 2 252 |  | 3 635 |  | 2 |  | 0 |  | -1 328 |
-| › | FONDS DE GARANTIE |  | 22 536 |  | 5 378 |  | 132 765 |  | 119 254 |  | -616 |  | 121 123 |  | -79 082 |
+| Fonds de garantie | Fonds de garantie › AFT (Agence France Trésor) | Produits financiers et honoraires nets | Participations aux plus-values et récupérations | Commissions | Provisions contentieuses | Charges contentieuses nettes | Provisons Pré-contentieuses | Résultats |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | INTERNATIONAL DEVELOPPEMENT | 20 | 0 | 288 | 701 | 0 | -1 162 | 769 |
+|  | - T4 |  |  |  |  |  |  |  |
+|  | DROM | 654 | 107 | 151 | -1 130 | 0 | -256 | 2 299 |
+|  | CDC (Caisse des Dépôts et |  |  |  |  |  |  |  |
+|  | Consignations) |  |  |  |  |  |  |  |
+| › | FRANCE INVESTISSEMENT | 0 | 3 194 | 291 | 9 615 | 6 | 0 | -6 136 |
+| › | GARANTIE |  |  |  |  |  |  |  |
+| › | PRÊT TOURISME | 0 | 0 | 858 | 50 | 0 | 7 080 | -6 272 |
+|  | Autres fonds |  |  |  |  |  |  |  |
+| › | BEI - DEV. TECHNOLOGIQUE | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › | GARANTIE FONDS PROPRES - | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
+| › | FEDER IDF |  |  |  |  |  |  |  |
+| › | GARANTIE DE VALEUR | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › | LIQUIDATIVE |  |  |  |  |  |  |  |
+| › | UIMM | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › | PPD UIMM MIDI-PYRENEES | 0 | 0 | 0 | 89 | 0 | 113 | -202 |
+| › | RESEAU ENTREPRENDRE | 0 | 0 | 19 | 150 | 0 | 41 | -171 |
+| › | CROISSANCE |  |  |  |  |  |  |  |
+| › | UIMM MEDITERRANEE | 0 | 0 | 0 | 53 | 0 | 37 | -90 |
+| › | UIMM LIM PCH | 0 | 0 | 0 | -8 | 0 | -7 | 15 |
+| › | CCI INNOVATION PDL | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
+| › | BEST WESTERN | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › | FEDERATION NATIONALE DE | 0 | 0 | 1 | 17 | 0 | -35 | 20 |
+| › | L'HABILLEMENT |  |  |  |  |  |  |  |
+| › | PPD UIMM GRAND NORD EST | 0 | 0 | 0 | 162 | 0 | -1 | -161 |
+| › | PPD UIMM NATIONAL | 0 | 0 | 0 | 0 | 0 | 111 | -111 |
+| › | PPD UIMM NATIONAL 2 | 0 | 0 | 0 | 202 | 0 | -320 | 118 |
+| › | UIMM FRENCH FAB | 0 | 0 | 0 | 67 | 0 | -148 | 81 |
+| › | Autres gestions(*) | 0 | 57 | 2 252 | 3 635 | 2 | 0 | -1 328 |
+| › | FONDS DE GARANTIE | 22 536 | 5 378 | 132 765 | 119 254 | -616 | 121 123 | -79 082 |
 <!-- /tableau -->
 
 <!-- p. 64 -->

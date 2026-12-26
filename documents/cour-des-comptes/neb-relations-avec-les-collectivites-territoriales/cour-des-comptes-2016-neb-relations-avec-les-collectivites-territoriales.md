@@ -731,16 +731,16 @@ Aucune étude ni analyse n’ayant été faite depuis lors, la Cour renouvelle l
 <!-- tableau id=p040-t385 pages=40 -->
 Tableau n° 6 :  Comparaison LPFP – exécution 2016
 
-| En CP (Md€) | 2016 | 2016 |
-| --- | --- | --- |
-| Norme LPFP (a) |  | 2,73 |
-| Périmètre et transferts (b) |  | 0,07 |
-| Norme LPFP format 2016 (I=a+b) |  | 2,80 |
-| Exécution 2016 (c ) |  | 2,81 |
-| Fonds de concours et attribution de produits (d) |  | 0,00 |
-| Contribution de la mission au CAS pensions (e) |  | 0,00 |
-| Exécution 2016 hors fonds de concours et pensions (II = c-d-e) |  | 2,81 |
-| Écart Exécution-LPFP (III=I-II) |  | -0,01 |
+| En CP (Md€) | 2016 |
+| --- | --- |
+| Norme LPFP (a) | 2,73 |
+| Périmètre et transferts (b) | 0,07 |
+| Norme LPFP format 2016 (I=a+b) | 2,80 |
+| Exécution 2016 (c ) | 2,81 |
+| Fonds de concours et attribution de produits (d) | 0,00 |
+| Contribution de la mission au CAS pensions (e) | 0,00 |
+| Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 2,81 |
+| Écart Exécution-LPFP (III=I-II) | -0,01 |
 <!-- /tableau -->
 
 Source : Cour des comptes

@@ -2616,13 +2616,13 @@ Source : Direction de la Sécurité sociale (SDEPF / 6A)
 <!-- tableau id=p067-t453 pages=67 -->
 CSG selon l’assiette de revenus (en %)
 
-| Assiette | Taux |  | Activité | Remplacement | Patrimoine | Placement | Placement | Jeux | Jeux |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Revenus d'activité | 7,5 | 2014 |  | 69,9 |  |  | 18,6 | 4,9 | 6 ,2 | 0,4 |
-| Chômage et indemnités journalières | 6,2 | 2013 |  | 69,9 |  |  | 18,4 | 4,7 | 6 ,4 | 0,4 |
-| Retraite et invalidité | 6,6 | 2012 |  | 70,2 |  |  | 17,9 | 4,8 | 6,8 | 0,4 |
-| Revenus du capital | 8,2 |  |  |  |  |  |  |  |  |  |
-| Revenus des jeux | 9,5 | 2011 |  | 70,3 |  |  | 18,0 | 4,6 | 6 ,8 | 0,4 |
+| Assiette | Taux |  | Activité | Remplacement | Patrimoine | Placement | Jeux | Jeux |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Revenus d'activité | 7,5 | 2014 |  | 69,9 |  | 18,6 | 4,9 | 6 ,2 | 0,4 |
+| Chômage et indemnités journalières | 6,2 | 2013 |  | 69,9 |  | 18,4 | 4,7 | 6 ,4 | 0,4 |
+| Retraite et invalidité | 6,6 | 2012 |  | 70,2 |  | 17,9 | 4,8 | 6,8 | 0,4 |
+| Revenus du capital | 8,2 |  |  |  |  |  |  |  |  |
+| Revenus des jeux | 9,5 | 2011 |  | 70,3 |  | 18,0 | 4,6 | 6 ,8 | 0,4 |
 
 Source: DSS/SDEPF/6A
 <!-- /tableau -->

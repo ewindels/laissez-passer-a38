@@ -476,21 +476,21 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 <!-- tableau id=p013-t376 pages=13 -->
 Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite obligatoires
 
-| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  |  |  | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite additionnel |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Régime de base dit « intégré » ou |  |  |  |  |  |  |  |  |  |  |  |  |
-| « complet » |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1 |  |  | agents civils titulaires de la FPE (sur emploi | régime du CPCMR |  |  |  |  |  |  |  | RAFP |
-|  |  |  | « sédentaire ») |  |  |  |  |  |  |  |  |  |
-|  |  | agents civils titulaires de la FPE (ayant cumulés 17 années en emploi « actif »)12 |  |  |  |  | régime du CPCMR |  |  | (avec droit |  |  |
-|  |  |  |  |  | dérogatoire à une liquidation anticipée et bonifications) |  |  |  |  |  |  |  |
-|  |  | militaires de la FPE13 |  |  |  |  | régime du CPCMR |  |  | (avec droit |  |  |
-|  |  |  |  |  | dérogatoire à une liquidation anticipée et bonifications) |  |  |  |  |  |  |  |
-| 2 |  |  | agents titulaires de la FPT-FPH travaillant sur un emploi de plus de 28 heures par semaine (sur emploi « sédentaire ») | régime de la CNRACL |  |  |  |  |  |  |  |  |
-|  |  | agents titulaires de la FPT-FPH ayant cumulés 17 années sur un emploi « actif » |  |  |  | régime de la CNRACL |  |  |  |  | (avec droit |  |
-|  |  |  |  |  | dérogatoire à une liquidation anticipée et bonifications) |  |  |  |  |  |  |  |
-|  | 3 |  | ouvriers d’État |  |  |  |  | régime du FSPOEIE |  |  |  |  |
-|  | 4 |  | agents des cultes d’Alsace-Lorraine |  | régime des cultes d’Alsace-Lorraine |  |  |  |  |  |  |  |
+| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  |  |  | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite additionnel |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Régime de base dit « intégré » ou |  |  |  |  |  |  |  |  |  |  |  |
+| « complet » |  |  |  |  |  |  |  |  |  |  |  |
+| 1 |  |  | agents civils titulaires de la FPE (sur emploi | régime du CPCMR |  |  |  |  |  |  | RAFP |
+|  |  |  | « sédentaire ») |  |  |  |  |  |  |  |  |
+|  |  | agents civils titulaires de la FPE (ayant cumulés 17 années en emploi « actif »)12 |  |  |  |  | régime du CPCMR |  | (avec droit |  |  |
+|  |  |  |  |  | dérogatoire à une liquidation anticipée et bonifications) |  |  |  |  |  |  |
+|  |  | militaires de la FPE13 |  |  |  |  | régime du CPCMR |  | (avec droit |  |  |
+|  |  |  |  |  | dérogatoire à une liquidation anticipée et bonifications) |  |  |  |  |  |  |
+| 2 |  |  | agents titulaires de la FPT-FPH travaillant sur un emploi de plus de 28 heures par semaine (sur emploi « sédentaire ») | régime de la CNRACL |  |  |  |  |  |  |  |
+|  |  | agents titulaires de la FPT-FPH ayant cumulés 17 années sur un emploi « actif » |  |  |  | régime de la CNRACL |  |  |  | (avec droit |  |
+|  |  |  |  |  | dérogatoire à une liquidation anticipée et bonifications) |  |  |  |  |  |  |
+|  | 3 |  | ouvriers d’État |  |  |  |  | régime du FSPOEIE |  |  |  |
+|  | 4 |  | agents des cultes d’Alsace-Lorraine |  | régime des cultes d’Alsace-Lorraine |  |  |  |  |  |  |
 <!-- /tableau -->
 
 [^9]: 9 L’Agirc et l’Arrco ont fusionné au 1er janvier 2019. Les 10 régimes complémentaires des dix sections de la CNAVPL sont comptabilisés séparément.
@@ -509,45 +509,45 @@ Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite 
 <!-- tableau id=p014-t103 pages=14 -->
 PARTIE I : LA RETRAITE DES AGENTS PUBLICS
 
-| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  |  |  |  |  | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite additionnel | régime de retraite additionnel |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Régime de base dit « intégré » ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| « complet » |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5 |  |  | agents titulaires FPT-FPH travaillant sur un emploi à temps non complet de moins de | Régime général - Cnav14 |  |  |  |  |  | Régime de l’Ircantec |  |  |  |  |
-|  |  |  | 28 heures par semaine agents contractuels de l’État, des collectivités territoriales ou des hôpitaux ainsi que de leurs établissements publics élus locaux |  |  |  |  |  |  |  |  |  |  |  |
-| 6 |  | agents de la Banque de France |  |  |  | Régime de la caisse de la Banque de |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  | France |  | (CRE) |  |  |
-|  | 7 |  | Députés |  | régime des députés |  |  |  |  |  |  |  |  |  |
-|  | 8 |  | Sénateurs |  | régime des sénateurs |  |  |  |  |  |  |  |  |  |
-|  | 9 |  | agents titulaires du Sénat |  | régime des agents du Sénat |  |  |  |  |  |  |  |  |  |
-| › 10 |  | agents titulaires de l’Assemblée nationale |  |  | régime des agents de l’Assemblée nationale |  |  |  |  |  |  |  |  |  |
-| › | 11 |  | élus du CESE |  | régime des élus du CESE |  |  |  |  |  |  |  |  |  |
-|  | 12 |  | salariés du cadre statutaire de la RATP |  |  |  | Régime de la CRP-RATP |  |  |  |  |  |  |  |
-|  | 13 |  | salariés du cadre statutaire de la SNCF |  |  |  |  | Régime de la CPR-PF |  |  |  |  |  |  |
-|  | 14 |  | salariés de la branche IEG |  |  |  |  | Régime de la CNIEG |  |  |  |  |  |  |
-| 15 |  |  | salariés du cadre statutaire de l’Opéra de | Régime de la CROPERA |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | Paris |  |  |  |  |  |  |  |  |  |  |  |
-| 16 |  |  | salariés sous statut de la Comédie- | Régime de la CR-CF |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | Française |  |  |  |  |  |  |  |  |  |  |  |
-|  | 17 |  | agents employés par le régime des mines |  |  |  | Régime de la CANSSM |  |  |  |  |  |  |  |
-|  | 18 |  | marins |  |  |  |  |  | Régime de l’ENIM |  |  |  |  |  |
-| 19 |  | salariés du Port autonome de Strasbourg |  |  | régime du Port autonome de |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | Strasbourg |  |  |  |  |  |  |  |  |  |
-|  | 20 |  | ministres des cultes |  | Régime de la Cavimac |  |  |  |  |  |  |  |  |  |
-|  | 21 |  | artistes-auteurs |  | Régime |  |  |  |  |  | Régime de l’Ircec |  |  |  |
-| 22 |  |  | personnels navigants professionnels de |  | général - |  |  |  |  | Régime de la CPRNAC |  |  |  |  |
-|  |  |  | l’aéronautique civile |  | Cnav |  |  |  |  |  |  |  |  |  |
-| 23 |  |  | non-salariés agricoles (chefs |  | Régime de |  |  |  |  | Régime de la RCO |  |  |  |  |
-|  |  |  | d’exploitations agricoles et conjoints |  | la MSA- |  |  |  |  |  |  |  |  |  |
-|  |  |  | collaborateurs) |  | exploitants |  |  |  |  |  |  |  |  |  |
-| › 24 |  |  | travailleurs indépendants (hors professions libérales et agricoles) | Régime de SSI (ex-RSI) |  |  |  |  |  | Régime de la RCI |  |  |  |  |
-| › | 25 |  | gérants des débits de tabac |  |  |  |  |  |  |  |  |  |  | RAVGDT |
-|  | 26 |  | clercs et employés de notaires |  | Régime de la CRPCEN |  |  |  |  |  |  |  |  |  |
-|  | 27 |  | Avocats |  | Régime de la CNBF |  |  |  |  |  |  |  |  |  |
-| 28-37 |  | professions libérales (notaires, médecins, architectes,…) |  | Régime de la CNAVPL |  |  |  |  |  |  | CPRN (notaires), CAVOM |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  | (officiers ministériels), |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  | CARMF (médecins), |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  | CARCDSF (dentistes et |  |  |  |
+| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  |  |  |  |  | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite additionnel |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Régime de base dit « intégré » ou |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| « complet » |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 5 |  |  | agents titulaires FPT-FPH travaillant sur un emploi à temps non complet de moins de | Régime général - Cnav14 |  |  |  |  |  | Régime de l’Ircantec |  |  |  |
+|  |  |  | 28 heures par semaine agents contractuels de l’État, des collectivités territoriales ou des hôpitaux ainsi que de leurs établissements publics élus locaux |  |  |  |  |  |  |  |  |  |  |
+| 6 |  | agents de la Banque de France |  |  |  | Régime de la caisse de la Banque de |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | France |  | (CRE) |  |
+|  | 7 |  | Députés |  | régime des députés |  |  |  |  |  |  |  |  |
+|  | 8 |  | Sénateurs |  | régime des sénateurs |  |  |  |  |  |  |  |  |
+|  | 9 |  | agents titulaires du Sénat |  | régime des agents du Sénat |  |  |  |  |  |  |  |  |
+| › 10 |  | agents titulaires de l’Assemblée nationale |  |  | régime des agents de l’Assemblée nationale |  |  |  |  |  |  |  |  |
+| › | 11 |  | élus du CESE |  | régime des élus du CESE |  |  |  |  |  |  |  |  |
+|  | 12 |  | salariés du cadre statutaire de la RATP |  |  |  | Régime de la CRP-RATP |  |  |  |  |  |  |
+|  | 13 |  | salariés du cadre statutaire de la SNCF |  |  |  |  | Régime de la CPR-PF |  |  |  |  |  |
+|  | 14 |  | salariés de la branche IEG |  |  |  |  | Régime de la CNIEG |  |  |  |  |  |
+| 15 |  |  | salariés du cadre statutaire de l’Opéra de | Régime de la CROPERA |  |  |  |  |  |  |  |  |  |
+|  |  |  | Paris |  |  |  |  |  |  |  |  |  |  |
+| 16 |  |  | salariés sous statut de la Comédie- | Régime de la CR-CF |  |  |  |  |  |  |  |  |  |
+|  |  |  | Française |  |  |  |  |  |  |  |  |  |  |
+|  | 17 |  | agents employés par le régime des mines |  |  |  | Régime de la CANSSM |  |  |  |  |  |  |
+|  | 18 |  | marins |  |  |  |  |  | Régime de l’ENIM |  |  |  |  |
+| 19 |  | salariés du Port autonome de Strasbourg |  |  | régime du Port autonome de |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | Strasbourg |  |  |  |  |  |  |  |  |
+|  | 20 |  | ministres des cultes |  | Régime de la Cavimac |  |  |  |  |  |  |  |  |
+|  | 21 |  | artistes-auteurs |  | Régime |  |  |  |  |  | Régime de l’Ircec |  |  |
+| 22 |  |  | personnels navigants professionnels de |  | général - |  |  |  |  | Régime de la CPRNAC |  |  |  |
+|  |  |  | l’aéronautique civile |  | Cnav |  |  |  |  |  |  |  |  |
+| 23 |  |  | non-salariés agricoles (chefs |  | Régime de |  |  |  |  | Régime de la RCO |  |  |  |
+|  |  |  | d’exploitations agricoles et conjoints |  | la MSA- |  |  |  |  |  |  |  |  |
+|  |  |  | collaborateurs) |  | exploitants |  |  |  |  |  |  |  |  |
+| › 24 |  |  | travailleurs indépendants (hors professions libérales et agricoles) | Régime de SSI (ex-RSI) |  |  |  |  |  | Régime de la RCI |  |  |  |
+| › | 25 |  | gérants des débits de tabac |  |  |  |  |  |  |  |  |  | RAVGDT |
+|  | 26 |  | clercs et employés de notaires |  | Régime de la CRPCEN |  |  |  |  |  |  |  |  |
+|  | 27 |  | Avocats |  | Régime de la CNBF |  |  |  |  |  |  |  |  |
+| 28-37 |  | professions libérales (notaires, médecins, architectes,…) |  | Régime de la CNAVPL |  |  |  |  |  |  | CPRN (notaires), CAVOM |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | (officiers ministériels), |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | CARMF (médecins), |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | CARCDSF (dentistes et |  |  |
 <!-- /tableau -->
 
 [^14]: 14 Les élus locaux ne sont affiliés à la Cnav qu’en cas de cessation de leurs autres activités professionnelles.
@@ -1033,32 +1033,32 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 <!-- tableau id=p035-t121 pages=35 -->
 Tableau 12 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
 
-| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2001 |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2002 |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2003 |  |  |  |  |  | 26,50 % | 24,00 % | 15,50 % |
-| 2004 |  |  |  |  |  | 26,90 % | 24,00 % | 15,50 % |
-| 2005 |  |  |  |  |  | 27,30 % | 24,00 % | 15,50 % |
-| 2006 | 49,90 % |  | 0,30 % |  | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
-| 2007 | 50,74 % |  | 0,31 % |  | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
-| 2008 | 55,71 % |  | 0,31 % |  | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
-| 2009 | 60,14 % |  | 0,32 % |  | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
-| 2010 | 62,14 % |  | 0,33 % |  | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
-| 2011 | 65,39 % |  | 0,33 % |  | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
-| 2012 | 68,59 % |  | 0,33 % |  | 121,55 % | 27,30 % * | 33,00 % * | 15,60 % * |
-| 2013 | 71,78 %** |  | 0,32 % |  | 126,07 % | 28,85 % | 33,23 % | 15,70 % |
-| › 2014 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
-| › 2015 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
-| › 2016 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
-| › 2017 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| › 2018 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| › 2019 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
-| › 2020 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
-| › 2021 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
-| › 2022 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01% | 16,46 % |
-| › 2023 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
-| 2024 | 74,28 % |  | 0,32 % |  | 126,07 % | 31,65 % | 35,01 % | 16,58 % |
+| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2001 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2002 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2003 |  |  |  | 26,50 % | 24,00 % | 15,50 % |
+| 2004 |  |  |  | 26,90 % | 24,00 % | 15,50 % |
+| 2005 |  |  |  | 27,30 % | 24,00 % | 15,50 % |
+| 2006 | 49,90 % | 0,30 % | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
+| 2007 | 50,74 % | 0,31 % | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
+| 2008 | 55,71 % | 0,31 % | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
+| 2009 | 60,14 % | 0,32 % | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
+| 2010 | 62,14 % | 0,33 % | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
+| 2011 | 65,39 % | 0,33 % | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
+| 2012 | 68,59 % | 0,33 % | 121,55 % | 27,30 % * | 33,00 % * | 15,60 % * |
+| 2013 | 71,78 %** | 0,32 % | 126,07 % | 28,85 % | 33,23 % | 15,70 % |
+| › 2014 | 74,28 % | 0,32 % | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
+| › 2015 | 74,28 % | 0,32 % | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
+| › 2016 | 74,28 % | 0,32 % | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
+| › 2017 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| › 2018 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| › 2019 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| › 2020 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| › 2021 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| › 2022 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01% | 16,46 % |
+| › 2023 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| 2024 | 74,28 % | 0,32 % | 126,07 % | 31,65 % | 35,01 % | 16,58 % |
 
 * Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
 <!-- /tableau -->
@@ -1903,9 +1903,9 @@ Ce régime se caractérise notamment par la baisse progressive de l’effectif d
 <!-- tableau id=p068-t242 pages=68 -->
 Le FSPOEIE compte, au 31 décembre 2023, 352 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
-| Armées | Armées | Transition écologique | Anciens combattants | Intérieur | Intérieur | Industrie | Industrie | Economie et Finances | Autres | Autres |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 145 | 173 | 3 |  | 14 |  | 2 | 10 |  | 5 |
+| Armées | Transition écologique | Anciens combattants | Intérieur | Industrie | Economie et Finances | Autres |
+| --- | --- | --- | --- | --- | --- | --- |
+| 145 | 173 | 3 | 14 | 2 | 10 | 5 |
 <!-- /tableau -->
 
 Le programme 742 « Ouvriers des établissements industriels de l’État » est l’un des trois programmes de la mission Pensions. Il retrace les opérations de dépenses et de recettes du FSPOEIE mais également du fonds des rentes d’accidents du travail des ouvriers civils des établissements militaires (RATOCEM). Le solde budgétaire du programme 742 fait apparaître, en 2023, un résultat positif de 26,2 M€.
@@ -2033,16 +2033,16 @@ Les taux de cotisation applicables sont fonction de ces deux tranches et sont r�
 <!-- tableau id=p072-t120 pages=72 -->
 Tableau 24 : Taux de cotisation réels depuis 1992
 
-| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| du 01/01/1992 au 31/12/2010 |  |  | 2,25% |  |  | 3,38% |  | 5,95% |  |  | 11,55% |
-| › du 01/01/2011 au 31/12/2011 |  |  | 2,28% |  |  | 3,41% |  | 6,00% |  |  | 11,60% |
-| › du 01/01/2012 au 31/12/2012 |  |  | 2,35% |  |  | 3,53% |  | 6,10% |  |  | 11,70% |
-| › du 01/01/2013 au 31/12/2013 |  |  | 2,45% |  |  | 3,68% |  | 6,23% |  |  | 11,83% |
-| › du 01/01/2014 au 31/12/2014 |  |  | 2,54% |  |  | 3,80% |  | 6,38% |  |  | 11,98% |
-| › du 01/01/2015 au 31/12/2015 |  |  | 2,64% |  |  | 3,96% |  | 6,58% |  |  | 12,18% |
-| › du 01/01/2016 au 31/12/2016 |  |  | 2,72% |  |  | 4,08% |  | 6,75% |  |  | 12,35% |
-| › Depuis le 01/01/2017 |  |  | 2,80% |  |  | 4,20% |  | 6,95% |  |  | 12,55% |
+| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
+| --- | --- | --- | --- | --- |
+| du 01/01/1992 au 31/12/2010 | 2,25% | 3,38% | 5,95% | 11,55% |
+| › du 01/01/2011 au 31/12/2011 | 2,28% | 3,41% | 6,00% | 11,60% |
+| › du 01/01/2012 au 31/12/2012 | 2,35% | 3,53% | 6,10% | 11,70% |
+| › du 01/01/2013 au 31/12/2013 | 2,45% | 3,68% | 6,23% | 11,83% |
+| › du 01/01/2014 au 31/12/2014 | 2,54% | 3,80% | 6,38% | 11,98% |
+| › du 01/01/2015 au 31/12/2015 | 2,64% | 3,96% | 6,58% | 12,18% |
+| › du 01/01/2016 au 31/12/2016 | 2,72% | 4,08% | 6,75% | 12,35% |
+| › Depuis le 01/01/2017 | 2,80% | 4,20% | 6,95% | 12,55% |
 <!-- /tableau -->
 
 L’Ircantec étant un régime complémentaire par points, les cotisations versées par les affiliés sont transformées en points de retraite en fonction de la valeur d’achat du point, également appelée salaire de référence.
@@ -2265,12 +2265,12 @@ Tableau 29 : Répartition des effectifs en fonction des différentes périodicit
 <!-- tableau id=p077-t578 pages=77 -->
 flux de nouveaux retraités 2023
 
-| Périodicité Mensuelle | Stock des retraités à fin 2023 Effectifs % 548 200 23,6% | Stock des retraités à fin 2023 Effectifs % 548 200 23,6% | Stock des retraités à fin 2023 Effectifs % 548 200 23,6% | Flux nouveaux retraités 2023* Effectifs % 24 900 9,5% | Flux nouveaux retraités 2023* Effectifs % 24 900 9,5% | Flux nouveaux retraités 2023* Effectifs % 24 900 9,5% |
-| --- | --- | --- | --- | --- | --- | --- |
-| Trimestrielle | 812 200 |  | 34,9% | 38 100 |  | 14,4% |
-| Annuelle | 966 000 |  | 41,5% | 55 200 |  | 21,0% |
-| Capital unique |  |  |  | 145 100 |  | 55,1% |
-| Total | 2 326 400 |  | 100,0% | 263 300 |  | 100,0% |
+| Périodicité Mensuelle | Stock des retraités à fin 2023 Effectifs % 548 200 23,6% | Stock des retraités à fin 2023 Effectifs % 548 200 23,6% | Flux nouveaux retraités 2023* Effectifs % 24 900 9,5% | Flux nouveaux retraités 2023* Effectifs % 24 900 9,5% |
+| --- | --- | --- | --- | --- |
+| Trimestrielle | 812 200 | 34,9% | 38 100 | 14,4% |
+| Annuelle | 966 000 | 41,5% | 55 200 | 21,0% |
+| Capital unique |  |  | 145 100 | 55,1% |
+| Total | 2 326 400 | 100,0% | 263 300 | 100,0% |
 
 * inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
 <!-- /tableau -->
@@ -2285,11 +2285,11 @@ La rente moyenne annuelle versée par l’Ircantec s’élève à 1 689 €, ave
 <!-- tableau id=p078-t187 pages=78 -->
 Tableau 30 : Effectifs de pensionnés du régime à fin 2023 et montant moyen annuelle de la pension
 
-| Effectifs Catégorie | Effectifs Catégorie | Effectifs Catégorie | Effectifs Catégorie | Nb moyen de points | Pension moy. annuelle 2023 |
-| --- | --- | --- | --- | --- | --- |
-| Droits propres |  |  | 2 074 900 | 3 414 | 1 762 € |
-| Droits dérivés |  |  | 251 500 | 2 096 | 1 082 € |
-| Ensemble |  |  | 2 326 400 | 3 271 | 1 689 € |
+| Effectifs Catégorie | Effectifs Catégorie | Nb moyen de points | Pension moy. annuelle 2023 |
+| --- | --- | --- | --- |
+| Droits propres | 2 074 900 | 3 414 | 1 762 € |
+| Droits dérivés | 251 500 | 2 096 | 1 082 € |
+| Ensemble | 2 326 400 | 3 271 | 1 689 € |
 <!-- /tableau -->
 
 Cependant, ces montants cachent de profondes disparités puisque près de 5 % de retraités concentrent 50 % des montants versés. Ces disparités reflètent la diversité des populations et des carrières cotisées au sein du régime.
@@ -2714,22 +2714,22 @@ L’article 10 de la loi de financement rectificative de la sécurité sociale p
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 93 -->
 
 <!-- tableau id=p093-t120 pages=93 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Age d’ouverture du droit | Age d’ouverture du droit |
-| --- | --- | --- | --- |
-|  | avant le 01/07/1951 |  | 60 ans |
-|  | entre le 01/07/1951 et le 31/12/1951 |  | 60 ans et 4 mois |
-|  | en 1952 |  | 60 ans et 9 mois |
-|  | en 1953 |  | 61 ans et 2 mois |
-|  | en 1954 |  | 61 ans et 7 mois |
-|  | entre 1955 et le 31/08/1961 |  | 62 ans |
-|  | entre le 01/09/1961 et le 31/12/1961 |  | 62 ans et 3 mois |
-|  | en 1962 |  | 62 ans et 6 mois |
-|  | en 1963 |  | 62 ans et 9 mois |
-|  | en 1964 |  | 63 ans |
-|  | en 1965 |  | 63 ans et 3 mois |
-|  | en 1966 |  | 63 ans et 6 mois |
-|  | en 1967 |  | 63 ans et 9 mois |
-|  | en 1968 ou après |  | 64 ans |
+| Agent de la catégorie sédentaire né… | Age d’ouverture du droit |
+| --- | --- |
+| avant le 01/07/1951 | 60 ans |
+| entre le 01/07/1951 et le 31/12/1951 | 60 ans et 4 mois |
+| en 1952 | 60 ans et 9 mois |
+| en 1953 | 61 ans et 2 mois |
+| en 1954 | 61 ans et 7 mois |
+| entre 1955 et le 31/08/1961 | 62 ans |
+| entre le 01/09/1961 et le 31/12/1961 | 62 ans et 3 mois |
+| en 1962 | 62 ans et 6 mois |
+| en 1963 | 62 ans et 9 mois |
+| en 1964 | 63 ans |
+| en 1965 | 63 ans et 3 mois |
+| en 1966 | 63 ans et 6 mois |
+| en 1967 | 63 ans et 9 mois |
+| en 1968 ou après | 64 ans |
 <!-- /tableau -->
 
 L’âge du droit au départ anticipé au titre de la catégorie active est également rehaussé de deux années par la loi de financement rectificative de la sécurité sociale pour 2023, au rythme d’un trimestre par génération. Pour les fonctionnaires actifs, le rehaussement s’effectuera à compter de la génération née à partir du 1er septembre 1966 pour atteindre 59 ans à la génération 1973, tandis que pour les fonctionnaires super-actifs, l’âge de départ minoré augmentera à partir de la génération née à compter du 1er septembre 1971 pour atteindre 54 ans à la génération 1978 (cf. le tableau ci-dessous).
@@ -2773,14 +2773,14 @@ La réforme de 2010 a procédé à un relèvement de deux ans de la limite d’�
 Pour la catégorie sédentaire, cette limite d’âge est augmentée de 4 mois à compter de la génération née après le 1er juillet 1951, puis de 5 mois supplémentaires par génération, pour les générations nées après le 1er janvier 1952. Elle est désormais de 67 ans pour les générations 1955 et suivantes. La réforme de 2023 n’a pas modifié la limite d’âge des fonctionnaires.
 
 <!-- tableau id=p095-t595 pages=95 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Limite d’âge | Limite d’âge |
-| --- | --- | --- | --- |
-|  | avant le 01/07/1951 |  | 65 ans |
-|  | entre le 01/07/1951 au 31/12/1951 |  | 65 ans et 4 mois |
-|  | en 1952 |  | 65 ans et 9 mois |
-|  | en 1953 |  | 66 ans et 2 mois |
-|  | en 1954 |  | 66 ans et 7 mois |
-|  | en 1955 ou après |  | 67 ans |
+| Agent de la catégorie sédentaire né… | Limite d’âge |
+| --- | --- |
+| avant le 01/07/1951 | 65 ans |
+| entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
+| en 1952 | 65 ans et 9 mois |
+| en 1953 | 66 ans et 2 mois |
+| en 1954 | 66 ans et 7 mois |
+| en 1955 ou après | 67 ans |
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -2819,15 +2819,15 @@ La limite d’âge des ingénieurs du contrôle de la navigation aérienne (ICNA
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 97 -->
 
 <!-- tableau id=p097-t104 pages=97 -->
-| Année de naissance | Année de naissance | Ancien AOD | Ancien AOD | Année d’atteinte de l’ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  | d’atteinte de la nouvelle limite d’âge |
-|  | avant le | 50 ans |  |  | avant le | \+0 mois |  | 57 ans |  |  | 2018 au plus |
-|  | 01/07/1961 |  |  |  | 01/07/2011 |  |  |  |  |  | tard |
-|  | du 01/07/1961 | 50 ans |  |  | du 01/07/2011 | \+4 mois |  | 57 ans et 4 mois |  | 2018 ou 2019 |  |
-|  | au 31/12/1961 |  |  |  | au 31/12/2011 |  |  |  |  |  |  |
-|  | 1962 |  | 50 ans |  | 2012 |  | \+9 mois |  | 57 ans et 9 mois |  | 2019 |
-|  | 1963 ou après |  | 50 ans |  | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
+| Année de naissance | Ancien AOD | Ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  | d’atteinte de la nouvelle limite d’âge |
+| avant le | 50 ans |  | avant le | \+0 mois |  | 57 ans |  |  | 2018 au plus |
+| 01/07/1961 |  |  | 01/07/2011 |  |  |  |  |  | tard |
+| du 01/07/1961 | 50 ans |  | du 01/07/2011 | \+4 mois |  | 57 ans et 4 mois |  | 2018 ou 2019 |  |
+| au 31/12/1961 |  |  | au 31/12/2011 |  |  |  |  |  |  |
+| 1962 |  | 50 ans | 2012 |  | \+9 mois |  | 57 ans et 9 mois |  | 2019 |
+| 1963 ou après |  | 50 ans | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
 <!-- /tableau -->
 
 - Le relèvement de deux ans de l’âge d’annulation de la décote opéré par la loi de 2010
@@ -4000,18 +4000,18 @@ Tableau 53 : Pourcentage de retraités bénéficiaires d’une majoration de pen
 <!-- tableau id=p132-t379 pages=132 -->
 montant moyen de cette majoration, dans les 3 fonctions publiques
 
-|  |  | Pour 3 enfants et plus | Pour handicap | Pour handicap | Pour tierce personne | Pour tierce personne |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | FPE Civils | 24,4% |  | 0,5% |  | 0,3% |
-| › Proportion dans les | Militaires | 11,4% |  | 0,0% |  | 0,0% |
-| ›› | FPT | 26,5% |  | n.c. |  | 0,2% |
-| ›› liquidants |  |  |  |  |  |  |
-| › | FPH | 23,8% |  | n.c. |  | 0,1% |
-| › | FPE Civils | 268 € |  | 341 € |  | 1 285 € |
-| Gainsurle |  |  |  |  |  |  |
-| › montant mensuel de | Militaires | 319 € |  | n.p. |  | n.p. |
-| › | FPT | 142 € |  | n.c. |  | 1 283 € |
-| › la pension | FPH | 153 € |  | n.c. |  | 1 283 € |
+|  |  | Pour 3 enfants et plus | Pour handicap | Pour tierce personne |
+| --- | --- | --- | --- | --- |
+|  | FPE Civils | 24,4% | 0,5% | 0,3% |
+| › Proportion dans les | Militaires | 11,4% | 0,0% | 0,0% |
+| ›› | FPT | 26,5% | n.c. | 0,2% |
+| ›› liquidants |  |  |  |  |
+| › | FPH | 23,8% | n.c. | 0,1% |
+| › | FPE Civils | 268 € | 341 € | 1 285 € |
+| Gainsurle |  |  |  |  |
+| › montant mensuel de | Militaires | 319 € | n.p. | n.p. |
+| › | FPT | 142 € | n.c. | 1 283 € |
+| › la pension | FPH | 153 € | n.c. | 1 283 € |
 <!-- /tableau -->
 
 Sources : DGFiP, Service des retraites de l'État, base des pensions - CNRACL n.c. = non concerné
@@ -4533,16 +4533,16 @@ Tableau 60 : Nombre total de pensionnés des régimes de retraite de la fonction
 <!-- tableau id=p151-t218 pages=151 -->
 de la fonction publique) et des ouvriers d’État en 1990, 2000, 2013, 2022 et 2023
 
-| Année | FPE : civils | FPE : civils | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : militaires | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | TOTAL 3FP | FSPOEIE (*) | FSPOEIE (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1990 | 954 387 | 49% |  | n.d. | - |  | 580 242 | 30% |  | 403 208 | 21% |  | 1 937 837 |  | n.d. |
-| › 2000 | 1 254 005 | 51% |  | 1 159 092 | 47% |  | 562 933 | 23% |  | 642 939 | 26% |  | 2 459 877 |  | 112 691 |
-| › 2013 | 1 810 885 | 52% |  | 1 548 360 | 44% |  | 552 233 | 16% |  | 1 134 037 | 32% |  | 3 497 155 |  | 104 120 |
-| › 2022 | 1 965 795 | 49% |  | 1 578 055 | 39% |  | 544 804 | 13% |  | 1 538 928 | 38% |  | 4 049 527 |  | 93 585 |
-| › 2023 | 1 980 900 | 48% |  | 1 593 002 | 39% |  | 547 595 | 13% |  | 1 588 275 | 39% |  | 4 116 770 |  | 92 041 |
-| › Progression 2023/1990, en moyenne par an | \+2,2% |  |  | n.d. |  |  | -0,2% |  |  | \+4,2% |  |  | \+2,3% |  | n.d. |
-| › Progression 2023/2000, en moyenne par an | \+2,0% |  |  | \+1,4% |  |  | -0,1% |  |  | \+4,0% |  |  | \+2,3% |  | -0,9% |
-| › Progression 2023/2022 | \+0,8% |  |  | \+0,9% |  |  | \+0,5% |  |  | \+3,2% |  |  | \+1,7% |  | -1,6% |
+| Année | FPE : civils | FPE : civils | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | FSPOEIE (*) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1990 | 954 387 | 49% | n.d. | - | 580 242 | 30% | 403 208 | 21% | 1 937 837 | n.d. |
+| › 2000 | 1 254 005 | 51% | 1 159 092 | 47% | 562 933 | 23% | 642 939 | 26% | 2 459 877 | 112 691 |
+| › 2013 | 1 810 885 | 52% | 1 548 360 | 44% | 552 233 | 16% | 1 134 037 | 32% | 3 497 155 | 104 120 |
+| › 2022 | 1 965 795 | 49% | 1 578 055 | 39% | 544 804 | 13% | 1 538 928 | 38% | 4 049 527 | 93 585 |
+| › 2023 | 1 980 900 | 48% | 1 593 002 | 39% | 547 595 | 13% | 1 588 275 | 39% | 4 116 770 | 92 041 |
+| › Progression 2023/1990, en moyenne par an | \+2,2% |  | n.d. |  | -0,2% |  | \+4,2% |  | \+2,3% | n.d. |
+| › Progression 2023/2000, en moyenne par an | \+2,0% |  | \+1,4% |  | -0,1% |  | \+4,0% |  | \+2,3% | -0,9% |
+| › Progression 2023/2022 | \+0,8% |  | \+0,9% |  | \+0,5% |  | \+3,2% |  | \+1,7% | -1,6% |
 <!-- /tableau -->
 
 Sources : DGFiP (SRE), CDC (CNRACL, FSPOEIE).
@@ -4823,12 +4823,12 @@ Pour les titulaires, l'âge à l'entrée en paiement de la pension peut, dans ce
 <!-- tableau id=p160-t532 pages=160 -->
 Tableau 73 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation en 2023
 
-|  |  |  | Fonction | Fonction publique hospitalière | Fonction publique hospitalière |
-| --- | --- | --- | --- | --- | --- |
-| Fonction publique d'État |  |  |  |  |  |
-| › |  |  | publique territoriale |  |  |
-| › Titulaires civils (*) | Militaires | Ouvriers d'État (**) | Titulaires |  | Titulaires |
-| › 97,2% | 98,2% | 78,0% | 97,4% |  | 95,7% |
+|  |  |  | Fonction | Fonction publique hospitalière |
+| --- | --- | --- | --- | --- |
+| Fonction publique d'État |  |  |  |  |
+| › |  |  | publique territoriale |  |
+| › Titulaires civils (*) | Militaires | Ouvriers d'État (**) | Titulaires | Titulaires |
+| › 97,2% | 98,2% | 78,0% | 97,4% | 95,7% |
 <!-- /tableau -->
 
 (*) Y compris anciens agents d’Orange et de La Poste. (**) Y compris pensions payées sous avance. Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations.
@@ -4962,15 +4962,15 @@ PARTIE IV : PRINCIPALES DONNEES
 <!-- tableau id=p164-t107 pages=164 -->
 Tableau 79 : Durée validée sur le flux de liquidations 2023
 
-| En années | En années | Fonctionnaires civils de l’État | Militaires | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL | CNRACL |  | Ouvriers d'État |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Services effectifs |  | 34 ans et 11 |  | 24 ans et 6 | 27 ans et 1 mois |  | 29 ans et 8 |  | 28 ans et 0 | n.d. |  |
-| › |  | mois |  | mois |  |  | mois |  | mois |  |  |
-| › Bonifications |  |  |  | 8 ans et 4 | 1 ans et 3 mois | 1 ans et 6 mois |  |  | 1 ans et 4 | n.d. |  |
-| ›› |  | 1 ans et 8 mois |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  | mois |  |  |  |  | mois |  |  |
-| › | Durée totale validée dans le | 36 ans et 7 |  | 32 ans et 10 | 28 ans et 4 mois |  | 31 ans et 2 |  | 29 ans et 4 | n.d. |  |
-| › | régime | mois |  | mois |  |  | mois |  | mois |  |  |
+| En années | En années | Fonctionnaires civils de l’État | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Services effectifs |  | 34 ans et 11 | 24 ans et 6 | 27 ans et 1 mois |  | 29 ans et 8 | 28 ans et 0 | n.d. |  |
+| › |  | mois | mois |  |  | mois | mois |  |  |
+| › Bonifications |  |  | 8 ans et 4 | 1 ans et 3 mois | 1 ans et 6 mois |  | 1 ans et 4 | n.d. |  |
+| ›› |  | 1 ans et 8 mois |  |  |  |  |  |  |  |
+| ›› |  |  | mois |  |  |  | mois |  |  |
+| › | Durée totale validée dans le | 36 ans et 7 | 32 ans et 10 | 28 ans et 4 mois |  | 31 ans et 2 | 29 ans et 4 | n.d. |  |
+| › | régime | mois | mois |  |  | mois | mois |  |  |
 <!-- /tableau -->
 
 n.d. : non disponible.
@@ -4990,13 +4990,13 @@ En 2023, le minimum garanti a bénéficié à 4,6 % des femmes et 4,4 % des homm
 <!-- tableau id=p164-t554 pages=164 -->
 Tableau 80 : Effectifs et durées de services des liquidants en 2023 bénéficiaires du minimum garanti
 
-|  |  | Effectifs | Effectifs | Pourcentage des | Durée de services des bénéficiaires | Durée de services des bénéficiaires |
-| --- | --- | --- | --- | --- | --- | --- |
-| liquidations de droit direct |  |  |  |  |  |  |
-| › | FPE - civils |  | 2 412 | 4,5% |  | 22 ans et 3 mois |
-| › | FPE - militaires |  | 2 295 | 16,9% |  | 9 ans et 8 mois |
-| › | FPT |  | 12 760 | 27,3% |  | 20 ans et 12 mois |
-| › | FPH |  | 5 514 | 22,3% |  | 21 ans et 10 mois |
+|  |  | Effectifs | Pourcentage des | Durée de services des bénéficiaires |
+| --- | --- | --- | --- | --- |
+| liquidations de droit direct |  |  |  |  |
+| › | FPE - civils | 2 412 | 4,5% | 22 ans et 3 mois |
+| › | FPE - militaires | 2 295 | 16,9% | 9 ans et 8 mois |
+| › | FPT | 12 760 | 27,3% | 20 ans et 12 mois |
+| › | FPH | 5 514 | 22,3% | 21 ans et 10 mois |
 <!-- /tableau -->
 
 Champ : Pensions civiles et militaires d’ayants droit entrées en paiement en 2023 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées).
@@ -5054,9 +5054,9 @@ Tableau 83 : Comparaison des durées de services et des indices moyens entre les
 <!-- tableau id=p166-t702 pages=166 -->
 les autres liquidants
 
-|  | Durées de services moyennes en 2023 › Pensions portées au MG | Durées de services moyennes en 2023 › Autres pensions | Durées de services moyennes en 2023 › Autres pensions | Indices moyens en 2023 › Pensions portées au MG | Indices moyens en 2023 › Autres pensions | Indices moyens en 2023 › Autres pensions |
-| --- | --- | --- | --- | --- | --- | --- |
-| FPE - civils | 22 ans et 3 mois |  | 35 ans et 6 mois | 406 |  | 705 |
+|  | Durées de services moyennes en 2023 › Pensions portées au MG | Durées de services moyennes en 2023 › Autres pensions | Indices moyens en 2023 › Pensions portées au MG | Indices moyens en 2023 › Autres pensions |
+| --- | --- | --- | --- | --- |
+| FPE - civils | 22 ans et 3 mois | 35 ans et 6 mois | 406 | 705 |
 <!-- /tableau -->
 
 [^133]: 133 Dernier indice détenu durant six mois par le fonctionnaire avant sa retraite. L'indice est un déterminant du traitement indiciaire brut qui est le produit de l'indice par la valeur du point de la fonction publique.
@@ -5112,13 +5112,13 @@ Le gain financier apporté par le minimum garanti est de l'ordre de 15 à 21 % d
 <!-- tableau id=p168-t534 pages=168 -->
 Tableau 86 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2023
 
-| Pensions portées au minimum garanti | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Taux de liquidation normal moyen (avant calcul du | Pensions portées au minimum garanti › Montant mensuel › moyen normal de pension avant application du | Pensions portées au minimum garanti › Montant mensuel › moyen de pension après application du minimum | Pensions portées au minimum garanti › Gain | Pensions portées au minimum garanti › Gain |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | minimum garanti) | minimum garanti | garanti |  |  |
-| FPE Civils |  | 406 | 41,7% | 834 € | 960 € |  | 125 € (15,0%) |
-| FPE Militaires |  | 364 | 22,6% | 409 € | 475 € |  | 66 € (16,1%) |
-| FPT |  | 400 | 39,6% | 757 € | n.d. |  | n.d. |
-| FPH |  | 395 | 41,2% | 764 € | n.d. |  | n.d. |
+| Pensions portées au minimum garanti | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Taux de liquidation normal moyen (avant calcul du | Pensions portées au minimum garanti › Montant mensuel › moyen normal de pension avant application du | Pensions portées au minimum garanti › Montant mensuel › moyen de pension après application du minimum | Pensions portées au minimum garanti › Gain |
+| --- | --- | --- | --- | --- | --- |
+|  |  | minimum garanti) | minimum garanti | garanti |  |
+| FPE Civils | 406 | 41,7% | 834 € | 960 € | 125 € (15,0%) |
+| FPE Militaires | 364 | 22,6% | 409 € | 475 € | 66 € (16,1%) |
+| FPT | 400 | 39,6% | 757 € | n.d. | n.d. |
+| FPH | 395 | 41,2% | 764 € | n.d. | n.d. |
 <!-- /tableau -->
 
 Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2023. Montant de pension incluant principal, accessoires et majoration pour enfants.
@@ -5412,24 +5412,24 @@ La progressivité de la mise en place de ces facteurs d’incitation au maintien
 <!-- tableau id=p181-t371 pages=181 -->
 Tableau 95 : Ventilation des nouvelles pensions civiles de droit direct selon la durée de référence
 
-|  | Durée de référence | 2003 | 2003 | 2004 | 2004 | … | … | 2010 | 2010 | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2023 | 2023 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 150 |  | 100% |  | 65% |  | … |  | 4% |  | 3% |  | 3% |  | 3% |  | 1% |  | 6% |  | 5% |  | 4% |  | 3% |  | 3% |  | 2% |  | 1% | 1% |  | 1% |
-|  | 152 |  | - |  | 35% |  | … |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% | 0% |  | 0% |
-|  | 154 |  | - |  | - |  | … |  | 13% |  | 4% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% | 0% |  | 0% |
-|  | 156 |  | - |  | - |  | … |  | 5% |  | 18% |  | 5% |  | 2% |  | 2% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% | 0% |  | 0% |
-|  | 158 |  | - |  | - |  | … |  | 7% |  | 6% |  | 13% |  | 4% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% | 0% |  | 0% |
-|  | 160 |  | - |  | - |  | … |  | 11% |  | 9% |  | 7% |  | 12% |  | 5% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% | 0% |  | 0% |
-|  | 161 |  | - |  | - |  | … |  | 21% |  | 13% |  | 11% |  | 7% |  | 14% |  | 4% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% | 0% |  | 0% |
-|  | 162 |  | - |  | - |  | … |  | 36% |  | 21% |  | 14% |  | 10% |  | 8% |  | 14% |  | 5% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% | 0% |  | 0% |
-|  | 163 |  | - |  | - |  | … |  | - |  | 24% |  | 30% |  | 11% |  | 11% |  | 8% |  | 11% |  | 5% |  | 3% |  | 2% |  | 1% |  | 1% | 0% |  | 0% |
-|  | 164 |  | - |  | - |  | … |  | - |  | - |  | 15% |  | 35% |  | 14% |  | 11% |  | 8% |  | 9% |  | 7% |  | 3% |  | 2% |  | 1% | 0% |  | 0% |
-|  | 165 |  | - |  | - |  | … |  | - |  | - |  | - |  | 13% |  | 41% |  | 36% |  | 38% |  | 23% |  | 18% |  | 17% |  | 11% |  | 7% | 3% |  | 2% |
-|  | 166 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | 0% |  | 14% |  | 25% |  | 49% |  | 50% |  | 50% |  | 36% |  | 27% | 23% |  | 16% |
-|  | 167 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 1% |  | 12% |  | 22% |  | 44% |  | 53% | 55% |  | 42% |
-|  | 168 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 1% |  | 8% | 15% |  | 35% |
-|  | 169 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% | 1% |  | 2% |
+|  | Durée de référence | 2003 | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 150 | 100% | 65% | … | 4% | 3% | 3% | 3% | 1% | 6% | 5% | 4% | 3% | 3% | 2% | 1% | 1% | 1% |
+|  | 152 | - | 35% | … | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+|  | 154 | - | - | … | 13% | 4% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+|  | 156 | - | - | … | 5% | 18% | 5% | 2% | 2% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+|  | 158 | - | - | … | 7% | 6% | 13% | 4% | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% |
+|  | 160 | - | - | … | 11% | 9% | 7% | 12% | 5% | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% |
+|  | 161 | - | - | … | 21% | 13% | 11% | 7% | 14% | 4% | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% |
+|  | 162 | - | - | … | 36% | 21% | 14% | 10% | 8% | 14% | 5% | 3% | 2% | 1% | 1% | 1% | 0% | 0% |
+|  | 163 | - | - | … | - | 24% | 30% | 11% | 11% | 8% | 11% | 5% | 3% | 2% | 1% | 1% | 0% | 0% |
+|  | 164 | - | - | … | - | - | 15% | 35% | 14% | 11% | 8% | 9% | 7% | 3% | 2% | 1% | 0% | 0% |
+|  | 165 | - | - | … | - | - | - | 13% | 41% | 36% | 38% | 23% | 18% | 17% | 11% | 7% | 3% | 2% |
+|  | 166 | - | - | … | - | - | - | - | 0% | 14% | 25% | 49% | 50% | 50% | 36% | 27% | 23% | 16% |
+|  | 167 | - | - | … | - | - | - | - | - | 0% | 0% | 1% | 12% | 22% | 44% | 53% | 55% | 42% |
+|  | 168 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 1% | 8% | 15% | 35% |
+|  | 169 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 2% |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils.
@@ -5473,25 +5473,25 @@ Toutefois il convient de prendre en compte à la fois les effets des réformes d
 <!-- tableau id=p183-t319 pages=183 -->
 Tableau 97 : Ventilation des nouvelles pensions militaires de droit direct selon la durée de référence
 
-|  | Durée de | 2003 | 2003 | 2004 | 2004 | … | … | 2010 | 2010 | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 150 |  | 100% |  | 89% |  | … |  | 62% |  | 59% |  | 53% |  | 50% |  | 46% |  | 45% |  | 43% |  | 41% |  | 36% |  | 31% |  | 30% |  | 28% |  | 24% |  | 19% |
-|  | 152 |  | - |  | 11% |  | … |  | 3% |  | 4% |  | 4% |  | 4% |  | 5% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |
-|  | 154 |  | - |  | - |  | … |  | 4% |  | 3% |  | 5% |  | 5% |  | 5% |  | 5% |  | 4% |  | 4% |  | 4% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |
-|  | 156 |  | - |  | - |  | … |  | 3% |  | 4% |  | 5% |  | 5% |  | 5% |  | 4% |  | 4% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 2% |
-|  | 158 |  | - |  | - |  | … |  | 5% |  | 4% |  | 4% |  | 4% |  | 5% |  | 4% |  | 4% |  | 4% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |  | 2% |
-|  | 160 |  | - |  | - |  | … |  | 5% |  | 6% |  | 4% |  | 3% |  | 4% |  | 4% |  | 3% |  | 3% |  | 4% |  | 2% |  | 2% |  | 2% |  | 3% |  | 3% |
-|  | 161 |  | - |  | - |  | … |  | 7% |  | 5% |  | 8% |  | 4% |  | 4% |  | 4% |  | 4% |  | 4% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |
-|  | 162 |  | - |  | - |  | … |  | 11% |  | 8% |  | 7% |  | 8% |  | 5% |  | 5% |  | 4% |  | 4% |  | 4% |  | 4% |  | 4% |  | 3% |  | 4% |  | 3% |
-|  | 163 |  | - |  | - |  | .. |  | - |  | 7% |  | 6% |  | 6% |  | 6% |  | 4% |  | 4% |  | 3% |  | 3% |  | 3% |  | 2% |  | 2% |  | 2% |  | 2% |
-|  | 164 |  | - |  | - |  | … |  | - |  | - |  | 5% |  | 5% |  | 6% |  | 5% |  | 6% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 2% |  | 2% |
-|  | 165 |  | - |  | - |  | … |  | - |  | - |  | - |  | 6% |  | 10% |  | 12% |  | 13% |  | 15% |  | 13% |  | 10% |  | 8% |  | 7% |  | 7% |  | 6% |
-|  | 166 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | 0% |  | 3% |  | 8% |  | 12% |  | 16% |  | 19% |  | 19% |  | 13% |  | 12% |  | 12% |
-|  | 167 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 4% |  | 10% |  | 15% |  | 22% |  | 25% |  | 25% |
-|  | 168 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | 4% |  | 7% |  | 12% |
-|  | 169 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 1% |
+|  | Durée de | 2003 | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 150 | 100% | 89% | … | 62% | 59% | 53% | 50% | 46% | 45% | 43% | 41% | 36% | 31% | 30% | 28% | 24% | 19% |
+|  | 152 | - | 11% | … | 3% | 4% | 4% | 4% | 5% | 4% | 3% | 3% | 3% | 3% | 4% | 3% | 3% | 3% |
+|  | 154 | - | - | … | 4% | 3% | 5% | 5% | 5% | 5% | 4% | 4% | 4% | 4% | 3% | 3% | 3% | 3% |
+|  | 156 | - | - | … | 3% | 4% | 5% | 5% | 5% | 4% | 4% | 3% | 4% | 3% | 3% | 3% | 3% | 2% |
+|  | 158 | - | - | … | 5% | 4% | 4% | 4% | 5% | 4% | 4% | 4% | 3% | 4% | 3% | 3% | 3% | 2% |
+|  | 160 | - | - | … | 5% | 6% | 4% | 3% | 4% | 4% | 3% | 3% | 4% | 2% | 2% | 2% | 3% | 3% |
+|  | 161 | - | - | … | 7% | 5% | 8% | 4% | 4% | 4% | 4% | 4% | 3% | 4% | 3% | 3% | 3% | 3% |
+|  | 162 | - | - | … | 11% | 8% | 7% | 8% | 5% | 5% | 4% | 4% | 4% | 4% | 4% | 3% | 4% | 3% |
+|  | 163 | - | - | .. | - | 7% | 6% | 6% | 6% | 4% | 4% | 3% | 3% | 3% | 2% | 2% | 2% | 2% |
+|  | 164 | - | - | … | - | - | 5% | 5% | 6% | 5% | 6% | 4% | 3% | 3% | 3% | 3% | 2% | 2% |
+|  | 165 | - | - | … | - | - | - | 6% | 10% | 12% | 13% | 15% | 13% | 10% | 8% | 7% | 7% | 6% |
+|  | 166 | - | - | … | - | - | - | - | 0% | 3% | 8% | 12% | 16% | 19% | 19% | 13% | 12% | 12% |
+|  | 167 | - | - | … | - | - | - | - | 0% | 0% | 0% | 0% | 4% | 10% | 15% | 22% | 25% | 25% |
+|  | 168 | - | - | … | - | - | - | - | - | - | - | - | - | - | - | 4% | 7% | 12% |
+|  | 169 | - | - | … | - | - | - | - | - | - | - | - | - | - | - | - | 0% | 1% |
 <!-- /tableau -->
 
 Source : Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions militaires de droit direct radiés des cadres pour ancienneté (hors carrières longues).
@@ -5814,17 +5814,17 @@ Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidatio
 <!-- tableau id=p190-t614 pages=190 -->
 droit direct par versant et catégorie statutaire
 
-| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Fonction publique de l'État - civils | 53 891 | 2 388 |  | 67,4% | 66,0% |
-| › | Catégorie A | 31 036 | 2 866 |  | 67,0% | 66,0% |
-| › | Catégorie B | 11 126 | 1 964 |  | 69,7% | 67,3% |
-| › | Catégorie C | 11 729 | 1 524 |  | 66,2% | 64,4% |
-|  | Fonction publique de l'État - militaires | 13 565 | 1 662 |  | 64,2% | 64,6% |
-| › | Officiers généraux et supérieurs | 1 252 | 3 405 |  | 72,3% | 73,1% |
-| › | Officiers subalternes | 603 | 2 357 |  | 67,8% | 68,4% |
-| › | Sous-officiers | 8 730 | 1 670 |  | 64,9% | 65,3% |
-| › | Caporaux et soldats | 2 980 | 764 |  | 52,5% | 52,8% |
+| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
+| --- | --- | --- | --- | --- | --- |
+|  | Fonction publique de l'État - civils | 53 891 | 2 388 | 67,4% | 66,0% |
+| › | Catégorie A | 31 036 | 2 866 | 67,0% | 66,0% |
+| › | Catégorie B | 11 126 | 1 964 | 69,7% | 67,3% |
+| › | Catégorie C | 11 729 | 1 524 | 66,2% | 64,4% |
+|  | Fonction publique de l'État - militaires | 13 565 | 1 662 | 64,2% | 64,6% |
+| › | Officiers généraux et supérieurs | 1 252 | 3 405 | 72,3% | 73,1% |
+| › | Officiers subalternes | 603 | 2 357 | 67,8% | 68,4% |
+| › | Sous-officiers | 8 730 | 1 670 | 64,9% | 65,3% |
+| › | Caporaux et soldats | 2 980 | 764 | 52,5% | 52,8% |
 <!-- /tableau -->
 
 <!-- p. 191 -->
@@ -6085,27 +6085,27 @@ revalorisées de +0,8 % au 1er janvier 2023, et les pensions d’invalidité de 
 <!-- tableau id=p199-t166 pages=199 -->
 Tableau 113 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité
 
-|  | Taux de revalorisation des pensions de retraite | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
-| --- | --- | --- | --- | --- | --- | --- |
-| Date d'effet de la revalorisation des pensions de retraite |  |  |  |  |  |  |
-| › 01/04/2010 |  | 0,90% |  | 01/04/2010 |  | 0,90% |
-| ›› 01/04/2011 |  | 2,10% |  | 01/04/2011 |  | 2,10% |
-| ›› 01/04/2012 |  | 2,10% |  | 01/04/2012 |  | 2,10% |
-| › 01/04/2013 |  | 1,30% |  | 01/04/2013 |  | 1,30% |
-| ›› 01/04/2014 |  | - |  | 01/04/2014 |  | 0,60% |
-| › 01/10/2015 |  | 0,10% |  | 01/04/2015 |  | - |
-| ›› 01/01/2016 |  | - |  | 01/04/2016 |  | 0,10% |
-| › 01/10/2017 |  | 0,80% |  | 01/04/2017 |  | 0,30% |
-| ›› - |  | - |  | 01/04/2018 |  | 1,00% |
-| ›› 01/01/2019 |  | 0,30% |  | 01/04/2019 |  | 0,30% |
-| › |  | 1 % si pension < 2 000 € bruts | 01/04/2020 |  |  | 0,90 % si pension < 2 000 € bruts |
-| 01/01/2020 |  |  |  |  |  |  |
-|  |  | 0,30 % si pension > 2 000 € bruts |  |  |  | 0,30 % si pension > 2 000 € bruts |
-| › 01/01/2021 |  | 0,40% |  | 01/04/2021 |  | 0,10% |
-| ›› 01/01/2022 |  | 1,10% |  | 01/04/2022 |  | 1,80% |
-| ›› 01/07/2022 |  | 4,00% |  | 01/07/2022 |  | 4,00% |
-| ›› 01/01/2023 |  | 0,80% |  | 01/04/2023 |  | 1,60% |
-| › 01/01/2024 |  | 5,30% |  | 01/04/2024 |  | 4,60% |
+|  | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
+| --- | --- | --- | --- | --- |
+| Date d'effet de la revalorisation des pensions de retraite |  |  |  |  |
+| › 01/04/2010 | 0,90% |  | 01/04/2010 | 0,90% |
+| ›› 01/04/2011 | 2,10% |  | 01/04/2011 | 2,10% |
+| ›› 01/04/2012 | 2,10% |  | 01/04/2012 | 2,10% |
+| › 01/04/2013 | 1,30% |  | 01/04/2013 | 1,30% |
+| ›› 01/04/2014 | - |  | 01/04/2014 | 0,60% |
+| › 01/10/2015 | 0,10% |  | 01/04/2015 | - |
+| ›› 01/01/2016 | - |  | 01/04/2016 | 0,10% |
+| › 01/10/2017 | 0,80% |  | 01/04/2017 | 0,30% |
+| ›› - | - |  | 01/04/2018 | 1,00% |
+| ›› 01/01/2019 | 0,30% |  | 01/04/2019 | 0,30% |
+| › | 1 % si pension < 2 000 € bruts | 01/04/2020 |  | 0,90 % si pension < 2 000 € bruts |
+| 01/01/2020 |  |  |  |  |
+|  | 0,30 % si pension > 2 000 € bruts |  |  | 0,30 % si pension > 2 000 € bruts |
+| › 01/01/2021 | 0,40% |  | 01/04/2021 | 0,10% |
+| ›› 01/01/2022 | 1,10% |  | 01/04/2022 | 1,80% |
+| ›› 01/07/2022 | 4,00% |  | 01/07/2022 | 4,00% |
+| ›› 01/01/2023 | 0,80% |  | 01/04/2023 | 1,60% |
+| › 01/01/2024 | 5,30% |  | 01/04/2024 | 4,60% |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l’État

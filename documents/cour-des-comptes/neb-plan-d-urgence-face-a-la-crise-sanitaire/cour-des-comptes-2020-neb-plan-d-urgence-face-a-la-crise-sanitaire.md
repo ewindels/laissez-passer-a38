@@ -1269,15 +1269,15 @@ La LFR 4 a réévalué les crédits ouverts en LFR 3 au titre du premier confine
 <!-- tableau id=p060-t192 pages=60 -->
 Tableau n° 4 : Évolution des crédits ouverts sur le programme 360
 
-| (en Md€) | (en Md€) | Décomposition Crédits LFR 3 pour 2020 | Décomposition des crédits LFR 4 pour 2020 › Réévaluation de la prévision de la LFR 3 | Décomposition des crédits LFR 4 pour 2020 › Nouvelles mesures sanitaires septembre - décembre 2020 | Décomposition des crédits LFR 4 pour 2020 › Nouvelles mesures sanitaires septembre - décembre 2020 | TOTAL | TOTAL |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Exonérations | 2,3 | 1,2 |  | 1,8 |  | 5,3 |
-| › Employeurs |  | 2,3 | 0,3 |  | 1,2 |  | 3,8 |
-| › | Travailleurs |  | 0,8 |  |  |  |  |
-| › | indépendants | - |  |  | 0,5 |  | 1,4 |
-| › | Artistes-auteurs | - | 0,1 |  |  |  |  |
-|  | Aide au paiement | 1,6 | 0,1 |  | 1,3 |  | 3,0 |
-|  | TOTAL | 3,9 | 1,3 |  | 3,0 |  | 8,2 |
+| (en Md€) | (en Md€) | Décomposition Crédits LFR 3 pour 2020 | Décomposition des crédits LFR 4 pour 2020 › Réévaluation de la prévision de la LFR 3 | Décomposition des crédits LFR 4 pour 2020 › Nouvelles mesures sanitaires septembre - décembre 2020 | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+|  | Exonérations | 2,3 | 1,2 | 1,8 | 5,3 |
+| › Employeurs |  | 2,3 | 0,3 | 1,2 | 3,8 |
+| › | Travailleurs |  | 0,8 |  |  |
+| › | indépendants | - |  | 0,5 | 1,4 |
+| › | Artistes-auteurs | - | 0,1 |  |  |
+|  | Aide au paiement | 1,6 | 0,1 | 1,3 | 3,0 |
+|  | TOTAL | 3,9 | 1,3 | 3,0 | 8,2 |
 <!-- /tableau -->
 
 Source : DSS

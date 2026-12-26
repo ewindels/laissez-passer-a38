@@ -620,14 +620,14 @@ Tableau 3 | Répartition des utilisateurs du CPF avec reste à charge selon le m
 <!-- /tableau -->
 
 <!-- tableau id=p024-t596 pages=24 -->
-| En euros | Part des utilisateurs | Part des utilisateurs |
-| --- | --- | --- |
-| Moins de 100€ |  | 32 % |
-| Entre 100 et 249€ |  | 22 % |
-| Entre 250 et 499€ |  | 17 % |
-| Entre 500 et 999€ |  | 12 % |
-| 1 000 ou plus |  | 17 % |
-| Ensemble |  | 100 % |
+| En euros | Part des utilisateurs |
+| --- | --- |
+| Moins de 100€ | 32 % |
+| Entre 100 et 249€ | 22 % |
+| Entre 250 et 499€ | 17 % |
+| Entre 500 et 999€ | 12 % |
+| 1 000 ou plus | 17 % |
+| Ensemble | 100 % |
 <!-- /tableau -->
 
 Source : Système d’information CPF ; traitements Dares. Champ : Ensemble des formations CPF devant débuter en septembre 2022 et ayant occasionné un reste à charge pour l’utilisateur.

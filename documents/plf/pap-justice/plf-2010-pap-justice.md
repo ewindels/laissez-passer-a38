@@ -3162,14 +3162,14 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p103-t150 pages=103 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) | Effectifs gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- |
-| (ETP) |  |  | 33 362 |
-| Effectifs gérants | 766 |  | 2,30 % |
-| administrant et gérant | 311 |  | 0,93% |
-| organisant la formation | 210 |  | 0,63% |
-| consacrés aux conditions de travail | 98 |  | 0,29% |
-| consacrés au pilotage et à la politique des compétences | 147 |  | 0,44% |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- |
+| (ETP) |  | 33 362 |
+| Effectifs gérants | 766 | 2,30 % |
+| administrant et gérant | 311 | 0,93% |
+| organisant la formation | 210 | 0,63% |
+| consacrés aux conditions de travail | 98 | 0,29% |
+| consacrés au pilotage et à la politique des compétences | 147 | 0,44% |
 <!-- /tableau -->
 
 Effectifs gérés au PAE 2010 (en ETP). Les précédentes années, les effectifs gérés représentaient le plafond d’autorisation d’emplois consommé (en ETP) en n-2. Afin de respecter la logique budgétaire annuelle, un correctif a été apporté sur cette donnée qui représente désormais la projection sur l’année 2010 des effectifs gérés. Les effectifs gérants ont été déterminés de la manière suivante, suivant la prévision de consommation 2009 projetée sur l’année 2010 à titre prévisionnel : - administrant et gérant : agents chargés de la gestion administrative et financière et de la gestion des relations sociales ; - organisant la formation : ETP constatés dans les unités régionales de formation et de qualification (URFQ), personnes gérants la formation en administration centrale, personnels de l’École nationale d’Administration pénitentiaire ; - consacrés aux conditions de travail : bilan activité ACMO – suivi des effectifs des agents chargés de la mise en œuvre des règles d'hygiène et de sécurité du travail. - consacrés au pilotage et à la politique des compétences : agents chargés de l’élaboration et de la gestion des plafonds de masse salariale et d'emplois, de la conduite des réformes statutaires, de la mise en œuvre des outils de suivi (agents de l’administration centrale et des directions interrégionales).
@@ -7309,11 +7309,11 @@ Le PLF 2010 a été construit sur la base d’une valeur du point fonction publi
 <!-- tableau id=p235-t400 pages=235 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- |
-|  | Mesures indemnitaires |  | 200 000 | 200 000 |
-|  | revalorisation indemnitaire des agents d’administration centrale | 01 | 200 000 | 200 000 |
-|  | Total |  | 200 000 | 200 000 |
+| Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- |
+| Mesures indemnitaires |  | 200 000 | 200 000 |
+| revalorisation indemnitaire des agents d’administration centrale | 01 | 200 000 | 200 000 |
+| Total |  | 200 000 | 200 000 |
 <!-- /tableau -->
 
 Une enveloppe pour les mesures catégorielles de 200 000 € a été prévue pour le programme 310. Cette mesure indemnitaire devrait être consacrée à la mise en place interministérielle de la prime de fonctions et de résultats.

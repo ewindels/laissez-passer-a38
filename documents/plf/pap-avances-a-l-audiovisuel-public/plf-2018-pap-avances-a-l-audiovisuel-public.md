@@ -1281,10 +1281,10 @@ N.B. : le tableau budgétaire ci-dessous est présenté à titre indicatif, le b
 <!-- tableau id=p044-t622 pages=44 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 285 372 563 285 372 563 | 285 372 563 285 372 563 |
-| Total |  | 285 372 563 | 285 372 563 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 285 372 563 285 372 563 | 285 372 563 285 372 563 |
+| Total | 285 372 563 | 285 372 563 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1855,10 +1855,10 @@ N.B. : le rappel du plan d’affaires du COM 2015-2019 pour l’année 2018, pr�
 <!-- tableau id=p061-t180 pages=61 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 608 791 670 608 791 670 | 608 791 670 608 791 670 |
-| Total |  | 608 791 670 | 608 791 670 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 608 791 670 608 791 670 | 608 791 670 608 791 670 |
+| Total | 608 791 670 | 608 791 670 |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2539,10 +2539,10 @@ N.B. : le rappel du plan d’affaires du COM 2016-2020 pour l’année 2018, pr�
 <!-- tableau id=p083-t182 pages=83 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 263 162 750 263 162 750 | 263 162 750 263 162 750 |
-| Total |  | 263 162 750 | 263 162 750 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 263 162 750 263 162 750 | 263 162 750 263 162 750 |
+| Total | 263 162 750 | 263 162 750 |
 <!-- /tableau -->
 
 <!-- p. 85 -->

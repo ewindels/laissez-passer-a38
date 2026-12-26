@@ -4525,16 +4525,16 @@ En 2008, le droit de sécurité a, comme prévu, constitué la ressource princip
 <!-- tableau id=p128-t174 pages=128 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation | Personnel | Fonctionnement | Fonctionnement | Intervention | Intervention | Intervention | Investissement |  |  | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 9 650 | 3 038 |  |  |  | 0 |  | 960 |  | 13 648 |  |
-| Précisions méthodologiques |  | 8 975 | 2 639 |  |  |  |  |  | 31 |  | 11 645 |  |
-| Les | dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  | amortissements |  | et | les dépréc | iation |
-|  |  |  | Réalisation | 2007 |  |  | Prévision 2008 * |  | Réalisation 2008 |  |  |  |
-|  |  |  | (RAP) |  |  | (Budget prévisionnel) |  |  | (Compte financier) |  |  |  |
-| Emplois rémunérés par l’opérateur |  |  |  | 92 |  |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  |  | 110 |  |  | 95 |  |
-| - sous plafond opérateurs |  |  |  |  |  |  |  | 110 |  |  | 95 |  |
+|  | Destination › Prévision › Consommation | Personnel | Fonctionnement | Fonctionnement | Intervention | Intervention | Investissement |  |  | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 9 650 | 3 038 |  |  | 0 |  | 960 |  | 13 648 |  |
+| Précisions méthodologiques |  | 8 975 | 2 639 |  |  |  |  | 31 |  | 11 645 |  |
+| Les | dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  | amortissements |  | et | les dépréc | iation |
+|  |  |  | Réalisation | 2007 |  | Prévision 2008 * |  | Réalisation 2008 |  |  |  |
+|  |  |  | (RAP) |  | (Budget prévisionnel) |  |  | (Compte financier) |  |  |  |
+| Emplois rémunérés par l’opérateur |  |  |  | 92 |  |  |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 110 |  |  | 95 |  |
+| - sous plafond opérateurs |  |  |  |  |  |  | 110 |  |  | 95 |  |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
 <!-- /tableau -->
@@ -7135,19 +7135,19 @@ En 2008, le taux de clôture des enquêtes dans le délai prescrit de douze mois
 <!-- tableau id=p217-t533 pages=217 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Réalisation | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 | Transferts › gestion › 2008 | Réalisation › 2008 | Réalisation | Réalisation |  | Écart à la LFI › 2008 (après transferts) | (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
-|  | 1 | 2 |  |  | 3 |  |  |  |  | 4 | 5 |  |  |  | 5 – (3 + 4) |  | (5 – 4) – (2 – 1) |  |  |  |
-| Catégorie A |  |  | 4 |  | 5 |  |  |  |  | 0 |  |  | 5 |  |  | 0 |  | \+1 |  | 555 464 |
-| Catégorie B |  |  | 3 |  | 3 |  |  |  |  | 0 |  |  | 3 |  |  | 0 |  | 0 |  | 149 000 |
-| Catégorie C |  |  | 2 |  | 2 |  |  |  |  | 0 |  |  | 2 |  |  | 0 |  | 0 |  | 80 000 |
-| Total |  |  | 9 |  | 10 |  |  |  |  |  |  | 10 |  |  |  | 0 |  | \+1 |  | 784 464 |
-|  |  |  |  | Autorisations |  |  | d’engagement |  |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |
-| Catégorie |  |  |  |  | Prévision LFI |  |  |  |  | Consommation |  |  |  |  | Prévision LFI |  |  | Consommation |  |  |
-| Rémunérations d’activité |  |  |  |  | 547 973 |  |  |  |  |  | 515 411 |  |  |  | 547 | 973 |  | 515 | 411 |  |
-| Cotisations et contributions sociales |  |  |  |  | 240 | 136 |  |  |  |  | 214 289 |  |  |  | 240 | 136 |  | 214 | 289 |  |
-| Prestations sociales et allocations diverses |  |  |  |  | 6 | 891 |  |  |  |  | 54 764 |  |  |  | 6 | 891 |  | 54 | 764 |  |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Réalisation | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 | Réalisation › 2008 | Réalisation | Réalisation |  | Écart à la LFI › 2008 (après transferts) | (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
+|  | 1 | 2 |  |  | 3 |  |  |  | 4 | 5 |  |  |  | 5 – (3 + 4) |  | (5 – 4) – (2 – 1) |  |  |  |
+| Catégorie A |  |  | 4 |  | 5 |  |  |  | 0 |  |  | 5 |  |  | 0 |  | \+1 |  | 555 464 |
+| Catégorie B |  |  | 3 |  | 3 |  |  |  | 0 |  |  | 3 |  |  | 0 |  | 0 |  | 149 000 |
+| Catégorie C |  |  | 2 |  | 2 |  |  |  | 0 |  |  | 2 |  |  | 0 |  | 0 |  | 80 000 |
+| Total |  |  | 9 |  | 10 |  |  |  |  |  | 10 |  |  |  | 0 |  | \+1 |  | 784 464 |
+|  |  |  |  | Autorisations |  |  | d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |
+| Catégorie |  |  |  |  | Prévision LFI |  |  |  | Consommation |  |  |  |  | Prévision LFI |  |  | Consommation |  |  |
+| Rémunérations d’activité |  |  |  |  | 547 973 |  |  |  |  | 515 411 |  |  |  | 547 | 973 |  | 515 | 411 |  |
+| Cotisations et contributions sociales |  |  |  |  | 240 | 136 |  |  |  | 214 289 |  |  |  | 240 | 136 |  | 214 | 289 |  |
+| Prestations sociales et allocations diverses |  |  |  |  | 6 | 891 |  |  |  | 54 764 |  |  |  | 6 | 891 |  | 54 | 764 |  |
 <!-- /tableau -->
 
 <!-- p. 218 -->
@@ -9659,25 +9659,25 @@ En 2008, l’enveloppe de crédits disponible en LFI est complétée par le repo
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 295 -->
 
 <!-- tableau id=p295-t288 pages=295 -->
-| CPER 2007-2013 | CREDITS LFI › AE | CREDITS LFI › AE | CREDITS LFI › AE | CREDITS LFI › CP * | CREDITS LFI › CP * | CONSOMMATION › AE | CONSOMMATION › AE | CONSOMMATION › AE | CONSOMMATION › CP | CONSOMMATION › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Transfert aux entreprises : SOUTIEN AUX EPA |  | 25 940 401 |  | 9 | 300 125 |  | 25 313 033 |  |  | 13 690 433 |
-| Soutien aux EPA / OIN Ile de France |  |  |  |  |  |  |  |  |  |  |
-| EPA ORSA |  |  |  |  |  |  |  | 3 000 000 |  | 1 000 000 |
-| EPAMSA |  |  |  |  |  |  |  | 819 433 |  | 819 433 |
-| EPAMSA ECOPARC |  |  |  |  |  |  |  | 2 745 000 |  | 300 000 |
-| EPA Plaine de France |  |  |  |  |  |  |  | 971 000 |  | 971 000 |
-| AFTRP pour Saclay |  |  |  |  |  |  |  | 7 777 600 |  |  |
-| Soutien aux EPA province |  |  |  |  |  |  |  |  |  |  |
-| EPA Euroméditerranée |  |  |  |  |  |  |  | 2 800 000 |  | 4 600 000 |
-| EPA Saint Etienne |  |  |  |  |  |  |  | 5 700 000 |  | 5 700 000 |
-| EPORA |  |  |  |  |  |  |  | 600 000 | 3 00 000 |  |
-| EPF Languedoc-Roussillon |  |  |  |  |  |  |  | 900 000 |  |  |
-| Transfert aux collectivités territoriales : MOYENS D’EQUILIBRE |  |  | 0 |  | 985 215 | 1 |  | 500 000 | 1 | 840 000 |
-| Bussy St Georges |  |  |  |  |  |  |  |  |  | 240 000 |
-| SAN de Sénart VN |  |  |  |  |  |  |  | 1 500 000 |  | 1 500 000 |
-| SAN de Sénart 91 |  |  |  |  |  |  |  |  |  | 100 000 |
-| Total |  | 25 940 401 |  |  | 10 285 340 | 26 813 033 |  |  |  | 15 530 433 |
+| CPER 2007-2013 | CREDITS LFI › AE | CREDITS LFI › AE | CREDITS LFI › CP * | CREDITS LFI › CP * | CONSOMMATION › AE | CONSOMMATION › AE | CONSOMMATION › AE | CONSOMMATION › CP | CONSOMMATION › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transfert aux entreprises : SOUTIEN AUX EPA | 25 940 401 |  | 9 | 300 125 |  | 25 313 033 |  |  | 13 690 433 |
+| Soutien aux EPA / OIN Ile de France |  |  |  |  |  |  |  |  |  |
+| EPA ORSA |  |  |  |  |  |  | 3 000 000 |  | 1 000 000 |
+| EPAMSA |  |  |  |  |  |  | 819 433 |  | 819 433 |
+| EPAMSA ECOPARC |  |  |  |  |  |  | 2 745 000 |  | 300 000 |
+| EPA Plaine de France |  |  |  |  |  |  | 971 000 |  | 971 000 |
+| AFTRP pour Saclay |  |  |  |  |  |  | 7 777 600 |  |  |
+| Soutien aux EPA province |  |  |  |  |  |  |  |  |  |
+| EPA Euroméditerranée |  |  |  |  |  |  | 2 800 000 |  | 4 600 000 |
+| EPA Saint Etienne |  |  |  |  |  |  | 5 700 000 |  | 5 700 000 |
+| EPORA |  |  |  |  |  |  | 600 000 | 3 00 000 |  |
+| EPF Languedoc-Roussillon |  |  |  |  |  |  | 900 000 |  |  |
+| Transfert aux collectivités territoriales : MOYENS D’EQUILIBRE |  | 0 |  | 985 215 | 1 |  | 500 000 | 1 | 840 000 |
+| Bussy St Georges |  |  |  |  |  |  |  |  | 240 000 |
+| SAN de Sénart VN |  |  |  |  |  |  | 1 500 000 |  | 1 500 000 |
+| SAN de Sénart 91 |  |  |  |  |  |  |  |  | 100 000 |
+| Total | 25 940 401 |  |  | 10 285 340 | 26 813 033 |  |  |  | 15 530 433 |
 
 * A ces crédits budgétaires s’ajoute un report de fonds de concours de 10 M€ de CP. ACTION n° 02 : Appui technique de proximité aux collectivités territoriales et tiers
 <!-- /tableau -->
@@ -17571,14 +17571,14 @@ On observe à nouveau en 2008 une sous-consommation des effectifs sur l'ensemble
 <!-- tableau id=p521-t478 pages=521 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement et partiellement * | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement et partiellement * |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  | 72956 |  | 79868 |
-| › Effectifs gérants administrant et gérant | 2785 |  | 3.8% |  | 3.5% |
-| › | 1618 |  | 2.2% |  | 2.0% |
-| › organisant la formation consacrés aux conditions de travail | 487 |  | 0.7% |  | 0.6% |
-| › | 463 |  | 0.6% |  | 0.6% |
-| consacrés au pilotage et à la politique des compétences | 217 |  | 0.3% |  | 0.3% |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement et partiellement * |
+| --- | --- | --- | --- |
+|  |  | 72956 | 79868 |
+| › Effectifs gérants administrant et gérant | 2785 | 3.8% | 3.5% |
+| › | 1618 | 2.2% | 2.0% |
+| › organisant la formation consacrés aux conditions de travail | 487 | 0.7% | 0.6% |
+| › | 463 | 0.6% | 0.6% |
+| consacrés au pilotage et à la politique des compétences | 217 | 0.3% | 0.3% |
 
 * Considérant que la part des effectifs gérants rapportés aux seuls effectifs partiellement gérés présente un intérêt réduit, la formule du tableau a été modifiée afin de présenter des valeurs exploitables et cohérentes avec la valeur de l'indicateur présentée dans le volet performance du présent RAP. A noter que les effectifs gérés sont exprimés en agents physiques (une quotité de temps travail inférieure au temps plein n’induit pas un allègement de l’activité des gestionnaires) et les effectifs gérants en ETPT. Enfin, la part des effectifs transférés aux collectivités dans le cadre de la décentralisation, qui demeurent gérés soit intégralement (en position de mise à disposition des conseils généraux), soit partiellement (en position de détachement sans limitation de durée), par le MEEDDAT est intégré à l’assiette des effectifs gérés. L'analyse des résultats relatifs à l'indicateur interministériel de gestion des ressources humaines sont présentés dans la partie performance, déclinée en indicateur 3.3 du présent rapport annuel de performance.
 <!-- /tableau -->

@@ -250,19 +250,19 @@ Autorisations de découvert des comptes spéciaux
 <!-- tableau id=p009-t157 pages=9 -->
 Recettes et crédits des comptes spéciaux pour 2006 ayant leur contrepartie au budget général
 
-| Désignation des comptes | Désignation des comptes | Recettes1 | Recettes1 | Autorisations d’engagement2 | Autorisations d’engagement2 |  | Crédits |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| de paiement |  |  |  |  |  |  |  |
-| › (ou dépenses)2 |  |  |  |  |  |  |  |
-| › | Comptes d’affectation spéciale |  | 39.087.198.236 |  | 60.000.000 |  | 60.000.000 |
-| Cinéma, audiovisuel et expression radiophonique locale - - - Contrôle-sanction automatisé des infractions au code de la route - - - Développement agricole et rural - - - Gestion du patrimoine immobilier de l’État - 60.000.000 60.000.000 Participations financières de l’État - - - Pensions 39.087.198.236 - - |  |  |  |  |  |  |  |
-| › | Comptes de concours financiers |  | 13.780.000.000 |  | - |  | - |
-| Accords monétaires internationaux - - - Avances à divers services de l’État ou organismes gérant des services publics - - - Avances à l’audiovisuel public 440.000.000 - - Avances aux collectivités territoriales 13.340.000.000 - - Prêts à des États étrangers - - - Prêts et avances à des particuliers ou à des organismes privés - - - |  |  |  |  |  |  |  |
-| › | Comptes de commerce |  | 39.893.810.000 |  |  |  | 407.490.500 |
-| Approvisionnements des armées en produits pétroliers - Couverture des risques financiers de l’État 390.000.000 Exploitations industrielles des ateliers aéronautiques de l'État 308.860.000 Gestion de la dette et de la trésorerie de l’État 39.173.600.000 Section 1. Opérations relatives à la dette primaire et gestion de la trésorerie 39.173.600.000 Section 2. Opérations de gestion active de la dette au moyen d’instruments financiers à terme - Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes - Liquidation d’établissements publics de l’État et liquidations diverses - Opérations à caractère industriel et commercial de la Documentation française - Opérations commerciales des domaines 4.000.000 Opérations industrielles et commerciales des directions départementales et régionales de l'équipement 5.000.000 Régie industrielle des établissements pénitentiaires 12.350.000 |  |  |  |  |  | 7.500.000 - 151.470.000 - - - - - 5.000.000 4.000.000 237.500.000 2.020.500 |  |
-|  | Comptes d’opérations monétaires |  | - |  |  |  | - |
-| Émission des monnaies métalliques - - Opérations avec le Fonds monétaire international - - Pertes et bénéfices de change - - |  |  |  |  |  |  |  |
-|  | Totaux |  | 92.761.008.236 |  | 60.000.000 |  | 467.490.500 |
+| Désignation des comptes | Désignation des comptes | Recettes1 | Autorisations d’engagement2 |  | Crédits |
+| --- | --- | --- | --- | --- | --- |
+| de paiement |  |  |  |  |  |
+| › (ou dépenses)2 |  |  |  |  |  |
+| › | Comptes d’affectation spéciale | 39.087.198.236 | 60.000.000 |  | 60.000.000 |
+| Cinéma, audiovisuel et expression radiophonique locale - - - Contrôle-sanction automatisé des infractions au code de la route - - - Développement agricole et rural - - - Gestion du patrimoine immobilier de l’État - 60.000.000 60.000.000 Participations financières de l’État - - - Pensions 39.087.198.236 - - |  |  |  |  |  |
+| › | Comptes de concours financiers | 13.780.000.000 | - |  | - |
+| Accords monétaires internationaux - - - Avances à divers services de l’État ou organismes gérant des services publics - - - Avances à l’audiovisuel public 440.000.000 - - Avances aux collectivités territoriales 13.340.000.000 - - Prêts à des États étrangers - - - Prêts et avances à des particuliers ou à des organismes privés - - - |  |  |  |  |  |
+| › | Comptes de commerce | 39.893.810.000 |  |  | 407.490.500 |
+| Approvisionnements des armées en produits pétroliers - Couverture des risques financiers de l’État 390.000.000 Exploitations industrielles des ateliers aéronautiques de l'État 308.860.000 Gestion de la dette et de la trésorerie de l’État 39.173.600.000 Section 1. Opérations relatives à la dette primaire et gestion de la trésorerie 39.173.600.000 Section 2. Opérations de gestion active de la dette au moyen d’instruments financiers à terme - Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes - Liquidation d’établissements publics de l’État et liquidations diverses - Opérations à caractère industriel et commercial de la Documentation française - Opérations commerciales des domaines 4.000.000 Opérations industrielles et commerciales des directions départementales et régionales de l'équipement 5.000.000 Régie industrielle des établissements pénitentiaires 12.350.000 |  |  |  | 7.500.000 - 151.470.000 - - - - - 5.000.000 4.000.000 237.500.000 2.020.500 |  |
+|  | Comptes d’opérations monétaires | - |  |  | - |
+| Émission des monnaies métalliques - - Opérations avec le Fonds monétaire international - - Pertes et bénéfices de change - - |  |  |  |  |  |
+|  | Totaux | 92.761.008.236 | 60.000.000 |  | 467.490.500 |
 <!-- /tableau -->
 
 [^1]: 1 Recettes résultant de versements du budget général. 2 Dépenses ayant pour objet des remboursements au budget général.
@@ -364,11 +364,11 @@ La deuxième section retrace principalement :
 <!-- tableau id=p015-t203 pages=15 -->
 Équilibre du compte pour 2006
 
-|  | Section › Programme › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Section › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Section › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Section › Ministre intéressé › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Recettes › 263.761.000 231.770.000 23.750.000 | Crédits › Autorisations d’engagement Crédits de paiement › 263.761.000 263.761.000 263.761.000 231.770.000 231.770.000 231.770.000 23.750.000 23.750.000 23.750.000 |  | Solde › 0 0 0 |  | Solde › 0 0 0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Total des autorisations d’engagement |  |  |  |  |  | 519.281.000 |  |  |  |
-|  | Totaux |  |  |  | 519.281.000 |  | 519.281.000 |  | 0 |  |
-| (+ : excédent ; - : charge) |  |  |  |  |  |  |  |  |  |  |
+|  | Section › Programme › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Section › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Section › Ministre intéressé › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Recettes › 263.761.000 231.770.000 23.750.000 | Crédits › Autorisations d’engagement Crédits de paiement › 263.761.000 263.761.000 263.761.000 231.770.000 231.770.000 231.770.000 23.750.000 23.750.000 23.750.000 |  | Solde › 0 0 0 |  | Solde › 0 0 0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Total des autorisations d’engagement |  |  |  |  | 519.281.000 |  |  |  |
+|  | Totaux |  |  | 519.281.000 |  | 519.281.000 |  | 0 |  |
+| (+ : excédent ; - : charge) |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -414,17 +414,17 @@ Justification des prévisions de recettes des sections n°s 1 et 2 : Ces recette
 <!-- tableau id=p017-t136 pages=17 -->
 Récapitulation des crédits par programme et action
 
-| Section Numéros et intitulés du programme et de l’action › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Autorisations d’engagement › Votées pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Demandées pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Votés pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Demandés pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 711 | Industries cinématographiques | 266.646.000 |  |  | 263.761.000 |  |  |  |  | 266.646.000 |  | 263.761.000 |  |  |  |
-|  | 01 Production et création | 125.250.000 |  |  | 116.750.000 |  |  |  |  | 125.250.000 |  | 116.750.000 |  |  |  |
-|  | 02 Distribution et promotion | 37.000.000 |  |  | 40.828.000 |  |  |  |  | 37.000.000 |  | 40.828.000 |  |  |  |
-|  | 03 Diffusion | 92.130.000 |  |  | 94.050.000 |  |  |  |  | 92.130.000 |  | 94.050.000 |  |  |  |
-|  | 04 Fonction support | 12.266.000 |  |  | 12.133.000 |  |  |  |  | 12.266.000 |  | 12.133.000 |  |  |  |
-| SECTION 2. INDUSTRIES AUDIOVISUELLES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 712 Industries audiovisuelles 01 Production et création audiovisuelles 02 Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers 03 Soutien aux industries techniques 04 Fonction support |  | 224.316.000 231.770.000 209.278.000 215.329.000 3.020.000 4.230.000 1.700.000 1.550.000 10.318.000 10.661.000 |  |  |  |  |  |  | 224.316.000 231.770.000 209.278.000 215.329.000 3.020.000 4.230.000 1.700.000 1.550.000 10.318.000 10.661.000 |  |  |  |  |  |  |
-| SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 713 Soutien à l’expression radiophonique locale 01 Soutien à l’expression radiophonique locale 02 Fonction support |  | 22.431.500 23.750.000 21.989.500 23.655.000 442.000 95.000 |  |  |  |  |  |  | 22.431.500 23.750.000 21.989.500 23.655.000 442.000 95.000 |  |  |  |  |  |  |
+| Section Numéros et intitulés du programme et de l’action › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Autorisations d’engagement › Votées pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Demandées pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Votés pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Demandés pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 711 | Industries cinématographiques | 266.646.000 |  | 263.761.000 |  |  |  | 266.646.000 |  | 263.761.000 |  |  |
+|  | 01 Production et création | 125.250.000 |  | 116.750.000 |  |  |  | 125.250.000 |  | 116.750.000 |  |  |
+|  | 02 Distribution et promotion | 37.000.000 |  | 40.828.000 |  |  |  | 37.000.000 |  | 40.828.000 |  |  |
+|  | 03 Diffusion | 92.130.000 |  | 94.050.000 |  |  |  | 92.130.000 |  | 94.050.000 |  |  |
+|  | 04 Fonction support | 12.266.000 |  | 12.133.000 |  |  |  | 12.266.000 |  | 12.133.000 |  |  |
+| SECTION 2. INDUSTRIES AUDIOVISUELLES |  |  |  |  |  |  |  |  |  |  |  |  |
+| 712 Industries audiovisuelles 01 Production et création audiovisuelles 02 Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers 03 Soutien aux industries techniques 04 Fonction support |  | 224.316.000 231.770.000 209.278.000 215.329.000 3.020.000 4.230.000 1.700.000 1.550.000 10.318.000 10.661.000 |  |  |  |  | 224.316.000 231.770.000 209.278.000 215.329.000 3.020.000 4.230.000 1.700.000 1.550.000 10.318.000 10.661.000 |  |  |  |  |  |
+| SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE |  |  |  |  |  |  |  |  |  |  |  |  |
+| 713 Soutien à l’expression radiophonique locale 01 Soutien à l’expression radiophonique locale 02 Fonction support |  | 22.431.500 23.750.000 21.989.500 23.655.000 442.000 95.000 |  |  |  |  | 22.431.500 23.750.000 21.989.500 23.655.000 442.000 95.000 |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -436,17 +436,17 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p018-t136 pages=18 -->
 Récapitulation des crédits par programme et titre
 
-| Section Numéro et intitulé du programme / Titre › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Autorisations d’engagement › Votées pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Demandées pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Votés pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Demandés pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 711 | Industries cinématographiques | 266.646.000 |  |  | 263.761.000 |  |  |  |  | 266.646.000 |  | 263.761.000 |  |  |  |
-|  | Titre 3. Dépenses de fonctionnement | 12.266.000 |  |  | 12.133.000 |  |  |  |  | 12.266.000 |  | 12.133.000 |  |  |  |
-|  | Titre 6. Dépenses d’intervention | 254.380.000 |  |  | 251.628.000 |  |  |  |  | 254.380.000 |  | 251.628.000 |  |  |  |
-| SECTION 2. INDUSTRIES AUDIOVISUELLES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 712 | Industries audiovisuelles | 224.316.000 |  |  | 231.770.000 |  |  |  |  | 224.316.000 |  | 231.770.000 |  |  |  |
-|  | Titre 3. Dépenses de fonctionnement | 10.318.000 |  |  | 10.661.000 |  |  |  |  | 10.318.000 |  | 10.661.000 |  |  |  |
-|  | Titre 6. Dépenses d’intervention | 213.998.000 |  |  | 221.109.000 |  |  |  |  | 213.998.000 |  | 221.109.000 |  |  |  |
-| SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 713 Soutien à l’expression radiophonique locale Titre 3. Dépenses de fonctionnement Titre 6. Dépenses d’intervention |  | 22.431.500 23.750.000 442.000 95.000 21.989.500 23.655.000 |  |  |  |  |  |  | 22.431.500 23.750.000 442.000 95.000 21.989.500 23.655.000 |  |  |  |  |  |  |
+| Section Numéro et intitulé du programme / Titre › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Autorisations d’engagement › Votées pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Demandées pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Votés pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Demandés pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 711 | Industries cinématographiques | 266.646.000 |  | 263.761.000 |  |  |  | 266.646.000 |  | 263.761.000 |  |  |  |
+|  | Titre 3. Dépenses de fonctionnement | 12.266.000 |  | 12.133.000 |  |  |  | 12.266.000 |  | 12.133.000 |  |  |  |
+|  | Titre 6. Dépenses d’intervention | 254.380.000 |  | 251.628.000 |  |  |  | 254.380.000 |  | 251.628.000 |  |  |  |
+| SECTION 2. INDUSTRIES AUDIOVISUELLES |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 712 | Industries audiovisuelles | 224.316.000 |  | 231.770.000 |  |  |  | 224.316.000 |  | 231.770.000 |  |  |  |
+|  | Titre 3. Dépenses de fonctionnement | 10.318.000 |  | 10.661.000 |  |  |  | 10.318.000 |  | 10.661.000 |  |  |  |
+|  | Titre 6. Dépenses d’intervention | 213.998.000 |  | 221.109.000 |  |  |  | 213.998.000 |  | 221.109.000 |  |  |  |
+| SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 713 Soutien à l’expression radiophonique locale Titre 3. Dépenses de fonctionnement Titre 6. Dépenses d’intervention |  | 22.431.500 23.750.000 442.000 95.000 21.989.500 23.655.000 |  |  |  |  | 22.431.500 23.750.000 442.000 95.000 21.989.500 23.655.000 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -1147,11 +1147,11 @@ Les crédits de fonctionnement courant couvrent les charges de gestion relatives
 <!-- tableau id=p037-t430 pages=37 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 263.761.000 |  | 263.761.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 263.761.000 |  | 263.761.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 263.761.000 |  | 263.761.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 263.761.000 |  | 263.761.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1657,11 +1657,11 @@ Les crédits de fonctionnement courant de l’action couvrent les charges de ges
 <!-- tableau id=p053-t178 pages=53 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 231.770.000 |  | 231.770.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 231.770.000 |  | 231.770.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 231.770.000 |  | 231.770.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 231.770.000 |  | 231.770.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1891,11 +1891,11 @@ Un arrêté du 22 décembre 2004, applicable en 2006, a fixé à 0,4 % du montan
 <!-- tableau id=p063-t147 pages=63 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 23.750.000 |  | 23.750.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 23.750.000 |  | 23.750.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 23.750.000 |  | 23.750.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 23.750.000 |  | 23.750.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2339,11 +2339,11 @@ Le montant des crédits demandés au titre de ces dépenses est de 9 millions �
 <!-- tableau id=p082-t168 pages=82 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 140.000.000 |  | 140.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 140.000.000 |  | 140.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 140.000.000 |  | 140.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 140.000.000 |  | 140.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2405,11 +2405,11 @@ Justifications des recettes affectées à la section : La taxe due par les agric
 <!-- tableau id=p086-t136 pages=86 -->
 Récapitulation des crédits par programme et action
 
-| Numéros et intitulés du programme et de l’action | Numéros et intitulés du programme et de l’action | Numéros et intitulés du programme et de l’action | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 775 | Développement agricole et rural |  |  |  | 135.460.000 |  |  |  | 110.900.000 |  |
-|  | 01 | Développement agricole et rural |  |  |  | 134.960.000 |  |  |  | 110.400.000 |  |
-|  | 02 | Fonction support |  |  |  | 500.000 |  |  |  | 500.000 |  |
+| Numéros et intitulés du programme et de l’action | Numéros et intitulés du programme et de l’action | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 775 | Développement agricole et rural |  |  | 135.460.000 |  |  | 110.900.000 |  |
+| 01 | Développement agricole et rural |  |  | 134.960.000 |  |  | 110.400.000 |  |
+| 02 | Fonction support |  |  | 500.000 |  |  | 500.000 |  |
 <!-- /tableau -->
 
 <!-- p. 87 -->
@@ -2421,11 +2421,11 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p087-t136 pages=87 -->
 Récapitulation des crédits par programme et titre
 
-| Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 775 | Développement agricole et rural |  |  |  | 135.460.000 |  |  |  |  | 110.900.000 |  |
-|  |  | Titre 3. Dépenses de fonctionnement |  |  |  | 500.000 |  |  |  |  | 500.000 |  |
-|  |  | Titre 6. Dépenses d’intervention |  |  |  | 134.960.000 |  |  |  |  | 110.400.000 |  |
+| Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 775 | Développement agricole et rural |  |  | 135.460.000 |  |  |  | 110.900.000 |  |
+|  | Titre 3. Dépenses de fonctionnement |  |  | 500.000 |  |  |  | 500.000 |  |
+|  | Titre 6. Dépenses d’intervention |  |  | 134.960.000 |  |  |  | 110.400.000 |  |
 <!-- /tableau -->
 
 <!-- p. 89 -->
@@ -2741,11 +2741,11 @@ Les crédits de fonctionnement sont consacrés à la logistique de fonctionnemen
 <!-- tableau id=p098-t478 pages=98 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 135.460.000 |  | 110.900.000 |  | 24.560.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 135.460.000 |  | 110.900.000 |  | 24.560.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 135.460.000 |  | 110.900.000 | 24.560.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 135.460.000 |  | 110.900.000 | 24.560.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3104,11 +3104,11 @@ Dans le tableau qui précède, la totalité des dépenses immobilières des mini
 <!-- tableau id=p113-t228 pages=113 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 400.000.000 |  | 400.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 400.000.000 |  | 400.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 400.000.000 |  | 400.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 400.000.000 |  | 400.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3190,14 +3190,14 @@ Observation relative aux recettes et dépenses votées au profit de l'agence nat
 <!-- tableau id=p118-t136 pages=118 -->
 Récapitulation des crédits par programme et action
 
-| Numéros et intitulés du programme et de l’action | Numéros et intitulés du programme et de l’action | Numéros et intitulés du programme et de l’action | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 731 | Participations financières de l’État |  | 4.517.000.000 |  | 14.000.000.000 |  |  | 4.517.000.000 |  | 14.000.000.000 |  |
-|  | 01 02 03 04 05 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 3.614.000.000 |  | 1.900.000.000 |  |  | 3.614.000.000 |  | 1.900.000.000 |  |
-|  |  | Désendettement de l’État ou d’établissements publics de l’État |  | 600.000.000 |  | 11.950.000.000 |  |  | 600.000.000 |  | 11.950.000.000 |  |
-|  |  | Achats ou souscriptions de titres, parts ou droits de société |  | 210.000.000 |  |  |  |  | 210.000.000 |  |  |  |
-|  |  | Autres investissements financiers de nature patrimoniale |  | 20.000.000 |  |  |  |  | 20.000.000 |  |  |  |
-|  |  | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 73.000.000 |  | 150.000.000 |  |  | 73.000.000 |  | 150.000.000 |  |
+| Numéros et intitulés du programme et de l’action | Numéros et intitulés du programme et de l’action | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 731 | Participations financières de l’État |  | 4.517.000.000 | 14.000.000.000 |  | 4.517.000.000 | 14.000.000.000 |  |
+| 01 02 03 04 05 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 3.614.000.000 | 1.900.000.000 |  | 3.614.000.000 | 1.900.000.000 |  |
+|  | Désendettement de l’État ou d’établissements publics de l’État |  | 600.000.000 | 11.950.000.000 |  | 600.000.000 | 11.950.000.000 |  |
+|  | Achats ou souscriptions de titres, parts ou droits de société |  | 210.000.000 |  |  | 210.000.000 |  |  |
+|  | Autres investissements financiers de nature patrimoniale |  | 20.000.000 |  |  | 20.000.000 |  |  |
+|  | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 73.000.000 | 150.000.000 |  | 73.000.000 | 150.000.000 |  |
 <!-- /tableau -->
 
 <!-- p. 119 -->
@@ -3209,10 +3209,10 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p119-t136 pages=119 -->
 Récapitulation des crédits par programme et titre
 
-| Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 731 | Participations financières de l’État |  | 4.517.000.000 |  | 14.000.000.000 |  |  | 4.517.000.000 |  | 14.000.000.000 |  |
-| Titre 7. Dépenses d’opérations financières |  |  |  | 4.517.000.000 |  | 14.000.000.000 |  |  | 4.517.000.000 |  | 14.000.000.000 |  |
+| Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 731 | Participations financières de l’État |  | 4.517.000.000 | 14.000.000.000 |  |  | 4.517.000.000 | 14.000.000.000 |  |
+| Titre 7. Dépenses d’opérations financières |  |  |  | 4.517.000.000 | 14.000.000.000 |  |  | 4.517.000.000 | 14.000.000.000 |  |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -3858,11 +3858,11 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 <!-- tableau id=p138-t125 pages=138 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 14.000.000.000 |  | 14.000.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 14.000.000.000 |  | 14.000.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 14.000.000.000 |  | 14.000.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 14.000.000.000 |  | 14.000.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3922,20 +3922,20 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 <!-- tableau id=p140-t203 pages=140 -->
 Équilibre du compte pour 2006
 
-|  | Section › Programme › SECTION 1. PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS | Section | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | TEMPORAIRES D’INVALIDITÉ |  |  |  | 41.633.400.000 |  | 40.633.400.000 |  | \+1.000.000.000 |  |
-|  | Pensions civiles et militaires de retraite |  |  | Ministre de l’économie, des finances et de l’industrie |  |  | 40.633.400.000 |  |  |  |
-| + | et allocations temporaires d’invalidité |  |  |  |  |  | 40.633.400.000 |  |  |  |
-|  | SECTION 2. OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT |  |  |  | 1.705.340.000 |  | 1.705.340.000 |  | 0 |  |
-|  | Ouvriers des établissements industriels |  |  | Ministre de l’économie, des finances et de l’industrie |  |  | 1.705.340.000 |  |  |  |
-| + | de l’État |  |  |  |  |  | 1.705.340.000 |  |  |  |
-|  | SECTION 3. PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS |  |  |  | 2.911.543.208 |  | 2.911.543.208 |  | 0 |  |
-|  | Pensions militaires d’invalidité et des |  |  | Ministre de l’économie, des finances et de l’industrie |  |  | 2.911.543.208 |  |  |  |
-| + | victimes de guerre et autres pensions |  |  |  |  |  | 2.911.543.208 |  |  |  |
-|  | Total des autorisations d’engagement |  |  |  |  |  | 45.250.283.208 |  |  |  |
-|  | Totaux |  |  |  | 46.250.283.208 |  | 45.250.283.208 |  | \+1.000.000.000 |  |
-| (+ : excédent ; - : charge) |  |  |  |  |  |  |  |  |  |  |
+|  | Section › Programme › SECTION 1. PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | TEMPORAIRES D’INVALIDITÉ |  |  | 41.633.400.000 |  | 40.633.400.000 |  | \+1.000.000.000 |  |
+|  | Pensions civiles et militaires de retraite |  | Ministre de l’économie, des finances et de l’industrie |  |  | 40.633.400.000 |  |  |  |
+| + | et allocations temporaires d’invalidité |  |  |  |  | 40.633.400.000 |  |  |  |
+|  | SECTION 2. OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT |  |  | 1.705.340.000 |  | 1.705.340.000 |  | 0 |  |
+|  | Ouvriers des établissements industriels |  | Ministre de l’économie, des finances et de l’industrie |  |  | 1.705.340.000 |  |  |  |
+| + | de l’État |  |  |  |  | 1.705.340.000 |  |  |  |
+|  | SECTION 3. PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS |  |  | 2.911.543.208 |  | 2.911.543.208 |  | 0 |  |
+|  | Pensions militaires d’invalidité et des |  | Ministre de l’économie, des finances et de l’industrie |  |  | 2.911.543.208 |  |  |  |
+| + | victimes de guerre et autres pensions |  |  |  |  | 2.911.543.208 |  |  |  |
+|  | Total des autorisations d’engagement |  |  |  |  | 45.250.283.208 |  |  |  |
+|  | Totaux |  |  | 46.250.283.208 |  | 45.250.283.208 |  | \+1.000.000.000 |  |
+| (+ : excédent ; - : charge) |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -4553,11 +4553,11 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- tableau id=p162-t168 pages=162 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 40.633.400.000 |  | 40.633.400.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 40.633.400.000 |  | 40.633.400.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 40.633.400.000 |  | 40.633.400.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 40.633.400.000 |  | 40.633.400.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -5064,11 +5064,11 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- tableau id=p176-t402 pages=176 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.705.340.000 |  | 1.705.340.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 1.705.340.000 |  | 1.705.340.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.705.340.000 |  | 1.705.340.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 1.705.340.000 |  | 1.705.340.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -5536,11 +5536,11 @@ Rentes d'accidents du travail : la prévision de dépenses pour 2005 s'élève �
 <!-- tableau id=p190-t160 pages=190 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.911.543.208 |  | 2.911.543.208 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 2.911.543.208 |  | 2.911.543.208 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.911.543.208 |  | 2.911.543.208 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 2.911.543.208 |  | 2.911.543.208 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -5875,11 +5875,11 @@ Crédits demandés pour 2006
 <!-- tableau id=p207-t226 pages=207 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 0 |  |  |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 0 |  | 0 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 0 |  |  | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 0 |  | 0 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -6248,11 +6248,11 @@ Par nature, le niveau des opérations réalisées au titre de cette action sont 
 <!-- tableau id=p224-t456 pages=224 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 13.600.000.000 |  | 13.600.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 13.600.000.000 |  | 13.600.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 13.600.000.000 |  | 13.600.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 13.600.000.000 |  | 13.600.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -7019,11 +7019,11 @@ La dotation de l’INA contribuera en outre au financement de l’évolution con
 <!-- tableau id=p249-t239 pages=249 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.720.540.000 |  | 2.720.540.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 2.720.540.000 |  | 2.720.540.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.720.540.000 |  | 2.720.540.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 2.720.540.000 |  | 2.720.540.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -7063,18 +7063,18 @@ Projet de loi de finances pour 2006 : article de suppression de l’ensemble des
 <!-- tableau id=p252-t203 pages=252 -->
 Équilibre du compte pour 2006
 
-|  | Section › Programme › SECTION 1. AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, | Section | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | TERRITOIRES, ÉTABLISSEMENTS ET ÉTATS D’OUTRE-MER |  |  |  | 3.000.000 |  | 6.800.000 |  | -3.800.000 |  |
-|  | Avances aux collectivités et |  |  | Ministre de l’économie, des finances et de l’industrie |  |  | 6.800.000 |  |  |  |
-| + | établissements publics, territoires, établissements et États d’outre-mer |  |  |  |  |  | 6.800.000 |  |  |  |
-|  | SECTION 2. AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS |  |  |  |  |  |  |  |  |  |
-|  | ORGANISMES |  |  |  | 70.110.000.000 |  | 70.110.000.000 |  | 0 |  |
-|  | Avances sur le montant des impositions |  |  | Ministre de l’économie, des finances et de l’industrie |  |  | 70.110.000.000 |  |  |  |
-| + | revenant aux régions, départements, communes, établissements et divers organismes |  |  |  |  |  | 70.110.000.000 |  |  |  |
-|  | Total des autorisations d’engagement |  |  |  |  |  | 70.116.800.000 |  |  |  |
-|  | Totaux |  |  |  | 70.113.000.000 |  | 70.116.800.000 |  | -3.800.000 |  |
-| (+ : excédent ; - : charge) |  |  |  |  |  |  |  |  |  |  |
+|  | Section › Programme › SECTION 1. AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | TERRITOIRES, ÉTABLISSEMENTS ET ÉTATS D’OUTRE-MER |  |  | 3.000.000 |  | 6.800.000 |  | -3.800.000 |  |
+|  | Avances aux collectivités et |  | Ministre de l’économie, des finances et de l’industrie |  |  | 6.800.000 |  |  |  |
+| + | établissements publics, territoires, établissements et États d’outre-mer |  |  |  |  | 6.800.000 |  |  |  |
+|  | SECTION 2. AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS |  |  |  |  |  |  |  |  |
+|  | ORGANISMES |  |  | 70.110.000.000 |  | 70.110.000.000 |  | 0 |  |
+|  | Avances sur le montant des impositions |  | Ministre de l’économie, des finances et de l’industrie |  |  | 70.110.000.000 |  |  |  |
+| + | revenant aux régions, départements, communes, établissements et divers organismes |  |  |  |  | 70.110.000.000 |  |  |  |
+|  | Total des autorisations d’engagement |  |  |  |  | 70.116.800.000 |  |  |  |
+|  | Totaux |  |  | 70.113.000.000 |  | 70.116.800.000 |  | -3.800.000 |  |
+| (+ : excédent ; - : charge) |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 253 -->
@@ -7473,11 +7473,11 @@ Crédits demandés pour 2006
 <!-- tableau id=p266-t581 pages=266 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 6.800.000 |  | 6.800.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 6.800.000 |  | 6.800.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 6.800.000 |  | 6.800.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 6.800.000 |  | 6.800.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -7734,11 +7734,11 @@ Les crédits inscrits pour 2006 à cette action constituent le support budgétai
 <!-- tableau id=p275-t179 pages=275 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 70.110.000.000 |  | 70.110.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 70.110.000.000 |  | 70.110.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 70.110.000.000 |  | 70.110.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 70.110.000.000 |  | 70.110.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -7790,22 +7790,22 @@ La première section est :
 <!-- tableau id=p278-t203 pages=278 -->
 Équilibre du compte pour 2006
 
-|  | Section › Programme › SECTION 1. PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS | Section | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | D’INFRASTRUCTURE |  |  |  | 427.000.000 |  | 150.000.000 |  | \+277.000.000 |  |
-|  | Prêts à des États étrangers, de la |  |  | Ministre de l’économie, des finances et de l’industrie |  |  | 300.000.000 |  |  |  |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |  |  |  | 150.000.000 |  |  |  |
-|  | SECTION 2. PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE |  |  |  |  |  |  |  |  |  |
-|  | DETTES ENVERS LA FRANCE |  |  |  | 459.190.000 |  | 314.060.000 |  | \+145.130.000 |  |
-|  | Prêts à des États étrangers pour |  |  | Ministre de l’économie, des finances et de l’industrie |  |  | 314.060.000 |  |  |  |
-| + | consolidation de dettes envers la France |  |  |  |  |  | 314.060.000 |  |  |  |
-|  | SECTION 3. PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS |  |  |  |  |  |  |  |  |  |
-|  | ÉTRANGERS |  |  |  | 53.700.000 |  | 103.200.000 |  | -49.500.000 |  |
-|  | Prêts à l’Agence française de |  |  | Ministre de l’économie, des finances et de l’industrie |  |  | 474.600.000 |  |  |  |
-| + | développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |  |  | 103.200.000 |  |  |  |
-|  | Total des autorisations d’engagement |  |  |  |  |  | 1.088.660.000 |  |  |  |
-|  | Totaux |  |  |  | 939.890.000 |  | 567.260.000 |  | \+372.630.000 |  |
-| (+ : excédent ; - : charge) |  |  |  |  |  |  |  |  |  |  |
+|  | Section › Programme › SECTION 1. PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | D’INFRASTRUCTURE |  |  | 427.000.000 |  | 150.000.000 |  | \+277.000.000 |  |
+|  | Prêts à des États étrangers, de la |  | Ministre de l’économie, des finances et de l’industrie |  |  | 300.000.000 |  |  |  |
+|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |  |  | 150.000.000 |  |  |  |
+|  | SECTION 2. PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE |  |  |  |  |  |  |  |  |
+|  | DETTES ENVERS LA FRANCE |  |  | 459.190.000 |  | 314.060.000 |  | \+145.130.000 |  |
+|  | Prêts à des États étrangers pour |  | Ministre de l’économie, des finances et de l’industrie |  |  | 314.060.000 |  |  |  |
+| + | consolidation de dettes envers la France |  |  |  |  | 314.060.000 |  |  |  |
+|  | SECTION 3. PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS |  |  |  |  |  |  |  |  |
+|  | ÉTRANGERS |  |  | 53.700.000 |  | 103.200.000 |  | -49.500.000 |  |
+|  | Prêts à l’Agence française de |  | Ministre de l’économie, des finances et de l’industrie |  |  | 474.600.000 |  |  |  |
+| + | développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |  | 103.200.000 |  |  |  |
+|  | Total des autorisations d’engagement |  |  |  |  | 1.088.660.000 |  |  |  |
+|  | Totaux |  |  | 939.890.000 |  | 567.260.000 |  | \+372.630.000 |  |
+| (+ : excédent ; - : charge) |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 279 -->
@@ -8081,11 +8081,11 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 <!-- tableau id=p290-t475 pages=290 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 300.000.000 |  | 150.000.000 |  | 150.000.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 300.000.000 |  | 150.000.000 |  | 150.000.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 300.000.000 |  | 150.000.000 | 150.000.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 300.000.000 |  | 150.000.000 | 150.000.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -8279,11 +8279,11 @@ La France met en œuvre des traitements de dette, en faveur des pays les moins a
 <!-- tableau id=p298-t160 pages=298 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 314.060.000 |  | 314.060.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 314.060.000 |  | 314.060.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 314.060.000 |  | 314.060.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 314.060.000 |  | 314.060.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -8502,11 +8502,11 @@ Crédits de paiement (CP) : Ces engagements ne se traduiront réellement en APD 
 <!-- tableau id=p306-t436 pages=306 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 474.600.000 |  | 103.200.000 |  | 371.400.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 474.600.000 |  | 103.200.000 |  | 371.400.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 474.600.000 |  | 103.200.000 | 371.400.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 474.600.000 |  | 103.200.000 | 371.400.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -9036,11 +9036,11 @@ Le doublement de la dotation demandée pour 2006 ─ 10 millions € au lieu de 
 <!-- tableau id=p325-t172 pages=325 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 10.950.000 |  | 10.950.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 10.950.000 |  | 10.950.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 10.950.000 |  | 10.950.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 10.950.000 |  | 10.950.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

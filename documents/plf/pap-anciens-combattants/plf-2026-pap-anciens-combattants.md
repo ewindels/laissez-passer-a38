@@ -1901,13 +1901,13 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t107 pages=50 -->
-| TBF1rNiveau | Description | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP | Unité d’œuvre | Volume | Ratio (en CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| ACT | Allocation de reconnaissance |  | 31 475 356 | 31 475 356 | Nombre de rentes | 3 777 | 8 333 |
-| ACT | Aides et mesures en faveur des rapatriés |  | 700 000 | 700 000 | Nombre de bénéficiaires | 300 | 2 333 |
-| ACT | ONaCVG Allocation viagère |  | 27 243 654 | 27 243 654 | Nombre de rentes | 2 305 | 11 819 |
-| ACT | ONaCVG Droit à réparation Harkis loi n° 2022-229 |  | 58 800 000 | 58 800 000 | Nombre de bénéficiaires | 6 000 | 9 800 |
-| Total |  |  | 118 219 010 | 118 219 010 |  |  |  |
+| TBF1rNiveau | Description | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| --- | --- | --- | --- | --- | --- | --- |
+| ACT | Allocation de reconnaissance | 31 475 356 | 31 475 356 | Nombre de rentes | 3 777 | 8 333 |
+| ACT | Aides et mesures en faveur des rapatriés | 700 000 | 700 000 | Nombre de bénéficiaires | 300 | 2 333 |
+| ACT | ONaCVG Allocation viagère | 27 243 654 | 27 243 654 | Nombre de rentes | 2 305 | 11 819 |
+| ACT | ONaCVG Droit à réparation Harkis loi n° 2022-229 | 58 800 000 | 58 800 000 | Nombre de bénéficiaires | 6 000 | 9 800 |
+| Total |  | 118 219 010 | 118 219 010 |  |  |  |
 <!-- /tableau -->
 
 ###### L’allocation de reconnaissance et l’allocation viagère :

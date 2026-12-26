@@ -19926,9 +19926,9 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p498-t462 pages=498 -->
 DÉPENSES D’INTERVENTION
 
-| Catégorie | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Transferts aux autres collectivités COÛTS SYNTHÉTIQUES |  | 3 000 000 | 25 500 000 | 3 654 071 |  | 3 918 393 |
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Transferts aux autres collectivités COÛTS SYNTHÉTIQUES | 3 000 000 | 25 500 000 | 3 654 071 | 3 918 393 |
 <!-- /tableau -->
 
 <!-- tableau id=p498-t582 pages=498 -->

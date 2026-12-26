@@ -107,11 +107,11 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Presse |  | Premier ministre |  | 280.134.572 |  | 280.134.572 |
-|  | Chaîne française d’information internationale | Premier ministre |  | 65.000.000 |  | 65.000.000 |  |
-|  | Totaux |  |  |  | 345.134.572 |  | 345.134.572 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Presse |  | Premier ministre |  | 280.134.572 |  | 280.134.572 |
+| Chaîne française d’information internationale | Premier ministre |  | 65.000.000 |  | 65.000.000 |  |
+| Totaux |  |  |  | 345.134.572 |  | 345.134.572 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -729,11 +729,11 @@ Dans ce nouveau contexte, la dotation budgétaire nécessaire compte tenu des be
 <!-- tableau id=p024-t470 pages=24 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 280.134.572 |  | 280.134.572 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 280.134.572 |  | 280.134.572 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 280.134.572 |  | 280.134.572 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 280.134.572 |  | 280.134.572 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -988,11 +988,11 @@ Ils permettront le lancement de la chaîne d’information internationale.
 <!-- tableau id=p033-t125 pages=33 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 65.000.000 |  | 65.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 65.000.000 |  | 65.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 65.000.000 |  | 65.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 65.000.000 |  | 65.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

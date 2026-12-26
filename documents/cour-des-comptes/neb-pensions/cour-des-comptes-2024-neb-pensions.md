@@ -646,17 +646,17 @@ De nombreuses règles additionnelles portent sur l’âge ou la durée d’assur
 <!-- tableau id=p022-t333 pages=22 -->
 Tableau n° 6 :  part et âge moyen de départ en retraite en fonction du motif, en 2024
 
-|  | Motif de départ en retraite | Motif de départ en retraite |  | Part dans les départs |  | Âge moyen de départ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Civils |  | Catégories sédentaires | 49 % |  | 64 ans et 2 mois |  |
-| › |  | Catégories actives | 15 % |  | 60 ans et 5 mois |  |
-| › |  | Carrières longues | 8 % |  | 61 ans et 3 mois |  |
-| › |  | Motifs familiaux | 3 % |  | 59 ans et 9 mois |  |
-| › |  | Invalidité | 5 % |  | 57 ans et 11 mois |  |
-| › Total civils |  |  |  | 80 % | 62 ans et 8 mois |  |
-| ›› Militaires |  | Vieillesse | 16 % |  | 48 ans et 11 mois |  |
-| › |  | Invalidité | 4 % |  | 31 ans et 7 mois |  |
-| Total militaires |  |  |  | 20 % | 45 ans et 9 mois |  |
+|  | Motif de départ en retraite |  | Part dans les départs |  | Âge moyen de départ |
+| --- | --- | --- | --- | --- | --- |
+| Civils | Catégories sédentaires | 49 % |  | 64 ans et 2 mois |  |
+| › | Catégories actives | 15 % |  | 60 ans et 5 mois |  |
+| › | Carrières longues | 8 % |  | 61 ans et 3 mois |  |
+| › | Motifs familiaux | 3 % |  | 59 ans et 9 mois |  |
+| › | Invalidité | 5 % |  | 57 ans et 11 mois |  |
+| › Total civils |  |  | 80 % | 62 ans et 8 mois |  |
+| ›› Militaires | Vieillesse | 16 % |  | 48 ans et 11 mois |  |
+| › | Invalidité | 4 % |  | 31 ans et 7 mois |  |
+| Total militaires |  |  | 20 % | 45 ans et 9 mois |  |
 <!-- /tableau -->
 
 Source : DGFIP/SRE, traitement Cour des comptes

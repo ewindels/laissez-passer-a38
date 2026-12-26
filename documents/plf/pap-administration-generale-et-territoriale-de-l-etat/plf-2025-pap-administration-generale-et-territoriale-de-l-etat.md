@@ -2210,14 +2210,14 @@ La plupart des engagements non couverts au 31/12/2024 concernent des loyers issu
 <!-- tableau id=p056-t213 pages=56 -->
 01 – Coordination de la sécurité des personnes et des biens
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 198 584 490 | 198 584 490 | 0 |  | 0 |
-| › Dépenses de personnel | 198 584 490 | 198 584 490 | 0 |  | 0 |
-| › Rémunérations d’activité | 121 375 196 | 121 375 196 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 75 186 512 | 75 186 512 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 022 782 | 2 022 782 | 0 |  | 0 |
-| Total | 198 584 490 | 198 584 490 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 198 584 490 | 198 584 490 | 0 | 0 |
+| › Dépenses de personnel | 198 584 490 | 198 584 490 | 0 | 0 |
+| › Rémunérations d’activité | 121 375 196 | 121 375 196 | 0 | 0 |
+| › Cotisations et contributions sociales | 75 186 512 | 75 186 512 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 022 782 | 2 022 782 | 0 | 0 |
+| Total | 198 584 490 | 198 584 490 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action comprend les fonctions de coordination et de pilotage du préfet dans le domaine de la sécurité des personnes et des biens qui relèvent des missions fondamentales des préfectures. Celles-ci sont au cœur de l’animation des dispositifs mis en œuvre en la matière, à la fois dans le domaine propre du ministère de l’Intérieur, sécurité intérieure et sécurité civile, mais également dans la conduite opérationnelle de la gestion de crise sur le territoire.
@@ -2303,14 +2303,14 @@ Par ailleurs, l’action 02 bénéficie de fonds de concours et d’attributions
 <!-- tableau id=p058-t339 pages=58 -->
 03 – Contrôle de légalité et conseil aux collectivités territoriales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 146 835 203 | 146 835 203 | 0 |  | 0 |
-| › Dépenses de personnel | 146 835 203 | 146 835 203 | 0 |  | 0 |
-| › Rémunérations d’activité | 89 481 061 | 89 481 061 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 55 983 286 | 55 983 286 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 370 856 | 1 370 856 | 0 |  | 0 |
-| Total | 146 835 203 | 146 835 203 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 146 835 203 | 146 835 203 | 0 | 0 |
+| › Dépenses de personnel | 146 835 203 | 146 835 203 | 0 | 0 |
+| › Rémunérations d’activité | 89 481 061 | 89 481 061 | 0 | 0 |
+| › Cotisations et contributions sociales | 55 983 286 | 55 983 286 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 370 856 | 1 370 856 | 0 | 0 |
+| Total | 146 835 203 | 146 835 203 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action recouvre les missions des préfectures en matière de contrôle de légalité et de contrôle budgétaire, y compris le contrôle des actes d’urbanisme. La répartition des dotations de l’État réservées aux collectivités est également un pan non négligeable du champ d’activités que cette action recouvre, tout comme le conseil aux collectivités.
@@ -2329,14 +2329,14 @@ Cette évaluation de 146,8 M€ résulte de la prise en compte du nombre d’emp
 <!-- tableau id=p059-t172 pages=59 -->
 04 – Pilotage territorial des politiques gouvernementales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 806 205 512 | 806 205 512 | 0 |  | 0 |
-| › Dépenses de personnel | 806 205 512 | 806 205 512 | 0 |  | 0 |
-| › Rémunérations d’activité | 508 989 854 | 508 989 854 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 291 880 692 | 291 880 692 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 5 334 966 | 5 334 966 | 0 |  | 0 |
-| Total | 806 205 512 | 806 205 512 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 806 205 512 | 806 205 512 | 0 | 0 |
+| › Dépenses de personnel | 806 205 512 | 806 205 512 | 0 | 0 |
+| › Rémunérations d’activité | 508 989 854 | 508 989 854 | 0 | 0 |
+| › Cotisations et contributions sociales | 291 880 692 | 291 880 692 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 5 334 966 | 5 334 966 | 0 | 0 |
+| Total | 806 205 512 | 806 205 512 | 0 | 0 |
 <!-- /tableau -->
 
 Le pilotage territorial des politiques gouvernementales recouvre à la fois le management stratégique exercé par l’encadrement supérieur des services concernés ainsi que la coordination des services de l’État et la conduite de politiques publiques stratégiques.
@@ -3320,17 +3320,17 @@ En 2025, le montant des crédits dédiés à l’aide publique s’élèvera à 
 <!-- tableau id=p086-t166 pages=86 -->
 02 – Organisation des élections
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 22 087 586 | 22 831 958 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 21 637 586 | 22 381 958 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 21 637 586 | 22 381 958 | 0 |  | 0 |
-| › Dépenses d’intervention | 450 000 | 450 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 450 000 | 450 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 243 296 | 243 296 | 0 |  | 0 |
-| › Dépenses de personnel | 243 296 | 243 296 | 0 |  | 0 |
-| › Rémunérations d’activité | 243 296 | 243 296 | 0 |  | 0 |
-| Total | 22 330 882 | 23 075 254 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 22 087 586 | 22 831 958 | 0 | 0 |
+| › Dépenses de fonctionnement | 21 637 586 | 22 381 958 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 21 637 586 | 22 381 958 | 0 | 0 |
+| › Dépenses d’intervention | 450 000 | 450 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 450 000 | 450 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 243 296 | 243 296 | 0 | 0 |
+| › Dépenses de personnel | 243 296 | 243 296 | 0 | 0 |
+| › Rémunérations d’activité | 243 296 | 243 296 | 0 | 0 |
+| Total | 22 330 882 | 23 075 254 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 02 « Organisation des élections » sont exécutés par le bureau des élections politiques de la direction du management de l’administration territoriale et de l’encadrement supérieur du ministère de l’Intérieur et par les 106 préfectures et hauts-commissariats, dans le cadre de l’organisation matérielle et logistique des élections, référendums et consultations pilotés par le ministère de l’Intérieur.
@@ -3359,17 +3359,17 @@ Il finance également les applications informatiques de la sphère électorale.
 <!-- tableau id=p087-t172 pages=87 -->
 03 – Commission nationale des comptes de campagne et des financements politiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 221 298 | 3 396 618 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 221 298 | 3 396 618 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 221 298 | 3 396 618 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 5 120 000 | 5 120 000 | 0 |  | 0 |
-| › Dépenses de personnel | 5 120 000 | 5 120 000 | 0 |  | 0 |
-| › Rémunérations d’activité | 3 402 320 | 3 402 320 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 475 130 | 1 475 130 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 242 550 | 242 550 | 0 |  | 0 |
-| Total | 7 341 298 | 8 516 618 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 221 298 | 3 396 618 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 221 298 | 3 396 618 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 221 298 | 3 396 618 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 5 120 000 | 5 120 000 | 0 | 0 |
+| › Dépenses de personnel | 5 120 000 | 5 120 000 | 0 | 0 |
+| › Rémunérations d’activité | 3 402 320 | 3 402 320 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 475 130 | 1 475 130 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 242 550 | 242 550 | 0 | 0 |
+| Total | 7 341 298 | 8 516 618 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 03 « Commission nationale des comptes de campagne et des financements politiques » retrace le budget de la CNCCFP, autorité administrative indépendante chargée de contrôler les comptes de campagne des candidats aux élections et de vérifier que les partis et groupements politiques respectent chaque année leurs obligations comptables.
@@ -4905,14 +4905,14 @@ Les dépenses du secteur « missions transversales », qui concernent notamment 
 <!-- tableau id=p128-t261 pages=128 -->
 05 – Affaires immobilières
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 211 819 621 | 653 740 770 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 118 407 823 | 140 300 719 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 118 407 823 | 140 300 719 | 0 |  | 0 |
-| › Dépenses d’investissement | 93 411 798 | 513 440 051 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 93 411 798 | 513 440 051 | 0 |  | 0 |
-| Total | 211 819 621 | 653 740 770 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 211 819 621 | 653 740 770 | 0 | 0 |
+| › Dépenses de fonctionnement | 118 407 823 | 140 300 719 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 118 407 823 | 140 300 719 | 0 | 0 |
+| › Dépenses d’investissement | 93 411 798 | 513 440 051 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 93 411 798 | 513 440 051 | 0 | 0 |
+| Total | 211 819 621 | 653 740 770 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 05 « Affaires immobilières » comprend les dépenses immobilières :
@@ -4965,12 +4965,12 @@ Les crédits d’investissement (titre 5) de l’action 5 « Affaires immobiliè
 <!-- tableau id=p129-t602 pages=129 -->
 06 – Affaires juridiques et contentieuses
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 73 549 186 | 73 588 189 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 73 549 186 | 73 588 189 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 73 549 186 | 73 588 189 | 0 |  | 0 |
-| Total | 73 549 186 | 73 588 189 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 73 549 186 | 73 588 189 | 0 | 0 |
+| › Dépenses de fonctionnement | 73 549 186 | 73 588 189 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 73 549 186 | 73 588 189 | 0 | 0 |
+| Total | 73 549 186 | 73 588 189 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 6 « Affaires juridiques et contentieuses » est dotée d’un budget de 73,5 M€ en AE et 73,6 M€ en CP. L’essentiel de la dépense de l’action est réalisé par les préfectures et les SGAMI, l’administration centrale ne représentant qu’un pourcentage de 15 à 23 % du total selon les années. Ces crédits permettent de financer les frais de contentieux des agents du ministère de l’intérieur.
@@ -5095,14 +5095,14 @@ Ce bureau a une triple mission :
 <!-- tableau id=p134-t166 pages=134 -->
 08 – Immigration, asile et intégration
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 45 292 499 | 45 292 499 | 0 |  | 0 |
-| › Dépenses de personnel | 45 292 499 | 45 292 499 | 0 |  | 0 |
-| › Rémunérations d’activité | 28 346 320 | 28 346 320 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 16 796 888 | 16 796 888 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 149 291 | 149 291 | 0 |  | 0 |
-| Total | 45 292 499 | 45 292 499 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 45 292 499 | 45 292 499 | 0 | 0 |
+| › Dépenses de personnel | 45 292 499 | 45 292 499 | 0 | 0 |
+| › Rémunérations d’activité | 28 346 320 | 28 346 320 | 0 | 0 |
+| › Cotisations et contributions sociales | 16 796 888 | 16 796 888 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 149 291 | 149 291 | 0 | 0 |
+| Total | 45 292 499 | 45 292 499 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 08 « Immigration, asile et intégration », qui regroupe les effectifs de la direction générale des étrangers en France (DGEF) est constituée de 563 ETPT ainsi répartis :
@@ -5150,15 +5150,15 @@ L’action 09 « Sécurité et éducation routières », qui regroupe notamment 
 <!-- tableau id=p135-t172 pages=135 -->
 10 – Fonds interministériel de prévention de la délinquance
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 62 412 890 | 62 412 890 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 350 080 | 350 080 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 350 080 | 350 080 | 0 |  | 0 |
-| › Dépenses d’intervention | 62 062 810 | 62 062 810 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 25 040 000 | 25 040 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 37 022 810 | 37 022 810 | 0 |  | 0 |
-| Total | 62 412 890 | 62 412 890 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 62 412 890 | 62 412 890 | 0 | 0 |
+| › Dépenses de fonctionnement | 350 080 | 350 080 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 350 080 | 350 080 | 0 | 0 |
+| › Dépenses d’intervention | 62 062 810 | 62 062 810 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 25 040 000 | 25 040 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 37 022 810 | 37 022 810 | 0 | 0 |
+| Total | 62 412 890 | 62 412 890 | 0 | 0 |
 <!-- /tableau -->
 
 Le fonds interministériel de prévention de la délinquance, créé par la loi du 5 mars 2007, est rattaché à l’action 10 du programme 216. Sous le contrôle du secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation (SG-CIPDR), qui en fixe les orientations, et sous l’autorité du ministre de l’Intérieur, le Secrétaire général du comité coordonne l’utilisation des crédits du fonds et arrête notamment leur répartition entre les unités opérationnelles.
@@ -5222,12 +5222,12 @@ Le financement de ces actions s’élève à 0,7 M€ en AE et en CP pour 2025
 <!-- tableau id=p137-t407 pages=137 -->
 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 31 956 059 | 31 956 059 | 0 |  | 0 |
-| › Dépenses d’intervention | 31 956 059 | 31 956 059 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 31 956 059 | 31 956 059 | 0 |  | 0 |
-| Total | 31 956 059 | 31 956 059 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 31 956 059 | 31 956 059 | 0 | 0 |
+| › Dépenses d’intervention | 31 956 059 | 31 956 059 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 31 956 059 | 31 956 059 | 0 | 0 |
+| Total | 31 956 059 | 31 956 059 | 0 | 0 |
 <!-- /tableau -->
 
 Par décret du 5 juillet 2023, le ministère de l’intérieur et des Outre-mer s’est doté d’une direction des entreprises et partenariats de sécurité et des armes (DEPSA). Cette création résulte de la loi d’orientation et de programmation du ministère de l’Intérieur (LOPMI) du 24 janvier 2023 et unifie, sous l’autorité du ministre de l’Intérieur, la politique de l’État en direction de ces acteurs et coordonne leur action dans le cadre de conventions nationales, dont elle assurera le suivi et l’évaluation en lien avec les échelons locaux, notamment les communes. Depuis le 1er janvier 2024, la DEPSA assure la gestion des crédits d’équipements en vidéo-protection.

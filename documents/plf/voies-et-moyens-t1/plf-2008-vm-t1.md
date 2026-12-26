@@ -594,9 +594,9 @@ Aménagement des droits -979 000
 <!-- tableau id=p030-t122 pages=30 unite="(en milliers d'euros)" -->
 \2. Autres impôts directs perçus par voie d’émission de rôles
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1201 | Autres impôts directs perçus par voie d’émission de rôles Autres impôts directs perçus par voie d’émission de rôles | 6 200 000 6 200 000 | 6 620 000 6 620 000 | -260 000 -260 000 |  |  | 6 360 000 6 360 000 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 1201 | Autres impôts directs perçus par voie d’émission de rôles Autres impôts directs perçus par voie d’émission de rôles | 6 200 000 6 200 000 | 6 620 000 6 620 000 | -260 000 -260 000 | 6 360 000 6 360 000 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -984,9 +984,9 @@ La totalité des recettes de Taxe sur les salaires étant affectée aux organism
 <!-- tableau id=p044-t122 pages=44 unite="(en milliers d'euros)" -->
 \5. Taxe intérieure sur les produits pétroliers
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1501 | Taxe intérieure sur les produits pétroliers Taxe intérieure sur les produits pétroliers | 18 004 772 18 004 772 |  | 17 550 000 17 550 000 | -6 000 -6 000 | 6 000 -657 490 6 000 -657 490 | 16 892 510 16 892 510 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1501 | Taxe intérieure sur les produits pétroliers Taxe intérieure sur les produits pétroliers | 18 004 772 18 004 772 | 17 550 000 17 550 000 | -6 000 -6 000 | 6 000 -657 490 6 000 -657 490 | 16 892 510 16 892 510 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1008,18 +1008,18 @@ La loi de finances initiale pour 2007 évaluait les recouvrements de TIPP à 18,
 Hors changement de périmètre (transfert complémentaire de recettes aux régions à hauteur de - 0,447 Md€ et ajustement des quotes-parts de TIPP affectées aux départements pour – 0,21 Md€), le produit attendu de TIPP pour 2008 s’établirait à 17,55 Md€, soit au même niveau que 2007, sous l’effet conjugué de la stabilité des prix du pétrole et la fin de la montée en charge de certaines dépenses fiscales incitant à une moindre consommation de produits pétroliers. Celui-ci se décomposerait de la façon suivante :
 
 <!-- tableau id=p045-t446 pages=45 -->
-| PRODUITS | PRODUITS | CONSOMMATION En Millions d'HL |  | QUOTITES Taux (en euros) |  | PRODUITS En M€ | PRODUITS En M€ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | -SUPER ADDITIVE ARS |  | 0,00 |  | 50,34 |  | 0 |
-|  | -SUPER SANS PLOMB* |  | 128,00 |  | 40,45 |  | 5.178 |
-|  | -GAZOLE* |  | 388,00 |  | 29,47 |  | 11.434 |
-|  | -FIOUL DOMESTIQUE |  | 145,00 |  | 5,66 |  | 821 |
-|  | -FIOUL LOURD BTS |  | 35,00 |  | 1,85 |  | 65 |
-|  | -GPLc (MQ) |  | 1,50 |  | 10,76 |  | 16 |
-|  | -AUTRES PRODUITS |  |  |  |  |  | 36 |
-|  | TOTAL BRUT |  |  |  |  |  | 17.550 |
-|  | -Détaxes (corse et biocarburants) afférentes à la part budgétaire de laTIPP |  |  |  |  |  | 0 |
-|  | Total net associé au PLF 2008 |  |  |  |  |  | 17.550 |
+| PRODUITS | CONSOMMATION En Millions d'HL |  | QUOTITES Taux (en euros) |  | PRODUITS En M€ |
+| --- | --- | --- | --- | --- | --- |
+| -SUPER ADDITIVE ARS |  | 0,00 |  | 50,34 | 0 |
+| -SUPER SANS PLOMB* |  | 128,00 |  | 40,45 | 5.178 |
+| -GAZOLE* |  | 388,00 |  | 29,47 | 11.434 |
+| -FIOUL DOMESTIQUE |  | 145,00 |  | 5,66 | 821 |
+| -FIOUL LOURD BTS |  | 35,00 |  | 1,85 | 65 |
+| -GPLc (MQ) |  | 1,50 |  | 10,76 | 16 |
+| -AUTRES PRODUITS |  |  |  |  | 36 |
+| TOTAL BRUT |  |  |  |  | 17.550 |
+| -Détaxes (corse et biocarburants) afférentes à la part budgétaire de laTIPP |  |  |  |  | 0 |
+| Total net associé au PLF 2008 |  |  |  |  | 17.550 |
 
 *Les quotités relatives à ces produits sont des quotités moyennes définies en fonction des diverses fractions de TIPP régionales applicables en 2006, pondérées par le rapport des consommations régionales / consommations totales
 <!-- /tableau -->
@@ -2715,9 +2715,9 @@ Autres facteurs de variation ayant une incidence en 2008 481 650
 <!-- tableau id=p106-t115 pages=106 unite="(en milliers d'euros)" -->
 \2. Prélèvements sur les recettes de l’État au profit des Communautés européennes
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 3201 | Prélèvements sur les recettes de l’État au profit des Communautés européennes Prélèvement sur les recettes de l’État au profit du budget des Communautés européennes | 18 696 000 18 696 000 | 16 837 700 16 837 700 | 1 562 300 1 562 300 |  |  | 18 400 000 18 400 000 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 3201 | Prélèvements sur les recettes de l’État au profit des Communautés européennes Prélèvement sur les recettes de l’État au profit du budget des Communautés européennes | 18 696 000 18 696 000 | 16 837 700 16 837 700 | 1 562 300 1 562 300 | 18 400 000 18 400 000 |
 <!-- /tableau -->
 
 <!-- p. 107 -->

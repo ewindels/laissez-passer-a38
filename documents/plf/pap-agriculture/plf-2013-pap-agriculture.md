@@ -3169,9 +3169,9 @@ En 2013, il est prévu notamment d’affecter :
 <!-- tableau id=p094-t170 pages=94 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
-| --- | --- | --- | --- | --- | --- |
-| 212 372 767 |  | 348 292 735 | 356 466 705 |  | 204 198 797 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
+| --- | --- | --- | --- | --- |
+| 212 372 767 |  | 348 292 735 | 356 466 705 | 204 198 797 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -4567,9 +4567,9 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p136-t170 pages=136 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
-| --- | --- | --- | --- | --- | --- |
-| 38 747 119 |  | 311 674 206 | 311 925 654 |  | 29 921 538 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
+| --- | --- | --- | --- | --- |
+| 38 747 119 |  | 311 674 206 | 311 925 654 | 29 921 538 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -4779,30 +4779,30 @@ Pour protéger la santé animale et la santé publique, une surveillance constan
 <!-- entete-page: 142 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p142-t117 pages=142 -->
-|  | Lutte contre les maladies animales hors ESST (en €) | Lutte contre les maladies animales hors ESST (en €) | Lutte contre les maladies animales hors ESST (en €) |  | AE = CP |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  | Filière bovine |  | 13 292 913 |
-| dont tuberculose |  |  |  |  | 4 576 266 |
-| dont brucellose |  |  |  |  | 5 285 720 |
-| dont surveillance clinique et sérologique de la fièvre Q |  |  |  |  | 1 864 000 |
-| dont leucose bovine enzootique |  |  |  |  | 211 240 |
-| dont conventions (notamment tuberculose, varron, fièvre Q, ACERSA, formation) |  |  |  |  | 1 355 687 |
-|  |  |  | Filière ovine et caprine |  | 5 550 713 |
-| dont brucellose |  |  |  |  | 1 428 015 |
-| dont fièvre catarrhale |  |  |  |  | 3 848 000 |
-| dont déduction de fonds de concours |  |  |  |  | - 400 000 |
-| dont surveillance entomologique – convention CIRAD |  |  |  |  | 592 698 |
-| dont tuberculose |  |  |  |  | 82 000 |
-|  |  |  | Filière porcine et sangliers |  | 1 587 816 |
-| dont pestes porcines |  |  |  |  | 1 422 500 |
-| dont maladie d’Aujeszky |  |  |  |  | 167 316 |
-| dont déduction de fonds de concours |  |  |  |  | - 550 000 |
-| dont conventions (Anses, ONCFS, Agence de sélection porcine) |  |  |  |  | 548 000 |
-|  |  |  | Filière avicole |  | 426 000 |
-|  |  |  | Autres maladies |  | 2 879 056 |
-| dont maladies apicoles |  |  |  |  | 1 300 000 |
-|  |  | Développement des réseaux sanitaires |  |  | 6 802 691 |
-|  |  |  |  | Total | 30 539 189 |
+|  | Lutte contre les maladies animales hors ESST (en €) | Lutte contre les maladies animales hors ESST (en €) |  | AE = CP |
+| --- | --- | --- | --- | --- |
+|  |  | Filière bovine |  | 13 292 913 |
+| dont tuberculose |  |  |  | 4 576 266 |
+| dont brucellose |  |  |  | 5 285 720 |
+| dont surveillance clinique et sérologique de la fièvre Q |  |  |  | 1 864 000 |
+| dont leucose bovine enzootique |  |  |  | 211 240 |
+| dont conventions (notamment tuberculose, varron, fièvre Q, ACERSA, formation) |  |  |  | 1 355 687 |
+|  |  | Filière ovine et caprine |  | 5 550 713 |
+| dont brucellose |  |  |  | 1 428 015 |
+| dont fièvre catarrhale |  |  |  | 3 848 000 |
+| dont déduction de fonds de concours |  |  |  | - 400 000 |
+| dont surveillance entomologique – convention CIRAD |  |  |  | 592 698 |
+| dont tuberculose |  |  |  | 82 000 |
+|  |  | Filière porcine et sangliers |  | 1 587 816 |
+| dont pestes porcines |  |  |  | 1 422 500 |
+| dont maladie d’Aujeszky |  |  |  | 167 316 |
+| dont déduction de fonds de concours |  |  |  | - 550 000 |
+| dont conventions (Anses, ONCFS, Agence de sélection porcine) |  |  |  | 548 000 |
+|  |  | Filière avicole |  | 426 000 |
+|  |  | Autres maladies |  | 2 879 056 |
+| dont maladies apicoles |  |  |  | 1 300 000 |
+|  | Développement des réseaux sanitaires |  |  | 6 802 691 |
+|  |  |  | Total | 30 539 189 |
 <!-- /tableau -->
 
 - La refonte des plans d’intervention sanitaires d’urgence contre les épizooties majeures (16 085 352 € en AE ; 16 092 319 € en CP) s’inscrit dans le dispositif ORSEC conformément à la loi de modernisation de la sécurité civile de 2004. Les services interministériels de défense et de protection civile des préfectures doivent mobiliser les directions départementales en charge de la protection des populations pour identifier tous les moyens nécessaires pour empêcher la diffusion sur le territoire de maladies très contagieuses. En effet, trois maladies se distinguent en tant que menaces pour la santé animale et l’économie de l’élevage français : la fièvre aphteuse, dont l'épizootie apparue en 2001 en Grande-Bretagne a eu des conséquences économiques considérables ; la peste porcine classique, encore endémique dans les pays du sud est de l’Europe ; l’influenza aviaire qui sévit gravement dans les pays asiatiques depuis 2003 et a atteint l’Europe en 2005. L’émergence de ces maladies, outre les conséquences dans les élevages, paralyse les échanges commerciaux d’animaux et de produits animaux au regard des barrières sanitaires mises en place. Outre les CP correspondant à des AE antérieures à 2013 (6 967 €), le montant des crédits alloués aux plans d’urgence contre les épizooties se décompose ainsi en 2013 :
@@ -6336,9 +6336,9 @@ ACTION SOCIALE – HORS TITRE 2
 <!-- tableau id=p184-t170 pages=184 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
-| --- | --- | --- | --- | --- | --- |
-| 40 263 372 |  | 125 781 866 | 111 116 285 |  | 30 492 632 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
+| --- | --- | --- | --- | --- |
+| 40 263 372 |  | 125 781 866 | 111 116 285 | 30 492 632 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR

@@ -2161,14 +2161,14 @@ Le budget des subventions et transferts s’élève à 2,4 M€ (identique en 2
 <!-- tableau id=p056-t309 pages=56 -->
 OPÉRATION STRATÉGIQUE : SÉPULTURES DE GUERRE ET LIEUX DE MÉMOIRE
 
-| TBF1r Niveau | Description |  | Prévisions de crédits PLF AE | Prévisions de crédits PLF AE | CP |
-| --- | --- | --- | --- | --- | --- |
-| OB | Opérations Lieux de | Mémoire État |  | 2 150 000 | 2 150 000 |
-| OB | Subventions et transferts |  |  | 11 471 688 | 11 471 688 |
-| Total |  |  |  | 13 621 688 | 13 621 688 |
-| Unité d’œuvre | Volume | Ratio (en CP) |  |  |  |
-| Nombre de sépultures | 230 000 | 9 |  |  |  |
-| Nombre de sépultures | 850 000 | 13 |  |  |  |
+| TBF1r Niveau | Description |  | Prévisions de crédits PLF AE | CP |
+| --- | --- | --- | --- | --- |
+| OB | Opérations Lieux de | Mémoire État | 2 150 000 | 2 150 000 |
+| OB | Subventions et transferts |  | 11 471 688 | 11 471 688 |
+| Total |  |  | 13 621 688 | 13 621 688 |
+| Unité d’œuvre | Volume | Ratio (en CP) |  |  |
+| Nombre de sépultures | 230 000 | 9 |  |  |
+| Nombre de sépultures | 850 000 | 13 |  |  |
 <!-- /tableau -->
 
 ##### Création et entretien des lieux de mémoire par l’État

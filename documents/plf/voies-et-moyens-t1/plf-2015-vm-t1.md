@@ -587,11 +587,11 @@ Un barème spécifique est appliqué aux plus-values immobilières, qui sont imp
 La prévision d’impôt sur le revenu s’effectue poste par poste, en cohérence avec la structure de l’impôt décrite ci-dessus. 2.1. Évolution des revenus catégoriels La prévision des recettes qui seront perçues en N au titre des revenus de l’année N-1 nécessite la connaissance de l’évolution des revenus en N-1. Celle-ci est évaluée revenu catégoriel par revenu catégoriel, en fonction d’indicateurs économiques pertinents pour chacun des types de revenus. Par exemple, on suppose que les salaires déclarés à l’impôt sur le revenu évoluent spontanément comme la masse salariale totale des comptes nationaux. Par ailleurs, en cours d’année, des remontées comptables, notamment les statistiques tirées des émissions d’impôt permettent d’affiner la prévision. L’observation des émissions connaît toutefois des limites, notamment en termes de comparabilité d’une année à l’autre. 2.2. Prévision des émissions La prévision du montant des émissions effectuées en N au titre des revenus de l’année N-1 s’effectue sur la base des revenus prévus comme décrit précédemment. Cette prévision est effectuée en simulant sur la base des déclarations de l’année précédente les évolutions des revenus catégoriels et des changements de législation. Aux émissions ainsi calculées s’ajoute la prévision de celles effectuées en N au titre de revenus antérieurs à N-1 (notamment contrôle fiscal), afin d’obtenir le total des émissions effectuées sur l’exercice courant.
 
 <!-- tableau id=p022-t605 pages=22 -->
-| Emissions de rôles au titre de l’IR (en Md€) | Emissions de rôles au titre de l’IR (en Md€) | 2014 | 2015 |
-| --- | --- | --- | --- |
-|  |  | 70,7 | 71,2 |
-|  | dont titre courant | 66,8 | 67,1 |
-|  | dont titres antérieurs | 3,9 | 4,1 |
+| Emissions de rôles au titre de l’IR (en Md€) | 2014 | 2015 |
+| --- | --- | --- |
+|  | 70,7 | 71,2 |
+| dont titre courant | 66,8 | 67,1 |
+| dont titres antérieurs | 3,9 | 4,1 |
 <!-- /tableau -->
 
 ###### 2.3. Taux de recouvrement

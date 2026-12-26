@@ -652,12 +652,12 @@ La valeur des engagements dépend de façon sensible du taux d’actualisation r
 <!-- tableau id=p020-t516 pages=20 -->
 Tableau 7 : Montants des engagements selon quatre hypothèses différentes de taux d’actualisation
 
-| En Milliards d’euros 2020 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
-| --- | --- | --- | --- | --- | --- |
-| Engagements au |  | -1,23% | 0,00 % | 1,00 % | 1,50 % |
-| › 31/12/2020 |  | 2 769 | 2 052 | 1 662 | 1 510 |
-| › dont retraités |  | 1 310 | 1 085 | 946 | 887 |
-| › dont actifs |  | 1 458 | 967 | 717 | 623 |
+| En Milliards d’euros 2020 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
+| --- | --- | --- | --- | --- |
+| Engagements au | -1,23% | 0,00 % | 1,00 % | 1,50 % |
+| › 31/12/2020 | 2 769 | 2 052 | 1 662 | 1 510 |
+| › dont retraités | 1 310 | 1 085 | 946 | 887 |
+| › dont actifs | 1 458 | 967 | 717 | 623 |
 <!-- /tableau -->
 
 Source : Paragraphe 25.1.1 de l’annexe au Compte général de l’État (CGE) 2020
@@ -741,12 +741,12 @@ PARTIE I : ENJEUX FINANCIERS
 <!-- tableau id=p023-t157 pages=23 -->
 La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
 
-| En Milliards d’euros 2020 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
-| --- | --- | --- | --- | --- | --- |
-| Engagements au |  | -1,23 % | 0,00 % | 1,00 % | 1,50 % |
-| › 31/12/2020 |  | 49,4 | 41,8 | 36,8 | 34,7 |
-| › dont retraités |  | 33,6 | 28,9 | 25,8 | 24,4 |
-| › dont actifs |  | 15,8 | 12,9 | 11,0 | 10,3 |
+| En Milliards d’euros 2020 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
+| --- | --- | --- | --- | --- |
+| Engagements au | -1,23 % | 0,00 % | 1,00 % | 1,50 % |
+| › 31/12/2020 | 49,4 | 41,8 | 36,8 | 34,7 |
+| › dont retraités | 33,6 | 28,9 | 25,8 | 24,4 |
+| › dont actifs | 15,8 | 12,9 | 11,0 | 10,3 |
 <!-- /tableau -->
 
 Source : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2020
@@ -896,28 +896,28 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 <!-- tableau id=p030-t227 pages=30 -->
 Tableau 13 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
 
-| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2001 |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2002 |  |  |  |  |  | 26,10 % | 24,00 % | 15,50 % |
-| 2003 |  |  |  |  |  | 26,50 % | 24,00 % | 15,50 % |
-| 2004 |  |  |  |  |  | 26,90 % | 24,00 % | 15,50 % |
-| 2005 |  |  |  |  |  | 27,30 % | 24,00 % | 15,50 % |
-| 2006 | 49,90 % |  | 0,30 % |  | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
-| 2007 | 50,74 % |  | 0,31 % |  | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
-| 2008 | 55,71 % |  | 0,31 % |  | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
-| 2009 | 60,14 % |  | 0,32 % |  | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
-| 2010 | 62,14 % |  | 0,33 % |  | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
-| 2011 | 65,39 % |  | 0,33 % |  | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
-| 2012 | 68,59 % |  | 0,33 % |  | 121,55 % | 27,30 % * | 33,00 % * | 15,60 % * |
-| 2013 | 71,78 %** |  | 0,32 % |  | 126,07 % | 28,85 % | 33,23 % | 15,70 % |
-| › 2014 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
-| › 2015 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
-| › 2016 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
-| › 2017 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| › 2018 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
-| › 2019 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
-| 2020 | 74,28 % |  | 0,32 % |  | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2001 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2002 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
+| 2003 |  |  |  | 26,50 % | 24,00 % | 15,50 % |
+| 2004 |  |  |  | 26,90 % | 24,00 % | 15,50 % |
+| 2005 |  |  |  | 27,30 % | 24,00 % | 15,50 % |
+| 2006 | 49,90 % | 0,30 % | 100,00 % | 27,30 % | 24,00 % | 15,60 % |
+| 2007 | 50,74 % | 0,31 % | 101,05 % | 27,30 % | 24,00 % | 15,60 % |
+| 2008 | 55,71 % | 0,31 % | 103,50 % | 27,30 % | 24,00 % | 15,60 % |
+| 2009 | 60,14 % | 0,32 % | 108,39 % | 27,30 % | 27,00 % | 15,60 % |
+| 2010 | 62,14 % | 0,33 % | 108,63 % | 27,30 % | 30,00 % | 15,60 % |
+| 2011 | 65,39 % | 0,33 % | 114,14 % | 27,30 % | 33,00 % | 15,60 % |
+| 2012 | 68,59 % | 0,33 % | 121,55 % | 27,30 % * | 33,00 % * | 15,60 % * |
+| 2013 | 71,78 %** | 0,32 % | 126,07 % | 28,85 % | 33,23 % | 15,70 % |
+| › 2014 | 74,28 % | 0,32 % | 126,07 % | 30,40 % | 33,87 % | 15,98 % |
+| › 2015 | 74,28 % | 0,32 % | 126,07 % | 30,50 % | 34,28 % | 16,15 % |
+| › 2016 | 74,28 % | 0,32 % | 126,07 % | 30,60 % | 34,51 % | 16,25 % |
+| › 2017 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| › 2018 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
+| › 2019 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
+| 2020 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
 
 * Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
 <!-- /tableau -->
@@ -1797,9 +1797,9 @@ Ce régime se caractérise notamment par la baisse progressive de l’effectif d
 <!-- tableau id=p053-t224 pages=53 -->
 Le FSPOEIE compte, au 31 décembre 2020, 368 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
-| Armées | Armées | Transition écologique | Anciens combattants | Intérieur | Intérieur | Industrie | Industrie | Economie et Finances | Autres | Autres |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 151 | 175 | 6 |  | 15 |  | 2 | 11 |  | 8 |
+| Armées | Transition écologique | Anciens combattants | Intérieur | Industrie | Economie et Finances | Autres |
+| --- | --- | --- | --- | --- | --- | --- |
+| 151 | 175 | 6 | 15 | 2 | 11 | 8 |
 <!-- /tableau -->
 
 Le solde budgétaire du programme 742 fait apparaître, en 2020, un résultat positif de + 2,1 M€.
@@ -1897,16 +1897,16 @@ Les taux de cotisation applicables sont fonction de ces deux tranches et sont r�
 <!-- tableau id=p056-t111 pages=56 -->
 Tableau 25 : Taux de cotisation réels depuis 1992
 
-| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| du 01/01/1992 au 31/12/2010 |  |  | 2,25% |  |  | 3,38% |  | 5,95% |  |  | 11,55% |
-| › du 01/01/2011 au 31/12/2011 |  |  | 2,28% |  |  | 3,41% |  | 6,00% |  |  | 11,60% |
-| › du 01/01/2012 au 31/12/2012 |  |  | 2,35% |  |  | 3,53% |  | 6,10% |  |  | 11,70% |
-| › du 01/01/2013 au 31/12/2013 |  |  | 2,45% |  |  | 3,68% |  | 6,23% |  |  | 11,83% |
-| › du 01/01/2014 au 31/12/2014 |  |  | 2,54% |  |  | 3,80% |  | 6,38% |  |  | 11,98% |
-| › du 01/01/2015 au 31/12/2015 |  |  | 2,64% |  |  | 3,96% |  | 6,58% |  |  | 12,18% |
-| › du 01/01/2016 au 31/12/2016 |  |  | 2,72% |  |  | 4,08% |  | 6,75% |  |  | 12,35% |
-| › Depuis le 01/01/2017 |  |  | 2,80% |  |  | 4,20% |  | 6,95% |  |  | 12,55% |
+| Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
+| --- | --- | --- | --- | --- |
+| du 01/01/1992 au 31/12/2010 | 2,25% | 3,38% | 5,95% | 11,55% |
+| › du 01/01/2011 au 31/12/2011 | 2,28% | 3,41% | 6,00% | 11,60% |
+| › du 01/01/2012 au 31/12/2012 | 2,35% | 3,53% | 6,10% | 11,70% |
+| › du 01/01/2013 au 31/12/2013 | 2,45% | 3,68% | 6,23% | 11,83% |
+| › du 01/01/2014 au 31/12/2014 | 2,54% | 3,80% | 6,38% | 11,98% |
+| › du 01/01/2015 au 31/12/2015 | 2,64% | 3,96% | 6,58% | 12,18% |
+| › du 01/01/2016 au 31/12/2016 | 2,72% | 4,08% | 6,75% | 12,35% |
+| › Depuis le 01/01/2017 | 2,80% | 4,20% | 6,95% | 12,55% |
 <!-- /tableau -->
 
 L’Ircantec étant un régime complémentaire par points, les cotisations sont transformées en unités de compte appelées points de retraite en fonction de la valeur d’achat du point, également appelée salaire de référence.
@@ -2105,12 +2105,12 @@ Tableau 29 : Répartition des effectifs en fonction des différentes périodicit
 <!-- tableau id=p060-t504 pages=60 -->
 flux de nouveaux retraités 2020
 
-| Périodicité Mensuelle | Stock des retraités à fin 2020 Effectifs % 519 800 23,7% | Stock des retraités à fin 2020 Effectifs % 519 800 23,7% | Stock des retraités à fin 2020 Effectifs % 519 800 23,7% | Flux nouveaux retraités 2020* Effectifs % 29 600 12,0% | Flux nouveaux retraités 2020* Effectifs % 29 600 12,0% | Flux nouveaux retraités 2020* Effectifs % 29 600 12,0% | Flux nouveaux retraités 2020* Effectifs % 29 600 12,0% |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Trimestrielle | 785 200 |  | 35,8% | 43 600 |  |  | 17,7% |
-| Annuelle | 888 500 |  | 40,5% | 56 100 |  |  | 22,7% |
-| Capital unique |  |  |  | 117 400 |  |  | 47,6% |
-| Total | 2 193 500 |  | 100,0% | 246 700 |  |  | 100,0% |
+| Périodicité Mensuelle | Stock des retraités à fin 2020 Effectifs % 519 800 23,7% | Stock des retraités à fin 2020 Effectifs % 519 800 23,7% | Flux nouveaux retraités 2020* Effectifs % 29 600 12,0% | Flux nouveaux retraités 2020* Effectifs % 29 600 12,0% |
+| --- | --- | --- | --- | --- |
+| Trimestrielle | 785 200 | 35,8% | 43 600 | 17,7% |
+| Annuelle | 888 500 | 40,5% | 56 100 | 22,7% |
+| Capital unique |  |  | 117 400 | 47,6% |
+| Total | 2 193 500 | 100,0% | 246 700 | 100,0% |
 
 * inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
 <!-- /tableau -->
@@ -2286,10 +2286,10 @@ Tableau 34 : Durée d’assurance requise pour atteindre le taux plein par gén�
 <!-- tableau id=p066-t510 pages=66 -->
 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | Année de naissance | De 1958 à 1960 | De 1961 à 1963 | De 1964 à 1966 | De 1967 à 1969 | De 1970 à 1972 | >1972 | >1972 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Durée minimale |  | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 |  | 43 |
-| › | e | n trimestres | 167 | 168 | 169 | 170 | 171 |  | 172 |
+| Année de naissance | Année de naissance | Année de naissance | De 1958 à 1960 | De 1961 à 1963 | De 1964 à 1966 | De 1967 à 1969 | De 1970 à 1972 | >1972 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Durée minimale |  | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 | 43 |
+| › | e | n trimestres | 167 | 168 | 169 | 170 | 171 | 172 |
 <!-- /tableau -->
 
 ##### 2) La revalorisation des pensions en fonction de l’évolution des prix, comme pour les retraites du régime général
@@ -2484,14 +2484,14 @@ L’âge légal de départ à la retraite, ou âge d’ouverture des droits (AOD
 À l’issue de la phase transitoire, en 2017, l’AOD des fonctionnaires appartenant à la catégorie dite sédentaire est désormais, pour les générations 1955 et suivantes, de 62 ans, comme pour les salariés du secteur privé (cf. tableau ci-dessous).
 
 <!-- tableau id=p071-t504 pages=71 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Age d’ouverture du droit | Age d’ouverture du droit |
-| --- | --- | --- | --- |
-|  | avant le 01/07/1951 |  | 60 ans |
-|  | entre le 01/07/1951 au 31/12/1951 |  | 60 ans et 4 mois |
-|  | en 1952 |  | 60 ans et 9 mois |
-|  | en 1953 |  | 61 ans et 2 mois |
-|  | en 1954 |  | 61 ans et 7 mois |
-|  | en 1955 ou après |  | 62 ans |
+| Agent de la catégorie sédentaire né… | Age d’ouverture du droit |
+| --- | --- |
+| avant le 01/07/1951 | 60 ans |
+| entre le 01/07/1951 au 31/12/1951 | 60 ans et 4 mois |
+| en 1952 | 60 ans et 9 mois |
+| en 1953 | 61 ans et 2 mois |
+| en 1954 | 61 ans et 7 mois |
+| en 1955 ou après | 62 ans |
 <!-- /tableau -->
 
 Pour les fonctionnaires appartenant à la catégorie active, c'est-à-dire appartenant à un corps dont l’AOD était, avant l’entrée en vigueur de la loi du 9 novembre 2010, inférieur à 60 ans, l’âge d’ouverture des droits a été relevé de deux ans dans les mêmes conditions que pour les fonctionnaires de la catégorie sédentaire. L’AOD des fonctionnaires dits « super actifs », autrefois fixé à 50 ans, est désormais de 52 ans à compter de 2017 (génération 1965 et suivantes) ; l’AOD des fonctionnaires dits actifs, autrefois fixé à 55 ans, est désormais de 57 ans (générations 1960 et suivantes).
@@ -2530,14 +2530,14 @@ Quelle que soit leur catégorie, la limite d’âge des fonctionnaires connaît 
 Pour la catégorie sédentaire, cette limite d’âge est augmentée de 4 mois à compter de la génération née après le 1er juillet 1951, puis de 5 mois supplémentaires par génération, pour les générations nées après le 1er janvier 1952. Elle est désormais de 67 ans pour les générations 1955 et suivantes.
 
 <!-- tableau id=p072-t562 pages=72 -->
-| Agent de la catégorie sédentaire né… | Agent de la catégorie sédentaire né… | Limite d’âge |
-| --- | --- | --- |
-|  | avant le 01/07/1951 | 65 ans |
-|  | entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
-|  | en 1952 | 65 ans et 9 mois |
-|  | en 1953 | 66 ans et 2 mois |
-|  | en 1954 | 66 ans et 7 mois |
-|  | en 1955 ou après | 67 ans |
+| Agent de la catégorie sédentaire né… | Limite d’âge |
+| --- | --- |
+| avant le 01/07/1951 | 65 ans |
+| entre le 01/07/1951 au 31/12/1951 | 65 ans et 4 mois |
+| en 1952 | 65 ans et 9 mois |
+| en 1953 | 66 ans et 2 mois |
+| en 1954 | 66 ans et 7 mois |
+| en 1955 ou après | 67 ans |
 <!-- /tableau -->
 
 De même, pour les catégories actives, leur limite d’âge connaît la même évolution que l’AOD. Ainsi, lorsque la limite d’âge était auparavant de 60 ans, elle est augmentée de 4 mois à compter de la génération née après le 1er juillet 1956, puis de 5 mois chaque année à compter de la génération née après le 1er janvier 1957. Elle est désormais de 62 ans pour les générations 1960 et suivantes. De même, pour certains fonctionnaires de la police nationale et de l’administration pénitentiaire, la limite d’âge a été portée à 57 ans à partir de la génération 1965 (cf. tableaux ci-dessous).
@@ -2572,16 +2572,16 @@ De même, pour les catégories actives, leur limite d’âge connaît la même �
 La limite d’âge des ingénieurs du contrôle de la navigation aérienne (ICNA) a évolué selon un rythme spécifique dans la mesure où l’écart entre leur AOD et leur limite d’âge était de sept ans et non de cinq ans, comme les autres personnels relevant de la catégorie active. Le tableau ci-dessous rappelle ces paramètres.
 
 <!-- tableau id=p073-t476 pages=73 -->
-| Année de naissance | Année de naissance | Ancien AOD | Année d’atteinte de l’ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année d’atteinte |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| de la nouvelle |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  | limite d’âge |
-|  | avant le | 50 ans |  | avant le | \+0 mois |  | 57 ans |  | 2018 au plus tard |  |
-|  | 01/07/1961 |  |  | 01/07/2011 |  |  |  |  |  |  |
-|  | du 01/07/1961 au | 50 ans |  | du 01/07/2011 au | \+4 mois |  | 57 ans et 4 mois |  | 2018 ou 2019 |  |
-|  | 31/12/1961 |  |  | 31/12/2011 |  |  |  |  |  |  |
-|  | 1962 | 50 ans |  | 2012 |  | \+9 mois |  | 57 ans et 9 mois |  | 2019 |
-|  | 1963 ou après | 50 ans |  | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
+| Année de naissance | Année de naissance | Ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année d’atteinte |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| de la nouvelle |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | limite d’âge |
+|  | avant le | 50 ans | avant le | \+0 mois |  | 57 ans |  | 2018 au plus tard |  |
+|  | 01/07/1961 |  | 01/07/2011 |  |  |  |  |  |  |
+|  | du 01/07/1961 au | 50 ans | du 01/07/2011 au | \+4 mois |  | 57 ans et 4 mois |  | 2018 ou 2019 |  |
+|  | 31/12/1961 |  | 31/12/2011 |  |  |  |  |  |  |
+|  | 1962 | 50 ans | 2012 |  | \+9 mois |  | 57 ans et 9 mois |  | 2019 |
+|  | 1963 ou après | 50 ans | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2617,22 +2617,22 @@ S’agissant des catégories actives, l’âge d’annulation de la décote conn
 <!-- entete-page: PLF 2022 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 75 -->
 
 <!-- tableau id=p075-t098 pages=75 -->
-| Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 |
-| --- | --- | --- |
-|  | Agent de la catégorie active né… | Age d’annulation de la décote |
-|  | entre le 01/01/1956 et le 30/06/1956 | 57 ans et 9 mois |
-|  | entre le 01/07/1956 au 31/08/1956 | 58 ans et 1 mois |
-|  | entre le 01/09/1956 au 31/12/1956 | 58 ans et 4 mois |
-|  | entre le 01/01/1957 au 31/03/1957 | 58 ans et 9 mois |
-|  | entre le 01/04/1957 au 31/12/1957 | 59 ans |
-|  | entre le 01/01/1958 au 31/10/1958 | 59 ans et 8 mois |
-|  | entre le 01/11/1958 au 31/12/1958 | 59 ans et 11 mois |
-|  | entre le 01/01/1959 au 31/05/1959 | 60 ans et 4 mois |
-|  | entre le 01/06/1959 au 31/12/1959 | 60 ans et 7 mois |
-|  | en 1960 | 61 ans et 3 mois |
-|  | en 1961 | 61 ans et 6 mois |
-|  | en 1962 | 61 ans et 9 mois |
-|  | en 1963 ou après | 62 ans |
+| Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 |
+| --- | --- |
+| Agent de la catégorie active né… | Age d’annulation de la décote |
+| entre le 01/01/1956 et le 30/06/1956 | 57 ans et 9 mois |
+| entre le 01/07/1956 au 31/08/1956 | 58 ans et 1 mois |
+| entre le 01/09/1956 au 31/12/1956 | 58 ans et 4 mois |
+| entre le 01/01/1957 au 31/03/1957 | 58 ans et 9 mois |
+| entre le 01/04/1957 au 31/12/1957 | 59 ans |
+| entre le 01/01/1958 au 31/10/1958 | 59 ans et 8 mois |
+| entre le 01/11/1958 au 31/12/1958 | 59 ans et 11 mois |
+| entre le 01/01/1959 au 31/05/1959 | 60 ans et 4 mois |
+| entre le 01/06/1959 au 31/12/1959 | 60 ans et 7 mois |
+| en 1960 | 61 ans et 3 mois |
+| en 1961 | 61 ans et 6 mois |
+| en 1962 | 61 ans et 9 mois |
+| en 1963 ou après | 62 ans |
 <!-- /tableau -->
 
 <!-- tableau id=p075-t383 pages=75 -->
@@ -4130,14 +4130,14 @@ Tableau 64 : Nombre total de pensionnés des régimes de retraite de la fonction
 <!-- tableau id=p112-t243 pages=112 -->
 de la fonction publique) et des ouvriers d’État en 1990, 2000, 2010 et 2020
 
-| Année | FPE : civils | FPE : civils | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : militaires | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | TOTAL 3FP | FSPOEIE (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1990 | 954 387 | 49% |  | n.d. | - |  | 580 242 | 30% |  | 403 208 | 21% |  | 1 937 837 | n.d. |
-| › 2000 | 1 254 005 | 51% |  | 1 159 092 | 47% |  | 562 933 | 23% |  | 642 939 | 26% |  | 2 459 877 | 112 691 |
-| › 2010 | 1 721 550 | 52% |  | 1 488 035 | 45% |  | 548 365 | 17% |  | 1 009 644 | 31% |  | 3 279 559 | 106 647 |
-| › 2020 | 1 941 200 | 49% |  | 1 609 880 | 41% |  | 549 792 | 14% |  | 1 444 473 | 37% |  | 3 935 465 | 96 661 |
-| › Progression 2020/2000, en moyenne par an | \+2,2% |  | \+1,7% |  |  | -0,1% |  |  |  | \+4,1% |  |  | \+2,4% | -0,8% |
-| › Progression 2020/1990, en moyenne par an | \+2,4% |  |  | n.d. |  | -0,2% |  |  |  | \+4,3% |  |  | \+2,4% | n.d. |
+| Année | FPE : civils | FPE : civils | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : militaires | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | FSPOEIE (*) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1990 | 954 387 | 49% |  | n.d. | - |  | 580 242 | 30% | 403 208 | 21% | 1 937 837 | n.d. |
+| › 2000 | 1 254 005 | 51% |  | 1 159 092 | 47% |  | 562 933 | 23% | 642 939 | 26% | 2 459 877 | 112 691 |
+| › 2010 | 1 721 550 | 52% |  | 1 488 035 | 45% |  | 548 365 | 17% | 1 009 644 | 31% | 3 279 559 | 106 647 |
+| › 2020 | 1 941 200 | 49% |  | 1 609 880 | 41% |  | 549 792 | 14% | 1 444 473 | 37% | 3 935 465 | 96 661 |
+| › Progression 2020/2000, en moyenne par an | \+2,2% |  | \+1,7% |  |  | -0,1% |  |  | \+4,1% |  | \+2,4% | -0,8% |
+| › Progression 2020/1990, en moyenne par an | \+2,4% |  |  | n.d. |  | -0,2% |  |  | \+4,3% |  | \+2,4% | n.d. |
 <!-- /tableau -->
 
 Sources : DGFiP (SRE), CDC (CNRACL, FSPOEIE). Champ : Nombre d’ayants droit (pension de droit direct) et d’ayants cause (pension de réversion) au 31 décembre de l’année. FPE : bénéficiaires d’une pension de retraite civile ou militaire (y compris soldes de réserve) ou d’une allocation temporaire d’invalidité (ATI) ; CNRACL : bénéficiaire d’une pension du régime de retraite des fonctions publiques territoriale et hospitalière. (*) Pour le régime des ouvriers d’État, ici assimilé à un régime de la fonction publique : pensions définitives uniquement.
@@ -4250,16 +4250,16 @@ PARTIE IV : PRINCIPALES DONNÉES
 <!-- tableau id=p117-t165 pages=117 -->
 Tableau 71 : Âge moyen de départ en retraite en 2019 et 2020
 
-|  |  | Fonctionnaires civils de l'État |  | Fonctionnaires civils de l'État hors Orange et la Poste | Militaires | Fonctionnaires territoriaux | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Fonctionnaires hospitaliers | Ouvriers d'État | Ouvriers d'État |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Age à la radiation des cadres | 61 ans et 8 mois | 61 ans et 10 mois |  | 44 ans et 7 mois |  | 61 ans et 5 |  | 59 ans et 10 |  | 59 ans et 6 |
-| › 2019 |  |  |  |  |  |  | mois |  | mois |  | mois |
-| › | Age à la liquidation | 61 ans et 11 mois | 61 ans et 11 mois |  | 44 ans et 10 mois |  | 61 ans et 6 |  | 60 ans et 0 |  | 60 ans et 7 |
-| › |  |  |  |  |  |  | mois |  | mois |  | mois |
-|  | Age à la radiation des cadres | 61 ans et 10 mois | 61 ans et 11 mois |  | 44 ans et 11 mois |  | 61 ans et 8 |  | 60 ans et 1 |  | 59 ans et 7 |
-| › 2020 |  |  |  |  |  |  | mois |  | mois |  | mois |
-|  | Age à la liquidation | 62 ans et 0 mois | 62 ans et 1 mois |  | 45 ans et 2 mois |  | 61 ans et 9 |  | 60 ans et 4 |  | 60 ans et 7 |
-|  |  |  |  |  |  |  | mois |  | mois |  | mois |
+|  |  | Fonctionnaires civils de l'État |  | Fonctionnaires civils de l'État hors Orange et la Poste | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Ouvriers d'État |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Age à la radiation des cadres | 61 ans et 8 mois | 61 ans et 10 mois |  | 44 ans et 7 mois | 61 ans et 5 | 59 ans et 10 | 59 ans et 6 |
+| › 2019 |  |  |  |  |  | mois | mois | mois |
+| › | Age à la liquidation | 61 ans et 11 mois | 61 ans et 11 mois |  | 44 ans et 10 mois | 61 ans et 6 | 60 ans et 0 | 60 ans et 7 |
+| › |  |  |  |  |  | mois | mois | mois |
+|  | Age à la radiation des cadres | 61 ans et 10 mois | 61 ans et 11 mois |  | 44 ans et 11 mois | 61 ans et 8 | 60 ans et 1 | 59 ans et 7 |
+| › 2020 |  |  |  |  |  | mois | mois | mois |
+|  | Age à la liquidation | 62 ans et 0 mois | 62 ans et 1 mois |  | 45 ans et 2 mois | 61 ans et 9 | 60 ans et 4 | 60 ans et 7 |
+|  |  |  |  |  |  | mois | mois | mois |
 <!-- /tableau -->
 
 Source : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2019 et 2020, y compris soldes de réserve pour les militaires, y compris départs anticipés pour carrières longues, invalidité, handicap et motifs familiaux. Note : L’âge de radiation des cadres correspond à l’âge auquel le fonctionnaire a cessé d’appartenir au corps dans lequel il était titulaire d’un grade ou d’un emploi, tandis que l’âge de liquidation correspond à l’âge auquel la pension de retraite a été mise en paiement pour la première fois.
@@ -4284,19 +4284,19 @@ Tableau 72 : Âge moyen de départ en retraite pour les fonctionnaires civils,
 <!-- tableau id=p118-t122 pages=118 -->
 séparé entre catégories sédentaires et actives
 
-|  |  | Fonctionnaires de l'État sédentaires | Fonctionnaires | Fonctionnaires territoriaux sédentaires | Fonctionnaires territoriaux sédentaires | Fonctionnaires | Fonctionnaires hospitaliers sédentaires | Fonctionnaires hospitaliers sédentaires | Fonctionnaires |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | de l'État de |  |  | territoriaux de |  |  | hospitaliers de |
-|  |  |  | catégorie |  |  | catégorie |  |  | catégorie |
-|  |  |  | active |  |  | active |  |  | active |
-|  | Age à la radiation des cadres | 63 ans et 2 mois | 59 ans et 5 |  | 63 ans et 1 | 60 ans et 0 |  | 62 ans et 2 | 59 ans et 1 |
-| › 2019 |  |  | mois |  | mois | mois |  | mois | mois |
-| › | Age à la liquidation | 63 ans et 6 mois | 59 ans et 5 |  | 63 ans et 5 | 60 ans et 0 |  | 62 ans et 8 | 59 ans et 2 |
-| › |  |  | mois |  | mois | mois |  | mois | mois |
-|  | Age à la radiation des cadres | 63 ans et 4 mois | 59 ans et 8 |  | 63 ans et 2 | 60 ans et 4 |  | 62 ans et 3 | 59 ans et 2 |
-| › 2020 |  |  | mois |  | mois | mois |  | mois | mois |
-|  | Age à la liquidation | 63 ans et 7 mois | 59 ans et 9 |  | 63 ans et 5 | 60 ans et 5 |  | 62 ans et 10 | 59 ans et 5 |
-|  |  |  | mois |  | mois | mois |  | mois | mois |
+|  |  | Fonctionnaires de l'État sédentaires | Fonctionnaires | Fonctionnaires territoriaux sédentaires | Fonctionnaires | Fonctionnaires hospitaliers sédentaires | Fonctionnaires |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | de l'État de |  | territoriaux de |  | hospitaliers de |
+|  |  |  | catégorie |  | catégorie |  | catégorie |
+|  |  |  | active |  | active |  | active |
+|  | Age à la radiation des cadres | 63 ans et 2 mois | 59 ans et 5 | 63 ans et 1 | 60 ans et 0 | 62 ans et 2 | 59 ans et 1 |
+| › 2019 |  |  | mois | mois | mois | mois | mois |
+| › | Age à la liquidation | 63 ans et 6 mois | 59 ans et 5 | 63 ans et 5 | 60 ans et 0 | 62 ans et 8 | 59 ans et 2 |
+| › |  |  | mois | mois | mois | mois | mois |
+|  | Age à la radiation des cadres | 63 ans et 4 mois | 59 ans et 8 | 63 ans et 2 | 60 ans et 4 | 62 ans et 3 | 59 ans et 2 |
+| › 2020 |  |  | mois | mois | mois | mois | mois |
+|  | Age à la liquidation | 63 ans et 7 mois | 59 ans et 9 | 63 ans et 5 | 60 ans et 5 | 62 ans et 10 | 59 ans et 5 |
+|  |  |  | mois | mois | mois | mois | mois |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2018 et 2019, y compris soldes de réserve pour les militaires, mais hors départs anticipés pour invalidité, motifs familiaux, handicap et carrière longue.
@@ -4390,11 +4390,11 @@ Pour les titulaires, l'âge à l'entrée en paiement de la pension peut, dans ce
 <!-- tableau id=p121-t666 pages=121 -->
 Tableau 77 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation en 2020
 
-|  |  |  | Fonction publique territoriale | Fonction publique territoriale | Fonction publique hospitalière | Fonction publique hospitalière |
-| --- | --- | --- | --- | --- | --- | --- |
-| Fonction publique d'État |  |  |  |  |  |  |
-| › Titulaires civils (*) | Militaires | Ouvriers d'État (**) |  | Titulaires |  | Titulaires |
-| › 97,6 % | 98,0 % | 79,4 % |  | 98,1 % |  | 96,9 % |
+|  |  |  | Fonction publique territoriale | Fonction publique hospitalière |
+| --- | --- | --- | --- | --- |
+| Fonction publique d'État |  |  |  |  |
+| › Titulaires civils (*) | Militaires | Ouvriers d'État (**) | Titulaires | Titulaires |
+| › 97,6 % | 98,0 % | 79,4 % | 98,1 % | 96,9 % |
 <!-- /tableau -->
 
 (*) Y compris anciens agents d’Orange et de La Poste. (**) Y compris pensions payées sous avance. Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations. Champ : Flux de pensionnés de droit direct dont la pension est entrée en paiement en 2020.
@@ -4513,14 +4513,14 @@ Le ralentissement, puis le gel entre 2010 et 2016, puis depuis 2017, de la valeu
 <!-- tableau id=p123-t578 pages=123 -->
 Tableau 80 : Pension moyenne des flux 2000, 2010 et 2020 (montant mensuel brut en € courants)
 
-|  | Fonctionnaires civils de l'État | Militaires | Militaires | Fonctionnaires | Fonctionnaires | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Année |  |  |  |  |  |  |  |  |  |
-|  |  |  |  | territoriaux | hospitaliers |  |  |  |  |
-| › 2000 | 1 765 |  | 1 464 | 1 049 | 1 105 |  | 1 076 |  | 1 425 |
-| › 2000 (en € 2020) | 2 286 |  | 1 896 | 1 359 | 1 431 |  | 1 394 |  | 1 845 |
-| › 2010 | 2 035 |  | 1 555 | 1 250 | 1 404 |  | 1 322 |  | 1 715 |
-| › 2020 | 2 203 |  | 1 585 | 1 295 | 1 511 |  | 1 370 |  | 2 250 |
+|  | Fonctionnaires civils de l'État | Militaires | Fonctionnaires | Fonctionnaires | CNRACL | Ouvriers d'État |
+| --- | --- | --- | --- | --- | --- | --- |
+| Année |  |  |  |  |  |  |
+|  |  |  | territoriaux | hospitaliers |  |  |
+| › 2000 | 1 765 | 1 464 | 1 049 | 1 105 | 1 076 | 1 425 |
+| › 2000 (en € 2020) | 2 286 | 1 896 | 1 359 | 1 431 | 1 394 | 1 845 |
+| › 2010 | 2 035 | 1 555 | 1 250 | 1 404 | 1 322 | 1 715 |
+| › 2020 | 2 203 | 1 585 | 1 295 | 1 511 | 1 370 | 2 250 |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
@@ -4624,13 +4624,13 @@ l’État, la durée moyenne des services est de 35 ans et 4 mois pour les fonct
 <!-- tableau id=p125-t163 pages=125 -->
 Tableau 83 : Durée validée sur le flux de liquidations 2020
 
-| En années | En années | Fonctionnaires civils de l’État | Militaires | Militaires | Fonctionnaires › territoriaux | Fonctionnaires › hospitaliers | CNRACL | CNRACL | Ouvriers d'État |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Services effectifs |  | 35 ans et 4 |  | 24 ans et 1 | 27 ans et 4 | 30 ans et 7 |  | 28 ans et 6 mois | n.d. |
-| › |  | mois |  | mois | mois | mois |  |  |  |
-| › | Bonifications | 1 an et 8 mois |  | 8 ans et 2 mois | 1 an et 1 mois | 1 an et 6 mois |  | 1 an et 3 mois | n.d. |
-| › | Durée totale validée dans | 36 ans et 12 |  | 32 ans et 3 | 28 ans et 6 | 32 ans et 0 |  | 29 ans et 8 mois | n.d. |
-| › | le régime | mois |  | mois | mois | mois |  |  |  |
+| En années | En années | Fonctionnaires civils de l’État | Militaires | Fonctionnaires › territoriaux | Fonctionnaires › hospitaliers | CNRACL | Ouvriers d'État |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Services effectifs |  | 35 ans et 4 | 24 ans et 1 | 27 ans et 4 | 30 ans et 7 | 28 ans et 6 mois | n.d. |
+| › |  | mois | mois | mois | mois |  |  |
+| › | Bonifications | 1 an et 8 mois | 8 ans et 2 mois | 1 an et 1 mois | 1 an et 6 mois | 1 an et 3 mois | n.d. |
+| › | Durée totale validée dans | 36 ans et 12 | 32 ans et 3 | 28 ans et 6 | 32 ans et 0 | 29 ans et 8 mois | n.d. |
+| › | le régime | mois | mois | mois | mois |  |  |
 <!-- /tableau -->
 
 n.d. : non disponible. Champ : Ensemble des pensions liquidées. Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations. Tableau B-1 en annexe.
@@ -4646,12 +4646,12 @@ En 2020, le minimum garanti a bénéficié à 4,5 % des femmes et 4,0 % des homm
 <!-- tableau id=p125-t580 pages=125 -->
 Tableau 84 : Effectifs et durées de services des liquidants en 2020 bénéficiaires du minimum garanti
 
-| droit direct |  | Effectifs | Pourcentage des liquidations de droit direct | Durée de services des bénéficiaires | Durée de services des bénéficiaires |
-| --- | --- | --- | --- | --- | --- |
-|  | FPE - civils | 2 327 | 4,2% |  | 21 ans et 9 mois |
-|  | FPE - militaires | 2 117 | 17,7% |  | 7 ans et 6 mois |
-|  | FPT | 12 376 | 28,4% |  | 20 ans et 9 mois |
-|  | FPH | 4 654 | 20,2% |  | 21 ans et 5 mois |
+| droit direct |  | Effectifs | Pourcentage des liquidations de droit direct | Durée de services des bénéficiaires |
+| --- | --- | --- | --- | --- |
+|  | FPE - civils | 2 327 | 4,2% | 21 ans et 9 mois |
+|  | FPE - militaires | 2 117 | 17,7% | 7 ans et 6 mois |
+|  | FPT | 12 376 | 28,4% | 20 ans et 9 mois |
+|  | FPH | 4 654 | 20,2% | 21 ans et 5 mois |
 <!-- /tableau -->
 
 Champ : Pensions civiles et militaires d’ayants droit entrées en paiement en 2020 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées). Source : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations. .
@@ -4826,12 +4826,12 @@ Pensions portées au minimum garanti
 
 Tableau 89 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2020
 
-|  | Indice majoré moyen | Indice majoré moyen | Taux de liquidation normal moyen (avant calcul du minimum garanti) | Taux de liquidation normal moyen (avant calcul du minimum garanti) | Montant mensuel moyen normal de pension avant application du minimum garanti | Montant mensuel moyen normal de pension avant application du minimum garanti | Montant mensuel moyen de pension après application du minimum garanti | Montant mensuel moyen de pension après application du minimum garanti | Gain | Gain |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FPE Civils |  | 389 |  | 41,1 % |  | 751 € |  | 871 € |  | \+120 € (16,0%) |
-| FPE Militaires |  | 342 |  | 17,4 % |  | 289 € |  | 337 € | \+48 € (16,6%) |  |
-| FPT |  | 381 |  | 39,4 % |  | 710 € |  | 841 € |  | \+132 € (18,5 %) |
-| FPH |  | 373 |  | 40,8 % |  | 721 € |  | 861 € | \+140 € (19,5 %) |  |
+|  | Indice majoré moyen | Taux de liquidation normal moyen (avant calcul du minimum garanti) | Montant mensuel moyen normal de pension avant application du minimum garanti | Montant mensuel moyen de pension après application du minimum garanti | Gain | Gain |
+| --- | --- | --- | --- | --- | --- | --- |
+| FPE Civils | 389 | 41,1 % | 751 € | 871 € |  | \+120 € (16,0%) |
+| FPE Militaires | 342 | 17,4 % | 289 € | 337 € | \+48 € (16,6%) |  |
+| FPT | 381 | 39,4 % | 710 € | 841 € |  | \+132 € (18,5 %) |
+| FPH | 373 | 40,8 % | 721 € | 861 € | \+140 € (19,5 %) |  |
 <!-- /tableau -->
 
 Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2020. Montant de pension incluant principal, accessoires et majoration pour enfants.
@@ -5212,14 +5212,14 @@ Tableau 99 : Âge moyen et âge moyen de première mise en paiement pour les pen
 <!-- tableau id=p143-t498 pages=143 -->
 pensions d'orphelin) des trois versants de la fonction publique au 31 décembre 2020
 
-|  | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions militaires | régime des ouvriers d'État | régime de la CNRACL › FP territoriale | régime de la CNRACL › FP territoriale | régime de la CNRACL › FP hospitalière |
-| --- | --- | --- | --- | --- | --- | --- |
-| Âge moyen | 79,2 | 80,9 | 81,8 |  | 75,5 | 75,5 |
-| Hommes | 77,7 | 73,5 | 79,7 |  | 73,5 | 73,8 |
-| Femmes | 79,5 | 81,0 | 81,9 |  | 75,8 | 76,6 |
-| Âge moyen de première mise en paiement | 65,9 | 63,8 | 66,0 |  | 62,7 | 63,8 |
-| Hommes | 68,7 | 64,7 | 70,7 |  | 65,5 | 65,5 |
-| Femmes | 65,3 | 63,8 | 65,8 |  | 62,2 | 62,7 |
+|  | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions militaires | régime des ouvriers d'État | régime de la CNRACL › FP territoriale | régime de la CNRACL › FP hospitalière |
+| --- | --- | --- | --- | --- | --- |
+| Âge moyen | 79,2 | 80,9 | 81,8 | 75,5 | 75,5 |
+| Hommes | 77,7 | 73,5 | 79,7 | 73,5 | 73,8 |
+| Femmes | 79,5 | 81,0 | 81,9 | 75,8 | 76,6 |
+| Âge moyen de première mise en paiement | 65,9 | 63,8 | 66,0 | 62,7 | 63,8 |
+| Hommes | 68,7 | 64,7 | 70,7 | 65,5 | 65,5 |
+| Femmes | 65,3 | 63,8 | 65,8 | 62,2 | 62,7 |
 <!-- /tableau -->
 
 Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
@@ -6793,11 +6793,11 @@ Tableau 121 : Taux de liquidation des nouvelles pensions civiles de droit direct
 <!-- tableau id=p166-t320 pages=166 -->
 ancienneté (hors minimum garanti)
 
-| 2003 2004 2005 % de liquidation sans surcote 70,28 69,82 69,32 ou décote | 2003 2004 2005 % de liquidation sans surcote 70,28 69,82 69,32 ou décote | 2003 2004 2005 % de liquidation sans surcote 70,28 69,82 69,32 ou décote | 2003 2004 2005 % de liquidation sans surcote 70,28 69,82 69,32 ou décote | … … | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % de liquidation avec surcote 70,28 ou décote |  | 70,01 | 69,80 | … | 68,95 | 69,26 | 69,79 | 70,70 | 70,85 | 70,93 | 70,59 | 69,98 | 69,29 | 69,14 | 68,75 |
-| % de liquidation avec surcote |  |  |  | … | 77,08 | 77,56 | 78,86 | 78,89 | 79,46 | 78,93 | 77,92 | 77,37 | 76,49 | 76,01 | 75,51 |
-| % de liquidation avec décote |  |  |  | … | 62,80 | 61,37 | 59,60 | 58,35 | 57,72 | 58,10 | 57,34 | 56,73 | 54,76 | 54,04 | 54,36 |
+| 2003 2004 2005 % de liquidation sans surcote 70,28 69,82 69,32 ou décote | 2003 2004 2005 % de liquidation sans surcote 70,28 69,82 69,32 ou décote | 2003 2004 2005 % de liquidation sans surcote 70,28 69,82 69,32 ou décote | … … | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 | 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 67,72 67,32 67,17 68,52 68,47 68,50 68,68 68,49 67,87 67,73 67,42 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| % de liquidation avec surcote 70,28 ou décote | 70,01 | 69,80 | … | 68,95 | 69,26 | 69,79 | 70,70 | 70,85 | 70,93 | 70,59 | 69,98 | 69,29 | 69,14 | 68,75 |
+| % de liquidation avec surcote |  |  | … | 77,08 | 77,56 | 78,86 | 78,89 | 79,46 | 78,93 | 77,92 | 77,37 | 76,49 | 76,01 | 75,51 |
+| % de liquidation avec décote |  |  | … | 62,80 | 61,37 | 59,60 | 58,35 | 57,72 | 58,10 | 57,34 | 56,73 | 54,76 | 54,04 | 54,36 |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l'État, bases des pensions 2003 à 2020.
@@ -6999,20 +6999,20 @@ A défaut de mesures spécifiques contraires, les coefficients de revalorisation
 <!-- tableau id=p171-t562 pages=171 -->
 Tableau 126 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité
 
-|  | Taux de revalorisation des pensions de retraite | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
-| --- | --- | --- | --- | --- | --- | --- |
-| Date d'effet de la revalorisation des pensions de retraite |  |  |  |  |  |  |
-| › 01/04/2013 |  | 1,30% |  | 01/04/2013 |  | 1,30% |
-| ›› 01/04/2014 |  | - |  | 01/04/2014 |  | 0,60% |
-| › 01/10/2015 |  | 0,10% |  | 01/04/2015 |  | - |
-| ›› 01/01/2016 |  | - |  | 01/04/2016 |  | 0,10% |
-| › 01/10/2017 |  | 0,80% |  | 01/04/2017 |  | 0,30% |
-| ›› - |  | - |  | 01/04/2018 |  | 1,00% |
-| ›› 01/01/2019 |  | 0,30% |  | 01/04/2019 |  | 0,30% |
-| › |  | 1 % si pension < 2 000 € bruts | 01/04/2020 |  |  | 0,90 % si pension < 2 000 € bruts |
-| 01/01/2020 |  |  |  |  |  |  |
-|  |  | 0,30 % si pension > 2 000 € bruts |  |  |  | 0,30 % si pension > 2 000 € bruts |
-| › 01/01/2021 |  | 0,40% |  | 01/04/2021 |  | 0,10% |
+|  | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
+| --- | --- | --- | --- | --- |
+| Date d'effet de la revalorisation des pensions de retraite |  |  |  |  |
+| › 01/04/2013 | 1,30% |  | 01/04/2013 | 1,30% |
+| ›› 01/04/2014 | - |  | 01/04/2014 | 0,60% |
+| › 01/10/2015 | 0,10% |  | 01/04/2015 | - |
+| ›› 01/01/2016 | - |  | 01/04/2016 | 0,10% |
+| › 01/10/2017 | 0,80% |  | 01/04/2017 | 0,30% |
+| ›› - | - |  | 01/04/2018 | 1,00% |
+| ›› 01/01/2019 | 0,30% |  | 01/04/2019 | 0,30% |
+| › | 1 % si pension < 2 000 € bruts | 01/04/2020 |  | 0,90 % si pension < 2 000 € bruts |
+| 01/01/2020 |  |  |  |  |
+|  | 0,30 % si pension > 2 000 € bruts |  |  | 0,30 % si pension > 2 000 € bruts |
+| › 01/01/2021 | 0,40% |  | 01/04/2021 | 0,10% |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l’État

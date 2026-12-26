@@ -3316,16 +3316,16 @@ DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2018
 <!-- pied-page: Annexe 1 9 1 -->
 
 <!-- tableau id=p091-t043 pages=91 -->
-| % détenu par Entreprise l’État 2018 Societe pour le Logement Inter-100% mediaire | Chiffre d’affaires 2018 0 | Résultat d’exploitation 2018 0 | net part du Groupe 2018 -277 | propres part du Groupe 2018 740 | propres part du Groupe 2018 740 | financières nettes 2018 0 | d’auto financement 2018 0 | dendes versés 2018 0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sovafim 100% | 30 | 11 | 7 |  | 242 | 62 | 20 | 0 |
-| CDR 100% | 0 | -1 | 15 |  | 57 | -99 | -5 | 0 |
-| SGGP 100% | 0 | 0 | 0 |  | 0 | 0 | 0 | 0 |
-| Total comptes combinés | 440.794 | 34.225 | 14.739 |  | 243.472 | 149.305 | 60.790 | 9.447 |
-| Neutralisation des sociétés mises -295.613 en équivalence |  | -23.545 | -9.377 |  | -115.653 | -40.318 | -36.051 |  |
-| Homogénéisation et retraitements +1.312 de combinaison |  | 87 | -445 |  | -18.905 | 3.227 | -2.058 |  |
-| Élimination intragroupes | -3.106 | 0 | 0 |  | 0 | 0 | 0 |  |
-| Total comptes combinés | 143.477 | 10.767 | 4.917 |  | 108.914 | 112.214 | 22.681 |  |
+| % détenu par Entreprise l’État 2018 Societe pour le Logement Inter-100% mediaire | Chiffre d’affaires 2018 0 | Résultat d’exploitation 2018 0 | net part du Groupe 2018 -277 | propres part du Groupe 2018 740 | financières nettes 2018 0 | d’auto financement 2018 0 | dendes versés 2018 0 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sovafim 100% | 30 | 11 | 7 | 242 | 62 | 20 | 0 |
+| CDR 100% | 0 | -1 | 15 | 57 | -99 | -5 | 0 |
+| SGGP 100% | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total comptes combinés | 440.794 | 34.225 | 14.739 | 243.472 | 149.305 | 60.790 | 9.447 |
+| Neutralisation des sociétés mises -295.613 en équivalence |  | -23.545 | -9.377 | -115.653 | -40.318 | -36.051 |  |
+| Homogénéisation et retraitements +1.312 de combinaison |  | 87 | -445 | -18.905 | 3.227 | -2.058 |  |
+| Élimination intragroupes | -3.106 | 0 | 0 | 0 | 0 | 0 |  |
+| Total comptes combinés | 143.477 | 10.767 | 4.917 | 108.914 | 112.214 | 22.681 |  |
 <!-- /tableau -->
 
 <!-- p. 92 -->

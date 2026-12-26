@@ -4416,10 +4416,10 @@ DÉPENSES D’INTERVENTION
 Les transferts aux collectivités territoriales correspondent d’une part, à la subvention versée à la Polynésie française à hauteur de 2,24 M€ pour ce qui concerne les dépenses liées à l’enseignement professionnel sous statut scolaire (cf. autres coûts synthétiques transversaux) et, d’autre part, aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 10,74 M€. Les transferts aux autres collectivités, à hauteur de 0,87 M€, correspondent à des conventions d’études et à des subventions versées à des GIP, associations et organismes qui apportent localement leur concours à des activités pédagogiques. ACTION n° 04 : Apprentissage
 
 <!-- tableau id=p127-t384 pages=127 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres |  | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 5 898 715 |  | 1 896 303 |  | 7 795 018 |  | 5 499 324 |  | 765 350 |  | 6 264 674 |
-| Crédits de paiement 5 898 715 1 896 303 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 7 795 018 |  | 5 499 324 |  | 765 349 |  | 6 264 673 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres |  | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 5 898 715 |  | 1 896 303 | 7 795 018 | 5 499 324 | 765 350 | 6 264 674 |
+| Crédits de paiement 5 898 715 1 896 303 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 7 795 018 | 5 499 324 | 765 349 | 6 264 673 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -4700,10 +4700,10 @@ DÉPENSES D’INTERVENTION
 Polynésie française : 0,07 M€ (cf. coûts synthétiques transversaux). Les autres dépenses d'intervention (0,70 M€) correspondent, pour l’essentiel à des subventions aux établissements publics à caractère scientifique, culturel et professionnel au titre du pilotage scientifique et pédagogique de sites consacrés à la formation continue des enseignants ainsi qu’à des subventions aux EPLE et aux GIP. ACTION n° 11 : Remplacement
 
 <!-- tableau id=p133-t470 pages=133 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 1 356 704 658 | 0 |  |  |  | 1 356 704 658 |  | 1 335 797 746 |  | 69 618 |  | 1 335 867 364 |
-| Crédits de paiement 1 356 704 658 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 |  | 1 356 704 658 |  | 1 335 797 746 |  | 69 515 |  | 1 335 867 261 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 1 356 704 658 | 0 |  | 1 356 704 658 | 1 335 797 746 | 69 618 | 1 335 867 364 |
+| Crédits de paiement 1 356 704 658 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 1 356 704 658 | 1 335 797 746 | 69 515 | 1 335 867 261 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -4780,10 +4780,10 @@ Ces dépenses correspondent en partie à des mouvements de fongibilité asymétr
 <!-- tableau id=p135-t151 pages=135 -->
 ACTION n° 13 : Personnels en situations diverses
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 53 088 442 | 0 |  |  | 53 088 442 |  | 116 581 841 | 13 456 | 116 595 297 |
-| Crédits de paiement 53 088 442 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 | 53 088 442 |  | 116 581 841 | 13 456 | 116 595 297 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 53 088 442 | 0 |  | 53 088 442 | 116 581 841 | 13 456 | 116 595 297 |
+| Crédits de paiement 53 088 442 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 53 088 442 | 116 581 841 | 13 456 | 116 595 297 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -8360,10 +8360,10 @@ Les restes à payer constatés sur le programme au 31/12/2012 correspondent à u
 <!-- tableau id=p235-t207 pages=235 -->
 ACTION n° 01 : Enseignement pré-élémentaire
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 442 476 299 | 0 |  |  |  | 442 476 299 |  | 392 176 082 |  | 75 |  | 392 176 157 |
-| Crédits de paiement 442 476 299 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 |  | 442 476 299 |  | 392 176 082 |  | 75 |  | 392 176 157 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 442 476 299 | 0 |  | 442 476 299 | 392 176 082 | 75 | 392 176 157 |
+| Crédits de paiement 442 476 299 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 442 476 299 | 392 176 082 | 75 | 392 176 157 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -8379,10 +8379,10 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p235-t476 pages=235 -->
 (Erreurs d’imputation signalées dans « autres coûts synthétiques transversaux») ACTION n° 02 : Enseignement élémentaire
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 1 167 461 342 | 7 000 |  | 1 167 468 342 |  | 1 124 654 947 | 2 899 | 1 124 657 846 |
-| Crédits de paiement 1 167 461 342 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 7 000 | 1 167 468 342 |  | 1 124 654 947 | 2 899 | 1 124 657 846 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 1 167 461 342 | 7 000 |  | 1 167 468 342 | 1 124 654 947 | 2 899 | 1 124 657 846 |
+| Crédits de paiement 1 167 461 342 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 7 000 | 1 167 468 342 | 1 124 654 947 | 2 899 | 1 124 657 846 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT

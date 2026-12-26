@@ -1711,15 +1711,15 @@ Détail des AE consommées par nature d’achat
 <!-- tableau id=p050-t504 pages=50 -->
 Les 10 commandes suivantes représentent 46 % des prestations de conseil engagées par le ministère des Armées en 2024 sur le périmètre de suivi.
 
-|  | DELOITTE CONSEIL SIREN n° 401948245 | DELOITTE CONSEIL SIREN n° 401948245 |
-| --- | --- | --- |
-| Numéro de commande |  | 1200095383 |
-| Montant |  | 4 449 384 € |
-| › Programme |  | 146 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | DELOITTE CONSEIL SIREN n° 401948245 |
+| --- | --- |
+| Numéro de commande | 1200095383 |
+| Montant | 4 449 384 € |
+| › Programme | 146 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p050-t662 pages=50-51 -->
@@ -1745,15 +1745,15 @@ Les 10 commandes suivantes représentent 46 % des prestations de conseil engagé
 <!-- entete-page: PLF Recours aux conseils extérieurs 49 -->
 
 <!-- tableau id=p051-t289 pages=51 -->
-|  | SETEC IPMC SIREN n° 453837841 | SETEC IPMC SIREN n° 453837841 |
-| --- | --- | --- |
-| Numéro de commande |  | 1000178816 |
-| Montant |  | 774 538 € |
-| › Programme |  | 146 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | SETEC IPMC SIREN n° 453837841 |
+| --- | --- |
+| Numéro de commande | 1000178816 |
+| Montant | 774 538 € |
+| › Programme | 146 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p051-t449 pages=51 -->
@@ -1800,15 +1800,15 @@ Les 10 commandes suivantes représentent 46 % des prestations de conseil engagé
 <!-- /tableau -->
 
 <!-- tableau id=p052-t472 pages=52 -->
-|  | SOCIETE ETIENNE LACROIX TOUS ARTIFICES SIREN n° 775580434 | SOCIETE ETIENNE LACROIX TOUS ARTIFICES SIREN n° 775580434 |
-| --- | --- | --- |
-| Numéro de commande |  | 1406508645 |
-| Montant |  | 403 185 € |
-| › Programme |  | 178 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | SOCIETE ETIENNE LACROIX TOUS ARTIFICES SIREN n° 775580434 |
+| --- | --- |
+| Numéro de commande | 1406508645 |
+| Montant | 403 185 € |
+| › Programme | 178 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p052-t633 pages=52 -->
@@ -2526,17 +2526,17 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p071-t142 pages=71 -->
 Détail des AE consommées par nature d’achat
 
-|  | MENJ, MSJOP et MESR : natures d’achat | MENJ, MSJOP et MESR : natures d’achat | AE 2023 | AE 2024 |
-| --- | --- | --- | --- | --- |
-| 38.02.04 |  | Conseil en communication | 847 358 | 247 015 € |
-| 40.01.01 |  | Audit comptable et financier | 121 083 € | 223 476 € |
-| 40.01.02 |  | Conseil en stratégie et organisation | 1 141 211 € | 1 148 326 € |
-| 40.01.03 |  | Conseil en recrutement | 117 605 € | 14 214 € |
-| 40.01.06 |  | Prestation de conseil sur des problématiques métiers | 534 903 € | 222 574 € |
-| 40.01.13 |  | Etude technique métier y compris recherche et développement | 20 000 € | 53 628 € |
-| 40.03.01 |  | Conseil et expertise juridique | 337 358 € | 465 660 € |
-| 45.01.04 |  | Conseil et expertise en assurance | 116 790 € | 49 596 € |
-| TOTAL |  |  | 3 236 308 € | 2 424 490 € |
+|  | MENJ, MSJOP et MESR : natures d’achat | AE 2023 | AE 2024 |
+| --- | --- | --- | --- |
+| 38.02.04 | Conseil en communication | 847 358 | 247 015 € |
+| 40.01.01 | Audit comptable et financier | 121 083 € | 223 476 € |
+| 40.01.02 | Conseil en stratégie et organisation | 1 141 211 € | 1 148 326 € |
+| 40.01.03 | Conseil en recrutement | 117 605 € | 14 214 € |
+| 40.01.06 | Prestation de conseil sur des problématiques métiers | 534 903 € | 222 574 € |
+| 40.01.13 | Etude technique métier y compris recherche et développement | 20 000 € | 53 628 € |
+| 40.03.01 | Conseil et expertise juridique | 337 358 € | 465 660 € |
+| 45.01.04 | Conseil et expertise en assurance | 116 790 € | 49 596 € |
+| TOTAL |  | 3 236 308 € | 2 424 490 € |
 <!-- /tableau -->
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
@@ -3178,15 +3178,15 @@ Les 10 commandes suivantes représentent 58 % des prestations de conseil engagé
 <!-- /tableau -->
 
 <!-- tableau id=p087-t590 pages=87 -->
-|  | CABINET CLEMENT ET ASSOCIES SIREN n°388125924 | CABINET CLEMENT ET ASSOCIES SIREN n°388125924 |
-| --- | --- | --- |
-| Numéro de commande |  | 1200095417 |
-| Montant |  | 1 264 860 € |
-| › Programme |  | 216 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | CABINET CLEMENT ET ASSOCIES SIREN n°388125924 |
+| --- | --- |
+| Numéro de commande | 1200095417 |
+| Montant | 1 264 860 € |
+| › Programme | 216 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -3248,15 +3248,15 @@ Les 10 commandes suivantes représentent 58 % des prestations de conseil engagé
 <!-- entete-page: PLF Recours aux conseils extérieurs 87 -->
 
 <!-- tableau id=p089-t289 pages=89 -->
-|  | CHAPSVISION SIREN n°851035329 | CHAPSVISION SIREN n°851035329 |
-| --- | --- | --- |
-| Numéro de commande |  | 1000157066 |
-| Montant |  | 500 000 € |
-| › Programme |  | 176 |
-| › Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | CHAPSVISION SIREN n°851035329 |
+| --- | --- |
+| Numéro de commande | 1000157066 |
+| Montant | 500 000 € |
+| › Programme | 176 |
+| › Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p089-t450 pages=89 -->
@@ -3271,15 +3271,15 @@ Les 10 commandes suivantes représentent 58 % des prestations de conseil engagé
 <!-- /tableau -->
 
 <!-- tableau id=p089-t648 pages=89 -->
-|  | SUNERIS SOLUTION SIREN n° 811818848 | SUNERIS SOLUTION SIREN n° 811818848 |
-| --- | --- | --- |
-| Numéro de commande |  | 1406692404 |
-| Montant |  | 309 975 € |
-| › Programme |  | 176 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | SUNERIS SOLUTION SIREN n° 811818848 |
+| --- | --- |
+| Numéro de commande | 1406692404 |
+| Montant | 309 975 € |
+| › Programme | 176 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- p. 90 -->

@@ -1321,16 +1321,16 @@ L’estimation des restes à payer au 31/12/2024 est faite via une moyenne histo
 <!-- tableau id=p044-t213 pages=44 -->
 21 – Adaptation des filières à l'évolution des marchés
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 251 564 254 | 252 169 648 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 780 000 | 3 780 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 70 000 | 70 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 3 710 000 | 3 710 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 247 784 254 | 248 389 648 | 0 |  | 0 |
-| › Transferts aux entreprises | 244 984 254 | 245 589 648 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 800 000 | 2 800 000 | 0 |  | 0 |
-| Total | 251 564 254 | 252 169 648 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 251 564 254 | 252 169 648 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 780 000 | 3 780 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 70 000 | 70 000 | 0 | 0 |
+| › Subventions pour charges de service public | 3 710 000 | 3 710 000 | 0 | 0 |
+| › Dépenses d’intervention | 247 784 254 | 248 389 648 | 0 | 0 |
+| › Transferts aux entreprises | 244 984 254 | 245 589 648 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 800 000 | 2 800 000 | 0 | 0 |
+| Total | 251 564 254 | 252 169 648 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour finalité, à travers diverses formes d’interventions en faveur des opérateurs des filières agricoles et agroalimentaires, d’agir sur l’offre française en favorisant son adéquation avec la demande formulée sur les marchés. Elle permet de renforcer la structuration des filières, d’organiser et d’optimiser la mise en marché des produits et d’améliorer leurs conditions de production, de transformation et de commercialisation selon cinq axes :
@@ -1581,17 +1581,17 @@ Dans le cadre de la nouvelle programmation PAC 2023-2027, les mesures non surfac
 <!-- tableau id=p050-t523 pages=50 -->
 24 – Gestion équilibrée et durable des territoires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 520 671 551 | 519 431 876 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 325 086 | 1 325 086 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 325 086 | 1 325 086 | 0 |  | 0 |
-| › Dépenses d’investissement | 1 798 332 | 3 700 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 1 798 332 | 3 700 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 517 548 133 | 514 406 790 | 0 |  | 0 |
-| › Transferts aux entreprises | 501 641 275 | 498 499 932 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 15 906 858 | 15 906 858 | 0 |  | 0 |
-| Total | 520 671 551 | 519 431 876 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 520 671 551 | 519 431 876 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 325 086 | 1 325 086 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 325 086 | 1 325 086 | 0 | 0 |
+| › Dépenses d’investissement | 1 798 332 | 3 700 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 1 798 332 | 3 700 000 | 0 | 0 |
+| › Dépenses d’intervention | 517 548 133 | 514 406 790 | 0 | 0 |
+| › Transferts aux entreprises | 501 641 275 | 498 499 932 | 0 | 0 |
+| › Transferts aux autres collectivités | 15 906 858 | 15 906 858 | 0 | 0 |
+| Total | 520 671 551 | 519 431 876 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action vise à favoriser l’attractivité et la durabilité des territoires ruraux. Cela passe par le maintien de la population (notamment agricole) sur ces territoires, l’amélioration des pratiques agricoles respectueuses de l’environnement, le développement de l’emploi, la diversification des activités et l’identification et la valorisation de pratiques innovantes. Les collectivités territoriales, de nombreuses associations ainsi que les syndicats et organisations professionnelles agricoles participent, en particulier au niveau local, à la mise en œuvre de cette action aux côtés de l’État. Cette action s’articule autour des enjeux suivants :
@@ -1768,19 +1768,19 @@ Le coût de la mesure est compensé intégralement, à la MSA et à l’UNEDIC a
 <!-- tableau id=p057-t172 pages=57 -->
 26 – Gestion durable de la forêt et développement de la filière bois
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 295 431 309 | 303 803 814 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 195 794 651 | 195 794 651 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 278 766 | 278 766 | 0 |  | 0 |
-| › Subventions pour charges de service public | 195 515 885 | 195 515 885 | 0 |  | 0 |
-| › Dépenses d’investissement | 8 317 000 | 9 400 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 8 317 000 | 9 400 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 91 319 658 | 98 609 163 | 0 |  | 0 |
-| › Transferts aux entreprises | 17 048 650 | 23 068 637 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 66 428 143 | 67 666 643 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 7 842 865 | 7 873 883 | 0 |  | 0 |
-| Total | 295 431 309 | 303 803 814 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 295 431 309 | 303 803 814 | 0 | 0 |
+| › Dépenses de fonctionnement | 195 794 651 | 195 794 651 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 278 766 | 278 766 | 0 | 0 |
+| › Subventions pour charges de service public | 195 515 885 | 195 515 885 | 0 | 0 |
+| › Dépenses d’investissement | 8 317 000 | 9 400 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 8 317 000 | 9 400 000 | 0 | 0 |
+| › Dépenses d’intervention | 91 319 658 | 98 609 163 | 0 | 0 |
+| › Transferts aux entreprises | 17 048 650 | 23 068 637 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 66 428 143 | 67 666 643 | 0 | 0 |
+| › Transferts aux autres collectivités | 7 842 865 | 7 873 883 | 0 | 0 |
+| Total | 295 431 309 | 303 803 814 | 0 | 0 |
 <!-- /tableau -->
 
 La forêt, qui couvre 31 % (17 Mha) du territoire métropolitain et 93 % (8 Mha) du territoire dans les départements d’Outre-mer (DOM), est un milieu diversifié et complexe. La loi d’avenir pour l’agriculture, l’alimentation et la forêt a redéfini pour 10 ans (2016-2026) la politique forestière dans le cadre du programme national de la forêt et du bois (PNFB), lequel tient compte de la multifonctionnalité de la forêt comme axe structurant de la stratégie forestière nationale, dont l’objectif principal est d’accroître, à l’horizon 2026, la récolte de bois à travers un ensemble de mesures. Pour accélérer le développement de la filière forêt-bois porté par le PNFB, le gouvernement complète son engagement par un plan d’action interministériel lancé en septembre 2018. Ce plan vise à développer durablement la ressource forestière et la compétitivité de la filière au service de l’emploi dans les territoires et d’une économie décarbonée. La politique forestière doit également s’articuler avec les politiques économique, climatique, énergétique, environnementale et sociale du gouvernement sachant que la forêt fournit une ressource en bois qui est à la base d’une filière industrielle et qu’elle est également utilisée comme énergie renouvelable. Mobiliser et transformer davantage de bois en France dans le cadre d’une filière économique structurée est l’objectif prioritaire de la politique forestière.
@@ -1931,17 +1931,17 @@ Ces crédits permettent également de financer des études et des actions destin
 <!-- tableau id=p062-t471 pages=62 -->
 27 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 492 838 807 | 492 838 807 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 438 318 069 | 438 318 069 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 139 900 000 | 139 900 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 298 418 069 | 298 418 069 | 0 |  | 0 |
-| › Dépenses d’investissement | 54 225 258 | 54 225 258 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 54 225 258 | 54 225 258 | 0 |  | 0 |
-| › Dépenses d’intervention | 295 480 | 295 480 | 0 |  | 0 |
-| › Transferts aux entreprises | 295 480 | 295 480 | 0 |  | 0 |
-| Total | 492 838 807 | 492 838 807 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 492 838 807 | 492 838 807 | 0 | 0 |
+| › Dépenses de fonctionnement | 438 318 069 | 438 318 069 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 139 900 000 | 139 900 000 | 0 | 0 |
+| › Subventions pour charges de service public | 298 418 069 | 298 418 069 | 0 | 0 |
+| › Dépenses d’investissement | 54 225 258 | 54 225 258 | 0 | 0 |
+| › Subventions pour charges d'investissement | 54 225 258 | 54 225 258 | 0 | 0 |
+| › Dépenses d’intervention | 295 480 | 295 480 | 0 | 0 |
+| › Transferts aux entreprises | 295 480 | 295 480 | 0 | 0 |
+| Total | 492 838 807 | 492 838 807 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les moyens de fonctionnement des opérateurs chargés de la mise en œuvre, pour le compte de l’État et de l’Union européenne, des actions en faveur des entreprises agricoles et agroalimentaires, ainsi que de l’Office de développement agricole et rural corse (ODARC). Il s’agit de :
@@ -4321,18 +4321,18 @@ Pour 0,12 M€, les crédits de cette ligne correspondent à des transferts au t
 <!-- tableau id=p133-t210 pages=133 -->
 04 – Actions transversales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 126 086 557 | 118 632 564 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 101 759 908 | 108 039 993 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 24 046 775 | 30 326 860 | 0 |  | 0 |
-| › Subventions pour charges de service public | 77 713 133 | 77 713 133 | 0 |  | 0 |
-| › Dépenses d’investissement | 20 500 000 | 6 860 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 18 500 000 | 4 860 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 2 000 000 | 2 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 826 649 | 3 732 571 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 826 649 | 3 732 571 | 0 |  | 0 |
-| Total | 126 086 557 | 118 632 564 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 126 086 557 | 118 632 564 | 0 | 0 |
+| › Dépenses de fonctionnement | 101 759 908 | 108 039 993 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 24 046 775 | 30 326 860 | 0 | 0 |
+| › Subventions pour charges de service public | 77 713 133 | 77 713 133 | 0 | 0 |
+| › Dépenses d’investissement | 20 500 000 | 6 860 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 18 500 000 | 4 860 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 2 000 000 | 2 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 3 826 649 | 3 732 571 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 826 649 | 3 732 571 | 0 | 0 |
+| Total | 126 086 557 | 118 632 564 | 0 | 0 |
 <!-- /tableau -->
 
 ##### DÉPENSES DE FONCTIONNEMENT AE = 101 759 908 € CP = 108 039 993 €
@@ -4471,17 +4471,17 @@ Le MASA a délégué à FranceAgriMer la gestion du SPE au travers du décret n�
 <!-- tableau id=p138-t172 pages=138 -->
 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 897 853 | 897 853 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 897 853 | 897 853 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 897 853 | 897 853 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 358 779 499 | 358 779 499 | 0 |  | 0 |
-| › Dépenses de personnel | 358 779 499 | 358 779 499 | 0 |  | 0 |
-| › Rémunérations d’activité | 233 929 416 | 233 929 416 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 122 349 580 | 122 349 580 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 500 503 | 2 500 503 | 0 |  | 0 |
-| Total | 359 677 352 | 359 677 352 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 897 853 | 897 853 | 0 | 0 |
+| › Dépenses de fonctionnement | 897 853 | 897 853 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 897 853 | 897 853 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 358 779 499 | 358 779 499 | 0 | 0 |
+| › Dépenses de personnel | 358 779 499 | 358 779 499 | 0 | 0 |
+| › Rémunérations d’activité | 233 929 416 | 233 929 416 | 0 | 0 |
+| › Cotisations et contributions sociales | 122 349 580 | 122 349 580 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 500 503 | 2 500 503 | 0 | 0 |
+| Total | 359 677 352 | 359 677 352 | 0 | 0 |
 <!-- /tableau -->
 
 DÉPENSES DE FONCTIONNEMENT : AE = 897 853 € CP = 897 853 € Action sanitaire et sociale des services de l’alimentation

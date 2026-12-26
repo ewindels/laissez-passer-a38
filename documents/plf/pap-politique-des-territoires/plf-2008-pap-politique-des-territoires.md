@@ -80,11 +80,11 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Aménagement du territoire |  | Ministre de l’écologie, du développement et de l’aménagement durables | 287 516 000 |  | 377 516 000 | 148 |  |
-| Interventions territoriales de l’État |  | Services du Premier ministre |  | 69 063 411 | 42 929 709 |  |  |
-| Totaux |  |  |  | 356 579 411 | 420 445 709 |  | 148 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Aménagement du territoire | Ministre de l’écologie, du développement et de l’aménagement durables | 287 516 000 |  | 377 516 000 | 148 |  |
+| Interventions territoriales de l’État | Services du Premier ministre |  | 69 063 411 | 42 929 709 |  |  |
+| Totaux |  |  | 356 579 411 | 420 445 709 |  | 148 |
 <!-- /tableau -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois

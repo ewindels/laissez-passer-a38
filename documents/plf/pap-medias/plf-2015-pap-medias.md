@@ -768,9 +768,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p032-t170 pages=32 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 73 918 897 |  | 266 716 449 | 261 884 653 |  | 71 418 295 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 73 918 897 |  | 266 716 449 | 261 884 653 | 71 418 295 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -1694,15 +1694,15 @@ L’État intervient également par des actions de financement direct. Lorsqu'el
 Ces crédits, qui sont intégrés au sein de la sous-action 3 “ Développement de la lecture et des collections ”, correspondent principalement aux prévisions de dépenses liées : - à la participation du programme au Salon du livre et de la presse  jeunesse de Seine Saint Denis à Montreuil ; - à la réalisation du rapport annuel de synthèse de l'activité des bibliothèques municipales à partir des statistiques résultant de l’enquête annuelle auprès de ces établissements ; - à la contribution du programme à l’opération nationale “ Premières Pages ” ; - à la campagne d’information sur les livres indisponibles ; - à la participation du programme au Salon du livre. Subventions pour charge de service public (224 M€ en AE et 214 M€ en CP)
 
 <!-- tableau id=p063-t522 pages=63 -->
-|  | AE | AE | CP |
-| --- | --- | --- | --- |
-| BnF |  | 206 828 041 | 206 828 041 |
-| dont fonctionnement |  | 188 828 041 | 187 998 527 |
-| dont investissement et acquisitions |  | 18 000 000 | 18 000 000 |
-| Bpi |  | 7 055 812 | 7 055 812 |
-| dont fonctionnement |  | 6 776 708 | 6 776 708 |
-| dont investissement |  | 10 375 812 | 375 812 |
-| Total |  | 223 980 561 | 213 980 561 |
+|  | AE | CP |
+| --- | --- | --- |
+| BnF | 206 828 041 | 206 828 041 |
+| dont fonctionnement | 188 828 041 | 187 998 527 |
+| dont investissement et acquisitions | 18 000 000 | 18 000 000 |
+| Bpi | 7 055 812 | 7 055 812 |
+| dont fonctionnement | 6 776 708 | 6 776 708 |
+| dont investissement | 10 375 812 | 375 812 |
+| Total | 223 980 561 | 213 980 561 |
 <!-- /tableau -->
 
 Les crédits de fonctionnement et d'investissement concernant la Bibliothèque nationale de France (BnF) sont intégrés au sein de la sous-action 1 “ Bibliothèque nationale de France ”. Les crédits de fonctionnement et d'investissement concernant la Bibliothèque publique d’information (Bpi) sont intégrés à la sous-action 3 “ Développement de la lecture et des collections ”. Depuis 2011, la subvention d’investissement intègre 25 812 € de crédits recherche tandis que la subvention de fonctionnement comprend un montant de 180 k € lié à la re-facturation des charges locatives par le CNAC GP. Pour retrouver le détail des subventions des opérateurs, il convient de se reporter à la partie “ Opérateurs ”.
@@ -2231,15 +2231,15 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p081-t339 pages=81 unite="(En milliers d’euros)" -->
 Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination |  | Personnel | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total CONSOLIDATION DES EMPLOIS |  | 3 970 DE L’OPÉRATEUR |  |  |  | 5 509 |  |  | 25 965 |  | 2 780 | 38 224 |
-|  |  |  | Réalisation |  | 2013 | (1) | LFI 2014 (2) |  |  |  | PLF 2015 |  |
-|  |  |  | ETP |  | ETPT |  |  | ETP | ETPT |  | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  |  |  | 49 |  |  |  | 50 | 50 |  | 50 |  |
-| › - sous plafond |  |  |  | 49 |  |  |  | 50 | 50 |  | 50 |  |
-| Autres emplois en fonction dans l’opérateur | : |  |  |  |  | 13 |  |  | 16 |  | 16 |  |
-| › - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 13 |  |  | 16 |  | 16 |  |
+| Destination |  | Personnel | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total CONSOLIDATION DES EMPLOIS |  | 3 970 DE L’OPÉRATEUR |  |  |  | 5 509 |  |  | 25 965 | 2 780 | 38 224 |
+|  |  |  | Réalisation |  | 2013 | (1) | LFI 2014 (2) |  |  | PLF 2015 |  |
+|  |  |  | ETP |  | ETPT |  |  | ETP | ETPT | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  |  |  | 49 |  |  |  | 50 | 50 | 50 |  |
+| › - sous plafond |  |  |  | 49 |  |  |  | 50 | 50 | 50 |  |
+| Autres emplois en fonction dans l’opérateur | : |  |  |  |  | 13 |  |  | 16 | 16 |  |
+| › - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 13 |  |  | 16 | 16 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) LFI ou LFR le cas échéant. Le plafond d’emplois notifié en LFI 2014 sera reconduit au PLF 2015. CNC - CENTRE NATIONAL DU CINÉMA ET DE L’IMAGE ANIMÉE

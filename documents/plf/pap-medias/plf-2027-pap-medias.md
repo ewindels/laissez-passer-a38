@@ -862,14 +862,14 @@ Le montant des AE 2027 devant donner lieu à des paiements sur les années ulté
 <!-- tableau id=p038-t213 pages=38 -->
 01 – Relations financières avec l'AFP
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 147 510 736 | 147 510 736 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 23 427 138 | 23 427 138 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 23 427 138 | 23 427 138 | 0 |  | 0 |
-| › Dépenses d’intervention | 124 083 598 | 124 083 598 | 0 |  | 0 |
-| › Transferts aux entreprises | 124 083 598 | 124 083 598 | 0 |  | 0 |
-| Total | 147 510 736 | 147 510 736 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 147 510 736 | 147 510 736 | 0 | 0 |
+| › Dépenses de fonctionnement | 23 427 138 | 23 427 138 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 23 427 138 | 23 427 138 | 0 | 0 |
+| › Dépenses d’intervention | 124 083 598 | 124 083 598 | 0 | 0 |
+| › Transferts aux entreprises | 124 083 598 | 124 083 598 | 0 | 0 |
+| Total | 147 510 736 | 147 510 736 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action présente les relations financières entre l’État et l’Agence France-Presse (AFP). Le versement fait à l’AFP à ce titre distingue, d’une part, le paiement des abonnements commerciaux de l’État (régis par une convention d’abonnements signée en septembre 2015 et renouvelée en 2026) et, d’autre part, la compensation des missions d’intérêt général (MIG) de l’Agence, prévues par la loi du 13 janvier 1957 portant statut de l’AFP et qui sont traduites dans le contrat d’objectifs et de moyens entre l’État et l’AFP couvrant la période 2024-2028. Le montant total présenté dans le projet de loi de finances initiale pour 2027 est augmenté de +0,3 M€ par rapport à la LFI 2026, soit 147,5 M€ dont 124,1 M€ au titre de la compensation des MIG (+0,1 M€) et 23,4 M€ pour le paiement des abonnements (+0,2 M€). Ces montants sont conformes à la trajectoire prévue dans le contrat d’objectifs et de moyens (COM) 2024-2028.
@@ -1089,14 +1089,14 @@ En 2025, 147 structures ont obtenu une subvention. La dotation du fonds pour 202
 <!-- tableau id=p046-t172 pages=46 -->
 06 – Soutien à l'expression radiophonique locale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 35 307 957 | 35 307 957 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 126 994 | 126 994 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 126 994 | 126 994 | 0 |  | 0 |
-| › Dépenses d’intervention | 35 180 963 | 35 180 963 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 35 180 963 | 35 180 963 | 0 |  | 0 |
-| Total | 35 307 957 | 35 307 957 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 35 307 957 | 35 307 957 | 0 | 0 |
+| › Dépenses de fonctionnement | 126 994 | 126 994 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 126 994 | 126 994 | 0 | 0 |
+| › Dépenses d’intervention | 35 180 963 | 35 180 963 | 0 | 0 |
+| › Transferts aux autres collectivités | 35 180 963 | 35 180 963 | 0 | 0 |
+| Total | 35 307 957 | 35 307 957 | 0 | 0 |
 <!-- /tableau -->
 
 L’action « Soutien à l’expression radiophonique locale » couvre le financement de l’aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication. Cette aide publique est versée dans le cadre du Fonds de soutien à l’expression radiophonique locale (FSER) dans le but de soutenir le secteur radiophonique local associatif, garant de l’expression du pluralisme et de la communication de proximité. Elle est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d’affaires total. Chaque année, plus de 750 radios associatives bénéficient de l’aide du FSER (764 en 2025), qui représente en moyenne 49 % de leurs ressources.
@@ -1684,18 +1684,18 @@ Les CP 2027 demandés sur AE nouvelles s’établissent ainsi à 333,19 M€ sur
 <!-- tableau id=p068-t213 pages=68 -->
 01 – Livre et lecture
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 317 139 713 | 328 714 846 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 261 538 176 | 261 538 176 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 15 290 294 | 15 290 294 | 0 |  | 0 |
-| › Subventions pour charges de service public | 246 247 882 | 246 247 882 | 0 |  | 0 |
-| › Dépenses d’investissement | 37 367 012 | 48 942 145 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 0 | 6 410 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 37 367 012 | 42 532 145 | 0 |  | 0 |
-| › Dépenses d’intervention | 18 234 525 | 18 234 525 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 18 234 525 | 18 234 525 | 0 |  | 0 |
-| Total | 317 139 713 | 328 714 846 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 317 139 713 | 328 714 846 | 0 | 0 |
+| › Dépenses de fonctionnement | 261 538 176 | 261 538 176 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 15 290 294 | 15 290 294 | 0 | 0 |
+| › Subventions pour charges de service public | 246 247 882 | 246 247 882 | 0 | 0 |
+| › Dépenses d’investissement | 37 367 012 | 48 942 145 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 0 | 6 410 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 37 367 012 | 42 532 145 | 0 | 0 |
+| › Dépenses d’intervention | 18 234 525 | 18 234 525 | 0 | 0 |
+| › Transferts aux autres collectivités | 18 234 525 | 18 234 525 | 0 | 0 |
+| Total | 317 139 713 | 328 714 846 | 0 | 0 |
 <!-- /tableau -->
 
 La politique de l’État en matière de livre et de lecture vise à soutenir l’ensemble des acteurs de la « chaîne du livre », en veillant spécialement à concilier le respect du droit des créateurs et la diffusion la plus large des œuvres, notamment à travers les services proposés par les bibliothèques. C’est de l’harmonie de ces relations interprofessionnelles que dépendent pour une large part la vitalité de la création littéraire, la santé économique du secteur de l’édition et le renouvellement du lectorat et des usages en bibliothèque. L’objectif final visé est ainsi de favoriser la diversité artistique et éditoriale et de contribuer à une plus grande diffusion des pratiques de lecture et du savoir.
@@ -1856,15 +1856,15 @@ Ces crédits ont principalement vocation à : ·- favoriser le maintien et le d�
 <!-- tableau id=p074-t172 pages=74 -->
 02 – Industries culturelles
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 21 481 557 | 21 481 557 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 19 837 400 | 19 837 400 | 0 |  | 0 |
-| › Subventions pour charges de service public | 19 837 400 | 19 837 400 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 644 157 | 1 644 157 | 0 |  | 0 |
-| › Transferts aux entreprises | 1 098 843 | 1 098 843 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 545 314 | 545 314 | 0 |  | 0 |
-| Total | 21 481 557 | 21 481 557 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 21 481 557 | 21 481 557 | 0 | 0 |
+| › Dépenses de fonctionnement | 19 837 400 | 19 837 400 | 0 | 0 |
+| › Subventions pour charges de service public | 19 837 400 | 19 837 400 | 0 | 0 |
+| › Dépenses d’intervention | 1 644 157 | 1 644 157 | 0 | 0 |
+| › Transferts aux entreprises | 1 098 843 | 1 098 843 | 0 | 0 |
+| › Transferts aux autres collectivités | 545 314 | 545 314 | 0 | 0 |
+| Total | 21 481 557 | 21 481 557 | 0 | 0 |
 <!-- /tableau -->
 
 L’action « Industries culturelles » soutient les politiques transversales en faveur du développement des industries culturelles et créatives, et de la diversité et du renouvellement de la création, dans un contexte où toutes les industries de contenu (livre, musique, cinéma et audiovisuel) ont vu leur modèle fortement remis en cause par la transition numérique et ont subi à des degrés divers l’impact de la crise sanitaire.

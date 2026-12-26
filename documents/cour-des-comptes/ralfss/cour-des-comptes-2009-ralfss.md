@@ -657,25 +657,25 @@ Données issues des tableaux d’équilibre
 <!-- tableau id=p027-t203 pages=27 -->
 En M€
 
-|  | Tableaux d'équilibre réalisés | Tableaux d'équilibre réalisés › 2007 | Tableaux d'équilibre réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel 2008 (LFSS 2009) | Tableau d'équilibre prévisionnel 2008 (LFSS 2009) | Ecart réalisation / prévision | Ecart réalisation / prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHARGES NETTES |  | 149 049 | 145 175 |  | -3 874 |  | -2,6% |  | 154 967 |  | -9 792 |
-| › Prestations |  | 128 130 | 132 817 |  | 4 688 |  | 3,7% |  | 132 888 |  | -71 |
-| › Transferts entre organismes |  | 14 096 | 4 791 |  | -9 305 |  | -66,0% |  | 15 124 |  | -10 333 |
-| › Charges financières |  | 255 | 367 |  | 112 |  | 44% |  | 383 |  | -16 |
-| › Charges de gestion courante |  | 4 984 | 5 776 |  | 792 |  | 15,9% |  | 4 989 |  | 787 |
-| › Autres charges |  | 1 585 | 1 422 |  | -163 |  | -10,3% |  | 1 582 |  | -160 |
-| PRODUITS NETS |  | 144 420 | 140 726 |  | -3 694 |  | -2,6% |  | 150 766 |  | -10 040 |
-| › Cotisations effectives |  | 64 606 | 66 033 |  | 1 427 |  | 2,2% |  | 66 830 |  | -797 |
-| › Cotisations prises en charge par l’État |  | 1 611 | 1 776 |  | 165 |  | 10,2% |  | 1 717 |  | 60 |
-| › Cotisations prises en charge par la sécurité sociale |  | 160 | 1 383 |  | 1 223 | ns |  |  | 136 |  | 1 247 |
-| › CSG |  | 49 793 | 52 208 |  | 2 415 |  | 4,8% |  | 52 097 |  | 111 |
-| › ITAF |  | 13 359 | 14 608 |  | 1 248 |  | 9,3% |  | 14 612 |  | -5 |
-| › Contributions publiques |  | 398 | 373 |  | -25 |  | -6,2% |  | 398 |  | -25 |
-| › Transferts entre organismes |  | 11 930 | 1 677 |  | -10 253 |  | -85,9% |  | 12 725 |  | -11 047 |
-| › Produits financiers |  | 10 | 7 |  | -3 |  | -26,4% |  | 0 |  | 7 |
-| › Autres produits |  | 2 553 | 2 661 |  | 107 |  | 4,2% |  | 2 251 |  | 410 |
-| SOLDE |  | -4 629 | -4 449 |  | 181 |  | -3,9% |  | -4 202 |  | -247 |
+|  | Tableaux d'équilibre réalisés | Tableaux d'équilibre réalisés › 2007 | Tableaux d'équilibre réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel 2008 (LFSS 2009) | Ecart réalisation / prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES |  | 149 049 | 145 175 |  | -3 874 |  | -2,6% | 154 967 | -9 792 |
+| › Prestations |  | 128 130 | 132 817 |  | 4 688 |  | 3,7% | 132 888 | -71 |
+| › Transferts entre organismes |  | 14 096 | 4 791 |  | -9 305 |  | -66,0% | 15 124 | -10 333 |
+| › Charges financières |  | 255 | 367 |  | 112 |  | 44% | 383 | -16 |
+| › Charges de gestion courante |  | 4 984 | 5 776 |  | 792 |  | 15,9% | 4 989 | 787 |
+| › Autres charges |  | 1 585 | 1 422 |  | -163 |  | -10,3% | 1 582 | -160 |
+| PRODUITS NETS |  | 144 420 | 140 726 |  | -3 694 |  | -2,6% | 150 766 | -10 040 |
+| › Cotisations effectives |  | 64 606 | 66 033 |  | 1 427 |  | 2,2% | 66 830 | -797 |
+| › Cotisations prises en charge par l’État |  | 1 611 | 1 776 |  | 165 |  | 10,2% | 1 717 | 60 |
+| › Cotisations prises en charge par la sécurité sociale |  | 160 | 1 383 |  | 1 223 | ns |  | 136 | 1 247 |
+| › CSG |  | 49 793 | 52 208 |  | 2 415 |  | 4,8% | 52 097 | 111 |
+| › ITAF |  | 13 359 | 14 608 |  | 1 248 |  | 9,3% | 14 612 | -5 |
+| › Contributions publiques |  | 398 | 373 |  | -25 |  | -6,2% | 398 | -25 |
+| › Transferts entre organismes |  | 11 930 | 1 677 |  | -10 253 |  | -85,9% | 12 725 | -11 047 |
+| › Produits financiers |  | 10 | 7 |  | -3 |  | -26,4% | 0 | 7 |
+| › Autres produits |  | 2 553 | 2 661 |  | 107 |  | 4,2% | 2 251 | 410 |
+| SOLDE |  | -4 629 | -4 449 |  | 181 |  | -3,9% | -4 202 | -247 |
 <!-- /tableau -->
 
 Source :   Cour des comptes, à partir des données de la DSS

@@ -526,16 +526,16 @@ Au total, la fongibilité asymétrique opérée sur le programme 143 s’élève
 <!-- tableau id=p025-t434 pages=25 -->
 Tableau n° 2 : Exécution budgétaire en AE/CP
 
-| Programmes | Programmes | Programmes | LFI | Autorisations d’engagement (AE) en M€ › LFI | Autorisations d’engagement (AE) en M€ › Crédits › disponibles (a) | Autorisations d’engagement (AE) en M€ › Crédits › consommés (b) |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | n°140 | 1er degré public |  | 23 654,49 | 23 657,21 | 23 587,83 |
-|  | n°141 | 2nd degré public |  | 34 086,64 | 34 107,21 | 33 976,76 |
-|  | n°230 | Vie de l'élève |  | 6 422,56 | 6 411,26 | 6 384,40 |
-|  | n°139 | Enseignement privé |  | 7 764,82 | 7 779,46 | 7 767,33 |
-|  | n°214 | Soutien |  | 2 624,59 | 3 168,69 | 2 800,88 |
-|  | Sous-total MENJS |  |  | 74 553,10 | 75 123,84 | 74 517,21 |
-|  | n°143 | Enseignement agricole |  | 1 483,61 | 1 497,98 | 1 488,29 |
-|  | Mission Enseignement scolaire |  |  | 76 036,71 | 76 621,82 | 76 005,50 |
+| Programmes | Programmes | LFI | Autorisations d’engagement (AE) en M€ › LFI | Autorisations d’engagement (AE) en M€ › Crédits › disponibles (a) | Autorisations d’engagement (AE) en M€ › Crédits › consommés (b) |
+| --- | --- | --- | --- | --- | --- |
+| n°140 | 1er degré public |  | 23 654,49 | 23 657,21 | 23 587,83 |
+| n°141 | 2nd degré public |  | 34 086,64 | 34 107,21 | 33 976,76 |
+| n°230 | Vie de l'élève |  | 6 422,56 | 6 411,26 | 6 384,40 |
+| n°139 | Enseignement privé |  | 7 764,82 | 7 779,46 | 7 767,33 |
+| n°214 | Soutien |  | 2 624,59 | 3 168,69 | 2 800,88 |
+| Sous-total MENJS |  |  | 74 553,10 | 75 123,84 | 74 517,21 |
+| n°143 | Enseignement agricole |  | 1 483,61 | 1 497,98 | 1 488,29 |
+| Mission Enseignement scolaire |  |  | 76 036,71 | 76 621,82 | 76 005,50 |
 <!-- /tableau -->
 
 [^19]: 19 Ce mouvement récurrent est opéré au profit des établissements privés du temps plein pour leur permettre de recruter des personnels enseignants et documentalistes à temps incomplet et remplacer des enseignants contractuels absents.
@@ -544,16 +544,16 @@ Tableau n° 2 : Exécution budgétaire en AE/CP
 <!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t166 pages=26 -->
-| Programmes | Programmes | Programmes | LFI | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits › disponibles (a) | Crédits de paiement (CP) en M€ › Crédits › consommés (b) |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | n°140 | 1er degré public |  | 23 654,49 | 23 657,80 | 23 587,64 |
-|  | n°141 | 2nd degré public |  | 34 086,64 | 34 107,49 | 33 976,28 |
-|  | n°230 | Vie de l'élève |  | 6 422,56 | 6 412,70 | 6 384,09 |
-|  | n°139 | Enseignement privé |  | 7 764,82 | 7 779,51 | 7 767,18 |
-|  | n°214 | Soutien |  | 2 492,81 | 2 829,27 | 2 701,16 |
-|  | Sous-total MENJS |  |  | 74 421,32 | 74 786,76 | 74 416,35 |
-|  | n°143 | Enseignement agricole |  | 1 483,61 | 1 499,47 | 1 481,45 |
-|  | Mission Enseignement scolaire |  |  | 75 904,93 | 76 286,22 | 75 897,80 |
+| Programmes | Programmes | LFI | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits › disponibles (a) | Crédits de paiement (CP) en M€ › Crédits › consommés (b) |
+| --- | --- | --- | --- | --- | --- |
+| n°140 | 1er degré public |  | 23 654,49 | 23 657,80 | 23 587,64 |
+| n°141 | 2nd degré public |  | 34 086,64 | 34 107,49 | 33 976,28 |
+| n°230 | Vie de l'élève |  | 6 422,56 | 6 412,70 | 6 384,09 |
+| n°139 | Enseignement privé |  | 7 764,82 | 7 779,51 | 7 767,18 |
+| n°214 | Soutien |  | 2 492,81 | 2 829,27 | 2 701,16 |
+| Sous-total MENJS |  |  | 74 421,32 | 74 786,76 | 74 416,35 |
+| n°143 | Enseignement agricole |  | 1 483,61 | 1 499,47 | 1 481,45 |
+| Mission Enseignement scolaire |  |  | 75 904,93 | 76 286,22 | 75 897,80 |
 <!-- /tableau -->
 
 (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits (b) Dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements Source : LFI 2021 et Chorus
@@ -585,16 +585,16 @@ Source : Chorus
 <!-- tableau id=p028-t477 pages=28 -->
 Tableau n° 3 : Évolution des dépenses entre 2020 et 2021
 
-| Programmes | Programmes | Programmes | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2020 | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 140 | 1er degré public | 23 126,99 | 23 657,21 | 2,3% | 23 101,84 | 23 587,83 | 2,1% |
-|  | 141 | 2nd degré public | 33 567,02 | 34 107,21 | 1,6% | 33 451,61 | 33 976,76 | 1,6% |
-|  | 230 | Vie de l'élève | 6 073,07 | 6 411,26 | 5,6% | 6 042,33 | 6 384,40 | 5,7% |
-|  | 139 | Ens. privé | 7 732,46 | 7 779,46 | 0,6% | 7 721,64 | 7 767,33 | 0,6% |
-|  | 214 | Soutien | 2 484,40 | 3 168,69 | 27,5% | 2 238,06 | 2 800,88 | 25,1% |
-|  | s/total MENJS |  | 72 983,94 | 75 123,84 | 2,9% | 72 555,48 | 74 517,21 | 2,7% |
-|  | 143 | Ens. agricole | 1 470,74 | 1 497,98 | 1,9% | 1 464,99 | 1 488,29 | 1,6% |
-|  | Total mission |  | 74 454,68 | 76 621,82 | 2,9% | 74 020,44 | 76 005,50 | 2,7% |
+| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2020 | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 140 | 1er degré public | 23 126,99 | 23 657,21 | 2,3% | 23 101,84 | 23 587,83 | 2,1% |
+| 141 | 2nd degré public | 33 567,02 | 34 107,21 | 1,6% | 33 451,61 | 33 976,76 | 1,6% |
+| 230 | Vie de l'élève | 6 073,07 | 6 411,26 | 5,6% | 6 042,33 | 6 384,40 | 5,7% |
+| 139 | Ens. privé | 7 732,46 | 7 779,46 | 0,6% | 7 721,64 | 7 767,33 | 0,6% |
+| 214 | Soutien | 2 484,40 | 3 168,69 | 27,5% | 2 238,06 | 2 800,88 | 25,1% |
+| s/total MENJS |  | 72 983,94 | 75 123,84 | 2,9% | 72 555,48 | 74 517,21 | 2,7% |
+| 143 | Ens. agricole | 1 470,74 | 1 497,98 | 1,9% | 1 464,99 | 1 488,29 | 1,6% |
+| Total mission |  | 74 454,68 | 76 621,82 | 2,9% | 74 020,44 | 76 005,50 | 2,7% |
 <!-- /tableau -->
 
 Source : LFI, RAP 2020 et Chorus
@@ -611,16 +611,16 @@ Source : Chorus
 <!-- tableau id=p029-t497 pages=29 -->
 Tableau n° 4 : Évolution des dépenses entre 2020 et 2021
 
-| Programmes | Programmes | Programmes | Crédits de paiement (CP) en M€ | Crédits de paiement (CP) en M€ › Crédits disponibles › 2020 | Crédits de paiement (CP) en M€ › Crédits disponibles › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 | Crédits de paiement (CP) en M€ › Exécution › 2020 | Crédits de paiement (CP) en M€ › Exécution › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 140 | 1er degré public |  | 23 126,99 | 23 657,80 | 2,3% | 23 101,34 | 23 587,64 | 2,1% |
-|  | 141 | 2nd degré public |  | 33 567,02 | 34 107,49 | 1,6% | 33 452,16 | 33 976,28 | 1,6% |
-|  | 230 | Vie de l'élève |  | 6 073,07 | 6 412,70 | 5,6% | 6 041,22 | 6 384,09 | 5,7% |
-|  | 139 | Ens. privé |  | 7 732,46 | 7 779,51 | 0,6% | 7 721,62 | 7 767,18 | 0,6% |
-|  | 214 | Soutien |  | 2 222,79 | 2 829,27 | 27,3% | 2 188,05 | 2 701,16 | 23,5% |
-|  | s/total MENJS |  |  | 72 722,33 | 74 786,76 | 2,8% | 72 504,39 | 74 416,35 | 2,6% |
-|  | 143 | Ens. agricole |  | 1 471,49 | 1 499,47 | 1,9% | 1 464,23 | 1 481,45 | 1,2% |
-|  | Total mission |  |  | 74 193,83 | 76 286,22 | 2,8% | 73 968,62 | 75 897,80 | 2,6% |
+| Programmes | Programmes | Crédits de paiement (CP) en M€ | Crédits de paiement (CP) en M€ › Crédits disponibles › 2020 | Crédits de paiement (CP) en M€ › Crédits disponibles › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 | Crédits de paiement (CP) en M€ › Exécution › 2020 | Crédits de paiement (CP) en M€ › Exécution › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 140 | 1er degré public |  | 23 126,99 | 23 657,80 | 2,3% | 23 101,34 | 23 587,64 | 2,1% |
+| 141 | 2nd degré public |  | 33 567,02 | 34 107,49 | 1,6% | 33 452,16 | 33 976,28 | 1,6% |
+| 230 | Vie de l'élève |  | 6 073,07 | 6 412,70 | 5,6% | 6 041,22 | 6 384,09 | 5,7% |
+| 139 | Ens. privé |  | 7 732,46 | 7 779,51 | 0,6% | 7 721,62 | 7 767,18 | 0,6% |
+| 214 | Soutien |  | 2 222,79 | 2 829,27 | 27,3% | 2 188,05 | 2 701,16 | 23,5% |
+| s/total MENJS |  |  | 72 722,33 | 74 786,76 | 2,8% | 72 504,39 | 74 416,35 | 2,6% |
+| 143 | Ens. agricole |  | 1 471,49 | 1 499,47 | 1,9% | 1 464,23 | 1 481,45 | 1,2% |
+| Total mission |  |  | 74 193,83 | 76 286,22 | 2,8% | 73 968,62 | 75 897,80 | 2,6% |
 <!-- /tableau -->
 
 Source : LFI, RAP 2020 et Chorus

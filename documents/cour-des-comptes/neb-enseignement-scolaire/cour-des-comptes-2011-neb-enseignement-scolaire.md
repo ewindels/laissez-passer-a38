@@ -1123,16 +1123,16 @@ Les dépenses hors CAS pensions ont pour leur part été supérieures à la pré
 <!-- tableau id=p049-t248 pages=49 unite="(En M€)" -->
 Dépenses fiscales rattachées aux programmes 141 et 230
 
-| N° dispositif | Programme 141 | Programme 141 |  | Dépenses fiscales contribuant au programme de manière principale › Réalisation | Dépenses fiscales contribuant au programme de manière principale | Dépenses fiscales contribuant au programme de manière principale › Prévision |  | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation | Dépenses fiscales contribuant au programme de manière subsidiaire | Dépenses fiscales contribuant au programme de manière subsidiaire › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 2010 |  | 2011 |  | 2010 |  | 2011 |
-| 120110 |  | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 30 |  | 30 |  |  |  |  |  |
-| 120109 |  | Exonération du salaire des apprentis |  |  |  |  | 265 |  | 275 |  |
-| 120132 |  | Exonération d’impôt sur le revenu des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires |  |  |  |  | 50 |  | 50 |  |
-|  |  | Programme 230 |  |  |  |  |  |  |  |  |
-| › 110215 |  | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 240 |  | 240 |  |  |  |  |  |
-| › |  | (1) |  |  |  |  |  |  |  |  |
-| › 730207 |  | Taux de 5,5 % pour les recettes provenant de la fourniture par les cantines d’entreprises ou d’administrations ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  |  | 870 |  | 900 |  |
+| N° dispositif | Programme 141 |  | Dépenses fiscales contribuant au programme de manière principale › Réalisation | Dépenses fiscales contribuant au programme de manière principale | Dépenses fiscales contribuant au programme de manière principale › Prévision |  | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation | Dépenses fiscales contribuant au programme de manière subsidiaire | Dépenses fiscales contribuant au programme de manière subsidiaire › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 2010 |  | 2011 |  | 2010 |  | 2011 |
+| 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 30 |  | 30 |  |  |  |  |  |
+| 120109 | Exonération du salaire des apprentis |  |  |  |  | 265 |  | 275 |  |
+| 120132 | Exonération d’impôt sur le revenu des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires |  |  |  |  | 50 |  | 50 |  |
+|  | Programme 230 |  |  |  |  |  |  |  |  |
+| › 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 240 |  | 240 |  |  |  |  |  |
+| › | (1) |  |  |  |  |  |  |  |  |
+| › 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture par les cantines d’entreprises ou d’administrations ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  |  | 870 |  | 900 |  |
 <!-- /tableau -->
 
 (1) La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire, le montant rattaché à ce titre à chacun des programmes n'est pas connu.

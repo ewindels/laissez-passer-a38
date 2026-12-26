@@ -1111,11 +1111,11 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 <!-- tableau id=p036-t381 pages=36 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses d’intervention |  |  |  | 1 412 644 589 | 1 412 644 589 |
-| Transferts aux ménages |  |  |  | 1 412 644 589 | 1 412 644 589 |
-| Total COÛTS SYNTHÉTIQUES |  |  |  | 1 412 644 589 | 1 412 644 589 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d’intervention | 1 412 644 589 | 1 412 644 589 |
+| Transferts aux ménages | 1 412 644 589 | 1 412 644 589 |
+| Total COÛTS SYNTHÉTIQUES | 1 412 644 589 | 1 412 644 589 |
 <!-- /tableau -->
 
 ### SYNTHÈSE ACTION 01

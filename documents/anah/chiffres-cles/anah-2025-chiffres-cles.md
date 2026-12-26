@@ -103,21 +103,21 @@ Depuis 2020, 88 623 logements rénovés et sortis de l’indignité.
 <!-- tableau id=p003-t141 pages=3 -->
 Depuis 2020, 2 793 245 logements rénovés, dont 459 223 rénovations d’ampleur.
 
-|  |  |  |  | Propriétaires occupants | Propriétaires bailleurs | Propriétaires bailleurs | TOTAL |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Nombre de logements |  | 180 612 |  | 6 813 | 187 425 |
-| › | LA RÉNOVATION PAR GESTE | Montants des aides (en M €) |  | 576,4 |  | 23,9 | 600,3 |
-|  |  | Aide moyenne par logement | (en €) | 3 192 |  | 3 516 | 3 203 |
-|  |  | Nombre de logements |  | 55 027 |  | 7 178 | 62 205 |
-| › | LE PARCOURS ACCOMPAGNÉ * | Montants des aides (en M €) |  | 2 316,6 |  | 198,2 | 2 514,8 |
-|  |  | Aide moyenne par logement | (en €) | 42 101 |  | 27 612 | 40 429 |
-|  |  | Nombre de logements |  | - |  | - | 58 101 |
-| › | MAPRIMERÉNOV’ COPROPRIÉTÉ | Montants des aides (en M €) |  | - |  | - | 697,3 |
-|  |  | Aide moyenne par logement | (en €) | - |  | - | 12 001 |
-| TOTAL RÉNOVATIONS |  | Nombre de logements |  |  |  |  | 120 306 |
-| › D’AMPLEUR |  | Montants des aides (en M €) |  |  |  |  | 3 212 |
-| TOTAL TOUTES RÉNOVATIONS |  | Nombre de logements |  |  |  |  | 307 731 |
-| › ÉNERGÉTIQUES |  | Montants des aides (en M €) |  |  |  |  | 3 812,5 |
+|  |  |  |  | Propriétaires occupants | Propriétaires bailleurs | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | Nombre de logements |  | 180 612 | 6 813 | 187 425 |
+| › | LA RÉNOVATION PAR GESTE | Montants des aides (en M €) |  | 576,4 | 23,9 | 600,3 |
+|  |  | Aide moyenne par logement | (en €) | 3 192 | 3 516 | 3 203 |
+|  |  | Nombre de logements |  | 55 027 | 7 178 | 62 205 |
+| › | LE PARCOURS ACCOMPAGNÉ * | Montants des aides (en M €) |  | 2 316,6 | 198,2 | 2 514,8 |
+|  |  | Aide moyenne par logement | (en €) | 42 101 | 27 612 | 40 429 |
+|  |  | Nombre de logements |  | - | - | 58 101 |
+| › | MAPRIMERÉNOV’ COPROPRIÉTÉ | Montants des aides (en M €) |  | - | - | 697,3 |
+|  |  | Aide moyenne par logement | (en €) | - | - | 12 001 |
+| TOTAL RÉNOVATIONS |  | Nombre de logements |  |  |  | 120 306 |
+| › D’AMPLEUR |  | Montants des aides (en M €) |  |  |  | 3 212 |
+| TOTAL TOUTES RÉNOVATIONS |  | Nombre de logements |  |  |  | 307 731 |
+| › ÉNERGÉTIQUES |  | Montants des aides (en M €) |  |  |  | 3 812,5 |
 
 * Y compris les rénovations énergétiques financées par Ma Prime Logement Décent et Loc’Avantages
 <!-- /tableau -->
@@ -298,21 +298,21 @@ Au total : Aides à la pierre : 179 586 logements rénovés 3,46 Mds €
 Aides nationales : 199 842 logements rénovés 921,3 M €
 
 <!-- tableau id=p005-t794 pages=5 -->
-| RÉGION | RÉGION | AIDES À LA PIERRE | AIDES À LA PIERRE › M € | AIDES NATIONALES | AIDES NATIONALES › M € | TOTAUX | TOTAUX › M € |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | AUVERGNE-RHÔNE-ALPES | 25 662 | 462,8 | 22 034 | 124,2 | 47 696 | 587 |
-|  | BOURGOGNE-FRANCHE-COMTÉ | 6 556 | 157,5 | 11 710 | 57,9 | 18 266 | 215,4 |
-|  | BRETAGNE | 6 110 | 152,8 | 16 416 | 63 | 22 526 | 215,8 |
-|  | CENTRE-VAL DE LOIRE | 5 384 | 137,3 | 9 859 | 42,7 | 15 243 | 180 |
-|  | CORSE | 565 | 15,4 | 309 | 0,9 | 874 | 16,3 |
-|  | GRAND EST | 18 534 | 311,1 | 18 887 | 109,8 | 37 421 | 420,9 |
-|  | HAUTS-DE-FRANCE | 11 290 | 312,8 | 25 239 | 90,1 | 36 529 | 402,9 |
-|  | ÎLE-DE-FRANCE | 46 148 | 688,1 | 17 589 | 106,5 | 63 737 | 794,6 |
-|  | NORMANDIE | 6 152 | 162,4 | 14 229 | 54,2 | 20 381 | 216,6 |
-|  | NOUVELLE-AQUITAINE | 12 255 | 315,5 | 23 480 | 97,3 | 35 735 | 412,8 |
-|  | OCCITANIE | 18 540 | 357,8 | 15 488 | 77,3 | 34 028 | 435,1 |
-|  | PAYS DE LA LOIRE | 9 093 | 204,9 | 17 509 | 68,3 | 26 602 | 273,2 |
-|  | SUD (EX. PACA) | 12 597 | 178,8 | 6 163 | 26 | 18 760 | 204,8 |
+| RÉGION | AIDES À LA PIERRE | AIDES À LA PIERRE › M € | AIDES NATIONALES | AIDES NATIONALES › M € | TOTAUX | TOTAUX › M € |
+| --- | --- | --- | --- | --- | --- | --- |
+| AUVERGNE-RHÔNE-ALPES | 25 662 | 462,8 | 22 034 | 124,2 | 47 696 | 587 |
+| BOURGOGNE-FRANCHE-COMTÉ | 6 556 | 157,5 | 11 710 | 57,9 | 18 266 | 215,4 |
+| BRETAGNE | 6 110 | 152,8 | 16 416 | 63 | 22 526 | 215,8 |
+| CENTRE-VAL DE LOIRE | 5 384 | 137,3 | 9 859 | 42,7 | 15 243 | 180 |
+| CORSE | 565 | 15,4 | 309 | 0,9 | 874 | 16,3 |
+| GRAND EST | 18 534 | 311,1 | 18 887 | 109,8 | 37 421 | 420,9 |
+| HAUTS-DE-FRANCE | 11 290 | 312,8 | 25 239 | 90,1 | 36 529 | 402,9 |
+| ÎLE-DE-FRANCE | 46 148 | 688,1 | 17 589 | 106,5 | 63 737 | 794,6 |
+| NORMANDIE | 6 152 | 162,4 | 14 229 | 54,2 | 20 381 | 216,6 |
+| NOUVELLE-AQUITAINE | 12 255 | 315,5 | 23 480 | 97,3 | 35 735 | 412,8 |
+| OCCITANIE | 18 540 | 357,8 | 15 488 | 77,3 | 34 028 | 435,1 |
+| PAYS DE LA LOIRE | 9 093 | 204,9 | 17 509 | 68,3 | 26 602 | 273,2 |
+| SUD (EX. PACA) | 12 597 | 178,8 | 6 163 | 26 | 18 760 | 204,8 |
 <!-- /tableau -->
 
 AIDES À LA PIERRE

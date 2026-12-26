@@ -1150,12 +1150,12 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p041-t213 pages=41 -->
 01 – Circulation des étrangers et politique des visas
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 520 000 | 520 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 520 000 | 520 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 520 000 | 520 000 | 0 |  | 0 |
-| Total | 520 000 | 520 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 520 000 | 520 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 520 000 | 520 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 520 000 | 520 000 | 0 | 0 |
+| Total | 520 000 | 520 000 | 0 | 0 |
 <!-- /tableau -->
 
 Conformément à l’article 3 du décret n° 2012-771 du 24 mai 2012 et à l’article 3 du décret n° 2008-1176 du 13 novembre 2008, le ministre de l’Intérieur est responsable conjointement avec le ministre de l’Europe et des Affaires étrangères, de la politique d’attribution des visas. Le ministre de l’Intérieur s’appuie sur la sous-direction des visas (SDV) qui traite l’ensemble des questions relatives aux visas d’entrée et de séjour en France et sur la sous-direction du séjour et du travail (SDST), chargée de l’immigration professionnelle et du regroupement familial. Ces deux sous-directions sont placées sous l’autorité du directeur général des étrangers en France, au sein de la direction de l’Immigration. Cette action a pour objectif de répondre de manière générale aux besoins de circulation des personnes, mais aussi de privilégier l’attractivité de la France dans ses domaines d’excellence et de faciliter le déplacement de tous les acteurs jouant un rôle de premier plan dans le cadre des relations bilatérales que la France entretient avec les pays étrangers. Les dépenses de cette action recouvrent essentiellement les besoins nécessaires à la mise en place de dispositifs visant à simplifier les procédures de délivrance des visas aux étrangers de bonne foi au sein du réseau diplomatique et consulaire, tout en maintenant un contrôle approprié sur les garanties apportées en matières migratoire et sécuritaire. Les dépenses de fonctionnement propres à la sous-direction des visas sont quant à elle en partie transférées depuis le 1er janvier 2016, sur le programme 216 « conduite et pilotage des politiques de l’intérieur »
@@ -1170,17 +1170,17 @@ Conformément à l’article 3 du décret n° 2012-771 du 24 mai 2012 et à l’
 <!-- tableau id=p042-t172 pages=42 -->
 02 – Garantie de l'exercice du droit d'asile
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 526 611 563 | 1 314 956 817 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 108 664 384 | 108 664 384 | 0 |  | 0 |
-| › Subventions pour charges de service public | 108 664 384 | 108 664 384 | 0 |  | 0 |
-| › Dépenses d’investissement | 1 875 000 | 1 875 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 1 875 000 | 1 875 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 416 072 179 | 1 204 417 433 | 0 |  | 0 |
-| › Transferts aux ménages | 264 976 075 | 264 976 075 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 151 096 104 | 939 441 358 | 0 |  | 0 |
-| Total | 1 526 611 563 | 1 314 956 817 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 526 611 563 | 1 314 956 817 | 0 | 0 |
+| › Dépenses de fonctionnement | 108 664 384 | 108 664 384 | 0 | 0 |
+| › Subventions pour charges de service public | 108 664 384 | 108 664 384 | 0 | 0 |
+| › Dépenses d’investissement | 1 875 000 | 1 875 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 1 875 000 | 1 875 000 | 0 | 0 |
+| › Dépenses d’intervention | 1 416 072 179 | 1 204 417 433 | 0 | 0 |
+| › Transferts aux ménages | 264 976 075 | 264 976 075 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 151 096 104 | 939 441 358 | 0 | 0 |
+| Total | 1 526 611 563 | 1 314 956 817 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action vise à garantir aux demandeurs d’asile un accès à des conditions optimales pour le traitement de leur demande, ainsi qu’à une prise en charge de qualité concernant les conditions matérielles d’accueil pendant la durée d’instruction.
@@ -1414,17 +1414,17 @@ Ces dispositifs représentent 700 places d’hébergement, financées à un coû
 <!-- tableau id=p050-t422 pages=50 -->
 03 – Lutte contre l'immigration irrégulière
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 273 867 619 | 314 459 351 | 6 640 000 |  | 0 |
-| Dépenses de fonctionnement | 160 073 930 | 154 157 212 | 6 640 000 |  | 0 |
-| Dépenses de fonctionnement autres que celles de personnel | 160 073 930 | 154 157 212 | 6 640 000 |  | 0 |
-| Dépenses d’investissement | 70 434 777 | 117 186 507 | 0 |  | 0 |
-| Dépenses pour immobilisations corporelles de l’État | 70 434 777 | 117 186 507 | 0 |  | 0 |
-| Dépenses d’intervention | 43 358 912 | 43 115 632 | 0 |  | 0 |
-| Transferts aux entreprises | 14 054 840 | 13 811 560 | 0 |  | 0 |
-| Transferts aux autres collectivités | 29 304 072 | 29 304 072 | 0 |  | 0 |
-| Total | 273 867 619 | 314 459 351 | 6 640 000 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 273 867 619 | 314 459 351 | 6 640 000 | 0 |
+| Dépenses de fonctionnement | 160 073 930 | 154 157 212 | 6 640 000 | 0 |
+| Dépenses de fonctionnement autres que celles de personnel | 160 073 930 | 154 157 212 | 6 640 000 | 0 |
+| Dépenses d’investissement | 70 434 777 | 117 186 507 | 0 | 0 |
+| Dépenses pour immobilisations corporelles de l’État | 70 434 777 | 117 186 507 | 0 | 0 |
+| Dépenses d’intervention | 43 358 912 | 43 115 632 | 0 | 0 |
+| Transferts aux entreprises | 14 054 840 | 13 811 560 | 0 | 0 |
+| Transferts aux autres collectivités | 29 304 072 | 29 304 072 | 0 | 0 |
+| Total | 273 867 619 | 314 459 351 | 6 640 000 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe l’ensemble des missions menées dans le domaine de la lutte contre l’immigration irrégulière. Elle couvre les activités de maintien en zone d’attente, de rétention administrative, d’alternatives à la rétention administrative et d’éloignement, ainsi que celles destinées à garantir aux étrangers l’exercice effectif de leurs droits, à savoir l’accompagnement social, juridique et sanitaire des personnes non admises ou placées en rétention administrative. Elle intègre une dimension sociale et humanitaire au travers des actions conduites par l’OFII.
@@ -1511,15 +1511,15 @@ L’accompagnement juridique et social des personnes en CRA recouvre deux presta
 <!-- tableau id=p053-t357 pages=53 -->
 04 – Soutien
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 96 972 683 | 93 771 254 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 59 233 858 | 59 996 359 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 59 233 858 | 59 996 359 | 0 |  | 0 |
-| › Dépenses d’investissement | 37 738 825 | 33 774 895 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 16 703 535 | 13 702 105 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 21 035 290 | 20 072 790 | 0 |  | 0 |
-| Total | 96 972 683 | 93 771 254 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 96 972 683 | 93 771 254 | 0 | 0 |
+| › Dépenses de fonctionnement | 59 233 858 | 59 996 359 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 59 233 858 | 59 996 359 | 0 | 0 |
+| › Dépenses d’investissement | 37 738 825 | 33 774 895 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 16 703 535 | 13 702 105 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 21 035 290 | 20 072 790 | 0 | 0 |
+| Total | 96 972 683 | 93 771 254 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 4 « Soutien » regroupe une partie des moyens nécessaires au fonctionnement des services de la direction générale des étrangers en France, dont une partie des dépenses de fonctionnement, d’investissement et d’intervention relevant du fonctionnement courant des services, ainsi que les dépenses liées aux systèmes d’information.
@@ -2205,16 +2205,16 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p076-t213 pages=76 -->
 11 – Accueil des étrangers primo arrivants
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 255 523 052 | 255 523 052 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 228 151 052 | 228 151 052 | 0 |  | 0 |
-| › Subventions pour charges de service public | 228 151 052 | 228 151 052 | 0 |  | 0 |
-| › Dépenses d’investissement | 9 500 000 | 9 500 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 9 500 000 | 9 500 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 17 872 000 | 17 872 000 | 0 |  | 0 |
-| › Transferts aux ménages | 17 872 000 | 17 872 000 | 0 |  | 0 |
-| Total | 255 523 052 | 255 523 052 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 255 523 052 | 255 523 052 | 0 | 0 |
+| › Dépenses de fonctionnement | 228 151 052 | 228 151 052 | 0 | 0 |
+| › Subventions pour charges de service public | 228 151 052 | 228 151 052 | 0 | 0 |
+| › Dépenses d’investissement | 9 500 000 | 9 500 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 9 500 000 | 9 500 000 | 0 | 0 |
+| › Dépenses d’intervention | 17 872 000 | 17 872 000 | 0 | 0 |
+| › Transferts aux ménages | 17 872 000 | 17 872 000 | 0 | 0 |
+| Total | 255 523 052 | 255 523 052 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 11 porte le financement de la subvention pour charge de service public (SCSP) et de la subvention pour charge d’investissement (SCI) de l’Office français de l’immigration et de l’intégration (OFII), ainsi que ses dépenses d’intervention. Les missions qui relèvent de la politique de l’asile ont pris une place croissante dans l’activité de l’OFII. Elles comprennent notamment la gestion des flux d’entrée et de sortie dans les dispositifs d’hébergement des demandeurs d’asile. Cette gestion s’organise selon le schéma national d’accueil et s’appuie sur l’orientation directive des demandeurs d’asile dans le dispositif national d’accueil (DNA). Ces missions incluent le pilotage du premier accueil des demandeurs d’asile, le versement d’une allocation unique aux demandeurs d’asile (ADA), ainsi que la primo-évaluation (détection des vulnérabilités) des demandeurs d’asile afin de déterminer leurs besoins particuliers en matière d’accueil et de traitement de leur demande par l’OFPRA. L’OFII contribue également au parcours d’intégration des étrangers en situation régulière pendant leurs premières années de séjour en France et qui souhaitent s’installer durablement sur le territoire national, c’est-à-dire les étrangers dits primo-arrivants. Cet accueil trouve sa formalisation dans la signature d’un contrat d’intégration républicaine (CIR), lequel marque l’engagement de l’étranger dans un parcours d’intégration républicaine. Fondé sur une approche individualisée en fonction des besoins de l’étranger, le CIR vise à renforcer les chances d’intégration dans la société française. Un entretien d’accueil approfondi par les services de l’OFII permet d’établir un diagnostic personnalisé. Il donne lieu à la prescription de formations civique et linguistique et à une orientation vers les services publics de proximité en fonction des besoins.
@@ -2233,16 +2233,16 @@ Enfin, l’OFII met en œuvre les missions relatives à l’entrée et au séjou
 <!-- tableau id=p077-t250 pages=77 -->
 12 – Intégration des étrangers primo-arrivants
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 105 426 547 | 105 361 647 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 45 930 000 | 45 930 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 45 930 000 | 45 930 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 59 496 547 | 59 431 647 | 0 |  | 0 |
-| › Transferts aux ménages | 50 000 | 50 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 13 300 000 | 13 300 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 46 146 547 | 46 081 647 | 0 |  | 0 |
-| Total | 105 426 547 | 105 361 647 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 105 426 547 | 105 361 647 | 0 | 0 |
+| › Dépenses de fonctionnement | 45 930 000 | 45 930 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 45 930 000 | 45 930 000 | 0 | 0 |
+| › Dépenses d’intervention | 59 496 547 | 59 431 647 | 0 | 0 |
+| › Transferts aux ménages | 50 000 | 50 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 13 300 000 | 13 300 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 46 146 547 | 46 081 647 | 0 | 0 |
+| Total | 105 426 547 | 105 361 647 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits alloués à l’action 12 permettent de consolider :
@@ -2286,12 +2286,12 @@ Dans le domaine de l’intégration, le fonds de concours FAMI contribue notamme
 <!-- tableau id=p079-t573 pages=79 -->
 14 – Accès à la nationalité française
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 691 658 | 1 671 372 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 691 658 | 1 671 372 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 691 658 | 1 671 372 | 0 |  | 0 |
-| Total | 1 691 658 | 1 671 372 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 691 658 | 1 671 372 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 691 658 | 1 671 372 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 691 658 | 1 671 372 | 0 | 0 |
+| Total | 1 691 658 | 1 671 372 | 0 | 0 |
 <!-- /tableau -->
 
 Pour de nombreux étrangers, l’acquisition de la nationalité française constitue l’aboutissement d’un parcours d’intégration réussi. L’action 14 a pour finalité de garantir une réponse efficace à la demande d’acquisition de la nationalité française en assurant les moyens de fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF) au sein de la direction de l’intégration et de l’accès à la nationalité du ministère de l’Intérieur. Cette sous-direction est chargée de déployer la politique d’accès à la nationalité française en s’appuyant sur une organisation de réseau rationalisée.

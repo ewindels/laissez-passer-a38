@@ -2178,37 +2178,37 @@ ANNEXES
 <!-- tableau id=p081-t161 pages=81 -->
 Annexe n° 5 :  dépenses fiscales relevant à titre principal de la mission Culture
 
-| Numéro | Libellé législatif | Libellé législatif |  | Chiffrage › 2022 › PLF 2022 (M€) |  | Chiffrage › 2023 › PLF 2023 (M€) | Chiffrage › 2024 › PLF 2023 (M€) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 100102 |  | Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments | 15 |  | 18 |  |  |
-| + |  |  |  |  |  |  | 23 |
-|  |  | historiques ou labellisés Fondation du patrimoine et non productifs de revenus |  |  |  |  |  |
-| 110248 |  | Réduction d'impôt sur le revenu au titre des travaux de conservation ou de restauration d'objets | 1 |  | 1 |  |  |
-| + |  |  |  |  |  |  | 1 |
-|  |  | mobiliers classés monuments historiques |  |  |  |  |  |
-| 110249 |  | Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), | 29 |  | 38 |  |  |
-| + |  |  |  |  |  |  | 41 |
-|  |  | les quartiers anciens dégradés, et les quartiers du |  |  |  |  |  |
-|  |  | Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux |  |  |  |  |  |
-| 130302 |  | Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires d’immeubles classés ou inscrits au | 20 |  | 16 |  |  |
-| + |  |  |  |  |  |  | 20 |
-|  |  | titre des monuments historiques ou labellisés |  |  |  |  |  |
-|  |  | Fondation du patrimoine (immeubles bâtis) |  |  |  |  |  |
-| 150403 |  | Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité en cas de vente aux musées bénéficiaires de l'appellation | 5 |  | 5 |  |  |
-| + |  |  |  |  |  |  | 6 |
-|  |  | "musée de France" ou aux services d'archives et bibliothèques de l'État, d'une collectivité territoriale ou d'une autre personne publique |  |  |  |  |  |
-| 150405 |  | Exonération de la taxe forfaitaire pour les cessions et exportations de métaux précieux, bijoux, objets | 5 |  | 5 |  |  |
-| + |  |  |  |  |  |  | 5 |
-|  |  | d'art, de collection et d'antiquité réalisées par des non-résidents |  |  |  |  |  |
-| 320118 |  | Réduction d'impôt sur les sociétés pour les entreprises ayant effectué des versements en | 10 |  | 39 |  |  |
-| + |  |  |  |  |  |  | 0 |
-|  |  | faveur de l'achat de Trésors Nationaux et autres biens culturels spécifiques |  |  |  |  |  |
-| 510101 |  | Exonération des mutations à titre gratuit ou onéreux portant sur des œuvres d'art, livres, objets de collection ou documents de haute valeur | 0 |  | 0 |  |  |
-| + |  |  |  |  |  |  | 0 |
-|  |  | artistique ou historique et agréés, dont le nouveau propriétaire fait don à l'État |  |  |  |  |  |
-| 520105 |  | Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des | ε |  | 1 |  |  |
-| + |  |  |  |  |  |  | 1 |
-|  |  | biens de cette nature |  |  |  |  |  |
+| Numéro | Libellé législatif |  | Chiffrage › 2022 › PLF 2022 (M€) |  | Chiffrage › 2023 › PLF 2023 (M€) | Chiffrage › 2024 › PLF 2023 (M€) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 100102 | Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments | 15 |  | 18 |  |  |
+| + |  |  |  |  |  | 23 |
+|  | historiques ou labellisés Fondation du patrimoine et non productifs de revenus |  |  |  |  |  |
+| 110248 | Réduction d'impôt sur le revenu au titre des travaux de conservation ou de restauration d'objets | 1 |  | 1 |  |  |
+| + |  |  |  |  |  | 1 |
+|  | mobiliers classés monuments historiques |  |  |  |  |  |
+| 110249 | Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), | 29 |  | 38 |  |  |
+| + |  |  |  |  |  | 41 |
+|  | les quartiers anciens dégradés, et les quartiers du |  |  |  |  |  |
+|  | Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux |  |  |  |  |  |
+| 130302 | Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires d’immeubles classés ou inscrits au | 20 |  | 16 |  |  |
+| + |  |  |  |  |  | 20 |
+|  | titre des monuments historiques ou labellisés |  |  |  |  |  |
+|  | Fondation du patrimoine (immeubles bâtis) |  |  |  |  |  |
+| 150403 | Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité en cas de vente aux musées bénéficiaires de l'appellation | 5 |  | 5 |  |  |
+| + |  |  |  |  |  | 6 |
+|  | "musée de France" ou aux services d'archives et bibliothèques de l'État, d'une collectivité territoriale ou d'une autre personne publique |  |  |  |  |  |
+| 150405 | Exonération de la taxe forfaitaire pour les cessions et exportations de métaux précieux, bijoux, objets | 5 |  | 5 |  |  |
+| + |  |  |  |  |  | 5 |
+|  | d'art, de collection et d'antiquité réalisées par des non-résidents |  |  |  |  |  |
+| 320118 | Réduction d'impôt sur les sociétés pour les entreprises ayant effectué des versements en | 10 |  | 39 |  |  |
+| + |  |  |  |  |  | 0 |
+|  | faveur de l'achat de Trésors Nationaux et autres biens culturels spécifiques |  |  |  |  |  |
+| 510101 | Exonération des mutations à titre gratuit ou onéreux portant sur des œuvres d'art, livres, objets de collection ou documents de haute valeur | 0 |  | 0 |  |  |
+| + |  |  |  |  |  | 0 |
+|  | artistique ou historique et agréés, dont le nouveau propriétaire fait don à l'État |  |  |  |  |  |
+| 520105 | Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des | ε |  | 1 |  |  |
+| + |  |  |  |  |  | 1 |
+|  | biens de cette nature |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 82 -->

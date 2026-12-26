@@ -16445,12 +16445,12 @@ Le facteur « vitesse excessive ou inadaptée » est relevé chez 14 % des jeune
 <!-- tableau id=p160-t107 pages=160 -->
 En 2024, 60 % des personnes tuées en France le sont sur routes hors agglomération et 43 % des décès sur ces routes le sont sans tiers impliqué.
 
-| 2024 2023 2019 Évolution 2024-2023 | 2024 2023 2019 Évolution 2024-2023 | Évolution 2024-2019 | Évolution 2024-2019 |
-| --- | --- | --- | --- |
-| 1 924 1 877 1 944 + 3% |  |  | - 1% |
-| › Evolution moyenne annuelle* | 2019 et 2024 |  | 2010 et 2019 |
-| ›› Tués hors agglomération | - 0,2% |  | - 3,2% |
-| ›› Ensemble Tués | - 0,3% |  | - 2,3% |
+| 2024 2023 2019 Évolution 2024-2023 | 2024 2023 2019 Évolution 2024-2023 | Évolution 2024-2019 |
+| --- | --- | --- |
+| 1 924 1 877 1 944 + 3% |  | - 1% |
+| › Evolution moyenne annuelle* | 2019 et 2024 | 2010 et 2019 |
+| ›› Tués hors agglomération | - 0,2% | - 3,2% |
+| ›› Ensemble Tués | - 0,3% | - 2,3% |
 
 * Lecture : entre 2010 et 2019, le nombre de tués hors agglomération a diminué en moyenne de - 3.2 % par an.
 <!-- /tableau -->

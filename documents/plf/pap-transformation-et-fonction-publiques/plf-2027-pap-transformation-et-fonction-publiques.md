@@ -713,14 +713,14 @@ L’écoulement des CP sur AE antérieures à 2027 représente une part signific
 <!-- tableau id=p032-t213 pages=32 -->
 11 – Etudes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 8 000 000 | 8 670 600 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 8 000 000 | 8 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 8 000 000 | 8 000 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 670 600 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 0 | 670 600 | 0 |  | 0 |
-| Total | 8 000 000 | 8 670 600 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 8 000 000 | 8 670 600 | 0 | 0 |
+| › Dépenses de fonctionnement | 8 000 000 | 8 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 8 000 000 | 8 000 000 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 670 600 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 0 | 670 600 | 0 | 0 |
+| Total | 8 000 000 | 8 670 600 | 0 | 0 |
 <!-- /tableau -->
 
 Les 8 M€ en AE positionnés sur l’action 11 « Études » doivent financer des études à vocation immobilière (stratégie immobilière, études de faisabilité…) menées par la direction de l’immobilier de l’État ou confiées aux responsables régionaux de la politique immobilière de l’État.
@@ -732,13 +732,13 @@ Les 8 M€ en AE positionnés sur l’action 11 « Études » doivent financer d
 <!-- tableau id=p032-t503 pages=32 -->
 12 – Travaux et gros entretien à la charge du propriétaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 48 393 756 | 222 712 048 | 0 |  | 0 |
-| › Dépenses d’investissement | 48 393 756 | 222 712 048 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 47 424 374 | 206 466 751 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 969 382 | 16 245 297 | 0 |  | 0 |
-| Total | 48 393 756 | 222 712 048 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 48 393 756 | 222 712 048 | 0 | 0 |
+| › Dépenses d’investissement | 48 393 756 | 222 712 048 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 47 424 374 | 206 466 751 | 0 | 0 |
+| › Subventions pour charges d'investissement | 969 382 | 16 245 297 | 0 | 0 |
+| Total | 48 393 756 | 222 712 048 | 0 | 0 |
 <!-- /tableau -->
 
 Les 48,4 M€ en AE associés à l’action 12 « Travaux et gros entretien à la charge du propriétaire » sont majoritairement dédiés à la poursuite des opérations de rénovation lourde actuellement déjà en cours de réalisation ou devant être lancées d’ici le 31 décembre 2026, notamment les travaux de la cité administrative de Nanterre ou le site Vaillant à Dijon (Côte-d’Or). D’autres opérations sont d’une ampleur plus réduite comme la rénovation des sites des directions départementales des territoires de la Loire (Roanne/Waldeck-Rousseau) et de l’Aude (Carcassonne) ou de la direction régionale des finances publiques des Bouches-du-Rhône (Marseille/Saint-Charles). Il convient de souligner que le plan de rénovation des cités administratives, lancé en 2019, s’achève en 2026, hors le cas particulier de la cité de Strasbourg.
@@ -753,12 +753,12 @@ Les 48,4 M€ en AE associés à l’action 12 « Travaux et gros entretien à l
 <!-- tableau id=p033-t172 pages=33 -->
 13 – Acquisitions, construction
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 748 000 | 5 644 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 748 000 | 5 644 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 748 000 | 5 644 000 | 0 |  | 0 |
-| Total | 748 000 | 5 644 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 748 000 | 5 644 000 | 0 | 0 |
+| › Dépenses d’investissement | 748 000 | 5 644 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 748 000 | 5 644 000 | 0 | 0 |
+| Total | 748 000 | 5 644 000 | 0 | 0 |
 <!-- /tableau -->
 
 Il est prévu que l’action 13 « Acquisitions, construction » soit uniquement mobilisée, à hauteur de 0,750 M€ en AE et de 5,6 M€ en CP, au titre de la finalisation de l’opération de construction de 12 logements du ministère des armées en Polynésie Française.
@@ -1613,14 +1613,14 @@ Ces éléments ne prennent pas en compte la bascule des dossiers en cours fin 20
 <!-- tableau id=p057-t213 pages=57 -->
 ACTION 01 – Fonds pour la transformation de l'action publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 1 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 0 | 500 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 0 | 500 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 500 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 0 | 500 000 | 0 |  | 0 |
-| Total | 0 | 1 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 1 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 0 | 500 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 0 | 500 000 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 500 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 0 | 500 000 | 0 | 0 |
+| Total | 0 | 1 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits alloués au Fonds pour la transformation de l’action publique (FTAP) en 2027 pour 1 M€ en CP, dont la ventilation entre fonctionnement et investissement est purement indicative, permettent uniquement d’honorer les dépenses des projets déjà retenus jusqu’au dernier comité d’investissement tenu le 10 novembre 2023, sans possibilité de retenir de nouveaux projets en l’état des propositions du Gouvernement au PLF. Ils couvrent essentiellement les paiements de dépenses dont l’engagement est intervenu en 2026, dans le cadre des projets relatifs à la Procédure Pénale Numérique (PPN) du Ministère de la Justice, sur les volets d’ouverture interministérielle et de l’audience numérique. Depuis 2017, le FTAP a programmé près de 860 millions d’euros dans 149 projets de transformation publique au service de l’intérêt général. Les projets financés doivent répondre à des critères d’impact, tels que le bénéfice pour les usagers et les agents, le retour sur investissement, ainsi que le potentiel de mutualisation et de réplicabilité.
@@ -1643,21 +1643,21 @@ Les économies annuelles pérennes prévues par les ministères sont de 818 M€
 <!-- tableau id=p058-t210 pages=58 -->
 02 – Accompagnement du changement de l'action publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 21 470 000 | 28 133 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 18 220 000 | 24 883 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 18 220 000 | 24 883 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 3 000 000 | 3 000 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 3 000 000 | 3 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 250 000 | 250 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 250 000 | 250 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 22 886 031 | 22 886 031 | 0 |  | 0 |
-| › Dépenses de personnel | 22 886 031 | 22 886 031 | 0 |  | 0 |
-| › Rémunérations d’activité | 21 068 019 | 21 068 019 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 431 981 | 1 431 981 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 386 031 | 386 031 | 0 |  | 0 |
-| Total | 44 356 031 | 51 019 031 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 21 470 000 | 28 133 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 18 220 000 | 24 883 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 18 220 000 | 24 883 000 | 0 | 0 |
+| › Dépenses d’investissement | 3 000 000 | 3 000 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 3 000 000 | 3 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 250 000 | 250 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 250 000 | 250 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 22 886 031 | 22 886 031 | 0 | 0 |
+| › Dépenses de personnel | 22 886 031 | 22 886 031 | 0 | 0 |
+| › Rémunérations d’activité | 21 068 019 | 21 068 019 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 431 981 | 1 431 981 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 386 031 | 386 031 | 0 | 0 |
+| Total | 44 356 031 | 51 019 031 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 02 du programme regroupe les crédits de personnel, de fonctionnement, d’investissement et d’intervention mobilisés par la DITP pour conduire ses missions de transformation, de simplification et d’amélioration des services publics. Elle finance également des dispositifs interministériels déployés en administration centrale et dans les territoires, dont certains résultent directement des priorités arrêtées par le Premier ministre.
@@ -1736,14 +1736,14 @@ L’ensemble de ces dispositifs constitue une chaîne cohérente d’interventio
 <!-- tableau id=p061-t328 pages=61 -->
 04 – Renouveau démocratique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 500 000 | 500 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 270 000 | 270 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 270 000 | 270 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 230 000 | 230 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 230 000 | 230 000 | 0 |  | 0 |
-| Total | 500 000 | 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 500 000 | 500 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 270 000 | 270 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 270 000 | 270 000 | 0 | 0 |
+| › Dépenses d’intervention | 230 000 | 230 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 230 000 | 230 000 | 0 | 0 |
+| Total | 500 000 | 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 Créée en LFI 2023, l’action 04 « Renouveau démocratique » porte les crédits du Centre Interministériel de la Participation Citoyenne de la DITP dont les actions sont mises en œuvre selon les orientations du Ministre chargé du développement de la vie démocratique. Elle contribue à la mise en œuvre des orientations du Gouvernement en matière de participation citoyenne, notamment par le renforcement et la mutualisation des dispositifs permettant d’associer les citoyens à la conception et au suivi de l’action publique.
@@ -2452,20 +2452,20 @@ Les engagements prévisionnels non couverts par des paiements au 31 décembre 20
 <!-- tableau id=p083-t213 pages=83 -->
 01 – Formation des fonctionnaires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 77 784 586 | 77 783 184 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 55 039 211 | 55 037 854 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 723 907 | 2 722 550 | 0 |  | 0 |
-| › Subventions pour charges de service public | 52 315 304 | 52 315 304 | 0 |  | 0 |
-| › Dépenses d’intervention | 22 745 375 | 22 745 330 | 0 |  | 0 |
-| › Transferts aux ménages | 8 304 000 | 8 304 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 14 441 375 | 14 441 330 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 290 000 | 290 000 | 0 |  | 0 |
-| › Dépenses de personnel | 290 000 | 290 000 | 0 |  | 0 |
-| › Rémunérations d’activité | 275 790 | 275 790 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 14 210 | 14 210 | 0 |  | 0 |
-| Total | 78 074 586 | 78 073 184 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 77 784 586 | 77 783 184 | 0 | 0 |
+| › Dépenses de fonctionnement | 55 039 211 | 55 037 854 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 723 907 | 2 722 550 | 0 | 0 |
+| › Subventions pour charges de service public | 52 315 304 | 52 315 304 | 0 | 0 |
+| › Dépenses d’intervention | 22 745 375 | 22 745 330 | 0 | 0 |
+| › Transferts aux ménages | 8 304 000 | 8 304 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 14 441 375 | 14 441 330 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 290 000 | 290 000 | 0 | 0 |
+| › Dépenses de personnel | 290 000 | 290 000 | 0 | 0 |
+| › Rémunérations d’activité | 275 790 | 275 790 | 0 | 0 |
+| › Cotisations et contributions sociales | 14 210 | 14 210 | 0 | 0 |
+| Total | 78 074 586 | 78 073 184 | 0 | 0 |
 <!-- /tableau -->
 
 La direction générale de l’administration et de la fonction publique (DGAFP) assure l’animation, la coordination et le pilotage de la politique de formation pour les agents de l’État. Dans ce cadre, elle est chargée de piloter l’élaboration, en lien avec les ministères, d’un schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État, document cadre qui fixe, pour trois ans, les axes stratégiques et actions prioritaires pour les domaines communs à l’ensemble des ministères. C’est un outil de structuration de l’offre de formation et de coordination des politiques de formation.

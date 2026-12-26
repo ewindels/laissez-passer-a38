@@ -230,12 +230,12 @@ Les versements du budget général, estimées à 3 750 M€ en LFI, recouvrent d
 <!-- tableau id=p012-t284 pages=12 -->
 Tableau n° 2 : Équilibre du CAS Pensions
 
-| En M€ | En M€ | 2013 › Recettes › LFI | 2013 › Recettes › LFI | 2013 › Recettes › Exécution | 2013 › Recettes › Exécution | 2013 › Dépenses › LFI | 2013 › Dépenses › LFI | 2013 › Dépenses › Exécution | 2013 › Dépenses › Exécution | 2013 › solde d’exécution › prévisionnel | 2013 › solde d’exécution | 2013 › solde d’exécution |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P.741 |  |  | 52 488,0 |  | 51 539,7 |  | 51 799,0 |  | 51 355,5 | 689 |  | 204,2 |
-| P. 742 |  |  | 1 915,2 |  | 1 946,5 |  | 1 915,2 |  | 1 898,5 | 0 |  | 48 |
-| P. 743 |  |  | 2 361,4 |  | 2 326,3 |  | 2 391,4 |  | 2 368,4 | -30 |  | -42,1 |
-|  | TOTAL |  | 56 764,7 |  | 55 812,5 |  | 56 105,7 |  | 55 602,4 | 659 |  | 210,1 |
+| En M€ | En M€ | 2013 › Recettes › LFI | 2013 › Recettes › Exécution | 2013 › Dépenses › LFI | 2013 › Dépenses › Exécution | 2013 › solde d’exécution › prévisionnel | 2013 › solde d’exécution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| P.741 |  | 52 488,0 | 51 539,7 | 51 799,0 | 51 355,5 | 689 | 204,2 |
+| P. 742 |  | 1 915,2 | 1 946,5 | 1 915,2 | 1 898,5 | 0 | 48 |
+| P. 743 |  | 2 361,4 | 2 326,3 | 2 391,4 | 2 368,4 | -30 | -42,1 |
+|  | TOTAL | 56 764,7 | 55 812,5 | 56 105,7 | 55 602,4 | 659 | 210,1 |
 <!-- /tableau -->
 
 Source : Cour des comptes

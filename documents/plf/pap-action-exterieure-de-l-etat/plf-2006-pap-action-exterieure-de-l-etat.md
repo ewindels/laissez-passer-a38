@@ -120,13 +120,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Action de la France en Europe et dans le monde | Ministre des affaires étrangères |  | 1.462.475.096 |  | 1.421.444.599 |  | 8.812 |  |
-|  | Rayonnement culturel et scientifique |  | Ministre des affaires étrangères |  | 335.092.728 |  | 334.062.728 |  | 1.371 |
-|  | Français à l’étranger et étrangers en | Ministre des affaires étrangères |  | 603.620.658 |  | 603.620.658 |  | 3.406 |  |
-|  | France |  |  |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 2.401.188.482 |  | 2.359.127.985 |  | 13.589 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action de la France en Europe et dans le monde | Ministre des affaires étrangères |  | 1.462.475.096 |  | 1.421.444.599 |  | 8.812 |  |
+| Rayonnement culturel et scientifique |  | Ministre des affaires étrangères |  | 335.092.728 |  | 334.062.728 |  | 1.371 |
+| Français à l’étranger et étrangers en | Ministre des affaires étrangères |  | 603.620.658 |  | 603.620.658 |  | 3.406 |  |
+| France |  |  |  |  |  |  |  |  |
+| Totaux |  |  |  | 2.401.188.482 |  | 2.359.127.985 |  | 13.589 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1891,11 +1891,11 @@ Les crédits de titre 5 portant sur les dépenses d’équipement automobile con
 <!-- tableau id=p046-t374 pages=46 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.462.475.096 |  | 1.402.494.559 |  | 59.980.537 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 18.950.040 |  | 18.950.040 |  | 0 |
-|  | Total pour le programme | 1.481.425.136 |  | 1.421.444.599 |  | 59.980.537 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.462.475.096 |  | 1.402.494.559 | 59.980.537 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 18.950.040 |  | 18.950.040 | 0 |
+|  | Total pour le programme | 1.481.425.136 |  | 1.421.444.599 | 59.980.537 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Les AE pluriannuelles de ce programme correspondent :
 <!-- /tableau -->
@@ -1957,15 +1957,15 @@ SOLIDARITÉ À L’ÉGARD DES PAYS EN DÉVELOPPEMENT
 <!-- tableau id=p048-t130 pages=48 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Coordination de l’action diplomatique |  |  | 415.419.559 | -1.982.136 | -235.724.390 |  | 177.713.033 |
-| Action européenne |  |  | 71.823.713 | \+8.235.183 |  |  | 80.058.896 |
-| Régulation de la mondialisation |  |  | 259.664.803 | \+18.495.563 |  |  | 278.160.366 |
-| Contribution à la sécurité internationale |  |  | 226.293.928 | \+18.489.228 |  |  | 244.783.156 |
-| Coopération militaire et de défense |  |  | 112.515.722 | \+26.059.940 |  |  | 138.575.662 |
-| Soutien |  |  | 335.726.874 | -69.297.778 | -266.429.096 |  | 0 |
-|  | Total |  | 1.421.444.599 | 0 | -502.153.486 |  | 919.291.113 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Coordination de l’action diplomatique |  | 415.419.559 | -1.982.136 | -235.724.390 | 177.713.033 |
+| Action européenne |  | 71.823.713 | \+8.235.183 |  | 80.058.896 |
+| Régulation de la mondialisation |  | 259.664.803 | \+18.495.563 |  | 278.160.366 |
+| Contribution à la sécurité internationale |  | 226.293.928 | \+18.489.228 |  | 244.783.156 |
+| Coopération militaire et de défense |  | 112.515.722 | \+26.059.940 |  | 138.575.662 |
+| Soutien |  | 335.726.874 | -69.297.778 | -266.429.096 | 0 |
+|  | Total | 1.421.444.599 | 0 | -502.153.486 | 919.291.113 |
 <!-- /tableau -->
 
 <!-- tableau id=p048-t308 pages=48 -->
@@ -3246,11 +3246,11 @@ L’ensemble des moyens détaillés ci-dessous est programmé majoritairement pa
 <!-- tableau id=p078-t495 pages=78 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 335.092.728 |  | 327.019.104 |  | 8.073.624 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 18.478.378 |  | 7.043.624 |  | 11.434.754 |
-|  | Total pour le programme | 353.571.106 |  | 334.062.728 |  | 19.508.378 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 335.092.728 |  | 327.019.104 | 8.073.624 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 18.478.378 |  | 7.043.624 | 11.434.754 |
+|  | Total pour le programme | 353.571.106 |  | 334.062.728 | 19.508.378 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3493,13 +3493,13 @@ Renforcement des échanges techniques, scientifiques et universitaires
 <!-- tableau id=p083-t546 pages=83 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Animation du réseau |  |  | 19.946.041 | -19.946.041 |  |  | 0 |
-| Langue et culture française, diversité linguistique et culturelle |  |  | 109.125.936 | \+6.929.369 | \+45.173.934 |  | 161.229.239 |
-| Audiovisuel extérieur |  |  | 141.974.519 | \+9.015.215 | \+11.022.423 |  | 162.012.157 |
-| Renforcement des échanges scientifiques, techniques et universitaires |  |  | 63.016.232 | \+4.001.457 | \+18.747.646 |  | 85.765.335 |
-|  | Total |  | 334.062.728 | 0 | \+74.944.003 |  | 409.006.731 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Animation du réseau |  | 19.946.041 | -19.946.041 |  | 0 |
+| Langue et culture française, diversité linguistique et culturelle |  | 109.125.936 | \+6.929.369 | \+45.173.934 | 161.229.239 |
+| Audiovisuel extérieur |  | 141.974.519 | \+9.015.215 | \+11.022.423 | 162.012.157 |
+| Renforcement des échanges scientifiques, techniques et universitaires |  | 63.016.232 | \+4.001.457 | \+18.747.646 | 85.765.335 |
+|  | Total | 334.062.728 | 0 | \+74.944.003 | 409.006.731 |
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -4197,13 +4197,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p102-t478 pages=102 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Titulaires et CDI en administration centrale |  |  | 731 | 719 |  | -12 | 34.135.271 |
-| Titulaires et CDI dans le réseau |  |  | 987 | 973 |  | -14 | 129.918.954 |
-| CDD et volontaires internationaux |  |  | 95 | 95 |  | 0 | 7.078.455 |
-| Recrutés locaux |  |  | 1.623 | 1.619 |  | -4 | 24.453.395 |
-|  | Total |  | 3.436 | 3.406 |  | -30 | 195.586.075 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Titulaires et CDI en administration centrale |  |  | 731 | 719 | -12 | 34.135.271 |
+| Titulaires et CDI dans le réseau |  |  | 987 | 973 | -14 | 129.918.954 |
+| CDD et volontaires internationaux |  |  | 95 | 95 | 0 | 7.078.455 |
+| Recrutés locaux |  |  | 1.623 | 1.619 | -4 | 24.453.395 |
+|  | Total |  | 3.436 | 3.406 | -30 | 195.586.075 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -4591,11 +4591,11 @@ cinquantaine de personnes d’origine marocaine et tunisienne résidant en Franc
 <!-- tableau id=p111-t383 pages=111 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 603.620.658 |  | 603.620.658 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 603.620.658 |  | 603.620.658 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 603.620.658 |  | 603.620.658 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 603.620.658 |  | 603.620.658 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -4809,13 +4809,13 @@ Garantie de l’exercice du droit d’asile
 <!-- tableau id=p116-t546 pages=116 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Offre d’un service public de qualité aux français à l’étranger |  |  | 179.648.470 |  | \+104.572.108 |  | 284.220.578 |
-| Service public d’enseignement à l’étranger |  |  | 323.000.000 |  | \+22.313.149 |  | 345.313.149 |
-| Instruction des demandes de visa |  |  | 47.624.179 |  | \+37.459.610 |  | 85.083.789 |
-| Garantie de l’exercice du droit d’asile |  |  | 53.348.009 |  | \+6.430.569 |  | 59.778.578 |
-|  | Total |  | 603.620.658 |  | \+170.775.436 |  | 774.396.094 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Offre d’un service public de qualité aux français à l’étranger |  | 179.648.470 |  | \+104.572.108 | 284.220.578 |
+| Service public d’enseignement à l’étranger |  | 323.000.000 |  | \+22.313.149 | 345.313.149 |
+| Instruction des demandes de visa |  | 47.624.179 |  | \+37.459.610 | 85.083.789 |
+| Garantie de l’exercice du droit d’asile |  | 53.348.009 |  | \+6.430.569 | 59.778.578 |
+|  | Total | 603.620.658 |  | \+170.775.436 | 774.396.094 |
 <!-- /tableau -->
 
 <!-- p. 117 -->

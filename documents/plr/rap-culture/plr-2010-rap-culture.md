@@ -4824,14 +4824,14 @@ L’extension en année des hausses de la valeur du point fonction publique au 1
 <!-- tableau id=p145-t413 pages=145 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Mesures statutaires |  |  |  |  | 189 370 | 189 370 |
-|  | Avancement de grade (modification du taux de promus/promouvables) |  |  | 01 |  | 2 059 | 2 059 |
-|  | Reclassement des agents contractuels suite à la réorganisation de l’administration centrale | 3 |  | 01 |  | 21 851 | 21 851 |
-|  | Report de charges 2009 sur 2010 dû au reclassement des agents non-titulaires suite à la mise en oeuvre d’un cadre de gestion par circulaire ministérielle du 23 juin |  |  | 01 |  | 165 460 | 165 460 |
-|  | 2009 |  |  |  |  |  |  |
-|  | Total |  | 3 |  |  | 189 370 | 189 370 |
+| Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mesures statutaires |  |  |  |  | 189 370 | 189 370 |
+| Avancement de grade (modification du taux de promus/promouvables) |  |  | 01 |  | 2 059 | 2 059 |
+| Reclassement des agents contractuels suite à la réorganisation de l’administration centrale | 3 |  | 01 |  | 21 851 | 21 851 |
+| Report de charges 2009 sur 2010 dû au reclassement des agents non-titulaires suite à la mise en oeuvre d’un cadre de gestion par circulaire ministérielle du 23 juin |  |  | 01 |  | 165 460 | 165 460 |
+| 2009 |  |  |  |  |  |  |
+| Total |  | 3 |  |  | 189 370 | 189 370 |
 <!-- /tableau -->
 
 Le montant total indiqué dans le tableau ci-dessus fait référence pour le calcul des 50% de retour catégoriel résultant de l’application du schéma d’emplois. Au delà de ces mesures, le ministère a mis en œuvre en 2010 des mesures sans incidence sur le calcul de retour catégoriel (report de charges 2009 sur 2010 dû au reclassement des agents non titulaires et mesures de restructuration). Le montant indiqué pour l’avancement de grade représente le coût de l’augmentation du taux de promus/provouvables entre 2009 et 2010. Aussi, les effectifs relatifs à cette variation ne peuvent être renseignés.

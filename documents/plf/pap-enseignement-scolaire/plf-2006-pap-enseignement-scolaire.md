@@ -136,19 +136,19 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Enseignement scolaire public du |  | Ministre de l’éducation nation., de | 15.767.413.101 |  | 15.767.413.101 |  | 335.398 |  |
-|  | premier degré |  | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
-|  | Enseignement scolaire public du |  | Ministre de l’éducation nation., de | 27.790.376.346 |  | 27.790.376.346 |  | 477.605 |  |
-|  | second degré |  | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
-| › Vie de l’élève |  |  | Ministre de l’éducation nation., de l’enseign. sup. et de la recherche | 5.905.822.859 |  | 5.905.822.859 |  | 131.783 |  |
-|  | Enseignement privé du premier et du |  | Ministre de l’éducation nation., de | 7.045.695.706 |  | 7.045.695.706 |  | 131.615 |  |
-|  | second degrés |  | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
-|  | Soutien de la politique de l’éducation |  | Ministre de l’éducation nation., de | 1.971.991.191 |  | 1.967.941.541 |  | 28.163 |  |
-|  | nationale |  | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
-|  | Enseignement technique agricole |  | Ministre de l’agriculture et de la pêche |  | 1.259.204.474 |  | 1.259.470.974 |  | 18.955 |
-|  | Totaux |  |  |  | 59.740.503.677 |  | 59.736.720.527 |  | 1.123.519 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Enseignement scolaire public du | Ministre de l’éducation nation., de | 15.767.413.101 |  | 15.767.413.101 |  | 335.398 |  |
+|  | premier degré | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
+|  | Enseignement scolaire public du | Ministre de l’éducation nation., de | 27.790.376.346 |  | 27.790.376.346 |  | 477.605 |  |
+|  | second degré | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
+| › Vie de l’élève |  | Ministre de l’éducation nation., de l’enseign. sup. et de la recherche | 5.905.822.859 |  | 5.905.822.859 |  | 131.783 |  |
+|  | Enseignement privé du premier et du | Ministre de l’éducation nation., de | 7.045.695.706 |  | 7.045.695.706 |  | 131.615 |  |
+|  | second degrés | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
+|  | Soutien de la politique de l’éducation | Ministre de l’éducation nation., de | 1.971.991.191 |  | 1.967.941.541 |  | 28.163 |  |
+|  | nationale | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
+|  | Enseignement technique agricole | Ministre de l’agriculture et de la pêche |  | 1.259.204.474 |  | 1.259.470.974 |  | 18.955 |
+|  | Totaux |  |  | 59.740.503.677 |  | 59.736.720.527 |  | 1.123.519 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1971,11 +1971,11 @@ Crédits demandés pour 2006
 <!-- tableau id=p041-t621 pages=41 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 15.767.413.101 |  | 15.767.413.101 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 15.767.413.101 |  | 15.767.413.101 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 15.767.413.101 |  | 15.767.413.101 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 15.767.413.101 |  | 15.767.413.101 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2043,16 +2043,16 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p044-t109 pages=44 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement pré-élémentaire |  |  | 3.878.902.523 | \+687.993.363 | \+154.689.467 |  | 4.721.585.353 |
-| Enseignement élémentaire |  |  | 7.393.430.851 | \+1.309.104.032 | \+294.902.899 |  | 8.997.437.782 |
-| Besoins éducatifs particuliers |  |  | 1.382.520.492 | \+249.338.479 | \+55.307.038 |  | 1.687.166.009 |
-| Formation des personnels enseignants |  |  | 845.264.164 |  | \+36.467.825 |  | 881.731.989 |
-| Remplacement |  |  | 1.276.542.585 | -1.276.542.585 |  |  | 0 |
-| Pilotage et encadrement pédagogique |  |  | 824.264.068 | -820.554.289 | -3.709.779 |  | 0 |
-| Personnels en situations diverses |  |  | 166.488.418 | -149.339.000 | -17.149.418 |  | 0 |
-|  | Total |  | 15.767.413.101 | 0 | \+520.508.032 |  | 16.287.921.133 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Enseignement pré-élémentaire |  | 3.878.902.523 | \+687.993.363 | \+154.689.467 | 4.721.585.353 |
+| Enseignement élémentaire |  | 7.393.430.851 | \+1.309.104.032 | \+294.902.899 | 8.997.437.782 |
+| Besoins éducatifs particuliers |  | 1.382.520.492 | \+249.338.479 | \+55.307.038 | 1.687.166.009 |
+| Formation des personnels enseignants |  | 845.264.164 |  | \+36.467.825 | 881.731.989 |
+| Remplacement |  | 1.276.542.585 | -1.276.542.585 |  | 0 |
+| Pilotage et encadrement pédagogique |  | 824.264.068 | -820.554.289 | -3.709.779 | 0 |
+| Personnels en situations diverses |  | 166.488.418 | -149.339.000 | -17.149.418 | 0 |
+|  | Total | 15.767.413.101 | 0 | \+520.508.032 | 16.287.921.133 |
 <!-- /tableau -->
 
 <!-- tableau id=p044-t303 pages=44 -->
@@ -5257,11 +5257,11 @@ En 2006, l’Etat finance 3,3 M€ à ce titre.
 <!-- tableau id=p104-t125 pages=104 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 27.790.376.346 |  | 27.790.376.346 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 27.790.376.346 |  | 27.790.376.346 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 27.790.376.346 |  | 27.790.376.346 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 27.790.376.346 |  | 27.790.376.346 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -5470,23 +5470,23 @@ LA RECHERCHE
 <!-- tableau id=p109-t106 pages=109 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement en collège |  |  | 9.895.867.678 | \+1.892.457.145 | \+399.450.777 |  | 12.187.775.600 |
-| Enseignement général et technologique en lycée |  |  | 5.971.867.725 | \+1.543.925.057 | \+254.666.246 |  | 7.770.459.028 |
-| Enseignement professionnel sous statut scolaire |  |  | 3.718.009.861 | \+576.225.785 | \+145.513.101 |  | 4.439.748.747 |
-| Apprentissage |  |  | 27.664.459 | \+11.674.570 | \+1.332.488 |  | 40.671.517 |
-| Enseignement post-baccalauréat en lycée |  |  | 1.797.897.664 | \+309.298.604 | -2.107.196.268 |  | 0 |
-| Besoins éducatifs particuliers |  |  | 1.033.339.271 | \+79.985.859 | \+37.730.162 |  | 1.151.055.292 |
-| Aide à l’insertion professionnelle |  |  | 49.299.409 | \+2.949.596 | \+1.769.773 |  | 54.018.778 |
-| Information et orientation |  |  | 254.000.932 | -241.300.885 | -12.700.047 |  | 0 |
-| Formation continue des adultes et validation des acquis de l’expérience |  |  | 188.949.654 |  | \+6.400.085 |  | 195.349.739 |
-| Formation des personnels enseignants et d’orientation |  |  | 671.832.126 |  | \+33.564.490 |  | 705.396.616 |
-| Remplacement |  |  | 1.027.996.660 | -1.027.996.660 |  |  | 0 |
-| Pilotage, administration et encadrement pédagogique |  |  | 2.806.593.424 | -2.802.242.313 | -4.351.111 |  | 0 |
-| Personnels en situations diverses |  |  | 208.445.405 | -206.364.680 | -2.080.725 |  | 0 |
-| Subventions globalisées aux EPLE |  |  | 138.612.078 | -138.612.078 |  |  | 0 |
-|  | Total |  | 27.790.376.346 | 0 | -1.245.901.029 |  | 26.544.475.317 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Enseignement en collège |  | 9.895.867.678 | \+1.892.457.145 | \+399.450.777 | 12.187.775.600 |
+| Enseignement général et technologique en lycée |  | 5.971.867.725 | \+1.543.925.057 | \+254.666.246 | 7.770.459.028 |
+| Enseignement professionnel sous statut scolaire |  | 3.718.009.861 | \+576.225.785 | \+145.513.101 | 4.439.748.747 |
+| Apprentissage |  | 27.664.459 | \+11.674.570 | \+1.332.488 | 40.671.517 |
+| Enseignement post-baccalauréat en lycée |  | 1.797.897.664 | \+309.298.604 | -2.107.196.268 | 0 |
+| Besoins éducatifs particuliers |  | 1.033.339.271 | \+79.985.859 | \+37.730.162 | 1.151.055.292 |
+| Aide à l’insertion professionnelle |  | 49.299.409 | \+2.949.596 | \+1.769.773 | 54.018.778 |
+| Information et orientation |  | 254.000.932 | -241.300.885 | -12.700.047 | 0 |
+| Formation continue des adultes et validation des acquis de l’expérience |  | 188.949.654 |  | \+6.400.085 | 195.349.739 |
+| Formation des personnels enseignants et d’orientation |  | 671.832.126 |  | \+33.564.490 | 705.396.616 |
+| Remplacement |  | 1.027.996.660 | -1.027.996.660 |  | 0 |
+| Pilotage, administration et encadrement pédagogique |  | 2.806.593.424 | -2.802.242.313 | -4.351.111 | 0 |
+| Personnels en situations diverses |  | 208.445.405 | -206.364.680 | -2.080.725 | 0 |
+| Subventions globalisées aux EPLE |  | 138.612.078 | -138.612.078 |  | 0 |
+|  | Total | 27.790.376.346 | 0 | -1.245.901.029 | 26.544.475.317 |
 <!-- /tableau -->
 
 <!-- tableau id=p109-t466 pages=109 -->
@@ -7080,11 +7080,11 @@ Sur l’action 5 du programme vie de l’élève, il est prévu de rembourser en
 <!-- tableau id=p144-t125 pages=144 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 5.905.822.859 |  | 5.905.822.859 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 5.905.822.859 |  | 5.905.822.859 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 5.905.822.859 |  | 5.905.822.859 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 5.905.822.859 |  | 5.905.822.859 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -7134,14 +7134,14 @@ Accueil et service aux élèves
 <!-- tableau id=p146-t106 pages=146 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Vie scolaire et éducation à la responsabilité |  |  | 1.983.390.219 |  | \+82.404.638 |  | 2.065.794.857 |
-| Santé scolaire |  |  | 332.349.193 |  | \+15.915.374 |  | 348.264.567 |
-| Accompagnement des élèves handicapés |  |  | 184.034.620 |  | \+6.233.603 |  | 190.268.223 |
-| Action sociale |  |  | 614.135.083 |  | \+20.801.926 |  | 634.937.009 |
-| Accueil et service aux élèves |  |  | 2.791.913.744 |  | \+94.567.440 |  | 2.886.481.184 |
-|  | Total |  | 5.905.822.859 |  | \+219.922.981 |  | 6.125.745.840 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Vie scolaire et éducation à la responsabilité |  | 1.983.390.219 |  | \+82.404.638 | 2.065.794.857 |
+| Santé scolaire |  | 332.349.193 |  | \+15.915.374 | 348.264.567 |
+| Accompagnement des élèves handicapés |  | 184.034.620 |  | \+6.233.603 | 190.268.223 |
+| Action sociale |  | 614.135.083 |  | \+20.801.926 | 634.937.009 |
+| Accueil et service aux élèves |  | 2.791.913.744 |  | \+94.567.440 | 2.886.481.184 |
+|  | Total | 5.905.822.859 |  | \+219.922.981 | 6.125.745.840 |
 <!-- /tableau -->
 
 <!-- tableau id=p146-t288 pages=146 -->
@@ -8826,12 +8826,12 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p176-t603 pages=176 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignants du 1er degré |  |  | 43.790 | 43.843 |  | \+53 | 1.655.248.622 |
-| Enseignants du 2nd degré |  |  | 85.338 | 85.246 |  | -92 | 3.766.679.756 |
-| Enseignants stagiaires |  |  | 2.526 | 2.526 |  | 0 | 72.205.710 |
-|  | Total |  | 131.654 | 131.615 |  | -39 | 5.494.134.088 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Enseignants du 1er degré |  |  | 43.790 | 43.843 | \+53 | 1.655.248.622 |
+| Enseignants du 2nd degré |  |  | 85.338 | 85.246 | -92 | 3.766.679.756 |
+| Enseignants stagiaires |  |  | 2.526 | 2.526 | 0 | 72.205.710 |
+|  | Total |  | 131.654 | 131.615 | -39 | 5.494.134.088 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -9273,11 +9273,11 @@ Une enveloppe de 2,2 M€ est prévue pour prendre en charge les frais de dépla
 <!-- tableau id=p185-t125 pages=185 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 7.045.695.706 |  | 7.045.695.706 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 7.045.695.706 |  | 7.045.695.706 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 7.045.695.706 |  | 7.045.695.706 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 7.045.695.706 |  | 7.045.695.706 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -9347,21 +9347,21 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p187-t106 pages=187 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement pré-élémentaire |  |  | 562.365.331 | \+46.046.674 | \+21.878.502 |  | 630.290.507 |
-| Enseignement élémentaire |  |  | 1.003.191.495 | \+81.819.398 | \+39.008.784 |  | 1.124.019.677 |
-| Enseignement en collège |  |  | 1.771.726.305 | \+579.985.990 | \+88.629.681 |  | 2.440.341.976 |
-| Enseignement général et technologique en lycée |  |  | 1.094.189.214 | \+271.733.397 | \+50.676.835 |  | 1.416.599.446 |
-| Enseignement professionnel sous statut scolaire |  |  | 728.521.771 | \+200.055.089 | \+33.924.866 |  | 962.501.726 |
-| Enseignement post-baccalauréat en lycée |  |  | 247.448.484 | \+63.460.339 | -310.908.823 |  | 0 |
-| Dispositifs spécifiques de scolarisation |  |  | 142.859.593 | \+23.337.781 | \+6.159.193 |  | 172.356.567 |
-| Actions sociales en faveur des élèves |  |  | 68.052.200 |  | \+2.305.058 |  | 70.357.258 |
-| Fonctionnement des établissements |  |  | 848.362.179 | -848.362.179 |  |  | 0 |
-| Formation initiale et continue des enseignants |  |  | 160.902.645 |  | \+5.450.079 |  | 166.352.724 |
-| Remplacement |  |  | 149.374.349 | -149.374.349 |  |  | 0 |
-| Soutien |  |  | 268.702.140 | -268.702.140 |  |  | 0 |
-|  | Total |  | 7.045.695.706 | 0 | -62.875.825 |  | 6.982.819.881 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Enseignement pré-élémentaire |  | 562.365.331 | \+46.046.674 | \+21.878.502 | 630.290.507 |
+| Enseignement élémentaire |  | 1.003.191.495 | \+81.819.398 | \+39.008.784 | 1.124.019.677 |
+| Enseignement en collège |  | 1.771.726.305 | \+579.985.990 | \+88.629.681 | 2.440.341.976 |
+| Enseignement général et technologique en lycée |  | 1.094.189.214 | \+271.733.397 | \+50.676.835 | 1.416.599.446 |
+| Enseignement professionnel sous statut scolaire |  | 728.521.771 | \+200.055.089 | \+33.924.866 | 962.501.726 |
+| Enseignement post-baccalauréat en lycée |  | 247.448.484 | \+63.460.339 | -310.908.823 | 0 |
+| Dispositifs spécifiques de scolarisation |  | 142.859.593 | \+23.337.781 | \+6.159.193 | 172.356.567 |
+| Actions sociales en faveur des élèves |  | 68.052.200 |  | \+2.305.058 | 70.357.258 |
+| Fonctionnement des établissements |  | 848.362.179 | -848.362.179 |  | 0 |
+| Formation initiale et continue des enseignants |  | 160.902.645 |  | \+5.450.079 | 166.352.724 |
+| Remplacement |  | 149.374.349 | -149.374.349 |  | 0 |
+| Soutien |  | 268.702.140 | -268.702.140 |  | 0 |
+|  | Total | 7.045.695.706 | 0 | -62.875.825 | 6.982.819.881 |
 <!-- /tableau -->
 
 <!-- tableau id=p187-t416 pages=187 -->
@@ -11513,11 +11513,11 @@ Le chapitre III de la loi n°2004-809 du 13 août 2004 relative aux libertés et
 <!-- tableau id=p228-t531 pages=228 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.971.991.191 |  | 1.919.398.969 |  | 52.592.222 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 267.296.000 |  | 48.542.572 |  | 218.753.428 |
-|  | Total pour le programme | 2.239.287.191 |  | 1.967.941.541 |  | 271.345.650 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.971.991.191 |  | 1.919.398.969 | 52.592.222 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 267.296.000 |  | 48.542.572 | 218.753.428 |
+|  | Total pour le programme | 2.239.287.191 |  | 1.967.941.541 | 271.345.650 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -12066,19 +12066,19 @@ RECHERCHE SPATIALE
 <!-- tableau id=p239-t106 pages=239 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Pilotage et mise en oeuvre des politiques éducatives et de recherche |  |  | 364.181.203 |  | -364.181.203 |  | 0 |
-| Évaluation et contrôle |  |  | 51.652.657 |  | -51.652.657 |  | 0 |
-| Communication |  |  | 18.555.844 |  | -18.555.844 |  | 0 |
-| Expertise juridique |  |  | 15.294.653 |  | -15.294.653 |  | 0 |
-| Action internationale |  |  | 17.064.248 |  | -17.064.248 |  | 0 |
-| Politique des ressources humaines |  |  | 567.452.519 |  | -567.452.519 |  | 0 |
-| Établissements d’appui de la politique éducative |  |  | 158.516.155 |  | -158.516.155 |  | 0 |
-| Logistique, système d’information, immobilier |  |  | 622.438.456 |  | -622.456.806 |  | -18.350 |
-| Certification |  |  | 142.339.433 |  | -142.339.433 |  | 0 |
-| Transports scolaires |  |  | 10.446.373 |  | -10.446.373 |  | 0 |
-|  | Total |  | 1.967.941.541 |  | -1.967.959.891 |  | -18.350 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Pilotage et mise en oeuvre des politiques éducatives et de recherche |  | 364.181.203 |  | -364.181.203 | 0 |
+| Évaluation et contrôle |  | 51.652.657 |  | -51.652.657 | 0 |
+| Communication |  | 18.555.844 |  | -18.555.844 | 0 |
+| Expertise juridique |  | 15.294.653 |  | -15.294.653 | 0 |
+| Action internationale |  | 17.064.248 |  | -17.064.248 | 0 |
+| Politique des ressources humaines |  | 567.452.519 |  | -567.452.519 | 0 |
+| Établissements d’appui de la politique éducative |  | 158.516.155 |  | -158.516.155 | 0 |
+| Logistique, système d’information, immobilier |  | 622.438.456 |  | -622.456.806 | -18.350 |
+| Certification |  | 142.339.433 |  | -142.339.433 | 0 |
+| Transports scolaires |  | 10.446.373 |  | -10.446.373 | 0 |
+|  | Total | 1.967.941.541 |  | -1.967.959.891 | -18.350 |
 <!-- /tableau -->
 
 <!-- tableau id=p239-t375 pages=239 -->
@@ -13452,11 +13452,11 @@ L’Observatoire National de l’Enseignement Agricole (ONEA) doit disposer dans
 <!-- tableau id=p270-t423 pages=270 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.259.204.474 |  | 1.256.624.803 |  | 2.579.671 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.846.171 |  | 2.846.171 |  | 0 |
-|  | Total pour le programme | 1.262.050.645 |  | 1.259.470.974 |  | 2.579.671 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.259.204.474 |  | 1.256.624.803 | 2.579.671 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.846.171 |  | 2.846.171 | 0 |
+|  | Total pour le programme | 1.262.050.645 |  | 1.259.470.974 | 2.579.671 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -13660,14 +13660,14 @@ Moyens communs à l’enseignement technique agricole, public et privé
 <!-- tableau id=p275-t130 pages=275 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Mise en oeuvre de l’enseignement dans les établissements publics |  |  | 687.527.873 | -29.167.704 | \+35.515.303 |  | 693.875.472 |
-| Mise en oeuvre des enseignements dans les établissements privés |  |  | 483.255.062 | \+6.783.883 | \+15.359.143 |  | 505.398.088 |
-| Aide sociale aux élèves (enseignement public et privé) |  |  | 77.590.224 | 0 | \+1.101.951 |  | 78.692.175 |
-| Évolution des compétences et dynamique territoriale |  |  | 6.665.671 | \+26.494.169 | \+28.270.088 |  | 61.429.928 |
-| Moyens communs à l’enseignement technique agricole, public et privé |  |  | 4.432.144 | -4.110.348 | \+12.632.607 |  | 12.954.403 |
-|  | Total |  | 1.259.470.974 | 0 | \+92.879.092 |  | 1.352.350.066 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Mise en oeuvre de l’enseignement dans les établissements publics |  | 687.527.873 | -29.167.704 | \+35.515.303 | 693.875.472 |
+| Mise en oeuvre des enseignements dans les établissements privés |  | 483.255.062 | \+6.783.883 | \+15.359.143 | 505.398.088 |
+| Aide sociale aux élèves (enseignement public et privé) |  | 77.590.224 | 0 | \+1.101.951 | 78.692.175 |
+| Évolution des compétences et dynamique territoriale |  | 6.665.671 | \+26.494.169 | \+28.270.088 | 61.429.928 |
+| Moyens communs à l’enseignement technique agricole, public et privé |  | 4.432.144 | -4.110.348 | \+12.632.607 | 12.954.403 |
+|  | Total | 1.259.470.974 | 0 | \+92.879.092 | 1.352.350.066 |
 <!-- /tableau -->
 
 <!-- tableau id=p275-t339 pages=275 -->

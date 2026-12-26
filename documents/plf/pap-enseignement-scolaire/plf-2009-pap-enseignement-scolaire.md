@@ -4016,13 +4016,13 @@ Subventions pédagogiques à la Polynésie française : 6,7 M€ - Transfert aux
 Droits d’auteur : 0,58 M€ - Dépenses de fonctionnement Des conventions sur l’utilisation des œuvres de l’esprit à des fins d’illustration des activités d’enseignement et de recherche ont été signées le 13 mars 2006 avec les sociétés de perception et de répartition de droits tels que la PROCIREP, la SACEM ou la SEAM et ce, pour la période 2006-2008. L’utilisation de ces œuvres donne lieu au paiement de droits forfaitaires à partir des programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré », « Enseignement privé du premier et du second degrés ». De nouveaux accords entreront en vigueur à partir du 1er janvier 2009. Dans l’attente de ces nouvelles conventions, le montant qu’il est prévu de consacrer à ces contributions sur le programme est évalué à 583 000 € et réparti comme suit :
 
 <!-- tableau id=p126-t359 pages=126 -->
-| Actions | Montant programmé en 2009 | Montant programmé en 2009 |
-| --- | --- | --- |
-| Action 01 Enseignement en collège |  | 0,32 M€ |
-| › Action 02 Enseignement général et technologique en lycée |  | 0,15 M€ |
-| › Action 03 Enseignement professionnel |  | 0,09 M€ |
-| › Action 05 Enseignement post-baccalauréat |  | 0,02 M€ |
-| TOTAL |  | 0,58 M€ |
+| Actions | Montant programmé en 2009 |
+| --- | --- |
+| Action 01 Enseignement en collège | 0,32 M€ |
+| › Action 02 Enseignement général et technologique en lycée | 0,15 M€ |
+| › Action 03 Enseignement professionnel | 0,09 M€ |
+| › Action 05 Enseignement post-baccalauréat | 0,02 M€ |
+| TOTAL | 0,58 M€ |
 <!-- /tableau -->
 
 <!-- p. 127 -->

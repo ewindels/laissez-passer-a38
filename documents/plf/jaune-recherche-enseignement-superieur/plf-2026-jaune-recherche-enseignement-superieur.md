@@ -2982,13 +2982,13 @@ MESR publiera les données CIR 2023 définitives.
 <!-- tableau id=p090-t159 pages=90 -->
 Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et créances afférentes selon le type de dépenses déclarées en 2022
 
-| Type de dépenses déclarées | Type de dépenses déclarées | Nombre de déclarants | Nombre de déclarants |  | Dépenses déclarées › (en M€) |  | % des dépens es |  | Nombre de bénéficiair es | Créance (en M€) | Créance (en M€) |  | % de créanc e |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Recherche |  | 19 098 |  | 25 153 |  | 93,1 |  | 16 089 |  | 7 318 |  | 93,0 |
-|  | Innovation |  | 11 030 |  | 1 659 |  | 6,1 |  | 10 688 |  | 500 |  | 6,4 |
-|  | Collection |  | 750 |  | 163 |  | 0,6 |  | 726 |  | 31 |  | 0,4 |
-|  | Collaboration de recherche | 318 |  | 37 |  | 0,1 |  | 313 |  | 16 |  | 0,2 |  |
-|  | Ensemble |  | 29 736(a) |  | 27 012 |  | 100 |  | 23 541(a) |  | 7 866 |  | 100 |
+| Type de dépenses déclarées | Nombre de déclarants | Nombre de déclarants |  | Dépenses déclarées › (en M€) |  | % des dépens es |  | Nombre de bénéficiair es | Créance (en M€) | Créance (en M€) |  | % de créanc e |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Recherche |  | 19 098 |  | 25 153 |  | 93,1 |  | 16 089 |  | 7 318 |  | 93,0 |
+| Innovation |  | 11 030 |  | 1 659 |  | 6,1 |  | 10 688 |  | 500 |  | 6,4 |
+| Collection |  | 750 |  | 163 |  | 0,6 |  | 726 |  | 31 |  | 0,4 |
+| Collaboration de recherche | 318 |  | 37 |  | 0,1 |  | 313 |  | 16 |  | 0,2 |  |
+| Ensemble |  | 29 736(a) |  | 27 012 |  | 100 |  | 23 541(a) |  | 7 866 |  | 100 |
 <!-- /tableau -->
 
 Source : MESR-DGRI-Sittar, avril 2025 (données provisoires).
@@ -8229,18 +8229,18 @@ campus des métiers et des qualifications les plus innovants les moyens de confo
 <!-- tableau id=p281-t312 pages=281 -->
 Les Programmes prioritaires de recherche (PPR) regroupent un ensemble de programmes permettant d’investir sur la structuration des moyens de la recherche française autour de grands enjeux.
 
-| PPR | Pilote scientifique | Montant total | Montant total | Nb de projets financés | Nb de projets financés | Montant engagé | Montant engagé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Make our planet great again | CNRS |  | 30 M€ |  | 41 |  | 26,9 M€ |
-| Instituts interdisciplinaires d’intelligence artificielle (3IA) | Contractualisation directe avec les instituts |  | 88 M€ |  | 4 |  | 88 M€ |
-| Cultiver et protéger autrement | INRAE |  | 30 M€ |  | 11 |  | 27,9 M€ |
-| Sport de très haute performance | CNRS |  | 20,4 M€ |  | 12 |  | 20,4 M€ |
-| Maladies rares | INSERM |  | 20 M€ |  | 20 |  | 19,6 M€ |
-| Antibiorésistance | INSERM |  | 40 M€ |  | 23 |  | 34 M€ |
-| Autonomie: vieillissement et situation de handicap | CNRS |  | 30 M€ |  | 12 |  | 24,7 M€ |
-| Océans et Climat | IFREMER / CNRS |  | 40 M€ |  | 8 |  | 17,9 € |
-| Sciences pour l’éducation | CNRS / Université de Poitiers | 35 M€ (1) |  |  | 2 |  | 8 M€ |
-| Outre-mer | IRD |  | 15 M€ |  | 1 |  | 5 M€ |
+| PPR | Pilote scientifique | Montant total | Montant total | Nb de projets financés | Montant engagé |
+| --- | --- | --- | --- | --- | --- |
+| Make our planet great again | CNRS |  | 30 M€ | 41 | 26,9 M€ |
+| Instituts interdisciplinaires d’intelligence artificielle (3IA) | Contractualisation directe avec les instituts |  | 88 M€ | 4 | 88 M€ |
+| Cultiver et protéger autrement | INRAE |  | 30 M€ | 11 | 27,9 M€ |
+| Sport de très haute performance | CNRS |  | 20,4 M€ | 12 | 20,4 M€ |
+| Maladies rares | INSERM |  | 20 M€ | 20 | 19,6 M€ |
+| Antibiorésistance | INSERM |  | 40 M€ | 23 | 34 M€ |
+| Autonomie: vieillissement et situation de handicap | CNRS |  | 30 M€ | 12 | 24,7 M€ |
+| Océans et Climat | IFREMER / CNRS |  | 40 M€ | 8 | 17,9 € |
+| Sciences pour l’éducation | CNRS / Université de Poitiers | 35 M€ (1) |  | 2 | 8 M€ |
+| Outre-mer | IRD |  | 15 M€ | 1 | 5 M€ |
 <!-- /tableau -->
 
 (1) Initialement doté de 20 M€, le PPR Sciences pour l’éducation a été abondé de 15 M€ supplémentaire suite à sa fusion avec le PEPR Enseignement et numérique (crédits France 2030).
@@ -8611,14 +8611,14 @@ financement initial, elles sont affectées à l’État qui les verse, ce qui me
 <!-- tableau id=p292-t125 pages=292 -->
 Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
 
-| Financeur initial | 2010 | 2010 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024p | 2024p | 2024p › (en millions d’euros aux prix 2024) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| État1 |  | 71,4 % |  | 67,9 % |  | 67,5 % |  | 66,3 % |  | 65,8 % |  | 61,9 % |  | 58,9 % |  | 57,3 % |  | 56,3 % | 25 282,5 |
-| dont MESR |  | 62,9 % |  | 60,9 % |  | 60,2 % |  | 59,2 % |  | 58,8 % |  | 54,4 % |  | 51,0 % |  | 49,9 % |  | 49,5 % | 22 231,3 |
-| Collectivités territoriales |  | 10,6 % |  | 10,6 % |  | 10,2 % |  | 10,2 % |  | 8,3 % |  | 8,0 % |  | 7,6 % |  | 7,4 % |  | 7,5 % | 3 375,1 |
-| Autres administrations publiques2 |  | 1,7 % |  | 3,2 % |  | 3,2 % |  | 3,3 % |  | 3,1 % |  | 3,3 % |  | 3,6 % |  | 3,5 % |  | 3,8 % | 1 710,7 |
-| Entreprises |  | 7,8 % |  | 9,3 % |  | 9,6 % |  | 10,1 % |  | 13,6 % |  | 17,1 % |  | 19,6 % |  | 21,2 % |  | 21,8 % | 9 761,8 |
-| Ménages |  | 8,5 % |  | 9,1 % |  | 9,5 % |  | 10,1 % |  | 9,2 % |  | 9,7 % |  | 10,3 % |  | 10,5 % |  | 10,6 % | 4 743,4 |
+| Financeur initial | 2010 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024p | 2024p › (en millions d’euros aux prix 2024) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| État1 | 71,4 % | 67,9 % | 67,5 % | 66,3 % | 65,8 % | 61,9 % | 58,9 % | 57,3 % | 56,3 % | 25 282,5 |
+| dont MESR | 62,9 % | 60,9 % | 60,2 % | 59,2 % | 58,8 % | 54,4 % | 51,0 % | 49,9 % | 49,5 % | 22 231,3 |
+| Collectivités territoriales | 10,6 % | 10,6 % | 10,2 % | 10,2 % | 8,3 % | 8,0 % | 7,6 % | 7,4 % | 7,5 % | 3 375,1 |
+| Autres administrations publiques2 | 1,7 % | 3,2 % | 3,2 % | 3,3 % | 3,1 % | 3,3 % | 3,6 % | 3,5 % | 3,8 % | 1 710,7 |
+| Entreprises | 7,8 % | 9,3 % | 9,6 % | 10,1 % | 13,6 % | 17,1 % | 19,6 % | 21,2 % | 21,8 % | 9 761,8 |
+| Ménages | 8,5 % | 9,1 % | 9,5 % | 10,1 % | 9,2 % | 9,7 % | 10,3 % | 10,5 % | 10,6 % | 4 743,4 |
 <!-- /tableau -->
 
 2024p : données provisoires
@@ -14578,128 +14578,128 @@ Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exéc
 <!-- entete-page: 476 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2026 -->
 
 <!-- tableau id=p478-t114 pages=478 -->
-|  | Secteur public | Secteur public | Secteur privé | Total | Total |
-| --- | --- | --- | --- | --- | --- |
-| Institut national du patrimoine (filière " conservateurs") |  | 75 |  |  | 75 |
-| Institut national du patrimoine (filière " restaurateurs") |  | 94 |  |  | 94 |
-| ARTS PLASTIQUES |  | 11 434 | - |  | 11 434 |
-| École nationale supérieure des arts décoratifs |  | 671 |  |  | 671 |
-| École nationale supérieure des beaux-arts |  | 603 |  |  | 603 |
-| École nationale supérieure de création industrielle (cotutelle avec industrie) |  | 364 |  |  | 364 |
-| École nationale supérieure de la photographie Arles |  | 87 |  |  | 87 |
-| École nationale supérieure d’art de Bourges |  | 168 |  |  | 168 |
-| École nationale supérieure d’art de Cergy – Pontoise |  | 207 |  |  | 207 |
-| École nationale supérieure d’art de Dijon |  | 189 |  |  | 189 |
-| École nationale supérieure d’art de Limoges |  | 177 |  |  | 177 |
-| École nationale supérieure d’art de Nancy |  | 227 |  |  | 227 |
-| École nationale supérieure d’art de Nice- Villa Arson |  | 215 |  |  | 215 |
-| Le Fresnoy, studio national des arts contemporain |  | 45 |  |  | 45 |
-| École supérieure d’art (Aix-en-Provence) |  | 170 |  |  | 170 |
-| École supérieure d’art et de design (Amiens) |  | 202 |  |  | 202 |
-| École européenne supérieure de l’image (Angoulême et Poitiers) |  | 250 |  |  | 250 |
-| École supérieure d’art de l’agglomération d’Annecy |  | 156 |  |  | 156 |
-| École supérieure d’art Avignon |  | 121 |  |  | 121 |
-| École supérieure des beaux-arts (Tours Angers Le Mans) |  | 654 |  |  | 654 |
-| Institut supérieur des beaux-arts (Besançon) |  | 196 |  |  | 196 |
-| École d’enseignement supérieur d’art (Bordeaux) |  | 259 |  |  | 259 |
-| École européenne supérieure d’art de Bretagne (Brest, Lorient, Quimper et Rennes) |  | 823 |  |  | 823 |
-| École supérieure d’art et des médias (Caen et Cherbourg) |  | 302 |  |  | 302 |
-| École supérieure d’art et de communication (Cambrai) |  | 86 |  |  | 86 |
-| École supérieure d’art de Clermont Métropole |  | 172 |  |  | 172 |
-| École supérieure d’art du Nord Pas-de-Calais (Dunkerque et Tourcoing) |  | 305 |  |  | 305 |
-| École supérieure d’art de La Réunion (Le Port) |  | 115 |  |  | 115 |
-| École supérieure d’art et de design (Le Havre, Rouen) |  | 299 |  |  | 299 |
-| École nationale supérieure des beaux-arts de Lyon |  | 291 |  |  | 291 |
-| École supérieure d’art et de design Marseille- Méditerranée |  | 352 |  |  | 352 |
-| École supérieure des beaux-arts Montpellier- Méditerranée-Métropole |  | 163 |  |  | 163 |
-| École supérieure des beaux-arts Nantes Métropole |  | 496 |  |  | 496 |
-| École supérieure des beaux-arts Nîmes |  | 132 |  |  | 132 |
-| École supérieure d’art et de design d’Orléans |  | 323 |  |  | 323 |
-| École supérieure d’art des Pyrénées (Pau, Tarbes) |  | 248 |  |  | 248 |
-| École supérieure d’art et de design (Reims) |  | 227 |  |  | 227 |
-| École supérieure d’art et de design (Saint-Étienne) |  | 359 |  |  | 359 |
+|  | Secteur public | Secteur privé | Total |
+| --- | --- | --- | --- |
+| Institut national du patrimoine (filière " conservateurs") | 75 |  | 75 |
+| Institut national du patrimoine (filière " restaurateurs") | 94 |  | 94 |
+| ARTS PLASTIQUES | 11 434 | - | 11 434 |
+| École nationale supérieure des arts décoratifs | 671 |  | 671 |
+| École nationale supérieure des beaux-arts | 603 |  | 603 |
+| École nationale supérieure de création industrielle (cotutelle avec industrie) | 364 |  | 364 |
+| École nationale supérieure de la photographie Arles | 87 |  | 87 |
+| École nationale supérieure d’art de Bourges | 168 |  | 168 |
+| École nationale supérieure d’art de Cergy – Pontoise | 207 |  | 207 |
+| École nationale supérieure d’art de Dijon | 189 |  | 189 |
+| École nationale supérieure d’art de Limoges | 177 |  | 177 |
+| École nationale supérieure d’art de Nancy | 227 |  | 227 |
+| École nationale supérieure d’art de Nice- Villa Arson | 215 |  | 215 |
+| Le Fresnoy, studio national des arts contemporain | 45 |  | 45 |
+| École supérieure d’art (Aix-en-Provence) | 170 |  | 170 |
+| École supérieure d’art et de design (Amiens) | 202 |  | 202 |
+| École européenne supérieure de l’image (Angoulême et Poitiers) | 250 |  | 250 |
+| École supérieure d’art de l’agglomération d’Annecy | 156 |  | 156 |
+| École supérieure d’art Avignon | 121 |  | 121 |
+| École supérieure des beaux-arts (Tours Angers Le Mans) | 654 |  | 654 |
+| Institut supérieur des beaux-arts (Besançon) | 196 |  | 196 |
+| École d’enseignement supérieur d’art (Bordeaux) | 259 |  | 259 |
+| École européenne supérieure d’art de Bretagne (Brest, Lorient, Quimper et Rennes) | 823 |  | 823 |
+| École supérieure d’art et des médias (Caen et Cherbourg) | 302 |  | 302 |
+| École supérieure d’art et de communication (Cambrai) | 86 |  | 86 |
+| École supérieure d’art de Clermont Métropole | 172 |  | 172 |
+| École supérieure d’art du Nord Pas-de-Calais (Dunkerque et Tourcoing) | 305 |  | 305 |
+| École supérieure d’art de La Réunion (Le Port) | 115 |  | 115 |
+| École supérieure d’art et de design (Le Havre, Rouen) | 299 |  | 299 |
+| École nationale supérieure des beaux-arts de Lyon | 291 |  | 291 |
+| École supérieure d’art et de design Marseille- Méditerranée | 352 |  | 352 |
+| École supérieure des beaux-arts Montpellier- Méditerranée-Métropole | 163 |  | 163 |
+| École supérieure des beaux-arts Nantes Métropole | 496 |  | 496 |
+| École supérieure des beaux-arts Nîmes | 132 |  | 132 |
+| École supérieure d’art et de design d’Orléans | 323 |  | 323 |
+| École supérieure d’art des Pyrénées (Pau, Tarbes) | 248 |  | 248 |
+| École supérieure d’art et de design (Reims) | 227 |  | 227 |
+| École supérieure d’art et de design (Saint-Étienne) | 359 |  | 359 |
 <!-- /tableau -->
 
 <!-- p. 479 -->
 <!-- entete-page: PLF 2026 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 477 -->
 
 <!-- tableau id=p479-t114 pages=479-480 -->
-|  | Secteur public | Secteur privé | Total | Total |
-| --- | --- | --- | --- | --- |
-| École supérieure d’art et de design Toulon Provence Méditerranée | 191 |  |  | 191 |
-| École supérieure d’art et de design (Grenoble, Valence) | 219 |  |  | 219 |
-| École supérieure d’art et de design (Valenciennes) | 19 |  |  | 19 |
-| École supérieure d’art Pays Basque (Biarritz, Bayonne) | 66 |  |  | 66 |
-| École Média Art Fructidor (Chalon-sur-Saône) | 39 |  |  | 39 |
-| Campus Caribéen des Arts (Fort de France) | 152 |  |  | 152 |
-| Institut supérieur des arts de Toulouse (Beaux-Arts) | 304 |  |  | 304 |
-| Haute école des arts du Rhin (Mulhouse, Strasbourg-Arts plastiques) | 575 |  |  | 575 |
-| École supérieure d’art de Lorraine (Metz/Épinal-Arts plastiques) | 215 |  |  | 215 |
-| 23 établissements agréés préparatoires à l’enseignement supérieur en arts plastiques | NC |  |  | - |
-| THÉÂTRE, CIRQUE, MARIONNETTES | 487 | - |  | 487 |
-| Conservatoire national supérieur d’art dramatique | 110 |  |  | 110 |
-| École supérieure d’art dramatique du TSN (Strasbourg) | 53 |  |  | 53 |
-| École supérieure de comédiens par l’alternance du Studio d’Asnières | 47 |  |  | 47 |
-| École supérieure de théâtre Bordeaux Aquitaine | 22 |  |  | 22 |
-| École supérieure d’art dramatique du Théâtre national de Bretagne | 20 |  |  | 20 |
-| École régionale d’acteurs de Cannes et de Marseille | 41 |  |  | 41 |
-| École du Nord – École professionnelle supérieure d’art dramatique Hauts de France | 19 |  |  | 19 |
-| École supérieure de Théâtre de l’Union | 16 |  |  | 16 |
-| École supérieure d’art dramatique de Montpellier | 12 |  |  | 12 |
-| École de la Comédie de Saint-Étienne | 31 |  |  | 31 |
-| Centre national des arts du cirque de Châlons-en- Champagne | 37 |  |  | 37 |
-| École supérieure de cirque Académie Fratellini | 26 |  |  | 26 |
-| École nationale des arts du cirque de Rosny | 13 |  |  | 13 |
-| École nationale supérieure des arts de la marionnette de Charleville-Mézières | 16 |  |  | 16 |
-| École supérieure des arts du cirque Toulouse Occitanie – Le Lido | 24 |  |  | 24 |
-| 5 classes préparatoires aux écoles supérieures de théâtre | NC |  |  | - |
-| 8 établissements agréés, préparatoires à l’enseignement supérieur en théâtre (conservatoires à rayonnements régionaux ou départementaux) | NC |  |  | - |
-| 7 classes préparatoires aux écoles supérieures de cirque | NC |  |  | - |
-| › MUSIQUE ET DANSE | 3 354 | - |  | 3 354 |
-| › Conservatoire national supérieur de musique et de danse de Paris | 1 170 |  |  | 1 170 |
-| › Conservatoire national supérieur de musique et de danse de Lyon | 639 |  |  | 639 |
-| › Pôle Aliénor | 73 |  |  | 73 |
-| › Centre de formation des enseignants de la danse et de la musique de Normandie | 49 |  |  | 49 |
-| › Centre de formation des enseignants de la danse et de la musique de Rhône Alpes | 77 |  |  | 77 |
-| › École supérieure de musique et de danse Nord de France (Lille) | 131 |  |  | 131 |
-| › École de danse de l’Opéra national de Paris (Nanterre) | 57 |  |  | 57 |
-| › Centre national de danse contemporaine (Angers) | 20 |  |  | 20 |
-| › Pôle national supérieur de danse Rosella Hightower | 82 |  |  | 82 |
-| › Pôle d’enseignement supérieur musique et danse Bordeaux Aquitaine | 73 |  |  | 73 |
-| › Pôle d’enseignement supérieur spectacle vivant – Pont supérieur (Nantes et Rennes) | 131 |  |  | 131 |
-| › École supérieure de musique Bourgogne Franche-Comté | 96 |  |  | 96 |
-| › Pôle supérieur d’enseignement artistique Aubervilliers - La Courneuve - Seine-Saint-Denis Ile de France | 135 |  |  | 135 |
-| › Institut d’enseignement supérieur de la musique Europe Méditerranée (Aix en Provence) | 107 |  |  | 107 |
-| › Pôle Supérieur Paris Boulogne-Billancourt (musique, danse, théâtre) | 206 |  |  | 206 |
-| › Institut supérieur des arts de Toulouse (spectacle du vivant) | 101 |  |  | 101 |
-| › Haute école des arts du Rhin (musique) | 148 |  |  | 148 |
-| › École supérieure d’art de Lorraine (CEFEDEM) | 59 |  |  | 59 |
-| › 22 établissements hors ESC dispensant la formation du diplôme d’État de professeur de danse (18 privés et 4 publics) | NC |  |  | - |
-| › 21 établissements agréés, préparatoires à l’enseignement supérieur en musique (conservatoires à rayonnements régionaux ou départementaux) | NC |  |  | - |
-| › 9 établissements agréés, préparatoires à l’enseignement supérieur en danse (conservatoires à rayonnements régionaux ou départementaux) | NC |  |  | - |
-| › CINÉMA, AUDIOVISUEL | 376 | - |  | 376 |
-| › La Femis (École nationale supérieure des métiers de l’image et du son) | 205 |  |  | 205 |
-| › Ina SUP (École supérieure de l’audiovisuel et du numérique) | 171 |  |  | 171 |
-| Total CULTURE | 36 266 | - |  | 36 266 |
-| DÉFENSE |  |  |  |  |
-| › ÉCOLES D’INGENIEURS | 8 971 | - |  | 8 971 |
-| › Écoles de la DGA | 7 739 |  |  | 7 739 |
-| › École spéciale militaire de Saint-Cyr | 535 |  |  | 535 |
-| › École de l’air et de l’espace de Salon de Provence | 385 |  |  | 385 |
-| › École navale | 257 |  |  | 257 |
-| › École nationale supérieure des ingénieurs de l’infrastructure militaire | 55 |  |  | 55 |
-| › AUTRES ÉCOLES | 1 544 | - |  | 1 544 |
-| › Écoles du service de santé (Lyon, Bordeaux et Val–de- Grâce) | 1 056 |  |  | 1 056 |
-| › École de guerre | 338 |  |  | 338 |
-| › Centre des hautes études militaires | 38 |  |  | 38 |
-| › École du commissariat des armées | 85 |  |  | 85 |
-| › Centre d’enseignement militaire supérieur Air | 27 |  |  | 27 |
-| › Secteur "scolaire" | 1 476 | - |  | 1 476 |
-| ›› CPGE | 1 195 |  |  | 1 195 |
-| ›› Ecole militaire préparatoire technique (EMPT), ex CÉTAT(*) | 281 |  |  | 281 |
-| Total DEFENSE (*) | 11 991 | - |  | 11 991 |
-| MINISTÈRE DE L’ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMERIQUE |  |  |  |  |
-| ÉCOLES D’INGENIEURS ET DE MANAGEMENT | 1 471 | - |  | 1 471 |
+|  | Secteur public | Secteur privé | Total |
+| --- | --- | --- | --- |
+| École supérieure d’art et de design Toulon Provence Méditerranée | 191 |  | 191 |
+| École supérieure d’art et de design (Grenoble, Valence) | 219 |  | 219 |
+| École supérieure d’art et de design (Valenciennes) | 19 |  | 19 |
+| École supérieure d’art Pays Basque (Biarritz, Bayonne) | 66 |  | 66 |
+| École Média Art Fructidor (Chalon-sur-Saône) | 39 |  | 39 |
+| Campus Caribéen des Arts (Fort de France) | 152 |  | 152 |
+| Institut supérieur des arts de Toulouse (Beaux-Arts) | 304 |  | 304 |
+| Haute école des arts du Rhin (Mulhouse, Strasbourg-Arts plastiques) | 575 |  | 575 |
+| École supérieure d’art de Lorraine (Metz/Épinal-Arts plastiques) | 215 |  | 215 |
+| 23 établissements agréés préparatoires à l’enseignement supérieur en arts plastiques | NC |  | - |
+| THÉÂTRE, CIRQUE, MARIONNETTES | 487 | - | 487 |
+| Conservatoire national supérieur d’art dramatique | 110 |  | 110 |
+| École supérieure d’art dramatique du TSN (Strasbourg) | 53 |  | 53 |
+| École supérieure de comédiens par l’alternance du Studio d’Asnières | 47 |  | 47 |
+| École supérieure de théâtre Bordeaux Aquitaine | 22 |  | 22 |
+| École supérieure d’art dramatique du Théâtre national de Bretagne | 20 |  | 20 |
+| École régionale d’acteurs de Cannes et de Marseille | 41 |  | 41 |
+| École du Nord – École professionnelle supérieure d’art dramatique Hauts de France | 19 |  | 19 |
+| École supérieure de Théâtre de l’Union | 16 |  | 16 |
+| École supérieure d’art dramatique de Montpellier | 12 |  | 12 |
+| École de la Comédie de Saint-Étienne | 31 |  | 31 |
+| Centre national des arts du cirque de Châlons-en- Champagne | 37 |  | 37 |
+| École supérieure de cirque Académie Fratellini | 26 |  | 26 |
+| École nationale des arts du cirque de Rosny | 13 |  | 13 |
+| École nationale supérieure des arts de la marionnette de Charleville-Mézières | 16 |  | 16 |
+| École supérieure des arts du cirque Toulouse Occitanie – Le Lido | 24 |  | 24 |
+| 5 classes préparatoires aux écoles supérieures de théâtre | NC |  | - |
+| 8 établissements agréés, préparatoires à l’enseignement supérieur en théâtre (conservatoires à rayonnements régionaux ou départementaux) | NC |  | - |
+| 7 classes préparatoires aux écoles supérieures de cirque | NC |  | - |
+| › MUSIQUE ET DANSE | 3 354 | - | 3 354 |
+| › Conservatoire national supérieur de musique et de danse de Paris | 1 170 |  | 1 170 |
+| › Conservatoire national supérieur de musique et de danse de Lyon | 639 |  | 639 |
+| › Pôle Aliénor | 73 |  | 73 |
+| › Centre de formation des enseignants de la danse et de la musique de Normandie | 49 |  | 49 |
+| › Centre de formation des enseignants de la danse et de la musique de Rhône Alpes | 77 |  | 77 |
+| › École supérieure de musique et de danse Nord de France (Lille) | 131 |  | 131 |
+| › École de danse de l’Opéra national de Paris (Nanterre) | 57 |  | 57 |
+| › Centre national de danse contemporaine (Angers) | 20 |  | 20 |
+| › Pôle national supérieur de danse Rosella Hightower | 82 |  | 82 |
+| › Pôle d’enseignement supérieur musique et danse Bordeaux Aquitaine | 73 |  | 73 |
+| › Pôle d’enseignement supérieur spectacle vivant – Pont supérieur (Nantes et Rennes) | 131 |  | 131 |
+| › École supérieure de musique Bourgogne Franche-Comté | 96 |  | 96 |
+| › Pôle supérieur d’enseignement artistique Aubervilliers - La Courneuve - Seine-Saint-Denis Ile de France | 135 |  | 135 |
+| › Institut d’enseignement supérieur de la musique Europe Méditerranée (Aix en Provence) | 107 |  | 107 |
+| › Pôle Supérieur Paris Boulogne-Billancourt (musique, danse, théâtre) | 206 |  | 206 |
+| › Institut supérieur des arts de Toulouse (spectacle du vivant) | 101 |  | 101 |
+| › Haute école des arts du Rhin (musique) | 148 |  | 148 |
+| › École supérieure d’art de Lorraine (CEFEDEM) | 59 |  | 59 |
+| › 22 établissements hors ESC dispensant la formation du diplôme d’État de professeur de danse (18 privés et 4 publics) | NC |  | - |
+| › 21 établissements agréés, préparatoires à l’enseignement supérieur en musique (conservatoires à rayonnements régionaux ou départementaux) | NC |  | - |
+| › 9 établissements agréés, préparatoires à l’enseignement supérieur en danse (conservatoires à rayonnements régionaux ou départementaux) | NC |  | - |
+| › CINÉMA, AUDIOVISUEL | 376 | - | 376 |
+| › La Femis (École nationale supérieure des métiers de l’image et du son) | 205 |  | 205 |
+| › Ina SUP (École supérieure de l’audiovisuel et du numérique) | 171 |  | 171 |
+| Total CULTURE | 36 266 | - | 36 266 |
+| DÉFENSE |  |  |  |
+| › ÉCOLES D’INGENIEURS | 8 971 | - | 8 971 |
+| › Écoles de la DGA | 7 739 |  | 7 739 |
+| › École spéciale militaire de Saint-Cyr | 535 |  | 535 |
+| › École de l’air et de l’espace de Salon de Provence | 385 |  | 385 |
+| › École navale | 257 |  | 257 |
+| › École nationale supérieure des ingénieurs de l’infrastructure militaire | 55 |  | 55 |
+| › AUTRES ÉCOLES | 1 544 | - | 1 544 |
+| › Écoles du service de santé (Lyon, Bordeaux et Val–de- Grâce) | 1 056 |  | 1 056 |
+| › École de guerre | 338 |  | 338 |
+| › Centre des hautes études militaires | 38 |  | 38 |
+| › École du commissariat des armées | 85 |  | 85 |
+| › Centre d’enseignement militaire supérieur Air | 27 |  | 27 |
+| › Secteur "scolaire" | 1 476 | - | 1 476 |
+| ›› CPGE | 1 195 |  | 1 195 |
+| ›› Ecole militaire préparatoire technique (EMPT), ex CÉTAT(*) | 281 |  | 281 |
+| Total DEFENSE (*) | 11 991 | - | 11 991 |
+| MINISTÈRE DE L’ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMERIQUE |  |  |  |
+| ÉCOLES D’INGENIEURS ET DE MANAGEMENT | 1 471 | - | 1 471 |
 <!-- /tableau -->
 
 <!-- p. 480 -->

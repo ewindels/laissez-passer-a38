@@ -2155,18 +2155,18 @@ Tableau n° 7 :  Financements des activités de MCO par l’assurance maladie au
 <!-- tableau id=p080-t372 pages=80 -->
 établissements de santé
 
-| Produits | 2011 (en Md€) | 2011 (en Md€) | 2019 (en Md€) | 2019 (en Md€) | Évolution › 2011-2019 › (en %) | 2021 (en Md€) (sous garantie de financement) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Produits de la tarification des séjours |  | 36,95 |  | 41,54 | 12 % |  |
-| Prestations faisant l’objet d’une |  |  |  |  |  |  |
-| tarification spécifique (dont |  |  |  |  |  | 50,87 |
-| consultations, actes externes, forfaits, suppléments financés au titre des urgences, autre) |  | 3,32 |  | 4,91 | 48 % |  |
-| Médicaments et DMI en sus |  | 4,04 |  | 6,32 | 56 % | 7,91 |
-| Forfaits annuels |  | 1,11 |  | 1,57 | 41 % | 3,16 |
-| Migac et Fir (1) |  | 8,08 |  | 8,93 | 10 % | 14,03 |
-| Hôpitaux de Proximité |  | - |  | 0,51 |  | 0,55 |
-| Autre (2) |  | 0,38 |  | 0,22 | - 41 % | 0,27 |
-| Total des dépenses des établissements MCO |  | 53,88 |  | 64,00 | 19 % | 76,80 |
+| Produits | 2011 (en Md€) | 2019 (en Md€) | Évolution › 2011-2019 › (en %) | 2021 (en Md€) (sous garantie de financement) |
+| --- | --- | --- | --- | --- |
+| Produits de la tarification des séjours | 36,95 | 41,54 | 12 % |  |
+| Prestations faisant l’objet d’une |  |  |  |  |
+| tarification spécifique (dont |  |  |  | 50,87 |
+| consultations, actes externes, forfaits, suppléments financés au titre des urgences, autre) | 3,32 | 4,91 | 48 % |  |
+| Médicaments et DMI en sus | 4,04 | 6,32 | 56 % | 7,91 |
+| Forfaits annuels | 1,11 | 1,57 | 41 % | 3,16 |
+| Migac et Fir (1) | 8,08 | 8,93 | 10 % | 14,03 |
+| Hôpitaux de Proximité | - | 0,51 |  | 0,55 |
+| Autre (2) | 0,38 | 0,22 | - 41 % | 0,27 |
+| Total des dépenses des établissements MCO | 53,88 | 64,00 | 19 % | 76,80 |
 <!-- /tableau -->
 
 Source : Cour des comptes à partir des données des états financiers des ARS Note : En raison de la mise en place de la garantie de financement, l’état financier des ARS pour 2021 ne peut établir distinctement les produits de la tarification des séjours et les actes et consultations externes qui sont globalisés. (1) : En 2013, une partie des MIG ont été transférée au fonds d’intervention régional (Fir), la ligne « Migac et Fir » reprend le montant des MIG et du montant transféré au Fir. (2) : La ligne « autre » désigne les activités de MCO non soumises à T2A (centre hospitalier de Mayotte, hôpitaux de Fresnes et de Puiçerdà).

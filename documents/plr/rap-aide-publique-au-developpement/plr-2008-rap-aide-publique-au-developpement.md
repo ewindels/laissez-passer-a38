@@ -3798,10 +3798,10 @@ DÉPENSES D’INTERVENTION
 Ces consommations négatives d’AE correspondent à des retraits d’engagements, passés à tort sur l’action 1 lors des exercices précédents (projets FSP poste et centrale). ACTION n° 02 : Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire
 
 <!-- tableau id=p103-t328 pages=103 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 44 456 286 | 60 906 155 |  | 105 362 441 |  | 45 298 677 |  | -18 998 300 |  | 26 300 377 |
-| Crédits de paiement 44 456 286 60 906 155 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 105 362 441 |  | 45 298 677 |  | 106 650 694 |  | 151 949 371 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 44 456 286 | 60 906 155 | 105 362 441 | 45 298 677 | -18 998 300 | 26 300 377 |
+| Crédits de paiement 44 456 286 60 906 155 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 105 362 441 | 45 298 677 | 106 650 694 | 151 949 371 |
 <!-- /tableau -->
 
 ### DÉPENSES D’INTERVENTION
@@ -4947,16 +4947,16 @@ La colonne « comptes financiers 2008 » est basée sur un arrêté provisoire d
 <!-- tableau id=p124-t354 pages=124 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination | Prévision › Consommation | Personnel | Fonctionnement | Intervention | Intervention | Intervention |  | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Programmes 209 et 185 |  |  | 12 511 | 5 072 |  |  |  |  |  | 3 933 | 21 516 |
-| Précisions méthodologiques |  |  | 13 410 | 5 349 |  |  |  |  |  | 913 | 19 672 |
-| Cette répartition tient compte uniquement des charges décaissables, donc hors compte 68 (953 K€ en CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  | prévisionnel et 631 |  |  | K€ en réalisé). |
-|  |  |  |  | Réalisation 2007 |  |  | Prévision 2008 * |  |  | Réalisation 2008 |  |
-|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  |  | (Compte | financier) |
-| › Emplois rémunérés par l’opérateur |  |  |  | 226 |  |  |  |  |  |  |  |
-| › Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 226 |  |  |  | 226 |
-| ›› - sous plafond opérateurs |  |  |  |  |  |  | 226 |  |  |  | 226 |
+|  | Destination | Prévision › Consommation | Personnel | Fonctionnement | Intervention | Intervention |  | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Programmes 209 et 185 |  |  | 12 511 | 5 072 |  |  |  | 3 933 | 21 516 |
+| Précisions méthodologiques |  |  | 13 410 | 5 349 |  |  |  | 913 | 19 672 |
+| Cette répartition tient compte uniquement des charges décaissables, donc hors compte 68 (953 K€ en CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  | prévisionnel et 631 |  | K€ en réalisé). |
+|  |  |  |  | Réalisation 2007 |  | Prévision 2008 * |  | Réalisation 2008 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  |  | (Compte | financier) |
+| › Emplois rémunérés par l’opérateur |  |  |  | 226 |  |  |  |  |  |
+| › Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 226 |  |  | 226 |
+| ›› - sous plafond opérateurs |  |  |  |  |  | 226 |  |  | 226 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->

@@ -1320,16 +1320,16 @@ L’échéancier de crédits de paiement est effectué sur la base d’une moyen
 <!-- tableau id=p047-t213 pages=47 -->
 21 – Adaptation des filières à l'évolution des marchés
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 234 009 850 | 234 452 078 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 505 450 | 2 505 450 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 88 000 | 88 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 2 417 450 | 2 417 450 | 0 |  | 0 |
-| › Dépenses d’intervention | 231 504 400 | 231 946 628 | 0 |  | 0 |
-| › Transferts aux entreprises | 224 171 000 | 224 613 228 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 7 333 400 | 7 333 400 | 0 |  | 0 |
-| Total | 234 009 850 | 234 452 078 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 234 009 850 | 234 452 078 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 505 450 | 2 505 450 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 88 000 | 88 000 | 0 | 0 |
+| › Subventions pour charges de service public | 2 417 450 | 2 417 450 | 0 | 0 |
+| › Dépenses d’intervention | 231 504 400 | 231 946 628 | 0 | 0 |
+| › Transferts aux entreprises | 224 171 000 | 224 613 228 | 0 | 0 |
+| › Transferts aux autres collectivités | 7 333 400 | 7 333 400 | 0 | 0 |
+| Total | 234 009 850 | 234 452 078 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour finalité, à travers diverses formes d’interventions en faveur des opérateurs des filières agricoles et agroalimentaires, d’agir sur l’offre française en favorisant son adéquation avec la demande formulée sur les marchés. Elle permet de renforcer la structuration des filières, d’organiser et d’optimiser la mise en marché des produits et d’améliorer leurs conditions de production, de transformation et de commercialisation selon cinq axes :
@@ -1452,14 +1452,14 @@ Ces crédits sont consacrés au financement d’actions d’influence et de coop
 <!-- tableau id=p050-t354 pages=50 -->
 22 – Gestion des crises et des aléas de la production agricole
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 110 900 000 | 110 900 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 300 000 | 1 300 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 1 300 000 | 1 300 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 109 600 000 | 109 600 000 | 0 |  | 0 |
-| › Prêts et avances | 109 600 000 | 109 600 000 | 0 |  | 0 |
-| Total | 110 900 000 | 110 900 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 110 900 000 | 110 900 000 | 0 | 0 |
+| › Dépenses d’intervention | 1 300 000 | 1 300 000 | 0 | 0 |
+| › Transferts aux entreprises | 1 300 000 | 1 300 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 109 600 000 | 109 600 000 | 0 | 0 |
+| › Prêts et avances | 109 600 000 | 109 600 000 | 0 | 0 |
+| Total | 110 900 000 | 110 900 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 22 P Gestion des crises et des aléas de la production agricole Q regroupe les dispositifs relatifs à l’appui financier à des exploitations en difficultés structurelles ou conjoncturelles.
@@ -1498,16 +1498,16 @@ Cette enveloppe est complétée par les crédits issus de la taxe sur les contra
 <!-- tableau id=p051-t301 pages=51 -->
 23 – Appui au renouvellement et à la modernisation des exploitations agricoles
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 105 340 000 | 105 460 272 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 700 000 | 700 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 700 000 | 700 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 104 640 000 | 104 760 272 | 0 |  | 0 |
-| › Transferts aux ménages | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 3 640 000 | 3 760 272 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 100 000 000 | 100 000 000 | 0 |  | 0 |
-| Total | 105 340 000 | 105 460 272 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 105 340 000 | 105 460 272 | 0 | 0 |
+| › Dépenses de fonctionnement | 700 000 | 700 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 700 000 | 700 000 | 0 | 0 |
+| › Dépenses d’intervention | 104 640 000 | 104 760 272 | 0 | 0 |
+| › Transferts aux ménages | 1 000 000 | 1 000 000 | 0 | 0 |
+| › Transferts aux entreprises | 3 640 000 | 3 760 272 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 100 000 000 | 100 000 000 | 0 | 0 |
+| Total | 105 340 000 | 105 460 272 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action finance les cofinancements nationaux de la politique agricole commune (PAC) des mesures non-surfaciques pour lesquelles l’État est encore autorité de gestion. En effet, dans le cadre de la programmation PAC 2023-2027, la gestion complète des aides non-surfaciques a été confiée aux conseils régionaux. Le transfert des crédits aux régions a impliqué la création d’une sous-action spécifique dotée d’une enveloppe de crédits correspondant au montant total transféré.
@@ -1787,18 +1787,18 @@ Le coût de la mesure est compensé intégralement, à la MSA et à l’UNEDIC a
 <!-- tableau id=p060-t172 pages=60 -->
 26 – Gestion durable de la forêt et développement de la filière bois
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 287 414 889 | 289 787 394 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 195 374 651 | 195 374 651 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 278 766 | 278 766 | 0 |  | 0 |
-| › Subventions pour charges de service public | 195 095 885 | 195 095 885 | 0 |  | 0 |
-| › Dépenses d’investissement | 7 200 000 | 8 283 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 7 200 000 | 8 283 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 84 840 238 | 86 129 743 | 0 |  | 0 |
-| › Transferts aux entreprises | 78 340 238 | 79 598 725 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 6 500 000 | 6 531 018 | 0 |  | 0 |
-| Total | 287 414 889 | 289 787 394 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 287 414 889 | 289 787 394 | 0 | 0 |
+| › Dépenses de fonctionnement | 195 374 651 | 195 374 651 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 278 766 | 278 766 | 0 | 0 |
+| › Subventions pour charges de service public | 195 095 885 | 195 095 885 | 0 | 0 |
+| › Dépenses d’investissement | 7 200 000 | 8 283 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 7 200 000 | 8 283 000 | 0 | 0 |
+| › Dépenses d’intervention | 84 840 238 | 86 129 743 | 0 | 0 |
+| › Transferts aux entreprises | 78 340 238 | 79 598 725 | 0 | 0 |
+| › Transferts aux autres collectivités | 6 500 000 | 6 531 018 | 0 | 0 |
+| Total | 287 414 889 | 289 787 394 | 0 | 0 |
 <!-- /tableau -->
 
 La forêt, qui couvre 31 % (17 Mha) du territoire métropolitain et 93 % (8 Mha) du territoire dans les départements d’Outre-mer (DOM), est un milieu diversifié et complexe. La loi d’avenir pour l’agriculture, l’alimentation et la forêt du 13 octobre 2014 a redéfini la politique forestière en prévoyant un programme national de la forêt et du bois (PNFB) dont le premier couvre la période (2016-2026). Ce programme, qui tient compte de la multifonctionnalité de la forêt comme axe structurant de la stratégie forestière nationale, se fixe quatre grands objectifs :
@@ -1929,17 +1929,17 @@ Institut technologique Forêt cellulose bois-construction ameublement (FCBA) : A
 <!-- tableau id=p065-t172 pages=65 -->
 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 478 132 500 | 478 132 500 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 409 126 004 | 409 126 004 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 120 000 000 | 120 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 289 126 004 | 289 126 004 | 0 |  | 0 |
-| › Dépenses d’investissement | 56 311 496 | 56 311 496 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 56 311 496 | 56 311 496 | 0 |  | 0 |
-| › Dépenses d’intervention | 12 695 000 | 12 695 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 12 695 000 | 12 695 000 | 0 |  | 0 |
-| Total | 478 132 500 | 478 132 500 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 478 132 500 | 478 132 500 | 0 | 0 |
+| › Dépenses de fonctionnement | 409 126 004 | 409 126 004 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 120 000 000 | 120 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 289 126 004 | 289 126 004 | 0 | 0 |
+| › Dépenses d’investissement | 56 311 496 | 56 311 496 | 0 | 0 |
+| › Subventions pour charges d'investissement | 56 311 496 | 56 311 496 | 0 | 0 |
+| › Dépenses d’intervention | 12 695 000 | 12 695 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 12 695 000 | 12 695 000 | 0 | 0 |
+| Total | 478 132 500 | 478 132 500 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les moyens de fonctionnement des opérateurs chargés de la mise en œuvre, pour le compte de l’État et de l’Union européenne, des actions en faveur des entreprises agricoles et agroalimentaires. Il s’agit de :
@@ -4186,16 +4186,16 @@ Cette ligne porte les crédits relatifs à l’appel à projets du plan ÉcoAnti
 <!-- tableau id=p131-t579 pages=131 -->
 03 – Sécurité sanitaire de l'alimentation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 103 667 500 | 103 667 500 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 92 815 500 | 92 809 788 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 90 015 500 | 90 009 788 | 0 |  | 0 |
-| › Subventions pour charges de service public | 2 800 000 | 2 800 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 10 852 000 | 10 857 712 | 0 |  | 0 |
-| › Transferts aux entreprises | 9 860 000 | 9 860 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 992 000 | 997 712 | 0 |  | 0 |
-| Total | 103 667 500 | 103 667 500 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 103 667 500 | 103 667 500 | 0 | 0 |
+| › Dépenses de fonctionnement | 92 815 500 | 92 809 788 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 90 015 500 | 90 009 788 | 0 | 0 |
+| › Subventions pour charges de service public | 2 800 000 | 2 800 000 | 0 | 0 |
+| › Dépenses d’intervention | 10 852 000 | 10 857 712 | 0 | 0 |
+| › Transferts aux entreprises | 9 860 000 | 9 860 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 992 000 | 997 712 | 0 | 0 |
+| Total | 103 667 500 | 103 667 500 | 0 | 0 |
 <!-- /tableau -->
 
 ##### ACTION 3 DÉPENSES DE FONCTIONNEMENT : AE = 92 815 500 € CP = 92 809 788 € Dépenses de fonctionnement autres que personnel (catégorie 31) : 90 015 500 en AE et 90 009 788 € en CP
@@ -4307,18 +4307,18 @@ Les crédits de cette activité seront exécutés essentiellement par l’admini
 <!-- tableau id=p135-t328 pages=135 -->
 04 – Actions transversales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 129 749 536 | 115 420 016 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 99 795 306 | 99 624 062 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 21 522 655 | 21 351 411 | 0 |  | 0 |
-| › Subventions pour charges de service public | 78 272 651 | 78 272 651 | 0 |  | 0 |
-| › Dépenses d’investissement | 26 080 000 | 11 900 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 21 380 000 | 11 600 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 4 700 000 | 300 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 874 230 | 3 895 954 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 874 230 | 3 895 954 | 0 |  | 0 |
-| Total | 129 749 536 | 115 420 016 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 129 749 536 | 115 420 016 | 0 | 0 |
+| › Dépenses de fonctionnement | 99 795 306 | 99 624 062 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 21 522 655 | 21 351 411 | 0 | 0 |
+| › Subventions pour charges de service public | 78 272 651 | 78 272 651 | 0 | 0 |
+| › Dépenses d’investissement | 26 080 000 | 11 900 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 21 380 000 | 11 600 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 4 700 000 | 300 000 | 0 | 0 |
+| › Dépenses d’intervention | 3 874 230 | 3 895 954 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 874 230 | 3 895 954 | 0 | 0 |
+| Total | 129 749 536 | 115 420 016 | 0 | 0 |
 <!-- /tableau -->
 
 ##### DÉPENSES DE FONCTIONNEMENT AE = 99 795 306 et CP = 99 624 062 € Dépenses de fonctionnement autres que de personnel (catégorie 31) AE = 21 522 655 € et CP = 21 351 411 €
@@ -4453,12 +4453,12 @@ La DGAL participe au financement des activités de plusieurs laboratoires nation
 <!-- tableau id=p140-t184 pages=140 -->
 05 – Elimination des cadavres et des sous-produits animaux
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| Total | 4 000 000 | 4 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 000 000 | 4 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 000 000 | 4 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 4 000 000 | 4 000 000 | 0 | 0 |
+| Total | 4 000 000 | 4 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 4 000 000 en AE et en CP

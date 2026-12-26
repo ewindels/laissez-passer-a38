@@ -4076,19 +4076,19 @@ Annexes 125
 <!-- /tableau -->
 
 <!-- tableau id=p127-t600 pages=127 -->
-|  | Entreprises | Taux de féminisation des administrateurs | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
-| --- | --- | --- | --- | --- | --- |
-| AIRBUS |  |  | 25% | Non applicable | Droit NL |
-| › ADP |  |  | 42% | AG 2017 | code de commerce 40% |
-| › Air France KLM |  |  | 41% | AG 2017 | code de commerce 40% |
-| › ERAMET |  |  | 41% | AG 2017 | code de commerce 40% |
-| › EDF |  |  | 42% | AG 2017 | code de commerce 40% |
-| › ENGIE |  |  | 55% | AG 2017 | code de commerce 40% |
-| › FDJ |  |  | 42% | AG 2017 | code de commerce 40% |
-| › ORANGE |  |  | 50% | AG 2017 | code de commerce 40% |
-| › RENAULT |  |  | 38% | AG 2017 | code de commerce 40% |
-| › SAFRAN |  |  | 44% | AG 2017 | code de commerce 40% |
-| › THALES |  |  | 43% | AG 2017 | code de commerce 40% |
+|  | Entreprises | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
+| --- | --- | --- | --- | --- |
+| AIRBUS |  | 25% | Non applicable | Droit NL |
+| › ADP |  | 42% | AG 2017 | code de commerce 40% |
+| › Air France KLM |  | 41% | AG 2017 | code de commerce 40% |
+| › ERAMET |  | 41% | AG 2017 | code de commerce 40% |
+| › EDF |  | 42% | AG 2017 | code de commerce 40% |
+| › ENGIE |  | 55% | AG 2017 | code de commerce 40% |
+| › FDJ |  | 42% | AG 2017 | code de commerce 40% |
+| › ORANGE |  | 50% | AG 2017 | code de commerce 40% |
+| › RENAULT |  | 38% | AG 2017 | code de commerce 40% |
+| › SAFRAN |  | 44% | AG 2017 | code de commerce 40% |
+| › THALES |  | 43% | AG 2017 | code de commerce 40% |
 <!-- /tableau -->
 
 <!-- p. 128 -->

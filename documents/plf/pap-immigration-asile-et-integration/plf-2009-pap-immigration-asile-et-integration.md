@@ -903,14 +903,14 @@ Plusieurs mesures de transfert impactent le niveau des emplois :
 <!-- tableau id=p039-t287 pages=39 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- |
-|  |  |  |  | 613 |
-| › Effectifs gérants administrant et gérant | 15 |  |  | 2,45 % |
-| › | 6 |  |  | 0,98 % |
-| › organisant la formation consacrés aux conditions de travail | 2 |  |  | 0,33 % |
-| › | 3 |  |  | 0,49 % |
-| consacrés au pilotage et à la politique des compétences | 4 |  |  | 0,65 % |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+|  |  |  | 613 |
+| › Effectifs gérants administrant et gérant | 15 |  | 2,45 % |
+| › | 6 |  | 0,98 % |
+| › organisant la formation consacrés aux conditions de travail | 2 |  | 0,33 % |
+| › | 3 |  | 0,49 % |
+| consacrés au pilotage et à la politique des compétences | 4 |  | 0,65 % |
 <!-- /tableau -->
 
 Le MIIINDS ne possède pas de corps en propre. Les agents continuent d'être gérés par leur ministère d'origine à l'exception des actes de gestion les plus simples énumérés par les conventions de délégation de gestion passées avec ces ministères d'origine. Les quatre grands ministères partenaires sont les finances, l'intérieur, les affaires étrangères et la santé.

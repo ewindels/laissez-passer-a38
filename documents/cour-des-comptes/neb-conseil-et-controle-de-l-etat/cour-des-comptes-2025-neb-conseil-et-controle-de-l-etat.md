@@ -396,33 +396,33 @@ Source : Cour des comptes
 <!-- tableau id=p020-t475 pages=20-21 -->
 Tableau n° 4 :  de la LFI à l’exécution (CP, en M€)
 
-| En M€ | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | Total des programmes | Total des programmes | Total des programmes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 126 |  |  | 164 |  |  | 165 |  |  |  |  |
-|  |  | AE | CP |  | AE | CP |  | AE | CP |  | AE | CP |
-| LFI (a) |  | 34,4 | 34,4 |  | 263,7 | 259,0 |  | 511,2 | 599,0 |  | 809,4 | 892,4 |
-| LFR (b) |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |
-| dont ouvertures |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |
-| dont annulations |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |
-| Reports de crédits de 2024 (c) |  | 0,0 | 0,0 |  | 2,0 | 0,0 |  | 33,7 | 0,6 |  | 35,7 | 0,6 |
-| dont hors FDC et ADP |  | 0,0 | 0,0 |  | 2,0 | 0,00 |  | 33,7 | 0,6 |  | 35,7 | 0,6 |
-| dont FDC et ADP |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |
-| FDC & ADP (hors reports) (d) |  | 0,0 | 0,0 |  | 4,0 | 4,0 |  | 0,1 | 0,1 |  | 4,1 | 4,1 |
-| Autres mouvements (e) |  | -0,4 | -0,4 |  | -0,0 | -0,0 |  | -3,0 | -7,8 |  | -3,4 | -8,2 |
-| + |  | 126 |  |  | 164 |  |  | 165 |  |  |  |  |
-|  |  | AE | CP |  | AE | CP |  | AE | CP |  | AE | CP |
-| › Décrets de virements |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | -0,0 | -0,0 |  | -0,0 | -0,0 |
-| › Décrets de transferts |  | 0,0 | 0,0 |  | -0,5 | -0,0 |  | 0,0 | 0,0 |  | -0,0 | -0,0 |
-| › Décret d'avance |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |
-| › Annulations |  | -0,4 | -0,4 |  | 0,0 | 0,0 |  | -3,0 | -7,8 |  | -3,4 | -8,2 |
-| › Répartitions (art. 11 de la LOLF) |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |
-| › art. 21 de la LOLF |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |
-| LFG (f) |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | -7,1 | -2,0 |  | -7,1 | -2,0 |
-| dont ouvertures |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | 0,0 | 0,0 |
-| dont annulations |  | 0,0 | 0,0 |  | 0,0 | 0,0 |  | -7,1 | -2,0 |  | -7,1 | -2,0 |
-| Solde des crédits ouverts et annulés (*) (a)+(b)+(c)+(d)+(e)+(f) |  | 34,1 | 34,1 |  | 269,0 | 262,2 |  | 535,1 | 589,4 |  | 838,1 | 886,2 |
-| Exécution (crédits consommés) |  | 34,1 | 34,1 |  | 259,5 | 259,6 | 496, 6 |  | 570,1 |  | 790,1 | 864,5 |
-| dont rétablissements de crédits |  | 0,0 | 0,0 |  | -5,1 | -5,1 |  | -5,4 | -5,4 |  | -11,4 | -11,4 |
+| En M€ | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | Total des programmes | Total des programmes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 126 |  | 164 |  |  | 165 |  |  |  |
+|  | AE | CP | AE | CP |  | AE | CP | AE | CP |
+| LFI (a) | 34,4 | 34,4 | 263,7 | 259,0 |  | 511,2 | 599,0 | 809,4 | 892,4 |
+| LFR (b) | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 |
+| dont ouvertures | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 |
+| dont annulations | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 |
+| Reports de crédits de 2024 (c) | 0,0 | 0,0 | 2,0 | 0,0 |  | 33,7 | 0,6 | 35,7 | 0,6 |
+| dont hors FDC et ADP | 0,0 | 0,0 | 2,0 | 0,00 |  | 33,7 | 0,6 | 35,7 | 0,6 |
+| dont FDC et ADP | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 |
+| FDC & ADP (hors reports) (d) | 0,0 | 0,0 | 4,0 | 4,0 |  | 0,1 | 0,1 | 4,1 | 4,1 |
+| Autres mouvements (e) | -0,4 | -0,4 | -0,0 | -0,0 |  | -3,0 | -7,8 | -3,4 | -8,2 |
+| + | 126 |  | 164 |  |  | 165 |  |  |  |
+|  | AE | CP | AE | CP |  | AE | CP | AE | CP |
+| › Décrets de virements | 0,0 | 0,0 | 0,0 | 0,0 |  | -0,0 | -0,0 | -0,0 | -0,0 |
+| › Décrets de transferts | 0,0 | 0,0 | -0,5 | -0,0 |  | 0,0 | 0,0 | -0,0 | -0,0 |
+| › Décret d'avance | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 |
+| › Annulations | -0,4 | -0,4 | 0,0 | 0,0 |  | -3,0 | -7,8 | -3,4 | -8,2 |
+| › Répartitions (art. 11 de la LOLF) | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 |
+| › art. 21 de la LOLF | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 |
+| LFG (f) | 0,0 | 0,0 | 0,0 | 0,0 |  | -7,1 | -2,0 | -7,1 | -2,0 |
+| dont ouvertures | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 |
+| dont annulations | 0,0 | 0,0 | 0,0 | 0,0 |  | -7,1 | -2,0 | -7,1 | -2,0 |
+| Solde des crédits ouverts et annulés (*) (a)+(b)+(c)+(d)+(e)+(f) | 34,1 | 34,1 | 269,0 | 262,2 |  | 535,1 | 589,4 | 838,1 | 886,2 |
+| Exécution (crédits consommés) | 34,1 | 34,1 | 259,5 | 259,6 | 496, 6 |  | 570,1 | 790,1 | 864,5 |
+| dont rétablissements de crédits | 0,0 | 0,0 | -5,1 | -5,1 |  | -5,4 | -5,4 | -11,4 | -11,4 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
