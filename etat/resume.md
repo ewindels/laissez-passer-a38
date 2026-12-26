@@ -10,17 +10,17 @@
 | recettes | 27 | 11410 |
 | aucune famille taggée | 35 | 0 |
 
-- 509405 points, 370210 valeurs distinctes ; 96911 valeurs imprimées plus d'une fois.
+- 509405 points, 372725 valeurs distinctes ; 95313 valeurs imprimées plus d'une fois.
 - Documents en échec : 0.
 
 ## Anomalies
 
-3990 anomalies dans 134 documents.
+1526 anomalies dans 97 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
 | `cellules-indiscernables` | 396 | 18 |
-| `contradiction` | 2717 | 111 |
+| `contradiction` | 253 | 54 |
 | `hors-vocabulaire` | 497 | 27 |
 | `somme-des-actions` | 380 | 37 |
 
