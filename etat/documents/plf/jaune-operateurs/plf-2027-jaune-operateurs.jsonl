@@ -12,3 +12,6 @@
 {"cellule": "10 040 10 040", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2027-jaune-operateurs", "documents": ["plf-2027-jaune-operateurs"], "id": "cda088a7ddafd51e", "ligne": 23613, "tableau": "p605-t170"}
 {"cellule": "3 963 3 963", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2027-jaune-operateurs", "documents": ["plf-2027-jaune-operateurs"], "id": "d4d0584e24285fdd", "ligne": 9268, "tableau": "p242-t402"}
 {"cellule": "50 50", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2027-jaune-operateurs", "documents": ["plf-2027-jaune-operateurs"], "id": "f89419fcd3af1116", "ligne": 21883, "tableau": "p561-t170"}
+{"cellule": "1 277 442 984 898 292 543", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-operateurs", "documents": ["plf-2027-jaune-operateurs"], "id": "9cab05934a9b50ed", "ligne": 24407, "tableau": "p625-t402"}
+{"cellule": "1 606 200 332 648 426", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-operateurs", "documents": ["plf-2027-jaune-operateurs"], "id": "a502183541bc21b3", "ligne": 14419, "tableau": "p373-t170"}
+{"cellule": "871 663 867 325 867 446 882 755 882 831", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-operateurs", "documents": ["plf-2027-jaune-operateurs"], "id": "f3cadefb4773b6b9", "ligne": 4834, "tableau": "p133-t648"}

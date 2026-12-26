@@ -1,1 +1,2 @@
 {"cellule": "-28 -28", "colonne": 11, "controle": "montant-en-double", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "4be4e5f9f132f707", "ligne": 7879, "tableau": "p232-t095"}
+{"cellule": "387 352 1 498 360 724 1 347 205 974 488 942 427 3 172 127 446 194 65 588 438 203 995", "colonne": 1, "controle": "plusieurs-montants", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "329e31de543676e8", "ligne": 5197, "tableau": "p150-t403"}

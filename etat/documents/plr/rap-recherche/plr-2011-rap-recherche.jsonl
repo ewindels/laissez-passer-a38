@@ -3,3 +3,4 @@
 {"cellule": "3 260 3 260", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2011-rap-recherche", "documents": ["plr-2011-rap-recherche"], "id": "9ea79f06bc5fb0da", "ligne": 7699, "tableau": "p159-t513"}
 {"cellule": "4 090 4 090", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2011-rap-recherche", "documents": ["plr-2011-rap-recherche"], "id": "b87de00a25589847", "ligne": 7701, "tableau": "p159-t513"}
 {"cellule": "70 600 70 600", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2011-rap-recherche", "documents": ["plr-2011-rap-recherche"], "id": "fe9fd73e98e7e431", "ligne": 15353, "tableau": "p330-t139"}
+{"controle": "tableau-une-colonne", "doc": "plr-2011-rap-recherche", "documents": ["plr-2011-rap-recherche"], "id": "a9bb1aec10a52bc0", "ligne": 1960, "tableau": "p053-t375"}

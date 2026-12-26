@@ -15,5 +15,7 @@
 {"cellule": "12 12", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "edd1f0216d4fbca1", "ligne": 10943, "tableau": "p297-t465"}
 {"cellule": "25 25", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "f2eb29d7f79be20b", "ligne": 10949, "tableau": "p297-t465"}
 {"cellule": "47 47", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "f6b27bd83511fcf0", "ligne": 10949, "tableau": "p297-t465"}
+{"cellule": "522 068 220 160 000 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "9dcdc86e436b02c4", "ligne": 5035, "tableau": "p144-t553"}
+{"cellule": "1 088 678 064 320 000 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "f77607e4de03e72b", "ligne": 5680, "tableau": "p160-t506"}
 {"controle": "titre-ministre-colle", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "1ed7d38de29b2c68", "ligne": 2363, "texte": "###### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE"}
 {"controle": "titre-ministre-colle", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "f7b8ff4ba5b70eba", "ligne": 11772, "texte": "###### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE"}

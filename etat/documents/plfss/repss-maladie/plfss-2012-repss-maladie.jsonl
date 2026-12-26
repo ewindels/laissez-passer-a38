@@ -1,3 +1,4 @@
 {"cellule": "33,2 % 33,2 %", "colonne": 4, "controle": "montant-en-double", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "bd6ff8597b21114f", "ligne": 2278, "tableau": "p095-t305"}
 {"cellule": "78,3 78,3", "colonne": 1, "controle": "montant-en-double", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "bfc983f519f27bc6", "ligne": 2089, "tableau": "p084-t293"}
 {"cellule": "13,9 % 13,9 %", "colonne": 4, "controle": "montant-en-double", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "f97a8a68dd18ccb5", "ligne": 2277, "tableau": "p095-t305"}
+{"cellule": "98 032 115 121 151 208", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "32a54eab8ec1c06f", "ligne": 709, "tableau": "p032-t162"}

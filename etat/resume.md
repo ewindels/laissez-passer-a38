@@ -15,7 +15,7 @@
 
 ## Anomalies
 
-6327 anomalies dans 1120 documents.
+18413 anomalies dans 1522 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -24,7 +24,10 @@
 | `contradiction` | 253 | 54 |
 | `hors-vocabulaire` | 499 | 27 |
 | `montant-en-double` | 3441 | 704 |
+| `plusieurs-montants` | 6433 | 661 |
 | `somme-des-actions` | 380 | 37 |
+| `tableau-une-colonne` | 106 | 73 |
 | `titre-ministre-colle` | 912 | 418 |
+| `titre-numero` | 5547 | 10 |
 
 Clés des tags hors vocabulaire : `composante` (494), `mission` (5)

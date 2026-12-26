@@ -1,3 +1,5 @@
 {"cellule": "44 44", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2020-rap-culture", "documents": ["plr-2020-rap-culture"], "id": "760c4b92d5e21682", "ligne": 13555, "tableau": "p331-t584"}
 {"cellule": "47 47", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-culture", "documents": ["plr-2020-rap-culture"], "id": "82ead8526df8da00", "ligne": 13555, "tableau": "p331-t584"}
 {"cellule": "46 46", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2020-rap-culture", "documents": ["plr-2020-rap-culture"], "id": "ccc56375455d817e", "ligne": 13555, "tableau": "p331-t584"}
+{"cellule": "Total des AE ouvertes 651 211 839 519 588 824 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-culture", "documents": ["plr-2020-rap-culture"], "id": "849dc61ddbfd931a", "ligne": 11454, "tableau": "p282-t262"}
+{"cellule": "Total des CP ouverts 651 211 839 523 228 042 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-culture", "documents": ["plr-2020-rap-culture"], "id": "f0b0aedba4fc26b4", "ligne": 11478, "tableau": "p282-t570"}

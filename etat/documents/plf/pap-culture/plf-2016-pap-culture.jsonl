@@ -36,3 +36,4 @@
 {"cellule": "252 252 253 252 252 253", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-culture", "documents": ["plf-2016-pap-culture"], "id": "f2e423c16d96e6ea", "ligne": 3141, "tableau": "p090-t594"}
 {"cellule": "17 17", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2016-pap-culture", "documents": ["plf-2016-pap-culture"], "id": "fb83a972591c5e72", "ligne": 2565, "tableau": "p076-t512"}
 {"cellule": "18 18", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2016-pap-culture", "documents": ["plf-2016-pap-culture"], "id": "fd0de4746085c833", "ligne": 4331, "tableau": "p118-t194"}
+{"cellule": "1 096 1 096 1 102 1 097 941 941 977 972 155 155 125 125 52 52 58", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2016-pap-culture", "documents": ["plf-2016-pap-culture"], "id": "63815832bc2dc24c", "ligne": 4330, "tableau": "p118-t194"}
