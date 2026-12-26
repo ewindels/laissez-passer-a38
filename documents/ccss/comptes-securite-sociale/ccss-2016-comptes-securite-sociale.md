@@ -2304,10 +2304,15 @@ La taxe spéciale sur les contrats d’assurance maladie fusionne l’ancienne T
 <!-- tableau id=p055-t090 pages=55 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2014 % | 2015 % | 2016 (p) % | 2017 (p) % |
-| › Prélèvements sociaux sur les revenus du capital (hors CSG et yc "préciput") Forfait social Taxes Tabac Taxe sur les salaires Contribution sociale de solidarité des sociétés (yc additionelle) TSCA automobile et TSCA maladie TVA (nette hors compensation des exonérations) | 9 065 - 2 ,3 4 931 5,9 11 522 0,2 13 109 - 0 ,1 6 489 14,9 3 345 6,2 11 797 32,2 | 9 172 1,2 5 020 1,8 11 751 2,0 13 165 0,4 4 639 - 2 8,5 3 402 1,7 11 022 - 6 ,6 | 8 511 - 7 ,2 5 108 1,7 11 736 - 0 ,1 13 778 4,7 3 585 - 2 2,7 3 192 - 6 ,2 11 241 2,0 | 8 558 0,6 5 249 2,8 11 920 1,6 14 067 2,1 3 671 2,4 3 259 2,1 11 560 2,8 |
+|  | 2014 | % | 2015 | % | 2016 (p) | % | 2017 (p) | % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Prélèvements sociaux sur les revenus du capital (hors CSG et yc "préciput") | 9 065 | -2,3 | 9 172 | 1,2 | 8 511 | -7,2 | 8 558 | 0,6 |
+| Forfait social | 4 931 | 5,9 | 5 020 | 1,8 | 5 108 | 1,7 | 5 249 | 2,8 |
+| Taxes Tabac | 11 522 | 0,2 | 11 751 | 2,0 | 11 736 | -0,1 | 11 920 | 1,6 |
+| Taxe sur les salaires | 13 109 | -0,1 | 13 165 | 0,4 | 13 778 | 4,7 | 14 067 | 2,1 |
+| Contribution sociale de solidarité des sociétés (yc additionelle) | 6 489 | 14,9 | 4 639 | -28,5 | 3 585 | -22,7 | 3 671 | 2,4 |
+| TSCA automobile et TSCA maladie | 3 345 | 6,2 | 3 402 | 1,7 | 3 192 | -6,2 | 3 259 | 2,1 |
+| TVA (nette hors compensation des exonérations) | 11 797 | 32,2 | 11 022 | -6,6 | 11 241 | 2,0 | 11 560 | 2,8 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A

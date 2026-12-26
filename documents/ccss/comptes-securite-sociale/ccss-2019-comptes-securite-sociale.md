@@ -2505,11 +2505,33 @@ Le relèvement des droits de consommation du tabac continuerait d’accroître l
 <!-- tableau id=p057-t093 pages=57 -->
 en millions d’euros
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 2017 | % | 2018 % | 2019 (p) % | 2020 (p) % |
-| Contribution sociales et recettes fiscales brutes - Tous affectataires (hors Acoss) | 72 354 | 1,5 | 61 001 -15,7 | 97 857 60,4 | 96 555 -1,3 |
-| Taxe sur les salaires * TVA nette Taxes tabacs Prélèvement social et de solidarité sur le capital Forfait social Taxes alcools, boissons non alcoolisées Contribution sociale de solidarité des sociétés (yc additionelle et supplémentaire) Contribution solidarité autonomie (CSA) sur les revenus d'activité Contribution tarifaire d'acheminement Taxe de solidarité additionnelle (TSA) Taxes médicaments TSCA automobile Contribution add. de solidarité autonomie (CASA) sur les revenus de remplacement Taxe sur les véhicules de société (ART 1010 CGI) Contributions sur avantages de retraite et de préretraite Contribution add. au prélèvement social (CAPS) sur les revenus du capital Prélèvements sur stock-options et attributions gratuites d'actions Contribution sur les jeux et paris Taxes sur les produits alimentaires Contribution des OC au financement forfaitaire des médecins traitants Droits de plaidorie Redevance au titre de l'utilisation des fréquences (licence UMTS) Autres contributions, impôts et taxes (notamment réserves de la section III du FSV en 2017) Recettes fiscales en compensation des mesures d'urgence économique et sociale | 13 531 0,1 10 327 -11,7 11 868 2,8 8 559 6,0 5 496 4,8 4 510 1,0 3 562 0,3 1 976 3,0 1 435 -0,1 4 810 1,6 984 -3,9 1 010 -1,0 744 0,3 798 47,2 397 -6,5 394 5,6 294 37,9 241 3,8 200 2,9 146 -1,2 86 9,0 27 -10,5 958 ++ - - |  | 13 195 -2,5 579 --12 822 8,0 6 334 -26,0 5 715 4,0 4 573 1,4 3 762 5,6 2 029 2,7 1 529 6,6 5 027 4,5 979 -0,4 1 020 0,9 772 3,8 751 -5,9 343 -13,5 427 8,3 287 -2,4 271 12,6 191 -4,2 231 ++ 87 1,0 23 -12,5 52 ---- | 12 868 -2,5 41 094 ++ 13 207 3,0 - --5 392 -5,7 4 573 0,0 3 910 3,9 2 081 2,6 1 558 1,9 5 136 2,2 1 029 5,1 1 035 1,5 792 2,6 713 -5,0 309 -10,2 - --451 ++ 309 13,9 141 -26,5 296 28,4 95 9,2 23 0,0 52 0,5 - 2 792 | 13 115 1,9 40 246 -2,1 13 584 2,9 - - 5 407 0,3 4 646 1,6 4 016 2,7 2 132 2,4 1 592 2,2 5 189 1,0 1 032 0,3 1 051 1,5 818 3,3 678 -5,0 287 -6,9 - - 414 -8,1 320 3,6 - --296 0,0 100 5,2 23 0,0 51 -1,5 -44,3 1 556 |
+|  | 2017 | % | 2018 | % | 2019 (p) | % | 2020 (p) | % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contribution sociales et recettes fiscales brutes - Tous affectataires (hors Acoss) | 72 354 | 1,5 | 61 001 | -15,7 | 97 857 | 60,4 | 96 555 | -1,3 |
+| Taxe sur les salaires * | 13 531 | 0,1 | 13 195 | -2,5 | 12 868 | -2,5 | 13 115 | 1,9 |
+| TVA nette | 10 327 | -11,7 | 579 | -- | 41 094 | \++ | 40 246 | -2,1 |
+| Taxes tabacs | 11 868 | 2,8 | 12 822 | 8,0 | 13 207 | 3,0 | 13 584 | 2,9 |
+| Prélèvement social et de solidarité sur le capital | 8 559 | 6,0 | 6 334 | -26,0 | - | -- | - | - |
+| Forfait social | 5 496 | 4,8 | 5 715 | 4,0 | 5 392 | -5,7 | 5 407 | 0,3 |
+| Taxes alcools, boissons non alcoolisées | 4 510 | 1,0 | 4 573 | 1,4 | 4 573 | 0,0 | 4 646 | 1,6 |
+| Contribution sociale de solidarité des sociétés (yc additionelle et supplémentaire) | 3 562 | 0,3 | 3 762 | 5,6 | 3 910 | 3,9 | 4 016 | 2,7 |
+| Contribution solidarité autonomie (CSA) sur les revenus d'activité | 1 976 | 3,0 | 2 029 | 2,7 | 2 081 | 2,6 | 2 132 | 2,4 |
+| Contribution tarifaire d'acheminement | 1 435 | -0,1 | 1 529 | 6,6 | 1 558 | 1,9 | 1 592 | 2,2 |
+| Taxe de solidarité additionnelle (TSA) | 4 810 | 1,6 | 5 027 | 4,5 | 5 136 | 2,2 | 5 189 | 1,0 |
+| Taxes médicaments | 984 | -3,9 | 979 | -0,4 | 1 029 | 5,1 | 1 032 | 0,3 |
+| TSCA automobile | 1 010 | -1,0 | 1 020 | 0,9 | 1 035 | 1,5 | 1 051 | 1,5 |
+| Contribution add. de solidarité autonomie (CASA) sur les revenus de remplacement | 744 | 0,3 | 772 | 3,8 | 792 | 2,6 | 818 | 3,3 |
+| Taxe sur les véhicules de société (ART 1010 CGI) | 798 | 47,2 | 751 | -5,9 | 713 | -5,0 | 678 | -5,0 |
+| Contributions sur avantages de retraite et de préretraite | 397 | -6,5 | 343 | -13,5 | 309 | -10,2 | 287 | -6,9 |
+| Contribution add. au prélèvement social (CAPS) sur les revenus du capital | 394 | 5,6 | 427 | 8,3 | - | -- | - | - |
+| Prélèvements sur stock-options et attributions gratuites d'actions | 294 | 37,9 | 287 | -2,4 | 451 | \++ | 414 | -8,1 |
+| Contribution sur les jeux et paris | 241 | 3,8 | 271 | 12,6 | 309 | 13,9 | 320 | 3,6 |
+| Taxes sur les produits alimentaires | 200 | 2,9 | 191 | -4,2 | 141 | -26,5 | - | -- |
+| Contribution des OC au financement forfaitaire des médecins traitants | 146 | -1,2 | 231 | \++ | 296 | 28,4 | 296 | 0,0 |
+| Droits de plaidorie | 86 | 9,0 | 87 | 1,0 | 95 | 9,2 | 100 | 5,2 |
+| Redevance au titre de l'utilisation des fréquences (licence UMTS) | 27 | -10,5 | 23 | -12,5 | 23 | 0,0 | 23 | 0,0 |
+| Autres contributions, impôts et taxes (notamment réserves de la section III du FSV en 2017) | 958 | \++ | 52 | -- | 52 | 0,5 | 51 | -1,5 |
+| Recettes fiscales en compensation des mesures d'urgence économique et sociale | - | - | - | - | 2 792 | - | 1 556 | -44,3 |
 
 Source : DSS/SDEPF/6A
 
