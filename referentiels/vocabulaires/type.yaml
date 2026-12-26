@@ -1,0 +1,7 @@
+cle: type
+sens: ce qu'est le montant pour le budget
+valeurs:
+  recette:
+    nom: Recette
+  credit:
+    nom: Crédit ouvert ou demandé

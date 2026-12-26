@@ -1,0 +1,9 @@
+cle: grandeur
+sens: ce qui est compté
+valeurs:
+  recette:
+    nom: Montant de recette
+  ae:
+    nom: Autorisations d'engagement
+  cp:
+    nom: Crédits de paiement

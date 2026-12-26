@@ -1,0 +1,4 @@
+cle: programme
+sens: programme budgétaire de la LOLF, par son numéro
+ouvert: true
+forme: p\d{3}

@@ -1,0 +1,17 @@
+cle: mesure
+sens: quelle part d'une recette
+valeurs:
+  brut:
+    nom: Brut, avant remboursements et dégrèvements
+    motifs:
+    - \bbrut(e)?\b
+  net:
+    nom: Net des remboursements et dégrèvements
+    motifs:
+    - \bnet(te)?s?\b
+  remboursements-degrevements:
+    nom: Remboursements et dégrèvements
+    motifs:
+    - \br ?& ?d\b
+    - remboursements? et degrevements?
+    - degrevements et restitutions
