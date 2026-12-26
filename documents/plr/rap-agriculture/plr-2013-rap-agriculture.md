@@ -3823,12 +3823,19 @@ Consommation 2013 (synthèse)
 <!-- tableau id=p105-t170 pages=105 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2013 (*) (E1) | 276 526 011 | CP ouverts en 2013 (*) (P1) | 296 964 214 |
+| AE engagées en 2013 (E2) | 271 296 063 | Total des CP consommés en 2013 (P2) | 295 886 853 |
+| AE affectées non engagées au 31/12/2013 (E3) | 1 845 042 | dont CP consommés en 2013 sur engagements antérieurs à 2013 (P3) = (P2) - (P4) | 86 543 781 |
+| AE non affectées non engagées au 31/12/2013 (E4) = (E1) - (E2) - (E3) | 3 384 906 | dont CP consommés en 2013 sur engagements 2013 (P4) | 209 343 072 |
+<!-- /tableau -->
+
+<!-- tableau id=p105-t409 pages=105 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2013 (*) (E1) | 276 526 011 | CRÉDITS DE PAIEMENT CP ouverts en 2013 (*) (P1) | 296 964 214 |  |  |  |  |
-|  |  | AE engagées en 2013 (E2) | 271 296 063 | Total des CP consommés en 2013 (P2) | 295 886 853 |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2013 (E3) | 1 845 042 | dont CP consommés en 2013 sur engagements antérieurs à 2013 (P3) = (P2) - (P4) | 86 543 781 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2013 (E4) = (E1) - (E2) - (E3) | 3 384 906 | dont CP consommés en 2013 sur engagements 2013 (P4) | 209 343 072 |  |  |  |  |
 | Engagements ≤ 2012 non couverts par des paiements au 31/12/2012 brut (R1) | 202 436 746 |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2012 (R2) | 21 259 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2012 non couverts par des paiements au 31/12/2012 net (R3) = (R1) + (R2) | 202 458 005 | CP consommés en 2013 sur engagements antérieurs à 2013 (P3) = (P2) - (P4) | 86 543 781 | Engagements ≤ 2012 non couverts par des paiements au 31/12/2013 (R4) = (R3) - (P3) | 115 914 224 |  |  |
@@ -3838,13 +3845,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2013 (P6) = (R6) - (P5) | 102 883 261 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
@@ -8019,12 +8026,19 @@ Le ministère ne dispose pas encore du recensement du nombre de bénéficiaires 
 <!-- tableau id=p213-t170 pages=213 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2013 (*) (E1) | 110 607 277 | CP ouverts en 2013 (*) (P1) | 104 494 806 |
+| AE engagées en 2013 (E2) | 90 054 129 | Total des CP consommés en 2013 (P2) | 102 161 412 |
+| AE affectées non engagées au 31/12/2013 (E3) | 7 148 458 | dont CP consommés en 2013 sur engagements antérieurs à 2013 (P3) = (P2) - (P4) | 26 807 613 |
+| AE non affectées non engagées au 31/12/2013 (E4) = (E1) - (E2) - (E3) | 13 404 690 | dont CP consommés en 2013 sur engagements 2013 (P4) | 75 353 799 |
+<!-- /tableau -->
+
+<!-- tableau id=p213-t409 pages=213 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2013 (*) (E1) | 110 607 277 | CRÉDITS DE PAIEMENT CP ouverts en 2013 (*) (P1) | 104 494 806 |  |  |  |  |
-|  |  | AE engagées en 2013 (E2) | 90 054 129 | Total des CP consommés en 2013 (P2) | 102 161 412 |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2013 (E3) | 7 148 458 | dont CP consommés en 2013 sur engagements antérieurs à 2013 (P3) = (P2) - (P4) | 26 807 613 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2013 (E4) = (E1) - (E2) - (E3) | 13 404 690 | dont CP consommés en 2013 sur engagements 2013 (P4) | 75 353 799 |  |  |  |  |
 | Engagements ≤ 2012 non couverts par des paiements au 31/12/2012 brut (R1) | 48 082 325 |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2012 (R2) | 220 740 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2012 non couverts par des paiements au 31/12/2012 net (R3) = (R1) + (R2) | 48 303 065 | CP consommés en 2013 sur engagements antérieurs à 2013 (P3) = (P2) - (P4) | 26 807 613 | Engagements ≤ 2012 non couverts par des paiements au 31/12/2013 (R4) = (R3) - (P3) | 21 495 452 |  |  |
@@ -8034,13 +8048,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2013 (P6) = (R6) - (P5) | 8 271 347 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 214 -->
 <!-- entete-page: 214 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2013 -->

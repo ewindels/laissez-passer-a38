@@ -2100,12 +2100,19 @@ Les dépenses d’action sociale en fonctionnement ont représentées en 2011 :
 <!-- tableau id=p065-t170 pages=65 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2011 (*) (E1) | 45 470 592 | CP ouverts en 2011 (*) (P1) | 44 111 967 |
+| AE engagées en 2011 (E2) | 40 187 447 | Total des CP consommés en 2011 (P2) | 41 033 100 |
+| AE affectées non engagées au 31/12/2011 (E3) | 1 789 542 | dont CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) | 8 923 665 |
+| AE non affectées non engagées au 31/12/2011 (E4) = (E1) - (E2) - (E3) | 3 493 603 | dont CP consommés en 2011 sur engagements 2011 (P4) | 32 109 435 |
+<!-- /tableau -->
+
+<!-- tableau id=p065-t409 pages=65 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2011 (*) (E1) | 45 470 592 | CRÉDITS DE PAIEMENT CP ouverts en 2011 (*) (P1) | 44 111 967 |  |  |  |  |
-|  |  | AE engagées en 2011 (E2) | 40 187 447 | Total des CP consommés en 2011 (P2) | 41 033 100 |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2011 (E3) | 1 789 542 | dont CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) | 8 923 665 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2011 (E4) = (E1) - (E2) - (E3) | 3 493 603 | dont CP consommés en 2011 sur engagements 2011 (P4) | 32 109 435 |  |  |  |  |
 | Engagements ≤ 2010 non couverts par des paiements au 31/12/2010 brut (R1) | 17 049 662 |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2010 (R2) | -5 813 728 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2010 non couverts par des paiements au 31/12/2010 net (R3) = (R1) + (R2) | 11 235 934 | CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) | 8 923 665 | Engagements ≤ 2010 non couverts par des paiements au 31/12/2011 (R4) = (R3) - (P3) | 2 312 269 |  |  |
@@ -2115,13 +2122,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2011 (P6) = (R6) - (P5) | 3 964 045 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
