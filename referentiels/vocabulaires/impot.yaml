@@ -11,7 +11,7 @@ valeurs:
   impot-sur-les-societes:
     nom: Impôt sur les sociétés
     motifs:
-    - ^impot (brut |net )?sur les societes\b
+    - ^impot (brut |net )?sur les societes\b(?! et contribution sociale)
     - ^is\b
   taxe-sur-la-valeur-ajoutee:
     nom: Taxe sur la valeur ajoutée
