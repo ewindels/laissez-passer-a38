@@ -1246,8 +1246,6 @@ La Cour formule les nouvelles recommandations suivantes :
 
 ## Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Garde des sceaux, ministre de la justice — p. 62
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 65
@@ -1518,8 +1516,6 @@ La Cour formule ainsi les recommandations suivantes :
 <!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
-
-Sommaire des réponses
 
 <!-- sommaire -->
 - Ministre de l’éducation nationale — p. 76
@@ -1836,8 +1832,6 @@ Tout en prenant acte des progrès accomplis, la Cour formule les recommandations
 <!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
-
-Sommaire des réponses
 
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 96
@@ -2472,8 +2466,6 @@ Source : Cour de comptes
 
 ## Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 126
 - Ministre de l’intérieur — p. 127
@@ -3086,8 +3078,6 @@ La Cour et la chambre régionale des comptes recommandent au syndicat mixte de :
 
 ## Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 160
 - Ministre de l’égalité des territoires et du logement — p. 161
@@ -3693,8 +3683,6 @@ En ce qui concerne, les tutelles de l’agence :
 
 ## Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Ministre des affaires étrangères — p. 192
 - Garde des sceaux, ministre de la justice — p. 197
@@ -4232,8 +4220,6 @@ LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSU
 <!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
-
-Sommaire des réponses
 
 <!-- sommaire -->
 - Garde des sceaux, ministre de la justice — p. 220
@@ -5001,8 +4987,6 @@ La Cour ajoute les recommandations suivantes à l’attention de Pôle emploi :
 
 ## Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 260
 - Ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social — p. 261
@@ -5620,8 +5604,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 ## Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances, du ministre des affaires sociales et de la santé, du ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 294
 - Réponse commune de la présidente du conseil d’administration du fonds d’indemnisation des victimes de l’amiante et de la directrice du Fonds d’indemnisation des victimes de l’amiante (FIVA) — p. 299
@@ -6037,8 +6019,6 @@ La Cour formule les recommandations suivantes :
 
 ## Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Premier ministre — p. 318
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 320
@@ -6436,8 +6416,6 @@ LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE
 <!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
-
-Sommaire des réponses
 
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 340
@@ -7505,8 +7483,6 @@ En conséquence, la Cour recommande de supprimer l’établissement public de la
 <!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
-
-Sommaire des réponses
 
 <!-- sommaire -->
 - Ministre de l’éducation nationale — p. 398

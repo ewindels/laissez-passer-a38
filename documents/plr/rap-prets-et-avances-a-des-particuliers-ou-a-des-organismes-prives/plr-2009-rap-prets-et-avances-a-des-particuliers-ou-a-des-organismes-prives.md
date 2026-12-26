@@ -259,8 +259,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -656,8 +654,6 @@ En 2009, 27 agents ont bénéficié du dispositif.
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
 - Présentation des crédits et des dépenses fiscales — p. 31
@@ -991,8 +987,6 @@ Les dépenses ont, par nature, un caractère largement aléatoire et imprévisib
 ### PROGRAMME 863
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE
-
-PRÊTS À LA FILIÈRE AUTOMOBILE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44

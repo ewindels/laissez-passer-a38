@@ -352,8 +352,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### SOUTIEN DES PROGRÈS DE L'ENSEIGNEMENT ET DE LA RECHERCHE
 
-SOUTIEN DES PROGRÈS DE L'ENSEIGNEMENT ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 19
@@ -1152,8 +1150,6 @@ En 2018, 20 M€ ont été consommés en subventions et 10 M€ en dotations dé
 
 ### VALORISATION DE LA RECHERCHE
 
-VALORISATION DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40
 - Objectifs et indicateurs de performance — p. 42
@@ -1862,8 +1858,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ### PROGRAMME 423
 
 ### ACCÉLÉRATION DE LA MODERNISATION DES ENTREPRISES
-
-ACCÉLÉRATION DE LA MODERNISATION DES ENTREPRISES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 60

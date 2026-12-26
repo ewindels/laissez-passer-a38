@@ -97,8 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-AIDE PUBLIQUE AU DÉVELOPPEMENT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -455,8 +453,6 @@ L'écart entre les coûts directs et les dépenses directes en 2015, qui s'élè
 ### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -1703,8 +1699,6 @@ Le montant de CP pour l’année 2015 s’est élevé à 17,53 M€ et correspon
 ### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
-
-MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 54

@@ -1526,8 +1526,6 @@ L’APE soutient le développement de l’actionnariat salarié, principalement 
 
 #### FICHES ENTREPRISES
 
-FICHES ENTREPRISES
-
 <!-- sommaire -->
 - Énergie — p. 64
 - Industrie — p. 76

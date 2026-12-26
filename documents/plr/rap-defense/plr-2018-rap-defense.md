@@ -430,8 +430,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 22
@@ -3300,8 +3298,6 @@ Au 31 décembre 2018 tous les postes sont pourvus en ETP.
 ##### PROGRAMME 178
 
 ##### PRÉPARATION ET EMPLOI DES FORCES
-
-PRÉPARATION ET EMPLOI DES FORCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 82
@@ -7739,8 +7735,6 @@ S'agissant des effectifs sous plafond, la vacance s'est réduite depuis la gesti
 ##### PROGRAMME 212
 
 ##### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
-SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 182
@@ -14013,8 +14007,6 @@ Hors plafond, le nombre d’emplois rémunérés par le SHOM est de 35 ETPT. L�
 ##### PROGRAMME 146
 
 ##### ÉQUIPEMENT DES FORCES
-
-ÉQUIPEMENT DES FORCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 322

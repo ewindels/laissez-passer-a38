@@ -304,8 +304,6 @@ Indicateur P334.1.1 : Fréquentation des bibliothèques (du point de vue du cito
 
 ### PRESSE ET MÉDIAS
 
-PRESSE ET MÉDIAS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 21
@@ -1703,8 +1701,6 @@ Selon les dernières estimations, (les comptes 2018 n’étant pas encore dispon
 ### PROGRAMME 334
 
 ### LIVRE ET INDUSTRIES CULTURELLES
-
-LIVRE ET INDUSTRIES CULTURELLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 56

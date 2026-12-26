@@ -636,8 +636,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
 - Objectifs et indicateurs de performance — p. 29
@@ -2447,8 +2445,6 @@ Le premier exercice de déploiement de la comptabilité d’analyse des coûts d
 ### PROGRAMME 141
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74
@@ -5159,8 +5155,6 @@ Le premier exercice de déploiement de la comptabilité d’analyse des coûts d
 
 ### VIE DE L’ÉLÈVE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-VIE DE L’ÉLÈVE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 146
 - Objectifs et indicateurs de performance — p. 149
@@ -6976,8 +6970,6 @@ Les déversements sur les actions de politique publique du programme 230 en coû
 ### PROGRAMME 139
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
-ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 196
@@ -12407,8 +12399,6 @@ Les déversements sur les actions de politique publique du programme 214 en coû
 ### PROGRAMME 143
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
-
-ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 340

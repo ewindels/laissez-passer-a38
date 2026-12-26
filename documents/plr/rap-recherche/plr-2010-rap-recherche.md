@@ -27559,8 +27559,6 @@ Les coûts directs s’élèvent à 344,7 M€, soit 42,3 M€ de plus que les d
 
 ##### INSTITUTS THÉMATIQUES D’EXCELLENCE EN MATIÈRE D’ÉNERGIES DÉCARBONÉES
 
-INSTITUTS THÉMATIQUES D’EXCELLENCE EN MATIÈRE D’ÉNERGIES DÉCARBONÉES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 720
 - Présentation des crédits et des dépenses fiscales — p. 721
@@ -27954,8 +27952,6 @@ Montant 1 000 M€
 ##### PROGRAMME 326
 
 ##### PROJETS THÉMATIQUES D’EXCELLENCE
-
-PROJETS THÉMATIQUES D’EXCELLENCE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 734
@@ -28433,8 +28429,6 @@ L’action « Espace » comporte deux volets, l’un sur la préparation du lanc
 ##### PROGRAMME 327
 
 ##### PÔLES D’EXCELLENCE
-
-PÔLES D’EXCELLENCE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 752
@@ -29179,8 +29173,6 @@ Cette action est financée à hauteur de 850 M€, dont 170 M€ consomptibles. 
 
 ##### RECHERCHE DANS LE DOMAINE DE L’AÉRONAUTIQUE
 
-RECHERCHE DANS LE DOMAINE DE L’AÉRONAUTIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 776
 - Présentation des crédits et des dépenses fiscales — p. 777
@@ -29537,8 +29529,6 @@ Au cours de l’année 2010, les actions suivantes ont été menées:
 ##### PROGRAMME 329
 
 ##### NUCLÉAIRE DE DEMAIN
-
-NUCLÉAIRE DE DEMAIN
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 790

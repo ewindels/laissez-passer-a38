@@ -101,8 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-SPORT, JEUNESSE ET VIE ASSOCIATIVE
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 14

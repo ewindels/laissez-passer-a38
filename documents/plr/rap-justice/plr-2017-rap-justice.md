@@ -750,8 +750,6 @@ Ces crédits de paiement représentent un montant total de 35 M€, en augmentat
 
 ### JUSTICE JUDICIAIRE
 
-JUSTICE JUDICIAIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28
 - Objectifs et indicateurs de performance — p. 32
@@ -4025,8 +4023,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### ADMINISTRATION PÉNITENTIAIRE
 
-ADMINISTRATION PÉNITENTIAIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 112
 - Objectifs et indicateurs de performance — p. 116
@@ -6392,8 +6388,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE
 
-PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 170
 - Objectifs et indicateurs de performance — p. 172
@@ -7824,8 +7818,6 @@ Il s’agit de travaux de mise en accessibilité du pôle territorial de formati
 
 ### ACCÈS AU DROIT ET À LA JUSTICE
 
-ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 206
 - Objectifs et indicateurs de performance — p. 209
@@ -8938,8 +8930,6 @@ Ont été dépensés 120 000 € en AE et en CP (contre 110 000 € en 2016, soi
 ### PROGRAMME 310
 
 ### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
-
-CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 236
@@ -11233,8 +11223,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 335
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
-
-CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 292

@@ -3992,8 +3992,6 @@ Le programme « Gendarmerie nationale » n’est à l’origine d’aucun déver
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 122
 - Objectifs et indicateurs de performance — p. 124

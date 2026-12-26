@@ -301,8 +301,6 @@ Il n’y a pas d’écart constaté. L’absence de recettes sur la section s’
 
 ### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 19
@@ -581,8 +579,6 @@ Les écarts constatés entre la prévision et l’exécution s’expliquent par 
 ### PROGRAMME 852
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -956,8 +952,6 @@ Les dépenses constatées sur le programme « Prêts à des États étrangers po
 
 ### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42
 - Présentation des crédits et des dépenses fiscales — p. 43
@@ -1292,8 +1286,6 @@ Cette action unique correspond à la mise à disposition de l'AFD, par la DG Tr�
 ### PROGRAMME 854
 
 ### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 52

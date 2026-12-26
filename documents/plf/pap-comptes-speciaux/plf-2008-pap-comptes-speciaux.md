@@ -537,8 +537,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 28
 - Présentation des crédits et des dépenses fiscales — p. 30
@@ -1391,8 +1389,6 @@ La gestion de l’établissement public est financée à hauteur de 60 % par des
 
 ## MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
 - Présentation des crédits et des dépenses fiscales — p. 57
@@ -2039,8 +2035,6 @@ La gestion de l’établissement public est financée à hauteur de 60 % par des
 
 ## MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 78
 - Présentation des crédits et des dépenses fiscales — p. 79
@@ -2503,8 +2497,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 ## PROGRAMME 751 : RADARS
 
 ## MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT ET DE L’AMÉNAGEMENT DURABLES
-
-MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT ET DE L’AMÉNAGEMENT DURABLES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 98
@@ -2998,8 +2990,6 @@ Remplacement des véhicules supports radars mobiles : 1 million € : Les véhic
 
 ## MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 118
 - Présentation des crédits et des dépenses fiscales — p. 119
@@ -3380,8 +3370,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 ## PROGRAMME 775 : DÉVELOPPEMENT AGRICOLE ET RURAL PLURIANNUEL
 
 ## MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
-
-MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 136
@@ -3784,8 +3772,6 @@ La forte augmentation des crédits proposés est compensée par une diminution �
 ## PROGRAMME 776 : INNOVATION ET PARTENARIAT
 
 ## MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
-
-MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 152
@@ -4223,8 +4209,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 174
 - Présentation des crédits et des dépenses fiscales — p. 175
@@ -4473,8 +4457,6 @@ Ce taux de participation au désendettement de l’État est une fraction interm
 ## PROGRAMME 722 : DÉPENSES IMMOBILIÈRES
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 186
@@ -4946,8 +4928,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 ## PROGRAMME 731 : OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 208
@@ -5550,8 +5530,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 ## PROGRAMME 732 : DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 228
@@ -6194,8 +6172,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 252
 - Présentation des crédits et des dépenses fiscales — p. 253
@@ -6823,8 +6799,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 ## PROGRAMME 742 : OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 272
@@ -8148,8 +8122,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 318
 - Présentation des crédits et des dépenses fiscales — p. 319
@@ -8388,8 +8360,6 @@ Aucun crédit n’est demandé en 2008 au titre de cette action. En effet, comme
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 330
 - Présentation des crédits et des dépenses fiscales — p. 331
@@ -8611,8 +8581,6 @@ Aucun crédit n’est demandé en 2008 au titre de cette action. En effet, comme
 ## PROGRAMME 813 : RELATIONS AVEC L’UNION DES COMORES
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 342
@@ -8958,8 +8926,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 358
 - Présentation des crédits et des dépenses fiscales — p. 359
@@ -9258,8 +9224,6 @@ Selon les derniers éléments disponibles, le besoin de trésorerie pour les ava
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 372
 - Présentation des crédits et des dépenses fiscales — p. 373
@@ -9543,8 +9507,6 @@ Néanmoins, dans une perspective historique, un montant de crédits de 50 millio
 ## PROGRAMME 824 : AVANCES À DES SERVICES DE L’ÉTAT
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 386
@@ -10024,8 +9986,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 ## PROGRAMME 841 : FRANCE TÉLÉVISIONS
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 406
@@ -10576,8 +10536,6 @@ PLF 2008 PLF 2008 / Budget 2007 Écart Évol. 119,4 - 3,7 - 3,0 % 112,4 - 4,7 - 
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 428
 - Présentation des crédits et des dépenses fiscales — p. 430
@@ -11035,8 +10993,6 @@ Le budget 2008 devrait donc se décomposer comme suit (avec pour mémoire le ré
 ## PROGRAMME 843 : RADIO FRANCE
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 446
@@ -11609,8 +11565,6 @@ Financement de la réhabilitation de la Maison de la Radio :
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 466
 - Présentation des crédits et des dépenses fiscales — p. 467
@@ -11958,8 +11912,6 @@ Les projets de développements nouveaux envisagés pour l’année 2008 seront r
 ## PROGRAMME 845 : INSTITUT NATIONAL DE L’AUDIOVISUEL
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 482
@@ -12564,8 +12516,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 506
 - Présentation des crédits et des dépenses fiscales — p. 507
@@ -12962,8 +12912,6 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 522
@@ -13562,8 +13510,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 548
 - Présentation des crédits et des dépenses fiscales — p. 549
@@ -13854,8 +13800,6 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 562
 - Présentation des crédits et des dépenses fiscales — p. 563
@@ -14120,8 +14064,6 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d'êt
 ## PROGRAMME 853 : PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 576
@@ -14534,8 +14476,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 ## PROGRAMME 861 : PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 596
@@ -14950,8 +14890,6 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 ## PROGRAMME 862 : PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
-
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 612

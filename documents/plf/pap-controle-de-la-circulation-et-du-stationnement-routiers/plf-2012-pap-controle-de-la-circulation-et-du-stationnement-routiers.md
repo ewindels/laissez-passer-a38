@@ -255,8 +255,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 206 M€, co
 
 ### RADARS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-RADARS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 15
@@ -1256,8 +1254,6 @@ Ces financements, en provenance de l’action 2 du programme 751, sont destinés
 ### PROGRAMME 752
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
-
-FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 44
@@ -2361,8 +2357,6 @@ Ces prévisions sont basées sur les montants moyens encaissés par les collecti
 ### PROGRAMME 755
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
-DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 88

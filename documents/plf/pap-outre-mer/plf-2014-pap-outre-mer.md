@@ -1565,8 +1565,6 @@ Les déversements extérieurs opérés en CAC, majorent les crédits directs du 
 
 ### CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : VICTORIN LUREL, MINISTRE DES OUTRE-MER
 
-CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : VICTORIN LUREL, MINISTRE DES OUTRE-MER
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
 - Objectifs et indicateurs de performance — p. 58

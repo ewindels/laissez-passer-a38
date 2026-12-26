@@ -112,8 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-CULTURE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 14
@@ -542,8 +540,6 @@ L’analyse détaillée par programme fait ressortir les données significatives
 ### PROGRAMME 175
 
 ### PATRIMOINES
-
-PATRIMOINES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -6129,8 +6125,6 @@ L’écart entre le plafond notifié des emplois rémunérés par l’opérateur
 
 ### CRÉATION
 
-CRÉATION
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 154
 - Objectifs et indicateurs de performance — p. 158
@@ -9762,8 +9756,6 @@ L’exécution du plafond d’emploi est conforme à la prévision LFI à hauteu
 ### PROGRAMME 224
 
 ### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
-TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 244

@@ -111,8 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -548,8 +546,6 @@ Le calcul des coûts directs du programme 216 prend notamment en compte :
 ### PROGRAMME 307
 
 ### ADMINISTRATION TERRITORIALE
-
-ADMINISTRATION TERRITORIALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -2528,8 +2524,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 68
 - Objectifs et indicateurs de performance — p. 70
@@ -3531,8 +3525,6 @@ La loi de finances rectificative pour 2015 a ouvert 24 000 € supplémentaires 
 ### PROGRAMME 216
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 94

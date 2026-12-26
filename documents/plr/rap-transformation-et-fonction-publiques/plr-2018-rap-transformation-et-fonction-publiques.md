@@ -269,8 +269,6 @@ L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer
 
 ### RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS
 
-RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -673,8 +671,6 @@ L'ensemble des dépenses de cette action contribue au Grand plan d'investissemen
 ### PROGRAMME 349
 
 ### FONDS POUR LA TRANSFORMATION DE L'ACTION PUBLIQUE
-
-FONDS POUR LA TRANSFORMATION DE L'ACTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26

@@ -228,8 +228,6 @@ Aucune recette issue de la vente d’UQA n’a été reçue en 2011. C’est pou
 
 ### PROJETS DE LUTTE CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
 
-PROJETS DE LUTTE CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -470,8 +468,6 @@ Elle n’a toutefois jusqu’ici pas donné lieu à des dépenses faute de recet
 ### ACTIONS DES FONDS ENVIRONNEMENTAUX CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28

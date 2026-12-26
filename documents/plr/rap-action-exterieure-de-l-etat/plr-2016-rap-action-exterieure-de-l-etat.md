@@ -114,8 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
-ACTION EXTÉRIEURE DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -584,8 +582,6 @@ Pour le programme 341, l'écart de 105 M€ s'explique par le rattachement des c
 ### PROGRAMME 105
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
-
-ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -3414,8 +3410,6 @@ Les dépenses indiquées ci-dessus relèvent du titre 3 de l'action 7.
 ### PROGRAMME 185
 
 ### DIPLOMATIE CULTURELLE ET D'INFLUENCE
-
-DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
@@ -6426,8 +6420,6 @@ L'exécution du plafond d'emplois s'élève à 137 ETPT en 2016. La sous-consomm
 
 ### FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
-FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 162
 - Objectifs et indicateurs de performance — p. 164
@@ -7611,8 +7603,6 @@ Les dépenses de fonctionnement ont notamment couvert les frais relatifs à des 
 ### PROGRAMME 341
 
 ### CONFÉRENCE 'PARIS CLIMAT 2015'
-
-CONFÉRENCE 'PARIS CLIMAT 2015'
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 196

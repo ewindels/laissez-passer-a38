@@ -448,8 +448,6 @@ Aucune avance n’a été octroyée au titre de l’année 2015. Aucune dépense
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
 - Objectifs et indicateurs de performance — p. 26

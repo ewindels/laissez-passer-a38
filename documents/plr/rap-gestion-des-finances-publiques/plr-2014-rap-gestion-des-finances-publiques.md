@@ -584,8 +584,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
 - Objectifs et indicateurs de performance — p. 27
@@ -3530,8 +3528,6 @@ Les charges calculées entrant dans la composition des coûts directs contribuen
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 96
 - Objectifs et indicateurs de performance — p. 98
@@ -5046,8 +5042,6 @@ En 2014, les immobilisations en cours ont été mises au rebut et la dépréciat
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 134
@@ -7280,8 +7274,6 @@ L’écart entre coûts directs et dépenses directes apparaît peu significatif
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 188
@@ -9517,8 +9509,6 @@ L’écart entre coûts directs et dépenses directes apparaît peu significatif
 ### ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 244

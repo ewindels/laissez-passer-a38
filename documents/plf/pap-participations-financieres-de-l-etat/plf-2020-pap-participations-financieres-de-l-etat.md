@@ -92,8 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
-PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Équilibre du compte et évaluation des recettes — p. 10

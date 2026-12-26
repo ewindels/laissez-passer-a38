@@ -93,8 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
-DÉVELOPPEMENT AGRICOLE ET RURAL
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Présentation de la programmation pluriannuelle — p. 9

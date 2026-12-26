@@ -143,8 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## PRESSE MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-PRESSE MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 16

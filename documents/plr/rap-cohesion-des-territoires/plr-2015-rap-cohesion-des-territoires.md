@@ -106,8 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-ÉGALITÉ DES TERRITOIRES ET LOGEMENT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -1412,8 +1410,6 @@ DÉPENSES D’INTERVENTION
 
 ### MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 60
 - Objectifs et indicateurs de performance — p. 63
@@ -1994,8 +1990,6 @@ La convention État-UESL du 2 décembre 2014 prévoit l’arrêt de la GRL au 1 
 ### URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
 ### MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
-
-MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 80
@@ -4373,8 +4367,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES
 
 ### MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
-
-MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 152

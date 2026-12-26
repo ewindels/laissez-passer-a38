@@ -4799,8 +4799,6 @@ Après application du schéma et des règles de déversement analytique, l’act
 
 ## INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 158
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 160

@@ -21472,8 +21472,6 @@ Les crédits permettront au fonds de financer des prises de participation afin d
 
 #### VÉHICULE DU FUTUR MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-VÉHICULE DU FUTUR MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 594
 - Présentation des crédits et des dépenses fiscales — p. 595

@@ -461,8 +461,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## PROGRAMME 711 : INDUSTRIES CINÉMATOGRAPHIQUES
 
-PROGRAMME 711 : INDUSTRIES CINÉMATOGRAPHIQUES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 24
 - Présentation des crédits et des dépenses fiscales — p. 26
@@ -1464,8 +1462,6 @@ Les crédits de fonctionnement courant couvrent les charges de gestion relatives
 
 ## PROGRAMME 712 : INDUSTRIES AUDIOVISUELLES
 
-PROGRAMME 712 : INDUSTRIES AUDIOVISUELLES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 52
 - Présentation des crédits et des dépenses fiscales — p. 54
@@ -2125,8 +2121,6 @@ Les crédits de fonctionnement courant de l’action couvrent les charges de ges
 
 ## PROGRAMME 713 : SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE
 
-PROGRAMME 713 : SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 72
 - Présentation des crédits et des dépenses fiscales — p. 74
@@ -2663,8 +2657,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 <!-- entete-page: PLR 2006 Programme n° 751 Radars 91 -->
 
 ## PROGRAMME 751 : RADARS
-
-PROGRAMME 751 : RADARS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 92
@@ -3397,8 +3389,6 @@ La prise en charge du financement du dispositif « Permis de conduire à 1 € p
 
 ## PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
-PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
-
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 112
 - Présentation du programme et des actions — p. 115
@@ -3790,8 +3780,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 <!-- entete-page: PLR 2006 Développement agricole et rural Programme n° 775 127 -->
 
 ## PROGRAMME 775 : DÉVELOPPEMENT AGRICOLE ET RURAL
-
-PROGRAMME 775 : DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 128
@@ -4450,8 +4438,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 <!-- entete-page: PLR 2006 Gestion du patrimoine immobilier de l’État Programme n° 721 153 -->
 
 ## PROGRAMME 721 : GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
-
-PROGRAMME 721 : GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 154
@@ -5194,8 +5180,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 <!-- entete-page: PLR 2006 Participations financières de l’État Programme n° 731 179 -->
 
 ## PROGRAMME 731 : PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
-
-PROGRAMME 731 : PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 180
@@ -6192,8 +6176,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## PROGRAMME 741 : PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ
 
-PROGRAMME 741 : PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 216
 - Présentation des crédits et des dépenses fiscales — p. 219
@@ -6853,8 +6835,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 ## PROGRAMME 742 : OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT
 
-PROGRAMME 742 : OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 240
 - Présentation des crédits et des dépenses fiscales — p. 242
@@ -7466,8 +7446,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 259 -->
 
 ## PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
-
-PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 260
@@ -8231,8 +8209,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 811 : RELATIONS AVEC LES BANQUES CENTRALES LIÉES À LA FRANCE PAR UN ACCORD INTERNATIONAL
 
-PROGRAMME 811 : RELATIONS AVEC LES BANQUES CENTRALES LIÉES À LA FRANCE PAR UN ACCORD INTERNATIONAL
-
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 288
 - Présentation du programme et des actions — p. 291
@@ -8626,8 +8602,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 <!-- entete-page: PLR 2006 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 303 -->
 
 ## PROGRAMME 821 : AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
-
-PROGRAMME 821 : AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 304
@@ -9126,8 +9100,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 <!-- entete-page: PLR 2006 Avances aux organismes de l’audiovisuel public Programme n° 822 323 -->
 
 ## PROGRAMME 822 : AVANCES AUX ORGANISMES DE L’AUDIOVISUEL PUBLIC
-
-PROGRAMME 822 : AVANCES AUX ORGANISMES DE L’AUDIOVISUEL PUBLIC
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 324
@@ -11901,8 +11873,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## PROGRAMME 851 : PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE
 
-PROGRAMME 851 : PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 406
 - Présentation des crédits et des dépenses fiscales — p. 407
@@ -12258,8 +12228,6 @@ Les nouveaux engagements au titre des protocoles signés en 2006 s’élèvent �
 
 ## PROGRAMME 852 : PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
 
-PROGRAMME 852 : PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 418
 - Présentation des crédits et des dépenses fiscales — p. 419
@@ -12612,8 +12580,6 @@ L’écart de 225 millions € avec les prévisions s’explique par l’anticip
 <!-- entete-page: PLR 2006 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 429 -->
 
 ## PROGRAMME 853 : PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
-
-PROGRAMME 853 : PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 430
@@ -13021,8 +12987,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 <!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 445 -->
 
 ## PROGRAMME 861 : PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
-
-PROGRAMME 861 : PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 446

@@ -2362,8 +2362,6 @@ L’évolution du modèle du référentiel de suivi du titre 2, ayant pour effet
 
 ###### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 76
 - Objectifs et indicateurs de performance — p. 79
@@ -11768,8 +11766,6 @@ Par ailleurs, le programme 212 « Soutien de la politique de la défense » bén
 ###### PROGRAMME 146
 
 ###### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
-ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 318

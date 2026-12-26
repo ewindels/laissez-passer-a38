@@ -127,8 +127,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AVANCES À L'AUDIOVISUEL PUBLIC
 
-AVANCES À L'AUDIOVISUEL PUBLIC
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Bilan de la programmation pluriannuelle — p. 9

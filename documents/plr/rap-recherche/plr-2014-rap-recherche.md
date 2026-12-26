@@ -15326,8 +15326,6 @@ Par ailleurs, on observe une forte baisse des coûts directs (-32,27 %) et une b
 
 ### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 420
 - Objectifs et indicateurs de performance — p. 423
@@ -18675,8 +18673,6 @@ Les coûts pour 2014 du programme 190 s’élèvent à 2.775,9 M€, soit une ha
 ### RECHERCHE DANS LE DOMAINE DE L'AÉRONAUTIQUE
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 512

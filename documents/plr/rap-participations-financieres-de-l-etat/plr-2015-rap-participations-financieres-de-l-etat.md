@@ -278,8 +278,6 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -924,8 +922,6 @@ Les dépenses effectuées en 2015 ont concerné l’ensemble des frais liés aux
 ### DÉSENDETTEMENT DE L'ÉTAT ET D'ÉTABLISSEMENTS PUBLICS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 32

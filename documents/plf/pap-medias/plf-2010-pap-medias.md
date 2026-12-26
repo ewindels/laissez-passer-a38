@@ -99,8 +99,6 @@ Sauf indication contraire, les montants de crédits figurant dans les tableaux d
 
 #### MÉDIAS
 
-MÉDIAS
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Indicateurs principaux de la mission — p. 12
@@ -1882,8 +1880,6 @@ Ce financement permettra ainsi la mise en œuvre par France Télé Numérique  d
 #### PROGRAMME 115
 
 #### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
-
-ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 88

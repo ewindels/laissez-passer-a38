@@ -92,8 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
-PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Équilibre du compte et évaluation des recettes — p. 9

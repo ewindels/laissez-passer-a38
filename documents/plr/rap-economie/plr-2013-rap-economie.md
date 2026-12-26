@@ -4536,8 +4536,6 @@ L’examen des données du programme, automatiquement intégrées dans le module
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 132
 - Objectifs et indicateurs de performance — p. 136
@@ -5943,8 +5941,6 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 ### PROGRAMME 305
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 170

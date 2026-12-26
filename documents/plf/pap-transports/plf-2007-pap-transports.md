@@ -3969,8 +3969,6 @@ L'architecture du programme de soutien « Soutien et pilotage des politiques de 
 
 ### PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 146
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 147

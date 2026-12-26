@@ -269,8 +269,6 @@ Près des trois quarts du montant total des encaissements concernent le ministè
 
 ### CONTRIBUTION AU DÉSENDETTEMENT DE L'ÉTAT
 
-CONTRIBUTION AU DÉSENDETTEMENT DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 19
@@ -592,8 +590,6 @@ La contribution au désendettement de l’État a été fixée en loi de finance
 ### PROGRAMME 723
 
 ### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES
-
-CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30

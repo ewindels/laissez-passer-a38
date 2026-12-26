@@ -1143,8 +1143,6 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 
 ### APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38
 - Objectifs et indicateurs de performance — p. 42
@@ -2023,8 +2021,6 @@ S’agissant des garanties apportées aux prêts de la BEI dans le cadre de son 
 
 ### ÉPARGNE
 
-ÉPARGNE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 64
 - Objectifs et indicateurs de performance — p. 66
@@ -2662,8 +2658,6 @@ La dépense au titre de 2018 s’élève à 0,56 M€, soit une baisse de 28 % p
 ### PROGRAMME 168
 
 ### MAJORATION DE RENTES
-
-MAJORATION DE RENTES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 86

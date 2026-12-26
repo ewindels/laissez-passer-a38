@@ -2423,8 +2423,6 @@ La dotation de 40 M€  en 2010 pour l’action « Passage à la télévision to
 
 #### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 90
 - Présentation des crédits et des dépenses fiscales — p. 92

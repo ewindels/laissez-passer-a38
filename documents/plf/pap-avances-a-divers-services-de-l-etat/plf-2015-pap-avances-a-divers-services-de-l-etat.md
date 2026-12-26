@@ -314,8 +314,6 @@ Le montant cumulé de remboursements sur avances par le BACEA s’élèvera en 2
 
 ### AVANCES À L’AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-AVANCES À L’AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -536,8 +534,6 @@ Compte tenu des besoins constatés les années précédentes, 7,2 milliards d’
 
 ### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 24
 - Présentation des crédits et des dépenses fiscales — p. 26
@@ -746,8 +742,6 @@ Une avance de moyen terme plafonnée à 6 M€ (contre 9,5 M€ en 2014) devrait
 ### PROGRAMME 824
 
 ### AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 34

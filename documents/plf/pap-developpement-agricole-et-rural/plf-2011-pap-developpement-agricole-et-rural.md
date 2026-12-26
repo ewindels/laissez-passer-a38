@@ -182,8 +182,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
 
-DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 16
@@ -591,8 +589,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 ### PROGRAMME 776
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
-
-RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 32

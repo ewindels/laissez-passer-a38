@@ -108,8 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 13
@@ -445,8 +443,6 @@ L’analyse par programme livre les enseignements suivants :
 ### PROGRAMME 180
 
 ### PRESSE
-
-PRESSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1535,8 +1531,6 @@ Il s’agit des avances remboursables du fonds stratégique pour le développeme
 ### PROGRAMME 334
 
 ### LIVRE ET INDUSTRIES CULTURELLES
-
-LIVRE ET INDUSTRIES CULTURELLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 52
@@ -3732,8 +3726,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 313
 
 ### CONTRIBUTION À L'AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE
-
-CONTRIBUTION À L'AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 106

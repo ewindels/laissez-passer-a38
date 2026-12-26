@@ -3687,8 +3687,6 @@ Les modalités de déversement de la CAC de ce programme sont décrites au sein 
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 116
 - Objectifs et indicateurs de performance — p. 118

@@ -118,8 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -567,8 +565,6 @@ Enfin, les reprises de provisions, en forte hausse (de 3,2 M€ en 2015 à 7,4 M
 ### PROGRAMME 154
 
 ### ÉCONOMIE ET DÉVELOPPEMENT DURABLE DE L'AGRICULTURE ET DES TERRITOIRES
-
-ÉCONOMIE ET DÉVELOPPEMENT DURABLE DE L'AGRICULTURE ET DES TERRITOIRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -3704,8 +3700,6 @@ L'effectif total au 31 décembre 2016 est de 39,91 ETPT, dont 27,19 ETPT pour le
 
 ### FORÊT
 
-FORÊT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
 - Objectifs et indicateurs de performance — p. 93
@@ -5183,8 +5177,6 @@ L'ONF respecte en 2016 son plafond d'emplois.
 ### PROGRAMME 206
 
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
-
-SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 128
@@ -7326,8 +7318,6 @@ Les effectifs de l'établissement s'élèvent à 1285 ETPT sous plafond et 45 ET
 ### PROGRAMME 215
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 190

@@ -589,8 +589,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
 - Objectifs et indicateurs de performance — p. 27
@@ -3532,8 +3530,6 @@ L’amélioration continue de l’indicateur traduit l’efficience croissante d
 
 #### STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 98
 - Objectifs et indicateurs de performance — p. 100
@@ -5444,8 +5440,6 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 #### PROGRAMME 218
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 148
@@ -7658,8 +7652,6 @@ Les charges comptabilisées en coûts directs sont intégralement issues des res
 
 #### FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 208
 - Objectifs et indicateurs de performance — p. 210
@@ -9869,8 +9861,6 @@ Les charges comptabilisées en coûts directs sont intégralement issues des res
 #### PROGRAMME 309
 
 #### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 266

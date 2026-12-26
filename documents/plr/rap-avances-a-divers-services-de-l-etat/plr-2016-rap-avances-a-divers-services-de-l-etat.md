@@ -382,8 +382,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 
 ### AVANCES À L'AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE
 
-AVANCES À L'AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Présentation des crédits et des dépenses fiscales — p. 21
@@ -646,8 +644,6 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 ### PROGRAMME 823
 
 ### AVANCES À DES ORGANISMES DISTINCTS DE L'ÉTAT ET GÉRANT DES SERVICES PUBLICS
-
-AVANCES À DES ORGANISMES DISTINCTS DE L'ÉTAT ET GÉRANT DES SERVICES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -1155,8 +1151,6 @@ Le BACEA poursuit depuis 2015 une trajectoire de désendettement, notamment par 
 ### PROGRAMME 825
 
 ### AVANCES À L'OFFICE NATIONAL D'INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AFFECTIONS IATROGÈNES ET DES INFECTIONS NOSOCOMIALES (ONIAM) AU TITRE DE L'INDEMNISATION DES VICTIMES DU BENFLUOREX
-
-AVANCES À L'OFFICE NATIONAL D'INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AFFECTIONS IATROGÈNES ET DES INFECTIONS NOSOCOMIALES (ONIAM) AU TITRE DE L'INDEMNISATION DES VICTIMES DU BENFLUOREX
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 50

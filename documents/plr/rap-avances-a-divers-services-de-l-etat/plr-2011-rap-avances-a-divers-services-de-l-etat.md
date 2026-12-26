@@ -249,8 +249,6 @@ Conformément à la prévision de la LFI, le BACEA a remboursé une partie des a
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -677,8 +675,6 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 ### PROGRAMME 823
 
 ### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -1133,8 +1129,6 @@ En 2011, aucun organisme entrant dans le champ du programme 823 n’a bénéfici
 ### PROGRAMME 824
 
 ### AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44

@@ -466,8 +466,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### POLICE NATIONALE
 
-POLICE NATIONALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 23
@@ -3610,8 +3608,6 @@ Les emplois de L’INPS étant couverts par le plafond d’emplois du programme 
 
 ### GENDARMERIE NATIONALE
 
-GENDARMERIE NATIONALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
 - Objectifs et indicateurs de performance — p. 97
@@ -5956,8 +5952,6 @@ L’action n° 05 regroupe l’ensemble dépenses de personnel relatives aux mis
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
-SÉCURITÉ ET ÉDUCATION ROUTIÈRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 146
 - Objectifs et indicateurs de performance — p. 149
@@ -7104,8 +7098,6 @@ Les centres concernés par les dépenses présentées ci-dessus figurent dans le
 ### PROGRAMME 161
 
 ### SÉCURITÉ CIVILE
-
-SÉCURITÉ CIVILE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 176

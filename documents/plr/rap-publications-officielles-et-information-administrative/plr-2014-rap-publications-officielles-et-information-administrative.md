@@ -97,8 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Tableau d’équilibre — p. 10
@@ -466,8 +464,6 @@ SECTION DES OPÉRATIONS EN CAPITAL
 #### ÉDITION ET DIFFUSION
 
 #### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -1396,8 +1392,6 @@ L’écart de 2,358M€ constaté en 2014 entre les coûts directs et les dépen
 #### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS
 
 #### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48

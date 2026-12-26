@@ -482,8 +482,6 @@ Indicateur 143-1.2 : Taux d’insertion professionnelle
 
 #### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 25
@@ -2140,8 +2138,6 @@ Les déversements nets reçus par le programme représentent 3,2 % du total des 
 #### PROGRAMME 141
 
 #### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 64

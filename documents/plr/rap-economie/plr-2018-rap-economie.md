@@ -457,8 +457,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
-DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 24
@@ -3698,8 +3696,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-PLAN 'FRANCE TRÈS HAUT DÉBIT'
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102
 - Objectifs et indicateurs de performance — p. 104
@@ -4073,8 +4069,6 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 ### PROGRAMME 220
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
-
-STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 116
@@ -5404,8 +5398,6 @@ Les dépenses de fonctionnement correspondent à la formation des contrôleurs a
 ### PROGRAMME 305
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE
-
-STRATÉGIE ÉCONOMIQUE ET FISCALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 150

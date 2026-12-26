@@ -101,8 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 11
@@ -396,8 +394,6 @@ L’écart de 5,4 M€ entre les coûts directs et les dépenses directes du pro
 ### CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
 ### MINISTRE CONCERNÉE EN 2015 : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉE EN 2015 : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -1351,8 +1347,6 @@ La quasi totalité des crédits disponibles en 2015 a été consommée. Seuls 0,
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48

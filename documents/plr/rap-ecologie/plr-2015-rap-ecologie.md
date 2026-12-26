@@ -141,8 +141,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -825,8 +823,6 @@ En signe inverse, des rétablissements de crédits pour un montant de 19 M€ on
 ### INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -3847,8 +3843,6 @@ L’EPA VNF bénéficiait d’une autorisation au titre de son plafond d’emplo
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 108
 - Objectifs et indicateurs de performance — p. 110
@@ -5556,8 +5550,6 @@ Dans la réalité, l'ENSM a mené en 2015 son programme de recrutement en appui 
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 150
 - Objectifs et indicateurs de performance — p. 152
@@ -6387,8 +6379,6 @@ La prévision 2015 des emplois sous plafond tient compte de la diminution du pla
 ### PAYSAGES, EAU ET BIODIVERSITÉ
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 174
@@ -9800,8 +9790,6 @@ En 2015, le schéma d’emploi de l’établissement est nul.
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 270
 - Objectifs et indicateurs de performance — p. 272
@@ -10911,8 +10899,6 @@ Au titre de l’année 2015, l’IGN a sous exécuté son plafond en ETPT ce qui
 ### PRÉVENTION DES RISQUES
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 302
@@ -14077,8 +14063,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 380
 - Objectifs et indicateurs de performance — p. 382
@@ -15815,8 +15799,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 426

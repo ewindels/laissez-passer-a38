@@ -3722,8 +3722,6 @@ Les  dotations aux amortissements comptabilisées en 2014 représentent 9,2 M€
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 96
 - Objectifs et indicateurs de performance — p. 98
@@ -5786,8 +5784,6 @@ Le rattachement des charges à l’exercice : Les charges à payer 2014, qui s�
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 148
 - Objectifs et indicateurs de performance — p. 149
@@ -7433,8 +7429,6 @@ Les événements patrimoniaux sans impact immédiat en caisse, ne sont retracés
 ### TRANSITION NUMÉRIQUE DE L'ÉTAT ET MODERNISATION DE L'ACTION PUBLIQUE
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 184

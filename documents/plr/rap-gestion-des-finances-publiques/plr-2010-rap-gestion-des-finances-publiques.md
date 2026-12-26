@@ -3659,8 +3659,6 @@ La hausse enregistrée en 2009 résulte d’une augmentation des coûts de gesti
 
 ###### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 106
 - Présentation des crédits et des dépenses fiscales — p. 108

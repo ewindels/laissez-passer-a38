@@ -5640,8 +5640,6 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 156
 - Objectifs et indicateurs de performance — p. 159
@@ -7134,8 +7132,6 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 ### PROGRAMME 305
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 196

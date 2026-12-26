@@ -3713,8 +3713,6 @@ Le passage des dépenses directes aux coûts directs (- 26 M€) en 2014 s’exp
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 94
 - Objectifs et indicateurs de performance — p. 97
@@ -13847,8 +13845,6 @@ Le passage des dépenses directes aux coûts directs (-593 M€) en 2014 s’exp
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 350
 - Objectifs et indicateurs de performance — p. 353
@@ -22831,8 +22827,6 @@ Le passage des dépenses directes aux coûts directs (- 2,3 Md€) en 2014 s’e
 ### EXCELLENCE TECHNOLOGIQUE DES INDUSTRIES DE DÉFENSE
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 532

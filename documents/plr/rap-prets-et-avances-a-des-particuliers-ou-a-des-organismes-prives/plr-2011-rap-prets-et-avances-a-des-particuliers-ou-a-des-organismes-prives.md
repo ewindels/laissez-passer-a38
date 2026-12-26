@@ -285,8 +285,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -657,8 +655,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
 - Présentation des crédits et des dépenses fiscales — p. 31
@@ -984,8 +980,6 @@ Le montant des AE des prêts engagés en 2011 s’élève à 10 M€ et 5 M€ o
 ### PROGRAMME 863
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44
@@ -1313,8 +1307,6 @@ Deux autres prêts ont été instruits et actés avant le 31 décembre 2011, mai
 ### PROGRAMME 865
 
 ### PRÊTS ET AVANCES AU FONDS DE PRÉVENTION DES RISQUES NATURELS MAJEURS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-PRÊTS ET AVANCES AU FONDS DE PRÉVENTION DES RISQUES NATURELS MAJEURS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 58

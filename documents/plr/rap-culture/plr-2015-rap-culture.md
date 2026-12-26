@@ -104,8 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-CULTURE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -533,8 +531,6 @@ Ainsi, la baisse du second bloc et l’importance des dépenses d’investisseme
 ### PATRIMOINES
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
-MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -5049,8 +5045,6 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 132
 - Objectifs et indicateurs de performance — p. 136
@@ -8297,8 +8291,6 @@ L’écart entre la prévision 2015 et l’exécution 2015 s’explique par le d
 ### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
-MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 212

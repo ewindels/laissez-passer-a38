@@ -118,8 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### TRAVAIL ET EMPLOI
 
-TRAVAIL ET EMPLOI
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -627,8 +625,6 @@ Enfin les charges à rattacher à l’exercice ont aussi augmenté les coûts pa
 ### PROGRAMME 102
 
 ### ACCÈS ET RETOUR À L'EMPLOI
-
-ACCÈS ET RETOUR À L'EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -3181,8 +3177,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
-ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 88
 - Objectifs et indicateurs de performance — p. 91
@@ -5345,8 +5339,6 @@ Pour l’exercice 2016, quatre emplois initialement comptabilisés « hors plafo
 
 ### AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
-AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 148
 - Objectifs et indicateurs de performance — p. 152
@@ -6665,8 +6657,6 @@ La consommation des emplois hors plafond s’élève à 6 ETPT en 2017, contre 3
 ### PROGRAMME 155
 
 ### CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
-
-CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 186

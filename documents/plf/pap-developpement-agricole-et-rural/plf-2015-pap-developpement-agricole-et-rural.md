@@ -177,8 +177,6 @@ Ce compte d’affectation spéciale retrace :
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -532,8 +530,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 ### PROGRAMME 776
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
-
-RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 28

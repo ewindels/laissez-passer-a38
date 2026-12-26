@@ -103,8 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Présentation budgétaire — p. 12
@@ -540,8 +538,6 @@ En 2017, l’écart constaté entre les coûts directs et les dépenses directes
 ### PROGRAMME 623
 
 ### ÉDITION ET DIFFUSION
-
-ÉDITION ET DIFFUSION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -1174,8 +1170,6 @@ Sur les 250 000 € en AE et en CP prévus, 192 638 € en AE et 4 370 € en CP
 ### PROGRAMME 624
 
 ### PILOTAGE ET RESSOURCES HUMAINES
-
-PILOTAGE ET RESSOURCES HUMAINES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44

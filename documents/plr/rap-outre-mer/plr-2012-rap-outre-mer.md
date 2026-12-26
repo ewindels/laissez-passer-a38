@@ -2095,8 +2095,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ### CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : VICTORIN LUREL, MINISTRE DE L’OUTRE-MER
 
-CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : VICTORIN LUREL, MINISTRE DE L’OUTRE-MER
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 64
 - Objectifs et indicateurs de performance — p. 66

@@ -112,8 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -550,8 +548,6 @@ Les CAP automatiques sont en augmentation en administration centrale (2,1 M€ c
 ### PROGRAMME 149
 
 ### ÉCONOMIE ET DÉVELOPPEMENT DURABLE DES ENTREPRISES AGRICOLES, AGROALIMENTAIRES ET FORESTIÈRES
-
-ÉCONOMIE ET DÉVELOPPEMENT DURABLE DES ENTREPRISES AGRICOLES, AGROALIMENTAIRES ET FORESTIÈRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -4597,8 +4593,6 @@ L'ONF respecte en 2017 son plafond d'emplois.
 
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 120
 - Objectifs et indicateurs de performance — p. 123
@@ -6858,8 +6852,6 @@ L’effectif total au 31 décembre 2017 est de 1279 ETPT exécuté sous plafond 
 ### PROGRAMME 215
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 186

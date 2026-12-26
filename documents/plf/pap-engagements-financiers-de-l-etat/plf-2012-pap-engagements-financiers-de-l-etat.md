@@ -3599,8 +3599,6 @@ Il peut, par ailleurs, être noté que les dépenses de soutien ne représentent
 
 #### MAJORATION DE RENTES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MAJORATION DE RENTES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 120
 - Présentation des crédits et des dépenses fiscales — p. 121

@@ -294,8 +294,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### LIENS ENTRE LA NATION ET SON ARMÉE MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-LIENS ENTRE LA NATION ET SON ARMÉE MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18

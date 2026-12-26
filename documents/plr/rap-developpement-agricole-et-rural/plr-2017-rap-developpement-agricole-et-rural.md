@@ -204,8 +204,6 @@ Ce compte d’affectation spéciale retrace :
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
-DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -649,8 +647,6 @@ La fonction support du programme 775 couvre :
 ### PROGRAMME 776
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
-
-RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26

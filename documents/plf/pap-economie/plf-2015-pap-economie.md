@@ -2914,8 +2914,6 @@ Le déversement vers le programme 192 est en forte hausse par rapport au PLF 201
 
 ### PLAN ’FRANCE TRÈS HAUT DÉBIT’ MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-PLAN ’FRANCE TRÈS HAUT DÉBIT’ MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 96
 - Objectifs et indicateurs de performance — p. 98
@@ -3188,8 +3186,6 @@ Le montant total des autorisations d’engagement devrait s’élever à environ
 ### PROGRAMME 220
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 106
@@ -4081,8 +4077,6 @@ Ce résultat s’explique par l’importance des moyens indivis qui couvrent pou
 ### PROGRAMME 305
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 134

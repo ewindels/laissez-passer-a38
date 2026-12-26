@@ -301,8 +301,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### EMPLOI OUTRE-MER
 
-EMPLOI OUTRE-MER
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -2341,8 +2339,6 @@ En effet, comme indiqué supra, l’Agence s’est engagée au cours de l’ann�
 ### PROGRAMME 123
 
 ### CONDITIONS DE VIE OUTRE-MER
-
-CONDITIONS DE VIE OUTRE-MER
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74

@@ -216,8 +216,6 @@ L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
-DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -738,8 +736,6 @@ La fonction support du programme 775 couvre :
 ### PROGRAMME 776
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
-
-RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 32

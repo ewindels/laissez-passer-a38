@@ -118,8 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### TRAVAIL ET EMPLOI
 
-TRAVAIL ET EMPLOI
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 14
@@ -655,8 +653,6 @@ La mission Travail et Emploi comprend également le programme 155 qui est un pro
 ### PROGRAMME 102
 
 ### ACCÈS ET RETOUR À L'EMPLOI
-
-ACCÈS ET RETOUR À L'EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28
@@ -3261,8 +3257,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
-ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
 - Objectifs et indicateurs de performance — p. 95
@@ -5687,8 +5681,6 @@ Les emplois comptabilisés auparavant en « hors plafond » ont été reclassifi
 
 ### AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
-AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 154
 - Objectifs et indicateurs de performance — p. 159
@@ -7028,8 +7020,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 155
 
 ### CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
-
-CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 192

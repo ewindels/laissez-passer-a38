@@ -105,8 +105,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Indicateurs principaux de la mission — p. 11

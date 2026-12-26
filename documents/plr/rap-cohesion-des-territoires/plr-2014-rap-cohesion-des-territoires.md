@@ -433,8 +433,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 #### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 24
@@ -1605,8 +1603,6 @@ L’écart entre les coûts directs et les dépenses directes en 2014 apparaît 
 #### AIDE À L'ACCÈS AU LOGEMENT
 
 #### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
-
-MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62
@@ -6729,8 +6725,6 @@ La diminution du montant des coûts directs entre 2013 et 2014 suit en grande pa
 #### CONDUITE ET PILOTAGE DES POLITIQUES DE L’ÉGALITÉ DES TERRITOIRES, DU LOGEMENT ET DE LA VILLE
 
 #### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
-
-MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 214

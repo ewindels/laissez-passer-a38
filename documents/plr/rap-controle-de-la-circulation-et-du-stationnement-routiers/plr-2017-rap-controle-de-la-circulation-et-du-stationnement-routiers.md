@@ -293,8 +293,6 @@ En 2017, le solde budgétaire du compte s’est élevé a 165,4 M€ en raison d
 
 ### STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
 
-STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -1220,8 +1218,6 @@ Au titre des dépenses informatiques, ont été financés en 2017 :
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40
 - Objectifs et indicateurs de performance — p. 41
@@ -1859,8 +1855,6 @@ Par ailleurs, 4 ETP ont été mis à disposition de l’agence contre remboursem
 
 ### CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
-CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 58
 - Présentation des crédits et des dépenses fiscales — p. 59
@@ -2151,8 +2145,6 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 ### PROGRAMME 755
 
 ### DÉSENDETTEMENT DE L'ÉTAT
-
-DÉSENDETTEMENT DE L'ÉTAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70

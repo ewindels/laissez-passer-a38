@@ -118,8 +118,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ##### SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 10
 - Indicateurs principaux de la mission — p. 14

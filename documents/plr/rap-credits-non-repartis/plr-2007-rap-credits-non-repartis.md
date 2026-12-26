@@ -176,8 +176,6 @@ Aucun crédit n’a été voté en 2007 au titre de la présente provision. Tous
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 16
 - Rappel de la présentation du programme — p. 20

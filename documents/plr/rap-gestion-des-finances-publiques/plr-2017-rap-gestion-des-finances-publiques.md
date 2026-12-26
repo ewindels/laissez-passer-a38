@@ -3651,8 +3651,6 @@ Initialement, la dépense engagée en 2016 concernait le versement par la direct
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 100
 - Objectifs et indicateurs de performance — p. 102
@@ -5723,8 +5721,6 @@ Ces dépenses correspondent à une contribution de la Direction du budget à une
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 148
 - Objectifs et indicateurs de performance — p. 150
@@ -7454,8 +7450,6 @@ Par ailleurs, la Douane a versé 0,61 M€ en AE et 0,66 M€ en CP à plusieurs
 ### PROGRAMME 148
 
 ### FONCTION PUBLIQUE
-
-FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 188

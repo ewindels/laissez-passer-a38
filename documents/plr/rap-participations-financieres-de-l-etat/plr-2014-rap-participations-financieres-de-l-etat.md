@@ -263,8 +263,6 @@ Ligne 06 : Les deux versements du budget général prévus dans le PLF ont été
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -945,8 +943,6 @@ Conformément au traité signé le 2 février 2012 instituant le mécanisme euro
 ### DÉSENDETTEMENT DE L'ÉTAT ET D'ÉTABLISSEMENTS PUBLICS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34

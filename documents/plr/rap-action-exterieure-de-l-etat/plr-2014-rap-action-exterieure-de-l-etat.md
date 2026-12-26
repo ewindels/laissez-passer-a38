@@ -446,8 +446,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 21
@@ -6339,8 +6337,6 @@ L'écart, entre les coûts directs et les dépenses directes en 2014, s'explique
 ### FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
 ### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
-
-MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 172

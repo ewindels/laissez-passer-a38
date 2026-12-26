@@ -105,8 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### OUTRE-MER
 
-OUTRE-MER
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -445,8 +443,6 @@ Au titre du programme 138, le différentiel entre les coûts directs et les dép
 #### PROGRAMME 138
 
 #### EMPLOI OUTRE-MER
-
-EMPLOI OUTRE-MER
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -2549,8 +2545,6 @@ S’agissant du nombre d’ETPT hors plafond, celui-ci apparaît nettement en de
 #### PROGRAMME 123
 
 #### CONDITIONS DE VIE OUTRE-MER
-
-CONDITIONS DE VIE OUTRE-MER
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 80

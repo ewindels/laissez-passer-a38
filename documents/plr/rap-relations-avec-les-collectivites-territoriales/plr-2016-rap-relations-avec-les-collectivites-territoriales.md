@@ -108,8 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 10
@@ -380,8 +378,6 @@ L’écart apparaît non significatif sur ce programme et n’appelle pas de com
 ### PROGRAMME 119
 
 ### CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
-
-CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
@@ -1340,8 +1336,6 @@ La totalité des crédits disponibles en 2016 a été consommée, soit 2,1 M€ 
 ### PROGRAMME 122
 
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION
-
-CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 46

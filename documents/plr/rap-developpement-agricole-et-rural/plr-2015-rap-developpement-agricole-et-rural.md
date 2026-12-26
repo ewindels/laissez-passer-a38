@@ -196,8 +196,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -652,8 +650,6 @@ Les engagements effectués en 2015 sur la fonction support du programme 775 s’
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
-
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30

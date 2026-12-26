@@ -3643,8 +3643,6 @@ Le coût direct négatif restitué est donc conforme aux opérations de comptabi
 
 #### MAJORATION DE RENTES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MAJORATION DE RENTES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 120
 - Présentation des crédits et des dépenses fiscales — p. 121

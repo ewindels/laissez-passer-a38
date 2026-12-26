@@ -103,8 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 13
@@ -416,8 +414,6 @@ L’analyse par programme fournit les enseignements suivants :
 ### PROGRAMME 180
 
 ### PRESSE ET MÉDIAS
-
-PRESSE ET MÉDIAS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1892,8 +1888,6 @@ Pour l’exercice 2017, l’activité de la société a pu se poursuivre jusqu�
 ### PROGRAMME 334
 
 ### LIVRE ET INDUSTRIES CULTURELLES
-
-LIVRE ET INDUSTRIES CULTURELLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62

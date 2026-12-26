@@ -111,8 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### POLITIQUE DES TERRITOIRES
 
-POLITIQUE DES TERRITOIRES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 14
@@ -583,8 +581,6 @@ En conséquence, pour la mission « Politique des territoires », les coûts son
 ### PROGRAMME 112
 
 ### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
-IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -2295,8 +2291,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-INTERVENTIONS TERRITORIALES DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74
 - Objectifs et indicateurs de performance — p. 76
@@ -3396,8 +3390,6 @@ S’agissant des aides sociales aux pêcheurs impactés par la population, la do
 ### PROGRAMME 147
 
 ### POLITIQUE DE LA VILLE
-
-POLITIQUE DE LA VILLE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 104

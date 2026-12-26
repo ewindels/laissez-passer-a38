@@ -875,8 +875,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
-FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
 - Objectifs et indicateurs de performance — p. 37
@@ -5671,8 +5669,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### VIE ÉTUDIANTE
 
-VIE ÉTUDIANTE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 150
 - Objectifs et indicateurs de performance — p. 154
@@ -7233,8 +7229,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 172
 
 ### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
-
-RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 194
@@ -12817,8 +12811,6 @@ Quant aux emplois hors plafonds, le nombre d’ETPT inscrits dépend des projets
 
 ### RECHERCHE SPATIALE
 
-RECHERCHE SPATIALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 330
 - Objectifs et indicateurs de performance — p. 335
@@ -14018,8 +14010,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 190
 
 ### RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
-RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 362
@@ -16422,8 +16412,6 @@ L’écart de réalisation de 32 ETPT par rapport à la prévision s’explique 
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
-RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 426
 - Objectifs et indicateurs de performance — p. 431
@@ -18566,8 +18554,6 @@ Le nombre de contrats aidés s’élève à 30, qui se répartissent en 23 contr
 
 ### RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
-RECHERCHE DUALE (CIVILE ET MILITAIRE)
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 478
 - Objectifs et indicateurs de performance — p. 480
@@ -19263,8 +19249,6 @@ ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 ### PROGRAMME 186
 
 ### RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
-
-RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 498
@@ -20210,8 +20194,6 @@ Le plafond d’emplois arrêté par la LFI 2018 est de 1046 ETPT (-5 ETPT). En e
 ### PROGRAMME 142
 
 ### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
-
-ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 528

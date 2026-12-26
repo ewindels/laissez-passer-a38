@@ -229,8 +229,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 
 ### ÉLECTRIFICATION RURALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-ÉLECTRIFICATION RURALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18

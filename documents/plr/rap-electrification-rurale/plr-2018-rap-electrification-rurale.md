@@ -231,8 +231,6 @@ L’article n°7 de la loi n°2011-1978 du 28 décembre 2011 de finances rectifi
 
 ### ÉLECTRIFICATION RURALE
 
-ÉLECTRIFICATION RURALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -893,8 +891,6 @@ L’exécution en AE et en CP est supérieure à la prévision LFI à hauteur de
 ### PROGRAMME 794
 
 ### OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
-
-OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38

@@ -153,8 +153,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DÉLÉGUÉ AUPRES DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 
-DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DÉLÉGUÉ AUPRES DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 15

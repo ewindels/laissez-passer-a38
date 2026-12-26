@@ -279,8 +279,6 @@ Mode de calcul de l’indicateur : Compilation des données issues des informati
 
 ### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 19
@@ -2513,8 +2511,6 @@ Le plafond d’emplois (147 ETPT contre 149 ETPT en 2017) a été respecté en 2
 ### PROGRAMME 183
 
 ### PROTECTION MALADIE
-
-PROTECTION MALADIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 72

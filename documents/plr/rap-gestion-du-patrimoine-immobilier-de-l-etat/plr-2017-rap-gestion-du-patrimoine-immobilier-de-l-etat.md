@@ -387,8 +387,6 @@ Enfin, la part mutualisée prélevée sur les produits de cession s'est élevée
 
 ### CONTRIBUTIONS DES CESSIONS IMMOBILIÈRES À L'ÉTRANGER AU DÉSENDETTEMENT DE L'ÉTAT
 
-CONTRIBUTIONS DES CESSIONS IMMOBILIÈRES À L'ÉTRANGER AU DÉSENDETTEMENT DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Présentation des crédits et des dépenses fiscales — p. 21
@@ -644,8 +642,6 @@ Le montant exécuté correspond à la contribution exceptionnelle forfaitaire du
 ### PROGRAMME 723
 
 ### OPÉRATIONS IMMOBILIÈRES NATIONALES ET DES ADMINISTRATIONS CENTRALES
-
-OPÉRATIONS IMMOBILIÈRES NATIONALES ET DES ADMINISTRATIONS CENTRALES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -1333,8 +1329,6 @@ La part des dépenses d'investissement au titre des travaux de gros entretien �
 ### PROGRAMME 724
 
 ### OPÉRATIONS IMMOBILIÈRES DÉCONCENTRÉES
-
-OPÉRATIONS IMMOBILIÈRES DÉCONCENTRÉES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48

@@ -534,8 +534,6 @@ L’écart entre la budgétisation et l’exécution, s’explique par le caract
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
-PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
 - Objectifs et indicateurs de performance — p. 27
@@ -860,8 +858,6 @@ En LFI 2016, le montant des autorisations d’engagement (AE) et des crédits de
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE
 
-PRÊTS À LA FILIÈRE AUTOMOBILE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38
 - Présentation des crédits et des dépenses fiscales — p. 39
@@ -1117,8 +1113,6 @@ Aucune dépense n’a été constatée sur l’exercice 2016.
 ### PROGRAMME 867
 
 ### SOUTIEN À LA FILIÈRE NICKEL EN NOUVELLE-CALÉDONIE
-
-SOUTIEN À LA FILIÈRE NICKEL EN NOUVELLE-CALÉDONIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48

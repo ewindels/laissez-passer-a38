@@ -220,8 +220,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE L’AGRICULTURE, DE L’ALIMENTATION, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE L’AGRICULTURE, DE L’ALIMENTATION, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -647,8 +645,6 @@ Ces crédits ont financé les frais de logistique inhérents à la gestion et à
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE L’AGRICULTURE, DE L’ALIMENTATION, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
-
-MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE L’AGRICULTURE, DE L’ALIMENTATION, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30

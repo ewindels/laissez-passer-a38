@@ -364,8 +364,6 @@ Le programme 204 « Prévention, sécurité sanitaire et offre de soins » compr
 
 ### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 23
@@ -3204,8 +3202,6 @@ Les objectifs se sont donc recentrés principalement sur les contrats à objet d
 ### PROGRAMME 183
 
 ### PROTECTION MALADIE
-
-PROTECTION MALADIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92

@@ -265,8 +265,6 @@ En 2014, comme les années précédentes, le volet de la mise en œuvre du Plan 
 
 ### MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -851,8 +849,6 @@ Ce concours a été créé en 2010 pour financer le transfert des compétences p
 
 ### MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34
 - Présentation des crédits et des dépenses fiscales — p. 35
@@ -1254,8 +1250,6 @@ La dotation globale de compensation de Saint-Martin a été créée par l’arti
 
 ### MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48
 - Présentation des crédits et des dépenses fiscales — p. 49
@@ -1605,8 +1599,6 @@ Le montant des crédits de la DGD « STIF » (Syndicat des transports d’Île-d
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 60

@@ -232,8 +232,6 @@ Cette évolution résulte essentiellement de la création en 2018 du dégrèveme
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 15
@@ -1193,8 +1191,6 @@ DÉPENSES D’INTERVENTION
 ### PROGRAMME 201
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
-
-REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42

@@ -2204,8 +2204,6 @@ Les dépenses d’investissement, si elles ont un impact budgétaire, ne traduis
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70
 - Objectifs et indicateurs de performance — p. 72

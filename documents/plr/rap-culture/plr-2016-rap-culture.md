@@ -112,8 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-CULTURE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -526,8 +524,6 @@ L’analyse détaillée par programme fait ressortir les données significatives
 ### PROGRAMME 175
 
 ### PATRIMOINES
-
-PATRIMOINES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -6150,8 +6146,6 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### CRÉATION
 
-CRÉATION
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 156
 - Objectifs et indicateurs de performance — p. 160
@@ -9950,8 +9944,6 @@ L'écart entre la prévision LFI 2016 et l’exécution des emplois (1 ETPT) s'e
 ### PROGRAMME 224
 
 ### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
-TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 248

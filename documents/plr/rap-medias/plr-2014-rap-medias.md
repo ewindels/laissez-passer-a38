@@ -365,8 +365,6 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 22
@@ -3192,8 +3190,6 @@ Les dépenses directes supérieures de 24,16 M€ aux coûts directs s’expliqu
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 96
 - Objectifs et indicateurs de performance — p. 97
@@ -3832,8 +3828,6 @@ Ces coûts directs résultent donc des données de la comptabilité générale a
 ### ACTION AUDIOVISUELLE EXTÉRIEURE
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 116

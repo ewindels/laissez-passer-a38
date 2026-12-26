@@ -125,8 +125,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### ENSEIGNEMENT SCOLAIRE
 
-ENSEIGNEMENT SCOLAIRE
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 10
 - Indicateurs principaux de la mission — p. 13

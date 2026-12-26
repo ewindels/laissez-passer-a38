@@ -246,8 +246,6 @@ L’affectation de recettes au CAS a été ajustée en loi de finances rectifica
 
 ### SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 15
@@ -691,8 +689,6 @@ Dans sa délibération du 13 juillet 2017 relative à l’évaluation des charge
 ### PROGRAMME 765
 
 ### ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
-
-ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28

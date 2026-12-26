@@ -36,8 +36,6 @@ Margot HOCHÉ, Chargée d’études
 
 ## SOMMAIRE
 
-SOMMAIRE
-
 <!-- sommaire -->
 - MÉTHODOLOGIE — p. 3
 - RÉSULTATS DÉTAILLÉS — p. 6

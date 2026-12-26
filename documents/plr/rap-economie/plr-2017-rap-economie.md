@@ -115,8 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCONOMIE
 
-ÉCONOMIE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -602,8 +600,6 @@ Ainsi en 2017, les dépenses directes correspondent à une opération de verseme
 ### PROGRAMME 134
 
 ### DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
-
-DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -4197,8 +4193,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-PLAN 'FRANCE TRÈS HAUT DÉBIT'
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 106
 - Objectifs et indicateurs de performance — p. 108
@@ -4622,8 +4616,6 @@ Par ailleurs, sur décision du Premier ministre en date du 27/11/2017, un redép
 ### PROGRAMME 220
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
-
-STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 120
@@ -6006,8 +5998,6 @@ Au titre de cette action, 122 ETPT ont été consommés, répartis en 29 ETPT d�
 ### PROGRAMME 305
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE
-
-STRATÉGIE ÉCONOMIQUE ET FISCALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 154

@@ -5716,8 +5716,6 @@ Les coûts pour 2014 du programme 203 s’élèvent 186 M€, soit une baisse de
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 150
 - Objectifs et indicateurs de performance — p. 152
@@ -9744,8 +9742,6 @@ Les coûts pour 2014 du programme 113 s’élèvent à 287,3 M€, soit une prog
 ### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 264
@@ -19910,8 +19906,6 @@ Les coûts de 2014 apparaissent en ligne avec les dépenses budgétaires de 3.45
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 530
 - Objectifs et indicateurs de performance — p. 532
@@ -20357,8 +20351,6 @@ Les annulations de 270 M€ opérées en gestion ont porté sur les dépenses d�
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 544
 - Objectifs et indicateurs de performance — p. 545
@@ -20725,8 +20717,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ### VILLE ET TERRITOIRES DURABLES
 
 ### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
-
-MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 554

@@ -115,8 +115,6 @@ Récapitulation des crédits 8
 
 ### PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
 
-PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 10
 - Présentation des crédits et des dépenses fiscales — p. 11
@@ -331,8 +329,6 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 ### PROGRAMME 552
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
-
-DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18

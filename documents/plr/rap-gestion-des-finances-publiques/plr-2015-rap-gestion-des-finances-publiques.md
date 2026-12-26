@@ -114,8 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -691,8 +689,6 @@ Ce montant s’élevait à 80 M€ en 2014.
 ### GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
@@ -3688,8 +3684,6 @@ Enfin, depuis 2013, la DGFiP est pleinement impliquée dans la conduite du plan 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 100
 - Objectifs et indicateurs de performance — p. 102
@@ -5919,8 +5913,6 @@ Les dépenses d’intervention sur l’action n° 07 sont des erreurs d’imputa
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 154
@@ -8180,8 +8172,6 @@ A l’issue de cette année 2015, l’EPA présente une situation budgétaire fa
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 210
 - Objectifs et indicateurs de performance — p. 212
@@ -8938,8 +8928,6 @@ Plusieurs raisons sont à l'origine de cette baisse :
 ### FONCTION PUBLIQUE
 
 ### MINISTRE CONCERNÉE EN 2015 : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
-
-MINISTRE CONCERNÉE EN 2015 : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 232

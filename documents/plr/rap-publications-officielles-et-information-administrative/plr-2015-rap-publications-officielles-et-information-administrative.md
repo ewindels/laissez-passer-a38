@@ -96,8 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Tableau d’équilibre — p. 10
@@ -528,8 +526,6 @@ Les données comptables ci-dessous sont issues du compte de résultat au 31 déc
 ### ÉDITION ET DIFFUSION
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -1214,8 +1210,6 @@ Le tableau présenté ci-dessous répertorie les principales opérations réalis
 ### PILOTAGE ET RESSOURCES HUMAINES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 46

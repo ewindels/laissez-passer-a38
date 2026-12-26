@@ -235,8 +235,6 @@ Les principales évolutions entre l’exécution 2016 et 2017 ont été les suiv
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 15
@@ -1200,8 +1198,6 @@ DÉPENSES D’INTERVENTION
 ### PROGRAMME 201
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
-
-REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40

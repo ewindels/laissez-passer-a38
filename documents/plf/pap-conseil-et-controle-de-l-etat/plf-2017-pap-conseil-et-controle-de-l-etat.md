@@ -110,8 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CONSEIL ET CONTRÔLE DE L'ÉTAT
 
-CONSEIL ET CONTRÔLE DE L'ÉTAT
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 15

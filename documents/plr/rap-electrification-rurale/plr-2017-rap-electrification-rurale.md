@@ -238,8 +238,6 @@ L’écart entre les recettes perçues en 2017 et le niveau estimé en LFI (+1,5
 
 ### ÉLECTRIFICATION RURALE
 
-ÉLECTRIFICATION RURALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -911,8 +909,6 @@ La consommation d’AE est supérieure à la prévision en LFI car des droits à
 ### PROGRAMME 794
 
 ### OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
-
-OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34

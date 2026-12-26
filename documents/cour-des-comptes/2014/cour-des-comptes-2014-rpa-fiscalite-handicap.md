@@ -706,8 +706,6 @@ patrimoine.
 
 # Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 324
 - Ministre des affaires sociales et de la santé — p. 326

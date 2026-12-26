@@ -214,8 +214,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC
 
-PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 18
@@ -3097,8 +3095,6 @@ La subvention versée pour le château de Versailles s’est élevée en 2009 à
 
 ### SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI
 
-SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 86
 - Présentation des crédits et des dépenses fiscales — p. 88
@@ -5103,8 +5099,6 @@ La totalité de l’enveloppe ouverte a été engagée en 2009 et 276 M€ ont �
 ### PROGRAMME 317
 
 ### EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ
-
-EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 136

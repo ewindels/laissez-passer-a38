@@ -461,8 +461,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 23
@@ -3242,8 +3240,6 @@ Les dépenses indiquées ci-dessus concernent le dépôt de cautions relatives �
 ### PROGRAMME 185
 
 ### DIPLOMATIE CULTURELLE ET D'INFLUENCE
-
-DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
@@ -6420,8 +6416,6 @@ Si le plafond d’emplois n’a pas été entièrement consommé, cela tient à 
 ### PROGRAMME 151
 
 ### FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
-
-FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 172

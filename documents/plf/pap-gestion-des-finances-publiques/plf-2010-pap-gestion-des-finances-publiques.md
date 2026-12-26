@@ -137,8 +137,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ##### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 10
 - Indicateurs principaux de la mission — p. 15
@@ -7299,8 +7297,6 @@ Dans la continuité des exercices précédents et en application notamment de re
 ##### PROGRAMME 318
 
 ##### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE (HORS CHORUS)
-
-CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE (HORS CHORUS)
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 230

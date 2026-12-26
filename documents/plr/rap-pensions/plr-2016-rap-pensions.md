@@ -792,8 +792,6 @@ En exécution, le montant des recettes est conforme à la prévision LFI.
 
 ### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D'INVALIDITÉ
 
-PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D'INVALIDITÉ
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 32
 - Objectifs et indicateurs de performance — p. 35
@@ -1594,8 +1592,6 @@ DÉPENSES DE FONCTIONNEMENT
 ### PROGRAMME 742
 
 ### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L'ÉTAT
-
-OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L'ÉTAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 56

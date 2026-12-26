@@ -511,8 +511,6 @@ OBJECTIF : Assurer un enseignement général, technologique et professionnel con
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 22
 - Objectifs et indicateurs de performance — p. 28
@@ -2239,8 +2237,6 @@ L’action « Personnels en situations diverses » concerne les personnels ensei
 ### PROGRAMME 141
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 72
@@ -6587,8 +6583,6 @@ L’écart entre les crédits directs et les crédits complets est de 2 474 K€
 ### PROGRAMME 139
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
-
-ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 192
@@ -12164,8 +12158,6 @@ La  convention, qui sera conclue entre l’ANRU, le ministère de l’éducation
 ### PROGRAMME 143
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ :STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
-
-ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ :STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 340

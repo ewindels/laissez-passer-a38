@@ -106,8 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-SPORT, JEUNESSE ET VIE ASSOCIATIVE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 14
@@ -477,8 +475,6 @@ Cet écart s’explique également par les dépenses d’investissement qui ont 
 ### PROGRAMME 219
 
 ### SPORT
-
-SPORT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -3029,8 +3025,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 163
 
 ### JEUNESSE ET VIE ASSOCIATIVE
-
-JEUNESSE ET VIE ASSOCIATIVE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 86

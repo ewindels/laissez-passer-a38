@@ -3715,8 +3715,6 @@ Le programme 204 comprenant 630 M€ de dépenses est très peu impacté par les
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 106
 - Objectifs et indicateurs de performance — p. 108

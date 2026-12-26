@@ -125,8 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-ENGAGEMENTS FINANCIERS DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 10
@@ -1278,8 +1276,6 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 
 ### APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44
 - Objectifs et indicateurs de performance — p. 48
@@ -2165,8 +2161,6 @@ Remarque : Un nouvel accord de partenariat entre l’UE et les pays Afrique Cara
 
 ### ÉPARGNE
 
-ÉPARGNE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 72
 - Objectifs et indicateurs de performance — p. 74
@@ -2755,8 +2749,6 @@ Bonifications d’intérêts sur prêts antérieurs à 1977, dont prêts octroy�
 
 ### MAJORATION DE RENTES
 
-MAJORATION DE RENTES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 94
 - Présentation des crédits et des dépenses fiscales — p. 95
@@ -3074,8 +3066,6 @@ Ces 143,52 M€ se répartissent comme suit :
 ### PROGRAMME 336
 
 ### DOTATION DU MÉCANISME EUROPÉEN DE STABILITÉ
-
-DOTATION DU MÉCANISME EUROPÉEN DE STABILITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 104
@@ -3618,8 +3608,6 @@ Ce programme n’a pas été doté de crédits en LFI 2017 et aucune dépense n�
 ### PROGRAMME 344
 
 ### FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
-
-FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 126

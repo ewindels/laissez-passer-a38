@@ -400,8 +400,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
-INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 24
@@ -1994,8 +1992,6 @@ La sous-consommation s’explique par plusieurs vacances de poste et le retard p
 
 ### HANDICAP ET DÉPENDANCE
 
-HANDICAP ET DÉPENDANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 64
 - Objectifs et indicateurs de performance — p. 68
@@ -2943,8 +2939,6 @@ Les crédits destinés à l’ingénierie, à l’observation et à la recherche
 ### PROGRAMME 137
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
-ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 100
@@ -3901,8 +3895,6 @@ Par ailleurs, les crédits déconcentrés ont financé des actions locales, pour
 ### PROGRAMME 124
 
 ### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
-
-CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 128

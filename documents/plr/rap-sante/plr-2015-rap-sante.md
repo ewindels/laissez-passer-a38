@@ -426,8 +426,6 @@ Le programme 204 comprend 478 M€ de dépenses directes et 489 M€ de coûts d
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 27
@@ -3658,8 +3656,6 @@ Le plafond d’autorisations d’emplois votés en LFI 2015 était de 392 ETPT. 
 ### PROTECTION MALADIE
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
-
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 100

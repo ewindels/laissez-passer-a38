@@ -349,8 +349,6 @@ Indicateur 147-3.1 : Part des crédits consacrés aux communes prioritaires (hor
 
 ### PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 20
@@ -1242,8 +1240,6 @@ Les déversements reçus par le programme 177 ne représentant que de l’équiv
 ### PROGRAMME 109
 
 ### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
-
-AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 48

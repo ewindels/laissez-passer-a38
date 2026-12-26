@@ -353,8 +353,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ADMINISTRATION TERRITORIALE
 
-ADMINISTRATION TERRITORIALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -2551,8 +2549,6 @@ Le plafond d’emplois 2018, s’établissant à 129 ETPT n’a pu, de manière 
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 68
 - Objectifs et indicateurs de performance — p. 69
@@ -3467,8 +3463,6 @@ Ces dépenses correspondaient initialement aux subventions aux associations vers
 ### PROGRAMME 216
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 90

@@ -125,8 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENSEIGNEMENT SCOLAIRE
 
-ENSEIGNEMENT SCOLAIRE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 17
@@ -926,8 +924,6 @@ Le règlement de la dette du ministère, résultant de la mise en place, par la 
 ### PROGRAMME 140
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
-ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34
@@ -2260,8 +2256,6 @@ ACTION N° 07 Personnels en situations diverses
 ### PROGRAMME 141
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70
@@ -4417,8 +4411,6 @@ ACTION N° 13 Personnels en situations diverses
 
 ### VIE DE L'ÉLÈVE
 
-VIE DE L'ÉLÈVE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 126
 - Objectifs et indicateurs de performance — p. 129
@@ -6182,8 +6174,6 @@ La subvention attribuée à l’Union sportive de l’enseignement du premier de
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
-ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 170
 - Objectifs et indicateurs de performance — p. 173
@@ -7846,8 +7836,6 @@ L’exécution retracée ici correspond à une erreur d’imputation.
 ### PROGRAMME 214
 
 ### SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
-SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 212
@@ -12197,8 +12185,6 @@ L’établissement a, par ailleurs, eu recours à 33 ETPT hors plafond alors que
 ### PROGRAMME 143
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE
-
-ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 312

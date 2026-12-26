@@ -1147,8 +1147,6 @@ Une partie du budget des études (0,7 M€ en AE et 0,26 M€ en CP) a été ex�
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38
 - Objectifs et indicateurs de performance — p. 39
@@ -1533,8 +1531,6 @@ Les dépenses de tierce maintenance applicative du SNPC se sont élevées, pour 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
-
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 50
@@ -2400,8 +2396,6 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en co
 ### DÉSENDETTEMENT DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 80

@@ -3135,8 +3135,6 @@ Un écart de + 50,8 M€ des coûts directs entre 2013 et 2014 s’explique esse
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 80
 - Objectifs et indicateurs de performance — p. 83
@@ -5330,8 +5328,6 @@ L’écart des coûts directs entre 2013 et 2014 représente un montant jugé no
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 134
 - Objectifs et indicateurs de performance — p. 136
@@ -6841,8 +6837,6 @@ L’écart de 2,9 M€ des coûts directs entre 2013 et 2014 s’explique par un
 ### SÉCURITÉ CIVILE
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 170

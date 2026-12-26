@@ -2325,8 +2325,6 @@ L’écart entre les coûts directs 2013 et 2014 n’est pas significatif.
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62
 - Objectifs et indicateurs de performance — p. 64

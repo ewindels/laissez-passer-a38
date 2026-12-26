@@ -92,8 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
-FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Présentation de la programmation pluriannuelle — p. 9

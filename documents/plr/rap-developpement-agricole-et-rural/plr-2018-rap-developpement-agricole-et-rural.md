@@ -244,8 +244,6 @@ L'objectif principal de la mission est ainsi décliné par programme :
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
-DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -712,8 +710,6 @@ L’écart entre la programmation et les engagements réalisés s’explique par
 ### PROGRAMME 776
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
-
-RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30

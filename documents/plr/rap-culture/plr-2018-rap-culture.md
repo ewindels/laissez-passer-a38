@@ -412,8 +412,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### PATRIMOINES
 
-PATRIMOINES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 27
@@ -5677,8 +5675,6 @@ L’écart entre la prévision des emplois et la réalisation en 2018 est consé
 
 ### CRÉATION
 
-CRÉATION
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 146
 - Objectifs et indicateurs de performance — p. 149
@@ -9131,8 +9127,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 224
 
 ### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
-TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 232

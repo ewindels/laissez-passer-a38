@@ -1688,8 +1688,6 @@ En 2024, l’APE a formalisé ses attentes dans une notice dédiée sur l’acti
 
 #### FICHES ENTREPRISES
 
-FICHES ENTREPRISES
-
 <!-- sommaire -->
 - Énergie — p. 68
 - Industrie — p. 80

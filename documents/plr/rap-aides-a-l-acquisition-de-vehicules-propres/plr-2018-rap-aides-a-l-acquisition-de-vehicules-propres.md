@@ -234,8 +234,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 
 ### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
-CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 17
@@ -514,8 +512,6 @@ DÉPENSES D’INTERVENTION
 ### PROGRAMME 792
 
 ### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS
-
-CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26

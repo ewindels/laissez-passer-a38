@@ -6351,8 +6351,6 @@ L'écart de -215,2 M€ entre coûts directs et dépenses directes s'explique ma
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 152
 - Objectifs et indicateurs de performance — p. 155
@@ -7983,8 +7981,6 @@ L'écart de -21,9 M€ entre coûts directs et dépenses directes s'explique ess
 ### ACCÈS AU DROIT ET À LA JUSTICE
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 194
@@ -11560,8 +11556,6 @@ L'écart de + 16 M€ entre coûts directs et dépenses directes s'explique majo
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 286

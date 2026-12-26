@@ -122,8 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 14
@@ -726,8 +724,6 @@ Ce montant s’élevait à 65 M€ en 2015.
 #### PROGRAMME 156
 
 #### GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
-
-GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28
@@ -3657,8 +3653,6 @@ Cette dépense de titre 7 non prévue correspond au versement par la direction s
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 98
 - Objectifs et indicateurs de performance — p. 100
@@ -5601,8 +5595,6 @@ Evolutions métier et réglementaires : l’écart au budget prévisionnel des �
 #### PROGRAMME 302
 
 #### FACILITATION ET SÉCURISATION DES ÉCHANGES
-
-FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 146
@@ -7776,8 +7768,6 @@ Les consommations de crédits de titre 6 de l’action n°06 représentent des t
 
 #### ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
-ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 198
 - Objectifs et indicateurs de performance — p. 200
@@ -8508,8 +8498,6 @@ La consommation négative en AE correspond à des retraits d’engagements d’a
 #### PROGRAMME 148
 
 #### FONCTION PUBLIQUE
-
-FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 218

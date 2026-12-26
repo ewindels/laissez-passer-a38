@@ -4515,8 +4515,6 @@ Il est à noter que, compte tenu des critères retenus pour la CAC, une  écritu
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 120
 - Objectifs et indicateurs de performance — p. 123
@@ -5988,8 +5986,6 @@ L’écart entre coûts directs et dépenses directes apparaît peu significatif
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 156
@@ -7492,8 +7488,6 @@ Les charges calculées entrant dans la composition des coûts directs contribuen
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 194
 - Objectifs et indicateurs de performance — p. 195
@@ -7941,8 +7935,6 @@ Cf. explication supra/Dépenses d’intervention.
 ### INNOVATION
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
-
-MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 206
@@ -8552,8 +8544,6 @@ L’écart de -44,9 M€ constaté entre la LFI et l’exécution s’explique p
 ### ÉCONOMIE NUMÉRIQUE
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
-
-MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 224

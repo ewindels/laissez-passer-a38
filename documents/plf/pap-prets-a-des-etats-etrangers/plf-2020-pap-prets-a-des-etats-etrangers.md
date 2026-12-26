@@ -100,8 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS
 
-PRÊTS À DES ÉTATS ÉTRANGERS
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Équilibre du compte et évaluation des recettes — p. 9

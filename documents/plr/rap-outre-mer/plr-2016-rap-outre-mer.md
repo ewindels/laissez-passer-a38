@@ -105,8 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### OUTRE-MER
 
-OUTRE-MER
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -422,8 +420,6 @@ S’agissant du programme 123, à l’instar de la tendance constatée pour les 
 ### PROGRAMME 138
 
 ### EMPLOI OUTRE-MER
-
-EMPLOI OUTRE-MER
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -2329,8 +2325,6 @@ L’agence de l’outre-mer pour la mobilité n’est pas concernée par les dé
 ### PROGRAMME 123
 
 ### CONDITIONS DE VIE OUTRE-MER
-
-CONDITIONS DE VIE OUTRE-MER
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 72
