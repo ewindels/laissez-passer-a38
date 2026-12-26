@@ -2242,7 +2242,7 @@ Pour répondre aux grands défis contemporains de l’agriculture et de nos syst
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page:  Au niveau européen, plusieurs partnerships viennent compléter ces initiatives : au-delà du partnership -->
+<!-- pied-page: ➢ Au niveau européen, plusieurs partnerships viennent compléter ces initiatives : au-delà du partnership -->
 
 M€ sur 5 ans.
 

@@ -658,7 +658,7 @@ Enfin, les associations représentatives des personnes handicapées auditionnée
 #### La commission propose de supprimer l’article 38 sur la subsidiarité de l’APA et de la PCH vis-à-vis des indemnités versées par les assurances et les fonds d’indemnisation.
 
 <!-- p. 24 -->
-<!-- pied-page: Commission des affaires sociales  contact.sociales@senat.fr -->
+<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr -->
 
 ##### Consulter le dossier législatif :
 

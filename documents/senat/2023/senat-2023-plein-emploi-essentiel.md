@@ -213,7 +213,7 @@ Il propose que la politique d’accueil du jeune enfant soit conduite dans le ca
 La commission a donc supprimé cette stratégie nationale.
 
 <!-- p. 8 -->
-<!-- pied-page: Commission des affaires sociales  contact.sociales@senat.fr 8 -->
+<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr 8 -->
 
 # La commission a supprimé la stratégie nationale d’accueil du jeune enfant fixée par arrêté ministériel, qui n’est ni utile, ni souhaitable.
 
@@ -228,7 +228,7 @@ Il est prévu qu’en cas de manquement à ses obligations d’autorité organis
 Réunie le mercredi 28 juin 2023 sous la présidence de Catherine Deroche, la commission des affaires sociales a adopté le projet de loi modifié par 70 amendements.
 
 <!-- p. 9 -->
-<!-- pied-page: Commission des affaires sociales  contact.sociales@senat.fr 9 -->
+<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr 9 -->
 
 ## EN SÉANCE
 

@@ -163,7 +163,7 @@ réforme.
 Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.6
 
 <!-- p. 7 -->
-<!-- entete-page: Un effet positif sur l'activité à moyen terme : à -->
+<!-- entete-page: ●Un effet positif sur l'activité à moyen terme : à -->
 
 ## 3.2 Impact macroéconomique de la réforme de 2008 du CIR
 

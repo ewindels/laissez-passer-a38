@@ -682,7 +682,7 @@ Page 24 / 24
 Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail, 14 rue Pierre et Marie Curie, 94701 Maisons-Alfort Cedex
 
 <!-- p. 30 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 2 / 535 Avril 2017 -->
 
 ##### Mots clés
@@ -692,7 +692,7 @@ Etude Individuelle et nationale des consommations alimentaires – Aliments – 
 Individual and National Food Consumption Survey – Foods – Nutrients – Weight status – Food supplements – Physical Activity – Sedentarity – Food Habits – Consumer behaviours
 
 <!-- p. 31 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 3 / 535 Avril 2017 -->
 
 ## Présentation des intervenants
@@ -750,7 +750,7 @@ M. Julien FOSSE / Mme Gwenaëlle BIZET / Mme Fabienne COROLLER
 Mme Dominique BAELDE
 
 <!-- p. 32 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 4 / 535 Avril 2017 -->
 
 ##### Santé publique France (anciennement InVS et Inpes)
@@ -812,7 +812,7 @@ Mme Marine OSEREDCZUK – Chef de projets scientifiques – Anses
 M. Régis MOLINET – Assistant – Anses
 
 <!-- p. 33 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 5 / 535 Avril 2017 -->
 
 ##### PARTENAIRES EXTÉRIEURS DE L’ÉTUDE
@@ -856,7 +856,7 @@ M. Guillaume DE ROQUEMAUREL
 Mme Karine ROBINI
 
 <!-- p. 34 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 6 / 535 Avril 2017 -->
 
 ##### REMERCIEMENTS
@@ -870,7 +870,7 @@ Nos remerciements vont tout particulièrement :
 • à toutes les personnes qui ont contribué directement ou indirectement à la réalisation de ce travail.
 
 <!-- p. 35 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 7 / 535 Avril 2017 -->
 
 ## SOMMAIRE
@@ -924,7 +924,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 8 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -981,7 +981,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 37 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 9 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1036,7 +1036,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 10 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1083,7 +1083,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 39 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 11 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1128,7 +1128,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 12 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1187,7 +1187,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 41 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 13 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1243,7 +1243,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 14 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1300,7 +1300,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 43 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 15 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1343,7 +1343,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 16 / 535 Avril 2017 -->
 
 ##### Annexe 11. Apports en énergie, macronutriments, acides gras, vitamines et minéraux,
@@ -1367,7 +1367,7 @@ Nos remerciements vont tout particulièrement :
 <!-- /sommaire -->
 
 <!-- p. 45 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 17 / 535 Avril 2017 -->
 
 ## Sigles et abréviations
@@ -1451,7 +1451,7 @@ EHES : European health examination survey
 ENNS : Etude nationale nutrition santé
 
 <!-- p. 46 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 18 / 535 Avril 2017 -->
 
 EPA : Acide gras eïcosapentaènoïque
@@ -1535,7 +1535,7 @@ UERALIM : Unité d’évaluation des risques liés aux aliments
 UERE : Unité d’évaluation des risques liés à l’eau
 
 <!-- p. 47 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 19 / 535 Avril 2017 -->
 
 UME : Unité Méthodologie et études
@@ -1555,7 +1555,7 @@ YRBS : Youth Risk Behavior Survey
 ZAE : Zone d’action enquêteur
 
 <!-- p. 48 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 20 / 535 Avril 2017 -->
 
 ## Liste des tableaux
@@ -1591,7 +1591,7 @@ ZAE : Zone d’action enquêteur
 <!-- /sommaire -->
 
 <!-- p. 49 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 21 / 535 Avril 2017 -->
 
 Tableau 28. Taux de consommateurs, consommations journalières moyennes et contribution à la ration
@@ -1685,7 +1685,7 @@ Tableau 50. Apports journaliers moyens en vitamines et minéraux, selon le sexe 
 à 17 ans (n=949) ................................................................................................................................... 161
 
 <!-- p. 50 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 22 / 535 Avril 2017 -->
 
 Tableau 51. Apports journaliers moyens en énergie, macronutriments et acides gras, selon l’âge,  chez les
@@ -1779,7 +1779,7 @@ Tableau 74. Répartition moyenne (% et IC à 95%) des apports journaliers indivi
 minéraux, selon le type de repas, chez les adultes de 18 à 79 ans (n=2 121) .................................... 202
 
 <!-- p. 51 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 23 / 535 Avril 2017 -->
 
 Tableau 75. Nombre quotidien moyen de prises alimentaires, ajusté sur l’âge, selon la PCS et le niveau
@@ -1867,7 +1867,7 @@ Tableau 95. Durée de consommation (moyenne, écart-type en jours/an) des produi
 des 12 derniers mois par les adultes de 18 à 79 ans, selon l’âge ........................................................ 249
 
 <!-- p. 52 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 24 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1900,7 +1900,7 @@ des 12 derniers mois par les adultes de 18 à 79 ans, selon l’âge ...........
 <!-- /sommaire -->
 
 <!-- p. 53 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 25 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1926,7 +1926,7 @@ des 12 derniers mois par les adultes de 18 à 79 ans, selon l’âge ...........
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 26 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1957,7 +1957,7 @@ des 12 derniers mois par les adultes de 18 à 79 ans, selon l’âge ...........
 <!-- /sommaire -->
 
 <!-- p. 55 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 27 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -1985,7 +1985,7 @@ des 12 derniers mois par les adultes de 18 à 79 ans, selon l’âge ...........
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 28 / 535 Avril 2017 -->
 
 Tableau 186. Sources d'information sur l’alimentation (% et IC à 95%), selon l'âge, chez les adultes de 18 à
@@ -2091,7 +2091,7 @@ Tableau 212. Niveau de sédentarité (% et IC à 95%) selon le sexe et l’âge,
 (n=2 427) ............................................................................................................................................... 417
 
 <!-- p. 57 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 29 / 535 Avril 2017 -->
 
 Tableau 213. Indicateur du niveau de sédentarité chez les enfants de 3 à 17 ans dans l’étude INCA2 (2006-
@@ -2189,7 +2189,7 @@ Figure 25. Contribution des macronutriments à l’Apport Energétique Sans Alco
 de 0 à 10 ans (n=1 025) ........................................................................................................................ 153
 
 <!-- p. 58 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 30 / 535 Avril 2017 -->
 
 Figure 26. Contribution des macronutriments à l’Apport Energétique Sans Alcool (en %),  chez les
@@ -2289,7 +2289,7 @@ Figure 49. Détail des lieux hors domicile des déjeuners et dîners sur les jou
 [^18]: 18 à 79 ans (n=42 751 occasions de consommation, base : rappels de 24 h) .................................... 227
 
 <!-- p. 59 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 31 / 535 Avril 2017 -->
 
 Figure 50. Détail des lieux hors domicile des goûters et collations sur les jours étudiés, chez les adultes de
@@ -2391,7 +2391,7 @@ Figure 75. Taux de consommateurs d’aliments issus de l’agriculture biologiqu
 de l’individu, chez les adultes de 18 à 79 ans (n=2 258) ...................................................................... 268
 
 <!-- p. 60 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 32 / 535 Avril 2017 -->
 
 Figure 76. Taux de consommateurs d’aliments issus de l’agriculture biologique (% et IC à 95%) ajustés sur
@@ -2487,7 +2487,7 @@ Figure 98. Nombre déclaré de produits laitiers à consommer par jour pour êtr
 adolescents de 11 à 17 ans (n=932) .................................................................................................... 377
 
 <!-- p. 61 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 33 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -2520,7 +2520,7 @@ adolescents de 11 à 17 ans (n=932) ............................................
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 34 / 535 Avril 2017 -->
 
 <!-- sommaire -->
@@ -2536,7 +2536,7 @@ adolescents de 11 à 17 ans (n=932) ............................................
 <!-- /sommaire -->
 
 <!-- p. 63 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 35 / 535 Avril 2017 -->
 
 # 1 Contexte, objet et modalités de traitement de la saisine
@@ -2560,7 +2560,7 @@ L’étude INCA3 (2014-2015) a été menée de façon conjointe avec l’Etude d
 [^1]: 1 Cette mesure s’intitule : « Maintenir les outils nationaux de surveillance nutritionnelle et créer des outils nouveaux indispensables. »
 
 <!-- p. 64 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 36 / 535 Avril 2017 -->
 
 • listes de questions communes, notamment pour la socio-démographie, l’insécurité alimentaire, l’activité physique et la sédentarité ; • questionnaire de fréquence alimentaire commun ; • méthode de recueil des consommations alimentaires similaire ; • période de collecte des données simultanée.
@@ -2586,7 +2586,7 @@ L’objet de l’autosaisine est de renouveler l’étude individuelle et nation
 [^2]: 2 L’Institut de prévention et d’éducation pour la santé (Inpes) et l’Institut national de veille sanitaire (InVS) ont fusionné avec l’Etablissement de préparation et de réponses aux urgences sanitaire (Eprus) en 2016 pour former l’agence Santé publique France (SpF).
 
 <!-- p. 65 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 37 / 535 Avril 2017 -->
 
 Dans un second temps, les résultats descriptifs de l’étude INCA3 seront utilisés pour :
@@ -2612,7 +2612,7 @@ Le GT avait pour mission d’assister l’UME dans le nettoyage et l’analyse d
 [^3]: 3 Ce questionnaire a été adapté du Baromètre santé nutrition de 2008.
 
 <!-- p. 66 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 38 / 535 Avril 2017 -->
 
 L’expertise a été réalisée dans le respect de la norme NF X 50-110 « Qualité en expertise – prescriptions générales de compétence pour une expertise (Mai 2003) ».
@@ -2630,7 +2630,7 @@ L’Anses a analysé les liens d’intérêts déclarés par les experts avant l
 Les déclarations d’intérêts des experts sont rendues publiques via le site Internet de l’Anses (www.anses.fr).
 
 <!-- p. 67 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 39 / 535 Avril 2017 -->
 
 # 2 Matériels et méthodes
@@ -2658,7 +2658,7 @@ Tableau 1. Critères d’inclusion et d’exclusion des participants à l’étu
 [^5]: 5 Selon l’Institut national de la statistique et des études économiques (Insee), un « ménage ordinaire », au sens du recensement, désigne l’ensemble des personnes qui partagent la même résidence principale sans que ces personnes soient nécessairement unies par des liens de parenté (cohabitation ou colocation). Les personnes vivant dans des habitations mobiles (y compris les mariniers et les sans-abri) ou résidant en collectivité (foyers de travailleurs, maisons de retraite, hôpitaux, maisons de détention, internats, résidences universitaires ou casernes militaires…) sont considérées comme vivant « hors ménages ordinaires ».
 
 <!-- p. 68 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 40 / 535 Avril 2017 -->
 
 #### 2.1.1 Plan d’échantillonnage
@@ -2692,7 +2692,7 @@ Le nombre d’UP à tirer a été estimé à 181, en tenant compte de l’effect
 [^7]: 7 Tranche d’unité urbaine en cinq classes selon la nomenclature utilisée par l’Insee (rural, 2 000 à 19 999 habitants, 20 000 à 99 999 habitants, supérieur ou égale à 100 000 habitants, agglomération de Paris). Toutes les ZAE tirées pour l’étude ont été classées selon leur tranche de taille d’unité urbaine. Les ZAE-GC étant constituées d’une seule grande commune, la tranche d’unité urbaine d’une ZAE-GC est celle de la commune qui la compose. Les ZAE-PC étant constituées de plusieurs petites communes qui peuvent appartenir à des tranches d’unité urbaine différentes, la tranche d’unité urbaine d’une ZAE-PC est celle qui est majoritaire en nombre de résidences principales parmi les communes qui la composent.
 
 <!-- p. 69 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 41 / 535 Avril 2017 -->
 
 Au final, les 181 UP retenues pour l’étude INCA3 se répartissent en 70 ZAE-GC (37 ZAE-GC exhaustives et 33 non exhaustives tirées au sort) et 111 ZAE-PC tirées au sort. La localisation de ces 181 UP est présentée sur la Figure 1.
@@ -2718,7 +2718,7 @@ Deux bases de logements indépendantes ont été constituées : un échantillon 
 L’effectif prévu des échantillons de logements Adultes et Enfants est alloué à chaque strate (région et tranche d’unité urbaine) proportionnellement à la taille de chaque strate dans le recensement de la population au 1er janvier 2011. Ensuite, au sein de chacune des strates, l’effectif de logements alloué à la strate est réparti entre les ZAE de la strate, proportionnellement à la taille de chaque ZAE dans la strate. Enfin, au sein de chaque ZAE, un tirage aléatoire simple (tirage systématique) des logements a été effectué parmi les logements recensés lors de l’EAR 2011.
 
 <!-- p. 70 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 42 / 535 Avril 2017 -->
 
 Au sein de chaque UP, les logements ont ensuite été aléatoirement et équitablement attribués à chacune des 5 vagues d’enquête de façon à assurer la représentativité nationale à chaque saison. Cette répartition a été réalisée par tirages systématiques successifs8 sur les deux échantillons (Enfants et Adultes), préalablement triés selon la région et la tranche d’unité urbaine.
@@ -2756,7 +2756,7 @@ Ainsi, deux individus pouvaient être enquêtés dans le cas particulier des mé
 [^9]: 9 Les individus étaient listés dans un tableau du plus âgé au plus jeune. Dans le cas d’un écart identique entre le jour anniversaire et le jour de réalisation de la composition du ménage (ex : jumeaux), le premier individu qui apparaissait dans la liste était sélectionné.
 
 <!-- p. 71 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 43 / 535 Avril 2017 -->
 
 #### 2.1.2 Taille de l’échantillon
@@ -2786,7 +2786,7 @@ Cet important changement méthodologique rend difficile toute comparaison avec l
 En revanche, ce changement méthodologique assure la comparabilité des résultats de l’étude INCA3 avec les consommations alimentaires observées dans les autres pays européens intégrés dans le projet EU Menu et qui utilisent la méthode recommandée par l’EFSA. Il permet aussi d’envisager la fusion des données de cette étude avec celles de l’étude Esteban de SpF, par exemple pour des analyses régionales.
 
 <!-- p. 72 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 44 / 535 Avril 2017 -->
 
 ###### 2.2.1.1.1 Recueil des consommations alimentaires sur une courte période
@@ -2814,7 +2814,7 @@ fortement à l’apport d’un nutriment dont la limite de sécurité peut être
 [^10]: 10 Dans l’échantillon final, les mercredis et vendredis sont sous-représentés (respectivement 11,5% et 9,5%) et les mardis sur-représentés (16,8%), en comparaison à une répartition théorique de 14,3% pour chacun des sept jours de la semaine.
 
 <!-- p. 73 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 45 / 535 Avril 2017 -->
 
 • évaluer les risques sanitaires liés à des agents microbiologiques ou chimiques par le recueil des aliments présentant un risque accru de contamination ou contribuant fortement à l’exposition à un de ces agents (par ex : thon frais pour le méthylmercure).
@@ -2862,7 +2862,7 @@ Figure 2. Structure du recueil alimentaire dans le logiciel GloboDiet
 La mise à jour du logiciel a été réalisée par l’Anses, en collaboration avec le CIRC, à partir de la version française utilisée pour l’étude EFCOVAL en 2007. Elle a consisté à mettre à jour et à adapter, aux spécificités alimentaires françaises et à la population cible, les listes d’aliments et de recettes, les caractéristiques souhaitées pour décrire les aliments et recettes consommés ainsi que les méthodes de quantification. Cette mise à jour a été effectuée en tenant compte de plusieurs contraintes :
 
 <!-- p. 74 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 46 / 535 Avril 2017 -->
 
 • les besoins exprimés par les unités d’évaluation des risques de la DER de l’Anses, notamment en termes de description fine des aliments, boissons et recettes ; • le souci de standardisation du recueil de l’EFSA et du CIRC ; • l’administration du questionnaire par des enquêteurs non diététiciens ; • la capacité des participants à fournir les informations demandées ; • l’acceptabilité pour les participants, notamment en matière de durée d’interview.
@@ -2889,7 +2889,7 @@ Tableau 2. Principales caractéristiques de la version du logiciel GloboDiet uti
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 47 / 535 Avril 2017 -->
 
 ###### 2.2.1.2.2 Carnet alimentaire
@@ -2911,7 +2911,7 @@ Pour définir les illustrations nécessaires dans le nouveau cahier photo, les d
 [^11]: 11 Cahier photo développé dans le cadre de l’étude Su-VI-Max (Supplémentation en vitamines et minéraux anti-oxydants) en 1994
 
 <!-- p. 76 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 48 / 535 Avril 2017 -->
 
 • la variabilité et la gamme des tailles de portions utilisées chez les adultes et les enfants selon les groupes d’aliments.
@@ -2935,7 +2935,7 @@ Les résultats de l’étude de validation ont amené à modifier le cahier phot
 [^12]: 12 http://www.kostvaner.dk/pancake/
 
 <!-- p. 77 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 49 / 535 Avril 2017 -->
 
 ###### 2.2.1.2.4 Fréquentiel alimentaire
@@ -2965,7 +2965,7 @@ Les questionnaires de l’étude INCA3 ont été préparés en considérant 3 co
 • assurer la comparabilité des résultats avec ceux des études précédentes (étude INCA2 de l’Afssa en 2006-2007, étude nationale nutrition santé (ENNS) de l’InVS en 2006-2007 et Baromètre santé nutrition de l’Inpes en 2008) ou d’études concomitantes comme l’étude Esteban de SpF ;
 
 <!-- p. 78 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 50 / 535 Avril 2017 -->
 
 • recueillir les informations nécessaires à l’évaluation des risques ; • limiter autant que possible la charge liée au remplissage des questionnaires pour le participant pour ne pas pénaliser la participation à l’étude.
@@ -2997,7 +2997,7 @@ Enfin, une dernière question permet de recueillir des informations sur le recou
 [^13]: 13 La définition de la personne de référence utilisée dans l’étude INCA3 correspond à celle utilisée par l’Insee dans le recensement de la population : http://www.insee.fr/fr/methodes/default.asp?page=definitions/pers-ref-menage-exp-prin-rrp.htm
 
 <!-- p. 79 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 51 / 535 Avril 2017 -->
 
 #### 2.2.2.3 Activité physique et sédentarité
@@ -3019,7 +3019,7 @@ La principale modification par rapport aux précédentes études INCA concerne l
 [^16]: 16 https://www.cdc.gov/healthyyouth/data/yrbs/index.htm 17 Ajout des activités de ménage et entretien de la maison notamment. 18 http://www.mrc-epid.cam.ac.uk/wp-content/uploads/2015/03/RPAQ_French2_29_Aug_2008.pdf
 
 <!-- p. 80 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 52 / 535 Avril 2017 -->
 
 #### 2.2.2.4 Consommation de compléments alimentaires
@@ -3043,7 +3043,7 @@ Les questions ouvertes posées portaient sur les repères sur les « fruits et l
 [^19]: 19 La définition du complément alimentaire donnée par l’article 2 du Décret n°2006-352 est la suivante : « denrées alimentaires dont le but est de compléter le régime alimentaire normal et qui constituent une source concentrée de nutriments ou d'autres substances ayant un effet nutritionnel ou physiologique seuls ou combinés, commercialisés sous forme de doses, à savoir les formes de présentation telles que les gélules, les pastilles, les comprimés, les pilules et autres formes similaires, ainsi que les sachets de poudre, les ampoules de liquide, les flacons munis d'un compte-gouttes et les autres formes analogues de préparations liquides ou en poudre destinées à être prises en unités mesurées de faible quantité. »
 
 <!-- p. 81 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 53 / 535 Avril 2017 -->
 
 Afin d’étudier les évolutions depuis le Baromètre santé nutrition 2008, le mode d’administration par téléphone a été conservé.
@@ -3055,7 +3055,7 @@ Des informations qualitatives ou semi-quantitatives sur certaines habitudes et p
 • les aspects sanitaires physico-chimiques : la consommation d’aliments issus de l’agriculture biologique, la préparation des fruits et légumes (lavage, essuyage…), l’autoconsommation et l’utilisation de produits phytosanitaires au potager, les matériaux des ustensiles utilisés pour la cuisson, le réchauffage des aliments ou boissons et la cuisson au barbecue ; • les aspects microbiologiques : la cueillette/pêche/chasse dans les milieux naturels, le niveau de cuisson habituel des denrées animales, la consommation de denrées animales crues, la consommation des croûtes de fromage, les durées de conservation des aliments non-pré-emballés et des restes alimentaires, le respect des dates limite de consommation (DLC), la préparation des fruits et légumes (lavage, essuyage…) ; • les aspects comportementaux : les consommations hors-foyer (restauration collective, fast-food, distributeurs), les consommations entre les repas principaux, les sources d’informations en alimentation, la lecture des étiquettes et les critères de choix des aliments, les préférences alimentaires (uniquement chez les enfants de 3 à 17 ans) ; • les spécificités de l’alimentation des enfants de 0 à 35 mois : dans le cas particulier du questionnaire des enfants de 0 à 35 mois, en plus des informations précédemment listées, des questions issues du questionnaire de l’étude Bébé 2005 du Secteur français des aliments de l’enfance (SFAE) et présentant un intérêt dans le cadre d’évaluation du risque ont été prises en compte (allaitement (exclusif ou partiel), type de laits consommés, recours aux aliments infantiles, diversification alimentaire, matériaux des biberons et des tétines, préparation, stockage et conservation des biberons de lait, stérilisation des biberons et tétines avant leur utilisation, mode de chauffage des laits et contenants utilisés). • les habitudes en termes d’ajout de matière grasse : en vue de compléter les éventuels oublis de déclaration au moment des interviews alimentaires, les habitudes en termes d’ajout de matière grasse au cours de la préparation (à la cuisson ou au service) ont été intégrées dans le volet ménage du questionnaire AA.
 
 <!-- p. 82 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 54 / 535 Avril 2017 -->
 
 #### 2.2.2.8 Traitement annexe de l’eau destinée aux usages alimentaires
@@ -3101,7 +3101,7 @@ Les DLC de produits frais, achetés pré-emballés au rayon frais et conservés 
 [^21]: 21 Les fruits et légumes de 4ème gamme correspondent aux fruits et légumes achetés pré-emballés en sachet, au rayon frais, avec une date limite de consommation indiquée sur le sachet.
 
 <!-- p. 83 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 55 / 535 Avril 2017 -->
 
 #### 2.2.3.3 Collecte des emballages de compléments alimentaires
@@ -3121,7 +3121,7 @@ Avant le début du recrutement à chaque vague de recueil, des courriers personn
 [^22]: 22 https://www.anses.fr/fr/system/files/ANSES-Ft-INCA32014.pdf
 
 <!-- p. 84 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 56 / 535 Avril 2017 -->
 
 #### 2.3.2 Phase de recrutement des participants
@@ -3159,7 +3159,7 @@ manuel de consignes destiné au participant, le cahier photos de portions alimen
 La veille de chacun des 3 jours déterminés pour le remplissage du carnet, un enquêteur appelait le ménage pour lui rappeler de noter les consommations alimentaires de l’enfant dans le carnet de consommation.
 
 <!-- p. 85 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 57 / 535 Avril 2017 -->
 
 #### 2.3.5 Administration téléphonique des interviews alimentaires (rappels de 24 h ou relevé des enregistrements)
@@ -3195,7 +3195,7 @@ Enfin, pour l’accès aux données du recensement national pour le tirage au so
 [^23]: 23 Le chèque cadeau (15 euros) remis au participant à l’issue de l’étude ne constituait pas un argument décisif au moment du recrutement ; le participant n’en était informé qu’à la fin de la phase de recrutement.
 
 <!-- p. 86 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 58 / 535 Avril 2017 -->
 
 #### 2.4.2 Validation du protocole de l’étude par la mise en œuvre d’une étude pilote
@@ -3227,7 +3227,7 @@ Les enquêteurs affectés à l’étude ont été sélectionnés par la sociét�
 De façon à homogénéiser et standardiser la qualité des données recueillies entre les enquêteurs, ceux-ci ont tous été formés aux objectifs et au déroulement de l’étude et à l’administration des questionnaires les concernant. Les formations étaient réalisées en session de 15 enquêteurs maximum, en présence de l’Anses. Des ateliers pratiques étaient systématiquement prévus pour mettre les enquêteurs en situation et valider l’appropriation des notions enseignées avant leur intégration sur le terrain.
 
 <!-- p. 87 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 59 / 535 Avril 2017 -->
 
 A l’issue de leur formation, les enquêteurs FAF et TEL disposaient, dans leur matériel d’enquête, d’un manuel de consignes détaillé regroupant l’ensemble des éléments de la formation. Ces manuels ont été élaborés par l’Anses en collaboration avec le prestataire.
@@ -3261,7 +3261,7 @@ Pour les enquêteurs TEL, des écoutes d’interviews étaient réalisées par l
 Avant le lancement de la collecte des données sur le terrain, les questionnaires informatisés (questionnaire FAF, TEL, et version en ligne des questionnaires AA) développés par le prestataire ont été testés et validés par l’Anses. L’administration des questionnaires informatisés garantissait la bonne application des filtres et limitait les valeurs manquantes ou les incohérences dans les réponses des individus grâce à l’apparition de messages d’erreur.
 
 <!-- p. 88 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 60 / 535 Avril 2017 -->
 
 ► Elaboration de consignes pour les participants
@@ -3289,7 +3289,7 @@ Dans le logiciel GloboDiet, la possibilité est offerte aux enquêteurs d’ajou
 Les diététiciens recrutés pour le soutien à l’encadrement des enquêteurs téléphoniques étaient également chargés de traiter au fur et à mesure toutes ces notes issues des interviews. Une procédure générale a été élaborée par l’Anses pour gérer leur traitement, définissant les actions à réaliser en fonction de chaque type de note. Un processus d’allers-retours entre le prestataire et l’Anses tout au long de la phase terrain, a permis d’enrichir et de compléter la procédure au fur et à mesure des nouveaux cas de figure rencontrés. Les corrections validées par l’Anses étaient apportées par les diététiciens directement dans les interviews concernées et tracées dans un fichier de suivi.
 
 <!-- p. 89 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 61 / 535 Avril 2017 -->
 
 #### 2.5.1.2 Vérification des interviews alimentaires
@@ -3315,7 +3315,7 @@ Pour la phase de recueil des consommations alimentaires, une liste de 3 040 alim
 L’EFSA a développé un système de classification et de description des aliments nommé FoodEx2, format utilisé pour les échanges de données entre les pays membres et l’autorité européenne. Dans une démarche d’échange et de diffusion d’informations tant au niveau national qu’européen, l’Anses a souhaité faciliter la correspondance entre la classification utilisée pour présenter les résultats de l’étude INCA3 et la classification européenne, qui a donc servi de base pour créer la classification de ce rapport. La pertinence des groupes alimentaires ainsi que leur contenu ont été discutés avec le groupe de travail et des adaptations vis-à-vis de la classification de l’EFSA proposées pour permettre le suivi plus spécifique des consommations de groupes d’aliments d’intérêt particulier (par ex. aliments complets, produits à base de soja, etc.).
 
 <!-- p. 90 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 62 / 535 Avril 2017 -->
 
 Pour ces différentes raisons, la classification utilisée dans ce rapport diffère de celle utilisée pour le rapport de l’étude INCA2, mais également en partie de celle de l’EFSA, même si toutes les consommations d’aliments recueillies ont été parallèlement codifiées via FoodEx2.
@@ -3339,7 +3339,7 @@ Par ailleurs, la table Ciqual 2016 compte des données manquantes (32% en moyenn
 [^24]: 24 Les caractéristiques des données disponibles en matière de composition nutritionnelle sont différentes de celles disponibles pour la contamination des aliments (moindre quantité de données disponibles, documentation parcellaire des limites de détection et de quantification...). Ainsi, seules les valeurs de substitution des données censurées pour les LOD ont été retenues et appliquées de façon identique à celles des recommandations OMS (LOD, LOD/2 ou 0). En revanche, ces trois hypothèses sont envisagées par le Ciqual quel que soit le taux de censure, alors que les recommandations OMS distinguent différents cas de figure selon le taux de censure (avec des seuils à 60 et 80%) et en tenant compte également d'un nombre minimum de résultats quantifiés de 25.
 
 <!-- p. 91 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 63 / 535 Avril 2017 -->
 
 Enfin, des « aliments moyens » ont été créés permettant d'associer une composition nutritionnelle à un aliment décrit de manière très générale (ex : sauce chaude, fruit, fromage, viande, etc.). La composition de ces aliments moyens a été obtenue en pondérant les compositions des aliments de même type précisément décrits dans l’étude par leur consommation observée.
@@ -3367,7 +3367,7 @@ Pour les données issues des questionnaires auto-administrés ou administrés en
 [^25]: 25 Les constituants présents dans la table du CIQUAL et non retenus pour l’étude INCA3 sont l’énergie exprimée selon deux autres modes de calcul, les protéines brutes, la vitamine K1 (nombreuses données manquantes), les polyols, les cendres et les chlorures.
 
 <!-- p. 92 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 64 / 535 Avril 2017 -->
 
 ## 2.6 Redressement et analyses des données
@@ -3407,7 +3407,7 @@ Par opposition aux inéligibles, est considéré comme « éligible » tout mén
 [^27]: 27 Au total, sur l’ensemble des vagues, les logements basculés du recrutement téléphonique vers le recrutement face-à-face représentent environ 22% des logements qualifiées initialement pour le recrutement téléphonique.
 
 <!-- p. 93 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 65 / 535 Avril 2017 -->
 
 #### 2.6.1.4 Non-participant
@@ -3447,7 +3447,7 @@ Les indicateurs définis dans le manuel de l’EHES pour estimer les taux de par
 [^1]: 1 La visite à domicile inclut le questionnaire FAF, les mesures anthropométriques et les relevés dans les réfrigérateurs.
 
 <!-- p. 94 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 66 / 535 Avril 2017 -->
 
 #### 2.6.2.1 Taux de contact
@@ -3495,7 +3495,7 @@ de données exogènes sur les variables que l’on souhaite contrôler par rappo
 Le plan de sondage de l’étude INCA3 étant à trois degrés, le contact se fait en deux temps : au niveau du ménage, puis au niveau de l’individu tiré au sort dans le ménage. Les variables expliquant la non-réponse au niveau du ménage et au niveau individuel n’étant pas forcément les mêmes, il est nécessaire de faire ce travail de redressement pour chacun des deux niveaux : ménages puis individus.
 
 <!-- p. 95 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 67 / 535 Avril 2017 -->
 
 Au final, l’approche adoptée pour procéder au redressement de l’étude INCA3 au niveau individuel est donc séquentielle (Figure 4) :
@@ -3541,7 +3541,7 @@ Certains volets de questionnaires de l’étude sont renseignés par la personne
 Cependant, afin de pouvoir traiter simultanément l’ensemble des ménages tirés au sort pour les deux échantillons, Adultes et Enfants, il a été nécessaire de procéder à un partage des poids initiaux avant d’appliquer les deux étapes de redressement. En effet, les champs des deux échantillons ne sont pas complémentaires mais se recoupent (cf. 2.1.1.2). L’absence de repondération des ménages conduirait à une sur-représentation des ménages avec enfants qui sont présents dans les deux échantillons. Les poids de sondage initiaux des ménages avec enfants dans l’échantillon Adultes sont donc pondérés par leur part dans l’ensemble des ménages avec enfants (soit 25,8%). De la même façon, les poids de sondage initiaux des ménages avec enfants de l’échantillon Enfants sont pondérés par la part qu’ils représentent dans l’ensemble des ménages avec enfants (soit 74,2%). Les poids de sondage des ménages sans enfants de l’échantillon Adultes restent eux inchangés.
 
 <!-- p. 96 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 68 / 535 Avril 2017 -->
 
 <!-- tableau id=p096-t086 pages=96 -->
@@ -3590,7 +3590,7 @@ En outre, pour les consommations alimentaires et les apports nutritionnels, une 
 [^28]: 28 Une pondération est appliquée au niveau des jours de rappel de 24 h selon qu’il s’agisse d’un jour de semaine ou d’un jour de week-end afin que les jours de semaine aient un poids total de 5/7 et les jours de week-end un poids total de 2/7 pour chaque individu. Dans les rares cas des individus ayant uniquement des rappels 24 h en semaine, ou en week-end, une pondération complémentaire est affectée au niveau de l’individu qui n’est représenté que par des jours de semaine (poids=5/7) ou par des jours de week-end (poids=2/7).
 
 <!-- p. 97 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 69 / 535 Avril 2017 -->
 
 #### 2.6.3.2 Correction de la non réponse totale (CNR)
@@ -3620,7 +3620,7 @@ Enfin, à l’examen de la distribution des poids obtenus après l’application
 [^30]: 30 Des écarts de 1 à 3 entre le P99 et le maximum ont été observés dans les six jeux de pondération de l’échantillon Adultes et de 1 à 4 dans ceux de l’échantillon Enfants.
 
 <!-- p. 98 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 70 / 535 Avril 2017 -->
 
 #### 2.6.3.3 Calage de l’échantillon des répondants sur des données exogènes
@@ -3650,7 +3650,7 @@ Par ailleurs, afin de tenir compte du fait que la collecte des données pour l�
 • Pour le premier niveau de participation à l’étude (participant ETUDE), la référence pour la saison est celle du mois de réalisation du questionnaire FAF lors de la visite à domicile. • Pour le deuxième niveau de participation (participant AA), la référence retenue est celle du mois de remplissage du questionnaire AA individuel (78% des cas), ou à défaut et par ordre de préférence, celle du FPQ (15%), du questionnaire AA ménage (3%), ou du questionnaire FAF (4%).
 
 <!-- p. 99 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 71 / 535 Avril 2017 -->
 
 • Pour le dernier niveau de participation (participant CONSO), la référence retenue est celle du mois de remplissage du 2e rappel de 24 h.
@@ -3676,7 +3676,7 @@ http://www.insee.fr/fr/methodes/default.asp?page=outils/calmar/accueil_calmar.ht
 [^32]: 32 Les poids initiaux des ménages ont été calculés par l’Insee à l’issue du tirage au sort des unités primaires et des logements, en tenant compte de la stratification.
 
 <!-- p. 100 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 72 / 535 Avril 2017 -->
 
 Tableau 6. Distribution des poids aux différentes étapes du redressement selon les trois niveaux de
@@ -3714,7 +3714,7 @@ participation pour l’échantillon Enfants
 Note de lecture : la colonne « effectif total pondéré » correspond à la somme pondérée de l’effectif de chaque échantillon considéré. Ainsi, au niveau des ménages de l’échantillon enfants, après calage, cette somme correspond à l’ensemble des ménages avec enfants vivant en France métropolitaine hors Corse dans lesquels réside au moins un enfant de moins de 18 ans au 31 décembre 2014 (soit 7,8 millions). Au niveau des individus, après calage, cette somme correspond à l’ensemble des individus âgés de 0 à 17 ans au 31 décembre 2014 (soit 13,9 millions).
 
 <!-- p. 101 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 73 / 535 Avril 2017 -->
 
 Tableau 8. Distribution des poids aux différentes étapes du redressement selon les deux niveaux de
@@ -3765,17 +3765,17 @@ Tableau 9. Description des variables de stratification utilisées dans le rappor
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 74 / 535 Avril 2017 -->
 
 <!-- p. 101 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 73 / 535 Avril 2017 -->
 
 [^33]: 33 Les commandes « survey » du logiciel STATA ont été utilisées pour les analyses.
 
 <!-- p. 102 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 74 / 535 Avril 2017 -->
 
 * Variables relatives à la personne sélectionnée (ou son représentant dans le cas des enfants) lorsqu’il s’agit de traitements au niveau des individus Adultes ou Enfants, ou variables relatives à la personne de référence du ménage lorsqu’il s’agit de traitements au niveau de l’échantillon Ménages
@@ -3815,7 +3815,7 @@ o Dans les tableaux, la significativité des tests est codifiée en fonction de 
 façon suivante : ns pour p>0,05, * pour p<0,05, ** pour p<0,01, *** pour p<0,001. De manière générale, sont décrites dans le texte uniquement les différences significatives avec un risque de première espèce inférieur à 5%.
 
 <!-- p. 103 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 75 / 535 Avril 2017 -->
 
 # 3 Description de l’échantillon
@@ -3837,7 +3837,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Figure 5. Bilan des inclusions : échantillon Enfants
 
 <!-- p. 104 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 76 / 535 Avril 2017 -->
 
 Source : Etude INCA3 (2014-2015), traitement Anses
@@ -3855,7 +3855,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Figure 7. Répartition des adresses ménages exploitées dans les 2 échantillons
 
 <!-- p. 105 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 77 / 535 Avril 2017 -->
 
 Le taux de participation au niveau des ménages est meilleur dans l’échantillon Enfants (48%) que dans l’échantillon Adultes (41%) (Figure 8). Cela pourrait s’expliquer par une meilleure implication des parents vis-à-vis de l’alimentation de leurs enfants. L’écart est d’environ 10 points entre le taux de coopération et le taux de participation aussi bien chez les adultes que chez les enfants et s’explique par la différence de prise en compte des injoignables dans le calcul du taux.
@@ -3877,7 +3877,7 @@ Figure 9. Répartition des individus au sein des ménages participants selon le 
 Le taux de participation individuel à l’étude s’élève à 61,8% chez les adultes et à 67,4% chez les enfants parmi les ménages participants (Figure 10). A nouveau, une meilleure participation est observée dans l’échantillon Enfants. Là encore, la meilleure implication des parents vis-à-vis de leur enfant est certainement un des facteurs explicatifs, de même que le protocole plus simple mis en œuvre pour la tranche des enfants de 0 à 14 ans (enregistrement de 24 h sur la base d’un carnet à remplir par le représentant de l’enfant et rendez-vous téléphoniques fixés à l’avance pour procéder à cet enregistrement).
 
 <!-- p. 106 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 78 / 535 Avril 2017 -->
 
 ##### Enfants
@@ -3901,7 +3901,7 @@ Au niveau ménage, les taux de contact sont légèrement plus élevés dans l’
 Au niveau individuel, les taux de contacts sont plus faibles dans l’étude INCA3 (-6 à -7 points), traduisant une plus grande difficulté à contacter les personnes sélectionnées que dans l’étude INCA2. Cette difficulté de contact se répercute sur les taux de participation ETUDE avec une baisse modérée de 8 points entre les deux études. En revanche, la multiplicité des contacts nécessaires pour valider le volet consommation dans l’étude INCA3 a conduit à un nombre plus important de perdus de vue, se traduisant par une baisse prononcée du taux de participation CONSO par rapport à l’étude INCA2 (-20 points).
 
 <!-- p. 107 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 79 / 535 Avril 2017 -->
 
 Tableau 10. Comparaison des taux de contact, de coopération et de participation (%) entre les études
@@ -3940,7 +3940,7 @@ Sur la caractéristique du diplôme de la personne de référence du ménage, l�
 Enfin, les familles nombreuses (de 5 personnes ou plus) sont sous-représentées dans l’échantillon Enfants par rapport à la moyenne nationale, au bénéfice des ménages de 3 à 4 personnes.
 
 <!-- p. 108 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 80 / 535 Avril 2017 -->
 
 Tableau 11. Répartition (%) de l’échantillon Enfants de 0 à 17 ans (données brutes avant redressement) selon des caractéristiques socio-démographiques et comparaison avec les données nationales de référence
@@ -3981,7 +3981,7 @@ Sur la caractéristique du diplôme de la personne tirée au sort, l’échantil
 Enfin, l’échantillon individuel des adultes contient davantage de ménages d’une seule personne et moins de ménages d’au moins 3 personnes. En effet, la structure observée sur l’échantillon des individus pour la taille des ménages s’apparente à celle observée dans la population nationale au niveau des ménages et non au niveau des individus. Cela s’explique par le fait qu’un seul individu par ménage a été tiré au sort au troisième degré du plan de sondage. Ainsi la probabilité d’inclusion d’un individu issu d’un ménage d’au moins 3 personnes était mécaniquement plus faible que celle d’un individu vivant seul.
 
 <!-- p. 109 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 81 / 535 Avril 2017 -->
 
 Tableau 12. Répartition (%) de l’échantillon Adultes de 18 à 79 ans (données brutes avant redressement)
@@ -4032,7 +4032,7 @@ Sur le plan matrimonial, 82% [80%-84%] des représentants de l’enfant déclare
 Sur la composition du ménage, la répartition de l’échantillon correspond aux marges appliquées lors du redressement. Ainsi, le modèle de ménage de 4 personnes est prépondérant dans l’échantillon des enfants : 41% [38%-43%] des enfants vivent dans un tel ménage. Un tiers des enfants vit dans un ménage de 5 personnes ou plus et un quart dans un ménage de 2 ou 3 personnes.
 
 <!-- p. 110 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 82 / 535 Avril 2017 -->
 
 Taille du ménage
@@ -4072,7 +4072,7 @@ Figure 12. Situation professionnelle du représentant de l’enfant – Echantil
 Parmi les actifs occupés, 60% sont salariés (en entreprise ou chez un particulier) et la moitié sont salariés en entreprise avec un contrat à durée indéterminée (Tableau 13). Près d’un tiers des représentants de l’enfant sont fonctionnaires. La part des représentants de l’enfant travaillant à temps partiel est de 27%. Cela peut s’expliquer par le fait que près de 80% des représentants sont des femmes. La proportion de ceux travaillant régulièrement ou toujours la nuit parmi ceux qui occupent un emploi est d’environ 10%.
 
 <!-- p. 111 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 83 / 535 Avril 2017 -->
 
 Tableau 13. Statut, temps et rythme de travail des représentants de l’enfant
@@ -4109,7 +4109,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Dans plus d’un tiers des cas (36% [32%-40%]), le niveau scolaire atteint par le représentant de l’enfant est le niveau primaire ou collège (Figure 13). Les autres représentants se répartissent équitablement (à hauteur d’environ 20%) entre le niveau lycée, les diplômes d’études supérieures de 1er cycle et ceux de 2ème ou 3ème cycle.
 
 <!-- p. 112 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 84 / 535 Avril 2017 -->
 
 Figure 13. Niveau d’études atteint par le représentant de l’enfant (%)
@@ -4135,7 +4135,7 @@ La première question posée dans le volet insécurité alimentaire de l’étud
 [^34]: 34 La question précise est : « Laquelle de ces affirmations représente le mieux l’alimentation dans votre foyer durant les 12 derniers mois, » ; 4 modalités de réponse sont proposées.
 
 <!-- p. 113 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 85 / 535 Avril 2017 -->
 
 • L’insuffisance alimentaire « qualitative » correspond à la réponse: « j’ai/nous avons eu suffisamment mais pas toujours de tous les aliments que je/nous souhaitais/ions manger » durant les 12 derniers mois
@@ -4161,7 +4161,7 @@ d’insécurité alimentaire (%) - Echantillon Enfants (n=2 698)
 [^36]: 36 La question dans l’étude INCA2 était la suivante : « Parmi les 4 situations suivantes, quelle est celle qui correspond le mieux à la situation actuelle de votre foyer ? »
 
 <!-- p. 114 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 86 / 535 Avril 2017 -->
 
 Par ailleurs, dans l’échantillon des enfants, 2,3% [1,4%-3,6%] des ménages déclarent avoir eu accès à une aide alimentaire gratuite37 et 2,4% [1,6%-3,5%] avoir bénéficié d’une aide aux achats alimentaires38 au cours du dernier mois.
@@ -4213,7 +4213,7 @@ Environ deux tiers des individus de l’échantillon Adultes (69% des hommes et 
 [^38]: 38 Accès à une épicerie sociale ou solidaire ou à une distribution de bons d’achats pour des produits alimentaires
 
 <!-- p. 115 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 87 / 535 Avril 2017 -->
 
 Figure 16. Situation professionnelle de la personne sélectionnée selon le sexe
@@ -4239,7 +4239,7 @@ sexe (% et IC à 95%) - Echantillon Adultes de 18 à 79 ans (n=1 697)
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 116 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 88 / 535 Avril 2017 -->
 
 La répartition des adultes selon la profession et catégorie socio-professionnelle indique une proportion de plus d’un tiers d’employés et de professions intermédiaires, de 14% d’ouvriers et de 12% de cadres (Tableau 16) dans l’ensemble de l’échantillon. La proportion de cadres est plus élevée chez les hommes (15%) que chez les femmes (9,3%), de même que la proportion d’ouvriers (20% vs 8,7%). A l’inverse, la part d’employés est plus importante chez les femmes (23%) que chez les hommes (10%).
@@ -4267,7 +4267,7 @@ Figure 17. Niveau d’étude atteint par la personne sélectionnée (%)
 Plusieurs questions du volet socio-économique permettent d’apprécier le niveau de vie du ménage. Concernant les charges afférentes au logement, 60% [56%-93%] des adultes y sont soumis soit par le paiement d’un loyer ou d’un remboursement d’emprunt en cas d’accession à la propriété, les 40% [37%-44%] restant étant déjà propriétaires de leur logement ou logés gratuitement. Environ un tiers des adultes déclare ne pas être parti en vacances (au moins 4 nuits consécutives en dehors de chez eux) au cours des 12 derniers mois et 15% [14%-17%] déplorent devoir renoncer (personnellement ou un autre membre du ménage) à certains soins de santé pour des raisons financières. Globalement, sur la perception de l’« aisance financière » du ménage, 13% [11%-14%] des adultes jugent la situation financière de leur ménage assez, voire très difficile et 42% [40%-45%] déclarent devoir faire attention. Enfin, 45% [42%-48%] estiment correcte leur situation financière (financièrement « à l’aise » ou « ça va »).
 
 <!-- p. 117 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 89 / 535 Avril 2017 -->
 
 #### 3.3.2.4 Insuffisance et insécurité alimentaire
@@ -4287,7 +4287,7 @@ Dans l’étude SIRS de 2010, sur la base du questionnaire U.S. Adult FSSM avec 
 Sur la base du questionnaire complet en 18 questions de l’HFSSM posé dans le recensement américain (Current Population Survey Food Security Supplement, ERS, déc. 2012), 15% des ménages américains sont en situation d’insécurité alimentaire, dont 8,8% en insécurité alimentaire modérée (score entre 3 et 7 sur 18) et 5,7% en insécurité alimentaire sévère (score entre 8 et 18 sur 18).
 
 <!-- p. 118 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 90 / 535 Avril 2017 -->
 
 Source : Etude INCA3 (2014-2015), traitement Anses
@@ -4309,7 +4309,7 @@ Le poids corporel et la taille (mesurés ou déclarés) sont ainsi disponibles p
 La distribution des poids et tailles moyens par classe d’âge chez les enfants de 0 à 17 ans ne montrent pas de différences significatives entre les garçons et les filles, sauf pour les enfants de 7 à 10 ans où les filles sont en moyenne plus petites que les garçons et pour les adolescents de 15 à 17 ans où les filles sont en moyenne plus légères et plus petites que les garçons (Tableau 17, Tableau 18).
 
 <!-- p. 119 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 91 / 535 Avril 2017 -->
 
 Tableau 17. Distribution du poids corporel (kg) selon le sexe et l'âge chez les enfants de 0 à 17 ans
@@ -4370,7 +4370,7 @@ Test des différences selon le sexe : ns (non significatif), * (p<0,05), ** (p<0
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 120 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 92 / 535 Avril 2017 -->
 
 <!-- tableau id=p120-t087 pages=120 -->
@@ -4421,7 +4421,7 @@ Dans la population CONSO de l’étude INCA3, 14% des enfants de 1 à 17 ans (so
 39 Les enfants de moins d’1 an et ceux allaités ne sont pas pris en compte.
 
 <!-- p. 121 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 93 / 535 Avril 2017 -->
 
 chez les adolescents de 15 à 17 ans. Chez les adultes, il n’existe pas de différences significatives des taux de sous-déclaration selon la tranche d’âge ou le sexe.
@@ -4467,7 +4467,7 @@ Chez l’enfant, il n’existait a priori pas de méthode « validée » pour id
 [^1]: 1 Test des différences selon l'âge (dernière ligne du tableau) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 2 Test des différences selon le sexe (dernière colonne du tableau) : ns (non significatif), * (p<0,05), ** (p<0,01), *** Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 122 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 94 / 535 Avril 2017 -->
 
 ## 3.6 Populations particulières
@@ -4501,7 +4501,7 @@ La dernière enquête nationale de consommation alimentaire belge (Ost 2015b) in
 [^40]: 40 On compte 43 femmes enceintes recensées dans la population ETUDE. Par ailleurs, des données complémentaires sont disponibles pour 44 femmes enceintes suréchantillonnées qui ne sont pas incluses dans l’échantillon principal de l’étude (âgées en moyenne de 32 ans (±1)) : 37 d’entre elles ont répondu au questionnaire AA (2 d’entre elles n’étant plus enceintes au moment du remplissage du questionnaire AA). Elles sont enceintes de 6 mois (±0,3) en moyenne.
 
 <!-- p. 123 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 95 / 535 Avril 2017 -->
 
 #### 3.6.3 Personnes souffrant d’allergies ou intolérances alimentaires
@@ -4550,7 +4550,7 @@ Comme chez les enfants, 3,9% [2,9%-5,3%] des adultes déclarent souffrir d’int
 L’allergie ou intolérance alimentaire qui concerne le plus d’adultes est celle au lait de vache (30% des personnes allergiques ou intolérantes sont concernées) ; vient ensuite l’allergie aux légumes (19%, le plus cité étant la tomate) (Tableau 24). Les allergies ou intolérances à l’un au moins des aliments suivants : mollusques, fruits à coque, œuf et gluten concernent entre 11% et 16% des adultes intolérants ou allergiques.
 
 <!-- p. 124 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 96 / 535 Avril 2017 -->
 
 Tableau 24. Aliments cités (plusieurs réponses possibles) en cas de restrictions alimentaires liées à des
@@ -4591,7 +4591,7 @@ En France, comme dans le reste de l’Europe, la prévalence des allergies alime
 Le lait, les œufs, l’arachide et les fruits à coque sont les premiers allergènes chez l’enfant (Rance, Grandmottet, et Grandjean 2005). Les prunoïdées (prunes, abricots, etc.), les fruits du groupe latex (kiwi, avocat, etc.), les apiacées (céleri, etc.), la farine de blé et les fruits à coque sont les premiers allergènes chez l’adulte (Kanny et al. 2001, Moneret-Vautrin 2008).
 
 <!-- p. 125 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 97 / 535 Avril 2017 -->
 
 # 4 Consommations alimentaires
@@ -4621,13 +4621,13 @@ Les enfants de moins de 11 ans consomment en moyenne 1 688 g/j d’aliments et d
 [^42]: 42 Les groupes d’aliments regroupés dans la catégorie « autres » contribuent chacun à moins de 1,6% de la quantité totale d’aliments consommés.
 
 <!-- p. 126 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 98 / 535 Avril 2017 -->
 
 Plus des trois quarts des enfants de moins de 11 ans consomment du pain et des céréales raffinées, des viennoiseries et biscuits sucrés, des yaourts et fromages blancs, des légumes et des condiments et sauces (Tableau 25). A l’inverse, certains groupes comme les aliments complets, les crustacés et mollusques, les abats, les oléagineux, les boissons alcoolisées et les substituts de produits animaux à base de soja et autres végétaux sont consommés par moins de 10% des enfants.
 
 <!-- p. 127 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 99 / 535 Avril 2017 -->
 
 Fruits frais et secs (8,8%) Yaourts et fromages
@@ -4721,7 +4721,7 @@ Figure 20. Répartition des quantités consommées de boissons (% de la quantit�
 consommées), chez les enfants de 0 à 10 ans (n=1 035)
 
 <!-- p. 128 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 100 / 535 Avril 2017 -->
 
 Tableau 25. Taux de consommateurs et consommations journalières moyennes par groupe d’aliments,
@@ -4783,7 +4783,7 @@ chez l’ensemble des individus et chez les seuls consommateurs, pour les enfant
 [^1]: 1 Les taux de consommateurs sont calculés sur la base des 2 ou 3 jours de rappels disponibles pour chacun des individus *Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 129 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 101 / 535 Avril 2017 -->
 
 #### 4.1.1.2 Consommations alimentaires des adolescents de 11 à 17 ans
@@ -4795,7 +4795,7 @@ Les tendances concernant les taux de consommateurs chez les adolescents sont rel
 [^43]: 43 Les groupes d’aliments regroupés dans la catégorie « autres » contribuent chacun à moins de 1,6% de la quantité totale d’aliments consommés.
 
 <!-- p. 130 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 102 / 535 Avril 2017 -->
 
 Légumes (8%) Pâtes, riz, blé et autres
@@ -4889,7 +4889,7 @@ Figure 22. Répartition des quantités consommées de boissons (% de la quantit�
 consommées), chez les adolescents de 11 à 17 ans (n=949)
 
 <!-- p. 131 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 103 / 535 Avril 2017 -->
 
 Tableau 26. Taux de consommateurs et consommations journalières moyennes par groupe d’aliments, chez l’ensemble des individus et chez les seuls consommateurs, pour les adolescents de 11 à 17 ans
@@ -4948,7 +4948,7 @@ Tableau 26. Taux de consommateurs et consommations journalières moyennes par gr
 [^1]: 1 Les taux de consommateurs sont calculés sur la base des 2 ou 3 jours de rappels disponibles pour chacun des individus * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 132 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 104 / 535 Avril 2017 -->
 
 #### 4.1.1 Consommations alimentaires des enfants et adolescents de 0 à 17 ans selon le sexe
@@ -4974,7 +4974,7 @@ Par rapport aux adolescentes, les adolescents consomment davantage de pain et pr
 La ration journalière chez les enfants et les adolescents augmente avec l’âge, de façon plus marquée jusqu’à l’âge de 10 ans : de 995 g/j chez les enfants de 0 à 11 mois, elle est ensuite de 1 440 g/j pour les enfants de 1 à 3 ans, 1 708 g/j pour les enfants de 4 à 6 ans, 1 976 g/j pour les enfants de 7 à 10 ans, 2 077 g/j chez les adolescents de 11 à 14 ans et enfin, 2 252 g/j chez les adolescents de 15 à 17 ans.
 
 <!-- p. 133 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 105 / 535 Avril 2017 -->
 
 #### 4.1.2.1 Consommations alimentaires des enfants de 0 à 10 ans selon l’âge
@@ -4990,7 +4990,7 @@ Entre l’âge de 1 et 10 ans, la contribution à la ration journalière totale 
 Les consommations croisées selon l’âge et le sexe chez les enfants sont présentées en Annexe 7 du rapport.
 
 <!-- p. 134 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 106 / 535 Avril 2017 -->
 
 Tableau 27. Taux de consommateurs, consommations journalières moyennes et contribution à la ration
@@ -5183,13 +5183,13 @@ journalière par groupe d’aliments, selon l’âge, pour les enfants de 0 à 1
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 108 / 535 Avril 2017 -->
 
 [^1]: 1 Les taux de consommateurs sont calculés sur la base des 2 ou 3 jours de rappels disponibles pour chacun des individus 2 Test réalisé chez les enfants de 1 à 10 ans en raison des fortes disparités de consommation avec les enfants de 0 à 11 mois Test des différences selon l'âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001). *Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 137 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 109 / 535 Avril 2017 -->
 
 #### 4.1.2.2 Consommations alimentaires des adolescents de 11 à 17 ans selon l’âge
@@ -5300,13 +5300,13 @@ journalière par groupe d’aliments, selon l’âge, pour les adolescents de 11
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 110 / 535 Avril 2017 -->
 
 [^1]: 1 Les taux de consommateurs sont calculés sur la base des 2 ou 3 jours de rappels disponibles pour chacun * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Test des différences selon l'âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 139 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 111 / 535 Avril 2017 -->
 
 #### 4.1.3 Consommations alimentaires des enfants et adolescents de 0 à 17 ans selon le niveau d’étude du représentant
@@ -5509,11 +5509,11 @@ selon le niveau d’étude du représentant, pour les enfants de 0 à 10 ans (n=
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 114 / 535 Avril 2017 -->
 
 <!-- p. 139 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 111 / 535 Avril 2017 -->
 
 [^44]: 44 Test de tendance sur les groupes présentant une différence significative
@@ -5521,7 +5521,7 @@ selon le niveau d’étude du représentant, pour les enfants de 0 à 10 ans (n=
 [^45]: 45 Test de tendance sur les groupes présentant une différence significative
 
 <!-- p. 142 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 114 / 535 Avril 2017 -->
 
 1 Les taux de consommateurs sont calculés sur la base des 2 ou 3 jours de rappels disponibles pour chacun des individus * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Test des différences selon le niveau d'étude : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
@@ -5543,7 +5543,7 @@ Ramenée à la ration journalière48, les consommations de pâtes et autres cér
 [^48]: 48 Test de tendance sur les groupes présentant une différence significative
 
 <!-- p. 143 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 115 / 535 Avril 2017 -->
 
 Tableau 30. Taux de consommateurs, consommations journalières moyennes et contribution à la ration journalière par groupe d’aliments, selon le niveau d’étude du représentant, les adolescents de 11 à 17
@@ -5732,13 +5732,13 @@ ans (n=943)
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 117 / 535 Avril 2017 -->
 
 [^1]: 1 Les taux de consommateurs sont calculés sur la base des 2 ou 3 jours de rappels disponibles pour chacun des individus * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Test des différences selon le niveau d'étude : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 146 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 118 / 535 Avril 2017 -->
 
 #### 4.1.4 Consommations alimentaires des enfants et adolescents de 0 à 17 ans selon la profession et la catégorie socio-professionnelle du représentant
@@ -5774,7 +5774,7 @@ En termes de quantités, les adolescents dont le représentant est cadre consomm
 [^50]: 50 La catégorie « agriculteurs » n’est pas prise en compte du fait d’un effectif insuffisant (n<10)
 
 <!-- p. 147 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 119 / 535 Avril 2017 -->
 
 #### 4.1.5 Consommations alimentaires des enfants et adolescents de 0 à 17 ans selon la région
@@ -5812,7 +5812,7 @@ Pour les aliments, chez les adolescents, les différences de consommation entre 
 Les tendances concernant les boissons consommées par les adolescents selon les régions sont proches de celles observées chez les enfants. Il y a plus de consommateurs d’eau du robinet au Sud-Ouest (97% [90%-99%]) par rapport au Nord-Est (71% [58%-81%]) et à l’Ile-de-France (76% [55%-90%]) ; et moins de consommateurs d’eaux conditionnées (41% [29%-54%]) par rapport à l’Ile-de-France (69% [57%-79%]). En termes de quantités, les adolescents vivant en Ile-de-France consomment deux fois plus d’eaux conditionnées (286 g/j) que ceux vivant dans le Sud-Est (101 g/j) ; ceux vivant en Ile-de-France ou dans le Nord-Est consomment plus de BRSA que ceux vivant au Sud-Ouest (160 g/j en Ile-de-France et 181 g/j au Nord-Est vs 101 g/j au Sud-Ouest). Enfin, les adolescents vivant au Nord-Est consomment moins d’eau du robinet que ceux vivant au Sud (329 g/j vs 534 g/j dans le Sud-Est et 601 g/j dans le Sud-Ouest).
 
 <!-- p. 148 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 120 / 535 Avril 2017 -->
 
 #### 4.1.6 Consommations alimentaires des enfants et adolescents de 0 à 17 ans selon la taille d’agglomération
@@ -5840,7 +5840,7 @@ De plus, l’été, les adolescents sont moins nombreux à consommer de la volai
 [^52]: 52 Analyses ajustées sur l’âge de l’enfant
 
 <!-- p. 149 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 121 / 535 Avril 2017 -->
 
 #### 4.1.8 Répartition des consommations selon le type de jour (semaine/week-end) chez les enfants et adolescents de 0 à 17 ans
@@ -5858,7 +5858,7 @@ Les seuls groupes d’aliments préférentiellement consommés en semaine chez l
 Comme chez les enfants, les yaourts et fromages blancs sont préférentiellement consommés en semaine chez les adolescents ; alors que contrairement aux enfants le fromage est davantage consommé le week-end. Comme chez les enfants, les adolescents consomment davantage de viennoiseries et biscuits sucrés, de pizzas et biscuits salés et de charcuterie le week-end. Ils consomment également préférentiellement les soupes et bouillons le week-end. De même, les BRSA et les boissons alcoolisées sont davantage consommées le week-end par les adolescents, au détriment de l’eau du robinet. Comme chez les enfants, les pâtes et autres céréales, les fruits, les légumes, ainsi que les plats composés sont consommés aussi bien en semaine que pendant le week-end.
 
 <!-- p. 150 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 122 / 535 Avril 2017 -->
 
 Tableau 31. Répartition moyenne (% et IC à 95%) des consommations journalières individuelles selon le
@@ -5918,7 +5918,7 @@ type de jour (semaine/week-end), par groupe d’aliments1, pour les enfants de 0
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 151 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 123 / 535 Avril 2017 -->
 
 Tableau 32. Répartition moyenne ((% et IC à 95%)) des consommations journalières individuelles selon
@@ -5977,7 +5977,7 @@ le type de jour (semaine/week-end), par groupe d’aliments1, pour les adolescen
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 152 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 124 / 535 Avril 2017 -->
 
 #### 4.1.9 Répartition des consommations selon le lieu de consommation chez les enfants et adolescents de 0 à 17 ans
@@ -5999,7 +5999,7 @@ Chez les adolescents, les tendances observées sont globalement les mêmes que c
 Comme chez les enfants, les aliments préférentiellement consommés au domicile sont les produits associés au petit déjeuner (boissons chaudes, lait, jus de fruits, céréales du petit déjeuner), ou au dîner (comme les soupes et les œufs ou plats à base d’œufs). Comme chez les enfants, les matières grasses sont plus fréquemment consommées au domicile.
 
 <!-- p. 153 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 125 / 535 Avril 2017 -->
 
 Tableau 33. Répartition moyenne (% et IC à 95%) des consommations journalières individuelles selon le lieu de consommation (à domicile/hors domicile), par groupe d’aliments1, pour les enfants de 0 à 10 ans
@@ -6057,7 +6057,7 @@ Tableau 33. Répartition moyenne (% et IC à 95%) des consommations journalière
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 154 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 126 / 535 Avril 2017 -->
 
 Tableau 34. Répartition moyenne (% et IC à 95%) des consommations journalières individuelles selon le
@@ -6118,7 +6118,7 @@ adolescents de 11 à 17 ans
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 155 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 127 / 535 Avril 2017 -->
 
 #### 4.1.10 Répartition des consommations selon les occasions de consommation chez les enfants et adolescents de 0 à 17 ans
@@ -6132,7 +6132,7 @@ Chez les enfants comme chez les adolescents, les consommations de biscuits salé
 Les autres aliments (féculents, légumes, viandes, poissons et œufs, produits laitiers, plats composés, etc.) sont plutôt consommés au déjeuner et au dîner. Cependant, certains sont plus caractéristiques du déjeuner comme les viandes et poissons, et d’autres du dîner comme les soupes et bouillons, ou les pizzas et quiches.
 
 <!-- p. 156 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 128 / 535 Avril 2017 -->
 
 Tableau 35. Répartition moyenne (% et IC à 95%) des consommations journalières individuelles selon les occasions de consommation, ajusté sur l’âge, par groupe d’aliments1, pour les enfants de 0 à 10 ans
@@ -6188,7 +6188,7 @@ Tableau 35. Répartition moyenne (% et IC à 95%) des consommations journalière
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 157 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 129 / 535 Avril 2017 -->
 
 Tableau 36. Répartition moyenne (% et IC à 95%) des consommations journalières individuelles selon
@@ -6246,7 +6246,7 @@ pour les adolescents de 11 à 17 ans
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 158 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 130 / 535 Avril 2017 -->
 
 ## 4.2 Consommations alimentaires des adultes de 18 à 79 ans
@@ -6262,7 +6262,7 @@ Plus de trois quarts des adultes consomment du pain raffiné, des fruits, des l�
 [^53]: 53 Les groupes d’aliments regroupés dans la catégorie « autres » contribuent chacun à moins de 1,6% de la quantité totale d’aliments consommés.
 
 <!-- p. 159 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 131 / 535 Avril 2017 -->
 
 Fruits frais et secs
@@ -6354,7 +6354,7 @@ Figure 24. Répartition des quantités consommées de boissons (% de la quantit�
 consommées), chez les adultes de 18 à 79 ans (n=2 121)
 
 <!-- p. 160 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 132 / 535 Avril 2017 -->
 
 Tableau 37. Taux de consommateurs et consommations journalières moyennes par groupe d’aliments,
@@ -6415,7 +6415,7 @@ chez l’ensemble des individus et chez les seuls consommateurs, pour les adulte
 [^1]: 1 Les taux de consommateurs sont calculés sur la base des 2 ou 3 jours de rappels disponibles pour chacun des individus * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 161 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 133 / 535 Avril 2017 -->
 
 #### 4.2.1 Consommations alimentaires des adultes de 18 à 79 ans selon le sexe
@@ -6433,7 +6433,7 @@ Les rations moyennes journalières sont de 2 920 g/j pour les adultes de 18 à 4
 Chez les adultes, l’alimentation est globalement associée à l’âge, avec des tendances similaires pour les taux de consommateurs et les quantités consommées (Tableau 38). Ainsi, les pains et produits de panification sèche raffinés, les œufs et les plats à base d’œufs, le poisson, les abats, les viandes (hors volailles), les légumes, les fruits, le fromage, les soupes et bouillons, ainsi que le sucre et les matières sucrantes, et les matières grasses végétales sont consommés par un plus grand nombre d’adultes de 65 à 79 ans que d’adultes de 18 à 44 ans, et en plus grande quantité. La tendance s’inverse pour les céréales du petit déjeuner et barres céréalières, les pâtes et autres céréales raffinées, les viennoiseries, pâtisseries, gâteaux et biscuits sucrés, les entremets et crèmes desserts, la confiserie et le chocolat, les plats à base de féculents ainsi que les sandwichs, pizzas, tartes, pâtisseries et biscuits salés qui sont davantage consommés par les jeunes adultes, et en plus grande quantité. Concernant les boissons, les adultes de 18 à 44 ans sont plus nombreux à consommer des BRSA, des jus de fruits et de l'eau du robinet, alors qu'ils sont moins nombreux à consommer des boissons chaudes et des boissons alcoolisées par rapport aux adultes de 65 à 79 ans. Le constat est le même en ce qui concerne la contribution de chacun des groupes d’aliments à la ration journalière :
 
 <!-- p. 162 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 134 / 535 Avril 2017 -->
 
 les aliments les plus consommés par les plus âgés contribuent davantage à leur ration alimentaire et inversement.
@@ -6580,7 +6580,7 @@ journalière par groupe d’aliments, selon l’âge, pour les adultes de 18 à 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 136 / 535 Avril 2017 -->
 
 1 Les taux de consommateurs sont calculés sur la base des 2 ou 3 jours de rappels disponibles pour chacun des individus * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Test des différences selon l'âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
@@ -6600,7 +6600,7 @@ En ce qui concerne la contribution de chacun des groupes d’aliments à la rati
 [^54]: 54 Test de tendance sur les groupes présentant une différence significative 55 Test de tendance sur les groupes présentant une différence significative 56 Test de tendance sur les groupes présentant une différence significative
 
 <!-- p. 165 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 137 / 535 Avril 2017 -->
 
 Tableau 39. Taux de consommateurs, consommations journalières moyennes et contribution à la ration journalière par groupe d’aliments, ajusté sur l’âge, selon le niveau d’étude, pour les adultes de 18 à 79
@@ -6795,11 +6795,11 @@ ans (n=2 120)
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 139 / 535 Avril 2017 -->
 
 <!-- p. 168 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 140 / 535 Avril 2017 -->
 
 #### 4.2.4 Consommations alimentaires des adultes de 18 à 79 ans selon la profession et la catégorie socio-professionnelle
@@ -6835,7 +6835,7 @@ Au regard de la ration journalière, seuls les retraités et autres inactifs ont
 [^57]: 57 Analyses ajustées sur l’âge et le sexe de l’individu
 
 <!-- p. 169 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 141 / 535 Avril 2017 -->
 
 #### 4.2.5 Consommations alimentaires des adultes de 18 à 79 ans selon la région
@@ -6871,7 +6871,7 @@ Les adultes résidant dans des agglomérations de plus grandes tailles, et en pa
 [^59]: 59 Test de tendance sur les groupes présentant une différence significative.
 
 <!-- p. 170 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 142 / 535 Avril 2017 -->
 
 -des jus de fruits et légumes : 66% [58%-73%] vs 47% [40%-54%] en milieu rural
@@ -6903,7 +6903,7 @@ S’agissant des boissons, les jus de fruits et légumes sont consommés par un 
 [^61]: 61 Pour rappel, la saison d’automne est définie dans l’étude pour les mois d’octobre, novembre et décembre, et comprend la période de Noël.
 
 <!-- p. 171 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 143 / 535 Avril 2017 -->
 
 Cependant, les résultats sont à mettre au regard de la ration journalière qui varie selon la saison. En effet, celle-ci est plus élevée en été (3 190 g/j) que durant les autres saisons (hiver : 2 782 g/j, automne : 2 856 g/j et printemps : 2 938 g/j). Du point de vue de la contribution de chacun des groupes d’aliments à la ration journalière, les aliments très saisonniers ressortent : les glaces contribuent davantage à la ration alimentaire en été (0,3%) qu’en hiver ou en automne (0,1%), et inversement les soupes et bouillons contribuent davantage à la ration en hiver (4,8%) et en automne (5,6%) qu’en été (1,5%) ou au printemps (2,1%). Les légumes contribuent davantage à la ration alimentaire pendant l’été (5,2%) que pendant l’hiver ou l’automne (4,0-4,2%). Inversement, les fruits contribuent davantage à la ration en automne (5,1%) qu’en été (4,0%), de même que les compotes qui contribuent davantage à la ration au printemps et en automne (0,6%) qu’en été (0,3%). Les plats à base de poisson contribuent davantage à la ration en été et au printemps (0,4%) qu’en hiver (0,1%). S’agissant des boissons, les boissons alcoolisées contribuent davantage à la ration journalière en été (5,4%) qu’en hiver (3,0%), et les jus de fruits et légumes à la ration en hiver (2,9%) qu’en été (2,1%) et en automne (1,9%).
@@ -6913,7 +6913,7 @@ Cependant, les résultats sont à mettre au regard de la ration journalière qui
 Comme chez les enfants et les adolescents, la répartition des consommations entre la semaine et le week-end montre des disparités selon les groupes d’aliments (Tableau 40). La majorité (90%) des adultes disposent d’un recueil des consommations alimentaires sur 2 jours de semaine et 1 jour de week-end. Pour rappel, une pondération a été effectuée afin assurer la représentativité des consommations sur la semaine (cf. 2.6.4.1, p.73). En moyenne, la ration alimentaire totale est du même ordre de grandeur le week-end (2 924 g/j [2 836-3 012]) qu’en semaine (2 948 g/j [2 884-3 013]), ce qui explique que la répartition globale de la ration soit environ de 5/7 pour la semaine et 2/7 pour le week-end. Le pain, les pâtes et autres céréales, les fruits, les légumes, les yaourts, le lait, le poisson, les eaux et les boissons chaudes sont consommés de la même façon en semaine ou en week-end. Comme chez les moins de 18 ans, certains aliments à connotation plus festive (repas de famille, apéritif, etc.) sont davantage consommés le week-end : cela concerne les viennoiseries, les viandes et les poissons (dont les plats), les glaces, les noix et graines oléagineuses, ainsi que les BRSA, les jus de fruits et les boissons alcoolisées.
 
 <!-- p. 172 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 144 / 535 Avril 2017 -->
 
 Tableau 40. Répartition moyenne (% et IC à 95%) des consommations journalières individuelles selon le
@@ -6972,7 +6972,7 @@ type de jour (semaine/week-end), par groupe d’aliments1, pour les adultes de 1
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 173 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 145 / 535 Avril 2017 -->
 
 #### 4.2.9 Répartition des consommations selon le lieu de consommation chez les adultes de 18 à 79 ans
@@ -6986,7 +6986,7 @@ Comme chez les enfants et les adolescents, les aliments préférentiellement con
 Les consommations hors domicile concernent principalement les aliments de restauration rapide ou associés à l’apéritif (viennoiseries et biscuits sucrés, sandwichs et pizzas, noix et graines oléagineuses, glaces), mais également les pommes de terre (y compris les plats à base de pommes de terre), les crustacés et mollusques, les plats à base de poisson, les volailles, les entremets et crèmes desserts, ainsi que les confiseries et chocolat. Les eaux (du robinet et conditionnées), les BRSA et les boissons alcoolisées sont également fortement consommées en dehors du domicile.
 
 <!-- p. 174 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 146 / 535 Avril 2017 -->
 
 Tableau 41. Répartition moyenne (% et IC à 95%) des consommations journalières individuelles selon le
@@ -7047,7 +7047,7 @@ ans
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 175 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 147 / 535 Avril 2017 -->
 
 #### 4.2.10 Répartition des consommations selon les occasions de consommation chez les adultes de 18 à 79 ans
@@ -7063,7 +7063,7 @@ Enfin, comme chez les enfants et les adolescents, les autres aliments (féculent
 Les autres collations correspondent essentiellement à des prises liquides, voire à des confiseries.
 
 <!-- p. 176 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 148 / 535 Avril 2017 -->
 
 Tableau 42. Répartition moyenne (% et IC à 95%) des consommations journalières individuelles selon les occasions de consommation, ajusté sur l’âge et le sexe, par groupe d’aliments1, pour les adultes de
@@ -7118,7 +7118,7 @@ Tableau 42. Répartition moyenne (% et IC à 95%) des consommations journalière
 [^1]: 1 Les non consommateurs du groupe d’aliments considéré sont exclus des estimations. * Substituts en termes d’usages et de comportements alimentaires et non en termes d’équivalence nutritionnelle Les cases grisées mettent en évidence les différences significatives par rapport à la ration totale Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 177 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 149 / 535 Avril 2017 -->
 
 ## 4.3 Comparaison à l’étude INCA2
@@ -7136,7 +7136,7 @@ Quel que soit l’âge des individus, les fruits, les légumes, ainsi que les ya
 Quel que soit l’âge, la ration alimentaire est plus élevée chez les sujets de sexe masculin que ceux de sexe féminin. Pour les deux sexes, la ration alimentaire augmente jusqu’à l’âge de 55 ans environ et diminue ensuite chez les plus âgés. Jusqu’à l’âge de 14 ans, les produits céréaliers (pain, pâtes et autres céréales raffinées) occupent une part plus importante dans la ration alimentaire, tout comme les céréales du petit déjeuner, les produits sucrés (viennoiseries et biscuits sucrés, confiseries et chocolat), la viande, les légumes, les pommes de terre, les soupes, les sandwichs et autres pâtisseries salées et les BRSA. A l’inverse, la contribution des yaourts et fromages blancs, ainsi que celle des compotes et fruits au sirop diminue avec l’âge. A partir de 18 ans, les tendances s’inversent pour les céréales du petit déjeuner, les produits sucrés, les sandwichs et pâtisseries salées et les BRSA qui contribuent de moins en moins à la ration alimentaire avec l’âge, alors que les yaourts et fromages blancs sont davantage consommés par les plus âgés. Dès l’adolescence, les femmes consomment davantage de volailles, alors que les hommes consomment préférentiellement les autres types de viandes. A partir de 18 ans, comparativement aux femmes, les hommes mangent davantage de produits céréaliers raffinés (pain, pâtes et autres céréales), fromages, entremets et crèmes desserts, charcuteries, légumineuses, pommes de terre, sandwichs et pâtisseries salées, mais moins de yaourts et fromages blancs, compotes et fruits au sirop et soupes et bouillons. S’agissant des boissons, les adolescents privilégient les BRSA alors que les adolescentes préfèrent les jus de fruits. A l’âge adulte, les hommes consomment davantage de boissons alcoolisées et les femmes davantage de boissons chaudes.
 
 <!-- p. 178 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 150 / 535 Avril 2017 -->
 
 Les viennoiseries et biscuits sucrés, les pizzas, quiches et biscuits salés, la charcuterie, ainsi que les BRSA et les boissons alcoolisées sont préférentiellement consommés le week-end.
@@ -7146,7 +7146,7 @@ Quel que soit l’âge, la charcuterie est moins consommée par les individus vi
 La consommation de fruits et légumes est positivement associée au niveau d’étude (de l’individu ou de son représentant). En revanche, ceux ayant un niveau d’étude supérieur ou égal à Bac+4 consomment deux fois moins de BRSA (hors jus de fruits) que ceux ayant un cursus de niveau primaire ou collège. Les jus de fruits sont quant à eux consommés dans des quantités identiques.
 
 <!-- p. 179 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 151 / 535 Avril 2017 -->
 
 # 5 Apports en énergie, macronutriments, acides gras, vitamines et minéraux
@@ -7166,7 +7166,7 @@ Les résultats sont présentés dans deux tableaux62:
 [^64]: 64 Les apports en sel reflètent principalement le sel contenu intrinsèquement dans les aliments, mais aussi le sel ajouté à table lorsque celui-ci a été déclaré spontanément. Toutefois, le sel ajouté à table n’est que partiellement capté par le recueil des consommations alimentaires, en raison d’oublis fréquents. La contribution du sel de table aux apports apparait à travers le groupe des condiments, herbes, épices et sauces.
 
 <!-- p. 180 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 152 / 535 Avril 2017 -->
 
 Les deux tableaux contiennent les apports quantitatifs absolus et le cas échéant, lorsqu’une différence significative est observée pour l’apport énergétique, les apports relatifs à l’AESA : contribution à l’AESA pour les macronutriments et acides gras et apports pour 100 kcal d’AESA pour les vitamines et minéraux. Le calcul des contributions est fait au niveau individuel, puis les indicateurs de moyennes sont calculés.
@@ -7196,7 +7196,7 @@ Au sein des lipides, les AGS sont prédominants (25 g/j, soit 50% du total des a
 [^65]: 65 Compte-tenu de la valeur quasiment nulle des apports en alcool chez les enfants de 0 à 10 ans, ce nutriment ne figure pas dans les tableaux croisés avec les différentes variables socio-démographiques, ni dans le tableau des groupes d’aliments vecteurs en Annexe 14.
 
 <!-- p. 181 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 153 / 535 Avril 2017 -->
 
 Tableau 43. Apports journaliers moyens en énergie, macronutriments et acides gras,
@@ -7245,7 +7245,7 @@ Figure 25. Contribution des macronutriments à l’Apport Energétique Sans Alco
 chez les enfants de 0 à 10 ans (n=1 025)
 
 <!-- p. 182 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 154 / 535 Avril 2017 -->
 
 L’apport en calcium des enfants de moins de 11 ans s’élève à 830 mg/j et celui en magnésium à 206 mg/j. L’apport en sodium de 1 777 mg/j équivaut à 4,4 g de sel par jour. Concernant les vitamines, les apports en vitamine C s’élèvent à 75 mg/j et ceux en vitamine D à 6 µg/j.
@@ -7285,7 +7285,7 @@ Au sein des lipides consommés, la part respective des AGS, AGMI et AGPI dans le
 [^66]: 66 Compte-tenu de la valeur très faible des apports en alcool chez les adolescents de 15 à 17 ans, ce nutriment ne figure pas dans les tableaux croisés avec les différentes variables socio-démographiques, ni dans le tableau des groupes d’aliments vecteurs en Annexe 14.
 
 <!-- p. 183 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 155 / 535 Avril 2017 -->
 
 Tableau 45. Apports journaliers moyens en énergie, macronutriments et acides gras,
@@ -7334,7 +7334,7 @@ Figure 26. Contribution des macronutriments à l’Apport Energétique Sans Alco
 chez les adolescents de 11 à 17 ans (n=949)
 
 <!-- p. 184 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 156 / 535 Avril 2017 -->
 
 Concernant les apports en minéraux, les quantités relevées sont plus élevées chez les adolescents que chez les enfants (Tableau 46) : par exemple, l’apport en potassium est de 2 679 mg/j (vs 2 124 mg/j chez les enfants), celui en iode de 135 µg/j (vs 116 µg/j) et les apports en sel sont de 6,5 g/j (vs 4,4 g/j). Pour les vitamines, l’apport en vitamine C est de 85 g/j et en vitamine K2 de 14 µg/j.
@@ -7370,7 +7370,7 @@ chez les adolescents de 11 à 17 ans (n=949)
 Les apports nutritionnels varient selon le sexe chez les enfants de 0 à 10 ans : des différences d’apport significatives sont observées pour l’énergie, les glucides, les protéines, les fibres et l’eau. Ces différences s’expliquent par une ration journalière plus élevée chez les garçons (1 746 g/j) comparativement aux filles (1 628 g/j). Ainsi, l’apport énergétique des garçons (1 573 kcal/j) dépasse d’environ 10% (soit près de 150 kcal) celui des filles (1 432 kcal/j). Les apports en glucides et en protéines chez les garçons sont respectivement supérieurs de 13% et 9% à ceux des filles (Tableau 47). Ces résultats sont cohérents avec le fait que le pain et les produits de panification sèche raffinés, les viennoiseries, pâtisseries, gâteaux et biscuits sucrés, les laits, yaourts et fromages blancs et les plats à base de féculents sont consommés en quantité plus importante chez les garçons que chez les filles. Les apports quantitatifs en lipides ne sont pas différents entre les garçons et les filles. Des différences significatives sont observées pour certains acides gras comme l’acide palmitique, l’acide butyrique, l’acide linoléique avec un apport plus important chez les garçons. Toutefois, ramenés à l’AESA, les différences d’apport en macronutriments entre garçons et filles s’estompent.
 
 <!-- p. 185 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 157 / 535 Avril 2017 -->
 
 Tableau 47. Apports journaliers moyens en énergie, macronutriments et acides gras et contribution à
@@ -7439,7 +7439,7 @@ l’AESA, selon le sexe chez les enfants de 0 à 10 ans (n=1 025)
 Test des différences selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001). 1 Des écarts peuvent être observés pour les glucides disponibles et pour les lipides entre la somme des constituants détaillés dans le tableau et la valeur du constituant total, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 186 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 158 / 535 Avril 2017 -->
 
 A l’exception du zinc, les apports en minéraux sont plus élevés chez les garçons que chez les filles. Concernant les vitamines, les apports en vitamines B (à l’exception de la vitamine B12) sont également plus élevés chez les garçons, mais ce n’est pas le cas pour les autres vitamines (Rétinol, Béta-carotène, C, D, E, K2). Toutefois, rapportés à l’AESA, il n’y a plus aucune différence d’apports en vitamines et minéraux entre les garçons et les filles de 0 à 10 ans.
@@ -7506,7 +7506,7 @@ chez les enfants de 0 à 10 ans (n=1 025)
 Test des différences selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001). 1 Comme recommandé par l’EFSA, la vitamine B3 est exprimée en équivalent niacine cf p 151 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 187 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 159 / 535 Avril 2017 -->
 
 #### 5.1.2.2 Apports nutritionnels des adolescents de 11 à 17 ans selon le sexe
@@ -7522,7 +7522,7 @@ Cependant, la contribution des glucides, protéines, lipides et acides gras indi
 Comme chez les enfants, les différences d’apports entre adolescents et adolescentes sont plus marquées pour les minéraux que pour les vitamines (Tableau 50). Les apports en minéraux sont globalement plus élevés chez les garçons que chez les filles, à l’exception des apports en potassium qui sont équivalents entre les deux sexes. Cependant, lorsque les apports sont ramenés à 100 kcal, les filles ont des apports plus élevés que les garçons en magnésium, potassium et sélénium. Concernant les vitamines, des apports quantitatifs plus élevés sont constatés chez les garçons pour les vitamines B1, B2, B5, B6, B12 et pour le rétinol. En revanche, les apports absolus en béta-carotène, vitamines B3, B9, C, D, E, K2 ne diffèrent pas selon le sexe. Lorsque les apports en vitamines sont rapportés à 100 kcal, ceux des filles sont plus élevés que ceux des garçons pour le béta-carotène et les vitamines B3, B9 et C.
 
 <!-- p. 188 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 160 / 535 Avril 2017 -->
 
 Tableau 49. Apports journaliers moyens en énergie, macronutriments et acides gras et contribution à
@@ -7591,7 +7591,7 @@ l’AESA, selon le sexe, chez les adolescents de 11 à 17 ans (n=949)
 Test des différences selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001). 1 Des écarts peuvent être observés pour les glucides disponibles et pour les lipides entre la somme des constituants détaillés dans le tableau et la valeur du constituant total, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 189 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 161 / 535 Avril 2017 -->
 
 Tableau 50. Apports journaliers moyens en vitamines et minéraux, selon le sexe
@@ -7656,7 +7656,7 @@ chez les adolescents de 11 à 17 ans (n=949)
 Test des différences selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001). 1 Comme recommandé par l’EFSA, la vitamine B3 est exprimée en équivalent niacine, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 190 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 162 / 535 Avril 2017 -->
 
 #### 5.1.3 Apports nutritionnels des enfants de 0 à 10 ans et adolescents de 11 à 17 ans selon l’âge
@@ -7668,7 +7668,7 @@ Tout comme la ration journalière, les apports énergétiques augmentent forteme
 Les apports nutritionnels croisés selon l’âge et le sexe chez les enfants sont présentés en Annexe 12 du rapport.
 
 <!-- p. 191 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 163 / 535 Avril 2017 -->
 
 Tableau 51. Apports journaliers moyens en énergie, macronutriments et acides gras, selon l’âge,
@@ -7789,7 +7789,7 @@ chez les enfants de 0 à 10 ans (n=1 025)
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 164 / 535 Avril 2017 -->
 
 Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001). 1 Des écarts peuvent être observés pour les glucides disponibles et pour les lipides entre la somme des constituants détaillés dans le tableau et la valeur du constituant total, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
@@ -7854,7 +7854,7 @@ Tableau 52. Apports journaliers moyens en minéraux, selon l’âge, chez les en
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 165 / 535 Avril 2017 -->
 
 Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001). Source : Etude INCA3 (2014-2015), traitement Anses
@@ -7923,7 +7923,7 @@ chez les enfants de 0 à 10 ans (n=1 025)
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 166 / 535 Avril 2017 -->
 
 Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001). 1 Comme recommandé par l’EFSA, la vitamine B3 est exprimée en équivalent niacine, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
@@ -7933,7 +7933,7 @@ Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<
 Peu de différences sont observées avec l’âge chez les adolescents en termes d’apports nutritionnels, alors que la ration totale des adolescents de 15 à 17 ans est quantitativement plus importante (2 252 g/j) que celle des adolescents de 11 à 14 ans (2 077 g/j). Les apports en énergie, glucides, protéines ne sont pas différents entre les adolescents de 11 à 14 ans et de 15 à 17 ans (Annexe 11). En revanche, les apports lipidiques sont un peu plus élevés chez les adolescents de 11 à 14 ans (76 g/j) comparativement aux adolescents de 15 à 17 ans (66 g/j) ; il en est de même pour la quasi-totalité des acides gras qui les composent. Les adolescents de 15 à 17 ans ont des apports hydriques plus élevés que ceux de 11 à 14 ans. Les lipides contribuent plus à l’AESA des adolescents de 11 à 14 ans par rapport à ceux de 15 à 17 ans (33% vs 31%) alors que la tendance est inversée pour les protéines (15% vs 17%) (Figure 27).
 
 <!-- p. 195 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 167 / 535 Avril 2017 -->
 
 Autres : fibres et acides organiques Source : Etude INCA3 (2014-2015), traitement Anses
@@ -7963,7 +7963,7 @@ Alors que la ration journalière est positivement associée au niveau d’étude
 [^67]: 67 Test de tendance pour les nutriments présentant une différence significative avec le niveau d’étude du représentant
 
 <!-- p. 196 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 168 / 535 Avril 2017 -->
 
 La contribution des protéines à l’AESA baisse légèrement lorsque le niveau d’étude du représentant augmente et celle des glucides varie en sens inverse, la contribution des lipides restant stable.
@@ -7987,7 +7987,7 @@ Les apports en fibres et en manganèse sont plus élevés chez les enfants dans 
 Les apports en EPA et DHA des enfants sont plus élevés en Ile-de-France (près de 200 mg/j au total) que dans le Nord-Est (environ 100 mg/j). Pour les adolescents, les apports en DHA sont plus élevés dans le Sud-Est (180 mg/j) que dans le Sud-Ouest (97 mg/j).
 
 <!-- p. 197 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 169 / 535 Avril 2017 -->
 
 Concernant les vitamines, les apports en vitamine B2 des adolescents sont plus élevés en Ile-de-France (1,9 mg/j) que dans le Nord-Ouest (1,5 mg/j), les apports en vitamine B1 dans l’Ouest (1,3 mg/j dans le Nord-Ouest et dans le Sud-Ouest) que dans le Nord-Est (1,1 mg/j) et les apports en vitamine B5 dans le Nord-Ouest (5,9 mg/j) que dans le Nord-Est (5,3 mg/j).
@@ -8021,7 +8021,7 @@ Chez les adolescents, la répartition des apports énergétiques est de 71% [70%
 Concernant les apports en vitamines et minéraux, ils sont tous répartis de la même façon que l’apport énergétique avec de 28 à 31% des apports le week-end.
 
 <!-- p. 198 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 170 / 535 Avril 2017 -->
 
 #### 5.1.10 Répartition des apports nutritionnels selon le lieu de consommation chez les enfants de 0 à 10 ans et adolescents de 11 à 17 ans
@@ -8048,7 +8048,7 @@ Les cases grisées mettent en évidence les différences significatives par rapp
 Chez les adolescents, la part de l’AET consommée hors du domicile (22% [20%-25%]) est légèrement plus faible que celle observée chez les enfants. La répartition entre hors domicile et domicile correspond exactement à celle observée pour la ration alimentaire dans cette population. Comme chez les enfants, la répartition des apports en macronutriments chez les adolescents suit celle de l’AET.
 
 <!-- p. 199 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 171 / 535 Avril 2017 -->
 
 Pour les mêmes raisons que chez les enfants (consommation de lait et produits laitiers), la part de la consommation à domicile des vitamines B2, B5, D ainsi que du calcium et de l’iode est plus élevée que la part de la consommation à domicile de l’AET (Tableau 55).
@@ -8079,7 +8079,7 @@ Les apports énergétiques totaux des enfants se répartissent de façon assez h
 Les macronutriments ne se répartissent pas tout à fait de la même façon que l’AET sur la journée et cela est lié à la nature des aliments consommés sur chacun des repas. Ainsi, les glucides sont proportionnellement plus consommés lors des petits-déjeuners et des goûters des enfants (respectivement 23% et 21% de l’apport total en glucides), en lien avec des consommations plus élevées de pains, céréales de petit-déjeuner, sucres et matières sucrantes (au petit-déjeuner) et de viennoiseries et jus de fruits (au petit-déjeuner et au goûter). De manière encore plus marquée, les petits-déjeuners et les goûters contribuent ensemble à plus de la moitié (respectivement 27% et 25%) des apports en sucres de la journée.
 
 <!-- p. 200 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 172 / 535 Avril 2017 -->
 
 Les protéines et les lipides sont à l’inverse davantage consommés au cours des déjeuners et dîners : ces deux repas contribuent ensemble à plus des deux-tiers des apports protéiques (37% au déjeuner et 31% au dîner) et chacun à environ 30% des apports lipidiques.
@@ -8120,7 +8120,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Le petit-déjeuner contribue plus aux apports en calcium, iode, fer, magnésium, phosphore, potassium ainsi qu’en vitamines B1, B2, B5, B9, B12, C, D et rétinol (22 à 32% de l’apport journalier) qu’il ne le fait pour l’énergie (20%) (Tableau 57). Ces apports sont à mettre en regard avec les consommations plus importantes de pain et produits de panification sèche raffinés, viennoiseries, boissons chaudes, lait et céréales de petit-déjeuner (majoritairement enrichies en vitamines et minéraux) observées sur le petit-déjeuner.
 
 <!-- p. 201 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 173 / 535 Avril 2017 -->
 
 Les autres minéraux (sodium, zinc, sélénium) et vitamines (B3, B6, et béta-carotène) présentent des apports proportionnellement plus élevés au déjeuner et au dîner. En effet, les aliments vecteurs de ces nutriments sont davantage consommés durant ces repas : les légumes pour le béta-carotène, les viandes et les volailles pour les vitamines B3 et B6, les viandes pour le zinc, le poisson pour le sélénium. Enfin, les apports en cuivre et en vitamine K2 sont eux plus élevés seulement au déjeuner.
@@ -8145,7 +8145,7 @@ La répartition des apports énergétiques totaux au cours de la journée chez l
 La plupart des observations relevées chez les enfants concernant la répartition des macronutriments sur la journée se retrouvent également chez les adolescents.
 
 <!-- p. 202 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 174 / 535 Avril 2017 -->
 
 Tableau 58. Répartition moyenne (% et IC à 95%) des apports journaliers individuels en énergie,
@@ -8176,7 +8176,7 @@ Les cases grisées mettent en évidence les différences significatives par rapp
 Les différences de répartition des apports en vitamines et minéraux sur la journée par rapport à celle de l’énergie observées chez les enfants sont également retrouvées chez les adolescents : les apports en calcium, iode, fer, magnésium, potassium et vitamines B1, B2, B5, B9, B12, C, D et rétinol sont proportionnellement plus importants au petit-déjeuner (22 à 32%) que ne sont les apports énergétiques sur ce repas (19%). Par ailleurs, les apports en sodium, zinc, sélénium et vitamines B3, B6, B12, K2 et béta-carotène sont proportionnellement plus importants au déjeuner (35 à 42%) que ne sont les apports énergétiques sur ce repas (33% pour l’AET).
 
 <!-- p. 203 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 175 / 535 Avril 2017 -->
 
 Tableau 59. Répartition moyenne (% et IC à 95%) des apports journaliers individuels en vitamines et minéraux, selon les occasions de consommation, ajustée sur l’âge, chez les adolescents de 11 à 17 ans
@@ -8203,7 +8203,7 @@ Ce focus est fait après avoir effectué quelques regroupements dans la nomencla
 • Les produits laitiers : laits, yaourts et fromages blancs, fromages, laits et boissons infantiles, ainsi que les boissons chaudes (ce dernier groupe étant inclus pour les enfants et adolescents mais pas pour les adultes) • Les fruits et légumes et aliments à base de fruits et légumes : légumes, fruits frais et secs, compotes et fruits au sirop, jus de fruits et de légumes, plats à base de légumes, soupes et bouillons. • Les Viande-Poissons-Œufs (VPO) et aliments à base de VPO : œufs et plats à base d’œufs, viandes (hors volailles), volailles, charcuterie, poissons, crustacés et mollusques, abats, plats à base de viandes, plats à base de poissons
 
 <!-- p. 204 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 176 / 535 Avril 2017 -->
 
 • Les produits céréaliers : pain et panification sèche raffinés et complets ou semi-complets, pâtes, riz, blé et autres céréales raffinées ou complètes et semi-complètes, céréales pour petit déjeuner et barres céréalières
@@ -8235,7 +8235,7 @@ Deux types d’aliments sont des vecteurs majeurs de fibres chez les enfants : d
 Cinq groupes contribuant chacun à au moins 5% des apports totalisent ensemble 72% de l’apport lipidique total. Il s’agit des produits laitiers (21%), des viennoiseries, pâtisseries, gâteaux et biscuits sucrés (20%), des VPO et aliments à base de VPO (19%). Les sandwichs, pizzas, tartes, pâtisseries et biscuits salés, et la confiserie et le chocolat contribuent quant à eux respectivement à 6,7% et 5,6% des apports lipidiques.
 
 <!-- p. 205 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 177 / 535 Avril 2017 -->
 
 Ces cinq mêmes groupes sont également les principaux contributeurs en AGS pour les enfants et dans des ordres de grandeur assez proches, sauf les produits laitiers qui y contribuent un peu plus (29%) et les VPO un peu moins (15%). Les matières grasses animales contribuent également aux apports en AGS pour 7%. Au total, ces six groupes contribuent à 83% des apports en AGS.
@@ -8263,7 +8263,7 @@ Les produits laitiers constituent le premier vecteur des apports en vitamine D a
 Les fruits et légumes et aliments à base de fruits et de légumes sont le premier vecteur de vitamine B9 (27%, dont 8,3% pour les légumes, 7,6% pour les jus de fruits et de légumes, et 5,7% pour les fruits). Les produits laitiers contribuent aussi à plus du quart (26%) des apports en vitamine B9. Viennent ensuite les produits céréaliers (13%) et les viennoiseries, pâtisseries, gâteaux et biscuits sucrés (10%).
 
 <!-- p. 206 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 178 / 535 Avril 2017 -->
 
 Les produits laitiers et les VPO sont les deux principaux vecteurs de vitamine B12 (avec respectivement 39% et 38% des apports). Les contributions détaillées des produits laitiers sont de 11% pour les laits, 10% pour les boissons chaudes 6,6% pour les yaourts et fromages blancs ainsi que 5,2% pour les fromages.
@@ -8293,7 +8293,7 @@ Comme chez les enfants, les produits céréaliers avec 27% et les fruits et lég
 Chez les adolescents, les VPO et aliments à base de VPO constituent le premier groupe contribuant à l’apport lipidique avec 21% (dont 5,9% pour la viande et 5,6% pour la charcuterie). Les viennoiseries, pâtisseries, gâteaux et biscuits sucrés arrivent en deuxième position avec 18%. Les autres principaux groupes contribuant aux apports totaux en lipides sont les produits laitiers avec
 
 <!-- p. 207 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 179 / 535 Avril 2017 -->
 
 15% (dont 6,5% pour les fromages), les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (11%) et les confiseries et chocolat (6,8%).
@@ -8323,7 +8323,7 @@ Les produits laitiers contribuent à 40% des apports en vitamine D des adolescen
 Les produits laitiers sont aussi parmi les premiers contributeurs de vitamine B12 chez les adolescents (28% au total, dont 12% pour le lait, 7,3% pour les boissons chaudes, 5,0% pour les fromages et pour les yaourts et fromages blancs). Mais le premier contributeur de la vitamine B12 est le groupe des VPO avec 43% (dont 16% pour la viande (hors volaille) et 10% pour le poisson). Les produits céréaliers et les sandwichs, pizzas, tartes, pâtisseries et biscuits salés contribuent respectivement à 8,2% et 6,9% de la consommation de vitamine B12.
 
 <!-- p. 208 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 180 / 535 Avril 2017 -->
 
 Les fruits et légumes sont le premier vecteur des apports en vitamine B9 avec 27%. Les produits céréaliers apportent quant à eux 19% de la vitamine B9. Viennent ensuite les produits laitiers (15%), viennoiseries, pâtisseries, gâteaux et biscuits sucrés (10%), suivis par les VPO et les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (environ 7% chacun).
@@ -8341,7 +8341,7 @@ Au sein des lipides consommés, les AGS sont prédominants (32 g/j, soit 48% du 
 L’apport moyen en alcool (12 g/j) représente 4,1% de l’AET chez les adultes.
 
 <!-- p. 209 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 181 / 535 Avril 2017 -->
 
 Tableau 60. Apports journaliers moyens en énergie, macronutriments et acides gras,
@@ -8406,7 +8406,7 @@ Figure 29. Contribution des macronutriments à l’Apport Energétique Sans Alco
 chez les adultes de 18 à 79 ans (n=2 121)
 
 <!-- p. 210 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 182 / 535 Avril 2017 -->
 
 Concernant les minéraux, l’apport en calcium est de 929 mg/j, et l’apport en fer et en zinc d’environ 10 mg/j. Les apports en sodium s’élèvent à 3 181 mg/j, ce qui équivaut à 8 g de sel par jour. Concernant les vitamines, l’apport moyen en vitamine C se situe à 90 mg/j et celui de la vitamine E à près de 10 mg/j.
@@ -8444,7 +8444,7 @@ Toutefois, rapportés à l’AESA, les consommations de macronutriments sont qua
 Les apports absolus en alcool sont près de quatre fois plus élevés chez les hommes que chez les femmes. La contribution de l’alcool à l’AET représente 5,1% chez les hommes contre seulement 2,0% chez les femmes (soit deux fois et demie de plus).
 
 <!-- p. 211 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 183 / 535 Avril 2017 -->
 
 Tableau 62. Apports journaliers moyens en énergie, macronutriments et acides gras, selon le sexe
@@ -8517,7 +8517,7 @@ Test des différences selon le sexe : ns (non significatif), * (p<0,05), ** (p<0
 A l’exception du béta-carotène, les apports en vitamines sont également nettement supérieurs chez les hommes que chez les femmes (Tableau 63). Toutefois, ces différences sont réduites ou disparaissent lorsque les apports vitaminiques sont rapportés à l’AESA. Pour les vitamines C et B9 ainsi que pour le béta-carotène, on observe même un apport pour 100 kcal supérieur chez les femmes. Le même constat peut être fait concernant les apports en minéraux : les apports sont nettement supérieurs chez les hommes et sont proches lorsqu’ils sont rapportés à l’AESA, avec des quantités pour 100 kcal plus importantes chez les femmes que chez les hommes pour l’iode, le sélénium, le calcium et le potassium.
 
 <!-- p. 212 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 184 / 535 Avril 2017 -->
 
 Tableau 63. Apports journaliers moyens en vitamines et minéraux, selon le sexe
@@ -8582,7 +8582,7 @@ chez les adultes de 18 à 79 ans (n=2 121)
 Test des différences selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 1 Comme recommandé par l’EFSA, la vitamine B3 est exprimée en équivalent niacine, cf p 151 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 213 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 185 / 535 Avril 2017 -->
 
 #### 5.2.2 Apports nutritionnels des adultes de 18 à 79 ans selon l’âge
@@ -8689,17 +8689,17 @@ chez les adultes de 18 à 79 ans (n=2 121)
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 186 / 535 Avril 2017 -->
 
 <!-- p. 213 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 185 / 535 Avril 2017 -->
 
 [^68]: 68 Test de tendance selon l’âge sur les différents nutriments
 
 <!-- p. 214 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 186 / 535 Avril 2017 -->
 
 Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 1 Des écarts peuvent être observés pour les glucides disponibles et pour les lipides entre la somme des constituants détaillés dans le tableau et la valeur du constituant total, cf. p 151 2 La contribution de l’alcool est exprimée en % de l’AET et non en % de l’AESA Source : Etude INCA3 (2014-2015), traitement Anses
@@ -8707,7 +8707,7 @@ Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<
 Les apports minéraux et vitaminiques varient aussi avec les classes d’âge : ils sont plus faibles pour le magnésium, le phosphore, le calcium, le fer, et le zinc et plus forts pour le béta-carotène et la vitamine C pour les plus âgés (Tableau 65). La comparaison des apports relatifs à l’AESA révèle une meilleure densité nutritionnelle chez les plus âgés pour le rétinol, le béta-carotène, la vitamine C et la vitamine B9 et pour le phosphore, le potassium, le sélénium et l’iode.
 
 <!-- p. 215 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 187 / 535 Avril 2017 -->
 
 Tableau 65. Apports journaliers moyens en vitamines et minéraux, selon l’âge,
@@ -8795,7 +8795,7 @@ chez les adultes de 18 à 79 ans (n=2 121)
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 188 / 535 Avril 2017 -->
 
 Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 1 Comme recommandé par l’EFSA, la vitamine B3 est exprimée en équivalent niacine, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
@@ -8813,7 +8813,7 @@ Les apports en fibres sont positivement associés au niveau d’étude, ce qui e
 En termes de contribution à l’AESA, il n’y pas de différences significatives de la répartition entre les macronutriments selon le niveau d’étude.
 
 <!-- p. 217 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 189 / 535 Avril 2017 -->
 
 Tableau 66. Apports journaliers moyens en énergie, macronutriments et acides gras, ajustés sur l’âge,
@@ -8854,7 +8854,7 @@ L’apport en alcool le plus élevé est observé chez les cadres (13 g/j), ce q
 [^70]: 70 Analyses ajustées sur l’âge et le sexe de l’individu
 
 <!-- p. 218 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 190 / 535 Avril 2017 -->
 
 Quelques vitamines et minéraux sont également sensibles à la PCS. Ainsi, les apports en vitamine C et béta-carotène des cadres (respectivement 106 mg/j et 3 090 µg/j) sont supérieurs à ceux des ouvriers (respectivement 84 mg/j et 2 348 µg/j), ce qui est cohérent avec leur consommation plus importante de fruits et jus de fruits et légumes. Les cadres ont également des apports en vitamine D supérieurs à ceux des artisans et professions intermédiaires (3,4 µg/j vs 2,7 et 2,9 µg/j).Enfin, les cadres se distinguent aussi par des apports plus élevés en magnésium, potassium et manganèse par comparaison aux apports en ces trois minéraux des retraités et autres inactifs.
@@ -8876,7 +8876,7 @@ Les apports absolus en fibres sont les plus élevés chez les adultes vivant en 
 Toutefois, la contribution des différents macronutriments à l’AESA ne varie pas selon la catégorie de taille d’agglomération à l’exception des AGS (collectivement et individuellement) pour lesquels les apports sont moins élevés en dans l’agglomération parisienne qu’en milieu rural ou dans les petites agglomérations de moins de 20 000 habitants, rapportés à l’énergie et en absolu.
 
 <!-- p. 219 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 191 / 535 Avril 2017 -->
 
 Tableau 67. Apports journaliers moyens en énergie, macronutriments et acides gras, ajustés sur l’âge,
@@ -9030,7 +9030,7 @@ selon la taille d’agglomération chez les adultes de 18 à 79 ans (n=2 121)
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 193 / 535 Avril 2017 -->
 
 Test des différences selon la taille d’agglomération : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 1 Des écarts peuvent être observés pour les glucides disponibles et pour les lipides entre la somme des constituants détaillés dans le tableau et la valeur du constituant total, cf. p 151 2 La contribution de l’alcool est exprimée en % de l’AET et non en % de l’AESA Source : Etude INCA3 (2014-2015), traitement Anses
@@ -9038,7 +9038,7 @@ Test des différences selon la taille d’agglomération : ns (non significatif)
 Globalement, la consommation minérale et vitaminique est plus importante en milieu rural que dans les petites ou grosses agglomérations à quelques exceptions près (le manganèse, le sélénium, l’iode, le béta-carotène et les vitamines C, E, K2 et B12). Toutefois, la plupart de ces différences disparaissent lorsque l’on rapporte les apports à 100 kcal, sauf pour le sodium et le rétinol.
 
 <!-- p. 222 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 194 / 535 Avril 2017 -->
 
 Tableau 68. Apports journaliers moyens en minéraux, ajustés sur l’âge, selon la taille d’agglomération,
@@ -9114,7 +9114,7 @@ chez les adultes de 18 à 79 ans (n=2 121)
 Test des différences selon la taille d’agglomération : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 223 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 195 / 535 Avril 2017 -->
 
 Tableau 69. Apports journaliers moyens en vitamines, ajustés sur l’âge, selon la taille d’agglomération,
@@ -9195,7 +9195,7 @@ chez les adultes de 18 à 79 ans (n=2 121)
 Test des différences selon la taille d’agglomération : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 1 Comme recommandé par l’EFSA, la vitamine B3 est exprimée en équivalent niacine, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 224 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 196 / 535 Avril 2017 -->
 
 #### 5.2.7 Apports nutritionnels des adultes de 18 à 79 ans selon la saison
@@ -9244,13 +9244,13 @@ l’AESA, ajustés sur le sexe, selon la saison, chez les adultes de 18 à 79 an
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 197 / 535 Avril 2017 -->
 
 Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 1 Des écarts peuvent être observés pour les glucides disponibles et pour les lipides entre la somme des constituants détaillés dans le tableau et la valeur du constituant total, cf. p 151 2 La contribution de l’alcool est exprimée en % de l’AET et non en % de l’AESA Source : Etude INCA3 (2014-2015), traitement Anses Peu de différences sont observées en fonction de la saison pour les apports vitaminiques et minéraux, a fortiori lorsque les apports sont exprimés pour 100 kcal.
 
 <!-- p. 226 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 198 / 535 Avril 2017 -->
 
 Tableau 71. Apports journaliers moyens en minéraux, ajustés sur le sexe, selon la saison,
@@ -9278,7 +9278,7 @@ chez les adultes de 18 à 79 ans (n=2 121)
 Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 227 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 199 / 535 Avril 2017 -->
 
 Tableau 72. Apports journaliers moyens en vitamines, ajustés sur le sexe, selon la saison,
@@ -9351,7 +9351,7 @@ La répartition de l’AET entre la semaine et le week-end est de 70,5% [69,6%-7
 [^1]: 1 Comme recommandé par l’EFSA, la vitamine B3 est exprimée en équivalent niacine, cf. p 151 Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001)
 
 <!-- p. 228 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 200 / 535 Avril 2017 -->
 
 Concernant les apports en minéraux et vitamines, ils sont répartis à proportion de l’AET entre les jours de semaine et de week-end, à l’exception de la vitamine K2 dont l’apport est un peu plus élevé (33% [32%-35%]) le week-end.
@@ -9373,7 +9373,7 @@ Les protéines sont apportées en grande majorité par le déjeuner (44%) et par
 La répartition des apports hydriques sur la journée est différente de celle observée pour l’AET, en raison des prises hydriques importantes en dehors des repas : 16% au petit-déjeuner, 27% au déjeuner, 27% au dîner, 3% au goûter, 3% aux apéritifs et 23% sur les autres collations de la journée. Pour l’alcool, la part des apports venant des apéritifs (avant le déjeuner ou le dîner) est de 23%, corroborant la consommation de boissons alcoolisées plus élevée sur ces occasions-là.
 
 <!-- p. 229 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 201 / 535 Avril 2017 -->
 
 <!-- tableau id=p229-t098 pages=229 -->
@@ -9403,7 +9403,7 @@ Ainsi, les aliments tels que le pain et les boissons chaudes préférentiellemen
 Les goûters ont une faible densité nutritionnelle : à l’exception du manganèse, les apports de chacun des vitamines et minéraux à ce repas représentent entre 2 et 3%, alors qu’ils constituent 4,0% de l’AET total.
 
 <!-- p. 230 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 202 / 535 Avril 2017 -->
 
 Tableau 74. Répartition moyenne (% et IC à 95%) des apports journaliers individuels en vitamines et
@@ -9434,7 +9434,7 @@ Les principaux groupes d’aliments contribuant aux apports énergétiques totau
 Comme chez les enfants et adolescents, les VPO et aliments à base de VPO sont le premier contributeur de protéines (41% au total, dont 15% pour les viandes, 8,2% pour les volailles, 6,1% pour les charcuteries et 5,8% pour les poissons). Les produits céréaliers et les produits laitiers contribuent chacun à 15% des apports. Les principaux autres groupes vecteurs de protéines sont les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (7,6%) et les fruits et légumes et aliments à base de fruits et légumes. Ces groupes contribuent au total à environ 85% de l’apport protéique.
 
 <!-- p. 231 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 203 / 535 Avril 2017 -->
 
 ▪ Groupes d’aliments vecteurs des glucides et sucres
@@ -9464,7 +9464,7 @@ Les produits laitiers (hors boissons chaudes) contribuent à 38% de l’apport t
 Chez les adultes, les produits céréaliers sont le premier vecteur de sel (24%) suivis par les VPO et aliments à base de VPO (16%) et les fruits et légumes et aliments à base de fruits et légumes (16%, particulièrement les soupes et bouillons avec 9,2%). Les condiments, herbes, épices et sauces contribuent à 12% des apports en sel, les sandwichs, pizzas, tartes, pâtisseries et biscuits salés à
 
 <!-- p. 232 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 204 / 535 Avril 2017 -->
 
 10% et les produits laitiers à 7,8% (dont les fromages à 5,5%). L’ensemble de ces groupes contribuent au total à 86% des apports en sel chez les adultes.
@@ -9492,7 +9492,7 @@ Toutefois, en adéquation avec le constat réalisé sur l’évolution des conso
 Ces tendances devront être confrontées aux résultats des études ENNS (2006-2007) et Esteban (2014-2016) réalisées par Santé Publique France avec une méthode de recueil des consommations alimentaires identique.
 
 <!-- p. 233 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 205 / 535 Avril 2017 -->
 
 L’apport énergétique total (AET) suit globalement les mêmes variations selon l’âge que la ration alimentaire. Il s’élève à 1 504 kcal/j chez les enfants de 0 à 10 ans, 1 974 kcal/j chez les adolescents de 11 à 17 ans et à 2 144 kcal/j chez les adultes. L’AET augmente progressivement de 0 à 11 mois à 18 à 44 ans pour atteindre 2 200 kcal/j, puis diminue notamment chez 65 à 79 ans avec 1 900 kcal/j. L’AET des individus de sexe masculin est supérieur à celui des individus de sexe féminin d’environ 10% chez les enfants, 17% chez les adolescents et 38% chez les adultes.
@@ -9514,7 +9514,7 @@ La répartition de l’AET sur les différents repas de la journée diffère ent
 Environ un quart de l’AET des enfants et 22% de celui des adolescents et adultes provient de la consommation alimentaire effectuée hors-domicile.
 
 <!-- p. 234 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 206 / 535 Avril 2017 -->
 
 Les quatre grandes catégories d’aliments que sont les produits céréaliers, les produits laitiers, les viandes, poissons œufs (VPO), les fruits et légumes contribuent au total à plus de la moitié des apports en énergie (environ 55%), quel que soit l’âge.
@@ -9532,7 +9532,7 @@ Chez les enfants, les produits laitiers sont le premier contributeur des apports
 Les fruits et légumes contribuent très largement aux apports en vitamine C (65-66% pour les enfants et adolescents et 76% pour les adultes) et en vitamine B9 (27% chez les enfants et adolescents et 36% chez les adultes).
 
 <!-- p. 235 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 207 / 535 Avril 2017 -->
 
 # 6 Comportements et pratiques alimentaires
@@ -9558,7 +9558,7 @@ Les enfants de 1 à 17 ans ont en moyenne 5 prises alimentaires (aliment et/ou b
 [^73]: 73 Au total 59 enfants de 0 à 11 mois ont été exclus des analyses.
 
 <!-- p. 236 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 208 / 535 Avril 2017 -->
 
 3,0 3,5 4,0 4,5 5,0 5,5 6,0 Nb quotidien moyen de prises alimentaires
@@ -9605,7 +9605,7 @@ rappels/enregistrements de 24 h)
 Test, ajusté sur l’âge, des différences selon la PCS ou le niveau d’étude : ns (non significatif), * (p<0,05), ** (p<0,01), ***(p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses Le nombre de prises alimentaires quotidiennes n’est en revanche pas significativement associé à la région ou à la taille d’agglomération chez les enfants.
 
 <!-- p. 237 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 209 / 535 Avril 2017 -->
 
 #### 6.1.1.2 Régularité des prises alimentaires
@@ -9649,7 +9649,7 @@ La prise systématique de collations74 (hors goûter) à différents moments de 
 [^74]: 74 Chaque jour, plusieurs collations pouvaient être déclarées sur le matin, l’après-midi ou le soir.
 
 <!-- p. 238 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 210 / 535 Avril 2017 -->
 
 Avant le petit-déjeuner
@@ -9700,7 +9700,7 @@ Tableau 76. Fréquence hebdomadaire (% et IC à 95%) de prise des collations mat
 Test des différences selon l’âge après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 239 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 211 / 535 Avril 2017 -->
 
 Comme pour les enfants de 3 à 14 ans, la prise de collation matinale est peu fréquente chez les adolescents de 15 à 17 ans. Plus de la moitié des individus déclarent ne jamais en prendre (58%) et un tiers occasionnellement (32%) (Figure 33). Seulement 7,3% des adolescents déclarent en prendre une quasiment tous les jours.
@@ -9740,7 +9740,7 @@ Chez les enfants de 1 à 17 ans, aucune différence n’est observée en fonctio
 Par ailleurs, la régularité des prises alimentaires est associée à l’âge. Ainsi, la prise quotidienne de petits-déjeuners, déjeuners et goûters est plus faible chez les adolescents (Figure 34). Pour le petit-déjeuner, le décrochage se fait après 10 ans et pour le déjeuner après 14 ans. Le goûter est le repas le plus lié à l’âge : sa prise systématique diminue régulièrement avec l’âge passant de 91% chez les enfants de 1 à 3 ans à 25% chez les adolescents de 15 à 17 ans. A l’inverse, le dîner reste le repas le plus régulièrement pris par les enfants quelle que soit la tranche d’âge.
 
 <!-- p. 240 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 212 / 535 Avril 2017 -->
 
 20 40 60 80 100 Prise systématique (%)
@@ -9769,7 +9769,7 @@ Des résultats similaires sont observés à partir des questionnaires auto-admin
 [^75]: 75 La prise systématique correspond à une prise chaque jour étudié.
 
 <!-- p. 241 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 213 / 535 Avril 2017 -->
 
 0 10 20 30 40 Prise systématique (%)
@@ -9818,7 +9818,7 @@ La prise systématique du petit-déjeuner et du déjeuner est également associ�
 [^77]: 77 Test ajusté sur l’âge de l’enfant
 
 <!-- p. 242 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 214 / 535 Avril 2017 -->
 
 Des différences sont également observées avec la PCS du représentant de l’enfant pour le déjeuner et le dîner78. De plus, les enfants dont le représentant est de profession intermédiaire sont un peu plus nombreux à prendre un déjeuner tous les jours (98% [96%-99%]) que les enfants d’ouvriers (90% [85%-95%]) et à prendre un dîner tous les jours (98% [97%-99%]) que les enfants d’employés (93% [90%-96%]). Comme pour le niveau d’étude, aucune association significative n’est mise en évidence entre la PCS et les prises entre les repas principaux.
@@ -9853,7 +9853,7 @@ La prise de collation matinale est associée à la région de résidence du mén
 [^80]: 80 Test ajusté sur l’âge de l’enfant
 
 <!-- p. 243 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 215 / 535 Avril 2017 -->
 
 Enfin, seule la prise de collation matinale estimée dans les questionnaires auto-administrés chez les adolescents de 15 à 17 ans varie selon la taille de l’agglomération de résidence. La part d’adolescents ne prenant jamais de collation matinale est plus importante dans les grandes agglomérations (80% [60%-91%] en agglomération parisienne et 71% [55%-83%] dans les agglomérations de plus de 100 000 habitants) qu’en milieu rural (43% [32%-54%]). Des différences sont également observées pour la fréquence hebdomadaire de prise de collation le matin : les adolescents de 15 à 17 ans résidant dans une agglomération de 20 000 à 99 999 habitants sont plus nombreux à déclarer prendre une collation le matin 6 à 7 jours par semaine que ceux vivant en milieu rural (24% [7%-56%] contre 1,8% [0,5%-6,9%]). A l’inverse, ils sont plus nombreux à déclarer prendre une collation matinale 4 à 5 jours par semaine lorsqu’ils habitent en milieu rural (26% [16%-40%]) plutôt que dans une ville de 20 000 à 99 999 habitants (2,9% [0,6%-12,5%]) ou dans l’agglomération parisienne (1,2% [0,3%-5,2%]).
@@ -9915,7 +9915,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Figure 37. Répartition des lieux des occasions de consommation sur les jours étudiés, chez les enfants de 1 à 17 ans (n=29 278 occasions de consommation, base : rappels/enregistrements de 24 h) Plus de la moitié des déjeuners consommés hors domicile sont pris à la cantine (62% [59%-65%]) et plus d’un quart chez des amis, de la famille ou encore une assistante maternelle pour les plus jeunes (26% [23%-29%]). Les autres lieux de consommation sont plus anecdotiques : 5,9% [4,7%-7,4%] dans un lieu de restauration (restaurant, café, fast-food…) et 3,5% [2,7%-4,5%] dehors ou dans les transports (Figure 38).
 
 <!-- p. 244 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 216 / 535 Avril 2017 -->
 
 Par rapport aux déjeuners, les dîners consommés à l’extérieur sont davantage pris chez des amis ou de la famille (pour les deux tiers d’entre eux) et dans des lieux de restauration classique (restaurant, café, brasseries, etc.) ou rapide (fast-food, sandwicherie, etc.) (pour 17% [13%-22%] d’entre eux). Une petite proportion des dîners consommés hors domicile (5,2% [3,4%-7,8%]) est prise dehors ou dans les transports.
@@ -9949,7 +9949,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Concernant les lieux de consommation hors repas principaux déclarés dans les rappels de 24 h, plus de la moitié des collations du matin non prises à domicile le sont sur le lieu de scolarité de l’enfant mais pas à la cantine (Figure 39). Selon l’âge, il peut s’agir de la crèche, de l’école, du collège ou du lycée. C’est également le cas pour 16% [13%-19%] des goûters et 27% [23%-31%] des collations prises dans l’après-midi. Ces trois types d’occasions de consommation sont plus fréquemment prises dehors ou dans les transports (respectivement 16% [12%-21%], 30% [26%-34%] et 34% [30%-39%] pour les collations du matin, le goûter et les collations de l’après-midi) que les repas principaux. Un assez grand nombre de goûters (39% [35%-44%]) sont pris chez des amis, de la famille ou encore chez une assistante maternelle pour les plus jeunes.
 
 <!-- p. 245 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 217 / 535 Avril 2017 -->
 
 Figure 39. Détail des lieux de consommation hors domicile des goûters et collations sur les jours étudiés, chez les enfants de 1 à 17 ans (n=1 145 collations matinales, 1 424 goûters et 1 323 collations
@@ -9965,7 +9965,7 @@ Peu de différences selon l’âge sont également observées pour les lieux des
 Concernant la fréquentation des cantines scolaires, la part d’enfants déjeunant au restaurant scolaire au moins une fois par semaine reste stable quel que soit l’âge de l’enfant : 71% [63%-77% pour les 4 à 6 ans, 78% [72%-83%] pour les 7 à 10 ans, 77% [68%-84%] pour les 11 à 14 ans et 75% [67%-81%] pour les 15 à 17 ans. A l’inverse, le nombre hebdomadaire de déjeuners pris à la cantine varie avec l’âge de l’enfant (Tableau 79, Tableau 78) : 25% des enfants de 15 à 17 ans déclarent déjeuner à la cantine au moins 5 jours par semaine contre seulement 14% des 3 à 6 ans et 11% des 11 à 14 ans.
 
 <!-- p. 246 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 218 / 535 Avril 2017 -->
 
 0 10 20 30 40 50 Hors domicile (%)
@@ -10006,7 +10006,7 @@ Figure 41. Part des collations prises hors domicile selon l’âge, chez les enf
 (n=6 825 collations, base : rappels de 24 h)
 
 <!-- p. 247 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 219 / 535 Avril 2017 -->
 
 Tableau 79. Fréquence hebdomadaire (% et IC à 95%) de consommation à la cantine des déjeuners hors
@@ -10040,7 +10040,7 @@ Aucune différence significative n’est en revanche observée en fonction de la
 [^81]: 81 Test effectué après exclusion de la catégorie « agriculteur » et « retraité » par manque d’effectifs
 
 <!-- p. 248 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 220 / 535 Avril 2017 -->
 
 <!-- tableau id=p248-t089 pages=248 -->
@@ -10080,7 +10080,7 @@ Même si la comparaison n’est pas rigoureusement possible avec l’étude INCA
 La régularité des trois repas principaux chez les enfants de 12 à 16 ans se retrouve dans l’étude Baromètre santé nutrition de 2008 : 90% des enfants de 12 à 14 ans et 81% des adolescents de 15 à 16 ans avaient pris leurs trois repas la veille. La prise irrégulière des petits-déjeuners par les adolescents de 13 à 19 ans est quant à elle observée dans l’étude Comportement et consommation alimentaire en France (CCAF 2010) du CREDOC : 59% avaient pris quotidiennement (sur 7 jours) leurs petits-déjeuners (contre 87% pour les enfants de 3 à 12 ans) (Hebel 2013).
 
 <!-- p. 249 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 221 / 535 Avril 2017 -->
 
 Un même rythme alimentaire est observé en Belgique en 2014-2015, où environ 90% des enfants de 3 à 9 ans, 83% des enfants de 10 à 13 ans et 65% des adolescents de 14 à 17 ans prennent leurs trois repas principaux au moins 5 jours par semaine. Comme en France, cette régularité est moins fréquente chez les adolescents, en raison d’une plus grande irrégularité des petits-déjeuners (Bel 2015b).
@@ -10102,7 +10102,7 @@ Concernant plus spécifiquement la fréquentation des cantines, des différences
 Les adultes de 18 à 79 ans ont en moyenne 6,7 prises alimentaires par jour, tout type de prise confondu. Ce nombre est moins élevé chez les individus de 65 à 79 ans que chez les autres adultes (Figure 43).
 
 <!-- p. 250 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 222 / 535 Avril 2017 -->
 
 3,0 3,5 4,0 4,5 5,0 5,5 6,0 6,5 7,0 7,5 Nb quotidien moyen de prises alimentaires
@@ -10149,7 +10149,7 @@ les adultes de 18 à 79 ans (n=2 121, base : rappels de 24 h)
 Test des différences selon la PCS ou la région : ns (non significatif), * (p<0,05), ** (p<0,01), ***(p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 251 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 223 / 535 Avril 2017 -->
 
 #### 6.1.2.2 Régularité des prises alimentaires
@@ -10193,7 +10193,7 @@ chez les adultes de 18 à 79 ans (n=2 121, base : rappels de 24 h)
 En dehors des principaux repas, les autres occasions de consommations de la journée recouvrent les apéritifs avant le déjeuner ou le dîner et les collations du matin (avant ou après le petit-déjeuner), de l’après midi et de la soirée ou durant la nuit. La prise systématique de collations en-dehors des principaux repas sur les jours étudiés concerne plus de 3 adultes sur 10 aux différents moments de la journée : 31% [28%-35%] pour la matinée, 35% [32%-37%] pour l’après-midi et 30% [27%-33%] pour la soirée (Figure 45), ce qui est plus élevé que dans la population des enfants. Environ deux tiers des adultes ne prennent jamais rien avant le petit-déjeuner (68% [66%-71%]). Quant à la prise systématique d’un apéritif, elle concerne moins de 5% des adultes. Toutefois, environ la moitié des adultes ont pris un apéritif avant le dîner sur au moins l’un des jours de consommations étudiés (46% [42%-49%]), ce qui est un peu plus fréquent que les apéritifs avant le déjeuner qui concernent 38% [35%-42%] des adultes.
 
 <!-- p. 252 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 224 / 535 Avril 2017 -->
 
 Avant le petit-déjeuner
@@ -10237,7 +10237,7 @@ Il n’y a pas de différences significatives selon le sexe sur la prise systém
 La régularité des prises alimentaires est associée à l’âge. Ainsi, les adultes de 18 à 44 ans prennent moins systématiquement leur petit-déjeuner et déjeuner que les adultes 45 ans et plus (Figure 46). Aucune association significative avec l’âge n’est en revanche observée pour le dîner et le goûter.
 
 <!-- p. 253 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 225 / 535 Avril 2017 -->
 
 0 20 40 60 80 100 Prise systématique (%)
@@ -10288,7 +10288,7 @@ Figure 47. Pourcentage d’individus prenant systématiquement les collations de
 chez les adultes de 18 à 79 ans (n=2 121, base : rappels de 24 h)
 
 <!-- p. 254 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 226 / 535 Avril 2017 -->
 
 Le niveau d’étude est associé à la prise systématique des petits-déjeuners mais pas à celle des autres principaux repas82. Ainsi, 91% [88%-95%] des personnes avec un diplôme supérieur ou égal à bac+4 ont pris leur petit-déjeuner chaque jour étudié, contre 78% [74%-82%] des personnes avec un niveau d’étude inférieur ou égal au bac.
@@ -10316,7 +10316,7 @@ L’activité professionnelle conduit à une part des repas pris hors domicile p
 [^84]: 84 Test ajusté sur l’âge
 
 <!-- p. 255 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 227 / 535 Avril 2017 -->
 
 Avant le petit déjeuner
@@ -10372,7 +10372,7 @@ D’après les rappels de 24h, près de la moitié des déjeuners consommés hor
 D’après les questionnaires auto-administrés, en semaine, 81% des déjeuners pris hors domicile le sont sur le lieu de travail (33% [28%-38%] à la cantine et 48% [44%-53%] hors cantine), 13% [10%-16%] en restauration, 3,4% [2,1%-5,6%] dans la rue ou les transports, 3,0% [1,6%-5,8%] en famille ou chez des amis et 0,1% [0,0%-0,4%] dans d’autres lieux (dans une association par exemple).
 
 <!-- p. 256 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 228 / 535 Avril 2017 -->
 
 Figure 49. Détail des lieux hors domicile des déjeuners et dîners sur les jours étudiés, chez les adultes
@@ -10406,7 +10406,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Concernant les lieux des prises hors repas principaux déclarés dans les rappels de 24 h, plus de la moitié des collations de l’après-midi (58% [54%-62%]) et près de trois-quarts des collations du matin (74% [70%-78%]) non prises à domicile le sont sur le lieu de travail (hors cantine) et c’est aussi le cas pour 42% [35%-50%] des goûters. Comparativement aux repas principaux, ces trois types d’occasions sont plus fréquemment pris dehors ou dans les transports (13% [10%-16%] pour les collations du matin, 22% [17%-28%] pour le goûter et 22% [19%-25%] pour les collations de l’après-midi).
 
 <!-- p. 257 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 229 / 535 Avril 2017 -->
 
 Figure 50. Détail des lieux hors domicile des goûters et collations sur les jours étudiés, chez les adultes
@@ -10420,7 +10420,7 @@ La consommation hors domicile est un peu plus fréquente chez les hommes que che
 Chez les adultes, l’âge est très nettement associé à la consommation hors domicile et ce pour tous les types d’occasions de consommation, à l’exception des prises avant le petit-déjeuner et des apéritifs avant le dîner (Figure 51 et Figure 52). La part des consommations hors domicile décroit avec l’âge. Par exemple, 44% des déjeuners des adultes de 18 à 44 ans sont consommés à l’extérieur contre 28% des déjeuners des adultes de 45 à 64 ans et seulement 11% de ceux des adultes de 65 à 79 ans. Pour les dîners, la différence se situe entre les adultes de 18 à 44 ans (15%) et ceux de 45 ans et plus (7-9%). Des résultats semblables sont observés à partir des questionnaires auto-administrés : 55% [49%-60%] des adultes de 18 à 44 ans déclarent prendre leur déjeuner en semaine hors domicile alors qu’ils ne sont plus que 34% [30%-39%] chez les adultes de 45 à 64 ans et 3,0% [1,2%-7,8%] chez les adultes de 65 à 79 ans. L’âge est également associé à la prise du déjeuner à la cantine (Tableau 83). De plus, les adultes d’âge intermédiaires ont moins tendance à déjeuner à la cantine que les jeunes adultes : 61% des adultes de 45 à 64 ans n’y mangent jamais contre seulement 47% des adultes de 18 à 44 ans.
 
 <!-- p. 258 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 230 / 535 Avril 2017 -->
 
 0 10 20 30 40 50 Hors domicile (%)
@@ -10490,7 +10490,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Figure 52. Part des occasions hors repas prises hors domicile selon l’âge, chez les adultes de 18 à 79 ans (n=22 591 occasions hors repas, base : rappels de 24 h)
 
 <!-- p. 259 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 231 / 535 Avril 2017 -->
 
 Tableau 83. Fréquence hebdomadaire (% et IC à 95%) de consommation à la cantine des déjeuners
@@ -10522,7 +10522,7 @@ La fréquence hebdomadaire de consommation à la cantine des déjeuners varie é
 [^87]: 87 Analyse ajustée sur l’âge et le sexe de l’individu après exclusion de la catégorie « agriculteur » par manque d’effectifs
 
 <!-- p. 260 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 232 / 535 Avril 2017 -->
 
 Tableau 84. Part des prises alimentaires hors domicile (% et IC à 95%) ajustée sur l’âge , selon la profession et catégorie socio-professionnelle, chez les adultes de 18 à 79 ans (n=20 160 repas, base :
@@ -10611,7 +10611,7 @@ rappels de 24 h)
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 233 / 535 Avril 2017 -->
 
 Test des différences selon la PCS : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses Quelques particularités apparaissent aussi en fonction de la région pour les collations du matin ou de l’après-midi ainsi que pour les déjeuners, plus souvent pris hors domicile par les adultes résidant en Ile-de-France (respectivement 60% [51%-68%], 50% [44%-60%] et 42% [34%-50%]) que par les adultes vivant dans le Nord-Est (39% [34%-45%], 33% [27%-40%] et 30% [26%-33%]). Le même phénomène est observé avec la taille d’agglomération pour les collations du matin et de l’après-midi et pour les déjeuners et dîners. La part de la consommation hors domicile est supérieure d’au moins 15 points dans l’agglomération parisienne pour les collations matinales ou de l’après-midi et les déjeuners (respectivement 59% [51%-68%], 55% [47%-62%], 45% [36%-55%]) et de 4 points dans les agglomérations de plus de 100 000 habitants pour les dîners (14% [11%-16%]). Des résultats analogues sont observables à partir des questionnaires auto-administrés. La part d’individus déclarant prendre le déjeuner en semaine hors domicile est plus importante chez ceux résidant en agglomération parisienne88 (59% [49%-68%]) que chez ceux habitant dans une agglomération de plus petite taille (36% [30%-41%] en milieu rural, 38% [32%-44%] dans une agglomération de 2 000 à 19 999 habitants, 28% [20%-36%] dans une agglomération de 20 000 à 99 999 habitants et 36% [29%-43%] dans une agglomération de plus de 100 000 habitants). De même, les individus sont plus nombreux à déclarer prendre leur déjeuner en semaine hors domicile lorsqu’ils vivent en Ile-de-
@@ -10619,7 +10619,7 @@ Test des différences selon la PCS : ns (non significatif), * (p<0,05), ** (p<0,
 [^88]: 88 Analyse ajustée sur l’âge de l’individu
 
 <!-- p. 262 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 234 / 535 Avril 2017 -->
 
 France (56% [46%-65%]) plutôt que dans une autre région (34% [27%-40%] dans le Nord-Est, 35% [28%-42%] dans le Sud-Est et le Nord-Ouest et 37% [30%-44%] dans le Sud-Ouest).
@@ -10645,7 +10645,7 @@ La part de la cantine pour les déjeuners pris hors domicile est également proc
 [^89]: 89 Analyse ajustée sur l’âge de l’individu
 
 <!-- p. 263 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 235 / 535 Avril 2017 -->
 
 Le fait que les repas soient majoritairement pris au domicile est corroboré par les résultats du Baromètre santé Nutrition : environ 90% des petits-déjeuners et dîners et 65% des déjeuners avaient été pris au domicile la veille de l’enquête (Escalon, Bossard, et Beck 2009). La répartition du temps alimentaire est également cohérent avec ces résultats : trois-quarts du temps alimentaire se passant au domicile des individus (De Saint Pol et Ricroch 2012). Dans ces deux études, les consommations hors domicile diminuent avec l’âge, comme observé dans l’étude INCA3.
@@ -10661,7 +10661,7 @@ Quel que soit l’âge, les repas principaux et les prises alimentaires hors rep
 Le rythme et les lieux des occasions de consommation des repas principaux semblent avoir peu évolué depuis l’étude INCA2.
 
 <!-- p. 264 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 236 / 535 Avril 2017 -->
 
 ## 6.2 Consommation de compléments alimentaires
@@ -10689,7 +10689,7 @@ Avec la définition des CA retenue dans l’étude, les médicaments sources de 
 [^90]: 90 Les individus pouvaient répondre sur ces aspects jusqu’à 5 produits différents
 
 <!-- p. 265 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 237 / 535 Avril 2017 -->
 
 Avec la définition réglementaire, les taux de consommateurs de CA sont considérablement moins élevés et oscillent entre 1,6% et 4,3% selon les classes d’âge.
@@ -10744,7 +10744,7 @@ derniers mois, selon le sexe et l’âge, chez les enfants de 3 à 17 ans (n=2 4
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 238 / 535 Avril 2017 -->
 
 Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001)
@@ -10762,7 +10762,7 @@ En revanche, les taux de consommateurs de CA ne varient pas selon la région d�
 Chez les consommateurs de CA au sens réglementaire, le nombre moyen de produits consommés (tous produits confondus, CA et médicaments sources de nutriments) sur l’année est légèrement supérieur à un, dont un complément alimentaire au sens réglementaire (Tableau 87).
 
 <!-- p. 267 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 239 / 535 Avril 2017 -->
 
 Tableau 87. Nombre de produits consommés (moyenne et écart-type) au cours des 12 derniers mois,
@@ -10803,7 +10803,7 @@ Un peu moins de 30% des adultes déclarent avoir consommé au moins un CA (au se
 Avec la définition réglementaire, le taux de consommateurs de CA chez les adultes est inférieur de de 7 points par rapport à la définition large et atteint 22% pour l’ensemble des adultes. Pour les femmes, l’écart est encore plus important : le taux de consommatrices de CA passe de 35% à 26% selon la définition retenue. L’effet du sexe est notable dans toutes les tranches d’âge, mais plus particulièrement chez les 45 à 64 ans, avec un écart de 12 points entre les hommes (15%) et les femmes (27%) dans cette tranche d’âge.
 
 <!-- p. 268 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 240 / 535 Avril 2017 -->
 
 Tableau 89. Taux de consommateurs (% et IC à 95%) de compléments alimentaires au cours des 12
@@ -10840,7 +10840,7 @@ l’âge de l’individu, selon le sexe et le niveau d’étude, chez les adulte
 Le taux de consommateurs de CA est également associé à la région : il est plus important en Ile-de-France et dans le Sud-Ouest, quelle que soit la définition retenue.
 
 <!-- p. 269 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 241 / 535 Avril 2017 -->
 
 Définition de CA au sens large Définition de CA au sens réglementaire
@@ -10871,7 +10871,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses Un peu plus de la moitié (51
 Près de deux tiers des adultes consommateurs de CA (hors médicaments) déclarent avoir une ou plusieurs saisons de consommation privilégiées pour ces produits. Comme chez les enfants d’au moins 3 ans, l’hiver est la saison la plus citée (62%), suivie de l’automne (37%). La saison estivale est celle qui est nettement moins citée par les adultes (10%). Les mêmes résultats sont observés avec la définition large des CA (Tableau 91).
 
 <!-- p. 270 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 242 / 535 Avril 2017 -->
 
 <!-- tableau id=p270-t098 pages=270 -->
@@ -10911,7 +10911,7 @@ Source : Etudes INCA2 (2006-2007) et INCA3 (2014-2015), traitement Anses
 Le taux de consommateurs de CA au sens large augmente également dans la population adulte : une progression globale de 9 points est observée entre 2006-2007 et 2014-2015 pour l’ensemble des adultes de 18 à 79 ans (Tableau 93). L’augmentation la plus nette est celle constatée chez les adultes de 18 à 44 ans : le taux de consommateurs de CA au sens large dans l’étude INCA2 était de 21%, il est de 32% dans cette même tranche d’âge dans l’étude INCA3. En revanche, pour les adultes de 65 à 79 ans, les taux ne sont pas différents entre les 2 études.
 
 <!-- p. 271 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 243 / 535 Avril 2017 -->
 
 Tableau 93. Taux de consommateurs (% et IC à 95%) de compléments alimentaires au sens large au cours des 12 derniers mois, selon l’âge, dans les études INCA2 (2006-2007) et INCA3 (2014-2015), chez
@@ -10944,7 +10944,7 @@ Une étude danoise réalisée à partir de la cohorte « Diet, Cancer and Health
 L’étude de calibration conduite entre 1995 et 2000 sur la cohorte EPIC fournit des résultats de consommation de CA pour des adultes de 35 à 74 ans dans 10 pays européens (Skeie et al. 2009). La définition retenue pour les CA est celle de la directive européenne 2002/46/EC et la question sur la consommation de CA ne comportait pas de référence temporelle. Un net gradient Nord-Sud est observé avec un taux de consommateurs de CA de moins de 7% chez les hommes et de moins de 12% chez les femmes pour les pays comme la Grèce, l’Espagne et l’Italie, et un taux de plus de 30% chez les hommes et de plus de 40% chez les femmes pour les pays situés plus au Nord de l’Europe (Danemark, Suède, Norvège) ainsi qu’au Royaume Uni. Dans cette étude, la France a une situation intermédiaire entre les pays du Sud et du Nord de l’Europe avec un taux de 32% chez les femmes de 35 à 74 ans (pas de données chez les hommes), assez proche de celui des femmes allemandes et néerlandaises.
 
 <!-- p. 272 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 244 / 535 Avril 2017 -->
 
 Les ordres de grandeur caractérisant les consommateurs de CA sont donc assez variables entre les études, étant donnés les différences concernant la population étudiée, la définition retenue pour les CA, l’offre commerciale et la durée rétrospective considérée. Toutefois, certaines tendances sont systématiquement retrouvées : les femmes sont plus nombreuses à consommer des CA que les hommes, et le taux de consommateurs de CA augmente avec le niveau d’étude, ce qui concorde avec les résultats observés dans l’étude INCA3. En revanche, l’augmentation du taux de consommateurs de CA avec l’âge rapportée dans plusieurs études n’est pas retrouvée dans l’étude INCA3, dans laquelle une tendance inverse est observée (mais sur une étendue d’âge plus large).
@@ -10966,7 +10966,7 @@ Les médicaments sources de nutriments consommés par les très jeunes enfants s
 Les médicaments sources de nutriments sont majoritairement consommés quotidiennement, cette tendance est davantage marquée chez les enfants de 0 à 15 mois (90% [75%-93%]) et les enfants de 16 à 24 mois (62% [24%-90%]). Compte tenu du très faible nombre de CA consommés par les enfants de 0 à 35 mois, l’analyse de leur mode de consommation selon les variables socio-démographiques n’est pas pertinente.
 
 <!-- p. 273 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 245 / 535 Avril 2017 -->
 
 #### 6.2.2.2 Lieux d’achat et mode de consommation des différents produits chez les enfants de 3 à 17 ans
@@ -10996,7 +10996,7 @@ Figure 58. Lieu d’achat (% et IC à 95%) des produits consommés au cours des 
 par les enfants de 3 à 17 ans
 
 <!-- p. 274 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 246 / 535 Avril 2017 -->
 
 La cure (soit une période d’au moins 3 jours consécutifs de consommation) est le mode de consommation largement privilégié par les enfants de 3 à 17 ans consommateurs de CA au sens réglementaire : 85% [78%-90%] des produits consommés le sont par ce mode de consommation. Seuls 6,8% [4,1%-11,0%] des CA sont consommés de manière quotidienne ou quasi-quotidienne et 5,6% [2,5%-12,1%] le sont ponctuellement avec une fréquence d’au moins une fois par mois. Aucune association avec l’âge, le sexe, le niveau d’étude, la PCS, la région ou la taille d’agglomération n’est observée pour le mode de consommation des CA.
@@ -11028,7 +11028,7 @@ au cours des 12 derniers mois par les enfants de 3 à 17 ans, selon l’âge
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 275 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 247 / 535 Avril 2017 -->
 
 Le mode de consommation, tout comme la durée de consommation des CA, ne sont associés ni au sexe, ni à l’âge des enfants. Ils ne sont pas non plus associés au niveau d’étude ou à la PCS du représentant de l’enfant, ni à la région ou à la taille d’agglomération.
@@ -11044,7 +11044,7 @@ par les adultes de 18 à 79 ans (n=1 632)
 Comme chez les enfants de 3 ans et plus, les CA consommés par les adultes sur les 12 derniers mois sont principalement achetés en pharmacie (environ 4 sur 10). Néanmoins, à la différence de ce qui est observé chez les enfants, d’autres moyens d’approvisionnement tels que les parapharmacies, les magasins de diététique, les supermarchés, Internet et la vente par correspondance, sont un peu plus utilisés : ils rassemblent chacun environ 9 à 10% des réponses (Figure 61). Les médicaments sources de nutriments sont quasiment systématiquement achetés en pharmacie (96%). Pour ce qui est des CA au sens réglementaire, les femmes les achètent davantage en pharmacie (48% vs 38% pour les hommes), les achats sur Internet étant plus le fait des hommes (16% vs 7,1% pour les femmes). Pour les médicaments sources de nutriments, aucune association avec l’âge, le sexe, le niveau d’étude, la PCS, la région ou la taille d’agglomération n’est observée.
 
 <!-- p. 276 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 248 / 535 Avril 2017 -->
 
 Compléments alimentaires (n=975) Médicaments sources de nutriments (n=451)
@@ -11066,7 +11066,7 @@ adultes de 18 à 79 ans
 En moyenne, la durée annuelle de consommation d’un CA au sens réglementaire par les adultes est d’environ 4 mois et demi (Tableau 95). Pour les médicaments sources de nutriments, la durée est un peu moindre : 108 jours/an (soit environ 3 mois et demi). Toutefois, les écarts types élevés indiquent une grande variabilité des comportements en matière de consommation de ces produits chez les adultes.
 
 <!-- p. 277 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 249 / 535 Avril 2017 -->
 
 La durée de consommation des CA n’est pas associée au sexe, mais elle augmente avec l’âge chez les adultes (Tableau 95).
@@ -11115,7 +11115,7 @@ dans les études INCA2 (2006-2007) et INCA3 (2014-2015)
 Source : Etudes INCA2 (2006-2007) et INCA3 (2014-2015), traitement Anses
 
 <!-- p. 278 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 250 / 535 Avril 2017 -->
 
 Tableau 97. Mode de consommation (% et IC à 95%) des compléments alimentaires au sens
@@ -11151,7 +11151,7 @@ Au cours du recueil des consommations alimentaires, les aliments consommés éta
 L’information sur le mode de production a été collectée pour tous les plats composés et pour la majorité des aliments transformés, c’est-à-dire composés de plusieurs ingrédients (ex : tartes salées, gâteaux, etc.). En revanche, elle n’a été demandée ni pour les aliments bruts n’ayant pas fait l’objet d’une transformation autre qu’une cuisson (ex : fruits, légumes, viandes, poissons…) ni pour les aliments transformés dont la dénomination renvoyait implicitement vers un produit industriel (ex : céréales de petit-déjeuner, boissons sucrées, barres chocolatées). Pour ces derniers, seule la marque a été demandée et lorsqu’elle était renseignée, le mode de production a été considéré a posteriori comme étant « industriel » pour les analyses présentées ci-dessous.
 
 <!-- p. 279 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 251 / 535 Avril 2017 -->
 
 Afin de caractériser le lieu de préparation ou de production des aliments consommés, les descripteurs du mode de production disponibles ont été regroupés comme détaillé dans le Tableau 98. En complément, une catégorie « non demandée » a été créée pour regrouper les aliments pour lesquels ni le lieu de préparation ou de production, ni la marque n’avaient été demandés ou renseignés. Cette classe supplémentaire permet de conserver l’ensemble des aliments du groupe considéré et donne, par différence, le taux de renseignement du lieu de préparation ou de production au sein du groupe d’aliments.
@@ -11191,7 +11191,7 @@ La fabrication maison est, en revanche, majoritaire pour les plats à base de l�
 Pour les autres plats composés, la répartition entre le fait-maison et la fabrication industrielle est plus équilibrée, avec cependant une part supérieure de fabrication industrielle. Environ un tiers des plats à base de viandes ou de poissons et des sandwichs, pizzas ou tartes salées sont fait-maison et environ la moitié sont de fabrication industrielle. Seuls les plats à base de féculents sont caractérisés par une répartition très semblable entre le fait-maison et la fabrication industrielle (respectivement 47% et 49%).
 
 <!-- p. 280 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 252 / 535 Avril 2017 -->
 
 Quel que soit le groupe d’aliments, la part des aliments de fabrication artisanale est relativement faible, la part la plus élevée étant constatée pour les viennoiseries, gâteaux et biscuits sucrés (8,8%). De même, la part d’aliments issus de restauration rapide et emportés91 est anecdotique, excepté pour les sandwichs, pizzas et tartes salées (6,7%) et les plats à base de viande (4,8%) qui comprennent notamment les nuggets.
@@ -11229,7 +11229,7 @@ La répartition du lieu de préparation ou de production des aliments consommés
 [^91]: 91 Les aliments consommés sur place dans un restaurant classique, rapide ou collectif sont exclus de l’analyse.
 
 <!-- p. 281 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 253 / 535 Avril 2017 -->
 
 Tableau 100. Répartition (% et IC à 95%) des aliments consommés par les enfants de 0 à 17 ans selon
@@ -11261,7 +11261,7 @@ En revanche, la part d’aliments issus de restauration rapide (emportés92) res
 [^92]: 92 Les aliments consommés sur place dans un restaurant classique, rapide ou collectif sont exclus de l’analyse.
 
 <!-- p. 282 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 254 / 535 Avril 2017 -->
 
 Tableau 101. Répartition (% et IC à 95%) des aliments consommés par les adultes de 18 à 79 ans selon
@@ -11291,7 +11291,7 @@ leur origine de préparation ou de production, par groupe d’aliment
 Le lieu de fabrication des aliments consommés est variable selon l’âge des adultes (Tableau 102). Sur l’ensemble des groupes d’aliments considérés, la part des aliments provenant d’une fabrication industrielle est supérieure de 20 points pour les aliments consommés par les adultes de 18 à 44 ans (55%) comparativement à ceux consommés par les adultes de 65 à 79 ans (36%), au détriment des aliments fait-maison (respectivement 27% et 48%). La part des aliments issus de la restauration rapide et emportés est également plus élevée pour les jeunes adultes (18 à 44 ans) comparativement aux deux autres classes d’âge, mais reste limitée à environ 2%.
 
 <!-- p. 283 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 255 / 535 Avril 2017 -->
 
 Tableau 102. Répartition (% et IC à 95%) des aliments consommés par les adultes de 18 à 79 ans selon
@@ -11328,7 +11328,7 @@ Le questionnaire sur l’autoconsommation porte sur les habitudes alimentaires d
 Un individu a été défini comme autoconsommateur s’il a déclaré avoir consommé au moins une fois par mois des aliments issus de sa propre production (potager, élevage) ou de sa propre cueillette, chasse ou pêche ou de celles d’un proche (ami, famille, voisin…) au cours d’une période donnée. Les approvisionnements via les circuits courts comme les producteurs locaux ont été exclus de la définition de l’autoconsommation dans l’étude INCA3.
 
 <!-- p. 284 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 256 / 535 Avril 2017 -->
 
 Parmi les autoconsommateurs, ont été distingués les autoconsommateurs occasionnels (autoconsommation entre une fois par mois et une fois par semaine) des autoconsommateurs réguliers (autoconsommation supérieure ou égale à une fois par semaine).
@@ -11363,7 +11363,7 @@ L’autoconsommation n’apparaît significativement liée ni à l’âge ni au 
 En revanche, la pratique de l’autoconsommation occasionnelle est associée au niveau d’étude et à la profession et catégorie socio-professionnelle (PCS) du représentant de l’enfant (Figure 63 et Figure 64). Le taux d’autoconsommateurs occasionnels est ainsi plus élevé chez les enfants dont le représentant possède un niveau d’étude (Bac+4 et supérieur) ou un statut socio-professionnel élevé (cadres et professions libérales) que chez ceux dont le représentant possède un niveau d’étude primaire ou collège ou est employé. A l’inverse, la proportion d’enfants autoconsommant régulièrement apparaît plus faible chez ceux dont le représentant est cadre ou de profession libérale que chez ceux dont le représentant est retraité ou artisan. Enfin, malgré le faible effectif observé dans la population des 3 à 17 ans (n=12), il semble important de souligner que 90% des enfants dont le représentant est agriculteur sont des autoconsommateurs réguliers.
 
 <!-- p. 285 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 257 / 535 Avril 2017 -->
 
 Figure 63. Taux d’autoconsommateurs (% et IC à 95%) selon le niveau d’étude du représentant de
@@ -11377,7 +11377,7 @@ professionnelle du représentant de l’enfant, chez les enfants de 3 à 17 ans 
 Le taux d’autoconsommateurs régulièrs chez les enfants de 3 à 17 ans varie selon la taille d’agglomération et la région de résidence des individus (Figure 65 et Figure 66). Un gradient inverse entre la pratique régulière de l’autoconsommation et le degré d’urbanisation est ainsi observé : la proportion d’autoconsommateurs réguliers apparaît plus élevée dans les zones rurales que dans les zones urbaines, en particulier l’agglomération parisienne. Parallèlement, la part de l’autoconsommation régulière en Ile-de-France est plus faible que celle observée dans les autres régions françaises, exception faite du Sud-Est.
 
 <!-- p. 286 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 258 / 535 Avril 2017 -->
 
 Figure 65. Taux d’autoconsommateurs (% et IC à 95%) selon la taille de l’agglomération, chez les
@@ -11393,7 +11393,7 @@ Les fruits et légumes sont les aliments les plus autoconsommés chez les enfant
 Les produits animaux autres que les œufs (viandes et poissons) sont, quant à eux, autoconsommés de façon plus occasionnelle et dans des proportions plus limitées. La catégorie « viandes de volailles et de gibiers » (incluant les lapins) ressort comme la catégorie animale la plus autoconsommée, après les œufs, avec près de 19% d’autoconsommateurs mais seulement 5,4% de façon régulière.
 
 <!-- p. 287 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 259 / 535 Avril 2017 -->
 
 Enfin, l’autoconsommation de produits laitiers apparaît comme relativement marginale chez les enfants de 3 à 17 ans avec seulement 3% d’autoconsommateurs réguliers et moins de 1% d’autoconsommateurs occasionnels.
@@ -11424,7 +11424,7 @@ Comme chez les enfants de 3 à 17 ans, près des trois quarts (74% [70%-77%]) de
 L’autoconsommation apparaît comme associée à l’âge chez les adultes (Figure 67). La proportion d’adultes autoconsommant régulièrement augmente avec l’âge tandis que celle autoconsommant occasionnellement diminue. Aucune association significative avec le sexe n’est, en revanche, mise en évidence.
 
 <!-- p. 288 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 260 / 535 Avril 2017 -->
 
 Figure 67. Taux d’autoconsommateurs (% et IC à 95%) selon l’âge de l’individu, chez les adultes de 18 à
@@ -11438,7 +11438,7 @@ Figure 68. Taux d’autoconsommateurs (% et IC à 95%) ajustés sur l’âge de 
 d’étude de l’individu, chez les adultes de 18 à 79 ans (n=2 267)
 
 <!-- p. 289 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 261 / 535 Avril 2017 -->
 
 Figure 69. Taux d’autoconsommateurs (% et IC à 95%) ajustés sur l’âge de l’individu, selon la profession et catégorie socio-professionnelle de l’individu, chez les adultes de 18 à 79 ans (n=2 268)
@@ -11446,7 +11446,7 @@ Figure 69. Taux d’autoconsommateurs (% et IC à 95%) ajustés sur l’âge de 
 Comme chez les enfants de 3 à 17 ans, la pratique de l’autoconsommation chez les adultes est associée à la taille d’agglomération et la région de résidence des individus (Figure 70 et Figure 71). La part de l’autoconsommation régulière diminue avec le degré d’urbanisation : la proportion d’autoconsommateurs réguliers est ainsi plus élevée dans les zones rurales que dans les zones urbaines, en particulier l’agglomération parisienne. Inversement, l’agglomération parisienne présente un taux d’autoconsommateurs occasionnels plus élevé que les zones rurales. Parallèlement, le taux d’autoconsommateurs réguliers en Ile-de-France est plus faible que ceux observés dans les autres régions françaises, en particulier les régions de l’Ouest de la France (le Nord-Ouest et le Sud-Ouest), tandis que le taux d’autoconsommateurs occasionnels y apparaît comme plus élevé.
 
 <!-- p. 290 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 262 / 535 Avril 2017 -->
 
 Figure 70. Taux d’autoconsommateurs (% et IC à 95%) ajustés sur l’âge de l’individu, selon la taille
@@ -11462,7 +11462,7 @@ Les produits animaux autres que les œufs (viandes et poissons) sont, quant à e
 Enfin, l’autoconsommation de produits laitiers apparaît comme relativement marginale chez les adultes avec à peine 4% d'autoconsommateurs.
 
 <!-- p. 291 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 263 / 535 Avril 2017 -->
 
 Tableau 105. Taux d’autoconsommateurs (% et IC à 95%) par catégorie d’aliments, chez les adultes de
@@ -11491,7 +11491,7 @@ Les questionnaires utilisés pour l’estimation de l’autoconsommation étant 
 Par ailleurs, la problématique de l’autoconsommation et/ou de l’autoproduction a été, jusqu’à ce jour, très peu étudiée en France. Les seules données nationales publiées proviennent du Baromètre Santé Nutrition (BSN) de 2008 dans lequel près d’un tiers des personnes interrogées déclaraient produire des aliments et les consommer (Escalon, Bossard, et Beck 2009). Cette pratique, comme dans l’étude INCA3, augmentait avec l’âge et était plus répandue en milieu rural et chez les agriculteurs. Cependant, le manque d’information sur les fréquences d’autoconsommation des individus et sur la période de temps sur laquelle a été estimée ce taux ne permet pas de le comparer directement à celui observé dans l’étude INCA3.
 
 <!-- p. 292 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 264 / 535 Avril 2017 -->
 
 Près des trois quarts des enfants de 3 à 17 ans et des adultes de 18 à 79 ans ont déclaré avoir consommé au moins une fois par mois des aliments issus de leur propre production (potager, élevage) ou de leur propre cueillette, chasse ou pêche ou de celles d’un proche au cours des 12 mois précédant l’enquête. Ils sont, par ailleurs, plus de 50% à en avoir consommé régulièrement (au moins une fois par semaine).
@@ -11517,7 +11517,7 @@ Comme pour le volet sur l’autoconsommation, la période de temps considérée 
 Le taux de consommateurs d’aliments biologiques diffère selon l’âge chez les enfants de 0 à 17 ans (Tableau 106). Ainsi, environ 19% des enfants de 0 à 15 mois sont définis comme des consommateurs d’aliments biologiques contre près du double des enfants de 3 à 17 ans. En outre, seuls 9,3% des enfants de 3 à 17 ans présentent une consommation diversifiée d’aliments biologiques.
 
 <!-- p. 293 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 265 / 535 Avril 2017 -->
 
 Tableau 106. Taux de consommateurs (% et IC à 95%) d’aliments issus de l’agriculture biologique chez
@@ -11546,7 +11546,7 @@ Figure 72. Taux de consommateurs d’aliments issus de l’agriculture biologiqu
 niveau d’étude du représentant de l’enfant, chez les enfants de 3 à 17 ans (n=1 879)
 
 <!-- p. 294 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 266 / 535 Avril 2017 -->
 
 Figure 73. Taux de consommateurs d’aliments issus de l’agriculture biologique (% et IC à 95%) selon la profession et catégorie socio-professionnelle du représentant de l’enfant, chez les enfants de 3 à 17 ans
@@ -11560,7 +11560,7 @@ Figure 74. Taux de consommateurs d’aliments issus de l’agriculture biologiqu
 région de résidence de l’individu, chez les enfants de 3 à 17 ans (n=1 881)
 
 <!-- p. 295 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 267 / 535 Avril 2017 -->
 
 Les œufs, les produits laitiers, les fruits et les légumes apparaissent comme les groupes d’aliments biologiques les plus fréquemment consommés chez les enfants de 3 à 17 ans avec respectivement 27% de consommateurs pour les œufs et environ 17% pour les autres groupes d’aliments (Tableau 107).
@@ -11597,7 +11597,7 @@ Près de 39% [35%-42%] des adultes de l’étude INCA3 sont définis comme des c
 La consommation d’aliments biologiques apparaît comme associée à l’âge (Figure 75). La proportion totale d’adultes (consommateurs diversifiées et peu diversifiés considérés ensemble) consommant des aliments biologiques augmente ainsi avec l’âge des individus. Aucune association significative avec le sexe n’est, en revanche, mise en évidence.
 
 <!-- p. 296 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 268 / 535 Avril 2017 -->
 
 Figure 75. Taux de consommateurs d’aliments issus de l’agriculture biologique (% et IC à 95%) selon
@@ -11609,7 +11609,7 @@ Comme chez les enfants de 3 à 17 ans, le taux de consommateurs d’aliments bio
 Figure 76. Taux de consommateurs d’aliments issus de l’agriculture biologique (% et IC à 95%) ajustés sur l’âge de l’individu, selon le niveau d’étude de l’individu, chez les adultes de 18 à 79 ans (n=2 257)
 
 <!-- p. 297 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 269 / 535 Avril 2017 -->
 
 Figure 77. Taux de consommateurs d’aliments issus de l’agriculture biologique (% et IC à 95%) ajustés
@@ -11625,7 +11625,7 @@ Figure 78. Taux de consommateurs d’aliments issus de l’agriculture biologiqu
 région de résidence de l’individu, chez les adultes de 18 à 79 ans (n=2 258)
 
 <!-- p. 298 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 270 / 535 Avril 2017 -->
 
 Les œufs, les fruits, les légumes et les produits laitiers apparaissent comme les groupes d’aliments biologiques les plus fréquemment consommés par les adultes de 18 à 79 ans avec respectivement 30% de consommateurs pour les œufs et entre 18% et 19% pour les autres groupes d’aliments (Tableau 108).
@@ -11664,7 +11664,7 @@ En revanche, une étude de l’Afssa conduite en 2003 à partir des données de 
 Par ailleurs, plusieurs études nationales se sont également intéressées à la consommation de produits biologiques en France mais en utilisant des indicateurs différents et non comparables à ceux définis dans l’étude INCA3. Ainsi, la 14ème édition du baromètre de consommation et de perception des produits biologiques a montré que près de 9 français sur 10 (89%) ont consommé au moins une fois des produits issus de l’agriculture biologique au cours de l’année 2016 et près de 7 sur 10 (69%) de façon régulière (au moins une fois par mois) (Agence BIO 2017). Les produits biologiques les plus consommés étaient, comme pour l’étude INCA3, les fruits et légumes, les produits laitiers et les œufs. De même, la part de consommateurs de produits biologiques était plus importante chez les individus présentant une profession et une catégorie socio-professionnelle élevée. Le BSN 2008 a, quant à lui, rapporté que 38% des adultes de 18 à 75 ans interrogés avaient déclaré avoir consommé des produits issus de l’agriculture biologique au moins une fois au cours des 15 jours précédant l’enquête (Escalon, Bossard, et Beck 2009). Le taux de consommateurs de produits biologiques observé apparaissait également plus élevé chez les personnes âgées.
 
 <!-- p. 299 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 271 / 535 Avril 2017 -->
 
 Par ailleurs, l’enquête de consommation alimentaire belge réalisée en 2014-2015 a observé que 66% de la population des 3 à 64 ans interrogée déclarait consommer des produits biologiques. Plus précisément, 20% de la population interrogée déclarait en consommer rarement, 30% parfois, 14% souvent et 1,7% toujours. Le pourcentage de personnes consommant des produits biologiques avait, comme dans l’étude INCA3, tendance à augmenter avec le niveau d’étude. Les produits biologiques les plus souvent achetés étaient les légumes, les fruits, les produits laitiers, la viande et le pain (Bel 2015a).
@@ -11686,7 +11686,7 @@ Par ailleurs, pour simplifier le recueil, dans la grande majorité des cas cette
 Au final, sur les 44 groupes d’aliments de l’étude INCA3, l’information a été recueillie pour des aliments appartenant à 32 groupes chez les enfants et 31 groupes chez les adultes (aucun aliment du groupe des laits et boissons infantiles n’ayant été consommé chez les adultes) (Tableau 109).
 
 <!-- p. 300 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 272 / 535 Avril 2017 -->
 
 <!-- tableau id=p300-t087 pages=300 -->
@@ -11731,7 +11731,7 @@ Tableau 109. Les aliments pour lesquels le matériau d’emballage est renseign�
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 273 / 535 Avril 2017 -->
 
 Douze types de matériaux d’emballage différents pouvaient être proposés lors du recueil des consommations alimentaires.
@@ -11884,7 +11884,7 @@ ans
 <!-- pied-page: page 278 / 535 Avril 2017 -->
 
 <!-- p. 307 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 279 / 535 Avril 2017 -->
 
 Le matériau d’emballage au contact des denrées a été renseigné pour 45% des aliments consommés par les enfants et pour 36% de ceux consommés par les adultes. Les matériaux les plus fréquemment cités sont le plastique (62% pour les enfants et 60% pour les adultes), les multi-matériaux et papier ou film aluminisé (respectivement 15% et 9,5%) et le verre (respectivement 7,0% et 13%).
@@ -11921,11 +11921,11 @@ chez les adolescents de 15 à 17 ans (n=422)
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 280 / 535 Avril 2017 -->
 
 <!-- p. 307 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 279 / 535 Avril 2017 -->
 
 [^93]: 93 Les préparations à base d’œufs crus correspondent à titre d’exemple à la mayonnaise ou aux mousses au chocolat faites maison
@@ -11935,7 +11935,7 @@ chez les adolescents de 15 à 17 ans (n=422)
 [^95]: 95 La viande de bœuf crue correspond, à titre d’exemple, au steak tartare ou a du carpaccio
 
 <!-- p. 308 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 280 / 535 Avril 2017 -->
 
 *Plusieurs réponses possibles par répondant **Non spécifié: regroupe les non réponses et la modalité "ne sait pas" Source: Etude INCA3 (2014-2015), traitement Anses
@@ -11972,7 +11972,7 @@ fonction du sexe, chez les adolescents de 15 à 17 ans (n=422)
 [^96]: 96 La viande de porc crue ne comprend pas les lardons et la charcuterie.
 
 <!-- p. 309 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 281 / 535 Avril 2017 -->
 
 Par ailleurs, les adolescents dont le représentant a un niveau d'étude supérieur au bac sont plus nombreux à déclarer consommer du poisson cru que les autres adolescents. Ceux dont le représentant a un niveau d’étude Bac +1/3 sont plus nombreux à déclarer consommer des mollusques crus que les adolescents dont le représentant à un niveau d’étude plus faible (Tableau 115).
@@ -12011,7 +12011,7 @@ Les données sont présentées pour les 2 275 adultes ayant répondus à cette p
 Des tendances similaires à celles observées chez les adolescents sont mises en évidence chez les adultes : les œufs et préparations à base d’œufs (65% [62%-68%]), les mollusques (47% [43%-51%]) et le poisson (31% [28%-35%]) sont les denrées animales les plus fréquemment consommées crues chez les adultes (Tableau 116).
 
 <!-- p. 310 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 282 / 535 Avril 2017 -->
 
 Tableau 116. Fréquence de consommation (% et IC à 95%) de différentes denrées animales crues*
@@ -12044,7 +12044,7 @@ Le taux de consommateurs sans cuisson préalable de viande de bœuf et de volail
 Par ailleurs, les viandes de bœuf et de volaille et le poisson sont plus fréquemment déclarés consommés crus par les 18 à 44 ans que par les plus âgés, alors qu’inversement les plus de 44 ans déclarent consommer le plus souvent des mollusques crus.
 
 <!-- p. 311 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 283 / 535 Avril 2017 -->
 
 Tableau 117. Taux de consommateurs (% et IC à 95%) de différentes denrées animales crues*, en
@@ -12091,7 +12091,7 @@ fonction du niveau d’étude97, chez les adultes de 18 à 79 ans (n=2 275)
 [^97]: 97 Ajusté sur l’âge de l’individu
 
 <!-- p. 312 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 284 / 535 Avril 2017 -->
 
 Des résultats similaires à ceux mis en évidence pour le niveau d’étude sont observés pour la PCS : les ouvriers sont plus nombreux à déclarer consommer des lardons crus que les cadres (24% vs 11%). Les cadres sont, à l’inverse, plus nombreux à déclarer consommer de la viande de bœuf (49%) et du poisson crus (56%) que les adultes des autres PCS. Les cadres sont également plus nombreux à consommer des mollusques crus (61%) que les employés (43%) et les ouvriers (32%). Par contre, le taux de consommateurs d’œufs ou de préparation à base d’œufs crus n’est pas associé à la PCS (Tableau 119).
@@ -12122,7 +12122,7 @@ Le taux de consommateurs de certaines denrées animales sans cuisson est différ
 [^98]: 98 Ajusté sur l’âge et le sexe de l’individu
 
 <!-- p. 313 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 285 / 535 Avril 2017 -->
 
 Tableau 120. Taux de consommateurs (% et IC à 95%) de différentes denrées animales crues*, en
@@ -12169,7 +12169,7 @@ fonction de la taille d’agglomération99 chez les adultes de 18 à 79 ans (n=2
 [^99]: 99 Ajusté sur l’âge de l’individu
 
 <!-- p. 314 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 286 / 535 Avril 2017 -->
 
 #### 6.4.2.3 Comparaison à l’étude INCA2
@@ -12201,7 +12201,7 @@ Chez les adultes, la consommation des œufs et préparations à base d’œufs n
 Parmi les 4 catégories de viande (bœuf, cheval, porc et volaille) consommées crues, la viande de bœuf est la plus consommée (par 6,0% des adolescents et 7,6% des adultes, au moins une fois par mois). Environ 6% des adolescents et 7% des adultes consomment également des lardons crus au moins une fois par mois. Chez les adultes, les hommes sont plus nombreux que les femmes à consommer de la viande crue de bœuf (35% vs 25%) ou de volaille (4,3% vs 1,9%), des mollusques (53% vs 40%) et du poisson cru (35% vs 28%).
 
 <!-- p. 315 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 287 / 535 Avril 2017 -->
 
 # 7 Pratiques de préparation et de conservation des aliments
@@ -12221,7 +12221,7 @@ Le choix des types de matériaux est lié à l’âge et au sexe de la personne 
 [^100]: 100 Les ménages pouvant cocher jusqu’à deux types de matériaux, la somme de toutes les modalités peut être supérieure à 100%.
 
 <!-- p. 316 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 288 / 535 Avril 2017 -->
 
 Tableau 123. Répartition des matériaux des ustensiles de cuisson (% des ménages et IC à 95%),
@@ -12261,7 +12261,7 @@ du ménage (n=4 312)
 [^1]: 1 En pierre, en émail, en fer… Test des différences selon la profession et catégorie socio-professionnelle (ajustée sur l'âge) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 317 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 289 / 535 Avril 2017 -->
 
 Le choix d’ustensiles en fonte est également lié à la taille de l’agglomération101 ainsi qu’à la région de résidence des ménages : 22% [18%-26%] des ménages habitant en milieu rural déclarent utiliser des ustensiles en fonte contre 13% [7%-18%] des ménages vivant dans l’agglomération parisienne. De même, 22% [19%-26%] des ménages du Nord-Est déclarent préparer les aliments avec des ustensiles en fonte alors qu’ils ne sont que 13% [9%-18%] en Ile-de-France.
@@ -12285,7 +12285,7 @@ Lorsque le plat préparé est laissé dans son emballage d’origine, une grande
 [^101]: 101 Test ajusté sur l’âge de la personne de référence du ménage
 
 <!-- p. 318 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 290 / 535 Avril 2017 -->
 
 Tableau 125. Type de chauffage des plats préparés infantiles laissés dans leur emballage d’origine
@@ -12341,7 +12341,7 @@ Tableau 126. Type de chauffage des plats préparés spécifiques pour bébé (% 
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 319 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 291 / 535 Avril 2017 -->
 
 #### 7.1.2.2 Chauffage des plats faits-maison pour bébé de 0 à 35 mois
@@ -12373,7 +12373,7 @@ Le type de contenant est lié à l’âge de la personne de référence du ména
 Le type de contenant utilisé pour chauffer les aliments au four à micro-ondes est également lié au niveau d’étude du représentant du ménage (Tableau 129). La vaisselle en verre est plus utilisée par les ménages dont la personne de référence a un niveau d’étude Bac+1/3 (43%) que par ceux dont la personne de référence a un niveau d’étude primaire ou collège (26%). A l’inverse, les contenants en plastique sont moins utilisés par les ménages dont la personne de référence a un niveau d’étude élevé (respectivement 20% et 21% pour ceux dont la personne de référence a un niveau d’étude supérieur au baccalauréat contre 29% pour ceux dont la personne de référence a un niveau d’étude primaire ou collège).
 
 <!-- p. 320 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 292 / 535 Avril 2017 -->
 
 Tableau 128. Répartition des matériaux des contenants utilisés pour le chauffage au four à micro- ondes des aliments (% des ménages et IC à 95%), selon l’âge de la personne de référence du ménage), chez les ménages équipés d’un four à micro-ondes et dont la personne sélectionnée a
@@ -12423,7 +12423,7 @@ La taille de l’agglomération de résidence des ménages est également associ
 [^1]: 1 Tous types de contenant, de la vaisselle en carton, un contenant en silicone, etc. * La modalité « non spécifié » regroupe les non réponses et la modalité « ne sait pas »
 
 <!-- p. 321 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 293 / 535 Avril 2017 -->
 
 A l’inverse, la vaisselle en verre est davantage citée par les ménages résidant dans une commune rurale (35% [30%-40%]) que par ceux habitant dans une agglomération de 20 000 à 99 999 habitants (24% [20%-28%]).
@@ -12439,7 +12439,7 @@ entre 3 et 79 ans et consomme des boissons chaudes (n=3 257)
 De même, l’utilisation d’une bouilloire électrique est plus fréquente chez les ménages dont la personne de référence a un niveau d’étude plus élevé : 51% des ménages déclarent en utiliser une lorsque la personne de référence a un niveau d’étude primaire ou collège contre 69% pour ceux dont la personne de référence a un niveau d’étude Bac+4 et plus (Figure 81). De plus, l’utilisation d’une bouilloire électrique est liée à la PCS de la personne de référence du ménage. La part de ménage déclarant utiliser une bouilloire électrique régulièrement est plus importante lorsque la personne de référence est de profession intermédiaire (53% [46%-60%]), cadre (52% [46%-59%]), retraitée (55% [50%-60%]) ou inactive (58% [45%-69%]) que lorsqu’elle est ouvrier (34% [28%-41%]). Il n’y a pas de lien significatif avec la taille d’agglomération ou la région de résidence du ménage.
 
 <!-- p. 322 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 294 / 535 Avril 2017 -->
 
 Figure 81. Fréquence d’utilisation d’une bouilloire électrique (% des ménages et IC à 95%), selon le
@@ -12469,7 +12469,7 @@ selon l’âge de la personne de référence du ménage, parmi les ménages dont
 Aucune différence significative n’est mise en évidence avec les autres variables sociodémographiques.
 
 <!-- p. 323 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 295 / 535 Avril 2017 -->
 
 Les ustensiles de cuisine en inox ou dotés d’un revêtement antiadhésif sont les contenants les plus utilisés par les ménages pour la cuisson des aliments.
@@ -12497,7 +12497,7 @@ Peu de fruits consommés crus par les enfants de 4 à 17 ans ne subissent aucune
 Le type de préparation des fruits crus varie selon l’âge de l’individu : les fruits sont plus fréquemment épluchés lorsqu’ils sont destinés à des enfants jeunes. Aucune différence significative n’est mise en évidence selon le sexe.
 
 <!-- p. 324 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 296 / 535 Avril 2017 -->
 
 Tableau 131. Fréquence de citation des pratiques de préparation des fruits consommés crus (% et IC
@@ -12532,7 +12532,7 @@ Tableau 131. Fréquence de citation des pratiques de préparation des fruits con
 Test des différences selon l'âge après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Le taux (% et IC à 95%) est calculé en tenant compte des données manquantes Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 325 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 297 / 535 Avril 2017 -->
 
 Le type de préparation est également lié au niveau d’étude102 du représentant de l’enfant. La part d’enfants (ou son représentant selon l’âge) déclarant éplucher les pommes et poires ainsi que les pêches et nectarines augmente avec le niveau d’étude du représentant (pommes et poires : 47% [41%-54%] pour un niveau primaire ou collège contre 63% [56%-69%] pour un Bac+4 et plus ; pêches et nectarines : respectivement 17% [13%-22%] contre 40% [34%-47%]). Le même comportement est observable en fonction de la PCS103 du représentant : la part d’enfants (ou leur représentant selon l’âge) indiquant éplucher les pommes et poires ainsi que les pêches et nectarine avant de les consommer crues est plus importante lorsque la PCS du représentant est élevée (respectivement 64% [57%-71%] et 39% [32%-47%] lorsqu’il est cadre contre 48% [43%-53%] et 20% [16%-24%] lorsqu’il est employé et 21% [13%-30%] pour le pêches et nectarines lorsqu’il est ouvrier).
@@ -12550,7 +12550,7 @@ Les pratiques de préparation utilisées varient selon l’âge de l’enfant. L
 [^103]: 103 L’âge de l’individu est significativement lié aux types de préparation mais les faibles effectifs empêchent le modèle avec ajustement sur l’âge de converger, les résultats sont donc présentés sans ajustement
 
 <!-- p. 326 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 298 / 535 Avril 2017 -->
 
 Tableau 132. Fréquence de citation des pratiques de préparation des légumes consommés crus (% et
@@ -12585,7 +12585,7 @@ IC à 95%, plusieurs réponses possibles), selon l’âge, chez les enfants de 4
 Test des différences selon l'âge après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) La fréquence (% et IC à 95%) est calculée en tenant compte des données manquantes Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 327 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 299 / 535 Avril 2017 -->
 
 Le type de préparation est également lié au niveau d’étude104 du représentant de l’enfant. Les tomates consommées par les enfants de 4 à 17 ans sont plus souvent lavées lorsque le représentant a au minimum un Bac+4 (89% [84%-93%]) comparé à ceux dont le représentant a un niveau de dépassant pas le collège (78% [72%-83%]). De même, le taux d’épluchage des concombres et carottes augmente avec le niveau d’étude du représentant : 64% [59%-69%] pour un niveau primaire ou collège, 68% [60%-74%] pour un niveau lycée ou Baccalauréat, 71% [66%-77%] pour un Bac+1/3 et 77% [71%-83%] pour un Bac+4 et plus. Le même comportement est observable en fonction de la PCS105 du représentant : les concombres et carottes sont plus régulièrement épluchés lorsque le représentant est cadre (80% [75%-85%]) que lorsqu’il est employé (64% [58%-69%]) ou inactif (61% [48%-72%]).
@@ -12605,7 +12605,7 @@ Le mode de préparation des fruits crus varie selon l’âge et le sexe de l’i
 [^105]: 105 L’âge de l’individu est significativement lié aux types de préparation mais les faibles effectifs empêchent le modèle avec ajustement sur l’âge de converger, les résultats sont donc présentés sans ajustement
 
 <!-- p. 328 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 300 / 535 Avril 2017 -->
 
 Tableau 133. Fréquence de citation des pratiques de préparation des fruits consommés crus (% et IC
@@ -12640,7 +12640,7 @@ Tableau 133. Fréquence de citation des pratiques de préparation des fruits con
 Test des différences selon l'âge après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) La fréquence (% et IC à 95%) est calculée en tenant compte des données manquantes Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 329 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 301 / 535 Avril 2017 -->
 
 Le type de préparation est également lié au niveau d’étude106 et à la PCS107 de l’individu. Les adultes sont plus nombreux à déclarer éplucher les pêches et nectarines lorsqu’ils ont un niveau d’étude supérieur (34% [28%-40%] chez les Bac+1/3) que lorsqu’ils ont un niveau d’étude ne dépassant pas le collège (24% [20%-27%]). Parmi les adultes de 18 à 79 ans interrogés, les ouvriers sont moins nombreux à déclarer éplucher les pommes et poires (36% [28%-45%]) que les individus de profession intermédiaire (55% [47%-63%]), les retraités (65% [59%-70%]) et les autres inactifs (55% [46%-64%]). La part d’individus déclarant éplucher les pêches et nectarines ainsi que laver les fraises et fruits rouges est plus faible chez les artisans (respectivement 18% [10%-30%] et 73% [47%-89%]) que chez les retraités (38% [33%-43%] pour les pêches et nectarines) et ceux de profession intermédiaire (93% [89%-95%] pour les fraises et fruits rouges).
@@ -12660,7 +12660,7 @@ Les pratiques de préparation utilisées varient selon l’âge de la personne d
 [^108]: 108 Test ajusté sur l’âge de l’individu
 
 <!-- p. 330 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 302 / 535 Avril 2017 -->
 
 Tableau 134. Fréquence de citation des pratiques de préparation des légumes consommés crus (% et
@@ -12695,7 +12695,7 @@ IC à 95%, plusieurs réponses possibles), chez les adultes de 18 à 79 ans (n=2
 Test des différences selon l'âge après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) La fréquence (% et IC à 95%) est calculée en tenant compte des données manquantes Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 331 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 303 / 535 Avril 2017 -->
 
 Le niveau d’étude109 et la PCS110 sont également associés aux pratiques de préparation utilisées. Les individus ayant un niveau d’étude primaire ou collège déclarent moins souvent laver les tomates que ceux ayant au moins un Bac+4 (86% [82%-90%] contre 96% [94%-98%]). A l’inverse, ceux ayant au minimum un Bac+4 déclarent moins souvent essuyer les concombres et carottes (9,7% [6,3%-13,0%]) que ceux ayant un niveau d’étude plus faible (17% [13%-21%] pour un niveau primaire ou collège, 19% [13%-26%] pour un niveau lycée ou Baccalauréat et 18% [13%-23%] pour un bac+1/3). Les retraités déclarent plus fréquemment éplucher les tomates (14% [11%-18%]) que les employés (6,1% [3,7%-10,1%]), les individus de profession intermédiaire (4,4% [2,6%-7,2%]), les cadres (4,1% [2,3%-7,0%]) et les artisans (0,3% [0,0%-2,0%]). De même, les retraités essuient plus souvent les champignons avant de les consommer crus que les employés (26% [21%-31%] contre 15% [11%-20%]). Par ailleurs, la part d’adultes essuyant les salades est plus importante chez les ouvriers (28% [21%-37%]) que chez les retraités et les individus de profession intermédiaire (15% [11%-20%] pour les deux catégories).
@@ -12719,7 +12719,7 @@ Le type de préparation des fruits avant de les consommer cuits varie selon l’
 [^111]: 111 Test ajusté sur l’âge de l’individu
 
 <!-- p. 332 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 304 / 535 Avril 2017 -->
 
 Tableau 135. Fréquence de citation des pratiques de préparation des fruits consommés cuits (% des
@@ -12756,7 +12756,7 @@ ménage (n=4 313)
 Test des différences selon l'âge après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) La fréquence (% et IC à 95%) est calculée en tenant compte des données manquantes Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 333 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 305 / 535 Avril 2017 -->
 
 La fréquence d’épluchage des pommes et poires augmente avec le niveau d’étude de la personne de référence112 : 56% [53%-60%] pour un niveau primaire ou collège, 57% [51%-62%] pour un niveau lycée ou Baccalauréat, 62% [56%-68%] pour un bac+1/3 et 65% [61%-70%] pour un Bac+4 et plus. Les pêches et nectarines sont plus fréquemment épluchés par les ménages dont la personne de référence a au moins un niveau d’étude Bac+4 (31% [26%-36%]) comparé à ceux dont la personne de référence a un niveau d’étude lycée ou Baccalauréat (22% [17%-26%]). Aucune différence significative n’est mise en évidence selon la PCS113.
@@ -12776,7 +12776,7 @@ De plus, le type de préparation des fruits avant de les consommer cuits varie s
 [^114]: 114 Test ajusté sur l’âge de la personne de référence du ménage
 
 <!-- p. 334 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 306 / 535 Avril 2017 -->
 
 Tableau 136. Fréquences de citation des pratiques de préparation des légumes consommés cuits (% des ménages et IC à 95%, plusieurs réponses possibles), selon l’âge de la personne de référence du
@@ -12811,7 +12811,7 @@ ménage (n=4 313)
 Test des différences selon l'âge après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) La fréquence (% et IC à 95%) est calculée en tenant compte des données manquantes Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 335 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 307 / 535 Avril 2017 -->
 
 En outre, les ménages sont plus nombreux à déclarer essuyer les concombres, carottes et pommes de terre lorsque la personne de référence du ménage a un niveau d’étude ne dépassant pas le collège (19% [16%-22%]) que lorsqu’elle a un niveau d’étude élevé (12% [9%-15%] pour un Bac+4 et plus)115. A l’inverse, la fréquence d’épluchage de ces légumes augmente avec le niveau d’étude de la personne de référence (79% [76%-83%] pour un niveau primaire ou collège, 83% (79%-88% pour un niveau lycée ou Baccalauréat, 86% [82%-89%] pour un Bac+1/3 et 87% [83%-91%] pour un Bac+4 ou plus).
@@ -12835,7 +12835,7 @@ Plus l’enfant est jeune et plus les fruits sont épluchés avant d’être con
 [^117]: 117 Test ajusté sur l’âge de la personne de référence du ménage
 
 <!-- p. 336 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 308 / 535 Avril 2017 -->
 
 ## 7.3 Pratiques de conservation des aliments
@@ -12867,7 +12867,7 @@ emballages des aliments (% des ménages) (n=4 357)
 Le suivi des instructions concernant la conservation varie de selon le niveau d’étude de la personne de référence du ménage (Tableau 137). Le pourcentage de ménages déclarant suivre systématiquement les instructions diminue lorsque le niveau d’étude de la personne de référence augmente : 45,5% pour un niveau d’étude primaire ou collège contre 37,8% pour un niveau Bac +4 et plus. En revanche, la proportion de ceux qui suivent souvent les instructions est plus importante dans les ménages dont la personne de référence a un niveau d’étude Bac +4 et plus (46,2%) que chez ceux où la personne de référence a un niveau d’étude primaire ou collège (34,0%). Toutefois, si l’on regroupe les modalités toujours et souvent, les ménages dont la personne de référence a un niveau d’étude Bac +4 et plus (84,0% [80,3%-87,7%] suivent davantage les instructions de conservation que ceux dont la personne de référence a un niveau d’étude primaire ou collège (79,5% [76,7%-82,3%]).
 
 <!-- p. 337 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 309 / 535 Avril 2017 -->
 
 Tableau 137. Répartition de la fréquence de suivi des instructions de conservation présentes sur les
@@ -12913,7 +12913,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 [^118]: 118 Ajusté sur l’âge de la personne de référence du ménage
 
 <!-- p. 338 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 310 / 535 Avril 2017 -->
 
 Le suivi des instructions concernant la conservation des aliments n’est significativement lié ni à la région de résidence, ni à l’âge ni au sexe de la personne de référence du ménage.
@@ -12949,7 +12949,7 @@ Pour toutes les catégories d’aliments proposés, la plus grande partie des m�
 [^119]: 119 La modalité « refroidissement à température ambiante puis conservation au réfrigérateur/congélateur » correspond au regroupement des réponses « Avant de les placer au réfrigérateur/congélateur, vous les laissez refroidir à température ambiante moins de 2h », « Avant de les placer au réfrigérateur/congélateur, vous les laissez refroidir à température ambiante entre 2 et 6h » et « Avant de les placer au réfrigérateur/congélateur, vous les laissez refroidir à température ambiante plus de 6h »
 
 <!-- p. 339 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 311 / 535 Avril 2017 -->
 
 ##### Figure 83. Répartition du mode de refroidissement des aliments pour une consommation ultérieure (% des ménages et IC à 95%) par catégorie d’aliments (n=4 337)120
@@ -12959,7 +12959,7 @@ Par ailleurs, les ménages qui ont déclaré refroidir les aliments à températ
 [^120]: 120 Sur les 4 337 ménages ayant complété cette question, certains n’y ont répondu qu’en partie, ce qui explique la présence de données manquantes pour certains types d’aliments
 
 <!-- p. 340 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 312 / 535 Avril 2017 -->
 
 Figure 84. Répartition de la durée de refroidissement à température ambiante des aliments pour une
@@ -12973,7 +12973,7 @@ réfrigérateur/congélateur
 Les pratiques de refroidissement des plats par les ménages, en vue d’une consommation ultérieure, varient selon la tranche d’âge de la personne de référence du ménage pour les viandes, les quiches et pizzas, les féculents, les entremets et crèmes dessert et les pâtisseries et gâteaux (Tableau 140).Par exemple, 64% des ménages dont la personne de référence a entre 45 et 64 ans refroidissent leurs quiches et pizzas à température ambiante avant de les mettre au réfrigérateur contre 57% pour les ménages dont la personne de référence est âgée de 18 à 44 ans et 51% pour les ménages dont la personne de référence est âgée de 65 ans et plus. Pour les entremets, dans les ménages dont la personne de référence est jeune, les répondants les font refroidir directement au réfrigérateur ou au congélateur plus fréquemment que les ménages dont la personne de référence est plus âgée (42% lorsque la personne de référence a de 18 à 44 ans contre 30% lorsqu’elle a de 45 à 64 ans et 29% lorsqu’elle a 65 ans ou plus).
 
 <!-- p. 341 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 313 / 535 Avril 2017 -->
 
 Tableau 140. Répartition du mode de refroidissement des aliments pour une consommation ultérieure (% des ménages et IC à 95%) par catégorie d’aliments, selon l’âge de la personne de
@@ -13016,7 +13016,7 @@ référence du ménage (n=4 337)
 a La modalité "non spécifié" regroupe les non réponses et les modalités "ne sait pas" et "autres" Test des différences selon la tranche d'âge sans prise en compte de la modalité "non spécifié": ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 342 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 314 / 535 Avril 2017 -->
 
 Des comportements  différents apparaissent en fonction du sexe de la personne de référence pour certaines préparations culinaires. Ainsi les ménages dont la personne de référence est un homme sont relativement plus nombreux à laisser la viande refroidir à température ambiante avant de la conserver au réfrigérateur ou au congélateur (73% [70%-75%] vs 66% [62%-70%] lorsqu’elle est une femme).
@@ -13061,7 +13061,7 @@ de référence du ménage (n=4 306)
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 315 / 535 Avril 2017 -->
 
 a La modalité "non spécifié" regroupe les non réponses et les modalités "ne sait pas" et "autres" Test des différences selon le niveau d'étude sans les données manquantes et la modalité "ne sait pas": ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
@@ -13079,7 +13079,7 @@ Les féculents sont, quant à eux, refroidis différemment selon la taille de l�
 Les trois quarts des répondants déclarent que les préparations culinaires maison sont totalement consommés au plus tard le lendemain ou le surlendemain de la préparation (39% [37%-42%] le lendemain et 37% [35%-39%] le surlendemain) (Figure 85). Seuls 7,0% [5,8%-8,5%] des répondants déclarent que les préparations culinaires maison sont totalement consommées le jour même de la préparation.
 
 <!-- p. 344 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 316 / 535 Avril 2017 -->
 
 0,6%
@@ -13122,7 +13122,7 @@ du ménage, ajusté sur l’âge de la personne de référence (n=4 315)
 Test des différences selon le niveau d'étude sans la modalité "ne sait pas": ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 345 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 317 / 535 Avril 2017 -->
 
 Des résultats similaires sont observés pour la PCS121 : les ménages dont la personne de référence est ouvrier sont plus nombreux que les ménages dont la personne de référence est cadre à finir de consommer les préparations culinaires maison le jour même de leur préparation (9,1% [5,6%-12,7%] vs 3,1% [1,2%-5,0%]). Les ménages dont la personne de référence est cadre ont aussi plus tendance que les ménages dont la personne de référence est ouvrier ou inactif (hors retraité) à finir de consommer les plats au plus tard 3 jours après leur préparation (25% [20%-30%] vs 6,3% [3,8%-8,8%] pour les ouvriers ou 13% [6%-20%] pour les inactifs (hors retraité).
@@ -13153,7 +13153,7 @@ Enfin, le délai entre la préparation et la fin de consommation des préparatio
 [^121]: 121 Ajusté sur l’âge de la personne de référence du ménage
 
 <!-- p. 346 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 318 / 535 Avril 2017 -->
 
 Tableau 144. Répartition du délai entre la préparation et la fin de consommation des préparations culinaires maison (% des ménages et IC à 95%), selon la taille d’agglomération, ajustée sur l’âge de
@@ -13199,7 +13199,7 @@ Test des différences selon l'étude sans la modalité "ne sait pas": ns (non si
 Source : Etudes INCA2 (2006-2007) et INCA3 (2014-2015), traitement Anses
 
 <!-- p. 347 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 319 / 535 Avril 2017 -->
 
 #### 7.3.4 Durée de vie des denrées chez le consommateur
@@ -13221,7 +13221,7 @@ Pour l’ensemble des aliments cités, les ménages déclarent les consommer gé
 [^123]: 123 Sur les 4 372 ménages ayant répondu au questionnaire auto-administré, 16 ménages n’ont pas répondu à la question sur le dépassement des DLC et 15 sur la durée maximale de conservation des produits non pré-emballés. Certains ménages n’ont répondu qu’en partie à la question, d’où la présence de données manquantes pour certains types d’aliments.
 
 <!-- p. 348 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 320 / 535 Avril 2017 -->
 
 Figure 86. Fréquence de respect ou de dépassement des DLC (% des ménages et IC à 95%) pour
@@ -13229,7 +13229,7 @@ Figure 86. Fréquence de respect ou de dépassement des DLC (% des ménages et I
 différents aliments (n=4 356)
 
 <!-- p. 349 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 321 / 535 Avril 2017 -->
 
 Pour les analyses d’association avec les variables socio-démographiques, les modalités « 1 à 3 jours après la DLC » et « 4 à 6 jours après la DLC » ainsi que les modalités « 7 à 15 jours après la DLC » et « Plus de 15 jours après la DLC » ont été regroupées. L’âge de la personne de référence du ménage est  lié à la variable concernant le respect ou le dépassement de la DLC mais les faibles effectifs empêchent le modèle avec ajustement sur l’âge de converger dans le cas de la PCS et de la taille d’agglomération; les résultats sont donc présentés sans ajustement dans ces deux cas (cf. 2.6.4.3).
@@ -13237,7 +13237,7 @@ Pour les analyses d’association avec les variables socio-démographiques, les 
 Les pratiques de respect ou de dépassement de la DLC pour les aliments proposés sont différentes selon la tranche d’âge de la personne de référence du ménage (Tableau 146). Par exemple, le pourcentage de ménages déclarant consommer le jambon avant la DLC est plus élevé lorsque la personne de référence du ménage a 65 ans ou plus, que lorsqu’elle a de 18 à 44 ans (52% vs 40%). De plus, les ménages dont la personne de référence est plus âgée sont moins nombreux à juger à l’aspect ou à l’odeur : 1,1% lorsqu’elle a de 65 à 79 ans, contre 5,2% lorsqu’elle a de 18 à 44 ans. Les ménages dont la personne de référence a 65 ans ou plus sont également moins nombreux (3,0%) à déclarer ne pas regarder la DLC du beurre ou de la margarine que ceux dont la personne de référence est plus jeune (8,2% lorsqu’elle a de 18 à 44 ans et 6,9% lorsqu’elle a de 45 à 64 ans).
 
 <!-- p. 350 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 322 / 535 Avril 2017 -->
 
 Tableau 146. Fréquence de respect ou de dépassement des DLC (% des ménages et IC à 95%) pour
@@ -13290,13 +13290,13 @@ Test des différences selon la tranche d'âge sans les données manquantes: ns (
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 351 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 323 / 535 Avril 2017 -->
 
 Les fréquences de respect ou de dépassement des DLC sont également associées au niveau d’étude de la personne de référence du ménage dans le cas du des plats cuisinés, de la viande et du beurre (Tableau 147). Les ménages dont la personne de référence a un niveau d’étude primaire ou collège sont plus nombreux à déclarer consommer le beurre avant la DLC que ceux dont la personne de référence a un niveau d’étude Bac +4 et plus (39% contre 30%). A l’inverse, les ménages dont la personne de référence a un niveau d’étude primaire ou collège sont moins nombreux à déclarer juger à l’aspect ou à l’odeur le beurre et la margarine que ceux dont la personne de référence a un niveau d’étude Bac +4 et plus (4,0% vs 10%). Les ménages où la personne de référence a un niveau d’étude primaire ou collège sont aussi plus nombreux que ceux avec un niveau d’étude Bac +4 et plus à déclarer consommer la viande avant la DLC (53% vs 44%).
 
 <!-- p. 352 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 324 / 535 Avril 2017 -->
 
 Tableau 147. Fréquence de respect ou de dépassement des DLC (% des ménages et IC à 95%) pour différents aliments en fonction du niveau d’étude de la personne de référence du ménage ajusté sur l’âge de la personne de référence (n=4 325)
@@ -13346,7 +13346,7 @@ Tableau 147. Fréquence de respect ou de dépassement des DLC (% des ménages et
 Test des différences selon le niveau d'étude sans les données manquantes: ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 353 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 325 / 535 Avril 2017 -->
 
 Par ailleurs les fréquences des différentes pratiques de dépassement des DLC sont associées à la PCS de la personne de référence du ménage (Annexe 19). Les ménages dont la personne de référence est cadre/de profession libérale sont plus nombreux que les ménages dont la personne de référence est ouvrier à consommer, au plus tard, le saumon fumé 1 à 6 jours après la DLC (14% vs 6,8%). En revanche, les ménages dont la personne de référence est employé sont plus nombreux (5,7%) que ceux dont la personne de référence est ouvrier (1,1%), artisan/commerçant/chef d’entreprise (0,8%) ou retraité (1,0%) à le consommer en jugeant à l’aspect ou à l’odeur. Concernant le jambon pré-emballé, les ménages dont la personne de référence est cadre sont moins nombreux à le consommer avant la DLC que les ménages dont la personne de référence est ouvrier (33% vs 49%).
@@ -13360,7 +13360,7 @@ Les pratiques concernant le respect ou le dépassement des DLC des différents a
 Les ménages de l’étude INCA3 déclarent consommer plus tardivement les différents produits proposés que ceux de l’étude INCA2. Ils sont 19% à déclarer consommer le jambon au plus tard 1 à 6 jours après la DLC contre 11% dans l’étude INCA2, 11% vs 6,3% pour le saumon, 13% vs 6,3% pour les plats cuisinés et 8,1% vs 4,1% pour la viande. A l’inverse, ils sont moins nombreux à déclarer consommer les différents produits avant la DLC : 46% pour l’étude INCA3 contre 53% pour l’étude INCA2 dans le cas du jambon, 50% vs 58% pour le saumon, 32% vs 47% pour les plats cuisinés et 50% vs 61% pour la viande (Tableau 148).
 
 <!-- p. 354 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 326 / 535 Avril 2017 -->
 
 Tableau 148. Fréquence de respect ou de dépassement des DLC (% des ménages et IC à 95%) pour
@@ -13415,7 +13415,7 @@ Lors de la visite à domicile, l’enquêteur a relevé la DLC des produits frai
 Pour chacune des catégories, la DLC d’un seul produit choisi au hasard a été relevée. Afin de regarder les différences entre ce qui a été déclaré dans le questionnaire auto-administré et ce qui a été relevé dans les réfrigérateurs, seuls les résultats concernant le jambon (cuit ou cru), le saumon fumé ou le beurre et la margarine sont présentés par la suite. Compte tenu du fait que les
 
 <!-- p. 355 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 327 / 535 Avril 2017 -->
 
 DLC sont très différentes entre le jambon cuit (30-42 jours) et le jambon cru (70-120 jours) ainsi qu’entre le beurre (maximum 70 jours) et la margarine (maximum 120 jours), les différents résultats sont présentés en regroupant ces aliments (jambon cru/cuit ; beurre/margarine) et en les séparant (jambon cru ; jambon cuit ; beurre ; margarine). Pour les différents aliments prélevés dans le réfrigérateur, la DLC n’est pas dépassée pour plus de 80% des cas. Par contre il apparait que les dépassements important de la DLC (plus de 15 jours) sont plus souvent rencontrés pour les beurres et les margarines que pour le jambon ou le saumon pré-emballés : 5,0% (5,8% pour le beurre et 3,2% pour la margarine) vs 0,6% pour le jambon (cuit et cru) et 1,1% pour le saumon fumé (Figure 87). Les dépassements de DLC d’1 à 3 jours se rencontrent plus fréquemment pour le saumon fumé (9,1%) que pour le jambon cuit ou cru (2,2%) ou le beurre et la margarine (1,1%).
@@ -13425,7 +13425,7 @@ Figure 87. Fréquence de respect et de dépassement de la DLC relevée (% des m�
 pour des produits trouvés dans le réfrigérateur
 
 <!-- p. 356 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 328 / 535 Avril 2017 -->
 
 #### 7.3.4.2 Conservation des produits non préemballés
@@ -13441,7 +13441,7 @@ Figure 88. Fréquence de la durée maximale de conservation après achat (% des 
 95%) des produits achetés non préemballés (n=4 357) La durée maximale de conservation des denrées achetées non préemballées est variable selon la tranche d’âge de la personne de référence du foyer (Tableau 149). Par exemple, les ménages dont la personne de référence a entre 18 et 44 ans sont plus nombreux que ceux dont la personne de référence a 65 ans ou plus à indiquer consommer le jambon à la coupe au maximum 4 à 7 jours après la date d’achat (respectivement 15% et 7,9%) mais ils sont moins nombreux à déclarer le consommer 2 à 3 jours après l’achat (40% vs 55%). Les ménages dont la personne de référence a entre 18 et 44 ans sont moins nombreux à indiquer consommer le fromage à la coupe au maximum 4 à 7 jours après la date d’achat que ceux dont la personne de référence à 45 ans et plus (25% contre 35% lorsque la personne de référence est âgée de 45 à 64 ans et 44% lorsqu’elle est âgée de 65 ans et plus). Enfin, les ménages dont la personne de référence a entre 18 et 44 ans sont plus nombreux à consommer la viande non préemballée en jugeant à son aspect ou son odeur que les ménages dont la personne de référence à 45 ans et plus (3,2% contre 1,4% lorsque la personne de référence est âgée de 45 à 64 ans et 0,7% lorsqu’elle est âgée de 65 à 79 ans).
 
 <!-- p. 357 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 329 / 535 Avril 2017 -->
 
 Tableau 149. Fréquence de la durée maximale de conservation après achat (% et IC à 95%) des produits achetés non préemballés, en fonction de l’âge de la personne de référence du ménage
@@ -13502,7 +13502,7 @@ Test des différences selon la tranche d'âge sans la modalité « non spécifi�
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 358 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 330 / 535 Avril 2017 -->
 
 De plus, le sexe de la personne de référence du ménage influence les durées de consommation des charcuteries (autre que le jambon) achetées non préemballées et le fromage : les hommes déclarent consommer plus souvent les charcuteries plus d’une semaine après l’achat que les femmes (1,9% [1,3%-2,9%] vs 0,8% [0,3%-1,8%]) et le fromage à la coupe 4 à 7 jours après l’achat (36% [33%-38%] vs 29% [25%-33%]).
@@ -13510,7 +13510,7 @@ De plus, le sexe de la personne de référence du ménage influence les durées 
 La durée maximale de conservation varie aussi selon le niveau d’étude de la personne de référence pour le jambon, le fromage et la viande non pré-emballés achetés à la coupe (Tableau 150). Les ménages dont la personne de référence a un niveau d’étude primaire ou collège sont plus nombreux à déclarer consommer le fromage à la coupe 2 à 3 jours après la date d’achat que ceux dont la personne de référence a un niveau d’étude Bac +1 et plus (15% vs 9,8% pour Bac +1/3 et 7,7% pour Bac +4 et plus). En revanche, ils sont moins nombreux à déclarer le consommer plus d’une semaine après l’achat que les ménages dont la personne de référence à un niveau d’étude supérieur au Bac (22% contre 34% pour Bac +1/3 et Bac +4 et plus). Les ménages dont la personne de référence a un niveau d’étude Bac maximum sont plus nombreux à déclarer consommer la viande le lendemain de l’achat que ceux dont la personne de référence a un niveau d’étude Bac +4 et plus (29% pour un niveau d’étude primaire ou collège et 30% pour un niveau d’étude lycée vs 19% pour un niveau d’étude Bac +4 et plus).
 
 <!-- p. 359 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 331 / 535 Avril 2017 -->
 
 Tableau 150. Fréquence de la durée maximale de conservation après achat (% des ménages et IC à
@@ -13571,7 +13571,7 @@ Test des différences selon le niveau d'étude sans les données manquantes: ns 
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 360 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 332 / 535 Avril 2017 -->
 
 Concernant la PCS, des résultats semblables à ceux concernant le niveau d’étude sont observés (Annexe 20). Les ménages dont la personne de référence est ouvrier ou artisan sont plus nombreux, que ceux dont la personne de référence est cadre, à déclarer consommer le fromage à la coupe jusqu’à 2 à 3 jours après son achat (18% pour les ouvriers et 17% pour les artisans vs 5,1% pour les cadres). A l’inverse, les ménages dont la personne de référence est ouvrier sont moins nombreux, que ceux dont la personne de référence est cadre ou de profession intermédiaire, à consommer le fromage au maximum plus d’une semaine après son achat : 18% pour les ouvriers vs 38% pour les cadres et 31% pour les professions intermédiaires. Les ménages où la personne de référence est retraitée sont plus nombreux que ceux dont la personne de référence est cadre à déclarer consommer la viande et le jambon le lendemain de l’achat : 29% vs 18% pour la viande et 19% vs 8,6% pour le jambon. En revanche, les ménages où la personne de référence est ouvrier sont plus nombreux à consommer les entrées froides traiteurs (type salade piémontaise, etc.) 2 à 3 jours après leur achat que ceux où elle est retraitée (41% vs 24%).
@@ -13585,7 +13585,7 @@ La consommation après l’achat des produits non pré-emballés varie égalemen
 Les ménages interrogés dans le cadre de l’étude INCA3 sont plus nombreux à consommer les entrées froides traiteur 4 à 7 jours après l’achat que ceux interrogés dans le cadre de l’étude INCA2 (14% vs 10%) et ils sont plus nombreux à consommer le fromage à la coupe plus d’une semaine après l’achat (27% vs 20%) (Tableau 151). A l’inverse ils sont moins nombreux à déclarer consommer le jambon ou les autres charcuteries 2 à 3 jours après l’achat : 48% vs 57% pour le jambon et 40% vs 47% pour les autres charcuteries.
 
 <!-- p. 361 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 333 / 535 Avril 2017 -->
 
 Tableau 151. Fréquence de la durée maximale de conservation après achat (% des ménages et IC à
@@ -13642,7 +13642,7 @@ Test des différences selon l’étude sans les modalités « non spécifié » 
 Source : Etudes INCA2 (2006-2007) et INCA3 (2014-2015), traitement Anses
 
 <!-- p. 362 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 334 / 535 Avril 2017 -->
 
 #### 7.3.5 Stockage dans le réfrigérateur
@@ -13664,7 +13664,7 @@ Afin de regarder si la température citée par les répondants varie selon les v
 Il apparait que la température citée est différente selon le sexe de la personne de référence du ménage (Tableau 152). Les ménages dont la personne de référence est une femme sont relativement plus nombreux à ne pas savoir quelle est la température nécessaire pour le réfrigérateur (13% vs 8,6%).
 
 <!-- p. 363 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 335 / 535 Avril 2017 -->
 
 Tableau 152. Fréquence des températures du réfrigérateur jugées nécessaires (% des ménages et IC
@@ -13721,7 +13721,7 @@ Test des différences selon la PCS : ns (non significatif), * (p<0,05), ** (p<0,
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 364 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 336 / 535 Avril 2017 -->
 
 La température jugée nécessaire pour le réfrigérateur n’est, en revanche, liée ni à l’âge de la personne de référence, ni à la région ou à la taille de l’agglomération de résidence.
@@ -13752,7 +13752,7 @@ La température réelle du réfrigérateur des ménages participants a été rel
 [^124]: 124 Les valeurs aberrantes identifiées par les bornes correspondantes à la moyenne ± 3 écart-types ont été supprimées (soit 76 valeurs inférieures à - 3°C)
 
 <!-- p. 365 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 337 / 535 Avril 2017 -->
 
 Figure 90. Répartition de la température relevée dans le réfrigérateur (% des ménages et IC à 95%)
@@ -13794,7 +13794,7 @@ Test des différences selon la région: ns (non significatif), * (p<0,05), ** (p
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 366 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 338 / 535 Avril 2017 -->
 
 La température relevée dans le réfrigérateur n’est, en revanche, pas  différente selon le sexe, la taille d’agglomération de résidence, le niveau d’étude et la PCS de la personne de référence.
@@ -13812,7 +13812,7 @@ Concernant les aliments non pré-emballés achetés à la coupe ou au rayon trai
 La température de consigne de 4°C des réfrigérateurs ménagers n’est connue que par un tiers des ménages. Toutefois, ils sont 76% à dire que celle-ci doit se situer entre 2°C et 6°C, et 10% à déclarer ne pas la connaitre. La méconnaissance de cette information diminue lorsque le niveau d’étude ou la PCS de la personne de référence augmente. Depuis l’étude INCA2 (2006-2007), la part des ménages ne connaissant pas la température de 4°C a toutefois presque été divisée par deux (9,9% vs 17%). Les relevés de températures réalisés à domicile, dans le réfrigérateur des ménages, indiquent une température comprise entre 2°C et 6°C dans 51% des cas.
 
 <!-- p. 367 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 339 / 535 Avril 2017 -->
 
 ## 7.4 Pratiques de traitement de l’eau du robinet à domicile
@@ -13854,7 +13854,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Près d’un quart des ménages ayant un puit privé (23%) utilisent l’eau provenant de ce puits comme eau de boisson et un tiers (35%) pour la préparation des repas ou le lavage des fruits et légumes. Pour ces usages, l’eau est le plus souvent non traitée avant son utilisation: seuls 24% [15%-36%] des foyers qui l’utilisent comme eau de boisson et/ou pour la préparation des repas la traitent. Dans le cas d’une utilisation comme eau de boisson, 73% des ménages ne la traitent pas. Ils sont 63% dans le cas d’une utilisation de l’eau du puits pour les repas et 64% pour une utilisation comme eau de boisson et pour la préparation des repas (Figure 91).
 
 <!-- p. 368 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 340 / 535 Avril 2017 -->
 
 Figure 91. Traitement préalable de l’eau de puits privé en fonction de son utilisation comme boisson
@@ -13881,7 +13881,7 @@ Exemple de lecture : 42% des ménages utilisent l'eau de leur puits comme eau de
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 369 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 341 / 535 Avril 2017 -->
 
 #### 7.4.2 Traitement125 de l’eau du robinet à domicile
@@ -13920,7 +13920,7 @@ De plus, l’utilisation d’un adoucisseur est liée à la région d’habitati
 [^126]: 126 Ajusté sur l’âge de la personne de référence du foyer
 
 <!-- p. 370 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 342 / 535 Avril 2017 -->
 
 S’agissant des PCS, les carafes filtrantes sont plus utilisées par les cadres (69% [61%-78%]) et dans une moindre mesure par les artisans (42% [26%-59%])127.
@@ -13978,7 +13978,7 @@ Le pourcentage de ménages disposant d’un puits privé est plus élevé dans l
 [^127]: 127 Ajusté sur l’âge de la personne de référence du foyer
 
 <!-- p. 371 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 343 / 535 Avril 2017 -->
 
 Cependant, la présence d’un système de traitement de l’eau diffère entre les deux études : davantage de ménages possèdent un système de traitement de l’eau dans l’étude INCA3 (24% [22%-26%]) que dans l’étude INCA2 (11% [9%-12%]). La localisation de ces systèmes de traitement de l’eau a aussi évolué entre les deux études: les individus ayant indiqué avoir un dispositif de traitement de l’eau sur tout le circuit d’eau sont moins nombreux dans l’étude INCA3, mais ils sont plus nombreux à mentionner un dispositif au point d’usage et de consommation (Tableau 163).
@@ -14026,7 +14026,7 @@ Source : Etudes INCA2 (2006-2007) et INCA3 (2014-2015), traitement Anses
 Toutefois, il faut relativiser ces différences sur les traitements de l’eau du robinet par le fait que la question portant sur la possession d’un système de traitement de l’eau ne spécifiait pas explicitement que les carafes filtrantes faisaient partie des traitements dans l’étude INCA2, alors que c’était le cas dans l’étude INCA3. On ne peut donc pas exclure qu’une partie des écarts observés entre les deux études soient liées à cette différence d’intitulé.
 
 <!-- p. 372 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 344 / 535 Avril 2017 -->
 
 La quasi-totalité des ménages (97%) se déclare raccordée au réseau d’eau public. Environ un quart de ces ménages utilise un ou plusieurs systèmes complémentaires de traitement de l’eau, le plus courant étant la carafe filtrante. L’utilisation de cette dernière est plus fréquente dans les ménages de l’agglomération parisienne que dans les villes de moins de 20 000 habitants. En milieu rural, les adoucisseurs sont plus fréquemment utilisés que dans les villes de plus de 100 000 habitants. Les consommateurs soulignent utiliser ces différents systèmes pour diminuer l’entartrage des canalisations du réseau intérieur ou des appareils (55%) et pour améliorer le goût de l’eau (52%).
@@ -14046,7 +14046,7 @@ ménages ayant un enfant de 0 à 35 mois (n=193) Seuls les parents utilisant un 
 La fréquence d’utilisation du biberon est différente selon l’âge de l’enfant: 30% des parents ayant un enfant âgé de plus de 6 mois utilisent souvent un biberon alors qu’ils ne sont que 7,9% à le faire quand il a 6 mois ou moins (Figure 93).
 
 <!-- p. 373 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 345 / 535 Avril 2017 -->
 
 Figure 93. Fréquence d’utilisation d’un biberon pour nourrir son enfant (%) en fonction l’âge de celui-
@@ -14075,7 +14075,7 @@ Exemple de lecture : 61,4% des individus ont déclaré utiliser un biberon en pl
 Source: Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 374 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 346 / 535 Avril 2017 -->
 
 Parmi les parents utilisant un biberon, 37% [29%-46%] déclarent pratiquer la stérilisation des biberons et 41% [32%-50%] des tétines. Dans les deux cas, le mode de stérilisation le plus utilisé est l’eau bouillante.
@@ -14177,7 +14177,7 @@ Seulement 11 parents, sur les 160 préparant des biberons de lait infantile ou d
 [^3]: 3 individus
 
 <!-- p. 375 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 347 / 535 Avril 2017 -->
 
 #### 7.5.3 Chauffage du lait ou de l’eau des biberons
@@ -14199,7 +14199,7 @@ Dans le cadre de l’étude EATi (Etude de l’Alimentation Totale infantile) in
 En effet, dans les deux études, les biberons en plastique sont davantage utilisés que les biberons en verre. De plus, le pourcentage de personnes chauffant le biberon avant la consommation est comparable entre les deux études : 82% dans l’étude EATi de 2011 contre 76% dans l’étude INCA3. De même, le four à micro-ondes est le plus utilisé pour le chauffage, suivi du chauffe-biberon ; le bain-marie étant utilisé de façon plus anecdotique. Dans le cas du four à micro-ondes, le lait est majoritairement chauffé dans un biberon ouvert qu’il soit en verre ou en plastique dans les deux études. Concernant le chauffage des biberons en plastique au chauffe biberon, les résultats sont inversés entre les deux études. En effet, plus d’individus chauffent dans un biberon plastique ouvert dans le cas de l’étude INCA3 alors qu’ils sont plus nombreux à le faire avec un biberon fermé dans le cas de l’étude EATi de 2011.
 
 <!-- p. 376 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 348 / 535 Avril 2017 -->
 
 Parmi les 193 foyers qui ont un enfant entre 0 et 35 mois 80% utilisent toujours ou souvent un biberon pour nourrir leur enfant. Ils sont 30% à l’utiliser souvent quand l’enfant à plus de 6 mois mais seulement 7,9% quand il a 6 mois ou moins.
@@ -14209,7 +14209,7 @@ Les parents utilisent majoritairement un biberon en plastique (91%) et une téti
 Les biberons de lait infantile sont préparés dans 64% des cas avec du lait en poudre et dans 36% avec du lait liquide prêt à l’emploi. Parmi les biberons reconstitués, environ deux tiers le sont avec de l’eau embouteillée et le tiers restant avec de l’eau du robinet. Environ un quart des biberons n’est pas chauffé avant consommation. Le chauffage des biberons s’effectue le plus souvent au four à micro-ondes (73%), alors que depuis 2006 l’ANSES déconseille fortement cette pratique au regard du risque de brûlures de la bouche et de la gorge.
 
 <!-- p. 377 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 349 / 535 Avril 2017 -->
 
 # 8 Connaissances et attitudes en alimentation
@@ -14227,7 +14227,7 @@ Après cumul des trois réponses128, les principaux critères de choix des produ
 [^128]: 128 Les ménages pouvant cocher jusqu’à trois facteurs de choix, la somme de toutes les modalités peut être supérieure à 100%.
 
 <!-- p. 378 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 350 / 535 Avril 2017 -->
 
 Tableau 166. Pourcentages de citation des principaux critères de choix des produits alimentaires (% des ménages et IC à 95%, plusieurs réponses possibles), selon l’âge de la personne de référence du
@@ -14262,7 +14262,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 Les critères de choix sont également liés au niveau d’étude (Tableau 167) et à la PCS de la personne de référence du ménage. Plus le niveau d’étude de la personne de référence est élevé et plus les ménages mettent en avant l’origine du produit, son mode de production, la liste des ingrédients et les signes de qualité comme critères guidant leurs achats alimentaires. A l’inverse, les ménages sont plus nombreux à déclarer être influencés par le prix et la marque lorsque le niveau d’étude de la personne de référence diminue. Hormis pour la liste des ingrédients et la marque du produit pour lesquelles aucune différence significative n’a été mise en évidence selon la PCS, les résultats concernant le niveau d’étude sont similaires à ceux observés en fonction de la PCS.
 
 <!-- p. 379 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 351 / 535 Avril 2017 -->
 
 Tableau 167. Pourcentages de citation des principaux critères de choix des produits alimentaires (% des ménages et IC à 95%, plusieurs réponses possibles), ajusté sur l’âge, selon le niveau d’étude de la personne de référence du ménage (n=4 331)
@@ -14297,7 +14297,7 @@ Les critères de choix des produits alimentaires varient également en fonction 
 [^129]: 129 Test ajusté sur l’âge de la personne de référence du ménage
 
 <!-- p. 380 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 352 / 535 Avril 2017 -->
 
 Tableau 168. Pourcentages de citation des principaux critères de choix des produits alimentaires (% des ménages et IC à 95%, plusieurs réponses possibles), selon la région de résidence du ménage
@@ -14330,7 +14330,7 @@ Test des différences selon la région : ns (non significatif), * (p<0,05), ** (
 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 381 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 353 / 535 Avril 2017 -->
 
 #### 8.1.2 Lieux d’achat alimentaire
@@ -14340,7 +14340,7 @@ Les comportements des ménages en termes de lieux d’achats alimentaires dépen
 Les lieux d’achat alimentaire sont liés à l’âge et au sexe de la personne de référence du ménage. Plus la personne de référence est âgée, et plus elle privilégie les commerces de proximité pour le pain, la viande et le poisson frais, ainsi que les marchés et les lieux de vente directe pour les fruits et légumes frais, aux grandes surfaces. Par ailleurs, la part de ménages indiquant effectuer leur achat de pain et de viandes en commerce de proximité est moins importante lorsque la personne de référence est une femme plutôt qu’un homme : respectivement 73% [69%-77%] et 32% [28%-36%] contre 80% [78%-83%] et 38% [35%-41%] chez les hommes. Cette diminution chez les femmes s’effectue au profit des grandes surfaces, respectivement 22% [18%-25%] et 59% [55%-63%] des ménages déclarent effectuer leurs achats de pain et de viandes en grande distribution lorsque la personne de référence est une femme contre 15% [13%-17%] et 53% [50%-56%] lorsque c’est un homme.
 
 <!-- p. 382 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 354 / 535 Avril 2017 -->
 
 Tableau 169. Répartition des lieux d’achat alimentaire (% des ménages et IC à 95%) par catégorie de
@@ -14385,7 +14385,7 @@ produit, selon l’âge de la personne de référence du ménage (n= 4 166)
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 355 / 535 Avril 2017 -->
 
 Les lieux d’achat varient également en fonction du niveau d’étude (Tableau 170) et de la PCS de la personne de référence du ménage. Plus le niveau d’étude de la personne de référence est élevé et plus les ménages déclarent effectuer leurs achats au marché et dans des circuits courts pour les fruits et légumes frais ou en commerce de proximité pour le pain et les pâtisseries ainsi que le poisson frais, au détriment des grandes surfaces. Ces résultats concernant le niveau d’étude sont similaires à ceux observés en fonction de la PCS130.
@@ -14393,7 +14393,7 @@ Les lieux d’achat varient également en fonction du niveau d’étude (Tableau
 [^130]: 130 Test ajusté sur l’âge de la personne de référence du ménage
 
 <!-- p. 384 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 356 / 535 Avril 2017 -->
 
 <!-- tableau id=p384-t098 pages=384 -->
@@ -14438,7 +14438,7 @@ Tableau 170. Répartition des lieux d’achat alimentaire (% des ménages et IC 
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 357 / 535 Avril 2017 -->
 
 La taille de l’agglomération de résidence des ménages a également un impact sur les lieux d’achats131. La proportion de ménages déclarant effectuer leurs achats de fruits et poissons frais en grande surface (respectivement 40% [33%-48%] et 40% [32%-48%]) est plus faible dans l’agglomération parisienne, que dans la plupart des autres agglomérations (respectivement 62% [56%-67%] et 65% [60%-70%] en milieu rural ; 57% [51%-64%] et 70% [64%-76%] dans les agglomérations de 2 000 à 19 999 habitants ; 64% [53%-75%] et 58% [47%-69%] dans les agglomérations de 20 000 à 99 999 habitants ; 50% [44%-55%] et 59% [54%-63%] dans les agglomérations de plus de 100 000 habitants). Les ménages vivant dans l’agglomération parisienne sont relativement plus nombreux à favoriser les marchés et circuits courts pour l’achat de ce type de produits. La région de résidence des ménages est aussi associée aux lieux d’achats de produits alimentaires (Tableau 171). Contrairement aux autres régions, les ménages vivant dans le Nord de la France (Nord-Est et Nord-Ouest) indiquent plus souvent favoriser les grandes surfaces pour l’achat de fruits et légumes frais, aux dépens des marchés et lieux de vente directe pour le Nord-Est, ou des commerces de proximité pour le Nord-Ouest. Pour l’achat du poisson, les ménages résidant en Ile-de-France et dans le Nord-Est de la France ont des comportements différents de ceux observés dans les autres régions. En effet, la part de ménages déclarant effectuer leurs achats de poissons frais en grande surface est plus faible en Ile-de-France (45%) et, à l’inverse, plus élevée dans la région Nord-Est (69%) que dans les autres régions (entre 57% et 63%).
@@ -14446,7 +14446,7 @@ La taille de l’agglomération de résidence des ménages a également un impac
 [^131]: 131 Test ajusté sur l’âge de la personne de référence du ménage
 
 <!-- p. 386 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 358 / 535 Avril 2017 -->
 
 Tableau 171. Répartition des lieux d’achat alimentaire par catégorie de produits (% des ménages et
@@ -14493,7 +14493,7 @@ IC à 95%), selon la région de résidence du ménage (n= 4 166)
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 359 / 535 Avril 2017 -->
 
 #### 8.1.3 Lecture des étiquettes
@@ -14536,7 +14536,7 @@ Tableau 173. Informations lues sur les étiquettes et les emballages des aliment
 [^1]: 1 messages du type « allégé en graisse », « riche en vitamine C », « pauvre en cholestérol», etc. Exemple de lecture : 73,2% des adolescents lisant rarement les étiquettes et emballages déclarent lire la liste des ingrédients présents dans le produits (sel, sucre, colorants, conservateurs, etc.) La fréquence (% et IC à 95%) est calculée en tenant compte des données manquantes Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 388 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 360 / 535 Avril 2017 -->
 
 De plus, l’influence sur l’acte d’achat des parties consultées est plus importante chez les adolescents de 15 à 17 ans lisant les étiquettes et emballages régulièrement (souvent ou toujours) que chez ceux ne les lisant que rarement (Tableau 174 et Tableau 175).
@@ -14582,7 +14582,7 @@ Environ la moitié des adultes interrogés déclare avoir pour habitude de lire 
 [^1]: 1 messages du type « allégé en graisse », « riche en vitamine C », « pauvre en cholestérol », etc. Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 389 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 361 / 535 Avril 2017 -->
 
 Tableau 176. Fréquence de lecture des étiquettes et emballages des aliments achetés (% et IC à
@@ -14630,7 +14630,7 @@ Test des différences selon la région après exclusion de la modalité "ne sait
 [^134]: 134 Test ajusté sur l’âge de l’adulte
 
 <!-- p. 390 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 362 / 535 Avril 2017 -->
 
 Les informations majoritairement lues sur les étiquettes et emballages des aliments par les adultes sont la liste des ingrédients et les messages nutritionnels ou décrivant les effets bénéfiques pour la santé revendiqués par le produit (Tableau 178). Même si c’est l’information la moins lue sur les étiquettes, les informations relatives aux portions sont quand-même lues par plus de la moitié des adultes (52% ou 61% selon la fréquence de lecture).
@@ -14663,7 +14663,7 @@ Pour les individus lisant toujours ou souvent les informations inscrites sur les
 [^137]: 137 Test ajusté sur le sexe de l’adulte
 
 <!-- p. 391 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 363 / 535 Avril 2017 -->
 
 Parmi les individus lisant rarement les informations présentes sur les étiquettes et les emballages des produits, relativement plus d’hommes déclarent ne pas être influencés par la liste des ingrédients, le contenu nutritionnel et les informations relatives aux portions que de femmes. Aucune différence significative n’est mise en évidence selon les autres variables sociodémographiques.
@@ -14700,7 +14700,7 @@ Tableau 179. Influence des informations lues sur les étiquettes et les emballag
 [^1]: 1 messages du type « allégé en graisse », « riche en vitamine C », « pauvre en cholestérol », etc. Test des différences selon l’âge après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 392 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 364 / 535 Avril 2017 -->
 
 Tableau 180. Influence des informations lues sur les étiquettes et les emballages des aliments achetés (% et IC à 95%), selon le sexe, chez les adultes de 18 à 79 ans lisant rarement les étiquettes
@@ -14741,7 +14741,7 @@ Devant deux produits identiques, dont un qui revendique clairement un intérêt 
 De plus, la consommation d’aliments porteurs d’allégations nutritionnelles ou de santé est liée à l’âge de la personne de référence du ménage. Plus la personne de référence du ménage est âgée et plus les ménages déclarent prêter attention aux messages nutritionnels ou de santé revendiqués sur l’étiquette des produits (seulement 30% des ménages dont le représentant a au moins 65 ans n’y prêtent aucune attention contre 34% des ménages lorsque celui-ci a entre 45 et 65 ans et 41% lorsqu’il a entre 18 et 44 ans). En outre, devant deux produits identiques, les ménages dont la personne de référence a 65 ans ou plus déclarent plus fréquemment acheter systématiquement le produit qui revendique un intérêt nutritionnel ou de santé que les ménages dont la personne de référence est plus jeune (26% contre 16% des ménages lorsque la personne de référence a entre 45 et 64 ans et 17% lorsqu’elle a entre 18 et 44 ans).
 
 <!-- p. 393 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 365 / 535 Avril 2017 -->
 
 Tableau 181. Choix des produits revendiquant un intérêt nutritionnel ou de santé (% des ménages et
@@ -14785,7 +14785,7 @@ La liste des critères de choix des produits alimentaires proposée aux ménages
 Concernant les informations lues sur les étiquettes et les emballages, les résultats ne sont pas différents entre les études INCA2 et INCA3 pour les adolescents. De même, pour les adultes, tandis que le pourcentage de personnes lisant les étiquettes reste stable entre les deux études
 
 <!-- p. 394 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 366 / 535 Avril 2017 -->
 
 (84% pour l’étude INCA2 et 86% pour l’étude INCA3), une différence significative apparait au niveau de la fréquence de lecture. Ainsi, 15% [14%-17%] des individus ont déclaré lire systématiquement les étiquettes dans l’étude INCA2 contre 12% [10%-14%] dans l’étude INCA3 et à l’inverse, seulement 30% [27%-32%] des individus ont répondu les lire rarement dans l’étude INCA2 alors qu’ils sont 37% [34%-40%] dans l’étude INCA3. La proportion d’individus les lisant parfois est, quant à elle, stable : 39% [36%-41%] dans l’étude INCA2 et 37% [34%-40%] dans l’étude INCA3. De plus, la lecture de chacune des différentes informations sur les étiquettes est plus fréquente dans l’étude INCA2 que dans l’étude INCA3, à l’exception de la liste des ingrédients dont la lecture est stable entre les deux études (Tableau 183 et Tableau 184).
@@ -14822,7 +14822,7 @@ emballages (n=1 493)
 [^1]: 1 messages du type « allégé en graisse », « riche en vitamine C », « pauvre en cholestérol », etc. Test des différences selon l’étude après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etudes INCA2 (2006-2007) et INCA3 (2014-2015), traitement Anses
 
 <!-- p. 395 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 367 / 535 Avril 2017 -->
 
 Tableau 184. Influence des informations lues sur les étiquettes et les emballages (% et IC à 95%)
@@ -14867,7 +14867,7 @@ Les achats de fruits et légumes frais se font essentiellement en grandes surfac
 Lors de l’achat de produits alimentaires, le prix est le premier critère de choix des ménages, suivi par l’habitude de consommation, le goût et l’origine du produit. Ces quatre critères étaient également les plus cités dans l’étude INCA2 (2006-2007).
 
 <!-- p. 396 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 368 / 535 Avril 2017 -->
 
 Parmi les adultes, la proportion lisant toujours ou souvent les étiquettes et emballages a baissé entre les études INCA2 et INCA3 (respectivement 54% et 49%) tandis que la proportion les lisant rarement a augmenté (30% et 37%). Chez les individus lisant toujours ou souvent les étiquettes et emballages, la liste des ingrédients est l’information la plus lue quel que soit l’âge, suivie par les messages nutritionnels ou décrivant les effets bénéfiques pour la santé revendiqués par le produit chez les adultes et les informations relatives aux portions chez les adolescents.
@@ -14907,7 +14907,7 @@ adolescents de 11 à 17 ans (n=974)
 [^1]: 1 A la cantine (personnel, menu), l’entraineur sportif… Test des différences selon le sexe après exclusion des données manquantes et de la modalité "ne sait pas" : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) La fréquence (% et IC à 95%) est calculée en tenant compte des données manquantes et de la modalité "ne sait pas" Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 397 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 369 / 535 Avril 2017 -->
 
 L’utilisation des émissions d’informations à la télévision ou à la radio est également liée à la taille de l’agglomération de résidence du ménage. Ces dernières sont plus régulièrement citées par les adolescents lorsque le ménage habite en milieu rural (55% [49%-61%]) que dans une agglomération de 20 000 à 99 999 habitants (32% [21%-46%]) ou dans l’agglomération parisienne (33% [24%-45%]). Enfin, aucune différence significative dans les sources d'information sur l’alimentation chez les adolescents n’est mise en évidence selon la région de résidence et la PCS138 du représentant de l’adolescent.
@@ -14943,7 +14943,7 @@ Tableau 186. Sources d'information sur l’alimentation (% et IC à 95%), selon 
 [^138]: 138 Après exclusion du test des catégories « agriculteur » et « retraité » par manque d’effectifs
 
 <!-- p. 398 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 370 / 535 Avril 2017 -->
 
 Des différences dans les sources d'information sur l’alimentation sont également observées en fonction du sexe (Tableau 187). Les professionnels de santé (médecins, personnels de pharmacies, etc.) et les sources écrites (journaux, magazines et livres) sont davantage cités par les femmes que par les hommes.
@@ -14975,7 +14975,7 @@ Le niveau d’étude de l’individu est également associé aux sources d’inf
 [^139]: 139 Test ajusté sur l’âge et le sexe de l’adulte
 
 <!-- p. 399 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 371 / 535 Avril 2017 -->
 
 Tableau 188. Sources d'information sur l’alimentation (% et IC à 95%) ajusté sur l’âge, selon le niveau
@@ -15009,7 +15009,7 @@ Des différences significatives existent entre les résultats des études INCA2 
 [^140]: 140 Test ajusté sur l’âge et le sexe de l’adulte
 
 <!-- p. 400 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 372 / 535 Avril 2017 -->
 
 Tableau 189. Sources d'information sur l’alimentation (% et IC à 95%) selon les études INCA2 et
@@ -15059,7 +15059,7 @@ INCA3, chez les adultes de 18 à 79 ans (n=4 859)
 [^1]: 1 Les collègues, la profession, les producteurs, l'entraineur sportif... Test des différences selon l'étude après exclusion des données manquantes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) La fréquence (% et IC à 95%) est calculée en tenant compte des données manquantes et de la modalité "ne sait pas" Source : Etudes INCA2 (2006-2007) et INCA3 (2014-2015), traitement Anses
 
 <!-- p. 401 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 373 / 535 Avril 2017 -->
 
 Des résultats analogues ont également été observés à partir des données du Baromètre santé nutrition 2008. Parmi l’ensemble des individus interrogés âgés de 12 à 75 ans, les documents papiers (magazines, journaux et livres) sont ressortis comme la principale source d’information141 sur l’alimentation (23%), suivis par la télévision et la radio (23%), l’entourage proche (parents et amis) (20%) et les médecins, diététiciens et nutritionnistes (18%).
@@ -15085,7 +15085,7 @@ Quel que soit l’âge des individus, le PNNS recommande de manger au moins 5 fr
 [^141]: 141 Dans le Baromètre santé 2008, la question portait sur la source principale d’information alors que dans l’étude INCA3 les personnes interrogées pouvaient citer plusieurs sources d’information.
 
 <!-- p. 402 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 374 / 535 Avril 2017 -->
 
 #### 8.3.1.1 Connaissance du repère fruits et légumes chez les adolescents âgés de 11 à 17 ans
@@ -15129,7 +15129,7 @@ Les freins à la consommation de fruits ont été évalués spécifiquement chez
 Dans la population des adultes, 59% [56%-62%] considèrent qu’il faut consommer au moins 5 fruits et légumes par jour pour être en bonne santé, tandis que 38% considèrent qu’en consommer moins de 5 peut suffire : en particulier, 15% [12%-17%] ont répondu qu’il est nécessaire d’en manger 3 par jour, 8,7% [7,2%-11%] d’en manger 2 par jour et 5,5% [4,1%-7,5%] un par jour (Figure 97).
 
 <!-- p. 403 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 375 / 535 Avril 2017 -->
 
 Moins souvent
@@ -15181,7 +15181,7 @@ Source : Etude INCA3 (2014-2015), traitement Santé publique France
 La connaissance du repère sur les fruits et légumes ne varie ni selon le niveau d’étude ni selon la PCS de l’individu.
 
 <!-- p. 404 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 376 / 535 Avril 2017 -->
 
 ##### ■ Freins à la consommation de fruits et légumes chez les adultes
@@ -15203,7 +15203,7 @@ Le repère du PNNS concernant les produits laitiers varie selon l’âge de la p
 Dans la population des adolescents âgés de 11 à 17 ans, 38% [33%-44%] connaissent le repère du PNNS sur les produits laitiers : 37% [32%-42%] estiment qu’il est nécessaire de consommer 3 produits laitiers par jour pour être en bonne santé et 1,4% [0,8%-2,7%] pensent qu’il faut en consommer 4 (Figure 98). Plus de la moitié des adolescents ont indiqué un chiffre inférieur au repère, avec respectivement 20% [16%-25%] et 27% [23%-31%] d’entre eux considérant que 1 ou 2 produits laitiers par jour suffisent.
 
 <!-- p. 405 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 377 / 535 Avril 2017 -->
 
 Plus de 4 par jour
@@ -15249,7 +15249,7 @@ Chez les adultes de 55 à 79 ans, 19% des individus connaissent le repère sur l
 [^142]: 142 Exceptés ceux ayant répondu « Ne sait pas » (n=68), soit 502 adolescents de 11 à 17 ans
 
 <!-- p. 406 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 378 / 535 Avril 2017 -->
 
 Source : Etude INCA3 (2014-2015), traitement Santé publique France
@@ -15269,7 +15269,7 @@ Parmi ceux qui ne connaissent pas le repère relatif aux produits laitiers143, l
 [^143]: 143 Exceptés ceux ayant répondu « Ne sait pas » (n=208), soit 1394 adultes de 18 à 79 ans
 
 <!-- p. 407 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 379 / 535 Avril 2017 -->
 
 Tableau 192. Connaissance du repère sur les produits laitiers (% et IC à 95%), selon le sexe et l'âge,
@@ -15328,7 +15328,7 @@ santé, chez les adolescents de 11 à 17 ans (n=929)
 [^4]: 4 à 6 fois par semaine
 
 <!-- p. 408 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 380 / 535 Avril 2017 -->
 
 ##### ■ Connaissance du repère viande-poisson-œuf selon les caractéristiques sociodémographiques
@@ -15365,7 +15365,7 @@ Dans la population des adultes, 52% [49%-55%] connaissent le repère du PNNS : 4
 [^144]: 144 Exceptés ceux ayant répondu « Ne sait pas » (n=47), soit 374 adolescents de 11 à 17 ans
 
 <!-- p. 409 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 381 / 535 Avril 2017 -->
 
 3 fois par jour ou
@@ -15429,7 +15429,7 @@ Source : Etude INCA3 (2014-2015), traitement Santé publique France
 [^145]: 145 Exceptés ceux ayant répondu « Ne sait pas » (n=68), soit 889 adultes de 18 à 79 ans
 
 <!-- p. 410 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 382 / 535 Avril 2017 -->
 
 La connaissance du repère sur les VPO ne varie ni selon le niveau d’étude ni selon la PCS.
@@ -15481,7 +15481,7 @@ Pour l’ensemble des adolescents de 11 à 17 ans, un gradient positif entre la 
 [^146]: 146 Exceptés ceux ayant répondu « Ne sais pas » (n=51), soit 587 adolescents de 11 à 17 ans
 
 <!-- p. 411 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 383 / 535 Avril 2017 -->
 
 Lorsque l’on compare les catégories 2 à 2, les adolescents dont le représentant légal a un niveau d’étude primaire ou collège sont moins nombreux à connaître le repère sur le poisson que les autres. De même, les filles dont le représentant a un niveau d’étude primaire ou collège sont moins nombreuses à connaître le repère sur le poisson mais seulement lorsqu’elles sont comparées à celles dont le représentant a un niveau d’étude supérieur au bac.
@@ -15507,7 +15507,7 @@ Figure 103. Connaissance du repère sur le poisson, selon le sexe et le niveau d
 représentant, chez les adolescents de 11 à 17 ans (n=923)
 
 <!-- p. 412 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 384 / 535 Avril 2017 -->
 
 #### 8.3.4.2 Connaissance du repère poisson chez les adultes de 18 à 79 ans
@@ -15553,7 +15553,7 @@ Parmi les adultes ne connaissant pas le repère sur le poisson147, la majorité 
 [^147]: 147 Exceptés ceux ayant répondu « Ne sait pas » (n=60), soit 1198 adultes de 18 à 79 ans
 
 <!-- p. 413 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 385 / 535 Avril 2017 -->
 
 Tableau 195. Connaissance du repère sur le poisson (% et IC à 95%), selon le sexe et l’âge, chez les
@@ -15603,7 +15603,7 @@ Plus d’un adulte sur deux (57% [53%-60%]) considère ne pas manger suffisammen
 Comparées aux hommes, les femmes sont plus nombreuses à invoquer les mauvaises odeurs lors de la cuisson (24% [20%-30%] contre 14% [10%-20%]). Les individus de 18 à 44 ans et ceux de 45 à 64 ans, comparés aux plus de 65 ans, déclarent plus fréquemment ne pas manger suffisamment de poisson car ils ne savent pas le préparer (respectivement 27% [22%-33%] et 20%
 
 <!-- p. 414 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 386 / 535 Avril 2017 -->
 
 [14%-29%] contre 9,8% [5,7%-16,5%]). Ceux avec un niveau d’étude équivalent au lycée ou bac sont plus susceptibles (34% [24%-45%]) que ceux ayant un niveau d’étude primaire ou collège (18% [13%-23%]), Bac+1/3 (17% [12%-23%]) et Bac+4 et plus (16% [11%-24%]) de ne pas en manger car ils n’aiment pas ça. Il en est de même pour les ouvriers (32% [22%-44%]) comparés à ceux exerçant d’autres professions (par exemple 11% [7%-17%] chez les professions intermédiaires, 17% [11%-25%] chez les cadres et professions libérales et 21% [14%-30%] chez les employés]). Enfin, le groupe des « autres inactifs » incluant les étudiants et les chômeurs est celui qui avance le plus la question du prix (71% [53%-83%] vs 43% [39%-48%] au global).
@@ -15643,7 +15643,7 @@ La connaissance du repère sur les féculents ne varie ni en fonction du sexe, n
 [^1]: 1 à 2 fois par jour 56,7%
 
 <!-- p. 415 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 387 / 535 Avril 2017 -->
 
 #### 8.3.5.2 Connaissance du repère féculents chez les adultes de 18 à 79 ans
@@ -15685,7 +15685,7 @@ Chez les adultes, la recommandation du PNNS est de pratiquer au moins 30 min d�
 Près d’un tiers des adolescents de 11 à 17 ans (31% [26%-36%]) considèrent qu’il faut faire au moins une heure d’activité physique par jour, seuil qui correspond à la recommandation du PNNS : 19% [15% -23%] citant une durée égale à une heure et 12% [9%-17%] une durée plus élevée (Figure 108). Pour 66%, pratiquer moins d’une heure d’activité physique par jour pourrait suffire à être en bonne santé (37% [32%-42%] citant une durée comprise entre 30 et 59 min et 29% [25%-33%] une durée de moins de 30 min).
 
 <!-- p. 416 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 388 / 535 Avril 2017 -->
 
 Ne sait pas
@@ -15740,7 +15740,7 @@ Chez l’ensemble des adolescents de 11 à 17 ans, un gradient négatif entre la
 De façon similaire sur l’ensemble de la population et chez les garçons, la comparaison des catégories 2 à 2 révèle que les adolescents dont le représentant a un Bac+4 ou un niveau d’étude supérieur sont moins nombreux à connaître le repère sur l’activité physique, comparés aux niveaux d’étude inférieurs.
 
 <!-- p. 417 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 389 / 535 Avril 2017 -->
 
 Par ailleurs, la connaissance du repère sur l’activité physique ne varie pas en fonction de la PCS du représentant du foyer.
@@ -15768,7 +15768,7 @@ d’étude de son représentant, chez les adolescents de 11 à 17 ans (n=931)
 Dans la population des adultes, 26% [23%-29%] considèrent que pratiquer moins de 30 min d’activité physique par jour peut suffire à être en bonne santé (Figure 110). Au total, ils sont 71% [68%-74%] à penser qu’il est nécessaire de faire au minimum 30 min d’activité physique par jour, seuil qui correspond à la recommandation du PNNS : 40% [37%-43%] indiquent une durée journalière (ou l’équivalent hebdomadaire) comprise entre 30 et 59 min, 22% [19%-24%] une durée égale à une heure et 9,7% [8,0%-11,7%] une durée supérieure à une heure.
 
 <!-- p. 418 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 390 / 535 Avril 2017 -->
 
 Ne sait pas
@@ -15826,7 +15826,7 @@ Source : Etude INCA3 (2014-2015), traitement Santé publique France
 La connaissance du repère sur l’activité physique ne varie ni en fonction du niveau d’étude ni de la PCS.
 
 <!-- p. 419 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 391 / 535 Avril 2017 -->
 
 ► Comparaison à d’autres études
@@ -15848,7 +15848,7 @@ Chez les adultes de 18 à 75 ans, on observe, entre 2008 et 2014-2015, une stagn
 [^148]: 148 Divisés en deux échantillons indépendants: Enfants 11 à 17 ans et Adultes 18 à 79 ans
 
 <!-- p. 420 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 392 / 535 Avril 2017 -->
 
 Tableau 198. Evolution de la connaissance des repères du PNNS entre 2008 et 2014-2015 chez les
@@ -15883,7 +15883,7 @@ Ce paragraphe a pour but de comparer les associations entre la connaissance des 
 Concernant la connaissance du repère sur les fruits et légumes, chez les adolescents, des résultats analogues ont été observés dans les deux études : celle-ci n’est associée ni au sexe et à l’âge de l’individu, ni à la PCS du représentant légal de l’individu (Escalon, Beck, et Bossard 2013). Chez les adultes, dans les deux études, les plus jeunes connaissaient mieux le repère que leurs aînés et le niveau d’étude n’était pas associé à la connaissance du repère sur les fruits et légumes. En revanche, dans le Baromètre de 2008 (Escalon, Bossard, et Beck 2009), la connaissance du repère sur les fruits et légumes était meilleure chez les femmes, alors qu’aucune différence significative n’a été observée en fonction du sexe dans l’étude INCA3 (excepté chez les adultes de 65 à 79 ans).
 
 <!-- p. 421 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 393 / 535 Avril 2017 -->
 
 Dans le Baromètre santé nutrition comme dans l’étude INCA3, la connaissance du repère sur les produits laitiers, chez les adolescents, n’était associée ni au sexe de l’individu, ni à la PCS de son représentant légal (Escalon, Beck, et Bossard 2013). Chez les adultes, dans les deux études, la connaissance du repère sur les produits laitiers était associée au sexe et à l’âge, les femmes et les plus jeunes étant plus nombreux à citer une fréquence de consommation correspondant au repère du PNNS; tandis qu’aucune différence significative n’a été observée avec le niveau d’étude (Escalon, Bossard, et Beck 2009).
@@ -15897,7 +15897,7 @@ En 2008, la connaissance du repère sur les féculents était associée à la PC
 Pour l’activité physique, l’analyse des données du Baromètre santé nutrition pour les individus de 15 à 74 ans (Escalon, Bossard, et Beck 2009) avaient montré, comme dans l’étude INCA3, que la connaissance de ce repère était meilleure chez les hommes mais n’était pas associé à la PCS. De plus, chez les adultes de 18 à 75 ans, les données du Baromètre indiquaient comme dans l’étude INCA3 que les plus âgés (plus de 55 ans) étaient plus nombreux à connaître le repère, comparés à leurs cadets (Escalon, Beck, et Vuillemin 2012).
 
 <!-- p. 422 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 394 / 535 Avril 2017 -->
 
 Comparés aux adultes, les adolescents de 11 à 17 ans sont plus nombreux à connaître les repères sur les fruits et légumes (74% vs 59%), sur les produits laitiers (38% vs 22%), et sur les féculents (10% vs 7,1%). A l’inverse, les adultes sont plus nombreux à connaitre les repères sur le poisson (36% vs 29%) et sur l’activité physique (71% vs 31%). Enfin, les proportions d’adultes et d’adolescents qui connaissent le repère sur les viande/poisson/œufs (VPO) sont comparables (respectivement 52% et 51%).
@@ -15909,7 +15909,7 @@ Chez les adultes, les femmes connaissent mieux les repères que les hommes, exce
 Par rapport aux données du Baromètre santé nutrition de 2008, dans l’étude INCA3, les proportions d’adolescents connaissant les repères sur les VPO, le poisson, les féculents et l’activité physique ont diminué. La connaissance des repères sur les fruits et légumes et les produits laitiers sont quant à elles stables. Chez les adultes, la connaissance des repères sur les produits laitiers, les VPO, le poisson et les féculents a diminué, tandis que celle du repère sur l’activité physique a augmenté. De même que chez les adolescents, la connaissance du repère sur les fruits et légumes est stable. Le repère sur les féculents reste le moins bien connu depuis 2008 aussi bien chez les adolescents que chez les adultes (moins de 16%).
 
 <!-- p. 423 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 395 / 535 Avril 2017 -->
 
 # 9 Statut pondéral
@@ -15941,7 +15941,7 @@ Dans la population des enfants de 0 à 17 ans, 11% [10%-13%] sont en situation d
 [^149]: 149 Le Z-score est égal à la différence entre l’IMC observé et la médiane de la population de référence pour l’âge et le sexe, divisée par l’écart-type de la population de référence pour l’âge et le sexe. Pour une meilleure précision, l’IMC n’étant pas normalement distribué, une méthode de lissage permet de prendre en compte l’asymétrie de la distribution de l’IMC.
 
 <!-- p. 424 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 396 / 535 Avril 2017 -->
 
 Figure 111. Répartition du statut pondéral chez les enfants de 0 à 17 ans (n=2 697)
@@ -15969,7 +15969,7 @@ l’âge, chez les enfants de 0 à 17 ans (n=2 697)
 Test des différences de répartition du statut pondéral selon l'âge (dernière ligne) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Test des différences de répartition du statut pondéral selon le sexe (dernière colonne) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 425 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 397 / 535 Avril 2017 -->
 
 Tableau 200. Distribution de l’IMC (kg/m2) selon le sexe et l'âge, chez les enfants de 0 à 17 ans
@@ -16003,7 +16003,7 @@ La prévalence de surpoids dans la population totale des enfants n’est pas sig
 Les taux de surpoids et d’obésité ne varient pas significativement selon la région ou la taille d’agglomération. Le taux de maigreur ne varie pas significativement selon les différentes caractéristiques sociodémographiques.
 
 <!-- p. 426 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 398 / 535 Avril 2017 -->
 
 Figure 112. Prévalence du surpoids, ajustée sur l’âge, selon le sexe de l’enfant et le niveau d’étude
@@ -16015,7 +16015,7 @@ Figure 113. Prévalence de l’obésité, ajustée sur l’âge, selon le sexe d
 représentant de l’enfant, chez les enfants de 0 à 17 ans (n=2 692)
 
 <!-- p. 427 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 399 / 535 Avril 2017 -->
 
 #### 9.2.3 Comparaison à l’étude INCA2 et à d’autres études
@@ -16039,7 +16039,7 @@ La dernière enquête de consommation alimentaire en Belgique (Lebacq 2015) indi
 Selon une revue de la littérature de 2010 (Best et al. 2010), 6% des enfants de 6 à 12 ans sont en situation de maigreur en Amérique latine, 13% dans l’est méditerranéen, 14% dans le pacifique ouest et plus de 34% en Afrique et dans le sud-est de l’Asie. Inversement, la prévalence d’enfants en surpoids ou obèses est plus importante en Amérique latine (26%) qu’en Afrique ou dans le sud-est de l’Asie (moins de 13%). Selon les données de l’Organisation de Coopération et de Développement Économiques (OCDE 2015), le taux de surpoids (y compris l’obésité) obtenu à partir d’études mesurant la taille et le poids, concerne, au niveau mondial, 23% des enfants.
 
 <!-- p. 428 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 400 / 535 Avril 2017 -->
 
 Tableau 201. Prévalences de la maigreur, du surpoids et de l’obésité (% et IC à 95%), chez les enfants
@@ -16074,7 +16074,7 @@ Le statut pondéral varie selon le sexe : 55% des hommes sont concernés par le 
 [^150]: 150 Et compléments d’informations sur http://invssantepubliquefrance.fr//
 
 <!-- p. 429 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 401 / 535 Avril 2017 -->
 
 Figure 114. Répartition du statut pondéral, selon le sexe, chez les adultes de 18 à 79 ans (n=3 144)
@@ -16101,7 +16101,7 @@ l’âge, chez les adultes de 18 à 79 ans (n=3 144)
 Test des différences de répartition du statut pondéral selon l'âge (dernière ligne) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Test des différences de répartition du statut pondéral selon le sexe (dernière colonne) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 430 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 402 / 535 Avril 2017 -->
 
 Tableau 203. Distribution de l’IMC (kg/m2) selon le sexe et l'âge, chez les adultes de 18 à 79 ans
@@ -16137,7 +16137,7 @@ La prévalence de maigreur ou de surpoids dans la population des adultes n’est
 [^151]: 151 Analyses ajustées sur l’âge et le sexe de l’individu.
 
 <!-- p. 431 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 403 / 535 Avril 2017 -->
 
 Figure 116. Prévalence de l’obésité (%), ajustées sur l’âge, selon le sexe et le niveau d’étude, chez les
@@ -16151,7 +16151,7 @@ Figure 117. Prévalence de l’obésité (%) selon le sexe et la région, chez l
 (n=3 144)
 
 <!-- p. 432 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 404 / 535 Avril 2017 -->
 
 #### 9.3.3 Comparaison à l’étude INCA2 et à d’autres études
@@ -16173,7 +16173,7 @@ Par ailleurs, l’analyse de données poolées sur 19,2 millions de participants
 [^152]: 152 Les calculs pour l’étude INCA2 ont été refaits sur les tranches d’âges de l’étude INCA3 pour permettre la comparaison
 
 <!-- p. 433 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 405 / 535 Avril 2017 -->
 
 39% étaient en surpoids ou obèses (OMS 2014). Les prévalences de surpoids et d’obésité étaient plus élevées en Amérique (61% en surpoids et 27% obèses) et plus faibles dans la région sud-est de l’Asie (22% en surpoids et 5% obèses). En Europe, la prévalence des individus en surpoids ou obèse était de 59% (dont 23% des individus obèses). D’après les données de l’OCDE (OCDE 2015), la prévalence de l’obésité varie du simple au sextuple entre les pays de l’OCDE, de 4% au Japon à plus de 32 % au Mexique et aux États-Unis. Dans l’ensemble des pays de l’OCDE, 19 % de la population adulte souffre d’obésité.
@@ -16212,7 +16212,7 @@ de 18 à 79 ans  dans d’autres enquêtes nationales
 (1) Entre 1997 et 2012, Roche, en collaboration avec l'INSERM, a réalisé en partenariat avec la TNS Healthcare SOFRES, une enquête épidémiologique triennale sur la prévalence de surpoids et de l'obésité auprès d'un échantillon représentatif de la population adulte française. Le poids et la taille ont été déclarés par les sujets (on leur demandait toutefois au préalable de se peser). (2) Le poids et la taille ont été mesurés par un enquêteur. (3) Le poids et la taille ont été mesurés par un enquêteur dans 90% des cas (le reste étant des données déclarées). (4) L'enquête santé et protection sociale (ESPS) est une enquête par sondage en population générale qui est réalisée depuis 1988 (bisannuelle depuis 1997) par l'Institut de recherche et documentation en économie de la santé (Irdes). Le panel interrogé correspond aux bénéficiaires de l'assurance maladie. Le poids et la taille sont déclarés par les sujets. (5) La cohorte Constances est une cohorte épidémiologique « généraliste ». Le poids et la taille sont mesurés par un enquêteur. (6) Et compléments d’informations sur http://invssantepubliquefrance.fr//
 
 <!-- p. 434 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 406 / 535 Avril 2017 -->
 
 Dans la population des enfants de 0 à 17 ans, les prévalences, estimées à partir des poids et tailles mesurés, sont de 11% pour la maigreur, 13% pour le surpoids et 4% pour l’obésité. Dans la population des adultes de 18 à 79 ans, elles sont de 3,2% pour la maigreur, 34% pour le surpoids et 17% pour l’obésité. Ces estimations sont cohérentes avec les données actuelles pour les enfants et adultes vivant en France métropolitaine.
@@ -16222,7 +16222,7 @@ Chez les enfants de 3 à 14 ans, la situation est globalement stable depuis l’
 Dans l’ensemble de la population, la prévalence du surpoids, et plus encore celle de l’obésité, diminuent à mesure que le niveau d’étude augmente.
 
 <!-- p. 435 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 407 / 535 Avril 2017 -->
 
 # 10 Activité physique et sédentarité
@@ -16256,7 +16256,7 @@ o Les questions concernent le nombre de jours de sport en dehors de l’école e
 [^155]: 155 La question concernant la perception du degré d’activité étant codée en oui/non, on ajoute 1 journée d’activité pour les enfants étant considérés comme actifs.
 
 <!-- p. 436 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 408 / 535 Avril 2017 -->
 
 ▪ élevé si le nombre de jours d’activité physique est supérieur ou égal à 5 ; ▪ modéré pour toute autre situation intermédiaire. • Pour les adolescents de 11 à 17 ans, le questionnaire YRBS (Youth Risk Behavior Survey) a permis de recueillir la fréquence des activités physiques modérées156 (durant au moins 60 min par jour157) et intenses158 (durant au moins 40 min par jour) pendant la semaine précédente. Le NAP est défini comme :
@@ -16278,7 +16278,7 @@ Afin d’éviter de sous-estimer le NAP, celui-ci n’a pas été calculé pour 
 [^159]: 159 Le MET (Metabolic Equivalent of Task) est le niveau de dépense énergétique au repos. Selon l’usage, il s’agit d’une consommation d’oxygène de 3,5 ml par kilo de poids corporel par minute, valeur établie chez les adultes normo-pondérés
 
 <!-- p. 437 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 409 / 535 Avril 2017 -->
 
 #### 10.1.2 Activité physique des enfants de 3 à 17 ans
@@ -16324,7 +16324,7 @@ Tableau 206. Niveau d’activité physique (% et IC à 95%) selon le sexe et l�
 Test des différences selon l'âge (dernière ligne) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Test des différences selon le sexe (dernière colonne) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 438 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 410 / 535 Avril 2017 -->
 
 #### 10.1.2.2 Niveaux d’activité physique des enfants de 3 à 17 ans selon les caractéristiques sociodémographiques
@@ -16342,7 +16342,7 @@ Figure 119. Prévalence d’un niveau d’activité physique élevé (%), selon 
 de son représentant, chez les enfants de 11 à 17 ans (n=1 289)
 
 <!-- p. 439 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 411 / 535 Avril 2017 -->
 
 Chez les enfants de 3 à 10 ans, le NAP est associé à la région de domiciliation (Figure 120) ainsi qu’à la taille d’agglomération (Figure 121). La proportion d’enfants de 3 à 10 ans ayant un NAP élevé est plus élevée en Ile-de-France (32%) qu’à l’Ouest de la France (<16%). Parallèlement, elle est plus forte au Nord-Est (23%) qu’au Sud-Ouest (12%).
@@ -16360,7 +16360,7 @@ Figure 121. Prévalence d’un niveau d’activité physique élevé (%), selon 
 d’agglomération, chez les enfants de 3 à 10 ans (n=1 133)
 
 <!-- p. 440 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 412 / 535 Avril 2017 -->
 
 #### 10.1.2.3 Comparaison à l’étude INCA2 et à d’autres études
@@ -16400,7 +16400,7 @@ Selon l’ENNS, 60 % des adolescents de 11 à 14 ans pratiquaient plus de 150 mi
 Enfin, dans la dernière enquête de consommation alimentaire belge (Bel et al. 2016) (BNFCS 2014-2015), d’après des mesures par accélérométrie complétées par des journaux de bord, 96% des enfants de 3 à 5 ans effectuent au moins 3 h par jour d’activité physique ; alors que seulement 6,9% des enfants de 6 à 9 ans et 2,4% des adolescents de 10 à 17 ans pratiquent au moins 60 min d’activités d’intensité modérée à soutenue chaque jour.
 
 <!-- p. 441 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 413 / 535 Avril 2017 -->
 
 ► Chez les adolescents de 15 à 17 ans
@@ -16446,7 +16446,7 @@ nationales
 [^1]: 1 Disponible sur http://invs.santepubliquefrance.fr//, dossier "nutrition et santé" / 2 Et compléments d’informations sur http://invs.santepubliquefrance.fr//
 
 <!-- p. 442 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 414 / 535 Avril 2017 -->
 
 #### 10.1.3 Activité physique des adultes de 18 à 79 ans
@@ -16477,7 +16477,7 @@ Test des différences selon l'âge (dernière ligne) : ns (non significatif), * 
 Le pourcentage d’adultes atteignant les recommandations de l’OMS pour l’activité physique (NAP modéré ou élevé) n’est pas associé à leur niveau d’étude. Cependant, la proportion d’adultes ayant un NAP élevé augmente avec le niveau d’étude, en particulier chez les hommes (Figure 122). La proportion d’hommes atteignant un NAP élevé est deux fois plus élevée chez les individus avec un niveau d’étude supérieur ou égal à Bac+4 (27%) par rapport à ceux avec un niveau d’étude équivalent au primaire ou collège (13%). Chez les femmes, la relation est moins nette. En effet, la proportion de femmes atteignant un NAP élevé est cinq fois plus élevée chez celles ayant un niveau d’étude Bac+1/3 (15%) par rapport à celles ayant un niveau d’étude primaire ou collège (3,4%). Cependant, les femmes ayant un niveau d’étude supérieur ou égal à Bac+4 sont moins nombreuses à avoir un NAP élevé (10%).
 
 <!-- p. 443 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 415 / 535 Avril 2017 -->
 
 Figure 122. Prévalence d’un niveau d’activité physique élevé (%), ajustée sur l’âge, selon le sexe et le
@@ -16499,7 +16499,7 @@ Les résultats de l’étude INCA2 étaient comparables à ceux observés dans l
 Enfin, dans la dernière enquête de consommation alimentaire belge (Bel et al. 2016) (BNFCS 2014-2015), 12% des adultes ont un niveau élevé d’activité physique mesuré à l’aide de l’IPAQ.
 
 <!-- p. 444 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 416 / 535 Avril 2017 -->
 
 <!-- tableau id=p444-t087 pages=444 -->
@@ -16534,7 +16534,7 @@ Afin d’éviter de sous-estimer le niveau de sédentarité, celui-ci n’a pas 
 [^160]: 160 Le MET (Metabolic Equivalent of Task) est le niveau de dépense énergétique au repos. Selon l’usage, il s’agit d’une consommation d’oxygène de 3,5 ml par kilo de poids corporel par minute, valeur établie chez les adultes normo-pondérés.
 
 <!-- p. 445 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 417 / 535 Avril 2017 -->
 
 #### 10.2.2 Sédentarité chez les enfants de 3 à 17 ans
@@ -16584,7 +16584,7 @@ ans (n=2 427)
 Test des différences selon l'âge (dernière ligne) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Test des différences selon le sexe (dernière colonne) : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 446 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 418 / 535 Avril 2017 -->
 
 #### 10.2.2.3 Niveaux de sédentarité des enfants de 3 à 17 ans selon les caractéristiques sociodémographiques
@@ -16608,7 +16608,7 @@ La durée moyenne passée devant un écran a augmenté d’environ 20 min entre 
 La proportion d’enfants de 3 à 17 ans passant plus de 3 h par jour devant un écran diffère peu entre les études INCA2 et INCA3 (Tableau 213). La différence entre les 2 études apparait davantage sur la proportion d’enfants passant plus de 7 h par jour devant un écran, même si cela dépend de la classe d’âge considérée. La différence est plus particulièrement marquée chez les adolescents de 11 à 17 ans : la proportion passant plus de 7 h par jour devant un écran est supérieure dans l’étude INCA3 (11% chez les adolescents de 11 à 14 ans et 23% chez ceux de 15 à 17 ans) que dans l’étude INCA2 (6,7% et 11% respectivement), et ceci est plus particulièrement marqué chez les garçons. Néanmoins, il convient de noter que le questionnaire a évolué entre les deux études : les temps d’écran étaient mesurés en deux volets dans l’étude INCA2, télévision et ordinateur (inclut jeux vidéo), alors que, dans l’étude INCA3, le temps d’écran correspondant aux jeux vidéo a été dissocié de celui de l’ordinateur.
 
 <!-- p. 447 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 419 / 535 Avril 2017 -->
 
 Tableau 213. Indicateur du niveau de sédentarité chez les enfants de 3 à 17 ans dans l’étude INCA2
@@ -16646,7 +16646,7 @@ Au niveau mondial, toujours d’après les données de l’étude HBSC (Currie e
 Enfin, dans la dernière enquête de consommation alimentaire belge (Bel et al. 2016), d’après des mesures par accélérométrie complétées par des journaux de bord, les enfants de 3 à 9 ans passaient en moyenne 6 h 27 par jour dans une activité sédentaire, dont 1 h 09 devant un écran en semaine et 2 h 29 le week-end ; les adolescents de 10 à 17 ans passaient en moyenne 8 h 44 par jour dans une activité sédentaire, dont 2 h 48 devant un écran en semaine et 4 h 27 le week-end. Par ailleurs, 35% des enfants de 3 à 5 ans passent plus d’1 h par jour devant un écran en semaine, et 75% le week-end. Enfin, 11% des enfants de 6 à 9 ans et 55% des adolescents de 10 à 17 ans passent plus de 2 h par jour devant un écran en semaine, contre 54% et 84% le week-end.
 
 <!-- p. 448 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 420 / 535 Avril 2017 -->
 
 <!-- tableau id=p448-t087 pages=448 -->
@@ -16701,7 +16701,7 @@ Test des différences selon le sexe (dernière colonne) : ns (non significatif),
 Pour rappel, le niveau de sédentarité chez les adultes est basé sur le temps passé dans une activité sédentaire, incluant donc les temps d’écran, mais également le temps passé assis à lire un livre, jouer à un jeu de société, etc. Rappelons que le temps d’écran total a parfois pu être surestimé dans les cas où, par exemple, les sujets ont passé du temps devant un ordinateur tout en regardant la télévision.
 
 <!-- p. 449 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 421 / 535 Avril 2017 -->
 
 La proportion d’adultes ayant un niveau modéré ou élevé de sédentarité est de 84%. Elle est plus faible chez les plus âgés (Tableau 216), puisqu’elle concerne 89% des adultes de 18 à 44 ans et 73% des adultes de 65 à 79 ans. Il n’existe pas de différence significative du niveau de sédentarité entre les hommes et les femmes.
@@ -16734,7 +16734,7 @@ Ce gradient entre le niveau de sédentarité et les caractéristiques socioécon
 [^161]: 161 Analyses ajustées sur l’âge de l’individu
 
 <!-- p. 450 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 422 / 535 Avril 2017 -->
 
 Figure 124. Prévalence d’un niveau de sédentarité élevée (% >7 h/j), ajustée sur l’âge, selon le sexe et
@@ -16750,7 +16750,7 @@ les adultes de 18 à 79 ans (n=2 180)
 Le niveau de sédentarité varie également selon la taille de l’agglomération pour l’ensemble des adultes et, encore plus particulièrement pour les femmes (Figure 126). Les femmes vivant en agglomération parisienne sont plus nombreuses à passer plus de 7 h par jour dans une activité sédentaire, que les femmes vivant en zone rurale ou dans des villes de plus de 99 999 habitants.
 
 <!-- p. 451 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 423 / 535 Avril 2017 -->
 
 Figure 126 - Prévalence d’un niveau de sédentarité élevée (% >7 h/j), ajustée sur l’âge, selon le sexe
@@ -16785,7 +16785,7 @@ Tableau 217. Temps d’écran (min/j) chez les adultes de 18 à 79 ans dans l’
 Test des différences entre les études INCA2 et INCA3 : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA2 (2006-07), traitement Anses
 
 <!-- p. 452 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 424 / 535 Avril 2017 -->
 
 De même, les résultats de l’étude INCA3 semblent indiquer un temps d’écran supérieur à celui observé dans l’ENNS (USEN 2007), qui utilisait le même questionnaire que l’étude INCA2. Selon les résultats de l’ENNS, les hommes passaient environ 3 h 30 par jour devant un écran (contre 4 h 55 dans l’étude INCA3) et les femmes environ 3 h par jour (contre 4 h 50 dans l’étude INCA3).
@@ -16836,7 +16836,7 @@ Le profil d’activité a été établi en croisant le niveau de sédentarité e
 [^1]: 1 Le temps d'écran inclut la télévision et l'ordinateur (dont les jeux vidéo) 2 Et compléments d’informations sur http://invs.santepubliquefrance.fr//
 
 <!-- p. 453 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 425 / 535 Avril 2017 -->
 
 l’activité physique pouvant permettre de corriger en partie les effets néfastes de la sédentarité (Ekelund et al. 2016).
@@ -16874,7 +16874,7 @@ Chez les adolescents de 11 à 17 ans, la répartition entre actifs et inactifs v
 [^162]: 162 http://www.who.int/dietphysicalactivity/factsheet_recommendations/fr/
 
 <!-- p. 454 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 426 / 535 Avril 2017 -->
 
 Garçons Filles
@@ -16892,7 +16892,7 @@ adolescents de 11 à 17 ans (n=1 285)
 Chez les enfants de 3 à 10 ans, le gradient observé sur l’indicateur du niveau de sédentarité, en fonction du niveau d’étude du représentant, se répercute sur les profils d’activité, en particulier chez les inactifs (Figure 128). La proportion d’enfants ayant un comportement inactif et sédentaire diminue avec le niveau d’étude, passant de 34% [27%-41%] chez les enfants dont le représentant a un niveau d’étude primaire ou collège à 6,6% [3,9%-11,1%] chez ceux dont le représentant a un niveau d’étude supérieur ou égal à Bac+4. Inversement, les proportions d’enfants ayant un comportement inactif et non sédentaire ou un comportement actif et non sédentaire augmentent : elles passent de 46% [38%-53%] à 64% [56%-72%] pour le premier et de 14% [10%-20%] à 27% [20%-36%] pour le second entre le niveau d’étude primaire ou collège et le niveau d’étude Bac+4 et plus.
 
 <!-- p. 455 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 427 / 535 Avril 2017 -->
 
 Figure 128. Profil d’activité (%) selon le niveau d’étude du représentant, chez les enfants de 3 à 10
@@ -16906,7 +16906,7 @@ Figure 129. Profil d’activité (%) selon le niveau d’étude du représentant
 [^17]: 17 ans (n=1 282)
 
 <!-- p. 456 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 428 / 535 Avril 2017 -->
 
 Par ailleurs, parmi les inactifs, la proportion d’enfants de 3 à 10 ans ayant un comportement sédentaire diminue avec le niveau d’étude du représentant : plus de 28% des enfants inactifs dont le représentant a un niveau d’étude primaire à lycée ont également un comportement sédentaire, contre 9,3% de ceux dont le représentant a un niveau d’étude supérieur ou égal à Bac+4 (Figure 130).
@@ -16924,7 +16924,7 @@ Un gradient s’observe également avec la PCS du représentant chez les enfants
 [^163]: 163 Analyses ajustées sur l’âge de l’enfant
 
 <!-- p. 457 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 429 / 535 Avril 2017 -->
 
 Figure 131. Prévalence du comportement non sédentaire (%) parmi les actifs, selon le niveau d’étude
@@ -16942,7 +16942,7 @@ Figure 132. Prévalence du comportement sédentaire (%) parmi les inactifs, selo
 enfants de 3 à 10 ans (n=887) et les adolescents de 11 à 17 ans (n=886)
 
 <!-- p. 458 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 430 / 535 Avril 2017 -->
 
 #### 10.3.3 Profil d’activité des adultes de 18 à 79 ans
@@ -16960,7 +16960,7 @@ Figure 133. Profil d’activité (%) selon le sexe, chez les adultes de 18 à 79
 La proportion d’adultes ayant un comportement non sédentaire, parmi les actifs, et celle d’adultes ayant un comportement sédentaire, parmi les inactifs, ne sont pas significativement associées au niveau d’étude, à la PCS, à la région ou à la taille d’agglomération.
 
 <!-- p. 459 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 431 / 535 Avril 2017 -->
 
 Environ un quart des enfants de 3 à 10 ans présente un niveau élevé d’activité physique, c’est-à-dire pratique une activité physique 5 jours par semaine et utilise un moyen de transport actif pour se rendre à l’école. Un tiers des adolescents de 11 à 17 ans atteint le niveau élevé d’activité physique recommandé par l’OMS, c’est-à-dire pratique au moins 60 min par jour d’activité physique d’intensité modérée à soutenue. Chez les adultes de 18 à 79 ans, 63% atteignent un niveau modéré ou élevé d’activité physique, équivalent à au moins 150 min par semaine d’activité physique d’intensité modérée comme recommandé par l’OMS.
@@ -16970,7 +16970,7 @@ Environ un quart des enfants de 3 à 10 ans, la moitié des adolescents de 11 à
 Parmi les actifs, la proportion d’individus sédentaires augmente avec l’âge : 1 enfant actif sur 5 a un comportement sédentaire chez les moins de 11 ans, cette proportion concerne 1 adolescent de 11 à 17 ans sur 2, et 4 adultes sur 5. Environ un tiers de la population des enfants et des adultes a un comportement associant l’inactivité et la sédentarité. Quel que soit l’âge, les individus de sexe masculin sont plus actifs que les individus de sexe féminin. Enfin, Les garçons de moins de 18 ans sont plus sédentaires que les filles du même âge.
 
 <!-- p. 460 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 432 / 535 Avril 2017 -->
 
 # 11 Discussion
@@ -16988,7 +16988,7 @@ La troisième limite est liée à la taille de l’échantillon final. Les effec
 De la même manière, la taille de l’échantillon ne permet pas de garantir un effectif suffisant pour les sous-populations ayant des comportements alimentaires particuliers (végétariens, végétaliens, etc.) ou des besoins nutritionnels ou risques sanitaires spécifiques (femmes enceintes ou allaitantes, personnes allergiques, etc.) (cf. 3.6, p.94). Bien qu’un sur-échantillonnage ait été prévu pour les femmes enceintes, l’échantillon combinant les femmes enceintes présentes dans l’échantillon principal ETUDE et celles du sur-échantillon reste insuffisant (n=87) pour une exploitation en vue d’analyses de risques car l’estimation des consommations extrêmes ne sera pas suffisamment robuste.
 
 <!-- p. 461 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 433 / 535 Avril 2017 -->
 
 L’EFSA recommande de mettre en place des études spécifiques pour les sous-populations qui représentent au moins 5% de la population générale (EFSA 2014). Parmi les populations non ou insuffisamment couvertes par l’étude INCA3, il conviendra donc d’identifier celles qui pourraient faire l’objet d’études spécifiques, en déterminant si elles sont susceptibles d’avoir des comportements les exposant de manière différenciée à divers risques.
@@ -17012,7 +17012,7 @@ La littérature sur le sujet porte principalement sur les études de santé, qui
 Dans le cas de l’étude INCA3, les taux observés de non-participants (environ 40% de refus au total sur le nombre d’adresses initial) et d’injoignables (environ 15% au total sur le nombre d’adresses initial) peuvent conduire à un biais dans l’échantillon et à des incertitudes sur les estimations. Les deux raisons de refus les plus fréquemment invoquées, et totalisant plus de 60% des refus, concernent le manque d’intérêt pour l’étude et le manque de temps ou de disponibilité aussi bien au niveau du ménage que de la personne sélectionnée. Au niveau de la personne sélectionnée, les raisons de refus invoquées varient selon l’âge. Ainsi, les adultes de 18 à 54 ans évoquent plus souvent le manque de temps et les adultes de 55 à 79 ans le manque d’intérêt. De même, pour les enfants, le manque de temps est cité plus souvent lorsque l’enfant a moins de 11 ans et le manque d’intérêt par les adolescents de 11 à 17 ans. Ces raisons classiques de refus de participation ne sont pas spécifiques à l’étude. Comme observé pour les études de santé, il est possible que les individus ayant refusé de prendre part à l’étude INCA3, ou ayant abandonné en cours de protocole, présentent des comportements alimentaires plus à risque que les participants finaux. Une incertitude existe donc quant à la représentativité de l’échantillon final de l’étude vis-à-vis des pratiques à risques existantes dans la population. Cette incertitude tendrait à sous-estimer la prévalence de ces pratiques, voire à ne pas les identifier. Aucune information sur les pratiques alimentaires n’ayant été recueillie auprès des non-participants, il n’est pas possible de confirmer ni d’évaluer l’ampleur de cette incertitude sur les résultats finaux de l’étude.
 
 <!-- p. 462 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 434 / 535 Avril 2017 -->
 
 ##### ■ Procédure de redressement
@@ -17032,7 +17032,7 @@ L’étude INCA3 est basée principalement sur les déclarations des participant
 [^164]: 164 http://www.insee.fr/fr/themes/tableau.asp?reg_id=0&ref_id=logement51
 
 <!-- p. 463 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 435 / 535 Avril 2017 -->
 
 ##### ■ Capacités cognitives des participants
@@ -17050,7 +17050,7 @@ Une autre source d’incertitude est liée à la mémoire des individus et à le
 Peu d’actions correctives a posteriori sont envisageables pour limiter l’incertitude liée à la mémoire des individus. Des relances visant spécifiquement les aliments souvent oubliés ont été effectuées tout au long des interviews alimentaires afin de limiter les oublis au moment du recueil. Le cahier photo a fait l’objet d’une validation, afin d’assurer une quantification aussi juste que possible ; il intègre des photos de portions adaptées aux enfants, afin d’éviter une sur-estimation systématique des quantités consommées par les enfants (Foster, 2006). Malgré ces actions préventives et la correction a posteriori des 2% de quantités jugées aberrantes, l’incertitude persiste pour les quantités consommées. Souverien et al. estiment l’ampleur de l’incertitude liée spécifiquement à la quantification à environ 10 à 30% pour l’estimation des consommations alimentaires et à environ 15% pour l’estimation des apports en nutriments pour la population adulte (Souverein et al. 2011). Chez les adolescents, l’ensemble des erreurs au cours des rappels (quantification, oubli, ajout) peuvent conduire à des sur-estimations ou sous-estimations des apports nutritionnels moyens non négligeables, plus prononcées pour les micronutriments (jusqu’à 65%), et variables selon les jours observés (Kerr et al. 2015).
 
 <!-- p. 464 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 436 / 535 Avril 2017 -->
 
 ##### ■ Biais liés aux déclarations des participants
@@ -17064,7 +17064,7 @@ Les incertitudes liées à ces déclarations erronées sont difficilement maitri
 La lassitude dans les études de consommations alimentaires se caractérise par une déclaration moins exhaustive des aliments consommés afin de limiter le temps passé à répondre aux questionnaires. Cela se traduit souvent par des apports énergétiques moindres sur les derniers jours d’étude (Dufour et al. 2012, Kerr et al. 2015). Ce phénomène s’accentue avec le nombre de jours d’enquête et devrait donc être modéré sur les trois jours de l’étude INCA3. Bien qu’elle soit significative, la baisse du nombre moyen d’aliments déclarés entre le premier et le troisième rappel de 24 h reste modérée (-1,3 aliment en moyenne sur une vingtaine). La lassitude au cours de l’étude devrait donc peu augmenter l’incertitude sur l’estimation des consommations décrites. Elle se traduit davantage par des perdus de vue et une perte d’effectif entre chaque rappel ou enregistrement de 24 h conduisant à une incertitude accrue sur la variabilité et l’estimation des percentiles de consommations.
 
 <!-- p. 465 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 437 / 535 Avril 2017 -->
 
 #### 11.2.2.2 Sources d’incertitudes liées à la précision des outils et méthodes utilisés
@@ -17086,7 +17086,7 @@ Ainsi, les moyennes de consommations alimentaires et d’apports nutritionnels p
 C’est pourquoi il est recommandé d’appliquer des méthodes de modélisation statistique visant à réduire la variance intra-individuelle pour l’estimation des apports usuels (EFSA 2014). Le fréquentiel alimentaire peut fournir à cette occasion des informations utiles pour identifier les vrais consommateur. Ces modélisations seront effectuées ultérieurement et préalablement au calcul des prévalences d’inadéquation des apports en nutriments ou à l’évaluation des risques liés aux contaminants à partir de l’étude INCA3.
 
 <!-- p. 466 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 438 / 535 Avril 2017 -->
 
 #### 11.2.3 Sources d’incertitudes liées à l’analyse des données
@@ -17110,7 +17110,7 @@ Par ailleurs, le recours à l'une ou l'autre des valeurs de composition : UB (po
 Pour combler les valeurs de composition manquantes, l'utilisation des teneurs moyennes par groupes d'aliments a pour conséquence de réduire la variabilité de la composition inter-aliments et donc des apports nutritionnels inter-individuels.
 
 <!-- p. 467 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 439 / 535 Avril 2017 -->
 
 Au final, les teneurs nutritionnelles des aliments génériques peuvent être sur ou sous-estimées, sans qu'un biais systématique dans un sens puisse être privilégié.
@@ -17136,7 +17136,7 @@ A terme, cette incertitude sur le poids peut également conduire à sous-estimer
 Dans plusieurs parties du rapport, des tests statistiques ont été réalisés simultanément au moment du croisement avec les variables de stratification. Par exemple, respectivement 44 et 54 tests simultanés ont été réalisés pour les parties relatives aux consommations alimentaires (44 groupes d’aliments) et aux apports nutritionnels (54 nutriments). La multiplicité des tests statistiques augmente le risque de conclure à une différence significative de la variable d’intérêt entre les sous-populations définies par les modalités de la variable de stratification alors que cette différence n’existe pas. A titre d’exemple, pour 44 tests simultanés indépendants sur les groupes d’aliments et un risque de première espèce fixé à 5% pour chaque test, il est possible d’obtenir deux tests significatifs par erreur (=44*0,05) du simple fait du hasard. Le risque global de première espèce (risque de conclure à tort à un effet de la variable de stratification sur les consommations alimentaires dans leur ensemble) est alors de 90% (=1-(1-0,05)44) au lieu de 5%. Pour maintenir le risque global de première espèce à 5%, il est possible de corriger le risque de première espèce appliqué à chaque test individuel. Avec la méthode de Bonferroni, cette correction s’obtient en divisant le risque de première espèce initial par le nombre de tests réalisés. Pour les consommations alimentaires, cela correspondrait donc à un risque de 0,1% (=0,05/44) pour chaque groupe d’aliments. Néanmoins, cette méthode simple ne s’applique pas si les tests individuels ne sont pas indépendants, ce qui est le cas pour les consommations alimentaires ou les apports nutritionnels.
 
 <!-- p. 468 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 440 / 535 Avril 2017 -->
 
 De plus, l’inflation du risque global n’est gênante dans l’interprétation des résultats que si un seul test significatif est jugé suffisant pour conclure à un effet de la variable de stratification sur la variable d’intérêt. Or, dans le rapport sont décrits uniquement les effets des variables de stratification lorsqu’ils sont observés sur plusieurs modalités différentes de la variable d’intérêt (ex : groupes d’aliments ou nutriments). Pour ces raisons, il a été décidé de ne pas appliquer de correction du risque global de première espèce lors de tests statistiques multiples dans le cadre de ce rapport.
@@ -17158,7 +17158,7 @@ La principale limite est le renoncement à quantifier les évolutions entre l’
 De plus, l’étude INCA3 est plus limitée que l’étude INCA2 en termes de nombre de jours de recueil des consommations alimentaires disponibles, avec une réduction de 7 à 3 jours de recueil par individu. Ainsi, 12 210 journées de consommation sont disponibles dans l’étude INCA3 contre
 
 <!-- p. 469 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 441 / 535 Avril 2017 -->
 
 28 166 dans l’étude INCA2, ce qui implique des travaux complémentaires pour pouvoir mener à bien certaines évaluations de risques sanitaires. Ainsi, la réalisation d’évaluations de risques chroniques demandera un post-traitement spécifique des données journalières recueillies dans l’étude INCA3, à savoir la modélisation des apports usuels (c’est-à-dire l’estimation des consommations sur longue période) à partir des 3 jours de recueil. Cette modélisation n’était pas possible pour l’étude INCA2 car non adaptée à un carnet comportant des jours consécutifs non indépendants. Pour les évaluations de risques aigus, la baisse du nombre de journées alimentaires augmente les incertitudes liées à l’échantillonnage. Pour ce type de risque, les 1 367 journées alimentaires complémentaires, correspondant aux journées recueillies auprès des individus n’ayant complété qu’une seule journée alimentaire ou de ceux n’ayant pas renvoyé leur fréquentiel alimentaire (non retenues dans l’échantillon des participants CONSO pour les analyses de ce rapport) pourront toutefois être utilisées pour augmenter la diversité des situations.
@@ -17174,7 +17174,7 @@ Un autre bénéfice majeur du changement de méthode concerne la description des
 Enfin, le changement de méthode permet également d’intégrer, dans la base des consommations alimentaires utilisée par l’EFSA pour ses évaluations de risque, des données françaises harmonisées et comparables aux autres données européennes. A ce jour, de nombreux pays européens ont adopté la méthode préconisée par l’EFSA pour les études de consommations alimentaires, facilitant ainsi la production de résultats standardisés entre les Etats membres. Cela permettra de positionner la situation sanitaire de la France au regard des autres pays européens et d’identifier par exemple des risques sanitaires qui seraient spécifiques à la France ou, à l’inverse, qui la concerneraient moins.
 
 <!-- p. 470 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 442 / 535 Avril 2017 -->
 
 # 12 Bibliographie
@@ -17236,7 +17236,7 @@ BEL S., DE RIDDER K., LECBACQ T., OST C., ET  TEPPERS E. (2016). Activité physi
 sédentarité. Dans Bel S, De Ridder K, Lebacq T (éd.). Enquête de consommation alimentaire 2014-2015. Rapport 3. WIV-ISP, Bruxelles.
 
 <!-- p. 471 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 443 / 535 Avril 2017 -->
 
 BERTA VANRULLEN I., VOLATIER J.L., BERTAUT A., DUFOUR A., ET  DALLONGEVILLE J.
@@ -17308,7 +17308,7 @@ CHRISTENSEN A.I., EKHOLM O., GLUMER C., ET  JUEL K. (2014). Effect of survey mod
 response patterns: comparison of face-to-face and self-administered modes in health surveys.  Eur J Public Health, vol.24(2) : p.327-32.
 
 <!-- p. 472 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 444 / 535 Avril 2017 -->
 
 CI EAU. (2012). Baromètre "Les français et l'eau". Centre d'Information de l'Eau.
@@ -17370,7 +17370,7 @@ DOURGNON P., GUILLAUME S., ET  ROCHEREAU T. (2012). Enquête sur la santé et la
 protection sociale 2010. IRDES.
 
 <!-- p. 473 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 445 / 535 Avril 2017 -->
 
 DUBUISSON C., LIORET S., TOUVIER M., DUFOUR A., CALAMASSI-TRAN G., VOLATIER J.L.,
@@ -17440,7 +17440,7 @@ GRANGE D., CASTETBON K., GUIBERT G., VERNAY M., ESCALON H., DELANNOY A., FÉRON
 V., ET  VINCELET C. (2013). Alimentation et état nutritionnel des bénéficiaires de l’aide alimentaire. Etude Abena 2011-2012 et évolutions depuis 2004-2005. Observatoire régional de santé Île-de-France, Institut de veille sanitaire, Institut national de prévention et d’éducation pour la santé. 186 p.
 
 <!-- p. 474 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 446 / 535 Avril 2017 -->
 
 GUINN C.H., BAXTER S.D., HARDIN J.W., ROYER J.A., ET  SMITH A.F. (2008). Intrusions in
@@ -17508,7 +17508,7 @@ LAROCHETTE B., et  SANCHEZ-GONZALEZ J. 2015. "Cinquante ans de consommation
 alimentaire : une croissance modérée, mais de profonds changements. N°1568.". Division Synthèses des biens et services, Insee. https://www.insee.fr/fr/statistiques/1379769.
 
 <!-- p. 475 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 447 / 535 Avril 2017 -->
 
 LEBACQ T. (2015). Anthropométrie (IMC, tour de taille et ratio tour de taille/taille). Dans Lebacq T,
@@ -17572,7 +17572,7 @@ MOSSAVAR-RAHMANI Y., TINKER L.F., HUANG Y., NEUHOUSER M.L., MCCANN S.E., SEGUIN
 R.A., VITOLINS M.Z., CURB J.D., ET  PRENTICE R.L. (2013). Factors relating to eating style, social desirability, body image and eating meals at home increase the precision of calibration equations correcting self-report measures of diet using recovery biomarkers: findings from the Women's Health Initiative.  Nutr J, vol.12 : p.63.
 
 <!-- p. 476 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 448 / 535 Avril 2017 -->
 
 NCD-RISC. (2016). Trends in adult body-mass index in 200 countries from 1975 et 2014: a pooled
@@ -17642,7 +17642,7 @@ RUMPLER W.V., KRAMER M., RHODES D.G., MOSHFEGH A.J., ET  PAUL D.R. (2008).
 Identifying sources of reporting error using measured food intake.  Eur J Clin Nutr, vol.62(4) : p.544-52.
 
 <!-- p. 477 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 449 / 535 Avril 2017 -->
 
 SALANAVE B., PENEAU S., ROLLAND-CACHERA M.F., HERCBERG S., ET  CASTETBON K.
@@ -17702,7 +17702,7 @@ TROLLE E., VANDEVIJVERE S., RUPRICH J., EGE M., DOFKOVA M., DE BOER E., ET  OCKE
 (2013). Validation of a food quantification picture book targeting children of 0-10 years of age for pan-European and national dietary surveys.  Br J Nutr, vol.110(12) : p.2298-308.
 
 <!-- p. 478 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 450 / 535 Avril 2017 -->
 
 TROPED P.J., WIECHA J.L., FRAGALA M.S., MATTHEWS C.E., FINKELSTEIN D.M., KIM J., ET
@@ -17754,19 +17754,19 @@ WHITAKER K.L., JARVIS M.J., BONIFACE D., ET  WARDLE J. (2011). The intergenerati
 transmission of thinness.  Arch Pediatr Adolesc Med, vol.165(10) : p.900-5.
 
 <!-- p. 479 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 451 / 535 Avril 2017 -->
 
 # ANNEXES
 
 <!-- p. 480 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 452 / 535 Avril 2017 -->
 
 ## Annexe 1 : Décision d’autosaisine
 
 <!-- p. 483 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 455 / 535 Avril 2017 -->
 
 ## Annexe 2. Classification des aliments et des recettes dans la nomenclature INCA3
@@ -17825,11 +17825,11 @@ Annexe 2. Classification des aliments et des recettes dans la nomenclature INCA3
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 457 / 535 Avril 2017 -->
 
 <!-- p. 486 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 458 / 535 Avril 2017 -->
 
 ## Annexe 3. Liste des nutriments étudiés dans l’étude INCA3
@@ -17882,7 +17882,7 @@ Annexe 3. Liste des nutriments étudiés dans l’étude INCA3
 [^165]: 165 Règlement n° 1169/2011 concernant l’information du consommateur sur les denrées alimentaires (INCO)
 
 <!-- p. 487 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 459 / 535 Avril 2017 -->
 
 ## Annexe 4. Marges au niveau des ménages et des individus d’après l’enquête emploi en continu de 2014 (EEC 2014) de l’Insee
@@ -17928,7 +17928,7 @@ Marges ménages pour les échantillons ADULTES et ENFANTS d’après l’EEC 201
 Source Insee EEC 2014 : Enquête Emploi 2014
 
 <!-- p. 488 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 460 / 535 Avril 2017 -->
 
 <!-- tableau id=p488-t087 pages=488 -->
@@ -17964,7 +17964,7 @@ Champ : individus des ménages du champ de l’étude INCA3 âgés de 18 à 79 a
 Source Insee EEC 2014 : Enquête Emploi 2014
 
 <!-- p. 489 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 461 / 535 Avril 2017 -->
 
 <!-- tableau id=p489-t087 pages=489 -->
@@ -18004,7 +18004,7 @@ Champ : individus des ménages du champ de l’étude INCA3 âgés de moins de 1
 Source Insee EEC 2014 : Enquête Emploi 2014
 
 <!-- p. 490 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 462 / 535 Avril 2017 -->
 
 ## Annexe 5. Zonage géographique en cinq catégories réalisé à partir des nouvelles régions administratives de 2016
@@ -20715,7 +20715,7 @@ Contributions moyennes des groupes d’aliments aux apports en minéraux, chez l
 Les cases grisées correspondent aux groupes d’aliments contribuant à au moins 5% des apports et la case grisée en gras au premier groupe d’aliments vecteur pour le nutriment. 1 Le sel ajouté à table est contenu dans le groupe « condiments, herbes, épices et sauces » Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 541 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 513 / 535 Avril 2017 -->
 
 ## Annexe 15. Apports en énergie, macronutriments, acides gras, minéraux et vitamines, selon l’âge et le sexe, chez les adultes de 18 à 79 ans (n=2 121)
@@ -20842,13 +20842,13 @@ chez les adultes de 18 à 79 ans (n=2 121)
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 514 / 535 Avril 2017 -->
 
 Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 1 Des écarts peuvent être observés pour les glucides disponibles et pour les lipides entre la somme des constituants détaillés dans le tableau et la valeur du constituant total, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 543 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 515 / 535 Avril 2017 -->
 
 <!-- tableau id=p543-t089 pages=543 -->
@@ -20909,7 +20909,7 @@ Apports en minéraux, selon l’âge et le sexe, chez les adultes de 18 à 79 an
 Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 544 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 516 / 535 Avril 2017 -->
 
 <!-- tableau id=p544-t089 pages=544 -->
@@ -20974,7 +20974,7 @@ Apports en vitamines, selon l’âge et le sexe, chez les adultes de 18 à 79 an
 Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) 1 Comme recommandé par l’EFSA, la vitamine B3 est exprimée en équivalent niacine, cf. p 151 Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 545 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 517 / 535 Avril 2017 -->
 
 ## Annexe 16. Apports en minéraux et vitamines, selon le niveau d’étude, chez les adultes de 18 à 79 ans (n=2 121)
@@ -20994,7 +20994,7 @@ chez les adultes de 18 à 79 ans (n=2 121)
 Test des différences selon le niveau d’étude : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 546 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 518 / 535 Avril 2017 -->
 
 ## Annexe 17. Contributions moyennes des groupes d’aliments aux apports en énergie, macronutriments, acides gras, minéraux et vitamines, chez les adultes de 18 à 79 ans (n=2 121)
@@ -21054,7 +21054,7 @@ Contributions moyennes des groupes d’aliments aux apports en énergie et macro
 Les cases grisées correspondent aux groupes d’aliments contribuant à au moins 5% des apports et la case grisée en gras au premier groupe d’aliments vecteur pour le nutriment. Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 547 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 519 / 535 Avril 2017 -->
 
 <!-- tableau id=p547-t073 pages=547 -->
@@ -21112,7 +21112,7 @@ Contributions moyennes des groupes d’aliments aux apports en acides gras, chez
 Les cases grisées correspondent aux groupes d’aliments contribuant à au moins 5% des apports et la case grisée en gras au premier groupe d’aliments vecteur pour le nutriment. Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 548 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 520 / 535 Avril 2017 -->
 
 <!-- tableau id=p548-t073 pages=548 -->
@@ -21170,7 +21170,7 @@ Contributions moyennes des groupes d’aliments aux apports en vitamines, chez l
 Les cases grisées correspondent aux groupes d’aliments contribuant à au moins 5% des apports et la case grisée en gras au premier groupe d’aliments vecteur pour le nutriment. Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 549 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 521 / 535 Avril 2017 -->
 
 <!-- tableau id=p549-t072 pages=549 -->
@@ -21228,7 +21228,7 @@ Contributions moyennes des groupes d’aliments aux apports en minéraux, chez l
 Les cases grisées correspondent aux groupes d’aliments contribuant à au moins 5% des apports et la case grisée en gras au premier groupe d’aliments vecteur pour le nutriment. 1 Le sel ajouté à table est contenu dans le groupe « condiments, herbes, épices et sauces » Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 550 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 522 / 535 Avril 2017 -->
 
 ## Annexe 18 : Mode de refroidissement des aliments* (% et IC à 95%), en fonction de la PCS de la personne de référence du ménage (n=4 334)
@@ -21270,13 +21270,13 @@ Annexe 18 : Mode de refroidissement des aliments* (% et IC à 95%), en fonction 
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 523 / 535 Avril 2017 -->
 
 a La modalité "non spécifié" regroupe les non réponses et les modalités "ne sait pas" et "autres" Test des différences selon la PCS sans les données manquantes et la modalité "ne sait pas": ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 552 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 524 / 535 Avril 2017 -->
 
 ## Annexe 19 : Fréquence (% et IC à 95%) des pratiques de respect ou de dépassement des DLC pour différents aliments*, en fonction de la PCS de la personne de référence du ménage (n=4 353)
@@ -21329,11 +21329,11 @@ Annexe 19 : Fréquence (% et IC à 95%) des pratiques de respect ou de dépassem
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 525 / 535 Avril 2017 -->
 
 <!-- p. 554 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 526 / 535 Avril 2017 -->
 
 ## Annexe 20 : Fréquence (% et IC à 95%) de la durée maximale de conservation après achat de différents produits non pré-emballés*, en fonction de la PCS, ajustée sur l’âge de la personne de référence du ménage (n=4 354)
@@ -21365,7 +21365,7 @@ Annexe 20 : Fréquence (% et IC à 95%) de la durée maximale de conservation ap
 <!-- /tableau -->
 
 <!-- p. 555 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 527 / 535 Avril 2017 -->
 
 <!-- tableau id=p555-t058 pages=555 -->
@@ -21395,7 +21395,7 @@ Annexe 20 : Fréquence (% et IC à 95%) de la durée maximale de conservation ap
 * Plusieurs réponses par répondant a La modalité "non spécifiée" regroupe les non réponses et les "ne sait pas" Test des différences selon la PCS sans la modalité "non spécifié": ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 556 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 528 / 535 Avril 2017 -->
 
 ## Annexe 21 : Fréquence (% et IC à 95%) de la durée maximale de conservation après achat de différents produits non pré-emballés, en fonction de la région (n=4 357)
@@ -21446,13 +21446,13 @@ Annexe 21 : Fréquence (% et IC à 95%) de la durée maximale de conservation ap
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 529 / 535 Avril 2017 -->
 
 a La modalité "non spécifiée" regroupe les non réponses et les "ne sait pas" Test des différences selon la région sans la modalité "non spécifié": ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 558 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 530 / 535 Avril 2017 -->
 
 ## Annexe 22 : Fréquence (% et IC à 95%) de la durée maximale de conservation après achat de différents produits non pré-emballés en fonction de la taille d’agglomération ajustée sur l’âge de la personne de référence du ménage (n=4357)
@@ -21511,13 +21511,13 @@ Annexe 22 : Fréquence (% et IC à 95%) de la durée maximale de conservation ap
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 531 / 535 Avril 2017 -->
 
 a La modalité "non spécifiée" regroupe les non réponses et les "ne sait pas" Test des différences selon la taille d’agglomération sans les données manquantes: ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001) Source : Etude INCA3 (2014-2015), traitement Anses
 
 <!-- p. 560 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 532 / 535 Avril 2017 -->
 
 ## Annexe 23 : Repères alimentaires du PNNS communiqués au grand public lors de la passation de l’étude (2014-2015)
@@ -21536,7 +21536,7 @@ Annexe 23 : Repères alimentaires du PNNS communiqués au grand public lors de l
 <!-- /tableau -->
 
 <!-- p. 561 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 533 / 535 Avril 2017 -->
 
 ## Annexe 24 : Connaissance des repères alimentaires selon le sexe et l’âge
@@ -21601,7 +21601,7 @@ Test des différences selon le sexe (dernière colonne) : ns (non significatif),
 Source : Etude INCA3 (2014-2015), traitement Santé publique France
 
 <!-- p. 562 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 534 / 535 Avril 2017 -->
 
 Connaissance du repère sur les féculents (% et IC à 95%), selon le sexe et l’âge,
@@ -21644,7 +21644,7 @@ Test des différences selon le sexe (dernière colonne) : ns (non significatif),
 Source : Etude INCA3 (2014-2015), traitement Santé publique France
 
 <!-- p. 563 -->
-<!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
+<!-- entete-page: Anses • rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 535 / 535 Avril 2017 -->
 
 ## Annexe 25 : Pratiques de l’activité physique et moyens de transport pour se rendre à l’école, chez les enfants de 3 à 14 ans dans l’étude INCA3

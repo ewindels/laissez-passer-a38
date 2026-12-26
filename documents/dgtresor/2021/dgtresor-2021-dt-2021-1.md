@@ -30,7 +30,7 @@ errata: []
 Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.1
 
 <!-- p. 2 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.2 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.2 Direction générale du Trésor -->
 
 # PRISE DE PARTICIPATION DANS LES
 
@@ -57,7 +57,7 @@ Chakir Rachiq est en poste à la Direction Générale du Trésor au Ministère d
 chakir.rachiq@dgtresor.gouv.fr (+33-1-44-87-17-14)
 
 <!-- p. 3 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.3 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.3 -->
 
 ## Table des matières
 
@@ -79,7 +79,7 @@ chakir.rachiq@dgtresor.gouv.fr (+33-1-44-87-17-14)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.4 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.4 Direction générale du Trésor -->
 
 ## Résumé
 
@@ -104,7 +104,7 @@ Les auteurs remercient Dorian Roucher, alors chef du bureau Polsec1 « Industrie
 Le travail a bénéficié de l’accès au Centre d’accès sécurisé aux données (CASD)
 
 <!-- p. 5 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.5 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.5 -->
 
 ## Introduction
 
@@ -121,7 +121,7 @@ Nous nous proposons ici d’explorer cette troisième problématique dans le cas
 Nous proposons d’utiliser les outils économétriques (analyse par « Différence-de-Différences » –DiD – avec appariement sur le score de propension) afin d’évaluer l’impact des rachats sur la performance en amont (activité de la R&D) et en aval (exportation, chiffre d’affaires, etc.) de l’entreprise. Nos résultats suggèrent qu’en moyenne la prise de participation d’un groupe au sein d’une start-up permet à celle-ci d’augmenter ces performances en aval mais n’a aucun impact significatif sur l’intensité R&D de 1 Rapport « Faire de la France une économie de rupture technologique. Soutenir les marchés émergents à forts enjeux de compétitivité » 2020. À ce titre, le modèle d’Akcigit et al. (2020) montre qu’il y a un niveau optimal de régulation des acquisitions de start-ups par des groupes étrangers : cette régulation optimale est croissante avec la menace militaire et décroissante avec les besoins de financement des start-ups. Les simulations des auteurs estiment qu’il faut une menace militaire très importante pour que les bénéfices à la régulation des acquisitions étrangères soient supérieurs à leurs coûts.
 
 <!-- p. 6 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.6 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.6 Direction générale du Trésor -->
 
 l’entreprise. Ainsi, la prise de participation d’un groupe dans une start-up peut être interprétée comme un accélérateur de la phase d’industrialisation du produit innovant de l’entreprise.
 
@@ -130,7 +130,7 @@ Nous proposons également des éléments de quantification de la prévalence des
 La section 1 du présent document de travail propose une revue de littérature sur la question du rachat de PME et plus particulièrement de start-ups, la section 2 décrit les données et l’échantillon servant à l’analyse économétrique. La section 3 présente la stratégie empirique ainsi que les principaux résultats de l’étude. La section 4 conclut. On retrouvera enfin en annexe différents tests de robustesse relatifs à notre modélisation économétrique.
 
 <!-- p. 7 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.7 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.7 -->
 
 ## 1. Revue de littérature
 
@@ -149,7 +149,7 @@ En utilisant comme définition de la start-up une centaine de firmes disposant s
 [^2]: 2 La stratégie d’identification des start-ups de ce document de travail est proche de cette idée.
 
 <!-- p. 8 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.8 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.8 Direction générale du Trésor -->
 
 Dans cette perspective, des études empiriques mettent en lumière le compromis entre intégration et autonomie auquel les entreprises acquises font face post-acquisition. L’intégration de l’entreprise acheteuse, qui consiste à modifier la structure des ressources et organisationnelle de l’entreprise acquise, peut paraître utile pour tirer profit d’une éventuelle synergie entre les deux parties prenantes. Néanmoins, l’intégration peut avoir comme conséquence une perte importante d’autonomie conduisant ainsi à une moindre performance de l’acquisition.
 
@@ -168,7 +168,7 @@ La base Liaisons Financières entre sociétés (LIFI) est une enquête de l’In
 [^3]: 3 En d’autres termes, l’inventeur va rechercher à entrer dans le marché en concurrençant directement les produits existants, les potentiels rachats servant à l’industrialisation de cette innovation. Ce monopole va être temporaire puisque d’autres entreprises risquent à tout moment de déplacer cette frontière technologique.
 
 <!-- p. 9 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.9 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.9 -->
 
 Cette enquête permet également de déterminer le taux de prise de participation financière (de 0 %, indépendante, à 100 %) : dans la suite du document, on parlera, au prix d’un léger abus de langage, de manière équivalente de « prise de participation financière », « rachat » ou encore « acquisition » toute appartenance d’une start-up à une entreprise au-delà du seuil de 0,1 % de prise de participation financière4. En effet, le nombre de start-ups dans notre échantillon d’étude est faible. Aussi, une restriction de la définition d’acquisition à partir d’un seuil plus élevé (typiquement 49,9 %) ferait perdre beaucoup de puissance statistique5.
 
@@ -185,7 +185,7 @@ Si les modalités d’allègements fiscaux ont évolué depuis la mise en place 
 [^4]: 4 De même, par simplification, on nommera prise de participation financière par un groupe étranger toute prise de participation par une entreprise étrangère au-delà de 0,1 % même s’il se peut que le groupe étranger ne soit pas l’actionnaire majoritaire de l’entreprise. 5 Des tests de robustesse aux analyses économétriques seront menés sur les prises de participation au-delà de 49,9 % (cf. Annexe 3). 6 L’enquête R&D pilotée par le MESRI permet de mesurer et décrire les dépenses de R&D des entreprises. Cette enquête est exhaustive pour les entreprises dépassant le seuil de 400 M€ de R&D et propose un échantillon représentatif pour les entreprises en deçà de ce seuil. 7 On retrouvera en Annexe 3 un complément d’analyse en considérant la base DADS comme un proxy alternatif à la R&D. 8 On définira le montant des dépenses en R&D d’une entreprise via GECIR comme la somme des dépenses liées aux personnels R&D et à l’amortissement du capital dédié à la R&D (en faisant fi du forfait des frais de fonctionnements, de la R&D sous-traitée et des dépenses liés aux activités de brevetage et d’innovation). 9 Le montant étant plafonné à 4,5 SMIC par emploi et 5 fois le plafond annuel de la Sécurité Sociale par établissement.
 
 <!-- p. 10 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.10 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.10 Direction générale du Trésor -->
 
 L’efficacité du dispositif JEI a été évaluée plusieurs fois depuis sa création en 2004. Les travaux de Lelarge (2008) manquent de recul historique pour apporter une conclusion sur l’efficacité du dispositif mais soulignent tout de même l’importance du dispositif dans la stabilisation des effectifs des JEI. Plus récemment, les évaluations par d’Hallépée et Houlou-Garcia (2012), Gautier et Wolff (2019) mais surtout Bunel et al. (2020) démontrent l’impact significativement positif du dispositif JEI sur les dépenses de R&D et les effectifs des entreprises bénéficiaires.
 
@@ -212,7 +212,7 @@ Source : JEI (ACOSS) - FICUS/FARE - GECIR. Champ : Firme ayant demandé au moins
 [^10]: 10 Rapport Lew iner « Les aides à l’innovation », 2018. 11 Cf. notes de lecture du Tableau 1.
 
 <!-- p. 11 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.11 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.11 -->
 
 <!-- tableau id=p011-t088 pages=11 -->
 Tableau 2 : Répartition sectorielle des JEI
@@ -245,7 +245,7 @@ Le nombre de prise de participation financière est considérablement réduit da
 [^12]: 12 Sont exclues de l’analyse toutes les firmes appartenant à un groupe dès la première année d’observation mais aussi celles dont la prise de participation financière a lieu lors des deux dernières années d’observation. 13 Par exemple, si l’on observe la firme entre 2008 et 2010 puis entre 2013 et 2016 seulement celle-ci sort de l’analyse.
 
 <!-- p. 12 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.12 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.12 Direction générale du Trésor -->
 
 ##### 𝑋̅𝑇−𝑋̅𝐶
 
@@ -266,7 +266,7 @@ Graphique 1 : Évolution du nombre de start-ups acquises dans l’échantillon d
 Source : JEI (ACOSS) - LIFI - FICUS/FARE - GECIR. Champ : Cf. III.2. Calculs DG Trésor. Présentation de l’évolution de la proportion de start-ups ayant connu une prise de participation financière (au seuil de 0,1 %). En bleu, les prises de participations tous groupes confondus et en jaune les prises de participation ayant au moins une entreprise étrangère impliquée. Lecture : En 2012, près de 17 % des entreprises de l’échantillon ont connu une prise de participation financière.
 
 <!-- p. 13 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.13 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.13 -->
 
 Tableau 3 : Comparaison des firmes ayant connu une prise de participation financière avec les firmes
 
@@ -327,7 +327,7 @@ de la variable d’intérêt d années après la prise de participation financi�
 d’une firme acquise en l’absence de prise de participation financière, les deux états étant contradictoires.
 
 <!-- p. 14 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.14 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.14 Direction générale du Trésor -->
 
 Le dernier terme de l’équation (1), inobservé, est alors estimé en utilisant la performance économique des firmes n’ayant pas connu de prise de participation financière d’un groupe 𝐸(𝑦𝑖,𝑡+𝑑
 
@@ -360,7 +360,7 @@ Correspond à une combinaison linéaire de ces variables16. Une fois estimé les
 [^14]: 14 Ce modèle logit est estimé à chaque « vague de rachat » 𝑇𝑖0, ce qui n’est pas strictement identique à estimer 𝑢𝑖𝑡−1 = 𝐹(𝑋𝑖𝑡−1, 𝑆𝑗, 𝜃𝑡) avec 𝜃𝑡 des effets fixes temporels. Voir Annexe 4 pour plus de détails. 15 Équivalent Temps Plein. 16 Comprenant le carré de l’âge de la firme, le carré de la productivité et l’interaction entre l’intensité en R&D et la productivité. 17 Méthode des 1-plus-proches-voisins (ou appariement 1 à 1), cf. annexe 1 pour la définition mathématique des distances. 18 Ce qui signifie qu’une firme n’ayant jamais connu de prise de participation financière peut être utilisée comme contrefactuelle à plusieurs firmes acquises.
 
 <!-- p. 15 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.15 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.15 -->
 
 #### 3.2 Résultats de l’estimation
 
@@ -373,7 +373,7 @@ Graphique 2. Différences standardisées de moyennes avant et après appariement
 Source : JEI (ACOSS) - LIFI - FICUS/FARE - GECIR. Champ : Cf. section 2.2. Calculs DG Trésor. Statistiques descriptives sur la propriété équilibrante du score de propension en comparant les différences standardisées de moyennes avant appariement et après l’appariement (une différence de proportion pour Act. Scientifique). Le seuil de prise de participation est 0,1 %. Cf. 2. 3 pour la définition de la différence standardisée des moyennes. Lecture : Avant l’appariement, la différence standardisée des moyennes de capital entre firmes rachetées et firmes indépendantes, un an avant le rachat, était de 0.58 alors que cette différence tombe à 0,09 après l’appariement sur le score de propension.
 
 <!-- p. 16 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.16 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.16 Direction générale du Trésor -->
 
 <!-- tableau id=p016-t089 pages=16 -->
 Tableau 4 : Résultat de l’estimation
@@ -405,7 +405,7 @@ Les biais d’échantillonnage. Comme on l’a vu à la section 2.2, la construc
 La définition du rachat. Par un léger abus de langage, nous avons parlé jusqu’alors indifféremment de rachat, prise de participation ou bien d’acquisition par un groupe via l’enquête LIFI de l’Insee. Or, comme le rappelle à juste titre Gazaniol (2014), tous ces types de fusion/acquisition diffèrent à bien des égards et la statistique publique n’a ainsi qu’une vision partielle de ces phénomènes. L’auteur distingue notamment les absorptions non mesurables par les données disponibles (la start-up rachetée disparaît à l’issue de l’opération ainsi que son identifiant SIREN) des prises de participation financière (filialisation, acquisition de titres, etc.) sur lesquelles se focalise ce document de travail.
 
 <!-- p. 17 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.17 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.17 -->
 
 La robustesse des résultats. Si le principal résultat de ce document de travail, soit le fait que l’acquisition n’a aucun effet sur l’intensité en R&D mais un effet important sur le chiffre d’affaires, demeure relativement robuste, l’ordre de grandeur et la significativité des résultats évoluent selon la méthode d’analyse et l’échantillon d’intérêt (Annexe 2 et Annexe 3). Il convient de plus de rappeler que la population de start-ups sur laquelle se base nos estimations est de faible taille. Enfin, il convient de noter que l’effet non statistiquement significatif du rachat sur l’intensité en R&D porte en lui deux phénomènes :
 
@@ -428,7 +428,7 @@ Les Tableaux 5 et 6 présentent les résultats de la stratégie d’identificati
 [^19]: 19 Nous avons établis que l’intensité en R&D (i.e le ratio de la dépense de R&D sur l’effectif) ne croît pas avec le rachat que l’effectif connaît une croissance de 12 %, ce qui implique une croissance d’environ 12 % également pour la dépense de R&D. 20 Nous avions évoqué plus haut que notre méthode propose de simuler les trajectoires possibles d’une start-up après un rachat, il convient donc d’apparier une start-up effectivement rachetée avec un nombre suffisamment élevé de voisines pour avoir un panorama significatif de la distribution des trajectoires théoriques possibles.
 
 <!-- p. 18 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.18 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.18 Direction générale du Trésor -->
 
 Quelques soit le seuil, la variable d’intérêt ou bien le calibrage de l’appariement, le taux d’acquisition prédatrice varie entre 1 % et 10 % des acquisitions de start-ups ce qui en fait un phénomène au demeurant rare. Ainsi, dans notre estimation préférentielle (seuil à 5 % sur la dépense de R&D avec caliper à 0.1), près de 6 % des acquisitions de start-ups peuvent être qualifiées de prédatrices même s’il convient de noter que notre méthode d’estimation indirecte propose plutôt une fourchette allant de 1 % à 6 % selon les choix de seuils et de modélisations. Ainsi, cette méthode nous permet de dire qu’il y a effectivement une queue de distribution épaisse signalant la présence d’acquisitions prédatrices dans une quantité significative même si cette méthode ainsi que la taille de l’échantillon rend l’estimation précise de cette quantité très difficile.
 
@@ -475,7 +475,7 @@ Tableau 6 : Estimation des acquisitions prédatrices (chiffre d’affaires)
 Source : JEI (ACOSS) - LIFI - FICUS/FARE - GECIR. Champ : Cf. 2.2. Calculs DG Trésor. Le tableau représente les résultats des estimations du nombre d’acquisitions prédatrices (en pourcentage) selon la méthode décrite ci-avant en utilisant le chiffre d’affaires comme variable d’intérêt. Les seuils correspondent aux quantiles d’intérêt de la distribution des entreprises non acquises appariées. Le tableau du haut réalise l’estimation sur les 100 plus proches voisins quand le tableau du bas restreint l’analyse aux entreprises ayant au moins 50 plus proches voisins (et maximum 100 plus proches voisins) avec un caliper à 0.1 (cf. 3.1 pour la définition) afin d’améliorer la qualité de l’appariement. Lecture : En prenant le seuil de 5 % et un appariement amélioré (caliper à 0.1), on estime à 2,8 % le taux d’acquisitions prédatrices dans l’économie.
 
 <!-- p. 19 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.19 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.19 -->
 
 ## Conclusions
 
@@ -488,7 +488,7 @@ Cependant, comme nous l’avons déjà mentionné en introduction, ce document d
 [^21]: 21 Cafarra C., Craw ford G. et T. Valletti (2020), « How tech rolls : Potential competition and reverse killer acquisitions », Vox columns.
 
 <!-- p. 20 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.20 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.20 Direction générale du Trésor -->
 
 ## Bibliographie
 
@@ -543,7 +543,7 @@ T. Lécuyer (2020), “Digital conglomerates and killer acquisitions – A discu
 C. Lelarge (2008), « L’impact du dispositif JEI », Les 4 pages du SESSI.
 
 <!-- p. 21 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.21 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.21 -->
 
 Mas C., Faquet R. et G. Roulleau (2020), « L’innovation en France peut-elle bénéficier aux employés peu qualifiés », Document de travail de la DG Trésor.
 
@@ -560,7 +560,7 @@ C. Schweitzer (2019), « L’enquête R&D : mesurer l’effort de R&D des entrep
 J. Stiebale (2016), “Cross-border M&As and innovative activity of acquiring and target firms”, Journal of International Economics (99).
 
 <!-- p. 22 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.22 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.22 Direction générale du Trésor -->
 
 ### Annexe 1 : Estimation du score de propension
 
@@ -604,7 +604,7 @@ Tableau A1. 1 : Estimation Logit du score de propension
 Source : JEI (ACOSS) – LIFI – FICUS/FARE – GECIR. Champ : Cf. 2.2. Calculs DG Trésor. ***, **, * représente la significativité des résultats au seuil de 1 %, 5 % et 10 % respectivement. Les écarts-types des différents coefficients sont mis entre parenthèses. Les premières colonnes correspondent à une estimation du modèle année par année, la dernière colonne correspond à une analyse sur l’ensemble de l’échantillon d’estimation en incluant des effets fixes temps. Les covariables sont toutes retardées d’une année par rapport à la variable dépendante qui est une variable binaire du rachat en t. Hors l’âge, les variables x sont calculées en log(x+1). L’estimation se fait par un modèle logit.
 
 <!-- p. 23 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.23 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.23 -->
 
 Dans le Tableau A1.2 on propose l’estimation du modèle DiD en utilisant cette fois-ci l’estimation du score de propension avec effet fixe temps (dernière colonne du Tableau A1. 1). On constate que les résultats sont extrêmement proches des résultats avancés dans le corps du texte. Enfin, le Graphique A1. 1 compare la propriété équilibrante de cette dernière estimation avec celle du corps du texte. Si l’estimation du logit avec effet fixe temps a de bonnes propriétés d’équilibres, celles-ci demeurent en deçà du modèle présenté dans le corps du texte.
 
@@ -630,7 +630,7 @@ Tableau A1. 2 : Résultat de l’estimation (logit effet fixe temps)
 Source : JEI (ACOSS) - LIFI - FICUS/FARE - GECIR. Champ : Cf. 2.2. Calculs DG Trésor. ***, **, * représente la significativité des résultats au seuil de 1 %, 5 % et 10 % respectivement. Le tableau représente les résultats des estimations par Dif-in-Dif conditionnelle après appariement par score de propension (cf. 3.1). Les variables x sont calculées en log(x+1). T+1 et T+2 correspondent aux effets de la prise de participation financière (au seuil de 0,1 %) sur les performances d'une entreprise respectivement 1 an et 2 ans après le traitement. Les erreurs type sont consolidées au niveau de l'entreprise. Traité correspond au nombre de firmes entrant dans l'estimation et ayant connu une prise de participation, Contrôle correspond au nombre de firmes non traitées et sauvegardées à l'issu de l'appariement. Lecture : une prise de participation financière (au seuil de 0,1 %) conduit à augmenter en moyenne l’effectif de 15 % 2 ans après le traitement, ce résultat étant significatif au seuil de 5 %.
 
 <!-- p. 24 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.24 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.24 Direction générale du Trésor -->
 
 Graphique A1.1 : Différences standardisées de moyennes avant et après appariement
 
@@ -639,7 +639,7 @@ Graphique A1.1 : Différences standardisées de moyennes avant et après apparie
 Source : JEI (ACOSS) - LIFI - FICUS/FARE - GECIR. Champ : Cf. 2.2. Calculs DG Trésor. Statistiques descriptives sur la propriété équilibrante du score de propension en comparant les différences standardisées de moyennes avant appariement et après appariement. Les points jaunes correspondent à un appariement année par année et les points rouges un appariement avec effet fixe temps. Le seuil de prise de participation est 0,1 %. Cf. 2. 3 pour la définition de la différence standardisée des moyennes. Lecture : avant l’appariement, la différence standardisée des moyennes de capital entre firmes rachetées et firmes indépendantes, un an avant le rachat, était de 0,58 alors que cette différence tombe à 0,09 après l’appariement sur le score de propension (estimation par vague de rachats) et 0.10 (estimation avec effets fixes temps).
 
 <!-- p. 25 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.25 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.25 -->
 
 ### Annexe 2 : Robustesse (sensibilité de la stratégie empirique)
 
@@ -698,7 +698,7 @@ Les années pré-acquisition. Dans ce document, nous avons supposé que l’appa
 Le Tableau A2.1 résume les résultats de nos tests de robustesse qui font varier la métrique, le nombre de voisins et les années pré-acquisition. Comme on peut le voir, l’impact du rachat sur le chiffre d’affaires demeure grandement significatif et l’impact sur l’intensité en R&D demeure nul.
 
 <!-- p. 26 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.26 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.26 Direction générale du Trésor -->
 
 <!-- tableau id=p026-t082 pages=26 -->
 Tableau A2.1 : Robustesse des résultats
@@ -726,14 +726,14 @@ Source : JEI (ACOSS) – LIFI – FICUS/FARE – GECIR. Champ : Cf. 2.2. Calculs
 On peut également représenter graphiquement la validité de la propriété équilibrante de l’échantillon pour ces différents modèles (Graphique A2.1). Comme on peut le voir, le respect de la propriété équilibrante est hétérogène, on retrouve bien que : i) l’appariement par le score de propension est le plus efficace, ii) l’efficacité de l’appariement diminue lorsque l’on ajoute des voisins (arbitrage biais-variance).
 
 <!-- p. 27 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.27 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.27 -->
 
 Graphique A2.1 : Propriété équilibrante des différents modèles
 
 Source : JEI (ACOSS) - LIFI - FICUS/FARE - GECIR. Champ : Cf. 2.2. Calculs DG Trésor. Statistiques descriptives sur la propriété équilibrante du score de propension en comparant les différences standardisées de moyennes après l’appariement (une différence de proportion pour Act. Scientifique) entre différents modèles. Le seuil de prise de participation est 0,1 %. Cf 2.3 pour la définition de la différence standardisée des moyennes. PS signifie distance par score de propension, Mah. Signifie distance de Mahanalobis, Stat. Signifie distance statistique au sens de Dettmann et al. (2019). K correspond au nombre de voisins maximal dans l’appariement. Pour le modèle PS, k=1, T-2 cela signifie que l’on a restreint l’échantillon pour les entreprises ayant connu une prise de participation aux entreprises observées au moins 2 ans avant la prise de participation, l’appariement étant réalisé sur ces covariables 2 ans avant la prise de participation et non pas 1 an comme pour les autres modèles. Lecture : Après appariement, pour le modèle utilisant une distance de Mahalanobis au 1 plus proche voisin, la différence standardisée des moyennes de capital entre firmes rachetées et firmes indépendantes, un an avant le rachat, était de 0.21
 
 <!-- p. 28 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.28 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.28 Direction générale du Trésor -->
 
 ### Annexe 3 : Robustesse (sous-échantillon)
 
@@ -754,7 +754,7 @@ Enfin le modèle 6 réplique le modèle 1 mais estime l’impact du rachat par u
 [^22]: 22 Les codes PCS retenus sont : 388C, 388A, 386B, 386C, 385A, 384A, 383A, 479A, 478A, 473B, 474B, 475A.
 
 <!-- p. 29 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.29 -->
+<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.29 -->
 
 <!-- tableau id=p029-t082 pages=29 -->
 Tableau A3.1 : Robustesse des résultats
@@ -780,7 +780,7 @@ Source : JEI (ACOSS) – LIFI – FICUS/FARE – GECIR - DADS. Champ : cf 2.2. C
 Enfin, le Graphique A3.1 évalue la validité de la propriété équilibrante de l’échantillon pour ces différents modèles. Comme on peut le voir, le respect de la propriété équilibrante est hétérogène. Les modèles 2 (exclusion des groupes étrangers et du secteur financier) et 3 (restriction aux rachats par des groupes étrangers) ont notamment une performance plus faible dans l’appariement que le reste des modèles.
 
 <!-- p. 30 -->
-<!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.30 Direction générale du Trésor -->
+<!-- pied-page: #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.30 Direction générale du Trésor -->
 
 Graphique A3.1. Propriété équilibrante des différents modèles
 

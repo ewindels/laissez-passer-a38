@@ -460,7 +460,7 @@ Afin de lutter contre la fraude et de conforter le pacte social :
 Le Sénat a adopté le projet de loi ainsi modifié.
 
 <!-- p. 17 -->
-<!-- pied-page: Commission des affaires sociales  contact.sociales@senat.fr -->
+<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr -->
 
 Catherine Deroche Sénatrice (LR) de Maine-et-Loire
 
