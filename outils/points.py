@@ -1,0 +1,338 @@
+"""Lit, vérifie et compile les points figés du corpus (`points/`, voir `docs/points.md`).
+
+Un fichier `points/<fonds>/<série ou année>/<id>.tsv` par document. Ce module ne dépend que de la bibliothèque
+standard, de `outils/format.py` et de `outils/vocabulaires.py`.
+"""
+
+import hashlib
+import json
+import math
+import pathlib
+import re
+
+from outils import format as fmt
+from outils import vocabulaires
+
+RACINE = pathlib.Path(__file__).resolve().parent.parent
+ENTETE = "tableau\trangee\tcolonne\tvaleur\tfacteur\ttags"
+CLES_ENTIERES = {"exercice", "edition"}
+CLE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+NUM_FR = re.compile(r"^[−–\-+]?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?$|^[−–\-+]?\d+(?:,\d+)?$")
+NUM_POINTS = re.compile(r"^[−–\-+]?\d{1,3}(?:\.\d{3}){2,}$")
+NUM_POINT = re.compile(r"^[−–\-+]?\d{1,3}\.\d{3}$")
+
+
+def nombre(cellule, points=False):
+    """Nombre français lu dans une cellule (« 1 289 », « -0,5 », « 9.228.962.631 »), ou None."""
+    c = (cellule or "").strip()
+    if c.endswith("%"):
+        c = c[:-1].strip()
+    if NUM_POINTS.match(c) or (points and NUM_POINT.match(c)):
+        c = c.replace(".", "")
+    elif not NUM_FR.match(c):
+        return None
+    c = c.replace("−", "-").replace("–", "-")
+    return float(re.sub(r"[\s\u00a0\u202f]", "", c).replace(",", "."))
+
+
+def _rangee_erratum(t, k, libelle):
+    cell = t["lignes"][k][0].strip() if t["lignes"][k] else ""
+    if libelle in (cell, cell.lstrip("› ").strip(), (t["rangees"][k].get("chemin") or [""])[-1]):
+        return True
+    textes = [c.strip().lstrip("› ").strip() for c in t["lignes"][k] if c.strip() and nombre(c) is None]
+    return libelle in textes or libelle == " ".join(x for x in textes if x)
+
+
+def appliquer_errata(meta, blocs):
+    """Applique les `errata` de l'en-tête aux blocs lus par `format.lire`."""
+    tables = {b["tableau"]["id"]: b["tableau"] for b in blocs if b["type"] == "tableau"}
+    for er in meta.get("errata") or ():
+        imp, cor = str(er["imprime"]), str(er["correct"])
+        t = tables.get(er.get("tableau"))
+        if t is not None and er.get("cellule"):
+            libelle, chemin = er["cellule"]
+            js = [j for j, c in enumerate(t["chemins"]) if " › ".join(c) == chemin]
+            for k, ligne in enumerate(t["lignes"]):
+                if _rangee_erratum(t, k, libelle):
+                    for j in js:
+                        if j < len(ligne) and ligne[j].strip() == imp:
+                            ligne[j] = cor
+        elif t is not None:
+            for c in t["chemins"]:
+                for s, x in enumerate(c):
+                    if x == imp:
+                        c[s] = cor
+            for ligne in t["lignes"]:
+                for j, x in enumerate(ligne):
+                    if x.strip() == imp:
+                        ligne[j] = cor
+        else:
+            for b in blocs:
+                if b.get("page") == er.get("page") and imp in (b.get("texte") or ""):
+                    b["texte"] = b["texte"].replace(imp, cor)
+
+
+def lire(texte):
+    """Lit un fichier `.tsv` de points. Rend `(points, erreurs)`."""
+    if "\r" in texte:
+        return [], ["fins de ligne CRLF interdites (utiliser LF)"]
+    lignes = texte.splitlines()
+    if not lignes or lignes[0] != ENTETE:
+        return [], [f"en-tête attendu : {ENTETE!r}"]
+    out, erreurs = [], []
+    precedent = None
+    for n, ligne in enumerate(lignes[1:], start=2):
+        if not ligne:
+            erreurs.append(f"ligne {n} : ligne vide interdite")
+            continue
+        champs = ligne.split("\t")
+        if len(champs) != 6:
+            erreurs.append(f"ligne {n} : 6 colonnes attendues, {len(champs)} trouvées")
+            continue
+        tab, r_s, c_s, v_s, k_s, tags_s = champs
+        if not tab or any(ch.isspace() for ch in tab):
+            erreurs.append(f"ligne {n} : identifiant de tableau invalide ({tab!r})")
+            continue
+        try:
+            r, c = int(r_s), int(c_s)
+            if r < 0 or c < 0:
+                raise ValueError
+        except ValueError:
+            erreurs.append(f"ligne {n} : rangee/colonne doivent être des entiers positifs ou nuls")
+            continue
+        try:
+            val = float(v_s)
+            if not math.isfinite(val):
+                raise ValueError
+        except ValueError:
+            erreurs.append(f"ligne {n} : valeur numérique invalide ({v_s!r})")
+            continue
+        if k_s == "":
+            fac = 1.0
+        else:
+            try:
+                fac = float(k_s)
+                if not math.isfinite(fac) or fac <= 0 or fac == 1.0:
+                    raise ValueError
+            except ValueError:
+                erreurs.append(f"ligne {n} : facteur invalide ({k_s!r}, laisser vide si 1)")
+                continue
+        if not tags_s:
+            erreurs.append(f"ligne {n} : au moins un tag requis")
+            continue
+        tags, cles_lues, ok_tags = {}, [], True
+        for item in tags_s.split(" "):
+            if ":" not in item:
+                erreurs.append(f"ligne {n} : tag mal formé ({item!r}, attendu clé:valeur)")
+                ok_tags = False
+                break
+            cle, sval = item.split(":", 1)
+            if not CLE.fullmatch(cle) or not sval or ":" in sval:
+                erreurs.append(f"ligne {n} : tag invalide ({item!r})")
+                ok_tags = False
+                break
+            if cle in tags:
+                erreurs.append(f"ligne {n} : clé répétée ({cle})")
+                ok_tags = False
+                break
+            if cle in CLES_ENTIERES:
+                try:
+                    tags[cle] = int(sval)
+                except ValueError:
+                    erreurs.append(f"ligne {n} : {cle} doit être un entier ({sval!r})")
+                    ok_tags = False
+                    break
+            else:
+                tags[cle] = sval
+            cles_lues.append(cle)
+        if not ok_tags:
+            continue
+        if cles_lues != sorted(cles_lues):
+            erreurs.append(f"ligne {n} : les tags doivent être triés par clé")
+            continue
+        pos = (tab, r, c)
+        if precedent is not None and pos <= precedent:
+            erreurs.append(
+                f"ligne {n} : ordre strict (tableau, rangee, colonne) violé ou cellule en double ({pos})"
+            )
+            continue
+        precedent = pos
+        out.append(
+            {
+                "tableau": tab,
+                "rangee": r,
+                "colonne": c,
+                "valeur": val,
+                "facteur": fac,
+                "tags": tags,
+                "ligne": n,
+            }
+        )
+    return out, erreurs
+
+
+def _impliques(tags, voc):
+    for _ in range(3):
+        for cle, vid in list(tags.items()):
+            v = (voc.get(cle, {}).get("valeurs") or {}).get(vid)
+            for k, val in ((v or {}).get("implique") or {}).items():
+                tags.setdefault(k, val)
+    return tags
+
+
+def _regles(cle, code, voc):
+    out = {}
+    for r in voc.get(cle, {}).get("regles", ()):
+        if re.fullmatch(r["motif"], str(code)):
+            out.update(r["implique"])
+    return out
+
+
+def _reciproques(tags, voc):
+    if "ligne-recette" in tags:
+        return tags
+    for r in voc.get("ligne-recette", {}).get("regles", ()):
+        if r.get("reciproque"):
+            attendu = _impliques(_regles("ligne-recette", r["motif"], voc), voc)
+            if all(tags.get(k) == v for k, v in attendu.items()):
+                tags["ligne-recette"] = r["motif"]
+    return tags
+
+
+def _rattachement(tags, voc):
+    return {
+        k
+        for k in tags
+        if any(c in tags for c in (voc.get(k, {}).get("rattachement-avec") or ()))
+    }
+
+
+def tolerance(brut, k):
+    """La moitié du dernier chiffre imprimé, dans l'unité canonique."""
+    m = re.search(r"[.,](\d+)\s*%?\s*$", (brut or "").strip())
+    return 0.5 * 10 ** -(len(m.group(1)) if m else 0) * k
+
+
+def empreinte(sens):
+    return hashlib.sha1(
+        json.dumps(sorted(sens.items()), ensure_ascii=False).encode()
+    ).hexdigest()[:16]
+
+
+def charger_vocabulaires(racine=None):
+    racine = pathlib.Path(racine or RACINE)
+    dossier = racine / vocabulaires.DOSSIER
+    textes = {f.name: f.read_text(encoding="utf-8") for f in sorted(dossier.glob("*.yaml"))}
+    vocs, _ = vocabulaires.lire(textes)
+    return vocs
+
+
+def compiler(doc_id, tsv_texte, md_texte, vocs):
+    """Vérifie le `.tsv` contre le Markdown (`format.lire` + errata) et compile les points complets.
+
+    Rend `(points_complets, erreurs)`.
+    """
+    bruts, erreurs = lire(tsv_texte)
+    if erreurs:
+        return [], erreurs
+    try:
+        meta, blocs = fmt.lire(md_texte)
+    except fmt.ErreurFormat as e:
+        return [], [f"Markdown illisible : {e}"]
+    appliquer_errata(meta, blocs)
+    tables = {b["tableau"]["id"]: b["tableau"] for b in blocs if b["type"] == "tableau"}
+
+    out = []
+    for p in bruts:
+        n = p["ligne"]
+        t = tables.get(p["tableau"])
+        if t is None:
+            erreurs.append(f"ligne {n} : tableau {p['tableau']} introuvable dans le Markdown")
+            continue
+        r, c = p["rangee"], p["colonne"]
+        if r >= len(t["lignes"]) or c >= len(t["lignes"][r]):
+            erreurs.append(f"ligne {n} : cellule hors limites ({p['tableau']} r{r} c{c})")
+            continue
+        brut = t["lignes"][r][c]
+        val_md = nombre(brut)
+        if val_md is None or round(val_md * p["facteur"], 6) != round(p["valeur"], 6):
+            alt = nombre(brut, points=True)
+            if alt is not None and round(alt * p["facteur"], 6) == round(p["valeur"], 6):
+                val_md = alt
+            else:
+                erreurs.append(
+                    f"ligne {n} : désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
+                    f"{brut!r} × {p['facteur']:g} != {p['valeur']:g}"
+                )
+                continue
+
+        tags = dict(p["tags"])
+        if "ligne-recette" in tags:
+            for k, v in _regles("ligne-recette", tags["ligne-recette"], vocs).items():
+                tags.setdefault(k, v)
+        tags = _reciproques(_impliques(tags, vocs), vocs)
+        hors = _rattachement(tags, vocs)
+        sens = {a: b for a, b in tags.items() if a not in hors}
+        ratt = {a: tags[a] for a in sorted(hors)}
+        out.append(
+            {
+                "id": empreinte(sens),
+                "sens": sens,
+                "rattachement": ratt,
+                "valeur": round(p["valeur"], 6),
+                "tolerance": tolerance(brut, p["facteur"]),
+                "doc": doc_id,
+                "tableau": p["tableau"],
+                "rangee": r,
+                "colonne": c,
+                "brut": brut,
+            }
+        )
+    return out, erreurs
+
+
+def verifier(fichiers=None):
+    """{chemin: [erreurs]} des fichiers de `points/`.
+
+    Vérifie le rangement de tous les fichiers sous `points/`, puis la forme et l'accord avec le Markdown pour
+    `fichiers` (tous si None).
+    """
+    racine_pts = RACINE / "points"
+    if not racine_pts.exists():
+        return {}
+    erreurs = {}
+    valides = []
+    for f in sorted(racine_pts.rglob("*")):
+        if not f.is_file() or f.name == ".gitkeep":
+            continue
+        rel = f.relative_to(racine_pts)
+        md = RACINE / "documents" / rel.with_suffix(".md")
+        if f.suffix != ".tsv" or not md.exists():
+            erreurs[f"points/{rel}"] = [
+                "un fichier de points répond à un document (même chemin, en .tsv)"
+            ]
+        else:
+            valides.append((f.resolve(), rel, md))
+    cibles = (
+        valides
+        if fichiers is None
+        else [v for v in valides if v[0] in {pathlib.Path(x).resolve() for x in fichiers}]
+    )
+    if not cibles:
+        return erreurs
+    vocs = charger_vocabulaires(RACINE)
+    for f, rel, md in cibles:
+        try:
+            tsv_texte = f.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            erreurs[f"points/{rel}"] = ["le fichier n'est pas en UTF-8"]
+            continue
+        try:
+            md_texte = md.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            erreurs[f"points/{rel}"] = ["le document Markdown n'est pas en UTF-8"]
+            continue
+        _, es = compiler(rel.stem, tsv_texte, md_texte, vocs)
+        if es:
+            erreurs[f"points/{rel}"] = es
+    return erreurs
