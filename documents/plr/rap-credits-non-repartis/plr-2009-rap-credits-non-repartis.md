@@ -114,15 +114,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p011-t210 pages=11 -->
 PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 12 |
-| Rappel de la présentation du programme | 15 |
-| Justification au premier euro | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 12
+- Rappel de la présentation du programme — p. 15
+- Justification au premier euro — p. 17
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLR 2009 -->
@@ -296,15 +294,13 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p019-t210 pages=19 -->
 DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Rappel de la présentation du programme | 24 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Rappel de la présentation du programme — p. 24
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2009 -->

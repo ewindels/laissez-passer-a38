@@ -3652,17 +3652,15 @@ Le déversement des actions de soutien sur les actions de politique publique du 
 
 ### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p097-t370 pages=97 -->
 PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 118 |
-| Justification au premier euro | 135 |
-| Analyse des coûts du programme et des actions | 211 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 118
+- Justification au premier euro — p. 135
+- Analyse des coûts du programme et des actions — p. 211
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -15043,17 +15041,15 @@ Les déversements sur les actions de politique publique du programme 212 « Sout
 
 ### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p355-t370 pages=355 -->
 ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 356 |
-| Objectifs et indicateurs de performance | 359 |
-| Présentation des crédits et des dépenses fiscales | 366 |
-| Justification au premier euro | 383 |
-| Analyse des coûts du programme et des actions | 538 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 356
+- Objectifs et indicateurs de performance — p. 359
+- Présentation des crédits et des dépenses fiscales — p. 366
+- Justification au premier euro — p. 383
+- Analyse des coûts du programme et des actions — p. 538
+<!-- /sommaire -->
 
 <!-- p. 356 -->
 <!-- entete-page: 356 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

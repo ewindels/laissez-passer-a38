@@ -350,17 +350,15 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## ACTIVITÉS RÉGALIENNES
 
-<!-- tableau id=p017-t161 pages=17 -->
 ACTIVITÉS RÉGALIENNES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Rappel de la présentation du programme | 27 |
-| Objectifs et indicateurs de performance | 29 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Rappel de la présentation du programme — p. 27
+- Objectifs et indicateurs de performance — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Activités régaliennes Programme n° 631 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -1176,17 +1174,15 @@ D’importantes réalisations ont été menées en matière d’investissement p
 
 ## ACTIVITÉS COMMERCIALES
 
-<!-- tableau id=p045-t161 pages=45 -->
 ACTIVITÉS COMMERCIALES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Rappel de la présentation du programme | 53 |
-| Objectifs et indicateurs de performance | 55 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Rappel de la présentation du programme — p. 53
+- Objectifs et indicateurs de performance — p. 55
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Activités commerciales Programme n° 632 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->

@@ -375,15 +375,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ADMINISTRATION TERRITORIALE
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits | 27 |
-| Justification au premier euro | 33 |
-| Opérateurs | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits — p. 27
+- Justification au premier euro — p. 33
+- Opérateurs — p. 58
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Administration territoriale Programme n° 307 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2559,14 +2557,12 @@ Le plafond d’emplois est atteint en 2019 et s’élève à 136,9 ETPT.
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-<!-- tableau id=p065-t404 pages=65 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 66 |
-| Objectifs et indicateurs de performance | 67 |
-| Présentation des crédits | 69 |
-| Justification au premier euro | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 66
+- Objectifs et indicateurs de performance — p. 67
+- Présentation des crédits — p. 69
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Vie politique cultuelle et associative Programme n° 232 BILAN STRATÉGIQUE PLR 2019 -->

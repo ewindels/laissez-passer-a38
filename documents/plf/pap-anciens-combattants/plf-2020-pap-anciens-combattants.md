@@ -337,14 +337,12 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1130,15 +1128,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p037-t450 pages=37 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 40 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 52 |
-| Opérateurs | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 52
+- Opérateurs — p. 76
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2885,14 +2881,12 @@ FINANCEMENT DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p081-t461 pages=81 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 83 |
-| Présentation des crédits et des dépenses fiscales | 85 |
-| Justification au premier euro | 89 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 83
+- Présentation des crédits et des dépenses fiscales — p. 85
+- Justification au premier euro — p. 89
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

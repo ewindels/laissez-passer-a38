@@ -125,15 +125,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-| Analyse des coûts | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+- Analyse des coûts — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Engagements financiers de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -1280,16 +1278,14 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 
 ### APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-<!-- tableau id=p043-t331 pages=43 -->
 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 48 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -2169,16 +2165,14 @@ Remarque : Un nouvel accord de partenariat entre l’UE et les pays Afrique Cara
 
 ### ÉPARGNE
 
-<!-- tableau id=p071-t331 pages=71 -->
 ÉPARGNE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 86
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -2761,15 +2755,13 @@ Bonifications d’intérêts sur prêts antérieurs à 1977, dont prêts octroy�
 
 ### MAJORATION DE RENTES
 
-<!-- tableau id=p093-t331 pages=93 -->
 MAJORATION DE RENTES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 94 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 99 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 99
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3083,16 +3075,14 @@ Ces 143,52 M€ se répartissent comme suit :
 
 ### DOTATION DU MÉCANISME EUROPÉEN DE STABILITÉ
 
-<!-- tableau id=p103-t331 pages=103 -->
 DOTATION DU MÉCANISME EUROPÉEN DE STABILITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 113 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 113
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Dotation du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3629,16 +3619,14 @@ Ce programme n’a pas été doté de crédits en LFI 2017 et aucune dépense n�
 
 ### FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
 
-<!-- tableau id=p125-t331 pages=125 -->
 FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 126 |
-| Objectifs et indicateurs de performance | 128 |
-| Présentation des crédits et des dépenses fiscales | 129 |
-| Justification au premier euro | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 126
+- Objectifs et indicateurs de performance — p. 128
+- Présentation des crédits et des dépenses fiscales — p. 129
+- Justification au premier euro — p. 133
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

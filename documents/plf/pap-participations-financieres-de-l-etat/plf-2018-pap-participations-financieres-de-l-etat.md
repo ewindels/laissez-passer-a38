@@ -243,14 +243,12 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -858,14 +856,12 @@ Par ailleurs, cette action retrace le versement par l’état de la taxe sur les
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p033-t409 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

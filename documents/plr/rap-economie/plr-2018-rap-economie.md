@@ -457,17 +457,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
-<!-- tableau id=p019-t331 pages=19 -->
 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 45 |
-| Opérateurs | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 45
+- Opérateurs — p. 79
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3700,16 +3698,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-<!-- tableau id=p101-t331 pages=101 -->
 PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 104 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 104
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Plan 'France Très haut débit' Programme n° 343 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -4078,16 +4074,14 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
-<!-- tableau id=p115-t331 pages=115 -->
 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 116 |
-| Objectifs et indicateurs de performance | 119 |
-| Présentation des crédits et des dépenses fiscales | 122 |
-| Justification au premier euro | 129 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 116
+- Objectifs et indicateurs de performance — p. 119
+- Présentation des crédits et des dépenses fiscales — p. 122
+- Justification au premier euro — p. 129
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -5411,16 +5405,14 @@ Les dépenses de fonctionnement correspondent à la formation des contrôleurs a
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE
 
-<!-- tableau id=p149-t331 pages=149 -->
 STRATÉGIE ÉCONOMIQUE ET FISCALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 153 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 166 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 153
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 166
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

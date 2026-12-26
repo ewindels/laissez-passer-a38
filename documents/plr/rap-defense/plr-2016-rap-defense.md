@@ -116,15 +116,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### DÉFENSE
 
-<!-- tableau id=p007-t331 pages=7 -->
 DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Défense Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -709,17 +707,15 @@ Les principales opérations identifiées en comptabilité générale sont les su
 
 #### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-<!-- tableau id=p025-t331 pages=25 -->
 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 41 |
-| Opérateurs | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 41
+- Opérateurs — p. 69
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3474,16 +3470,14 @@ L’écart entre la réalisation et la prévision en 2016 s’explique par la mo
 
 #### PRÉPARATION ET EMPLOI DES FORCES
 
-<!-- tableau id=p095-t331 pages=95 -->
 PRÉPARATION ET EMPLOI DES FORCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 99 |
-| Présentation des crédits et des dépenses fiscales | 116 |
-| Justification au premier euro | 130 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 99
+- Présentation des crédits et des dépenses fiscales — p. 116
+- Justification au premier euro — p. 130
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -7358,17 +7352,15 @@ DÉPENSES DE FONCTIONNEMENT
 
 #### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
-<!-- tableau id=p193-t331 pages=193 -->
 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 197 |
-| Présentation des crédits et des dépenses fiscales | 208 |
-| Justification au premier euro | 229 |
-| Opérateurs | 327 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 197
+- Présentation des crédits et des dépenses fiscales — p. 208
+- Justification au premier euro — p. 229
+- Opérateurs — p. 327
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -14016,16 +14008,14 @@ En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 #### ÉQUIPEMENT DES FORCES
 
-<!-- tableau id=p353-t331 pages=353 -->
 ÉQUIPEMENT DES FORCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 354 |
-| Objectifs et indicateurs de performance | 357 |
-| Présentation des crédits et des dépenses fiscales | 362 |
-| Justification au premier euro | 377 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 354
+- Objectifs et indicateurs de performance — p. 357
+- Présentation des crédits et des dépenses fiscales — p. 362
+- Justification au premier euro — p. 377
+<!-- /sommaire -->
 
 <!-- p. 354 -->
 <!-- entete-page: 354 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

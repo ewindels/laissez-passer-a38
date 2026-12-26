@@ -173,14 +173,12 @@ La taxe d’habitation étant un impôt pour lequel le seul équivalent étrange
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p011-t422 pages=11 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 12 |
-| Objectifs et indicateurs de performance | 14 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 12
+- Objectifs et indicateurs de performance — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -940,14 +938,12 @@ Ces prévisions incluent notamment les intérêts moratoires relatifs aux conten
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p031-t422 pages=31 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

@@ -975,14 +975,12 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
-<!-- tableau id=p033-t450 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 43 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Justification au premier euro | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 43
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Justification au premier euro — p. 56
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2890,14 +2888,12 @@ Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’é
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
-<!-- tableau id=p085-t450 pages=85 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 99 |
-| Présentation des crédits et des dépenses fiscales | 122 |
-| Justification au premier euro | 126 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 99
+- Présentation des crédits et des dépenses fiscales — p. 122
+- Justification au premier euro — p. 126
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -6569,14 +6565,12 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
-<!-- tableau id=p173-t450 pages=173 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 174 |
-| Objectifs et indicateurs de performance | 181 |
-| Présentation des crédits et des dépenses fiscales | 191 |
-| Justification au premier euro | 195 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 174
+- Objectifs et indicateurs de performance — p. 181
+- Présentation des crédits et des dépenses fiscales — p. 191
+- Justification au premier euro — p. 195
+<!-- /sommaire -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Vie de l'élève Programme n° 230 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -8407,14 +8401,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
-<!-- tableau id=p225-t450 pages=225 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 226 |
-| Objectifs et indicateurs de performance | 235 |
-| Présentation des crédits et des dépenses fiscales | 250 |
-| Justification au premier euro | 253 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 226
+- Objectifs et indicateurs de performance — p. 235
+- Présentation des crédits et des dépenses fiscales — p. 250
+- Justification au premier euro — p. 253
+<!-- /sommaire -->
 
 <!-- p. 226 -->
 <!-- entete-page: 226 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -11002,15 +10994,13 @@ La prévision de dépense pour 2020 au titre de ces contrôles est de 300 000 �
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
-<!-- tableau id=p289-t450 pages=289 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 290 |
-| Objectifs et indicateurs de performance | 294 |
-| Présentation des crédits et des dépenses fiscales | 313 |
-| Justification au premier euro | 316 |
-| Opérateurs | 363 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 290
+- Objectifs et indicateurs de performance — p. 294
+- Présentation des crédits et des dépenses fiscales — p. 313
+- Justification au premier euro — p. 316
+- Opérateurs — p. 363
+<!-- /sommaire -->
 
 <!-- p. 290 -->
 <!-- entete-page: 290 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -14573,14 +14563,12 @@ Le schéma d’emplois 2020 de -47 ETP réduit le plafond d’emplois de -47 ETP
 
 ### MINISTRE CONCERNÉ : DIDIER GUILLAUME, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
-<!-- tableau id=p375-t450 pages=375 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 376 |
-| Objectifs et indicateurs de performance | 379 |
-| Présentation des crédits et des dépenses fiscales | 383 |
-| Justification au premier euro | 387 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 376
+- Objectifs et indicateurs de performance — p. 379
+- Présentation des crédits et des dépenses fiscales — p. 383
+- Justification au premier euro — p. 387
+<!-- /sommaire -->
 
 <!-- p. 376 -->
 <!-- entete-page: 376 Enseignement technique agricole Programme n° 143 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

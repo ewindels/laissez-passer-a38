@@ -359,15 +359,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### IMMIGRATION ET ASILE
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits | 26 |
-| Justification au premier euro | 31 |
-| Opérateurs | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits — p. 26
+- Justification au premier euro — p. 31
+- Opérateurs — p. 57
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Immigration et asile Programme n° 303 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2216,15 +2214,13 @@ L’écart entre la prévision et l’exécution du plafond d’emplois s’expl
 
 ### INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
-<!-- tableau id=p063-t404 pages=63 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 67 |
-| Présentation des crédits | 69 |
-| Justification au premier euro | 74 |
-| Opérateurs | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 67
+- Présentation des crédits — p. 69
+- Justification au premier euro — p. 74
+- Opérateurs — p. 87
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 BILAN STRATÉGIQUE PLR 2019 -->

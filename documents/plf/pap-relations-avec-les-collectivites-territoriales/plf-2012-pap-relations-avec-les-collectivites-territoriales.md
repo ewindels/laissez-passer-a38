@@ -262,17 +262,15 @@ Indicateur 119-1.1 : Pourcentage de projets bénéficiant d’un taux de subvent
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p015-t224 pages=15 -->
 CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Présentation du programme et des actions | 21 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Présentation du programme et des actions — p. 21
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -774,16 +772,14 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p035-t224 pages=35 -->
 CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Présentation du programme et des actions | 40 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Présentation du programme et des actions — p. 40
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Concours financiers aux départements Programme n° 120 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -1076,16 +1072,14 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p049-t224 pages=49 -->
 CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Présentation du programme et des actions | 54 |
-| Justification au premier euro | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Présentation du programme et des actions — p. 54
+- Justification au premier euro — p. 57
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Concours financiers aux régions Programme n° 121 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

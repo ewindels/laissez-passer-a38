@@ -237,17 +237,15 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p015-t212 pages=15 -->
 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Présentation du programme et des actions | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Présentation du programme et des actions — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -645,17 +643,15 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p031-t212 pages=31 -->
 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Présentation du programme et des actions | 36 |
-| Objectifs et indicateurs de performance | 39 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Présentation du programme et des actions — p. 36
+- Objectifs et indicateurs de performance — p. 39
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

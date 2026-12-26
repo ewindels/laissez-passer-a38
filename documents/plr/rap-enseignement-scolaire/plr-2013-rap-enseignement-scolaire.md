@@ -636,17 +636,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p023-t382 pages=23 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 49 |
-| Analyse des coûts du programme et des actions | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 49
+- Analyse des coûts du programme et des actions — p. 67
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -2450,17 +2448,15 @@ Le premier exercice de déploiement de la comptabilité d’analyse des coûts d
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p073-t382 pages=73 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 110 |
-| Analyse des coûts du programme et des actions | 135 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 110
+- Analyse des coûts du programme et des actions — p. 135
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -5163,17 +5159,15 @@ Le premier exercice de déploiement de la comptabilité d’analyse des coûts d
 
 ### VIE DE L’ÉLÈVE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p145-t382 pages=145 -->
 VIE DE L’ÉLÈVE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 149 |
-| Présentation des crédits et des dépenses fiscales | 158 |
-| Justification au premier euro | 165 |
-| Analyse des coûts du programme et des actions | 189 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 149
+- Présentation des crédits et des dépenses fiscales — p. 158
+- Justification au premier euro — p. 165
+- Analyse des coûts du programme et des actions — p. 189
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Vie de l’élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -6983,17 +6977,15 @@ Les déversements sur les actions de politique publique du programme 230 en coû
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p195-t382 pages=195 -->
 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 196 |
-| Objectifs et indicateurs de performance | 200 |
-| Présentation des crédits et des dépenses fiscales | 216 |
-| Justification au premier euro | 224 |
-| Analyse des coûts du programme et des actions | 245 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 196
+- Objectifs et indicateurs de performance — p. 200
+- Présentation des crédits et des dépenses fiscales — p. 216
+- Justification au premier euro — p. 224
+- Analyse des coûts du programme et des actions — p. 245
+<!-- /sommaire -->
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -12416,17 +12408,15 @@ Les déversements sur les actions de politique publique du programme 214 en coû
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p339-t382 pages=339 -->
 ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 340 |
-| Objectifs et indicateurs de performance | 342 |
-| Présentation des crédits et des dépenses fiscales | 347 |
-| Justification au premier euro | 353 |
-| Analyse des coûts du programme et des actions | 375 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 340
+- Objectifs et indicateurs de performance — p. 342
+- Présentation des crédits et des dépenses fiscales — p. 347
+- Justification au premier euro — p. 353
+- Analyse des coûts du programme et des actions — p. 375
+<!-- /sommaire -->
 
 <!-- p. 340 -->
 <!-- entete-page: 340 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

@@ -5716,17 +5716,15 @@ Les coûts pour 2014 du programme 203 s’élèvent 186 M€, soit une baisse de
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p149-t369 pages=149 -->
 MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 152 |
-| Présentation des crédits et des dépenses fiscales | 156 |
-| Justification au premier euro | 160 |
-| Opérateurs | 166 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 156
+- Justification au premier euro — p. 160
+- Opérateurs — p. 166
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Météorologie Programme n° 170 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -9747,17 +9745,15 @@ Les coûts pour 2014 du programme 113 s’élèvent à 287,3 M€, soit une prog
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p263-t369 pages=263 -->
 MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 264 |
-| Objectifs et indicateurs de performance | 266 |
-| Présentation des crédits et des dépenses fiscales | 272 |
-| Justification au premier euro | 276 |
-| Opérateurs | 285 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 264
+- Objectifs et indicateurs de performance — p. 266
+- Présentation des crédits et des dépenses fiscales — p. 272
+- Justification au premier euro — p. 276
+- Opérateurs — p. 285
+<!-- /sommaire -->
 
 <!-- p. 264 -->
 <!-- entete-page: 264 Information géographique et cartographique Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -19914,16 +19910,14 @@ Les coûts de 2014 apparaissent en ligne avec les dépenses budgétaires de 3.45
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p529-t369 pages=529 -->
 MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 530 |
-| Objectifs et indicateurs de performance | 532 |
-| Présentation des crédits et des dépenses fiscales | 534 |
-| Justification au premier euro | 537 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 530
+- Objectifs et indicateurs de performance — p. 532
+- Présentation des crédits et des dépenses fiscales — p. 534
+- Justification au premier euro — p. 537
+<!-- /sommaire -->
 
 <!-- p. 530 -->
 <!-- entete-page: 530 Innovation pour la transition écologique et énergétique Programme n° 403 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -20363,16 +20357,14 @@ Les annulations de 270 M€ opérées en gestion ont porté sur les dépenses d�
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p543-t369 pages=543 -->
 MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 544 |
-| Objectifs et indicateurs de performance | 545 |
-| Présentation des crédits et des dépenses fiscales | 547 |
-| Justification au premier euro | 549 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 544
+- Objectifs et indicateurs de performance — p. 545
+- Présentation des crédits et des dépenses fiscales — p. 547
+- Justification au premier euro — p. 549
+<!-- /sommaire -->
 
 <!-- p. 544 -->
 <!-- entete-page: 544 Projets industriels pour la transition écologique et énergétique Programme n° 404 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -20734,16 +20726,14 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p553-t369 pages=553 -->
 MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 554 |
-| Objectifs et indicateurs de performance | 556 |
-| Présentation des crédits et des dépenses fiscales | 559 |
-| Justification au premier euro | 562 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 554
+- Objectifs et indicateurs de performance — p. 556
+- Présentation des crédits et des dépenses fiscales — p. 559
+- Justification au premier euro — p. 562
+<!-- /sommaire -->
 
 <!-- p. 554 -->
 <!-- entete-page: 554 Ville et territoires durables Programme n° 414 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

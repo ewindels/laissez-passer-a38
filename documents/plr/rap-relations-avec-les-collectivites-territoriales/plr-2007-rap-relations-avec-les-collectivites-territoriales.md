@@ -262,15 +262,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p013-t224 pages=13 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Rappel de la présentation du programme | 21 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Rappel de la présentation du programme — p. 21
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -772,15 +770,13 @@ Le montant des crédits de la DGD ouvert en loi de finances pour 2007 au titre d
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p035-t224 pages=35 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Rappel de la présentation du programme | 42 |
-| Objectifs et indicateurs de performance | 44 |
-| Justification au premier euro | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Rappel de la présentation du programme — p. 42
+- Objectifs et indicateurs de performance — p. 44
+- Justification au premier euro — p. 45
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -1254,14 +1250,12 @@ En application de l’article L.3443-3 du CGCT introduit par l’article 4 de la
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p055-t224 pages=55 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Rappel de la présentation du programme | 62 |
-| Justification au premier euro | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Rappel de la présentation du programme — p. 62
+- Justification au premier euro — p. 64
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

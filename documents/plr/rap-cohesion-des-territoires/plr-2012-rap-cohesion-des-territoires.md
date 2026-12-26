@@ -1959,15 +1959,13 @@ La ventilation externe des coûts de soutien a été réalisée selon les mêmes
 
 ### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-<!-- tableau id=p065-t383 pages=65 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 66 |
-| Objectifs et indicateurs de performance | 68 |
-| Présentation des crédits et des dépenses fiscales | 71 |
-| Justification au premier euro | 78 |
-| Analyse des coûts du programme et des actions | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 66
+- Objectifs et indicateurs de performance — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 71
+- Justification au premier euro — p. 78
+- Analyse des coûts du programme et des actions — p. 85
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Aide à l’accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

@@ -90,15 +90,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### DIRECTION DE L’ACTION DU GOUVERNEMENT
 
-<!-- tableau id=p007-t174 pages=7 -->
 DIRECTION DE L’ACTION DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Indicateurs principaux de la mission | 12 |
-| Récapitulation des crédits | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Indicateurs principaux de la mission — p. 12
+- Récapitulation des crédits — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Direction de l’action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->

@@ -3325,14 +3325,12 @@ Les coûts directs du programme s’établissent à 915,6 millions € contre 1 
 
 #### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p113-t212 pages=113 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 114 |
-| Présentation des crédits et des dépenses fiscales | 115 |
-| Rappel de la présentation du programme | 119 |
-| Justification au premier euro | 121 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 114
+- Présentation des crédits et des dépenses fiscales — p. 115
+- Rappel de la présentation du programme — p. 119
+- Justification au premier euro — p. 121
+<!-- /sommaire -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

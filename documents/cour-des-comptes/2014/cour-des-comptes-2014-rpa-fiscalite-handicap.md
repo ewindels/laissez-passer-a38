@@ -706,18 +706,16 @@ patrimoine.
 
 # Sommaire des réponses
 
-<!-- tableau id=p033-t213 pages=33 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 324 |
-| Ministre des affaires sociales et de la santé | 326 |
-| Président de l’Assemblée des départements de France (ADF) | 328 |
-| Président de l’Association des Paralysés de France (APF) | 329 |
-| Président de la Fédération des aveugles et handicapés visuels de France (FAF) | 332 |
-| Présidente de l’Union nationale des associations de parents de personnes handicapées mentales et de leurs amis (UNAPEI) | 334 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 324
+- Ministre des affaires sociales et de la santé — p. 326
+- Président de l’Assemblée des départements de France (ADF) — p. 328
+- Président de l’Association des Paralysés de France (APF) — p. 329
+- Président de la Fédération des aveugles et handicapés visuels de France (FAF) — p. 332
+- Présidente de l’Union nationale des associations de parents de personnes handicapées mentales et de leurs amis (UNAPEI) — p. 334
+<!-- /sommaire -->
 
 # Destinataires n’ayant pas répondu
 

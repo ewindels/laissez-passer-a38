@@ -257,17 +257,15 @@ Par ailleurs, pour 2010, l’audiovisuel extérieur bénéficiera d’une dotati
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p015-t224 pages=15 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Présentation du programme et des actions | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Présentation du programme et des actions — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -942,17 +940,15 @@ Le budget 2010 tel que prévu par le plan d’affaires se décompose donc comme 
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p039-t224 pages=39 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Présentation du programme et des actions | 45 |
-| Objectifs et indicateurs de performance | 48 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Présentation du programme et des actions — p. 45
+- Objectifs et indicateurs de performance — p. 48
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -1441,17 +1437,15 @@ Le budget 2010 présenté ci-dessous est modifié par rapport aux lignes financi
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p059-t224 pages=59 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 60 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Présentation du programme et des actions | 66 |
-| Objectifs et indicateurs de performance | 69 |
-| Justification au premier euro | 74 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Présentation du programme et des actions — p. 66
+- Objectifs et indicateurs de performance — p. 69
+- Justification au premier euro — p. 74
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -2073,16 +2067,14 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p081-t224 pages=81 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 82 |
-| Présentation des crédits et des dépenses fiscales | 83 |
-| Présentation du programme et des actions | 86 |
-| Justification au premier euro | 90 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 83
+- Présentation du programme et des actions — p. 86
+- Justification au premier euro — p. 90
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -2487,17 +2479,15 @@ TV5 Monde devrait poursuivre en 2010 la mise en œuvre des trois axes de son pla
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p097-t224 pages=97 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Présentation du programme et des actions | 104 |
-| Objectifs et indicateurs de performance | 107 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Présentation du programme et des actions — p. 104
+- Objectifs et indicateurs de performance — p. 107
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Institut national de l’audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

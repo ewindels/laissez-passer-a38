@@ -208,16 +208,14 @@ Ce compte d’affectation spéciale retrace :
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p015-t369 pages=15 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -682,16 +680,14 @@ La fonction support du programme 775 couvre :
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p031-t369 pages=31 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

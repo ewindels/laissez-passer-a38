@@ -235,16 +235,14 @@ Les principales évolutions entre l’exécution 2016 et 2017 ont été les suiv
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-<!-- tableau id=p013-t331 pages=13 -->
 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1203,16 +1201,14 @@ DÉPENSES D’INTERVENTION
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
 
-<!-- tableau id=p039-t331 pages=39 -->
 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

@@ -381,16 +381,14 @@ De manière générale, on constate que beaucoup d’opérations ont une durée 
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p019-t224 pages=19 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Rappel de la présentation du programme | 25 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Rappel de la présentation du programme — p. 25
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -837,17 +835,15 @@ Deux effets de sens contraire expliquent que le taux effectif de versement soit 
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p033-t224 pages=33 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Rappel de la présentation du programme | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Rappel de la présentation du programme — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

@@ -114,15 +114,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CONSEIL ET CONTRÔLE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 CONSEIL ET CONTRÔLE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -639,16 +637,14 @@ Les charges à rattacher à l’exercice 2016 expliquent l’écart restant. Ell
 
 ### CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
-<!-- tableau id=p023-t331 pages=23 -->
 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1931,16 +1927,14 @@ La réalisation est légèrement supérieure à la prévision (361 ETPT en PAP 2
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
 
-<!-- tableau id=p057-t331 pages=57 -->
 CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2664,16 +2658,14 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
-<!-- tableau id=p075-t331 pages=75 -->
 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 78 |
-| Présentation des crédits et des dépenses fiscales | 86 |
-| Justification au premier euro | 92 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 78
+- Présentation des crédits et des dépenses fiscales — p. 86
+- Justification au premier euro — p. 92
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4212,16 +4204,14 @@ L’unique dépense d’intervention du programme 164, d’un montant de 0,04 M�
 
 ### HAUT CONSEIL DES FINANCES PUBLIQUES
 
-<!-- tableau id=p111-t331 pages=111 -->
 HAUT CONSEIL DES FINANCES PUBLIQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 112 |
-| Objectifs et indicateurs de performance | 113 |
-| Présentation des crédits et des dépenses fiscales | 114 |
-| Justification au premier euro | 118 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 112
+- Objectifs et indicateurs de performance — p. 113
+- Présentation des crédits et des dépenses fiscales — p. 114
+- Justification au premier euro — p. 118
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Haut Conseil des finances publiques Programme n° 340 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

@@ -15326,16 +15326,14 @@ Par ailleurs, on observe une forte baisse des coûts directs (-32,27 %) et une b
 
 ### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p419-t369 pages=419 -->
 MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 420 |
-| Objectifs et indicateurs de performance | 423 |
-| Présentation des crédits et des dépenses fiscales | 428 |
-| Justification au premier euro | 431 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 420
+- Objectifs et indicateurs de performance — p. 423
+- Présentation des crédits et des dépenses fiscales — p. 428
+- Justification au premier euro — p. 431
+<!-- /sommaire -->
 
 <!-- p. 420 -->
 <!-- entete-page: 420 Écosystèmes d'excellence Programme n° 409 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -18678,16 +18676,14 @@ Les coûts pour 2014 du programme 190 s’élèvent à 2.775,9 M€, soit une ha
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p511-t369 pages=511 -->
 MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 512 |
-| Objectifs et indicateurs de performance | 513 |
-| Présentation des crédits et des dépenses fiscales | 515 |
-| Justification au premier euro | 518 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 512
+- Objectifs et indicateurs de performance — p. 513
+- Présentation des crédits et des dépenses fiscales — p. 515
+- Justification au premier euro — p. 518
+<!-- /sommaire -->
 
 <!-- p. 512 -->
 <!-- entete-page: 512 Recherche dans le domaine de l'aéronautique Programme n° 410 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

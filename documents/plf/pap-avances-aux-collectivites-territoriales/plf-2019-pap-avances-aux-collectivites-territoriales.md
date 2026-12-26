@@ -217,13 +217,11 @@ Un projet de refonte de la nomenclature budgétaire des recettes du compte d’a
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -483,14 +481,12 @@ Aucun crédit n’est ouvert en 2019 au titre de cette action.
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p025-t419 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

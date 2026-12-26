@@ -269,14 +269,12 @@ Les principaux régimes de retrait subventionnés par la mission sont désormais
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p015-t421 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1027,15 +1025,13 @@ Pour 2018, les dépenses relatives au titre II du décret précité sont évalu�
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p037-t421 pages=37 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 48 |
-| Opérateurs | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 48
+- Opérateurs — p. 53
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1727,14 +1723,12 @@ La trajectoire de la nouvelle COG 2017-2020 prévoit un plafond d’emplois en 2
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p057-t409 pages=57 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 65
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

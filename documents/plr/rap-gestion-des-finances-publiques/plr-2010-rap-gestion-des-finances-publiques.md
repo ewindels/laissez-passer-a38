@@ -3659,17 +3659,15 @@ La hausse enregistrée en 2009 résulte d’une augmentation des coûts de gesti
 
 ###### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p105-t221 pages=105 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 106 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Rappel de la présentation du programme | 114 |
-| Justification au premier euro | 116 |
-| Analyse des coûts du programme et des actions | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Rappel de la présentation du programme — p. 114
+- Justification au premier euro — p. 116
+- Analyse des coûts du programme et des actions — p. 123
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -8646,15 +8644,13 @@ L’écart entre la consommation budgétaire et les charges portées en comptabi
 
 ###### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE (HORS CHORUS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p239-t224 pages=239 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 240 |
-| Présentation des crédits et des dépenses fiscales | 241 |
-| Rappel de la présentation du programme | 248 |
-| Justification au premier euro | 250 |
-| Analyse des coûts du programme et des actions | 262 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 240
+- Présentation des crédits et des dépenses fiscales — p. 241
+- Rappel de la présentation du programme — p. 248
+- Justification au premier euro — p. 250
+- Analyse des coûts du programme et des actions — p. 262
+<!-- /sommaire -->
 
 <!-- p. 240 -->
 <!-- entete-page: 240 Conduite et pilotage des politiques économique et financière (hors Chorus) Programme n° 318 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

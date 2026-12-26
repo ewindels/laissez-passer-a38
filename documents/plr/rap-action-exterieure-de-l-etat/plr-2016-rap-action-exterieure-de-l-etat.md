@@ -114,15 +114,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ACTION EXTÉRIEURE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -587,16 +585,14 @@ Pour le programme 341, l'écart de 105 M€ s'explique par le rattachement des c
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-<!-- tableau id=p023-t331 pages=23 -->
 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 45
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3419,17 +3415,15 @@ Les dépenses indiquées ci-dessus relèvent du titre 3 de l'action 7.
 
 ### DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
-<!-- tableau id=p091-t331 pages=91 -->
 DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 112 |
-| Opérateurs | 143 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 112
+- Opérateurs — p. 143
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -6432,16 +6426,14 @@ L'exécution du plafond d'emplois s'élève à 137 ETPT en 2016. La sous-consomm
 
 ### FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
-<!-- tableau id=p161-t331 pages=161 -->
 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 162 |
-| Objectifs et indicateurs de performance | 164 |
-| Présentation des crédits et des dépenses fiscales | 167 |
-| Justification au premier euro | 172 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 162
+- Objectifs et indicateurs de performance — p. 164
+- Présentation des crédits et des dépenses fiscales — p. 167
+- Justification au premier euro — p. 172
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Français à l'étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -7620,15 +7612,13 @@ Les dépenses de fonctionnement ont notamment couvert les frais relatifs à des 
 
 ### CONFÉRENCE 'PARIS CLIMAT 2015'
 
-<!-- tableau id=p195-t331 pages=195 -->
 CONFÉRENCE 'PARIS CLIMAT 2015'
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 196 |
-| Présentation des crédits et des dépenses fiscales | 198 |
-| Justification au premier euro | 203 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 196
+- Présentation des crédits et des dépenses fiscales — p. 198
+- Justification au premier euro — p. 203
+<!-- /sommaire -->
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Conférence 'Paris Climat 2015' Programme n° 341 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

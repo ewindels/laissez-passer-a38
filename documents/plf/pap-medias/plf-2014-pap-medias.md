@@ -320,15 +320,13 @@ Indicateur 115-2.1 : Audience réelle
 
 ### PRESSE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p017-t383 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 33 |
-| Analyse des coûts du programme et des actions | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 33
+- Analyse des coûts du programme et des actions — p. 46
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -2479,15 +2477,13 @@ Les rémunérations des agents comptabilisés en dépenses directes sur l’acti
 
 ### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p083-t383 pages=83 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 85 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Justification au premier euro | 91 |
-| Analyse des coûts du programme et des actions | 97 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 85
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Justification au premier euro — p. 91
+- Analyse des coûts du programme et des actions — p. 97
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -2965,14 +2961,12 @@ Les déversements externes sur l'action 01 « France Télévisions » du program
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p101-t383 pages=101 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 104 |
-| Présentation des crédits et des dépenses fiscales | 116 |
-| Justification au premier euro | 119 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 104
+- Présentation des crédits et des dépenses fiscales — p. 116
+- Justification au premier euro — p. 119
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Action audiovisuelle extérieure Programme n° 115 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

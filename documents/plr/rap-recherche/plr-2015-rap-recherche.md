@@ -145,15 +145,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-<!-- tableau id=p007-t331 pages=7 -->
 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 18 |
-| Analyse des coûts | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 18
+- Analyse des coûts — p. 27
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -1160,17 +1158,15 @@ Il est à noter que les charges calculées entrant dans la composition des coût
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p037-t369 pages=37 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 43 |
-| Présentation des crédits et des dépenses fiscales | 70 |
-| Justification au premier euro | 80 |
-| Opérateurs | 126 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 43
+- Présentation des crédits et des dépenses fiscales — p. 70
+- Justification au premier euro — p. 80
+- Opérateurs — p. 126
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -5806,17 +5802,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p155-t369 pages=155 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 160 |
-| Présentation des crédits et des dépenses fiscales | 167 |
-| Justification au premier euro | 174 |
-| Opérateurs | 189 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 160
+- Présentation des crédits et des dépenses fiscales — p. 167
+- Justification au premier euro — p. 174
+- Opérateurs — p. 189
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -7523,17 +7517,15 @@ En 2015, le nombre d’ETP sous plafond rémunérés par le réseau a diminué d
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p203-t369 pages=203 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 204 |
-| Objectifs et indicateurs de performance | 207 |
-| Présentation des crédits et des dépenses fiscales | 218 |
-| Justification au premier euro | 226 |
-| Opérateurs | 257 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 204
+- Objectifs et indicateurs de performance — p. 207
+- Présentation des crédits et des dépenses fiscales — p. 218
+- Justification au premier euro — p. 226
+- Opérateurs — p. 257
+<!-- /sommaire -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -12311,17 +12303,15 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p325-t369 pages=325 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 326 |
-| Objectifs et indicateurs de performance | 329 |
-| Présentation des crédits et des dépenses fiscales | 336 |
-| Justification au premier euro | 341 |
-| Opérateurs | 352 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 326
+- Objectifs et indicateurs de performance — p. 329
+- Présentation des crédits et des dépenses fiscales — p. 336
+- Justification au premier euro — p. 341
+- Opérateurs — p. 352
+<!-- /sommaire -->
 
 <!-- p. 326 -->
 <!-- entete-page: 326 Recherche spatiale Programme n° 193 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -13593,17 +13583,15 @@ Concernant les écarts entre prévision et réalisation, pour le CNES en tant qu
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p361-t369 pages=361 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 362 |
-| Objectifs et indicateurs de performance | 366 |
-| Présentation des crédits et des dépenses fiscales | 375 |
-| Justification au premier euro | 386 |
-| Opérateurs | 412 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 362
+- Objectifs et indicateurs de performance — p. 366
+- Présentation des crédits et des dépenses fiscales — p. 375
+- Justification au premier euro — p. 386
+- Opérateurs — p. 412
+<!-- /sommaire -->
 
 <!-- p. 362 -->
 <!-- entete-page: 362 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -16039,17 +16027,15 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p429-t369 pages=429 -->
 MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 430 |
-| Objectifs et indicateurs de performance | 434 |
-| Présentation des crédits et des dépenses fiscales | 440 |
-| Justification au premier euro | 447 |
-| Opérateurs | 470 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 430
+- Objectifs et indicateurs de performance — p. 434
+- Présentation des crédits et des dépenses fiscales — p. 440
+- Justification au premier euro — p. 447
+- Opérateurs — p. 470
+<!-- /sommaire -->
 
 <!-- p. 430 -->
 <!-- entete-page: 430 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -18464,17 +18450,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p489-t357 pages=489 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 490 |
-| Objectifs et indicateurs de performance | 492 |
-| Présentation des crédits et des dépenses fiscales | 493 |
-| Justification au premier euro | 497 |
-| Opérateurs | 508 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 490
+- Objectifs et indicateurs de performance — p. 492
+- Présentation des crédits et des dépenses fiscales — p. 493
+- Justification au premier euro — p. 497
+- Opérateurs — p. 508
+<!-- /sommaire -->
 
 <!-- p. 490 -->
 <!-- entete-page: 490 Recherche duale (civile et militaire) Programme n° 191 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -19283,17 +19267,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p511-t370 pages=511 -->
 MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 512 |
-| Objectifs et indicateurs de performance | 514 |
-| Présentation des crédits et des dépenses fiscales | 516 |
-| Justification au premier euro | 521 |
-| Opérateurs | 535 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 512
+- Objectifs et indicateurs de performance — p. 514
+- Présentation des crédits et des dépenses fiscales — p. 516
+- Justification au premier euro — p. 521
+- Opérateurs — p. 535
+<!-- /sommaire -->
 
 <!-- p. 512 -->
 <!-- entete-page: 512 Recherche culturelle et culture scientifique Programme n° 186 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -20330,17 +20312,15 @@ Les montants indiqués correspondent aux consommations réalisées au titre des 
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p541-t369 pages=541 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 542 |
-| Objectifs et indicateurs de performance | 545 |
-| Présentation des crédits et des dépenses fiscales | 548 |
-| Justification au premier euro | 554 |
-| Opérateurs | 570 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 542
+- Objectifs et indicateurs de performance — p. 545
+- Présentation des crédits et des dépenses fiscales — p. 548
+- Justification au premier euro — p. 554
+- Opérateurs — p. 570
+<!-- /sommaire -->
 
 <!-- p. 542 -->
 <!-- entete-page: 542 Enseignement supérieur et recherche agricoles Programme n° 142 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

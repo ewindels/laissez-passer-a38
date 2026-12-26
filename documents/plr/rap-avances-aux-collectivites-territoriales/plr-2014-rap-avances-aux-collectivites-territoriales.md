@@ -543,16 +543,14 @@ Aucun crédit n’a été ouvert en 2014 au titre de cette action.
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p027-t367 pages=27 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

@@ -3436,17 +3436,15 @@ Un seul programme d’une autre mission a une incidence sur le programme 313 : S
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p105-t212 pages=105 -->
 ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 106 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Présentation du programme et des actions | 111 |
-| Objectifs et indicateurs de performance | 117 |
-| Justification au premier euro | 125 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Présentation du programme et des actions — p. 111
+- Objectifs et indicateurs de performance — p. 117
+- Justification au premier euro — p. 125
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Action audiovisuelle extérieure Programme n° 115 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

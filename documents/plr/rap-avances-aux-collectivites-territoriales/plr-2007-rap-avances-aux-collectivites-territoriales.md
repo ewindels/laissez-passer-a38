@@ -248,14 +248,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p015-t212 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 20 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 20
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -566,15 +564,13 @@ Aucune collectivité n'a effectué de demande d'avance au titre de l'article 14 
 
 ### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p027-t235 pages=27 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Rappel de la présentation du programme | 32 |
-| Objectifs et indicateurs de performance | 34 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Rappel de la présentation du programme — p. 32
+- Objectifs et indicateurs de performance — p. 34
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

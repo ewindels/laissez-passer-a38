@@ -3715,17 +3715,15 @@ Le programme 204 comprenant 630 M€ de dépenses est très peu impacté par les
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p105-t369 pages=105 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 112 |
-| Justification au premier euro | 117 |
-| Analyse des coûts du programme et des actions | 124 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 112
+- Justification au premier euro — p. 117
+- Analyse des coûts du programme et des actions — p. 124
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

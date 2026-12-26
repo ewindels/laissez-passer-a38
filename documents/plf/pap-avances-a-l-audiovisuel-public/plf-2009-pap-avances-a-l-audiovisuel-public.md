@@ -265,17 +265,15 @@ Le montant des recettes prévues pour 2009 provient des recettes nettes de redev
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p015-t212 pages=15 -->
 FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Présentation du programme et des actions | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Présentation du programme et des actions — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -901,17 +899,15 @@ La dotation publique prévue pour France Télévisions en 2009 est présentée c
 
 ### ARTE FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p037-t212 pages=37 -->
 ARTE FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Présentation du programme et des actions | 43 |
-| Objectifs et indicateurs de performance | 46 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Présentation du programme et des actions — p. 43
+- Objectifs et indicateurs de performance — p. 46
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -1382,17 +1378,15 @@ Le budget 2009 présenté ci-dessous est modifié par rapport aux lignes financi
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p055-t212 pages=55 -->
 RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Présentation du programme et des actions | 63 |
-| Objectifs et indicateurs de performance | 66 |
-| Justification au premier euro | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Présentation du programme et des actions — p. 63
+- Objectifs et indicateurs de performance — p. 66
+- Justification au premier euro — p. 71
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -1993,16 +1987,14 @@ L’évolution de la ressource publique de Radio France est présentée ci-desso
 
 ### CONTRIBUTION AU FINANCEMENT D’AUDIOVISUEL EXTÉRIEUR DE LA FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p077-t212 pages=77 -->
 CONTRIBUTION AU FINANCEMENT D’AUDIOVISUEL EXTÉRIEUR DE LA FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Présentation du programme et des actions | 82 |
-| Justification au premier euro | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Présentation du programme et des actions — p. 82
+- Justification au premier euro — p. 87
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Contribution au financement d’Audiovisuel Extérieur de la France Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -2358,17 +2350,15 @@ Dans le cadre de son nouveau plan d’action stratégique 2009-2012, TV5 Monde a
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p093-t212 pages=93 -->
 INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Présentation du programme et des actions | 100 |
-| Objectifs et indicateurs de performance | 103 |
-| Justification au premier euro | 106 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Présentation du programme et des actions — p. 100
+- Objectifs et indicateurs de performance — p. 103
+- Justification au premier euro — p. 106
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Institut national de l’audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -2861,17 +2851,15 @@ Le budget 2009 de l’INA devrait donc se composer comme suit (avec pour mémoir
 
 ### PASSAGE À LA TÉLÉVISION TOUT NUMÉRIQUE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p111-t212 pages=111 -->
 PASSAGE À LA TÉLÉVISION TOUT NUMÉRIQUE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 112 |
-| Présentation des crédits et des dépenses fiscales | 113 |
-| Présentation du programme et des actions | 115 |
-| Objectifs et indicateurs de performance | 118 |
-| Justification au premier euro | 120 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 112
+- Présentation des crédits et des dépenses fiscales — p. 113
+- Présentation du programme et des actions — p. 115
+- Objectifs et indicateurs de performance — p. 118
+- Justification au premier euro — p. 120
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Passage à la télévision tout numérique Programme n° 846 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

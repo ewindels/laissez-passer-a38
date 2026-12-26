@@ -223,14 +223,12 @@ Plafonds de la mission * (en millions d’euros)
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t409 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Aide économique et financière au développement Programme n° 110 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1115,14 +1113,12 @@ La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette d
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p047-t409 pages=47 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 52 |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Justification au premier euro | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Justification au premier euro — p. 67
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Solidarité à l'égard des pays en développement Programme n° 209 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

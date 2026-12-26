@@ -461,17 +461,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## PROGRAMME 711 : INDUSTRIES CINÉMATOGRAPHIQUES
 
-<!-- tableau id=p023-t161 pages=23 -->
 PROGRAMME 711 : INDUSTRIES CINÉMATOGRAPHIQUES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Présentation du programme et des actions | 31 |
-| Objectifs et indicateurs de performance | 33 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Présentation du programme et des actions — p. 31
+- Objectifs et indicateurs de performance — p. 33
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Industries cinématographiques Programme n° 711 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -1466,17 +1464,15 @@ Les crédits de fonctionnement courant couvrent les charges de gestion relatives
 
 ## PROGRAMME 712 : INDUSTRIES AUDIOVISUELLES
 
-<!-- tableau id=p051-t161 pages=51 -->
 PROGRAMME 712 : INDUSTRIES AUDIOVISUELLES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Présentation du programme et des actions | 59 |
-| Objectifs et indicateurs de performance | 61 |
-| Justification au premier euro | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Présentation du programme et des actions — p. 59
+- Objectifs et indicateurs de performance — p. 61
+- Justification au premier euro — p. 64
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Industries audiovisuelles Programme n° 712 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -2129,16 +2125,14 @@ Les crédits de fonctionnement courant de l’action couvrent les charges de ges
 
 ## PROGRAMME 713 : SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE
 
-<!-- tableau id=p071-t161 pages=71 -->
 PROGRAMME 713 : SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Présentation des crédits et des dépenses fiscales | 74 |
-| Présentation du programme et des actions | 78 |
-| Justification au premier euro | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 74
+- Présentation du programme et des actions — p. 78
+- Justification au premier euro — p. 80
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Soutien à l’expression radiophonique locale Programme n° 713 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -2670,17 +2664,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 751 : RADARS
 
-<!-- tableau id=p091-t161 pages=91 -->
 PROGRAMME 751 : RADARS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 92 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Présentation du programme et des actions | 97 |
-| Objectifs et indicateurs de performance | 99 |
-| Justification au premier euro | 104 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 92
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Présentation du programme et des actions — p. 97
+- Objectifs et indicateurs de performance — p. 99
+- Justification au premier euro — p. 104
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -3405,15 +3397,13 @@ La prise en charge du financement du dispositif « Permis de conduire à 1 € p
 
 ## PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
-<!-- tableau id=p111-t147 pages=111 -->
 PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 112 |
-| Présentation du programme et des actions | 115 |
-| Justification au premier euro | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 112
+- Présentation du programme et des actions — p. 115
+- Justification au premier euro — p. 117
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2006 -->
@@ -3801,17 +3791,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 775 : DÉVELOPPEMENT AGRICOLE ET RURAL
 
-<!-- tableau id=p127-t161 pages=127 -->
 PROGRAMME 775 : DÉVELOPPEMENT AGRICOLE ET RURAL
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 128 |
-| Présentation des crédits et des dépenses fiscales | 130 |
-| Présentation du programme et des actions | 134 |
-| Objectifs et indicateurs de performance | 136 |
-| Justification au premier euro | 139 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 128
+- Présentation des crédits et des dépenses fiscales — p. 130
+- Présentation du programme et des actions — p. 134
+- Objectifs et indicateurs de performance — p. 136
+- Justification au premier euro — p. 139
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Développement agricole et rural Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -4463,17 +4451,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 721 : GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
-<!-- tableau id=p153-t161 pages=153 -->
 PROGRAMME 721 : GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 154 |
-| Présentation des crédits et des dépenses fiscales | 157 |
-| Présentation du programme et des actions | 161 |
-| Objectifs et indicateurs de performance | 163 |
-| Justification au premier euro | 165 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 154
+- Présentation des crédits et des dépenses fiscales — p. 157
+- Présentation du programme et des actions — p. 161
+- Objectifs et indicateurs de performance — p. 163
+- Justification au premier euro — p. 165
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Gestion du patrimoine immobilier de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -5209,17 +5195,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 731 : PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
-<!-- tableau id=p179-t161 pages=179 -->
 PROGRAMME 731 : PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 180 |
-| Présentation des crédits et des dépenses fiscales | 182 |
-| Présentation du programme et des actions | 188 |
-| Objectifs et indicateurs de performance | 191 |
-| Justification au premier euro | 196 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 180
+- Présentation des crédits et des dépenses fiscales — p. 182
+- Présentation du programme et des actions — p. 188
+- Objectifs et indicateurs de performance — p. 191
+- Justification au premier euro — p. 196
+<!-- /sommaire -->
 
 <!-- p. 180 -->
 <!-- entete-page: 180 Participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -6208,17 +6192,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## PROGRAMME 741 : PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ
 
-<!-- tableau id=p215-t173 pages=215 -->
 PROGRAMME 741 : PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 216 |
-| Présentation des crédits et des dépenses fiscales | 219 |
-| Présentation du programme et des actions | 223 |
-| Objectifs et indicateurs de performance | 226 |
-| Justification au premier euro | 230 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 216
+- Présentation des crédits et des dépenses fiscales — p. 219
+- Présentation du programme et des actions — p. 223
+- Objectifs et indicateurs de performance — p. 226
+- Justification au premier euro — p. 230
+<!-- /sommaire -->
 
 <!-- p. 216 -->
 <!-- entete-page: 216 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -6871,17 +6853,15 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 ## PROGRAMME 742 : OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT
 
-<!-- tableau id=p239-t161 pages=239 -->
 PROGRAMME 742 : OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 240 |
-| Présentation des crédits et des dépenses fiscales | 242 |
-| Présentation du programme et des actions | 246 |
-| Objectifs et indicateurs de performance | 248 |
-| Justification au premier euro | 252 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 240
+- Présentation des crédits et des dépenses fiscales — p. 242
+- Présentation du programme et des actions — p. 246
+- Objectifs et indicateurs de performance — p. 248
+- Justification au premier euro — p. 252
+<!-- /sommaire -->
 
 <!-- p. 240 -->
 <!-- entete-page: 240 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -7487,15 +7467,13 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 ## PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
-<!-- tableau id=p259-t159 pages=259 -->
 PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 260 |
-| Présentation du programme et des actions | 265 |
-| Justification au premier euro | 267 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 260
+- Présentation du programme et des actions — p. 265
+- Justification au premier euro — p. 267
+<!-- /sommaire -->
 
 <!-- p. 260 -->
 <!-- entete-page: 260 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2006 -->
@@ -8253,15 +8231,13 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 811 : RELATIONS AVEC LES BANQUES CENTRALES LIÉES À LA FRANCE PAR UN ACCORD INTERNATIONAL
 
-<!-- tableau id=p287-t159 pages=287 -->
 PROGRAMME 811 : RELATIONS AVEC LES BANQUES CENTRALES LIÉES À LA FRANCE PAR UN ACCORD INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 288 |
-| Présentation du programme et des actions | 291 |
-| Justification au premier euro | 294 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 288
+- Présentation du programme et des actions — p. 291
+- Justification au premier euro — p. 294
+<!-- /sommaire -->
 
 <!-- p. 288 -->
 <!-- entete-page: 288 Relations avec les banques centrales liées à la France par un accord international Programme n° 811 CRÉDITS DU PROGRAMME PLR 2006 -->
@@ -8651,17 +8627,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 821 : AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
-<!-- tableau id=p303-t173 pages=303 -->
 PROGRAMME 821 : AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 304 |
-| Présentation des crédits et des dépenses fiscales | 305 |
-| Présentation du programme et des actions | 308 |
-| Objectifs et indicateurs de performance | 310 |
-| Justification au premier euro | 313 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 304
+- Présentation des crédits et des dépenses fiscales — p. 305
+- Présentation du programme et des actions — p. 308
+- Objectifs et indicateurs de performance — p. 310
+- Justification au premier euro — p. 313
+<!-- /sommaire -->
 
 <!-- p. 304 -->
 <!-- entete-page: 304 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -9153,17 +9127,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 822 : AVANCES AUX ORGANISMES DE L’AUDIOVISUEL PUBLIC
 
-<!-- tableau id=p323-t161 pages=323 -->
 PROGRAMME 822 : AVANCES AUX ORGANISMES DE L’AUDIOVISUEL PUBLIC
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 324 |
-| Présentation des crédits et des dépenses fiscales | 326 |
-| Présentation du programme et des actions | 330 |
-| Objectifs et indicateurs de performance | 332 |
-| Justification au premier euro | 343 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 324
+- Présentation des crédits et des dépenses fiscales — p. 326
+- Présentation du programme et des actions — p. 330
+- Objectifs et indicateurs de performance — p. 332
+- Justification au premier euro — p. 343
+<!-- /sommaire -->
 
 <!-- p. 324 -->
 <!-- entete-page: 324 Avances aux organismes de l’audiovisuel public Programme n° 822 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -10937,15 +10909,13 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 <!-- p. 371 -->
 <!-- entete-page: PLR 2006 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 371 -->
 
-<!-- tableau id=p371-t159 pages=371 -->
 PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIRES, ÉTABLISSEMENTS ET ÉTATS D’OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 372 |
-| Présentation du programme et des actions | 376 |
-| Justification au premier euro | 378 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 372
+- Présentation du programme et des actions — p. 376
+- Justification au premier euro — p. 378
+<!-- /sommaire -->
 
 <!-- p. 372 -->
 <!-- entete-page: 372 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 CRÉDITS DU PROGRAMME PLR 2006 -->
@@ -11320,17 +11290,15 @@ Aucune avance n’a été accordée à ce titre depuis plusieurs années. En 200
 <!-- p. 385 -->
 <!-- entete-page: PLR 2006 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 385 -->
 
-<!-- tableau id=p385-t173 pages=385 -->
 PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 386 |
-| Présentation des crédits et des dépenses fiscales | 387 |
-| Présentation du programme et des actions | 390 |
-| Objectifs et indicateurs de performance | 392 |
-| Justification au premier euro | 394 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 386
+- Présentation des crédits et des dépenses fiscales — p. 387
+- Présentation du programme et des actions — p. 390
+- Objectifs et indicateurs de performance — p. 392
+- Justification au premier euro — p. 394
+<!-- /sommaire -->
 
 <!-- p. 386 -->
 <!-- entete-page: 386 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -11933,17 +11901,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## PROGRAMME 851 : PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE
 
-<!-- tableau id=p405-t173 pages=405 -->
 PROGRAMME 851 : PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 406 |
-| Présentation des crédits et des dépenses fiscales | 407 |
-| Présentation du programme et des actions | 410 |
-| Objectifs et indicateurs de performance | 412 |
-| Justification au premier euro | 413 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 406
+- Présentation des crédits et des dépenses fiscales — p. 407
+- Présentation du programme et des actions — p. 410
+- Objectifs et indicateurs de performance — p. 412
+- Justification au premier euro — p. 413
+<!-- /sommaire -->
 
 <!-- p. 406 -->
 <!-- entete-page: 406 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -12292,17 +12258,15 @@ Les nouveaux engagements au titre des protocoles signés en 2006 s’élèvent �
 
 ## PROGRAMME 852 : PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
 
-<!-- tableau id=p417-t173 pages=417 -->
 PROGRAMME 852 : PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 418 |
-| Présentation des crédits et des dépenses fiscales | 419 |
-| Présentation du programme et des actions | 422 |
-| Objectifs et indicateurs de performance | 424 |
-| Justification au premier euro | 425 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 418
+- Présentation des crédits et des dépenses fiscales — p. 419
+- Présentation du programme et des actions — p. 422
+- Objectifs et indicateurs de performance — p. 424
+- Justification au premier euro — p. 425
+<!-- /sommaire -->
 
 <!-- p. 418 -->
 <!-- entete-page: 418 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -12649,15 +12613,13 @@ L’écart de 225 millions € avec les prévisions s’explique par l’anticip
 
 ## PROGRAMME 853 : PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
-<!-- tableau id=p429-t159 pages=429 -->
 PROGRAMME 853 : PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 430 |
-| Présentation du programme et des actions | 433 |
-| Justification au premier euro | 436 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 430
+- Présentation du programme et des actions — p. 433
+- Justification au premier euro — p. 436
+<!-- /sommaire -->
 
 <!-- p. 430 -->
 <!-- entete-page: 430 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLR 2006 -->
@@ -13060,17 +13022,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## PROGRAMME 861 : PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
-<!-- tableau id=p445-t161 pages=445 -->
 PROGRAMME 861 : PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 446 |
-| Présentation des crédits et des dépenses fiscales | 447 |
-| Présentation du programme et des actions | 451 |
-| Objectifs et indicateurs de performance | 453 |
-| Justification au premier euro | 455 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 446
+- Présentation des crédits et des dépenses fiscales — p. 447
+- Présentation du programme et des actions — p. 451
+- Objectifs et indicateurs de performance — p. 453
+- Justification au premier euro — p. 455
+<!-- /sommaire -->
 
 <!-- p. 446 -->
 <!-- entete-page: 446 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->

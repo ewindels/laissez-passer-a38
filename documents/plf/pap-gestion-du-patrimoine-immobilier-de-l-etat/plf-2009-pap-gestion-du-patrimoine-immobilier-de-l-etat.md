@@ -258,16 +258,14 @@ Une première étape des opérations immobilières propres aux emprises occupée
 
 ### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p015-t212 pages=15 -->
 CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Présentation du programme et des actions | 20 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Présentation du programme et des actions — p. 20
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -486,17 +484,15 @@ A ce stade des évaluations, il est fixé à 15 % du montant des produits des ce
 
 ### DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p027-t212 pages=27 -->
 DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Présentation du programme et des actions | 32 |
-| Objectifs et indicateurs de performance | 35 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Présentation du programme et des actions — p. 32
+- Objectifs et indicateurs de performance — p. 35
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Dépenses immobilières Programme n° 722 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

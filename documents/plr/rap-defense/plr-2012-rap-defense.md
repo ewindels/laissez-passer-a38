@@ -3800,17 +3800,15 @@ Les dépenses complètes (1 944 M€) et les coûts complets (1 768 M€) sont c
 
 ### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p097-t370 pages=97 -->
 PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 103 |
-| Présentation des crédits et des dépenses fiscales | 118 |
-| Justification au premier euro | 137 |
-| Analyse des coûts du programme et des actions | 219 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 103
+- Présentation des crédits et des dépenses fiscales — p. 118
+- Justification au premier euro — p. 137
+- Analyse des coûts du programme et des actions — p. 219
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -15070,17 +15068,15 @@ Globalement, 92 % des coûts du programme 212 « Soutien de la politique de la d
 
 ### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p381-t370 pages=381 -->
 ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 382 |
-| Objectifs et indicateurs de performance | 385 |
-| Présentation des crédits et des dépenses fiscales | 391 |
-| Justification au premier euro | 412 |
-| Analyse des coûts du programme et des actions | 602 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 382
+- Objectifs et indicateurs de performance — p. 385
+- Présentation des crédits et des dépenses fiscales — p. 391
+- Justification au premier euro — p. 412
+- Analyse des coûts du programme et des actions — p. 602
+<!-- /sommaire -->
 
 <!-- p. 382 -->
 <!-- entete-page: 382 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

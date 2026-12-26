@@ -591,14 +591,12 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 
 ### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p023-t407 pages=23 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1371,14 +1369,12 @@ La prévision des dépenses d'allocations temporaires d'invalidité pour 2012 es
 
 ### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p045-t407 pages=45 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 48 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Justification au premier euro | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Justification au premier euro — p. 57
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

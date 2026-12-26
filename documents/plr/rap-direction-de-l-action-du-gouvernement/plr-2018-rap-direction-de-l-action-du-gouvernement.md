@@ -382,17 +382,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-<!-- tableau id=p017-t331 pages=17 -->
 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 49 |
-| Opérateurs | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 49
+- Opérateurs — p. 93
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -4382,16 +4380,14 @@ L’exécution du plafond d’emploi 2018 a été conforme aux prévisions.
 
 ### PROTECTION DES DROITS ET LIBERTÉS
 
-<!-- tableau id=p111-t331 pages=111 -->
 PROTECTION DES DROITS ET LIBERTÉS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 112 |
-| Objectifs et indicateurs de performance | 113 |
-| Présentation des crédits et des dépenses fiscales | 130 |
-| Justification au premier euro | 135 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 112
+- Objectifs et indicateurs de performance — p. 113
+- Présentation des crédits et des dépenses fiscales — p. 130
+- Justification au premier euro — p. 135
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -6211,16 +6207,14 @@ L’essentiel des dépenses de fonctionnement consistent en remboursement aux se
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
-<!-- tableau id=p157-t331 pages=157 -->
 MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 158 |
-| Objectifs et indicateurs de performance | 160 |
-| Présentation des crédits et des dépenses fiscales | 164 |
-| Justification au premier euro | 169 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 158
+- Objectifs et indicateurs de performance — p. 160
+- Présentation des crédits et des dépenses fiscales — p. 164
+- Justification au premier euro — p. 169
+<!-- /sommaire -->
 
 <!-- p. 158 -->
 <!-- entete-page: 158 Moyens mutualisés des administrations déconcentrées Programme n° 333 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

@@ -346,15 +346,13 @@ Indicateur P206.1.1 : Maîtrise de l’utilisation des pesticides et des antibio
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p015-t419 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 39 |
-| Opérateurs | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 39
+- Opérateurs — p. 69
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2796,15 +2794,13 @@ Le total des emplois pouvant être rémunérés par l’établissement en 2019 s
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p085-t409 pages=85 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 89 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 99 |
-| Opérateurs | 125 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 89
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 99
+- Opérateurs — p. 125
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4426,15 +4422,13 @@ Pour 2019, le nombre d'ETPT rémunérés par l'Anses s'élève à 1308 ETPT sous
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p129-t409 pages=129 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 130 |
-| Objectifs et indicateurs de performance | 132 |
-| Présentation des crédits et des dépenses fiscales | 140 |
-| Justification au premier euro | 143 |
-| Opérateurs | 169 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 130
+- Objectifs et indicateurs de performance — p. 132
+- Présentation des crédits et des dépenses fiscales — p. 140
+- Justification au premier euro — p. 143
+- Opérateurs — p. 169
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

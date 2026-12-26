@@ -1252,16 +1252,14 @@ La dépense 2014 se décompose de la façon suivante :
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p043-t357 pages=43 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 45 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 45
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

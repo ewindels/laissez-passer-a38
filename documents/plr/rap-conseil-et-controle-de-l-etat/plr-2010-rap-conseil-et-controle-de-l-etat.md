@@ -2007,15 +2007,13 @@ La ventilation de l’action « soutien » a été réalisée selon les mêmes r
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p059-t212 pages=59 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Rappel de la présentation du programme | 66 |
-| Objectifs et indicateurs de performance | 68 |
-| Justification au premier euro | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Rappel de la présentation du programme — p. 66
+- Objectifs et indicateurs de performance — p. 68
+- Justification au premier euro — p. 71
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

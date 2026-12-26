@@ -318,14 +318,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ÉLECTRIFICATION RURALE
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Électrification rurale Programme n° 793 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1038,14 +1036,12 @@ L’exécution en CP de 8,9 M€ est également supérieure à l’enveloppe de 
 
 ### OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES
 
-<!-- tableau id=p033-t426 pages=33 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits | 36 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits — p. 36
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 BILAN STRATÉGIQUE PLR 2019 -->

@@ -255,16 +255,14 @@ Aucune recette ne sera constatée au cours de l’année 2014 sur le compte. En 
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p013-t380 pages=13 -->
 PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -515,16 +513,14 @@ L’engagement juridique de l’État intervient lors de la signature de l’acc
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p023-t370 pages=23 -->
 PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -774,15 +770,13 @@ Les montants d’AE et de CP demandés pour le PLF 2015 correspondent pour l’e
 
 ### PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p033-t380 pages=33 -->
 PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -999,15 +993,13 @@ Autorisation d’engagement (AE) : La demande d’AE pour 2015 s’établit à 7
 
 ### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p043-t370 pages=43 -->
 PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

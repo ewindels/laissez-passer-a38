@@ -332,17 +332,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t370 pages=15 -->
 INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 33 |
-| Analyse des coûts du programme et des actions | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 33
+- Analyse des coûts du programme et des actions — p. 53
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Intervention des services opérationnels Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2061,17 +2059,15 @@ Les coûts complets sont construits à partir des données de la comptabilité g
 
 ### COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p059-t370 pages=59 -->
 COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 62 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 73 |
-| Analyse des coûts du programme et des actions | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 73
+- Analyse des coûts du programme et des actions — p. 86
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Coordination des moyens de secours Programme n° 128 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

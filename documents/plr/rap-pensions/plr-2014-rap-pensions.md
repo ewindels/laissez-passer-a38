@@ -549,16 +549,14 @@ En exécution, le montant des recettes est inférieur de 0,107 M€ par rapport 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p021-t357 pages=21 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -1339,16 +1337,14 @@ Les dépenses comptabilisées sur ce titre correspondent à deux paiements d’i
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p043-t357 pages=43 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 46 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Ouvriers des établissements industriels de l'État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

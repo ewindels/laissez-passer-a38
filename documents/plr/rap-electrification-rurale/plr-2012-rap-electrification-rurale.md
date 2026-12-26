@@ -209,13 +209,11 @@ Conformément à l’article 7 de la loi n° 2011-1978 de finances rectificative
 
 ### ÉLECTRIFICATION RURALE MINISTRE CONCERNÉE : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p015-t420 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Électrification rurale Programme n° 793 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -480,13 +478,11 @@ A cette consommation, s’ajoutent 4 636 € en AE et 3 757 € en CP, imputés 
 
 OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES MINISTRE CONCERNÉE : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p025-t441 pages=25 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

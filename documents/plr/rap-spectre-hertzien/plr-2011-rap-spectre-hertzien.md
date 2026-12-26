@@ -231,15 +231,13 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p015-t224 pages=15 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Désendettement de l’État Programme n° 761 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -560,16 +558,14 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : GÉRARD LONGUET, MINISTRE DE LA DÉFENSE ET DES ANCIENS COMBATTANTS
 
-<!-- tableau id=p027-t212 pages=27 -->
 OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : GÉRARD LONGUET, MINISTRE DE LA DÉFENSE ET DES ANCIENS COMBATTANTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Rappel de la présentation du programme | 33 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Rappel de la présentation du programme — p. 33
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Optimisation de l’usage du spectre hertzien Programme n° 762 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

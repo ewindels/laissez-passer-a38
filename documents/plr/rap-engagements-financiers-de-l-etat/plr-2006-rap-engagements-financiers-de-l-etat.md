@@ -2713,14 +2713,12 @@ Les charges comptabilisées en coûts complets englobent :
 
 ### MAJORATION DE RENTES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p095-t213 pages=95 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 96 |
-| Présentation des crédits et des dépenses fiscales | 97 |
-| Rappel de la présentation du programme | 102 |
-| Justification au premier euro | 104 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Présentation des crédits et des dépenses fiscales — p. 97
+- Rappel de la présentation du programme — p. 102
+- Justification au premier euro — p. 104
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -3030,15 +3028,13 @@ En 2006, l’écart global entre la prévision de dépenses et la consommation d
 
 ### VERSEMENT À LA CAISSE NATIONALE D’ALLOCATIONS FAMILIALES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p109-t200 pages=109 -->
 VERSEMENT À LA CAISSE NATIONALE D’ALLOCATIONS FAMILIALES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Rappel de la présentation du programme | 114 |
-| Justification au premier euro | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Rappel de la présentation du programme — p. 114
+- Justification au premier euro — p. 116
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Versement à la Caisse nationale d’allocations familiales Programme n° 229 CRÉDITS DU PROGRAMME PLR 2006 -->

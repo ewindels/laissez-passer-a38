@@ -2196,17 +2196,15 @@ La baisse des coûts directs entre 2013 et 2014 s’explique notamment par des c
 
 #### MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p067-t357 pages=67 -->
 MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 69 |
-| Présentation des crédits et des dépenses fiscales | 76 |
-| Justification au premier euro | 85 |
-| Analyse des coûts du programme et des actions | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 69
+- Présentation des crédits et des dépenses fiscales — p. 76
+- Justification au premier euro — p. 85
+- Analyse des coûts du programme et des actions — p. 132
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

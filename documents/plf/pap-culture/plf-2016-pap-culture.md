@@ -102,15 +102,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-<!-- tableau id=p007-t331 pages=7 -->
 CULTURE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 14 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 14
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Culture Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -483,15 +481,13 @@ Les rémunérations des agents comptabilisées en dépenses directes sur l’act
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p021-t409 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 42 |
-| Opérateurs | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 42
+- Opérateurs — p. 76
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -4368,15 +4364,13 @@ Ces chiffres sont repris des RAP 2014. (2)  Prévision du montant des crédits e
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p119-t409 pages=119 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 125 |
-| Présentation des crédits et des dépenses fiscales | 133 |
-| Justification au premier euro | 138 |
-| Opérateurs | 168 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 125
+- Présentation des crédits et des dépenses fiscales — p. 133
+- Justification au premier euro — p. 138
+- Opérateurs — p. 168
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Création Programme n° 131 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -7297,15 +7291,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p197-t409 pages=197 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 198 |
-| Objectifs et indicateurs de performance | 203 |
-| Présentation des crédits et des dépenses fiscales | 213 |
-| Justification au premier euro | 216 |
-| Opérateurs | 257 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 198
+- Objectifs et indicateurs de performance — p. 203
+- Présentation des crédits et des dépenses fiscales — p. 213
+- Justification au premier euro — p. 216
+- Opérateurs — p. 257
+<!-- /sommaire -->
 
 <!-- p. 198 -->
 <!-- entete-page: 198 Transmission des savoirs et démocratisation de la culture Programme n° 224 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

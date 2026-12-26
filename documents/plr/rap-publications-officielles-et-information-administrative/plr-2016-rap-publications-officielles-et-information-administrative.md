@@ -103,17 +103,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 10 |
-| Recettes constatées | 11 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 10
+- Recettes constatées — p. 11
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -487,16 +485,14 @@ En 2016, l’écart constaté entre les coûts directs et les dépenses directes
 
 ### ÉDITION ET DIFFUSION
 
-<!-- tableau id=p021-t331 pages=21 -->
 ÉDITION ET DIFFUSION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1188,16 +1184,14 @@ Le tableau présenté ci-dessous retrace l’ensemble des opérations d’invest
 
 ### PILOTAGE ET RESSOURCES HUMAINES
 
-<!-- tableau id=p043-t331 pages=43 -->
 PILOTAGE ET RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 45 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 45
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

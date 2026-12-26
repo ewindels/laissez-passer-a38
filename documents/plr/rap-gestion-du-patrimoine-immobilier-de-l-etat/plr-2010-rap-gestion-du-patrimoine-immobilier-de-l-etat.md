@@ -374,16 +374,14 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p019-t210 pages=19 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Rappel de la présentation du programme | 25 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Rappel de la présentation du programme — p. 25
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -722,17 +720,15 @@ Deux effets de sens contraire expliquent que le taux effectif de versement soit 
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p033-t210 pages=33 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Rappel de la présentation du programme | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Justification au premier euro | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Rappel de la présentation du programme — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Justification au premier euro — p. 45
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 722 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1294,16 +1290,14 @@ La dépense est ainsi principalement (à plus de 39 % en AE et 63 % en CP) exéc
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p051-t210 pages=51 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Rappel de la présentation du programme | 57 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Rappel de la présentation du programme — p. 57
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

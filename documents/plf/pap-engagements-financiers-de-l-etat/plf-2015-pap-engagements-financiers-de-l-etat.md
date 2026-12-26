@@ -277,17 +277,15 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 
 ### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p013-t370 pages=13 -->
 CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 25 |
-| Analyse des coûts du programme et des actions | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 25
+- Analyse des coûts du programme et des actions — p. 36
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -1329,17 +1327,15 @@ La part de la masse salariale de la direction générale du Trésor (DG Trésor)
 
 ### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p039-t370 pages=39 -->
 APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 46 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 55 |
-| Analyse des coûts du programme et des actions | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 55
+- Analyse des coûts du programme et des actions — p. 71
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -2259,17 +2255,15 @@ Le programme 114 est caractérisé par la diversité des intervenants prenant pa
 
 ### ÉPARGNE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p075-t370 pages=75 -->
 ÉPARGNE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 78 |
-| Présentation des crédits et des dépenses fiscales | 82 |
-| Justification au premier euro | 90 |
-| Analyse des coûts du programme et des actions | 102 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 78
+- Présentation des crédits et des dépenses fiscales — p. 82
+- Justification au premier euro — p. 90
+- Analyse des coûts du programme et des actions — p. 102
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Épargne Programme n° 145 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -3089,15 +3083,13 @@ La part de la masse salariale de la direction générale du Trésor (DG Trésor)
 
 ### MAJORATION DE RENTES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p105-t370 pages=105 -->
 MAJORATION DE RENTES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 106 |
-| Présentation des crédits et des dépenses fiscales | 107 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 107
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -3338,16 +3330,14 @@ Le dispositif des majorations légales est appelé à s’éteindre progressivem
 
 ### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p115-t370 pages=115 -->
 DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 116 |
-| Objectifs et indicateurs de performance | 120 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 124 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 116
+- Objectifs et indicateurs de performance — p. 120
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 124
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -3638,15 +3628,13 @@ La souscription de la France aux parts libérées du capital autorisé du MES, d
 
 ### AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p127-t370 pages=127 -->
 AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 128 |
-| Présentation des crédits et des dépenses fiscales | 129 |
-| Justification au premier euro | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 128
+- Présentation des crédits et des dépenses fiscales — p. 129
+- Justification au premier euro — p. 132
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Augmentation de capital de la Banque européenne d’investissement Programme n° 338 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -3843,16 +3831,14 @@ Sans objet puisque le programme n'a pas lieu d'être doté en 2015, l'augmentati
 
 ### FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p135-t370 pages=135 -->
 FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 136 |
-| Objectifs et indicateurs de performance | 137 |
-| Présentation des crédits et des dépenses fiscales | 139 |
-| Justification au premier euro | 142 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 136
+- Objectifs et indicateurs de performance — p. 137
+- Présentation des crédits et des dépenses fiscales — p. 139
+- Justification au premier euro — p. 142
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

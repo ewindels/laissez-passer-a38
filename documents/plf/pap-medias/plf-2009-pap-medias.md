@@ -876,15 +876,13 @@ Les crédits du programme « Presse » comprennent des crédits de fonctionnemen
 
 ### SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p043-t225 pages=43 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Présentation du programme et des actions | 49 |
-| Objectifs et indicateurs de performance | 52 |
-| Justification au premier euro | 54 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Présentation du programme et des actions — p. 49
+- Objectifs et indicateurs de performance — p. 52
+- Justification au premier euro — p. 54
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Soutien à l’expression radiophonique locale Programme n° 312 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -1226,14 +1224,12 @@ Le montant des frais de fonctionnement de la commission du FSER s’établit à 
 
 ### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL PUBLIC MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p059-t225 pages=59 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 60 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Présentation du programme et des actions | 63 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Présentation du programme et des actions — p. 63
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Contribution au financement de l’audiovisuel public Programme n° 313 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

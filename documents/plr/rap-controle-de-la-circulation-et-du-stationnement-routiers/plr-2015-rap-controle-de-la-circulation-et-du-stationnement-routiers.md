@@ -1147,16 +1147,14 @@ Une partie du budget des études (0,7 M€ en AE et 0,26 M€ en CP) a été ex�
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p037-t357 pages=37 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 39 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 39
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1536,17 +1534,15 @@ Les dépenses de tierce maintenance applicative du SNPC se sont élevées, pour 
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p049-t357 pages=49 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 51 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 56 |
-| Opérateurs | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 51
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 56
+- Opérateurs — p. 60
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2405,15 +2401,13 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en co
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p079-t357 pages=79 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 80 |
-| Présentation des crédits et des dépenses fiscales | 81 |
-| Justification au premier euro | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 81
+- Justification au premier euro — p. 85
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Désendettement de l'État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

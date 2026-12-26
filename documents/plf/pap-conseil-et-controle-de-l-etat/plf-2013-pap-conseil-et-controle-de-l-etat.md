@@ -327,15 +327,13 @@ Indicateur 164-2.1 : Suites données aux recommandations de la Cour et des chamb
 
 ### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p017-t383 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 30 |
-| Analyse des coûts du programme et des actions | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 30
+- Analyse des coûts du programme et des actions — p. 46
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -1565,14 +1563,12 @@ Entre la LFI 2012 et le PLF 2013, la forte progression des crédits affectés à
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p049-t383 pages=49 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits et des dépenses fiscales | 56 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits et des dépenses fiscales — p. 56
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -2227,15 +2223,13 @@ Les crédits de fonctionnement sont estimés à 500 000 €. Ils sont destinés 
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p069-t383 pages=69 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 78 |
-| Justification au premier euro | 81 |
-| Analyse des coûts du programme et des actions | 101 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 78
+- Justification au premier euro — p. 81
+- Analyse des coûts du programme et des actions — p. 101
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

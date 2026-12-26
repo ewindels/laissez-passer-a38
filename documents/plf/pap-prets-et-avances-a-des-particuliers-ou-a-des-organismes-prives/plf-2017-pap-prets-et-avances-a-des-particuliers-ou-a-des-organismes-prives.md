@@ -222,13 +222,11 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t422 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Prêts et avances pour le logement des agents de l'État Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -451,14 +449,12 @@ Compte tenu de la diminution du nombre de dossiers constatée en 2015, la progra
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t422 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -778,13 +774,11 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite ma
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p033-t422 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Prêts à la filière automobile Programme n° 863 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

@@ -118,15 +118,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### TRAVAIL ET EMPLOI
 
-<!-- tableau id=p007-t331 pages=7 -->
 TRAVAIL ET EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 14 |
-| Analyse des coûts | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 14
+- Analyse des coûts — p. 19
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -658,17 +656,15 @@ La mission Travail et Emploi comprend également le programme 155 qui est un pro
 
 ### ACCÈS ET RETOUR À L'EMPLOI
 
-<!-- tableau id=p027-t331 pages=27 -->
 ACCÈS ET RETOUR À L'EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 47 |
-| Opérateurs | 77 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 47
+- Opérateurs — p. 77
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3265,17 +3261,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
-<!-- tableau id=p091-t331 pages=91 -->
 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Justification au premier euro | 112 |
-| Opérateurs | 148 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Justification au premier euro — p. 112
+- Opérateurs — p. 148
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -5693,17 +5687,15 @@ Les emplois comptabilisés auparavant en « hors plafond » ont été reclassifi
 
 ### AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
-<!-- tableau id=p153-t331 pages=153 -->
 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 159 |
-| Présentation des crédits et des dépenses fiscales | 165 |
-| Justification au premier euro | 171 |
-| Opérateurs | 180 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 159
+- Présentation des crédits et des dépenses fiscales — p. 165
+- Justification au premier euro — p. 171
+- Opérateurs — p. 180
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -7037,17 +7029,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
-<!-- tableau id=p191-t331 pages=191 -->
 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 192 |
-| Objectifs et indicateurs de performance | 194 |
-| Présentation des crédits et des dépenses fiscales | 200 |
-| Justification au premier euro | 208 |
-| Opérateurs | 235 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 192
+- Objectifs et indicateurs de performance — p. 194
+- Présentation des crédits et des dépenses fiscales — p. 200
+- Justification au premier euro — p. 208
+- Opérateurs — p. 235
+<!-- /sommaire -->
 
 <!-- p. 192 -->
 <!-- entete-page: 192 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

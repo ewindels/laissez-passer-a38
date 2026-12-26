@@ -180,13 +180,11 @@ La Banque de France s’est engagée, dans une convention signée le 3 mai 2012 
 
 ### VERSEMENT DE LA FRANCE À LA GRÈCE AU TITRE DE LA RESTITUTION À CET ÉTAT DES REVENUS PERÇUS PAR LA BANQUE DE FRANCE SUR LES TITRES GRECS DÉTENUS EN COMPTE PROPRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t393 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -423,13 +421,11 @@ La chronique des décaissements prévisionnels est la suivante :
 
 ### RÉTROCESSIONS DE TROP-PERÇUS À LA BANQUE DE FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t383 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

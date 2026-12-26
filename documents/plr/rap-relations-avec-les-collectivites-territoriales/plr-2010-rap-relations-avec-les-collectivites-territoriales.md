@@ -288,15 +288,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p015-t224 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 23 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 23
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -893,14 +891,12 @@ Le montant des crédits de DGD ouverts en loi de finances pour 2010 au titre du 
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p037-t224 pages=37 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Rappel de la présentation du programme | 43 |
-| Justification au premier euro | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Rappel de la présentation du programme — p. 43
+- Justification au premier euro — p. 45
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1328,14 +1324,12 @@ La dotation globale de compensation de Saint-Martin a été créée par l’arti
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p053-t224 pages=53 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 54 |
-| Présentation des crédits et des dépenses fiscales | 55 |
-| Rappel de la présentation du programme | 59 |
-| Justification au premier euro | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 55
+- Rappel de la présentation du programme — p. 59
+- Justification au premier euro — p. 62
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

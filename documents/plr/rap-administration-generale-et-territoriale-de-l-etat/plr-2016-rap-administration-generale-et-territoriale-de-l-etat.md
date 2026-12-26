@@ -111,15 +111,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -551,17 +549,15 @@ Le calcul des coûts directs du programme 216 prend notamment en compte :
 
 ### ADMINISTRATION TERRITORIALE
 
-<!-- tableau id=p021-t331 pages=21 -->
 ADMINISTRATION TERRITORIALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 38 |
-| Opérateurs | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 38
+- Opérateurs — p. 57
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2532,16 +2528,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-<!-- tableau id=p067-t331 pages=67 -->
 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 70 |
-| Présentation des crédits et des dépenses fiscales | 73 |
-| Justification au premier euro | 77 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 73
+- Justification au premier euro — p. 77
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3538,17 +3532,15 @@ La loi de finances rectificative pour 2015 a ouvert 24 000 € supplémentaires 
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
-<!-- tableau id=p093-t331 pages=93 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits et des dépenses fiscales | 103 |
-| Justification au premier euro | 108 |
-| Opérateurs | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits et des dépenses fiscales — p. 103
+- Justification au premier euro — p. 108
+- Opérateurs — p. 133
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Conduite et pilotage des politiques de l'intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

@@ -379,15 +379,13 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 
 ### AVANCES À L'AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE
 
-<!-- tableau id=p017-t341 pages=17 -->
 AVANCES À L'AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -648,15 +646,13 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 
 ### AVANCES À DES ORGANISMES DISTINCTS DE L'ÉTAT ET GÉRANT DES SERVICES PUBLICS
 
-<!-- tableau id=p027-t331 pages=27 -->
 AVANCES À DES ORGANISMES DISTINCTS DE L'ÉTAT ET GÉRANT DES SERVICES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1127,15 +1123,13 @@ Le BACEA poursuit depuis 2015 une trajectoire de désendettement, notamment par 
 
 ### AVANCES À L'OFFICE NATIONAL D'INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AFFECTIONS IATROGÈNES ET DES INFECTIONS NOSOCOMIALES (ONIAM) AU TITRE DE L'INDEMNISATION DES VICTIMES DU BENFLUOREX
 
-<!-- tableau id=p047-t352 pages=47 -->
 AVANCES À L'OFFICE NATIONAL D'INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AFFECTIONS IATROGÈNES ET DES INFECTIONS NOSOCOMIALES (ONIAM) AU TITRE DE L'INDEMNISATION DES VICTIMES DU BENFLUOREX
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

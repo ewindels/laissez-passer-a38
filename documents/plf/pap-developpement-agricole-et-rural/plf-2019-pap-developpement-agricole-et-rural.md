@@ -193,14 +193,12 @@ Comme tout compte d'affectation spéciale, le montant des engagements du CAS DAR
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p013-t409 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -594,14 +592,12 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p027-t409 pages=27 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

@@ -294,17 +294,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### LIENS ENTRE LA NATION ET SON ARMÉE MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p015-t370 pages=15 -->
 LIENS ENTRE LA NATION ET SON ARMÉE MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 26 |
-| Analyse des coûts du programme et des actions | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 26
+- Analyse des coûts du programme et des actions — p. 46
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -3555,15 +3553,13 @@ L'écart avec l'exécution 2011 de -96 M€ en coûts complets est cohérent ave
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p099-t393 pages=99 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 101 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Justification au premier euro | 107 |
-| Analyse des coûts du programme et des actions | 118 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 101
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Justification au premier euro — p. 107
+- Analyse des coûts du programme et des actions — p. 118
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

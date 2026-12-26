@@ -352,16 +352,14 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### SOUTIEN DES PROGRÈS DE L'ENSEIGNEMENT ET DE LA RECHERCHE
 
-<!-- tableau id=p015-t331 pages=15 -->
 SOUTIEN DES PROGRÈS DE L'ENSEIGNEMENT ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1154,16 +1152,14 @@ En 2018, 20 M€ ont été consommés en subventions et 10 M€ en dotations dé
 
 ### VALORISATION DE LA RECHERCHE
 
-<!-- tableau id=p039-t331 pages=39 -->
 VALORISATION DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 49 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 49
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Valorisation de la recherche Programme n° 422 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1867,16 +1863,14 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### ACCÉLÉRATION DE LA MODERNISATION DES ENTREPRISES
 
-<!-- tableau id=p059-t331 pages=59 -->
 ACCÉLÉRATION DE LA MODERNISATION DES ENTREPRISES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 63 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 63
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Accélération de la modernisation des entreprises Programme n° 423 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

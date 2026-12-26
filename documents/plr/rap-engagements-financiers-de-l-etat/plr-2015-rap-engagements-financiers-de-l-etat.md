@@ -117,15 +117,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-| Analyse des coûts | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+- Analyse des coûts — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Engagements financiers de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -458,16 +456,14 @@ Annuellement, la variation de la provision pour primes des plans d’épargne lo
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p017-t357 pages=17 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1306,16 +1302,14 @@ Les placements de trésorerie ont généré une charge nette en 2015, en raison 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p041-t357 pages=41 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Objectifs et indicateurs de performance | 50 |
-| Présentation des crédits et des dépenses fiscales | 56 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Objectifs et indicateurs de performance — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 56
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2330,16 +2324,14 @@ Une dotation de 16,7 M€ était prévue en loi de finances pour 2015 pour couvr
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p071-t357 pages=71 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 86
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3004,15 +2996,13 @@ La dépense au titre de 2015 s’élève à 1,33 M€, soit une baisse de 13 % p
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p093-t357 pages=93 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 94 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 99 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 99
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3322,16 +3312,14 @@ Les demandes de remboursement en 2015 ont émané de 29 sociétés d’assurance
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p103-t357 pages=103 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 112 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 112
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3856,16 +3844,14 @@ Sans objet puisque le programme n'a pas été doté en 2015, l'augmentation de c
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p123-t357 pages=123 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 124 |
-| Objectifs et indicateurs de performance | 126 |
-| Présentation des crédits et des dépenses fiscales | 129 |
-| Justification au premier euro | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 124
+- Objectifs et indicateurs de performance — p. 126
+- Présentation des crédits et des dépenses fiscales — p. 129
+- Justification au premier euro — p. 133
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

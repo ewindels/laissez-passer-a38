@@ -720,15 +720,13 @@ Indicateur : Nombre total de contrôles des installations classées sur effecti
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p025-t450 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Justification au premier euro | 56 |
-| Opérateurs | 98 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Justification au premier euro — p. 56
+- Opérateurs — p. 98
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3790,15 +3788,13 @@ De 2017 à 2020, la contribution de l’État au projet du canal Seine-Nord Euro
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p107-t450 pages=107 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 111 |
-| Présentation des crédits et des dépenses fiscales | 119 |
-| Justification au premier euro | 124 |
-| Opérateurs | 147 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 111
+- Présentation des crédits et des dépenses fiscales — p. 119
+- Justification au premier euro — p. 124
+- Opérateurs — p. 147
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Affaires maritimes Programme n° 205 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -5245,15 +5241,13 @@ L'écart entre le financement du programme 205 (18 250 000 €) et ce que l'opé
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p151-t450 pages=151 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 158 |
-| Présentation des crédits et des dépenses fiscales | 166 |
-| Justification au premier euro | 171 |
-| Opérateurs | 217 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 158
+- Présentation des crédits et des dépenses fiscales — p. 166
+- Justification au premier euro — p. 171
+- Opérateurs — p. 217
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -7940,15 +7934,13 @@ Le plafond d’emplois des 11 parcs nationaux au PLF 2020 est fixé à 794 ETPT,
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p229-t450 pages=229 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 230 |
-| Objectifs et indicateurs de performance | 235 |
-| Présentation des crédits et des dépenses fiscales | 246 |
-| Justification au premier euro | 249 |
-| Opérateurs | 272 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 230
+- Objectifs et indicateurs de performance — p. 235
+- Présentation des crédits et des dépenses fiscales — p. 246
+- Justification au premier euro — p. 249
+- Opérateurs — p. 272
+<!-- /sommaire -->
 
 <!-- p. 230 -->
 <!-- entete-page: 230 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -9680,15 +9672,13 @@ Au titre de l’année 2019, le schéma d’emplois du CEREMA s’établit à - 
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p279-t450 pages=279 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 280 |
-| Objectifs et indicateurs de performance | 285 |
-| Présentation des crédits et des dépenses fiscales | 293 |
-| Justification au premier euro | 298 |
-| Opérateurs | 342 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 280
+- Objectifs et indicateurs de performance — p. 285
+- Présentation des crédits et des dépenses fiscales — p. 293
+- Justification au premier euro — p. 298
+- Opérateurs — p. 342
+<!-- /sommaire -->
 
 <!-- p. 280 -->
 <!-- entete-page: 280 Prévention des risques Programme n° 181 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -12541,15 +12531,13 @@ Le schéma d’emplois de l’INERIS s’établit à -13 ETP en 2020, soit un pl
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p353-t450 pages=353 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 354 |
-| Objectifs et indicateurs de performance | 357 |
-| Présentation des crédits et des dépenses fiscales | 363 |
-| Justification au premier euro | 371 |
-| Opérateurs | 393 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 354
+- Objectifs et indicateurs de performance — p. 357
+- Présentation des crédits et des dépenses fiscales — p. 363
+- Justification au premier euro — p. 371
+- Opérateurs — p. 393
+<!-- /sommaire -->
 
 <!-- p. 354 -->
 <!-- entete-page: 354 Énergie climat et après-mines Programme n° 174 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -14114,14 +14102,12 @@ FINANCEMENT DE L'ÉTAT
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p399-t450 pages=399 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 400 |
-| Objectifs et indicateurs de performance | 402 |
-| Présentation des crédits et des dépenses fiscales | 403 |
-| Justification au premier euro | 406 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 400
+- Objectifs et indicateurs de performance — p. 402
+- Présentation des crédits et des dépenses fiscales — p. 403
+- Justification au premier euro — p. 406
+<!-- /sommaire -->
 
 <!-- p. 400 -->
 <!-- entete-page: 400 Service public de l'énergie Programme n° 345 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -14694,15 +14680,13 @@ La contribution au service public de l’énergie (CSPE) antérieure à la réfo
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p417-t461 pages=417 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 418 |
-| Objectifs et indicateurs de performance | 421 |
-| Présentation des crédits et des dépenses fiscales | 427 |
-| Justification au premier euro | 434 |
-| Opérateurs | 481 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 418
+- Objectifs et indicateurs de performance — p. 421
+- Présentation des crédits et des dépenses fiscales — p. 427
+- Justification au premier euro — p. 434
+- Opérateurs — p. 481
+<!-- /sommaire -->
 
 <!-- p. 418 -->
 <!-- entete-page: 418 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -17536,14 +17520,12 @@ En 2020, le schéma d’emplois de l’ENTPE est de -2 ETP ce qui portera son pl
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p485-t450 pages=485 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 486 |
-| Objectifs et indicateurs de performance | 487 |
-| Présentation des crédits et des dépenses fiscales | 488 |
-| Justification au premier euro | 491 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 486
+- Objectifs et indicateurs de performance — p. 487
+- Présentation des crédits et des dépenses fiscales — p. 488
+- Justification au premier euro — p. 491
+<!-- /sommaire -->
 
 <!-- p. 486 -->
 <!-- entete-page: 486 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

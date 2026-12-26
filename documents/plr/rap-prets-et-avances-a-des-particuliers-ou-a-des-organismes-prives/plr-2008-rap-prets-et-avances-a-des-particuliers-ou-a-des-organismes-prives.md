@@ -247,17 +247,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p015-t198 pages=15 -->
 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -598,17 +596,15 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p029-t198 pages=29 -->
 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Rappel de la présentation du programme | 34 |
-| Objectifs et indicateurs de performance | 36 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Rappel de la présentation du programme — p. 34
+- Objectifs et indicateurs de performance — p. 36
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

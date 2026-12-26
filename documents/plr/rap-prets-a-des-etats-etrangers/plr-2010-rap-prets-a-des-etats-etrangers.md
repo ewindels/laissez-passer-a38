@@ -326,17 +326,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p017-t209 pages=17 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Rappel de la présentation du programme | 23 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Rappel de la présentation du programme — p. 23
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -685,17 +683,15 @@ Les écarts constatés entre la prévision et l’exécution s’expliquent par 
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p031-t198 pages=31 -->
 PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Rappel de la présentation du programme | 37 |
-| Objectifs et indicateurs de performance | 39 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Rappel de la présentation du programme — p. 37
+- Objectifs et indicateurs de performance — p. 39
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1027,16 +1023,14 @@ La différence entre AE consommées (113,68 M€) et CP consommés (119,43 M€)
 
 ### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p045-t209 pages=45 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Rappel de la présentation du programme | 51 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Rappel de la présentation du programme — p. 51
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1357,17 +1351,15 @@ En 2010, la consommation de CP correspond aux neuf dixièmes de la dotation de l
 
 ### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p057-t198 pages=57 -->
 PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Rappel de la présentation du programme | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Justification au premier euro | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Rappel de la présentation du programme — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Justification au premier euro — p. 65
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

@@ -96,15 +96,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -366,15 +364,13 @@ L’action 19 (« Personnels mettant en oeuvre les politiques du sport, de la je
 
 ### MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 41 |
-| Opérateurs | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 41
+- Opérateurs — p. 66
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Sport Programme n° 219 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2440,15 +2436,13 @@ Le plafond d’emplois du Musée national du sport est maintenu en 2016 au nivea
 
 ### MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-<!-- tableau id=p081-t396 pages=81 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 84 |
-| Présentation des crédits et des dépenses fiscales | 89 |
-| Justification au premier euro | 95 |
-| Opérateurs | 104 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 89
+- Justification au premier euro — p. 95
+- Opérateurs — p. 104
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Jeunesse et vie associative Programme n° 163 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

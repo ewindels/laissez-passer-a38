@@ -198,13 +198,11 @@ Par ailleurs, jusqu’au 31 décembre 2016, l’article de loi du PLF 2015 prév
 
 ### MINISTRE CONCERNÉ : MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p013-t408 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -457,14 +455,12 @@ Cette ressource régionale se répartit en une part fixe établie dans la loi po
 
 ### MINISTRE CONCERNÉ : MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p023-t418 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

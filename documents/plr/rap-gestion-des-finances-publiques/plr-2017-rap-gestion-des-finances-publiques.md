@@ -3651,16 +3651,14 @@ Initialement, la dépense engagée en 2016 concernait le versement par la direct
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-<!-- tableau id=p099-t331 pages=99 -->
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Justification au premier euro | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Justification au premier euro — p. 116
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -5725,16 +5723,14 @@ Ces dépenses correspondent à une contribution de la Direction du budget à une
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-<!-- tableau id=p147-t331 pages=147 -->
 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 148 |
-| Objectifs et indicateurs de performance | 150 |
-| Présentation des crédits et des dépenses fiscales | 158 |
-| Justification au premier euro | 163 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 148
+- Objectifs et indicateurs de performance — p. 150
+- Présentation des crédits et des dépenses fiscales — p. 158
+- Justification au premier euro — p. 163
+<!-- /sommaire -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -7459,17 +7455,15 @@ Par ailleurs, la Douane a versé 0,61 M€ en AE et 0,66 M€ en CP à plusieurs
 
 ### FONCTION PUBLIQUE
 
-<!-- tableau id=p187-t331 pages=187 -->
 FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 188 |
-| Objectifs et indicateurs de performance | 192 |
-| Présentation des crédits et des dépenses fiscales | 197 |
-| Justification au premier euro | 202 |
-| Opérateurs | 215 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 188
+- Objectifs et indicateurs de performance — p. 192
+- Présentation des crédits et des dépenses fiscales — p. 197
+- Justification au premier euro — p. 202
+- Opérateurs — p. 215
+<!-- /sommaire -->
 
 <!-- p. 188 -->
 <!-- entete-page: 188 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

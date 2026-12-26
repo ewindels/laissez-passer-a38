@@ -235,15 +235,13 @@ Cet écart s’explique par une collecte de la taxe d’apprentissage plus dynam
 
 ### MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p013-t369 pages=13 -->
 MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -544,16 +542,14 @@ Le versement auprès des conseils régionaux a fait l’objet d’un acte de ges
 
 ### MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p023-t379 pages=23 -->
 MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

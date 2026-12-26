@@ -243,15 +243,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p013-t224 pages=13 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Rappel de la présentation du programme | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Rappel de la présentation du programme — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -799,14 +797,12 @@ Conformément aux dispositions du II de l’article 121 de la loi n° 2004-809 d
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p033-t224 pages=33 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Rappel de la présentation du programme | 39 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Rappel de la présentation du programme — p. 39
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -1209,14 +1205,12 @@ L’article 5 de la loi organique n°2007-223 du 21 février 2007 portant dispos
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p049-t224 pages=49 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 50 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Rappel de la présentation du programme | 55 |
-| Justification au premier euro | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Rappel de la présentation du programme — p. 55
+- Justification au premier euro — p. 57
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

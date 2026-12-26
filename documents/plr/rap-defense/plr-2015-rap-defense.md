@@ -108,15 +108,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DÉFENSE
 
-<!-- tableau id=p007-t331 pages=7 -->
 DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Défense Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -629,17 +627,15 @@ Au sein la mission « Défense », les coûts directs des programmes 178 « Pré
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p023-t357 pages=23 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 39 |
-| Opérateurs | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 39
+- Opérateurs — p. 66
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3014,16 +3010,14 @@ L’augmentation des effectifs hors plafond est liée au dynamisme des activité
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p081-t357 pages=81 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 85 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Justification au premier euro | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 85
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Justification au premier euro — p. 116
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -7282,17 +7276,15 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p189-t357 pages=189 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 190 |
-| Objectifs et indicateurs de performance | 193 |
-| Présentation des crédits et des dépenses fiscales | 202 |
-| Justification au premier euro | 219 |
-| Opérateurs | 309 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 190
+- Objectifs et indicateurs de performance — p. 193
+- Présentation des crédits et des dépenses fiscales — p. 202
+- Justification au premier euro — p. 219
+- Opérateurs — p. 309
+<!-- /sommaire -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -13495,16 +13487,14 @@ Ces deux projets ont été sélectionnés par le secrétariat général pour la 
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p325-t357 pages=325 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 326 |
-| Objectifs et indicateurs de performance | 329 |
-| Présentation des crédits et des dépenses fiscales | 334 |
-| Justification au premier euro | 350 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 326
+- Objectifs et indicateurs de performance — p. 329
+- Présentation des crédits et des dépenses fiscales — p. 334
+- Justification au premier euro — p. 350
+<!-- /sommaire -->
 
 <!-- p. 326 -->
 <!-- entete-page: 326 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

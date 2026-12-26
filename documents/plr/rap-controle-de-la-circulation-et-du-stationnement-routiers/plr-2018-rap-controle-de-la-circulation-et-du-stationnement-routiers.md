@@ -323,16 +323,14 @@ La hausse du produit constaté en section « Amendes forfaitaires majorées ou h
 
 ### STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
 
-<!-- tableau id=p017-t331 pages=17 -->
 STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1263,17 +1261,15 @@ Au titre des dépenses informatiques, ont été financés en 2018 :
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-<!-- tableau id=p041-t331 pages=41 -->
 CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Objectifs et indicateurs de performance | 44 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 48 |
-| Opérateurs | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Objectifs et indicateurs de performance — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 48
+- Opérateurs — p. 52
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1912,15 +1908,13 @@ Les 11 nouveaux recrutements autorisés (+ 6 ETP sous plafond d’emplois et + 5
 
 ### CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
-<!-- tableau id=p061-t341 pages=61 -->
 CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Présentation des crédits et des dépenses fiscales | 63 |
-| Justification au premier euro | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 63
+- Justification au premier euro — p. 67
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2195,15 +2189,13 @@ a) Aménagements et équipements améliorant la sécurité des usagers et l'acc�
 
 ### DÉSENDETTEMENT DE L'ÉTAT
 
-<!-- tableau id=p073-t331 pages=73 -->
 DÉSENDETTEMENT DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Présentation des crédits et des dépenses fiscales | 75 |
-| Justification au premier euro | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 75
+- Justification au premier euro — p. 78
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Désendettement de l'État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

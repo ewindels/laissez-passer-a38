@@ -141,15 +141,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 21
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Écologie, développement et mobilité durables Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -828,17 +826,15 @@ En signe inverse, des rétablissements de crédits pour un montant de 19 M€ on
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p029-t369 pages=29 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 37 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 57 |
-| Opérateurs | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 37
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 57
+- Opérateurs — p. 91
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3851,17 +3847,15 @@ L’EPA VNF bénéficiait d’une autorisation au titre de son plafond d’emplo
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p107-t369 pages=107 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 110 |
-| Présentation des crédits et des dépenses fiscales | 115 |
-| Justification au premier euro | 123 |
-| Opérateurs | 144 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 110
+- Présentation des crédits et des dépenses fiscales — p. 115
+- Justification au premier euro — p. 123
+- Opérateurs — p. 144
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -5562,17 +5556,15 @@ Dans la réalité, l'ENSM a mené en 2015 son programme de recrutement en appui 
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p149-t369 pages=149 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 152 |
-| Présentation des crédits et des dépenses fiscales | 156 |
-| Justification au premier euro | 160 |
-| Opérateurs | 166 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 156
+- Justification au premier euro — p. 160
+- Opérateurs — p. 166
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Météorologie Programme n° 170 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -6396,17 +6388,15 @@ La prévision 2015 des emplois sous plafond tient compte de la diminution du pla
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p173-t369 pages=173 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 174 |
-| Objectifs et indicateurs de performance | 180 |
-| Présentation des crédits et des dépenses fiscales | 185 |
-| Justification au premier euro | 192 |
-| Opérateurs | 225 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 174
+- Objectifs et indicateurs de performance — p. 180
+- Présentation des crédits et des dépenses fiscales — p. 185
+- Justification au premier euro — p. 192
+- Opérateurs — p. 225
+<!-- /sommaire -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Paysages, eau et biodiversité Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -9810,17 +9800,15 @@ En 2015, le schéma d’emploi de l’établissement est nul.
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p269-t369 pages=269 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 270 |
-| Objectifs et indicateurs de performance | 272 |
-| Présentation des crédits et des dépenses fiscales | 278 |
-| Justification au premier euro | 283 |
-| Opérateurs | 292 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 270
+- Objectifs et indicateurs de performance — p. 272
+- Présentation des crédits et des dépenses fiscales — p. 278
+- Justification au premier euro — p. 283
+- Opérateurs — p. 292
+<!-- /sommaire -->
 
 <!-- p. 270 -->
 <!-- entete-page: 270 Information géographique et cartographique Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -10924,17 +10912,15 @@ Au titre de l’année 2015, l’IGN a sous exécuté son plafond en ETPT ce qui
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p301-t369 pages=301 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 302 |
-| Objectifs et indicateurs de performance | 305 |
-| Présentation des crédits et des dépenses fiscales | 314 |
-| Justification au premier euro | 322 |
-| Opérateurs | 363 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 302
+- Objectifs et indicateurs de performance — p. 305
+- Présentation des crédits et des dépenses fiscales — p. 314
+- Justification au premier euro — p. 322
+- Opérateurs — p. 363
+<!-- /sommaire -->
 
 <!-- p. 302 -->
 <!-- entete-page: 302 Prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -14091,17 +14077,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p379-t369 pages=379 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 380 |
-| Objectifs et indicateurs de performance | 382 |
-| Présentation des crédits et des dépenses fiscales | 387 |
-| Justification au premier euro | 395 |
-| Opérateurs | 415 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 380
+- Objectifs et indicateurs de performance — p. 382
+- Présentation des crédits et des dépenses fiscales — p. 387
+- Justification au premier euro — p. 395
+- Opérateurs — p. 415
+<!-- /sommaire -->
 
 <!-- p. 380 -->
 <!-- entete-page: 380 Énergie, climat et après-mines Programme n° 174 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -15832,17 +15816,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p425-t379 pages=425 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 426 |
-| Objectifs et indicateurs de performance | 429 |
-| Présentation des crédits et des dépenses fiscales | 436 |
-| Justification au premier euro | 450 |
-| Opérateurs | 505 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 426
+- Objectifs et indicateurs de performance — p. 429
+- Présentation des crédits et des dépenses fiscales — p. 436
+- Justification au premier euro — p. 450
+- Opérateurs — p. 505
+<!-- /sommaire -->
 
 <!-- p. 426 -->
 <!-- entete-page: 426 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

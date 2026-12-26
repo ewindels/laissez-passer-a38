@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Direction de l'action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -422,15 +420,13 @@ Les crédits de titre 2 relatifs à la rémunération des directeurs et directeu
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Justification au premier euro | 47 |
-| Opérateurs | 90 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Justification au premier euro — p. 47
+- Opérateurs — p. 90
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -4450,14 +4446,12 @@ Un autre emploi en fonction au sein de l’OFDT est rémunéré par une subventi
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p111-t396 pages=111 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 112 |
-| Objectifs et indicateurs de performance | 114 |
-| Présentation des crédits et des dépenses fiscales | 134 |
-| Justification au premier euro | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 112
+- Objectifs et indicateurs de performance — p. 114
+- Présentation des crédits et des dépenses fiscales — p. 134
+- Justification au premier euro — p. 137
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -6174,14 +6168,12 @@ Pour le reste, elles assurent le fonctionnement courant de l'Autorité : reverse
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p159-t396 pages=159 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 160 |
-| Objectifs et indicateurs de performance | 162 |
-| Présentation des crédits et des dépenses fiscales | 167 |
-| Justification au premier euro | 170 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 160
+- Objectifs et indicateurs de performance — p. 162
+- Présentation des crédits et des dépenses fiscales — p. 167
+- Justification au premier euro — p. 170
+<!-- /sommaire -->
 
 <!-- p. 160 -->
 <!-- entete-page: 160 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

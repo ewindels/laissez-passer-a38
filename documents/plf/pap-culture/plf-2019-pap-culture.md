@@ -311,15 +311,13 @@ culturelle (du point de vue de l'usager)
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 35 |
-| Opérateurs | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 35
+- Opérateurs — p. 68
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -3187,15 +3185,13 @@ Le plafond des emplois rémunérés par l’opérateur (72 ETPT) enregistre une 
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p093-t409 pages=93 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits et des dépenses fiscales | 104 |
-| Justification au premier euro | 109 |
-| Opérateurs | 135 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits et des dépenses fiscales — p. 104
+- Justification au premier euro — p. 109
+- Opérateurs — p. 135
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Création Programme n° 131 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -5204,15 +5200,13 @@ Le plafond d’emplois de l’opérateur est reconduit en 2018 à hauteur de 97 
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p155-t409 pages=155 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 161 |
-| Présentation des crédits et des dépenses fiscales | 170 |
-| Justification au premier euro | 173 |
-| Opérateurs | 220 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 161
+- Présentation des crédits et des dépenses fiscales — p. 170
+- Justification au premier euro — p. 173
+- Opérateurs — p. 220
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Transmission des savoirs et démocratisation de la culture Programme n° 224 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

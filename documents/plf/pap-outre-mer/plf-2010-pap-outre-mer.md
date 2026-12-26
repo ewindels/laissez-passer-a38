@@ -90,15 +90,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### OUTRE-MER
 
-<!-- tableau id=p007-t174 pages=7 -->
 OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Indicateurs principaux de la mission | 11 |
-| Récapitulation des crédits | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Indicateurs principaux de la mission — p. 11
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Outre-mer Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->

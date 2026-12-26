@@ -101,15 +101,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### IMMIGRATION, ASILE ET INTÉGRATION
 
-<!-- tableau id=p007-t331 pages=7 -->
 IMMIGRATION, ASILE ET INTÉGRATION
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Immigration, asile et intégration Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -389,15 +387,13 @@ Nota : Les clés de déversement ETPT sont établies sur la base des ETPT estim�
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 33 |
-| Opérateurs | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 33
+- Opérateurs — p. 52
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1761,15 +1757,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p059-t409 pages=59 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 63 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 69 |
-| Opérateurs | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 63
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 69
+- Opérateurs — p. 79
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

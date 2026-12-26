@@ -198,14 +198,12 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 
 ### EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t395 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

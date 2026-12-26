@@ -112,15 +112,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-<!-- tableau id=p007-t331 pages=7 -->
 GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -523,14 +521,12 @@ La clé de ce déversement est calculée à partir du nombre d'ETP qui se consac
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p021-t422 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3052,14 +3048,12 @@ Au titre de ces activités, 0,3 M€ en AE et en CP sont budgétés en crédits 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p083-t422 pages=83 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 86 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 98 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 98
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Conduite et pilotage des politiques économiques et financières Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -5022,14 +5016,12 @@ La dotation attribuée à ce service permettra de financer :
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p129-t422 pages=129 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 130 |
-| Objectifs et indicateurs de performance | 133 |
-| Présentation des crédits et des dépenses fiscales | 145 |
-| Justification au premier euro | 148 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 130
+- Objectifs et indicateurs de performance — p. 133
+- Présentation des crédits et des dépenses fiscales — p. 145
+- Justification au premier euro — p. 148
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -6996,14 +6988,12 @@ Enfin, conformément au décret du 7 novembre 2012 relatif à la gestion budgét
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p183-t422 pages=183 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 184 |
-| Objectifs et indicateurs de performance | 186 |
-| Présentation des crédits et des dépenses fiscales | 188 |
-| Justification au premier euro | 191 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 184
+- Objectifs et indicateurs de performance — p. 186
+- Présentation des crédits et des dépenses fiscales — p. 188
+- Justification au premier euro — p. 191
+<!-- /sommaire -->
 
 <!-- p. 184 -->
 <!-- entete-page: 184 Entretien des bâtiments de l'État Programme n° 309 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -7499,15 +7489,13 @@ Les dépenses de travaux lourds, mise en conformité et remise en état à la ch
 
 ### MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p199-t408 pages=199 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 200 |
-| Objectifs et indicateurs de performance | 204 |
-| Présentation des crédits et des dépenses fiscales | 209 |
-| Justification au premier euro | 212 |
-| Opérateurs | 222 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 200
+- Objectifs et indicateurs de performance — p. 204
+- Présentation des crédits et des dépenses fiscales — p. 209
+- Justification au premier euro — p. 212
+- Opérateurs — p. 222
+<!-- /sommaire -->
 
 <!-- p. 200 -->
 <!-- entete-page: 200 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

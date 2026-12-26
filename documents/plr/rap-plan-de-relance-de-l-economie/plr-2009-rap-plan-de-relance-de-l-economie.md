@@ -214,17 +214,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC
 
-<!-- tableau id=p015-t160 pages=15 -->
 PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 24 |
-| Objectifs et indicateurs de performance | 34 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 24
+- Objectifs et indicateurs de performance — p. 34
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Programme exceptionnel d’investissement public Programme n° 315 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -3099,17 +3097,15 @@ La subvention versée pour le château de Versailles s’est élevée en 2009 à
 
 ### SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI
 
-<!-- tableau id=p085-t160 pages=85 -->
 SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Rappel de la présentation du programme | 92 |
-| Objectifs et indicateurs de performance | 96 |
-| Justification au premier euro | 109 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Rappel de la présentation du programme — p. 92
+- Objectifs et indicateurs de performance — p. 96
+- Justification au premier euro — p. 109
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -5108,17 +5104,15 @@ La totalité de l’enveloppe ouverte a été engagée en 2009 et 276 M€ ont �
 
 ### EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ
 
-<!-- tableau id=p135-t160 pages=135 -->
 EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 136 |
-| Présentation des crédits et des dépenses fiscales | 138 |
-| Rappel de la présentation du programme | 142 |
-| Objectifs et indicateurs de performance | 147 |
-| Justification au premier euro | 157 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 138
+- Rappel de la présentation du programme — p. 142
+- Objectifs et indicateurs de performance — p. 147
+- Justification au premier euro — p. 157
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

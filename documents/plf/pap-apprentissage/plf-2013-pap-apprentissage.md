@@ -199,13 +199,11 @@ A ces recettes s’ajoutent plus de 160 M€ d’excédents constatés fin 2011 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p013-t405 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -508,14 +506,12 @@ Cette dépense constitue un transfert aux collectivités territoriales.
 
 ### CONTRACTUALISATION POUR LE DÉVELOPPEMENT ET LA MODERNISATION DE L’APPRENTISSAGE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p023-t395 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -824,14 +820,12 @@ Cette dépense constitue un transfert aux autres collectivités.
 
 ### INCITATIONS FINANCIÈRES EN DIRECTION DES ENTREPRISES RESPECTANT LES QUOTAS EN ALTERNANCE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p033-t395 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

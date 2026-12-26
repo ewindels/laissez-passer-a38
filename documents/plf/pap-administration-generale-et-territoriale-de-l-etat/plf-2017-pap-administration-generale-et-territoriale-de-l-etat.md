@@ -109,15 +109,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Administration générale et territoriale de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -425,15 +423,13 @@ Nota : Par doctrine, les clés de déversement ETPT sont établies sur la base d
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 34 |
-| Opérateurs | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 34
+- Opérateurs — p. 51
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Administration territoriale Programme n° 307 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -2091,14 +2087,12 @@ Le plafond d’emplois de l’ANTS pour l’année 2017 est augmenté de 20 ETPT
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p061-t396 pages=61 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 69
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Vie politique, cultuelle et associative Programme n° 232 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -2908,15 +2902,13 @@ Les dépenses de fonctionnement sont essentiellement destinées à la maintenanc
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p083-t396 pages=83 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 87 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 97 |
-| Opérateurs | 121 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 87
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 97
+- Opérateurs — p. 121
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

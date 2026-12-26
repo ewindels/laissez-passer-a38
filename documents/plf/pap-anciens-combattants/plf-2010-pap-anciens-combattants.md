@@ -97,15 +97,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-<!-- tableau id=p007-t174 pages=7 -->
 ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Indicateurs principaux de la mission | 10 |
-| Récapitulation des crédits | 11 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Indicateurs principaux de la mission — p. 10
+- Récapitulation des crédits — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->

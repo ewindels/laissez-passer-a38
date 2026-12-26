@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
-<!-- tableau id=p007-t391 pages=7 -->
 PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Équilibre du compte et recettes | 10 |
-| Récapitulation des crédits et des emplois | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et recettes — p. 10
+- Récapitulation des crédits et des emplois — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -469,14 +467,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
-<!-- tableau id=p019-t404 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits | 27 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits — p. 27
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1288,14 +1284,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### DÉSENDETTEMENT DE L'ÉTAT ET D'ÉTABLISSEMENTS PUBLICS DE L'ÉTAT
 
-<!-- tableau id=p041-t404 pages=41 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Objectifs et indicateurs de performance | 43 |
-| Présentation des crédits | 44 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Objectifs et indicateurs de performance — p. 43
+- Présentation des crédits — p. 44
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 BILAN STRATÉGIQUE PLR 2019 -->

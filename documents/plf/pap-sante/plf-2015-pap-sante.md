@@ -3044,17 +3044,15 @@ Les crédits indirects déversés par le programme 124 prennent spécifiquement 
 
 ### PROTECTION MALADIE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p097-t382 pages=97 -->
 PROTECTION MALADIE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 99 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Justification au premier euro | 106 |
-| Analyse des coûts du programme et des actions | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 99
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Justification au premier euro — p. 106
+- Analyse des coûts du programme et des actions — p. 114
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

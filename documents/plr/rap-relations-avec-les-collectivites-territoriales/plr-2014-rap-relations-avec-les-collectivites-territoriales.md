@@ -265,16 +265,14 @@ En 2014, comme les années précédentes, le volet de la mise en œuvre du Plan 
 
 ### MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p013-t369 pages=13 -->
 MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -853,15 +851,13 @@ Ce concours a été créé en 2010 pour financer le transfert des compétences p
 
 ### MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p033-t369 pages=33 -->
 MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -1258,15 +1254,13 @@ La dotation globale de compensation de Saint-Martin a été créée par l’arti
 
 ### MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p047-t369 pages=47 -->
 MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -1612,17 +1606,15 @@ Le montant des crédits de la DGD « STIF » (Syndicat des transports d’Île-d
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p059-t357 pages=59 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 61 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 67 |
-| Analyse des coûts du programme et des actions | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 61
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 67
+- Analyse des coûts du programme et des actions — p. 78
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

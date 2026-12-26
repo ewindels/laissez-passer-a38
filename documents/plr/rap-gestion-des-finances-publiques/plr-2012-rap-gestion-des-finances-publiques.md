@@ -589,17 +589,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t370 pages=21 -->
 GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 51 |
-| Analyse des coûts du programme et des actions | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 51
+- Analyse des coûts du programme et des actions — p. 91
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -3534,17 +3532,15 @@ L’amélioration continue de l’indicateur traduit l’efficience croissante d
 
 #### STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p097-t357 pages=97 -->
 STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 100 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 115 |
-| Analyse des coûts du programme et des actions | 143 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 100
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 115
+- Analyse des coûts du programme et des actions — p. 143
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Stratégie des finances publiques et modernisation de l’État Programme n° 221 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -5449,17 +5445,15 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p147-t370 pages=147 -->
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 148 |
-| Objectifs et indicateurs de performance | 151 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 168 |
-| Analyse des coûts du programme et des actions | 199 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 148
+- Objectifs et indicateurs de performance — p. 151
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 168
+- Analyse des coûts du programme et des actions — p. 199
+<!-- /sommaire -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Conduite et pilotage des politiques économique et financière Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -7664,17 +7658,15 @@ Les charges comptabilisées en coûts directs sont intégralement issues des res
 
 #### FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p207-t370 pages=207 -->
 FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 208 |
-| Objectifs et indicateurs de performance | 210 |
-| Présentation des crédits et des dépenses fiscales | 218 |
-| Justification au premier euro | 225 |
-| Analyse des coûts du programme et des actions | 260 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 208
+- Objectifs et indicateurs de performance — p. 210
+- Présentation des crédits et des dépenses fiscales — p. 218
+- Justification au premier euro — p. 225
+- Analyse des coûts du programme et des actions — p. 260
+<!-- /sommaire -->
 
 <!-- p. 208 -->
 <!-- entete-page: 208 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -9878,17 +9870,15 @@ Les charges comptabilisées en coûts directs sont intégralement issues des res
 
 #### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p265-t357 pages=265 -->
 ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 266 |
-| Objectifs et indicateurs de performance | 268 |
-| Présentation des crédits et des dépenses fiscales | 271 |
-| Justification au premier euro | 277 |
-| Analyse des coûts du programme et des actions | 293 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 266
+- Objectifs et indicateurs de performance — p. 268
+- Présentation des crédits et des dépenses fiscales — p. 271
+- Justification au premier euro — p. 277
+- Analyse des coûts du programme et des actions — p. 293
+<!-- /sommaire -->
 
 <!-- p. 266 -->
 <!-- entete-page: 266 Entretien des bâtiments de l’État Programme n° 309 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

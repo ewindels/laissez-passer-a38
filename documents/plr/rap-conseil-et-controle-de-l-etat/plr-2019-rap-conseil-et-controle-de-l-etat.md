@@ -480,14 +480,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
-<!-- tableau id=p019-t404 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits | 28 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits — p. 28
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1934,14 +1932,12 @@ La réalisation est inférieure à la prévision (648 ETPT en PAP 2019) et s'exp
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
 
-<!-- tableau id=p055-t404 pages=55 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 58 |
-| Présentation des crédits | 62 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 58
+- Présentation des crédits — p. 62
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Conseil économique social et environnemental Programme n° 126 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2875,14 +2871,12 @@ Les dépenses sont de 749 442 € de titre 2 et 707 000 € de titre 3, pour un�
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
-<!-- tableau id=p077-t404 pages=77 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 81 |
-| Présentation des crédits | 88 |
-| Justification au premier euro | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 81
+- Présentation des crédits — p. 88
+- Justification au premier euro — p. 93
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 BILAN STRATÉGIQUE PLR 2019 -->
@@ -4553,14 +4547,12 @@ Ces consommations correspondent aux cotisations d'adhésion versées aux organis
 
 ### HAUT CONSEIL DES FINANCES PUBLIQUES
 
-<!-- tableau id=p117-t404 pages=117 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 118 |
-| Objectifs et indicateurs de performance | 119 |
-| Présentation des crédits | 120 |
-| Justification au premier euro | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 118
+- Objectifs et indicateurs de performance — p. 119
+- Présentation des crédits — p. 120
+- Justification au premier euro — p. 123
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Haut Conseil des finances publiques Programme n° 340 BILAN STRATÉGIQUE PLR 2019 -->

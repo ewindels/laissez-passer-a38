@@ -404,15 +404,13 @@ Indicateur P111.3.1 : Part des entreprises et des salariés concernés par une n
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 37 |
-| Opérateurs | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 37
+- Opérateurs — p. 66
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Accès et retour à l'emploi Programme n° 102 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2240,15 +2238,13 @@ La diminution des effectifs de Pôle emploi en PLF 2019 s’inscrit dans l’eff
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p073-t409 pages=73 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 77 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Justification au premier euro | 95 |
-| Opérateurs | 125 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 77
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Justification au premier euro — p. 95
+- Opérateurs — p. 125
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4325,15 +4321,13 @@ Le plafond d’emplois pourra être réévalué au regard des futures précision
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p131-t409 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 145 |
-| Justification au premier euro | 151 |
-| Opérateurs | 160 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 145
+- Justification au premier euro — p. 151
+- Opérateurs — p. 160
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -5378,15 +5372,13 @@ S’agissant des emplois de l’ANACT, le nombre d’emplois sous plafond subven
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p167-t409 pages=167 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 168 |
-| Objectifs et indicateurs de performance | 169 |
-| Présentation des crédits et des dépenses fiscales | 177 |
-| Justification au premier euro | 182 |
-| Opérateurs | 200 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 168
+- Objectifs et indicateurs de performance — p. 169
+- Présentation des crédits et des dépenses fiscales — p. 177
+- Justification au premier euro — p. 182
+- Opérateurs — p. 200
+<!-- /sommaire -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

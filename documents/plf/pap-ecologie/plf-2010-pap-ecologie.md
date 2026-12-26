@@ -150,15 +150,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ###### ÉCOLOGIE, DÉVELOPPEMENT ET AMÉNAGEMENT DURABLES
 
-<!-- tableau id=p009-t174 pages=9 -->
 ÉCOLOGIE, DÉVELOPPEMENT ET AMÉNAGEMENT DURABLES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 10 |
-| Indicateurs principaux de la mission | 14 |
-| Récapitulation des crédits | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 10
+- Indicateurs principaux de la mission — p. 14
+- Récapitulation des crédits — p. 15
+<!-- /sommaire -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Écologie, développement et aménagement durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->

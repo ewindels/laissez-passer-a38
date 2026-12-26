@@ -257,16 +257,14 @@ En cas de tirage de l’avance octroyée à l’ONIAM en 2013, le remboursement 
 
 ### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t392 pages=15 -->
 MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -624,16 +622,14 @@ Le montant des avances nécessaires à l’Agence de services et de paiement (AS
 
 ### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p027-t382 pages=27 -->
 AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1052,16 +1048,14 @@ Répondant soit à des situations d'urgence - qu'il s'agisse d'assurer la contin
 
 ### AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p039-t382 pages=39 -->
 AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Avances à des services de l’État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1467,14 +1461,12 @@ Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploit
 
 AVANCES À L’OFFICE NATIONAL D’INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AFFECTIONS IATROGÈNES ET DES INFECTIONS NOSOCOMIALES (ONIAM) AU TITRE DE L’INDEMNISATION DES VICTIMES DU BENFLUOREX MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p051-t402 pages=51 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits et des dépenses fiscales | 55 |
-| Justification au premier euro | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits et des dépenses fiscales — p. 55
+- Justification au premier euro — p. 58
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

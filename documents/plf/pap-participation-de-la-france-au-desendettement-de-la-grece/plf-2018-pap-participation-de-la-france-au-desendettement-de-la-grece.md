@@ -191,13 +191,11 @@ Dans une deuxième convention, signée le 26 juin 2013 avec le ministre de l’�
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t419 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -420,13 +418,11 @@ Si le dispositif est reconduit, les décaissements du compte d’affectation sp�
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p023-t409 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

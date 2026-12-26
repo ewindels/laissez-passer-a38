@@ -278,16 +278,14 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p015-t357 pages=15 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Opérations en capital intéressant les participations financières de l'État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -927,16 +925,14 @@ Les dépenses effectuées en 2015 ont concerné l’ensemble des frais liés aux
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p031-t357 pages=31 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

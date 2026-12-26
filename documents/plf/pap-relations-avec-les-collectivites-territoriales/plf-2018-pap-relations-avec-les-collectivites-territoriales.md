@@ -103,15 +103,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p007-t331 pages=7 -->
 RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -314,14 +312,12 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -992,14 +988,12 @@ L'action n° 07 contenait en 2017 les crédits de l'enveloppe de la DSIL consacr
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p035-t409 pages=35 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 37 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 37
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Concours spécifiques et administration Programme n° 122 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

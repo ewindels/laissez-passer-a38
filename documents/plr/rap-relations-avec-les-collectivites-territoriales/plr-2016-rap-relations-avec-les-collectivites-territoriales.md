@@ -108,15 +108,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p007-t331 pages=7 -->
 RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-| Analyse des coûts | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+- Analyse des coûts — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -383,16 +381,14 @@ L’écart apparaît non significatif sur ce programme et n’appelle pas de com
 
 ### CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
-<!-- tableau id=p017-t331 pages=17 -->
 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1345,16 +1341,14 @@ La totalité des crédits disponibles en 2016 a été consommée, soit 2,1 M€ 
 
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
-<!-- tableau id=p045-t331 pages=45 -->
 CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 47 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 47
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

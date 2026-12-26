@@ -9264,17 +9264,15 @@ Le coût direct est composé de l’exécution budgétaire à laquelle s’ajout
 
 ### INVESTISSEMENTS DANS LA FORMATION EN ALTERNANCE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-<!-- tableau id=p275-t199 pages=275 -->
 INVESTISSEMENTS DANS LA FORMATION EN ALTERNANCE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 276 |
-| Présentation des crédits et des dépenses fiscales | 277 |
-| Rappel de la présentation du programme | 280 |
-| Objectifs et indicateurs de performance | 282 |
-| Justification au premier euro | 283 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 276
+- Présentation des crédits et des dépenses fiscales — p. 277
+- Rappel de la présentation du programme — p. 280
+- Objectifs et indicateurs de performance — p. 282
+- Justification au premier euro — p. 283
+<!-- /sommaire -->
 
 <!-- p. 276 -->
 <!-- entete-page: 276 Investissements dans la formation en alternance Programme n° 330 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

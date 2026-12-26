@@ -284,16 +284,14 @@ Il convient de préciser que le projet de loi de finances 2010 propose d’éten
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p017-t224 pages=17 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Présentation du programme et des actions | 22 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Présentation du programme et des actions — p. 22
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -511,17 +509,15 @@ A ce stade des évaluations, il est fixé à 15 % du montant des produits des ce
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p029-t224 pages=29 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Présentation du programme et des actions | 36 |
-| Objectifs et indicateurs de performance | 39 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Présentation du programme et des actions — p. 36
+- Objectifs et indicateurs de performance — p. 39
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 722 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -892,16 +888,14 @@ Les crédits de ce programme sont dans leur intégralité inscrits sur le titre 
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p045-t224 pages=45 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Présentation du programme et des actions | 49 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Présentation du programme et des actions — p. 49
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

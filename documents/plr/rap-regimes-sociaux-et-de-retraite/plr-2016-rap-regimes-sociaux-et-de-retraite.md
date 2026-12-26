@@ -262,16 +262,14 @@ Source des données : Caisses de retraite Mode de calcul : cet indicateur corres
 
 ### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES
 
-<!-- tableau id=p013-t331 pages=13 -->
 RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -925,17 +923,15 @@ Afin de maîtriser l’évolution des coûts relatifs au CFA marchandises, le Co
 
 ### RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
 
-<!-- tableau id=p031-t331 pages=31 -->
 RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 38 |
-| Opérateurs | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 38
+- Opérateurs — p. 43
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1613,16 +1609,14 @@ Les 10,43 emplois hors plafond sont des contrats aidés (contrat d'accompagnemen
 
 ### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS
 
-<!-- tableau id=p051-t331 pages=51 -->
 RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits et des dépenses fiscales | 56 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits et des dépenses fiscales — p. 56
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

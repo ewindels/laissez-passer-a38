@@ -3685,15 +3685,13 @@ Le ministère a souhaité maintenir les principes de déversement de son program
 
 ### PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ETAT, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT ET DE L’AMÉNAGEMENT DURABLES
 
-<!-- tableau id=p131-t225 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 132 |
-| Présentation des crédits et des dépenses fiscales | 133 |
-| Présentation du programme et des actions | 137 |
-| Objectifs et indicateurs de performance | 140 |
-| Justification au premier euro | 142 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 132
+- Présentation des crédits et des dépenses fiscales — p. 133
+- Présentation du programme et des actions — p. 137
+- Objectifs et indicateurs de performance — p. 140
+- Justification au premier euro — p. 142
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Passifs financiers ferroviaires Programme n° 173 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->

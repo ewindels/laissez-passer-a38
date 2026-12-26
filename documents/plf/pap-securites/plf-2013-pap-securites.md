@@ -2322,15 +2322,13 @@ Le programme « Police nationale » est à l’origine du déversement des créd
 
 ### GENDARMERIE NATIONALE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p073-t383 pages=73 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 77 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 99 |
-| Analyse des coûts du programme et des actions | 119 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 77
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 99
+- Analyse des coûts du programme et des actions — p. 119
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -3994,17 +3992,15 @@ Le programme « Gendarmerie nationale » n’est à l’origine d’aucun déver
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p121-t357 pages=121 -->
 SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 122 |
-| Objectifs et indicateurs de performance | 124 |
-| Présentation des crédits et des dépenses fiscales | 129 |
-| Justification au premier euro | 132 |
-| Analyse des coûts du programme et des actions | 152 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 122
+- Objectifs et indicateurs de performance — p. 124
+- Présentation des crédits et des dépenses fiscales — p. 129
+- Justification au premier euro — p. 132
+- Analyse des coûts du programme et des actions — p. 152
+<!-- /sommaire -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

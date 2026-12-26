@@ -357,17 +357,15 @@ Indicateur P302.2.1 : Part du commerce extérieur bénéficiant de la certificat
 
 ### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p017-t370 pages=17 -->
 GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 39 |
-| Analyse des coûts du programme et des actions | 77 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 39
+- Analyse des coûts du programme et des actions — p. 77
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -2693,17 +2691,15 @@ Le fonctionnement de la direction de la législation fiscale, qui participe au p
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p081-t370 pages=81 -->
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 84 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 99 |
-| Analyse des coûts du programme et des actions | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 99
+- Analyse des coûts du programme et des actions — p. 132
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Conduite et pilotage des politiques économiques et financières Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -4766,17 +4762,15 @@ Au PLF 2015, les crédits déversés en externe représentent 41 % des crédits 
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p137-t370 pages=137 -->
 FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 138 |
-| Objectifs et indicateurs de performance | 141 |
-| Présentation des crédits et des dépenses fiscales | 152 |
-| Justification au premier euro | 155 |
-| Analyse des coûts du programme et des actions | 187 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 138
+- Objectifs et indicateurs de performance — p. 141
+- Présentation des crédits et des dépenses fiscales — p. 152
+- Justification au premier euro — p. 155
+- Analyse des coûts du programme et des actions — p. 187
+<!-- /sommaire -->
 
 <!-- p. 138 -->
 <!-- entete-page: 138 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -6420,17 +6414,15 @@ Le programme 302 concentre en son sein la majorité des crédits nécessaires à
 
 ### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p191-t370 pages=191 -->
 ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 192 |
-| Objectifs et indicateurs de performance | 194 |
-| Présentation des crédits et des dépenses fiscales | 196 |
-| Justification au premier euro | 199 |
-| Analyse des coûts du programme et des actions | 206 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 192
+- Objectifs et indicateurs de performance — p. 194
+- Présentation des crédits et des dépenses fiscales — p. 196
+- Justification au premier euro — p. 199
+- Analyse des coûts du programme et des actions — p. 206
+<!-- /sommaire -->
 
 <!-- p. 192 -->
 <!-- entete-page: 192 Entretien des bâtiments de l’État Programme n° 309 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

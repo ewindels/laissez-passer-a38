@@ -3312,17 +3312,15 @@ Les contributions au programme 144 « Environnement et prospective de la défens
 
 ##### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN,MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p089-t370 pages=89 -->
 PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN,MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 94 |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Justification au premier euro | 120 |
-| Analyse des coûts du programme et des actions | 229 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Justification au premier euro — p. 120
+- Analyse des coûts du programme et des actions — p. 229
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -14341,17 +14339,15 @@ Les autres actions du programme 212 « Soutien de la politique de la défense »
 
 ##### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN,MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p375-t370 pages=375 -->
 ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN,MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 376 |
-| Objectifs et indicateurs de performance | 378 |
-| Présentation des crédits et des dépenses fiscales | 382 |
-| Justification au premier euro | 395 |
-| Analyse des coûts du programme et des actions | 563 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 376
+- Objectifs et indicateurs de performance — p. 378
+- Présentation des crédits et des dépenses fiscales — p. 382
+- Justification au premier euro — p. 395
+- Analyse des coûts du programme et des actions — p. 563
+<!-- /sommaire -->
 
 <!-- p. 376 -->
 <!-- entete-page: 376 Équipement des forces Programme n° 146 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

@@ -871,16 +871,14 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 
 ### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p027-t370 pages=27 -->
 PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -1574,16 +1572,14 @@ La charge liée aux allocations temporaires d’invalidité (ATI) a été estim�
 
 ### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p049-t370 pages=49 -->
 OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 52 |
-| Présentation des crédits et des dépenses fiscales | 55 |
-| Justification au premier euro | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 55
+- Justification au premier euro — p. 58
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -2096,15 +2092,13 @@ Le fonds RATOCEM assure, pour le compte du ministère de la défense, le rôle d
 
 ### PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p063-t370 pages=63 -->
 PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 69
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

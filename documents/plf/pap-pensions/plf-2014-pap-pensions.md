@@ -880,14 +880,12 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 
 ### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p027-t383 pages=27 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -1448,14 +1446,12 @@ La charge liée aux allocations temporaires d'invalidité (ATI) a été estimée
 
 ### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p045-t383 pages=45 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 48 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -1973,13 +1969,11 @@ Le fonds RATOCEM assure, pour le compte du ministère de la défense, le rôle d
 
 ### PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p061-t383 pages=61 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 62 |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Justification au premier euro | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Justification au premier euro — p. 67
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

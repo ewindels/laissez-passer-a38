@@ -107,15 +107,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-<!-- tableau id=p007-t331 pages=7 -->
 CULTURE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Culture Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -408,15 +406,13 @@ Les crédits déversés du programme 333 « Moyens mutualisés des administratio
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 37 |
-| Opérateurs | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 37
+- Opérateurs — p. 72
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -4416,15 +4412,13 @@ Le plafond des emplois rémunérés par l’opérateur est reconduit (75 ETPT). 
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p119-t409 pages=119 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 125 |
-| Présentation des crédits et des dépenses fiscales | 133 |
-| Justification au premier euro | 138 |
-| Opérateurs | 165 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 125
+- Présentation des crédits et des dépenses fiscales — p. 133
+- Justification au premier euro — p. 138
+- Opérateurs — p. 165
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Création Programme n° 131 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -7142,15 +7136,13 @@ Le plafond des emplois rémunérés par le Théâtre national de Strasbourg s'é
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p195-t409 pages=195 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 196 |
-| Objectifs et indicateurs de performance | 201 |
-| Présentation des crédits et des dépenses fiscales | 210 |
-| Justification au premier euro | 213 |
-| Opérateurs | 260 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 196
+- Objectifs et indicateurs de performance — p. 201
+- Présentation des crédits et des dépenses fiscales — p. 210
+- Justification au premier euro — p. 213
+- Opérateurs — p. 260
+<!-- /sommaire -->
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Transmission des savoirs et démocratisation de la culture Programme n° 224 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

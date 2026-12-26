@@ -231,16 +231,14 @@ L’article n°7 de la loi n°2011-1978 du 28 décembre 2011 de finances rectifi
 
 ### ÉLECTRIFICATION RURALE
 
-<!-- tableau id=p015-t331 pages=15 -->
 ÉLECTRIFICATION RURALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Électrification rurale Programme n° 793 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -896,16 +894,14 @@ L’exécution en AE et en CP est supérieure à la prévision LFI à hauteur de
 
 ### OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
 
-<!-- tableau id=p037-t352 pages=37 -->
 OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 39 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 39
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2018 -->

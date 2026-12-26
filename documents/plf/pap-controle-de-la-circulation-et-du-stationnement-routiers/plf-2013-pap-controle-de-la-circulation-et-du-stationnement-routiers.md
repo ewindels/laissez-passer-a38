@@ -312,15 +312,13 @@ Ces prévisions de recettes pour 2013 ont été évaluées sur la base des donn�
 
 ### RADARS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p013-t383 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 23 |
-| Opérateurs | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 23
+- Opérateurs — p. 33
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -1234,14 +1232,12 @@ Ces financements, en provenance de l’action 2 du programme 751, sont destinés
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p035-t383 pages=35 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -1565,15 +1561,13 @@ Les crédits demandés recouvrent les dépenses suivantes :
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p047-t383 pages=47 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 50 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Justification au premier euro | 54 |
-| Opérateurs | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Justification au premier euro — p. 54
+- Opérateurs — p. 58
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -2137,13 +2131,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p065-t393 pages=65 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 66 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -2383,13 +2375,11 @@ Le montant de ces dépenses correspond à une fraction de la prévision de recet
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p073-t383 pages=73 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 74 |
-| Présentation des crédits et des dépenses fiscales | 75 |
-| Justification au premier euro | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 75
+- Justification au premier euro — p. 78
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Désendettement de l’État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

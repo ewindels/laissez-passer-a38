@@ -1799,17 +1799,15 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p055-t370 pages=55 -->
 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 58 |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Justification au premier euro | 63 |
-| Analyse des coûts du programme et des actions | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Justification au premier euro — p. 63
+- Analyse des coûts du programme et des actions — p. 75
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Vie politique, cultuelle et associative Programme n° 232 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

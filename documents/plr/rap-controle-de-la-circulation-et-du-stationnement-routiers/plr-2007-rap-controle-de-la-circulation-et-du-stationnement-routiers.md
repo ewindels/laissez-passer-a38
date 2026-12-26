@@ -226,15 +226,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p015-t237 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 21 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 21
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -881,15 +879,13 @@ Cette baisse, par rapport à la prévision du PAP 2007,  s'explique principaleme
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p035-t225 pages=35 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Rappel de la présentation du programme | 41 |
-| Objectifs et indicateurs de performance | 43 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Rappel de la présentation du programme — p. 41
+- Objectifs et indicateurs de performance — p. 43
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

@@ -321,16 +321,14 @@ L'ensemble des recettes PVe et carnets à souches a néanmoins diminué à mi-an
 
 ### RADARS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p015-t370 pages=15 -->
 RADARS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -930,16 +928,14 @@ Depuis la LFI 2013, le programme 751 participe, à concurrence de 4,2 M€, aux 
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p033-t370 pages=33 -->
 FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -1183,17 +1179,15 @@ Assistance à maîtrise d’ouvrage Le développement de l’application FAETON 
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p043-t370 pages=43 -->
 CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 45 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Justification au premier euro | 49 |
-| Opérateurs | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 45
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Justification au premier euro — p. 49
+- Opérateurs — p. 52
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -1605,15 +1599,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p057-t380 pages=57 -->
 CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Justification au premier euro | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Justification au premier euro — p. 62
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -1832,15 +1824,13 @@ En 2015, les dépenses du programme 754, d’un montant de 667,19 M€, se déco
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p065-t370 pages=65 -->
 DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 66 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Désendettement de l’État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

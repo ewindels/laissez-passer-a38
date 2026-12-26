@@ -259,17 +259,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p015-t198 pages=15 -->
 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -658,17 +656,15 @@ En 2009, 27 agents ont bénéficié du dispositif.
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p029-t198 pages=29 -->
 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Rappel de la présentation du programme | 35 |
-| Objectifs et indicateurs de performance | 37 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Rappel de la présentation du programme — p. 35
+- Objectifs et indicateurs de performance — p. 37
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -996,17 +992,15 @@ Les dépenses ont, par nature, un caractère largement aléatoire et imprévisib
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE
 
-<!-- tableau id=p043-t160 pages=43 -->
 PRÊTS À LA FILIÈRE AUTOMOBILE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Rappel de la présentation du programme | 48 |
-| Objectifs et indicateurs de performance | 50 |
-| Justification au premier euro | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Rappel de la présentation du programme — p. 48
+- Objectifs et indicateurs de performance — p. 50
+- Justification au premier euro — p. 51
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

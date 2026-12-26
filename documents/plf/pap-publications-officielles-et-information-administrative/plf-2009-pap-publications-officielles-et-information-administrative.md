@@ -90,16 +90,14 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t168 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 12 |
-| Évaluation des recettes | 13 |
-| Récapitulation des crédits | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 12
+- Évaluation des recettes — p. 13
+- Récapitulation des crédits — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
@@ -487,15 +485,13 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACCÈS AU DROIT, PUBLICATIONS OFFICIELLES ET ANNONCES LÉGALES MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p023-t225 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Présentation du programme et des actions | 30 |
-| Objectifs et indicateurs de performance | 36 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Présentation du programme et des actions — p. 30
+- Objectifs et indicateurs de performance — p. 36
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Accès au droit, publications officielles et annonces légales Programme n° 621 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -1268,15 +1264,13 @@ Les dépenses d’investissement s’établissent à 4,25 M€ en AE et à 4 M�
 
 ### ÉDITION PUBLIQUE ET INFORMATION ADMINISTRATIVE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p051-t225 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Présentation du programme et des actions | 58 |
-| Objectifs et indicateurs de performance | 62 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Présentation du programme et des actions — p. 58
+- Objectifs et indicateurs de performance — p. 62
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Édition publique et information administrative Programme n° 622 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

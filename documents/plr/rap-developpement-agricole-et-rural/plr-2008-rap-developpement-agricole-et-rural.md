@@ -225,17 +225,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### DÉVELOPPEMENT AGRICOLE ET RURAL PLURIANNUEL MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p015-t198 pages=15 -->
 DÉVELOPPEMENT AGRICOLE ET RURAL PLURIANNUEL MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 21 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 21
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Développement agricole et rural pluriannuel Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -676,17 +674,15 @@ Cela explique que la totalité des crédits n’ait pas été utilisée comme pr
 
 ### INNOVATION ET PARTENARIAT MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p031-t198 pages=31 -->
 INNOVATION ET PARTENARIAT MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Rappel de la présentation du programme | 37 |
-| Objectifs et indicateurs de performance | 39 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Rappel de la présentation du programme — p. 37
+- Objectifs et indicateurs de performance — p. 39
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Innovation et partenariat Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

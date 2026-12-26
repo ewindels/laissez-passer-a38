@@ -1186,14 +1186,12 @@ Dans ce contexte, la cible est  fixée à hauteur de 0,2 Md€ pour 2019 et 202
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p041-t450 pages=41 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 42 |
-| Objectifs et indicateurs de performance | 43 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 42
+- Objectifs et indicateurs de performance — p. 43
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

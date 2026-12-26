@@ -641,17 +641,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p025-t369 pages=25 -->
 MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 46 |
-| Analyse des coûts du programme et des actions | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 46
+- Analyse des coûts du programme et des actions — p. 64
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -2389,17 +2387,15 @@ Les dotations aux provisions concernent essentiellement les transferts aux autre
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p069-t369 pages=69 -->
 MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 102 |
-| Analyse des coûts du programme et des actions | 128 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 102
+- Analyse des coûts du programme et des actions — p. 128
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -5141,17 +5137,15 @@ Les dotations aux provisions concernent essentiellement les transferts aux autre
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p135-t369 pages=135 -->
 MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 136 |
-| Objectifs et indicateurs de performance | 140 |
-| Présentation des crédits et des dépenses fiscales | 149 |
-| Justification au premier euro | 155 |
-| Analyse des coûts du programme et des actions | 181 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 136
+- Objectifs et indicateurs de performance — p. 140
+- Présentation des crédits et des dépenses fiscales — p. 149
+- Justification au premier euro — p. 155
+- Analyse des coûts du programme et des actions — p. 181
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Vie de l'élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -7116,17 +7110,15 @@ Par ailleurs, en ce qui concerne le rattachement des charges à l’exercice 201
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p185-t369 pages=185 -->
 MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 186 |
-| Objectifs et indicateurs de performance | 189 |
-| Présentation des crédits et des dépenses fiscales | 204 |
-| Justification au premier euro | 211 |
-| Analyse des coûts du programme et des actions | 231 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 186
+- Objectifs et indicateurs de performance — p. 189
+- Présentation des crédits et des dépenses fiscales — p. 204
+- Justification au premier euro — p. 211
+- Analyse des coûts du programme et des actions — p. 231
+<!-- /sommaire -->
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -12971,16 +12963,14 @@ Quant aux charges à payer, elles s’élèvent à 36 205 K€ dont 1 223 K€ s
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p325-t369 pages=325 -->
 MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 326 |
-| Objectifs et indicateurs de performance | 328 |
-| Présentation des crédits et des dépenses fiscales | 333 |
-| Justification au premier euro | 336 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 326
+- Objectifs et indicateurs de performance — p. 328
+- Présentation des crédits et des dépenses fiscales — p. 333
+- Justification au premier euro — p. 336
+<!-- /sommaire -->
 
 <!-- p. 326 -->
 <!-- entete-page: 326 Internats de la réussite Programme n° 408 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -13431,17 +13421,15 @@ Le montant des crédits prévus en LFI 2014, sur le programme 408 « Internats d
 
 #### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p339-t369 pages=339 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 340 |
-| Objectifs et indicateurs de performance | 342 |
-| Présentation des crédits et des dépenses fiscales | 347 |
-| Justification au premier euro | 353 |
-| Analyse des coûts du programme et des actions | 375 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 340
+- Objectifs et indicateurs de performance — p. 342
+- Présentation des crédits et des dépenses fiscales — p. 347
+- Justification au premier euro — p. 353
+- Analyse des coûts du programme et des actions — p. 375
+<!-- /sommaire -->
 
 <!-- p. 340 -->
 <!-- entete-page: 340 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

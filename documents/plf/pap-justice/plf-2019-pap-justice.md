@@ -412,15 +412,13 @@ récidivé, ni réitéré dans l’année qui a suivi (du point de vue du citoye
 
 ### MINISTRE CONCERNÉE :NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 55 |
-| Opérateurs | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 55
+- Opérateurs — p. 82
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Justice judiciaire Programme n° 166 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -3194,15 +3192,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p087-t409 pages=87 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 88 |
-| Objectifs et indicateurs de performance | 91 |
-| Présentation des crédits et des dépenses fiscales | 104 |
-| Justification au premier euro | 107 |
-| Opérateurs | 136 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 88
+- Objectifs et indicateurs de performance — p. 91
+- Présentation des crédits et des dépenses fiscales — p. 104
+- Justification au premier euro — p. 107
+- Opérateurs — p. 136
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Administration pénitentiaire Programme n° 107 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -5187,14 +5183,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p139-t409 pages=139 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 140 |
-| Objectifs et indicateurs de performance | 142 |
-| Présentation des crédits et des dépenses fiscales | 149 |
-| Justification au premier euro | 152 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 140
+- Objectifs et indicateurs de performance — p. 142
+- Présentation des crédits et des dépenses fiscales — p. 149
+- Justification au premier euro — p. 152
+<!-- /sommaire -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Protection judiciaire de la jeunesse Programme n° 182 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -6421,14 +6415,12 @@ Ces crédits concernent la subvention dédiée au financement du festival du fil
 
 ### MINISTRE CONCERNÉE :NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p171-t409 pages=171 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 172 |
-| Objectifs et indicateurs de performance | 175 |
-| Présentation des crédits et des dépenses fiscales | 180 |
-| Justification au premier euro | 185 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 172
+- Objectifs et indicateurs de performance — p. 175
+- Présentation des crédits et des dépenses fiscales — p. 180
+- Justification au premier euro — p. 185
+<!-- /sommaire -->
 
 <!-- p. 172 -->
 <!-- entete-page: 172 Accès au droit et à la justice Programme n° 101 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -7282,15 +7274,13 @@ Les dépenses ont une double finalité :
 
 ### MINISTRE CONCERNÉE :NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p197-t409 pages=197 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 198 |
-| Objectifs et indicateurs de performance | 201 |
-| Présentation des crédits et des dépenses fiscales | 209 |
-| Justification au premier euro | 212 |
-| Opérateurs | 241 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 198
+- Objectifs et indicateurs de performance — p. 201
+- Présentation des crédits et des dépenses fiscales — p. 209
+- Justification au premier euro — p. 212
+- Opérateurs — p. 241
+<!-- /sommaire -->
 
 <!-- p. 198 -->
 <!-- entete-page: 198 Conduite et pilotage de la politique de la justice Programme n° 310 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -9188,14 +9178,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p247-t409 pages=247 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 248 |
-| Objectifs et indicateurs de performance | 250 |
-| Présentation des crédits et des dépenses fiscales | 252 |
-| Justification au premier euro | 255 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 248
+- Objectifs et indicateurs de performance — p. 250
+- Présentation des crédits et des dépenses fiscales — p. 252
+- Justification au premier euro — p. 255
+<!-- /sommaire -->
 
 <!-- p. 248 -->
 <!-- entete-page: 248 Conseil supérieur de la magistrature Programme n° 335 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

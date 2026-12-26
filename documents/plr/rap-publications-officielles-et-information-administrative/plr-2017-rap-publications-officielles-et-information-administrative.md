@@ -103,17 +103,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Présentation budgétaire | 12 |
-| Recettes constatées | 13 |
-| Récapitulation des crédits et des emplois | 15 |
-| Analyse des coûts | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Présentation budgétaire — p. 12
+- Recettes constatées — p. 13
+- Récapitulation des crédits et des emplois — p. 15
+- Analyse des coûts — p. 19
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -543,16 +541,14 @@ En 2017, l’écart constaté entre les coûts directs et les dépenses directes
 
 ### ÉDITION ET DIFFUSION
 
-<!-- tableau id=p023-t331 pages=23 -->
 ÉDITION ET DIFFUSION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1179,16 +1175,14 @@ Sur les 250 000 € en AE et en CP prévus, 192 638 € en AE et 4 370 € en CP
 
 ### PILOTAGE ET RESSOURCES HUMAINES
 
-<!-- tableau id=p043-t331 pages=43 -->
 PILOTAGE ET RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 45 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 45
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

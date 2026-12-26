@@ -2139,15 +2139,13 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### ADMINISTRATION TERRITORIALE : EXPÉRIMENTATIONS CHORUS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p067-t224 pages=67 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 68 |
-| Présentation des crédits et des dépenses fiscales | 69 |
-| Rappel de la présentation du programme | 75 |
-| Justification au premier euro | 77 |
-| Analyse des coûts du programme et des actions | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 69
+- Rappel de la présentation du programme — p. 75
+- Justification au premier euro — p. 77
+- Analyse des coûts du programme et des actions — p. 88
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Administration territoriale : expérimentations Chorus Programme n° 307 ANALYSE DES COÛTS PLF 2008 -->

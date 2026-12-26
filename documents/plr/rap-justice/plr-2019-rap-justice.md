@@ -588,15 +588,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### JUSTICE JUDICIAIRE
 
-<!-- tableau id=p021-t404 pages=21 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits | 47 |
-| Justification au premier euro | 53 |
-| Opérateurs | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits — p. 47
+- Justification au premier euro — p. 53
+- Opérateurs — p. 91
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Justice judiciaire Programme n° 166 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3618,15 +3616,13 @@ La sous consommation des emplois sous plafond est essentiellement liée au cumul
 
 ### ADMINISTRATION PÉNITENTIAIRE
 
-<!-- tableau id=p097-t404 pages=97 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 106 |
-| Présentation des crédits | 117 |
-| Justification au premier euro | 123 |
-| Opérateurs | 155 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 106
+- Présentation des crédits — p. 117
+- Justification au premier euro — p. 123
+- Opérateurs — p. 155
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2019 -->
@@ -6220,14 +6216,12 @@ CONSOLIDATION DES EMPLOIS
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE
 
-<!-- tableau id=p161-t404 pages=161 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 162 |
-| Objectifs et indicateurs de performance | 167 |
-| Présentation des crédits | 173 |
-| Justification au premier euro | 179 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 162
+- Objectifs et indicateurs de performance — p. 167
+- Présentation des crédits — p. 173
+- Justification au premier euro — p. 179
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Protection judiciaire de la jeunesse Programme n° 182 BILAN STRATÉGIQUE PLR 2019 -->
@@ -7760,14 +7754,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### ACCÈS AU DROIT ET À LA JUSTICE
 
-<!-- tableau id=p203-t404 pages=203 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 204 |
-| Objectifs et indicateurs de performance | 207 |
-| Présentation des crédits et des dépenses fiscales | 211 |
-| Justification au premier euro | 217 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 204
+- Objectifs et indicateurs de performance — p. 207
+- Présentation des crédits et des dépenses fiscales — p. 211
+- Justification au premier euro — p. 217
+<!-- /sommaire -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
@@ -9093,15 +9085,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
-<!-- tableau id=p237-t404 pages=237 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 238 |
-| Objectifs et indicateurs de performance | 241 |
-| Présentation des crédits | 248 |
-| Justification au premier euro | 254 |
-| Opérateurs | 297 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 238
+- Objectifs et indicateurs de performance — p. 241
+- Présentation des crédits — p. 248
+- Justification au premier euro — p. 254
+- Opérateurs — p. 297
+<!-- /sommaire -->
 
 <!-- p. 238 -->
 <!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
@@ -11874,14 +11864,12 @@ Pour la première fois en 2019, le GIP MRDJ a fait usage de la possibilité de r
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
-<!-- tableau id=p305-t404 pages=305 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 306 |
-| Objectifs et indicateurs de performance | 309 |
-| Présentation des crédits | 311 |
-| Justification au premier euro | 315 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 306
+- Objectifs et indicateurs de performance — p. 309
+- Présentation des crédits — p. 311
+- Justification au premier euro — p. 315
+<!-- /sommaire -->
 
 <!-- p. 306 -->
 <!-- entete-page: 306 Conseil supérieur de la magistrature Programme n° 335 BILAN STRATÉGIQUE PLR 2019 -->

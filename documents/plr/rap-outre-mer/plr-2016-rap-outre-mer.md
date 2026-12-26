@@ -105,15 +105,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### OUTRE-MER
 
-<!-- tableau id=p007-t331 pages=7 -->
 OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Outre-mer Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -425,17 +423,15 @@ S’agissant du programme 123, à l’instar de la tendance constatée pour les 
 
 ### EMPLOI OUTRE-MER
 
-<!-- tableau id=p019-t331 pages=19 -->
 EMPLOI OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 34 |
-| Opérateurs | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 34
+- Opérateurs — p. 65
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Emploi outre-mer Programme n° 138 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2334,16 +2330,14 @@ L’agence de l’outre-mer pour la mobilité n’est pas concernée par les dé
 
 ### CONDITIONS DE VIE OUTRE-MER
 
-<!-- tableau id=p071-t331 pages=71 -->
 CONDITIONS DE VIE OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 73 |
-| Présentation des crédits et des dépenses fiscales | 76 |
-| Justification au premier euro | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 73
+- Présentation des crédits et des dépenses fiscales — p. 76
+- Justification au premier euro — p. 85
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

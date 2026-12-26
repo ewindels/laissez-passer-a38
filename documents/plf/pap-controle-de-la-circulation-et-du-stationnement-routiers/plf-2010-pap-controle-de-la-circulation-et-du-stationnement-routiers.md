@@ -185,17 +185,15 @@ Le produit des amendes résultant des infractions au code de la route, perçu pa
 
 #### MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-<!-- tableau id=p013-t224 pages=13 -->
 MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Présentation du programme et des actions | 19 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Présentation du programme et des actions — p. 19
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -985,17 +983,15 @@ L’une des composantes essentielles de la politique de développement des dispo
 
 #### MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p039-t225 pages=39 -->
 MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Présentation du programme et des actions | 44 |
-| Objectifs et indicateurs de performance | 47 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Présentation du programme et des actions — p. 44
+- Objectifs et indicateurs de performance — p. 47
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

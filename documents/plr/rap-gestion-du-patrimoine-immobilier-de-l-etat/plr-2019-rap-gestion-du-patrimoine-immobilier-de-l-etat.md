@@ -689,14 +689,12 @@ Contribution au désendettement de l'État
 
 ### OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
-<!-- tableau id=p027-t404 pages=27 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits | 32 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits — p. 32
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 BILAN STRATÉGIQUE PLR 2019 -->

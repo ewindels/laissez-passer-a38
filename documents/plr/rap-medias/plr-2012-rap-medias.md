@@ -344,15 +344,13 @@ La réforme de l’audiovisuel extérieur décidée en 2007 constitue une évolu
 
 ### PRESSE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p017-t383 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 34 |
-| Analyse des coûts du programme et des actions | 49 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 34
+- Analyse des coûts du programme et des actions — p. 49
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2932,15 +2930,13 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p099-t383 pages=99 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 104 |
-| Justification au premier euro | 110 |
-| Analyse des coûts du programme et des actions | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 104
+- Justification au premier euro — p. 110
+- Analyse des coûts du programme et des actions — p. 117
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -3708,14 +3704,12 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p121-t383 pages=121 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 122 |
-| Objectifs et indicateurs de performance | 124 |
-| Présentation des crédits et des dépenses fiscales | 134 |
-| Justification au premier euro | 138 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 122
+- Objectifs et indicateurs de performance — p. 124
+- Présentation des crédits et des dépenses fiscales — p. 134
+- Justification au premier euro — p. 138
+<!-- /sommaire -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

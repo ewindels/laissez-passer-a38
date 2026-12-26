@@ -267,17 +267,15 @@ Indicateur 169-1.1 : Délai moyen de traitement d’un dossier de pension milita
 
 ### LIENS ENTRE LA NATION ET SON ARMÉE MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p013-t370 pages=13 -->
 LIENS ENTRE LA NATION ET SON ARMÉE MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 21 |
-| Analyse des coûts du programme et des actions | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+- Analyse des coûts du programme et des actions — p. 41
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Liens entre la Nation et son armée Programme n° 167 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -3154,17 +3152,15 @@ Seule l’action de politique publique 01 « Administration de la dette viagère
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p093-t380 pages=93 -->
 INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 97 |
-| Justification au premier euro | 101 |
-| Analyse des coûts du programme et des actions | 112 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 97
+- Justification au premier euro — p. 101
+- Analyse des coûts du programme et des actions — p. 112
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

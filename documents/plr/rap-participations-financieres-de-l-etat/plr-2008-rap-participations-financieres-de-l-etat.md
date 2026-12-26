@@ -284,17 +284,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p015-t198 pages=15 -->
 OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 21 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 21
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -987,17 +985,15 @@ Les consommations réelles d'AE sont de 2 025 789 € et non de 1 918 149 €. C
 
 ### DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p033-t198 pages=33 -->
 DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Rappel de la présentation du programme | 39 |
-| Objectifs et indicateurs de performance | 41 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Rappel de la présentation du programme — p. 39
+- Objectifs et indicateurs de performance — p. 41
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

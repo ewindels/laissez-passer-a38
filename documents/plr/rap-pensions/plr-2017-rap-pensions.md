@@ -794,16 +794,14 @@ En exécution, le montant des recettes est inférieure à la prévision LFI mais
 
 ### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D'INVALIDITÉ
 
-<!-- tableau id=p031-t331 pages=31 -->
 PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D'INVALIDITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 34 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1611,16 +1609,14 @@ Les crédits ont été prévus au titre des intérêts moratoires et frais de ju
 
 ### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L'ÉTAT
 
-<!-- tableau id=p053-t331 pages=53 -->
 OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 54 |
-| Objectifs et indicateurs de performance | 56 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Justification au premier euro | 63 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 54
+- Objectifs et indicateurs de performance — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Justification au premier euro — p. 63
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

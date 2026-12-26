@@ -112,15 +112,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-<!-- tableau id=p007-t331 pages=7 -->
 CULTURE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 14 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 14
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -545,17 +543,15 @@ L’analyse détaillée par programme fait ressortir les données significatives
 
 ### PATRIMOINES
 
-<!-- tableau id=p023-t331 pages=23 -->
 PATRIMOINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 52 |
-| Opérateurs | 84 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 52
+- Opérateurs — p. 84
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -6133,17 +6129,15 @@ L’écart entre le plafond notifié des emplois rémunérés par l’opérateur
 
 ### CRÉATION
 
-<!-- tableau id=p153-t331 pages=153 -->
 CRÉATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 158 |
-| Présentation des crédits et des dépenses fiscales | 166 |
-| Justification au premier euro | 174 |
-| Opérateurs | 200 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 158
+- Présentation des crédits et des dépenses fiscales — p. 166
+- Justification au premier euro — p. 174
+- Opérateurs — p. 200
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -9769,17 +9763,15 @@ L’exécution du plafond d’emploi est conforme à la prévision LFI à hauteu
 
 ### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
-<!-- tableau id=p243-t331 pages=243 -->
 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 244 |
-| Objectifs et indicateurs de performance | 250 |
-| Présentation des crédits et des dépenses fiscales | 258 |
-| Justification au premier euro | 265 |
-| Opérateurs | 306 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 244
+- Objectifs et indicateurs de performance — p. 250
+- Présentation des crédits et des dépenses fiscales — p. 258
+- Justification au premier euro — p. 265
+- Opérateurs — p. 306
+<!-- /sommaire -->
 
 <!-- p. 244 -->
 <!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

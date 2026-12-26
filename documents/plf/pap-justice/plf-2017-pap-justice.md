@@ -480,15 +480,13 @@ Une partie des crédits de titre 3 des actions 06 « Soutien » et 07 « Formati
 
 ### MINISTRE CONCERNÉ : JEAN-JACQUES URVOAS, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 51 |
-| Opérateurs | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 51
+- Opérateurs — p. 78
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Justice judiciaire Programme n° 166 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3341,15 +3339,13 @@ Le plafond d’emploi 2017 tient compte d’un abondement de 5 ETPT(10 ETP) pour
 
 ### MINISTRE CONCERNÉ : JEAN-JACQUES URVOAS, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p087-t409 pages=87 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 88 |
-| Objectifs et indicateurs de performance | 91 |
-| Présentation des crédits et des dépenses fiscales | 107 |
-| Justification au premier euro | 110 |
-| Opérateurs | 144 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 88
+- Objectifs et indicateurs de performance — p. 91
+- Présentation des crédits et des dépenses fiscales — p. 107
+- Justification au premier euro — p. 110
+- Opérateurs — p. 144
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Administration pénitentiaire Programme n° 107 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -5543,14 +5539,12 @@ Dans le cadre du plan de lutte antiterrorisme, l’ENAP bénéficiera de 3 ETPT 
 
 ### MINISTRE CONCERNÉ : JEAN-JACQUES URVOAS, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p151-t409 pages=151 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 154 |
-| Présentation des crédits et des dépenses fiscales | 161 |
-| Justification au premier euro | 164 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 154
+- Présentation des crédits et des dépenses fiscales — p. 161
+- Justification au premier euro — p. 164
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Protection judiciaire de la jeunesse Programme n° 182 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -6648,14 +6642,12 @@ Ces crédits de titre 3 doivent permettre de faire face aux dépenses :
 
 ### MINISTRE CONCERNÉ : JEAN-JACQUES URVOAS, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p183-t409 pages=183 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 184 |
-| Objectifs et indicateurs de performance | 187 |
-| Présentation des crédits et des dépenses fiscales | 192 |
-| Justification au premier euro | 196 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 184
+- Objectifs et indicateurs de performance — p. 187
+- Présentation des crédits et des dépenses fiscales — p. 192
+- Justification au premier euro — p. 196
+<!-- /sommaire -->
 
 <!-- p. 184 -->
 <!-- entete-page: 184 Accès au droit et à la justice Programme n° 101 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -7492,15 +7484,13 @@ Les crédits d’intervention en faveur des associations de médiation familiale
 
 ### MINISTRE CONCERNÉ : JEAN-JACQUES URVOAS, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p209-t409 pages=209 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 210 |
-| Objectifs et indicateurs de performance | 212 |
-| Présentation des crédits et des dépenses fiscales | 220 |
-| Justification au premier euro | 223 |
-| Opérateurs | 253 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 210
+- Objectifs et indicateurs de performance — p. 212
+- Présentation des crédits et des dépenses fiscales — p. 220
+- Justification au premier euro — p. 223
+- Opérateurs — p. 253
+<!-- /sommaire -->
 
 <!-- p. 210 -->
 <!-- entete-page: 210 Conduite et pilotage de la politique de la justice Programme n° 310 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -9622,14 +9612,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : JEAN-JACQUES URVOAS, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p265-t409 pages=265 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 266 |
-| Objectifs et indicateurs de performance | 268 |
-| Présentation des crédits et des dépenses fiscales | 270 |
-| Justification au premier euro | 273 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 266
+- Objectifs et indicateurs de performance — p. 268
+- Présentation des crédits et des dépenses fiscales — p. 270
+- Justification au premier euro — p. 273
+<!-- /sommaire -->
 
 <!-- p. 266 -->
 <!-- entete-page: 266 Conseil supérieur de la magistrature Programme n° 335 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

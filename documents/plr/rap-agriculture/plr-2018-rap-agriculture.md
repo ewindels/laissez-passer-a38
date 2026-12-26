@@ -424,17 +424,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
 
-<!-- tableau id=p017-t341 pages=17 -->
 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 42 |
-| Opérateurs | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 42
+- Opérateurs — p. 79
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -4754,17 +4752,15 @@ L'effectif total au 31 décembre 2018 est de 8 987 ETPT et se décompose en :
 
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-<!-- tableau id=p119-t331 pages=119 -->
 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 123 |
-| Présentation des crédits et des dépenses fiscales | 130 |
-| Justification au premier euro | 136 |
-| Opérateurs | 172 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 123
+- Présentation des crédits et des dépenses fiscales — p. 130
+- Justification au premier euro — p. 136
+- Opérateurs — p. 172
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -6885,17 +6881,15 @@ Pour la première année de mise en œuvre du modèle économique sur les produi
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
-<!-- tableau id=p181-t331 pages=181 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 184 |
-| Présentation des crédits et des dépenses fiscales | 191 |
-| Justification au premier euro | 196 |
-| Opérateurs | 223 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 184
+- Présentation des crédits et des dépenses fiscales — p. 191
+- Justification au premier euro — p. 196
+- Opérateurs — p. 223
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Conduite et pilotage des politiques de l'agriculture Programme n° 215 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

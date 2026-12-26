@@ -182,17 +182,15 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p013-t224 pages=13 -->
 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Présentation du programme et des actions | 19 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Présentation du programme et des actions — p. 19
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -599,17 +597,15 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p029-t224 pages=29 -->
 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Présentation du programme et des actions | 34 |
-| Objectifs et indicateurs de performance | 38 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Présentation du programme et des actions — p. 34
+- Objectifs et indicateurs de performance — p. 38
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

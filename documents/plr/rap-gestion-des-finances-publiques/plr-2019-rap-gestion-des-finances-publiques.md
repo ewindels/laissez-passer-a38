@@ -554,14 +554,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
-<!-- tableau id=p021-t404 pages=21 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3603,14 +3601,12 @@ Dans le cadre de la convention financière du 2 juillet 2018 régissant les rela
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-<!-- tableau id=p089-t404 pages=89 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits | 101 |
-| Justification au premier euro | 107 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits — p. 101
+- Justification au premier euro — p. 107
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Conduite et pilotage des politiques économiques et financières Programme n° 218 BILAN STRATÉGIQUE PLR 2019 -->
@@ -5915,14 +5911,12 @@ Cette dépense a été imputée par erreur en catégorie 32 "subvention pour cha
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-<!-- tableau id=p143-t404 pages=143 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 145 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Justification au premier euro | 161 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 145
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Justification au premier euro — p. 161
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Facilitation et sécurisation des échanges Programme n° 302 BILAN STRATÉGIQUE PLR 2019 -->
@@ -7880,15 +7874,13 @@ A contrario, la prime de sécurisation, déjà en forte augmentation en 2018, co
 
 ### FONCTION PUBLIQUE
 
-<!-- tableau id=p189-t404 pages=189 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 190 |
-| Objectifs et indicateurs de performance | 194 |
-| Présentation des crédits | 199 |
-| Justification au premier euro | 204 |
-| Opérateurs | 221 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 190
+- Objectifs et indicateurs de performance — p. 194
+- Présentation des crédits — p. 199
+- Justification au premier euro — p. 204
+- Opérateurs — p. 221
+<!-- /sommaire -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Fonction publique Programme n° 148 BILAN STRATÉGIQUE PLR 2019 -->

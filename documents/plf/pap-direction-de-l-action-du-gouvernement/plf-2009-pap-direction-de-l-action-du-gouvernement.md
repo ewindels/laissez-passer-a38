@@ -2770,14 +2770,12 @@ Il convient en outre de souligner que les crédits de transfert provenant du SGD
 
 #### PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p083-t225 pages=83 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Présentation des crédits et des dépenses fiscales | 86 |
-| Présentation du programme et des actions | 89 |
-| Justification au premier euro | 92 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 86
+- Présentation du programme et des actions — p. 89
+- Justification au premier euro — p. 92
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Présidence française de l’Union européenne Programme n° 306 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

@@ -98,16 +98,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PENSIONS
 
-<!-- tableau id=p007-t391 pages=7 -->
 PENSIONS
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 9 |
-| Équilibre du compte et évaluation des recettes | 16 |
-| Récapitulation des crédits | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 9
+- Équilibre du compte et évaluation des recettes — p. 16
+- Récapitulation des crédits — p. 25
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -777,14 +775,12 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p029-t450 pages=29 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 34 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1458,14 +1454,12 @@ La charge liée aux allocations temporaires d’invalidité (ATI) est estimée e
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p051-t450 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

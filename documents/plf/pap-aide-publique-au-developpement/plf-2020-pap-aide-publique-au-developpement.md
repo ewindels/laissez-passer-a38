@@ -265,14 +265,12 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1526,14 +1524,12 @@ Comme lors de chaque cycle de reconstitution, pour la quinzième reconstitution 
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p055-t450 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 72 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

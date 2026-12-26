@@ -330,17 +330,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p015-t370 pages=15 -->
 INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 34 |
-| Analyse des coûts du programme et des actions | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 34
+- Analyse des coûts du programme et des actions — p. 56
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Intervention des services opérationnels Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1953,17 +1951,15 @@ Les coûts complets sont construits à partir des données de la comptabilité g
 
 ### COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p061-t370 pages=61 -->
 COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Justification au premier euro | 75 |
-| Analyse des coûts du programme et des actions | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 75
+- Analyse des coûts du programme et des actions — p. 88
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Coordination des moyens de secours Programme n° 128 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

@@ -269,16 +269,14 @@ L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer
 
 ### RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS
 
-<!-- tableau id=p013-t331 pages=13 -->
 RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -676,16 +674,14 @@ L'ensemble des dépenses de cette action contribue au Grand plan d'investissemen
 
 ### FONDS POUR LA TRANSFORMATION DE L'ACTION PUBLIQUE
 
-<!-- tableau id=p025-t331 pages=25 -->
 FONDS POUR LA TRANSFORMATION DE L'ACTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Fonds pour la transformation de l'action publique Programme n° 349 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

@@ -393,16 +393,14 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ### CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
-<!-- tableau id=p015-t331 pages=15 -->
 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Conseil d'État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1633,16 +1631,14 @@ En 2018, 476 ETPT ont été affectés à cette action, dont 1 membre du Conseil 
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
 
-<!-- tableau id=p049-t331 pages=49 -->
 CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 51 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 51
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 58
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2442,16 +2438,14 @@ Les dépenses de communication sont prépondérantes dans cette action (85%), à
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
-<!-- tableau id=p069-t331 pages=69 -->
 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Justification au premier euro | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Justification au premier euro — p. 85
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3925,16 +3919,14 @@ Les dépenses d'intervention du programme 164, totalisant 0,04 M€, corresponde
 
 ### HAUT CONSEIL DES FINANCES PUBLIQUES
 
-<!-- tableau id=p107-t331 pages=107 -->
 HAUT CONSEIL DES FINANCES PUBLIQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 109 |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Justification au premier euro | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 109
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Justification au premier euro — p. 114
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Haut Conseil des finances publiques Programme n° 340 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

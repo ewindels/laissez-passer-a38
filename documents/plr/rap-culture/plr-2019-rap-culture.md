@@ -440,15 +440,13 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ### PATRIMOINES
 
-<!-- tableau id=p019-t404 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 45 |
-| Opérateurs | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 45
+- Opérateurs — p. 79
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Patrimoines Programme n° 175 BILAN STRATÉGIQUE PLR 2019 -->
@@ -6726,15 +6724,13 @@ L’écart entre la prévision des emplois rémunérés par l’État (28 ETPT) 
 
 ### CRÉATION
 
-<!-- tableau id=p167-t404 pages=167 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 168 |
-| Objectifs et indicateurs de performance | 171 |
-| Présentation des crédits et des dépenses fiscales | 178 |
-| Justification au premier euro | 184 |
-| Opérateurs | 211 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 168
+- Objectifs et indicateurs de performance — p. 171
+- Présentation des crédits et des dépenses fiscales — p. 178
+- Justification au premier euro — p. 184
+- Opérateurs — p. 211
+<!-- /sommaire -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Création Programme n° 131 BILAN STRATÉGIQUE PLR 2019 -->
@@ -10526,15 +10522,13 @@ Il rémunère par ailleurs 22 emplois hors plafond correspondant à des CDD d’
 
 ### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
-<!-- tableau id=p259-t404 pages=259 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 260 |
-| Objectifs et indicateurs de performance | 268 |
-| Présentation des crédits | 276 |
-| Justification au premier euro | 283 |
-| Opérateurs | 332 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 260
+- Objectifs et indicateurs de performance — p. 268
+- Présentation des crédits — p. 276
+- Justification au premier euro — p. 283
+- Opérateurs — p. 332
+<!-- /sommaire -->
 
 <!-- p. 260 -->
 <!-- entete-page: 260 Transmission des savoirs et démocratisation de la culture Programme n° 224 BILAN STRATÉGIQUE PLR 2019 -->

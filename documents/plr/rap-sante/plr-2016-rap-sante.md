@@ -413,17 +413,15 @@ Le programme 204 comprend 477 M€ de dépenses et 469 M€ de coûts, soit un �
 
 ### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-<!-- tableau id=p019-t331 pages=19 -->
 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 41 |
-| Opérateurs | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 41
+- Opérateurs — p. 64
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4049,16 +4047,14 @@ L’exécution porte sur la période allant du 1er janvier au 30 avril.
 
 ### PROTECTION MALADIE
 
-<!-- tableau id=p107-t331 pages=107 -->
 PROTECTION MALADIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 110 |
-| Présentation des crédits et des dépenses fiscales | 113 |
-| Justification au premier euro | 118 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 110
+- Présentation des crédits et des dépenses fiscales — p. 113
+- Justification au premier euro — p. 118
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

@@ -306,16 +306,14 @@ Indicateur MRC.2.2 : Volumes financiers relatifs consacrés à la péréquation 
 
 ### CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
-<!-- tableau id=p015-t331 pages=15 -->
 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1376,16 +1374,14 @@ Les montants qui se trouvent enregistrés dans cette action résultent d'erreurs
 
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
-<!-- tableau id=p047-t331 pages=47 -->
 CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 49 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

@@ -226,16 +226,14 @@ Contribution de solidarité territoriale : Le taux de la contribution de solidar
 
 ### EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p015-t382 pages=15 -->
 EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -629,16 +627,14 @@ La différence de près de 13 M€ entre les crédits prévus en LFI 2013 et ceu
 
 ### MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p029-t382 pages=29 -->
 MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

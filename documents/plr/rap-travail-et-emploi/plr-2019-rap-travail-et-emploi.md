@@ -477,15 +477,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ACCÈS ET RETOUR À L'EMPLOI
 
-<!-- tableau id=p019-t404 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 40 |
-| Opérateurs | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 40
+- Opérateurs — p. 68
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Accès et retour à l'emploi Programme n° 102 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2931,15 +2929,13 @@ Concernant les emplois hors plafonds, leur nombre prévisionnel n’avait pas é
 
 ### ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
-<!-- tableau id=p079-t404 pages=79 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 86 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 105 |
-| Opérateurs | 141 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 105
+- Opérateurs — p. 141
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 BILAN STRATÉGIQUE PLR 2019 -->
@@ -5841,15 +5837,13 @@ La réalisation 2019 s’établit à 59 ETPT soit une sous-consommation de 11 ET
 
 ### AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
-<!-- tableau id=p151-t404 pages=151 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 156 |
-| Présentation des crédits et des dépenses fiscales | 163 |
-| Justification au premier euro | 169 |
-| Opérateurs | 182 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 156
+- Présentation des crédits et des dépenses fiscales — p. 163
+- Justification au premier euro — p. 169
+- Opérateurs — p. 182
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 BILAN STRATÉGIQUE PLR 2019 -->
@@ -7247,15 +7241,13 @@ La consommation des emplois sous plafond s’élève à 69 ETPT en 2019, contre 
 
 ### CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
-<!-- tableau id=p189-t404 pages=189 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 190 |
-| Objectifs et indicateurs de performance | 192 |
-| Présentation des crédits | 200 |
-| Justification au premier euro | 207 |
-| Opérateurs | 242 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 190
+- Objectifs et indicateurs de performance — p. 192
+- Présentation des crédits — p. 200
+- Justification au premier euro — p. 207
+- Opérateurs — p. 242
+<!-- /sommaire -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 BILAN STRATÉGIQUE PLR 2019 -->

@@ -132,15 +132,13 @@ Récapitulation des crédits 8
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p011-t237 pages=11 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 12 |
-| Présentation des crédits et des dépenses fiscales | 13 |
-| Présentation du programme et des actions | 16 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 12
+- Présentation des crédits et des dépenses fiscales — p. 13
+- Présentation du programme et des actions — p. 16
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -764,15 +762,13 @@ Ce poste est constitué des dégrèvements, remboursements et rectifications sui
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p035-t237 pages=35 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Présentation du programme et des actions | 40 |
-| Objectifs et indicateurs de performance | 46 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Présentation du programme et des actions — p. 40
+- Objectifs et indicateurs de performance — p. 46
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

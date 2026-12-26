@@ -248,17 +248,15 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 
 ### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t357 pages=13 -->
 CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-| Analyse des coûts du programme et des actions | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+- Analyse des coûts du programme et des actions — p. 41
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -1387,17 +1385,15 @@ Dans la continuité des années précédentes, les coûts de soutien représente
 
 ### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p043-t357 pages=43 -->
 APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 49 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 57 |
-| Analyse des coûts du programme et des actions | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 57
+- Analyse des coûts du programme et des actions — p. 70
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -2349,17 +2345,15 @@ Les coûts de soutien représentent une part quasi-nulle (0,10% des crédits) da
 
 ### ÉPARGNE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p073-t357 pages=73 -->
 ÉPARGNE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 76 |
-| Présentation des crédits et des dépenses fiscales | 80 |
-| Justification au premier euro | 88 |
-| Analyse des coûts du programme et des actions | 100 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 80
+- Justification au premier euro — p. 88
+- Analyse des coûts du programme et des actions — p. 100
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Épargne Programme n° 145 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -3340,15 +3334,13 @@ Les fonctions soutien ne représentent qu’une part négligeable (0,009%) du mo
 
 ### MAJORATION DE RENTES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p103-t357 pages=103 -->
 MAJORATION DE RENTES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 104 |
-| Présentation des crédits et des dépenses fiscales | 105 |
-| Justification au premier euro | 108 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 104
+- Présentation des crédits et des dépenses fiscales — p. 105
+- Justification au premier euro — p. 108
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -3591,14 +3583,12 @@ L’État prend en charge une partie du coût des majorations légales de rentes
 
 ### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p113-t383 pages=113 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 114 |
-| Objectifs et indicateurs de performance | 118 |
-| Présentation des crédits et des dépenses fiscales | 119 |
-| Justification au premier euro | 122 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 114
+- Objectifs et indicateurs de performance — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 119
+- Justification au premier euro — p. 122
+<!-- /sommaire -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

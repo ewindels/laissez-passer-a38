@@ -181,15 +181,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ETAT
 
-<!-- tableau id=p013-t224 pages=13 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Rappel de la présentation du programme | 23 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Rappel de la présentation du programme — p. 23
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -928,15 +926,13 @@ L’autorisation d’engagement de l’action 05 du programme 2009 inscrite en L
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p039-t224 pages=39 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Rappel de la présentation du programme | 45 |
-| Objectifs et indicateurs de performance | 48 |
-| Justification au premier euro | 49 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Rappel de la présentation du programme — p. 45
+- Objectifs et indicateurs de performance — p. 48
+- Justification au premier euro — p. 49
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

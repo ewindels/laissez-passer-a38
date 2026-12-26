@@ -103,15 +103,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -419,16 +417,14 @@ L’analyse par programme fournit les enseignements suivants :
 
 ### PRESSE ET MÉDIAS
 
-<!-- tableau id=p021-t331 pages=21 -->
 PRESSE ET MÉDIAS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Presse et médias Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1897,17 +1893,15 @@ Pour l’exercice 2017, l’activité de la société a pu se poursuivre jusqu�
 
 ### LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p061-t331 pages=61 -->
 LIVRE ET INDUSTRIES CULTURELLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 71 |
-| Justification au premier euro | 77 |
-| Opérateurs | 89 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 71
+- Justification au premier euro — p. 77
+- Opérateurs — p. 89
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

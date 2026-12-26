@@ -4536,17 +4536,15 @@ L’examen des données du programme, automatiquement intégrées dans le module
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p131-t382 pages=131 -->
 STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 140 |
-| Justification au premier euro | 147 |
-| Analyse des coûts du programme et des actions | 165 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 140
+- Justification au premier euro — p. 147
+- Analyse des coûts du programme et des actions — p. 165
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -5946,17 +5944,15 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p169-t382 pages=169 -->
 STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 173 |
-| Présentation des crédits et des dépenses fiscales | 180 |
-| Justification au premier euro | 187 |
-| Analyse des coûts du programme et des actions | 204 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 173
+- Présentation des crédits et des dépenses fiscales — p. 180
+- Justification au premier euro — p. 187
+- Analyse des coûts du programme et des actions — p. 204
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

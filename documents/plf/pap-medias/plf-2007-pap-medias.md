@@ -143,17 +143,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## PRESSE MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-<!-- tableau id=p013-t184 pages=13 -->
 PRESSE MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 16 |
-| Présentation du programme et des actions | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 16
+- Présentation du programme et des actions — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Presse Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

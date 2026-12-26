@@ -236,15 +236,13 @@ en 2006
 
 ## DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p017-t200 pages=17 -->
 DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2006 -->

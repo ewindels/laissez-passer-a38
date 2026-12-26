@@ -111,15 +111,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### POLITIQUE DES TERRITOIRES
 
-<!-- tableau id=p007-t331 pages=7 -->
 POLITIQUE DES TERRITOIRES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 14 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 14
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -586,17 +584,15 @@ En conséquence, pour la mission « Politique des territoires », les coûts son
 
 ### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p023-t331 pages=23 -->
 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 43 |
-| Opérateurs | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 43
+- Opérateurs — p. 69
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2299,16 +2295,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-<!-- tableau id=p073-t331 pages=73 -->
 INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 76 |
-| Présentation des crédits et des dépenses fiscales | 82 |
-| Justification au premier euro | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 82
+- Justification au premier euro — p. 87
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Interventions territoriales de l'État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3403,17 +3397,15 @@ S’agissant des aides sociales aux pêcheurs impactés par la population, la do
 
 ### POLITIQUE DE LA VILLE
 
-<!-- tableau id=p103-t331 pages=103 -->
 POLITIQUE DE LA VILLE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 112 |
-| Justification au premier euro | 120 |
-| Opérateurs | 142 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 112
+- Justification au premier euro — p. 120
+- Opérateurs — p. 142
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

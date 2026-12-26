@@ -3385,17 +3385,15 @@ L’écart entre les crédits directs et les crédits complets s’élève à -0
 
 ### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p101-t357 pages=101 -->
 PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 104 |
-| Présentation des crédits et des dépenses fiscales | 127 |
-| Justification au premier euro | 130 |
-| Analyse des coûts du programme et des actions | 151 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 104
+- Présentation des crédits et des dépenses fiscales — p. 127
+- Justification au premier euro — p. 130
+- Analyse des coûts du programme et des actions — p. 151
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -5230,17 +5228,15 @@ L’écart entre les crédits directs et les crédits complets s’élève à 2,
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p155-t357 pages=155 -->
 MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 158 |
-| Présentation des crédits et des dépenses fiscales | 162 |
-| Justification au premier euro | 165 |
-| Analyse des coûts du programme et des actions | 178 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 158
+- Présentation des crédits et des dépenses fiscales — p. 162
+- Justification au premier euro — p. 165
+- Analyse des coûts du programme et des actions — p. 178
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

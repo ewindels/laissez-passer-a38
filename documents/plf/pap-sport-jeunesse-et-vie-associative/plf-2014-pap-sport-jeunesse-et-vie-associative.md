@@ -3835,15 +3835,13 @@ L’écart de + 52,2 % entre les crédits directs et les crédits complets du pr
 
 ### PROJETS INNOVANTS EN FAVEUR DE LA JEUNESSE MINISTRE CONCERNÉE : VALÉRIE FOURNEYRON, MINISTRE DES SPORTS, DE LA JEUNESSE, DE L’ÉDUCATION POPULAIRE ET DE LA VIE ASSOCIATIVE
 
-<!-- tableau id=p119-t395 pages=119 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 122 |
-| Présentation des crédits et des dépenses fiscales | 124 |
-| Justification au premier euro | 126 |
-| Opérateurs | 129 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 122
+- Présentation des crédits et des dépenses fiscales — p. 124
+- Justification au premier euro — p. 126
+- Opérateurs — p. 129
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Projets innovants en faveur de la jeunesse Programme n° 411 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

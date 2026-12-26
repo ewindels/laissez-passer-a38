@@ -199,15 +199,13 @@ Les recettes perçues par le CAS augmentent sensiblement à compter du 1er janvi
 
 ### RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L’APPRENTISSAGE MINISTRE CONCERNÉ : FRANCOIS REBSAMEN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p013-t369 pages=13 -->
 RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L’APPRENTISSAGE MINISTRE CONCERNÉ : FRANCOIS REBSAMEN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l’apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -437,16 +435,14 @@ Les recettes perçues par le CAS augmentent sensiblement à compter du 1er janvi
 
 ### MINISTRE CONCERNÉ : FRANCOIS REBSAMEN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p023-t379 pages=23 -->
 MINISTRE CONCERNÉ : FRANCOIS REBSAMEN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage Programme n° 790 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

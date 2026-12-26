@@ -503,16 +503,14 @@ L’écart entre la budgétisation et l’exécution s’explique par le caract�
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
-<!-- tableau id=p023-t331 pages=23 -->
 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1025,15 +1023,13 @@ Aucune structure financière adéquate n’ayant été rendue opérationnelle po
 
 ### PRÊTS À LA SOCIÉTÉ CONCESSIONNAIRE DE LA LIAISON EXPRESS ENTRE PARIS ET L'AÉROPORT PARIS-CHARLES DE GAULLE
 
-<!-- tableau id=p043-t341 pages=43 -->
 PRÊTS À LA SOCIÉTÉ CONCESSIONNAIRE DE LA LIAISON EXPRESS ENTRE PARIS ET L'AÉROPORT PARIS-CHARLES DE GAULLE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

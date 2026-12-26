@@ -1476,15 +1476,13 @@ Les coûts directs du programme comprennent des charges de personnel et de fonct
 
 ### CONSEIL ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-<!-- tableau id=p049-t213 pages=49 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 50 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Rappel de la présentation du programme | 57 |
-| Objectifs et indicateurs de performance | 59 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Rappel de la présentation du programme — p. 57
+- Objectifs et indicateurs de performance — p. 59
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Conseil économique et social Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->

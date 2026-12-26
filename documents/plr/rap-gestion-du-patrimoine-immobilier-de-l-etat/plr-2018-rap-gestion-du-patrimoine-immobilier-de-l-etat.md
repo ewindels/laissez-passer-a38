@@ -355,13 +355,11 @@ Les montants encaissés en 2018 sur le CAS, provenant des produits de cessions d
 
 ### CONTRIBUTION DES CESSIONS IMMOBILIÈRES AU DÉSENDETTEMENT DE L'ÉTAT
 
-<!-- tableau id=p017-t344 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -582,16 +580,14 @@ ACTION N° 01 Contribution au désendettement de l'État
 
 ### OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
-<!-- tableau id=p027-t331 pages=27 -->
 OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

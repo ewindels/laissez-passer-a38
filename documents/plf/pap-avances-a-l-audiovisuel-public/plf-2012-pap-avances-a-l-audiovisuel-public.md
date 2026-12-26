@@ -240,17 +240,15 @@ Des ressources additionnelles à destination des organismes de l’audiovisuel s
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p013-t224 pages=13 -->
 FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Présentation du programme et des actions | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Présentation du programme et des actions — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -895,17 +893,15 @@ Au total, la dotation publique globale de France Télévisions pour l’année 2
 
 ### ARTE FRANCE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p035-t224 pages=35 -->
 ARTE FRANCE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Présentation du programme et des actions | 41 |
-| Objectifs et indicateurs de performance | 44 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Présentation du programme et des actions — p. 41
+- Objectifs et indicateurs de performance — p. 44
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -1479,17 +1475,15 @@ Pour l’année 2012, le budget présenté est celui qui figure dans le projet d
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p055-t224 pages=55 -->
 RADIO FRANCE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Présentation du programme et des actions | 62 |
-| Objectifs et indicateurs de performance | 65 |
-| Justification au premier euro | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Présentation du programme et des actions — p. 62
+- Objectifs et indicateurs de performance — p. 65
+- Justification au premier euro — p. 71
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -2125,16 +2119,14 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p077-t224 pages=77 -->
 CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Présentation du programme et des actions | 82 |
-| Justification au premier euro | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Présentation du programme et des actions — p. 82
+- Justification au premier euro — p. 86
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -2541,17 +2533,15 @@ Finalement, le résultat net de l'exercice est prévu à 0,1 M€.
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p093-t224 pages=93 -->
 INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Présentation du programme et des actions | 100 |
-| Objectifs et indicateurs de performance | 104 |
-| Justification au premier euro | 108 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Présentation du programme et des actions — p. 100
+- Objectifs et indicateurs de performance — p. 104
+- Justification au premier euro — p. 108
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Institut national de l’audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

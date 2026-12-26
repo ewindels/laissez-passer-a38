@@ -348,14 +348,12 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1040,14 +1038,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p035-t450 pages=35 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Valorisation de la recherche Programme n° 422 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1650,14 +1646,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p055-t450 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 58 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 64
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

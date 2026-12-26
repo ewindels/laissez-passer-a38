@@ -2975,14 +2975,12 @@ L'écart avant déversement entre les dépenses constatées en 2009 et les coût
 
 ### PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p089-t212 pages=89 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Présentation des crédits et des dépenses fiscales | 92 |
-| Rappel de la présentation du programme | 96 |
-| Justification au premier euro | 98 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Présentation des crédits et des dépenses fiscales — p. 92
+- Rappel de la présentation du programme — p. 96
+- Justification au premier euro — p. 98
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Présidence française de l’Union européenne Programme n° 306 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

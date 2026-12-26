@@ -1931,15 +1931,13 @@ Les coûts directs du programme 312 « Soutien à l’expression radiophonique l
 
 #### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p073-t212 pages=73 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Présentation des crédits et des dépenses fiscales | 75 |
-| Rappel de la présentation du programme | 80 |
-| Objectifs et indicateurs de performance | 82 |
-| Justification au premier euro | 84 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 75
+- Rappel de la présentation du programme — p. 80
+- Objectifs et indicateurs de performance — p. 82
+- Justification au premier euro — p. 84
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Contribution au financement de l’audiovisuel Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -2425,17 +2423,15 @@ La dotation de 40 M€  en 2010 pour l’action « Passage à la télévision to
 
 #### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p089-t199 pages=89 -->
 ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Présentation des crédits et des dépenses fiscales | 92 |
-| Rappel de la présentation du programme | 96 |
-| Objectifs et indicateurs de performance | 99 |
-| Justification au premier euro | 108 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Présentation des crédits et des dépenses fiscales — p. 92
+- Rappel de la présentation du programme — p. 96
+- Objectifs et indicateurs de performance — p. 99
+- Justification au premier euro — p. 108
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

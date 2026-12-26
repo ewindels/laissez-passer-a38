@@ -399,17 +399,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p019-t370 pages=19 -->
 CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 37 |
-| Analyse des coûts du programme et des actions | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 37
+- Analyse des coûts du programme et des actions — p. 55
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Conseil d’État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1845,16 +1843,14 @@ Les dotations aux provisions d’un montant de 6 039 619 € en 2012 concernaien
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p061-t370 pages=61 -->
 CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 65 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 65
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -2784,17 +2780,15 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p083-t370 pages=83 -->
 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 87 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 101 |
-| Analyse des coûts du programme et des actions | 122 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 87
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 101
+- Analyse des coûts du programme et des actions — p. 122
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -4375,15 +4369,13 @@ Après déversement interne et externe, les coûts complets 2013 par action de p
 
 ### HAUT CONSEIL DES FINANCES PUBLIQUES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p129-t370 pages=129 -->
 HAUT CONSEIL DES FINANCES PUBLIQUES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 130 |
-| Présentation des crédits et des dépenses fiscales | 131 |
-| Justification au premier euro | 134 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 130
+- Présentation des crédits et des dépenses fiscales — p. 131
+- Justification au premier euro — p. 134
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Haut Conseil des finances publiques Programme n° 340 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

@@ -5588,17 +5588,15 @@ Les déversements reçus par le programme 205 représentent 91 % de ses crédits
 
 ### MÉTÉOROLOGIE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p153-t369 pages=153 -->
 MÉTÉOROLOGIE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 157 |
-| Présentation des crédits et des dépenses fiscales | 164 |
-| Justification au premier euro | 167 |
-| Opérateurs | 173 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 157
+- Présentation des crédits et des dépenses fiscales — p. 164
+- Justification au premier euro — p. 167
+- Opérateurs — p. 173
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -8956,17 +8954,15 @@ Le programme 113 recevant des déversements extérieurs et externes d’un monta
 
 ### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p259-t369 pages=259 -->
 INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 260 |
-| Objectifs et indicateurs de performance | 262 |
-| Présentation des crédits et des dépenses fiscales | 270 |
-| Justification au premier euro | 273 |
-| Opérateurs | 281 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 260
+- Objectifs et indicateurs de performance — p. 262
+- Présentation des crédits et des dépenses fiscales — p. 270
+- Justification au premier euro — p. 273
+- Opérateurs — p. 281
+<!-- /sommaire -->
 
 <!-- p. 260 -->
 <!-- entete-page: 260 Information géographique et cartographique Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -17447,17 +17443,15 @@ S’agissant d’un programme de soutien, les écarts entre les crédits directs
 
 ### INNOVATION POUR LA TRANSITION ÉCOLOGIQUE ET ÉNERGÉTIQUE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L'ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L'ÉNERGIE
 
-<!-- tableau id=p505-t382 pages=505 -->
 INNOVATION POUR LA TRANSITION ÉCOLOGIQUE ET ÉNERGÉTIQUE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L'ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L'ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 506 |
-| Objectifs et indicateurs de performance | 509 |
-| Présentation des crédits et des dépenses fiscales | 511 |
-| Justification au premier euro | 513 |
-| Opérateurs | 515 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 506
+- Objectifs et indicateurs de performance — p. 509
+- Présentation des crédits et des dépenses fiscales — p. 511
+- Justification au premier euro — p. 513
+- Opérateurs — p. 515
+<!-- /sommaire -->
 
 <!-- p. 506 -->
 <!-- entete-page: 506 Innovation pour la transition écologique et énergétique Programme n° 403 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -17788,17 +17782,15 @@ En ce qui concerne les démonstrateurs de la transition énergétique et écolog
 
 ### PROJETS INDUSTRIELS POUR LA TRANSITION ÉCOLOGIQUE ET ÉNERGÉTIQUE MINISTRE CONCERNÉ : PHLIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DEVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p517-t383 pages=517 -->
 PROJETS INDUSTRIELS POUR LA TRANSITION ÉCOLOGIQUE ET ÉNERGÉTIQUE MINISTRE CONCERNÉ : PHLIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DEVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 518 |
-| Objectifs et indicateurs de performance | 519 |
-| Présentation des crédits et des dépenses fiscales | 521 |
-| Justification au premier euro | 523 |
-| Opérateurs | 525 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 518
+- Objectifs et indicateurs de performance — p. 519
+- Présentation des crédits et des dépenses fiscales — p. 521
+- Justification au premier euro — p. 523
+- Opérateurs — p. 525
+<!-- /sommaire -->
 
 <!-- p. 518 -->
 <!-- entete-page: 518 Projets industriels pour la transition écologique et énergétique Programme n° 404 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -18089,15 +18081,13 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 
 ### VILLE ET TERRITOIRES DURABLES MINISTRES CONCERNÉS : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITE DES TERRITOIRES ET DU LOGEMENT FRANÇOIS LAMY, MINISTRE DELEGUE AUPRÈS DE LA MINISTRE DE L’ÉGALITE DES TERRITOIRES ET DU LOGEMENT
 
-<!-- tableau id=p527-t408 pages=527 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 528 |
-| Objectifs et indicateurs de performance | 531 |
-| Présentation des crédits et des dépenses fiscales | 534 |
-| Justification au premier euro | 536 |
-| Opérateurs | 538 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 528
+- Objectifs et indicateurs de performance — p. 531
+- Présentation des crédits et des dépenses fiscales — p. 534
+- Justification au premier euro — p. 536
+- Opérateurs — p. 538
+<!-- /sommaire -->
 
 <!-- p. 528 -->
 <!-- entete-page: 528 Ville et territoires durables Programme n° 414 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

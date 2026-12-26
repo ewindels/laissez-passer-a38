@@ -308,16 +308,14 @@ Depuis 2007, cette politique de rationalisation et de réorganisation s’est tr
 
 ### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p017-t212 pages=17 -->
 CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Présentation du programme et des actions | 22 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Présentation du programme et des actions — p. 22
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -542,16 +540,14 @@ A ce stade des évaluations, il est fixé à 15 % du montant des produits des ce
 
 ### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p029-t212 pages=29 -->
 CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Présentation du programme et des actions | 36 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Présentation du programme et des actions — p. 36
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

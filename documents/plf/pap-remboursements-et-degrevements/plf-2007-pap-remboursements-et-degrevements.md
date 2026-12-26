@@ -131,17 +131,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p013-t194 pages=13 -->
 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 15 |
-| Présentation du programme et des actions | 21 |
-| Objectifs et indicateurs de performance | 26 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 15
+- Présentation du programme et des actions — p. 21
+- Objectifs et indicateurs de performance — p. 26
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -786,17 +784,15 @@ Elle enregistre, par ailleurs, les remboursements et dégrèvements ordonnancés
 
 ## REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p037-t194 pages=37 -->
 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 39 |
-| Présentation du programme et des actions | 42 |
-| Objectifs et indicateurs de performance | 49 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 39
+- Présentation du programme et des actions — p. 42
+- Objectifs et indicateurs de performance — p. 49
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

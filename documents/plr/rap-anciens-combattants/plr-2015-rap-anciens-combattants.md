@@ -102,15 +102,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-<!-- tableau id=p007-t331 pages=7 -->
 ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 10 |
-| Analyse des coûts | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+- Analyse des coûts — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -440,16 +438,14 @@ L’écart entre dépenses directes et coûts directs sur le seul programme 158 
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p019-t357 pages=19 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1286,17 +1282,15 @@ SYNTHÈSE ACTION 02
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p041-t357 pages=41 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Objectifs et indicateurs de performance | 44 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 57 |
-| Opérateurs | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Objectifs et indicateurs de performance — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 57
+- Opérateurs — p. 81
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3190,16 +3184,14 @@ Les effectifs hors plafond et l’essentiel des contrats aidés correspondent au
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p089-t367 pages=89 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 91 |
-| Présentation des crédits et des dépenses fiscales | 92 |
-| Justification au premier euro | 97 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 91
+- Présentation des crédits et des dépenses fiscales — p. 92
+- Justification au premier euro — p. 97
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

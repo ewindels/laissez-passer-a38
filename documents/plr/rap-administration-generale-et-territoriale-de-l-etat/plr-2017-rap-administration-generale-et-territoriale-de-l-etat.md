@@ -111,15 +111,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -584,17 +582,15 @@ Pour le programme 307, les facteurs expliquant la différence de 9,7 M€ entre 
 
 ### ADMINISTRATION TERRITORIALE
 
-<!-- tableau id=p021-t331 pages=21 -->
 ADMINISTRATION TERRITORIALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 38 |
-| Opérateurs | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 38
+- Opérateurs — p. 59
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -2645,16 +2641,14 @@ CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-<!-- tableau id=p069-t331 pages=69 -->
 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 74 |
-| Justification au premier euro | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 74
+- Justification au premier euro — p. 79
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3662,17 +3656,15 @@ L’écart avec la consommation affichée de 98 000 € en AE et 93 000 € en C
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
-<!-- tableau id=p095-t331 pages=95 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 100 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 113 |
-| Opérateurs | 140 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 100
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 113
+- Opérateurs — p. 140
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Conduite et pilotage des politiques de l'intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

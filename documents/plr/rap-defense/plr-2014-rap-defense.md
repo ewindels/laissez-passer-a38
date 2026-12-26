@@ -3713,17 +3713,15 @@ Le passage des dépenses directes aux coûts directs (- 26 M€) en 2014 s’exp
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p093-t357 pages=93 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits et des dépenses fiscales | 112 |
-| Justification au premier euro | 126 |
-| Analyse des coûts du programme et des actions | 210 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits et des dépenses fiscales — p. 112
+- Justification au premier euro — p. 126
+- Analyse des coûts du programme et des actions — p. 210
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -13849,17 +13847,15 @@ Le passage des dépenses directes aux coûts directs (-593 M€) en 2014 s’exp
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p349-t357 pages=349 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 350 |
-| Objectifs et indicateurs de performance | 353 |
-| Présentation des crédits et des dépenses fiscales | 359 |
-| Justification au premier euro | 375 |
-| Analyse des coûts du programme et des actions | 526 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 350
+- Objectifs et indicateurs de performance — p. 353
+- Présentation des crédits et des dépenses fiscales — p. 359
+- Justification au premier euro — p. 375
+- Analyse des coûts du programme et des actions — p. 526
+<!-- /sommaire -->
 
 <!-- p. 350 -->
 <!-- entete-page: 350 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -22836,16 +22832,14 @@ Le passage des dépenses directes aux coûts directs (- 2,3 Md€) en 2014 s’e
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p531-t357 pages=531 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 532 |
-| Objectifs et indicateurs de performance | 533 |
-| Présentation des crédits et des dépenses fiscales | 534 |
-| Justification au premier euro | 537 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 532
+- Objectifs et indicateurs de performance — p. 533
+- Présentation des crédits et des dépenses fiscales — p. 534
+- Justification au premier euro — p. 537
+<!-- /sommaire -->
 
 <!-- p. 532 -->
 <!-- entete-page: 532 Excellence technologique des industries de défense Programme n° 402 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

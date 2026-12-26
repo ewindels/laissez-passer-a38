@@ -371,16 +371,14 @@ Seule l’opération concernant la SIGUY était connue de l’APE au moment de l
 
 ### OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
-<!-- tableau id=p017-t331 pages=17 -->
 OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1060,16 +1058,14 @@ Ces opérations relèvent du périmètre APE.
 
 ### DÉSENDETTEMENT DE L'ÉTAT ET D'ÉTABLISSEMENTS PUBLICS DE L'ÉTAT
 
-<!-- tableau id=p035-t331 pages=35 -->
 DÉSENDETTEMENT DE L'ÉTAT ET D'ÉTABLISSEMENTS PUBLICS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 37 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 37
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

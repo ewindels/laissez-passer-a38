@@ -5316,15 +5316,13 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 #### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p167-t212 pages=167 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 168 |
-| Présentation des crédits et des dépenses fiscales | 170 |
-| Rappel de la présentation du programme | 177 |
-| Objectifs et indicateurs de performance | 179 |
-| Justification au premier euro | 184 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 168
+- Présentation des crédits et des dépenses fiscales — p. 170
+- Rappel de la présentation du programme — p. 177
+- Objectifs et indicateurs de performance — p. 179
+- Justification au premier euro — p. 184
+<!-- /sommaire -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Interventions territoriales de l’État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

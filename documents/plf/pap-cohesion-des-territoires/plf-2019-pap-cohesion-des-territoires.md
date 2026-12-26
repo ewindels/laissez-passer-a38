@@ -457,14 +457,12 @@ territoire par rapport à la moyenne nationale (du point de vue du citoyen)
 
 ### MINISTRE CONCERNÉ : JACQUES MÉZARD MINISTRE DE LA COHÉSION DES TERRITOIRES
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1259,14 +1257,12 @@ Onze régions, pourvues de fédérations locales, bénéficient de ces crédits.
 
 ### MINISTRE CONCERNÉ : JACQUES MÉZARD MINISTRE DE LA COHÉSION DES TERRITOIRES
 
-<!-- tableau id=p045-t409 pages=45 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 49 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Aide à l'accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1814,15 +1810,13 @@ Les crédits de cette action contribuent au financement de la GRL pour les contr
 
 ### MINISTRE CONCERNÉ : JACQUES MÉZARD MINISTRE DE LA COHÉSION DES TERRITOIRES
 
-<!-- tableau id=p065-t409 pages=65 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 66 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 85 |
-| Justification au premier euro | 95 |
-| Opérateurs | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 66
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 85
+- Justification au premier euro — p. 95
+- Opérateurs — p. 117
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -3673,14 +3667,12 @@ L’écart entre le montant LFI 2018 et le Compte Financier de l’opérateur pr
 
 ### MINISTRE CONCERNÉ : JACQUES MÉZARD MINISTRE DE LA COHÉSION DES TERRITOIRES
 
-<!-- tableau id=p129-t409 pages=129 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 130 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 141 |
-| Justification au premier euro | 147 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 130
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 141
+- Justification au premier euro — p. 147
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4983,14 +4975,12 @@ Les crédits d’intervention inscrits sur l’action 04 s’élèvent pour 2018
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p169-t409 pages=169 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 172 |
-| Présentation des crédits et des dépenses fiscales | 176 |
-| Justification au premier euro | 179 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 172
+- Présentation des crédits et des dépenses fiscales — p. 176
+- Justification au premier euro — p. 179
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Interventions territoriales de l'État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -5760,14 +5750,12 @@ Les travaux de valorisation des phares de Cap Bear et de l’Espiguette se pours
 
 ### MINISTRE CONCERNÉ : JACQUES MÉZARD MINISTRE DE LA COHÉSION DES TERRITOIRES
 
-<!-- tableau id=p191-t409 pages=191 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 192 |
-| Objectifs et indicateurs de performance | 196 |
-| Présentation des crédits et des dépenses fiscales | 201 |
-| Justification au premier euro | 207 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 192
+- Objectifs et indicateurs de performance — p. 196
+- Présentation des crédits et des dépenses fiscales — p. 201
+- Justification au premier euro — p. 207
+<!-- /sommaire -->
 
 <!-- p. 192 -->
 <!-- entete-page: 192 Politique de la ville Programme n° 147 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

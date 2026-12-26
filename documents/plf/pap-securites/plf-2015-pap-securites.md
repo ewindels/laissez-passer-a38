@@ -2457,17 +2457,15 @@ Ainsi, le montant total des crédits du programme « Police nationale », après
 
 ### GENDARMERIE NATIONALE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p075-t370 pages=75 -->
 GENDARMERIE NATIONALE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 80 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 100 |
-| Analyse des coûts du programme et des actions | 120 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 100
+- Analyse des coûts du programme et des actions — p. 120
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -4318,17 +4316,15 @@ Le montant total des crédits du programme « Gendarmerie nationale », après d
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p123-t370 pages=123 -->
 SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 124 |
-| Objectifs et indicateurs de performance | 126 |
-| Présentation des crédits et des dépenses fiscales | 130 |
-| Justification au premier euro | 133 |
-| Analyse des coûts du programme et des actions | 143 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 124
+- Objectifs et indicateurs de performance — p. 126
+- Présentation des crédits et des dépenses fiscales — p. 130
+- Justification au premier euro — p. 133
+- Analyse des coûts du programme et des actions — p. 143
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -5157,17 +5153,15 @@ Ainsi, le montant total des crédits du programme « Sécurité et éducation ro
 
 ### SÉCURITÉ CIVILE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p147-t370 pages=147 -->
 SÉCURITÉ CIVILE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 148 |
-| Objectifs et indicateurs de performance | 151 |
-| Présentation des crédits et des dépenses fiscales | 158 |
-| Justification au premier euro | 162 |
-| Analyse des coûts du programme et des actions | 184 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 148
+- Objectifs et indicateurs de performance — p. 151
+- Présentation des crédits et des dépenses fiscales — p. 158
+- Justification au premier euro — p. 162
+- Analyse des coûts du programme et des actions — p. 184
+<!-- /sommaire -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

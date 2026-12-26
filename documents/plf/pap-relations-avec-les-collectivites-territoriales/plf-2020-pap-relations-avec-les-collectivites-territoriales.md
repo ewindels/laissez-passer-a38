@@ -303,14 +303,12 @@ Indicateur : Pourcentage de projets bénéficiant d'un effet de levier optimis�
 
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p015-t469 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

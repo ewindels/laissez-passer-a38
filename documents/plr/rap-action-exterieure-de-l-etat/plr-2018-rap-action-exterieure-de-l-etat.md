@@ -461,16 +461,14 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-<!-- tableau id=p019-t331 pages=19 -->
 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3245,17 +3243,15 @@ Les dépenses indiquées ci-dessus concernent le dépôt de cautions relatives �
 
 ### DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
-<!-- tableau id=p091-t331 pages=91 -->
 DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 101 |
-| Présentation des crédits et des dépenses fiscales | 111 |
-| Justification au premier euro | 117 |
-| Opérateurs | 151 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 101
+- Présentation des crédits et des dépenses fiscales — p. 111
+- Justification au premier euro — p. 117
+- Opérateurs — p. 151
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -6425,16 +6421,14 @@ Si le plafond d’emplois n’a pas été entièrement consommé, cela tient à 
 
 ### FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
-<!-- tableau id=p171-t331 pages=171 -->
 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 172 |
-| Objectifs et indicateurs de performance | 174 |
-| Présentation des crédits et des dépenses fiscales | 177 |
-| Justification au premier euro | 182 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 172
+- Objectifs et indicateurs de performance — p. 174
+- Présentation des crédits et des dépenses fiscales — p. 177
+- Justification au premier euro — p. 182
+<!-- /sommaire -->
 
 <!-- p. 172 -->
 <!-- entete-page: 172 Français à l'étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

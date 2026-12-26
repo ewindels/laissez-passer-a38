@@ -443,15 +443,13 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 29 |
-| Opérateurs | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 29
+- Opérateurs — p. 55
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2149,15 +2147,13 @@ La demande formulée par l’Institut est de disposer de 20 ETPT pour son foncti
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p065-t450 pages=65 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 66 |
-| Objectifs et indicateurs de performance | 69 |
-| Présentation des crédits et des dépenses fiscales | 86 |
-| Justification au premier euro | 94 |
-| Opérateurs | 199 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 66
+- Objectifs et indicateurs de performance — p. 69
+- Présentation des crédits et des dépenses fiscales — p. 86
+- Justification au premier euro — p. 94
+- Opérateurs — p. 199
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Préparation et emploi des forces Programme n° 178 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -7293,15 +7289,13 @@ L’évolution du nombre de 5 ETPT du plafond d’emplois de l’opérateur est 
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p203-t450 pages=203 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 204 |
-| Objectifs et indicateurs de performance | 207 |
-| Présentation des crédits et des dépenses fiscales | 217 |
-| Justification au premier euro | 235 |
-| Opérateurs | 309 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 204
+- Objectifs et indicateurs de performance — p. 207
+- Présentation des crédits et des dépenses fiscales — p. 217
+- Justification au premier euro — p. 235
+- Opérateurs — p. 309
+<!-- /sommaire -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -11279,14 +11273,12 @@ Les 40 emplois hors plafond correspondent à personnels spécialisés dans les s
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p317-t450 pages=317 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 318 |
-| Objectifs et indicateurs de performance | 321 |
-| Présentation des crédits et des dépenses fiscales | 325 |
-| Justification au premier euro | 339 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 318
+- Objectifs et indicateurs de performance — p. 321
+- Présentation des crédits et des dépenses fiscales — p. 325
+- Justification au premier euro — p. 339
+<!-- /sommaire -->
 
 <!-- p. 318 -->
 <!-- entete-page: 318 Équipement des forces Programme n° 146 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

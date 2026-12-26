@@ -313,17 +313,15 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 
 ### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t382 pages=13 -->
 CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 29 |
-| Analyse des coûts du programme et des actions | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 29
+- Analyse des coûts du programme et des actions — p. 41
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1649,17 +1647,15 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 
 ### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p045-t382 pages=45 -->
 APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Justification au premier euro | 65 |
-| Analyse des coûts du programme et des actions | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Justification au premier euro — p. 65
+- Analyse des coûts du programme et des actions — p. 75
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -2678,17 +2674,15 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 
 ### ÉPARGNE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p079-t382 pages=79 -->
 ÉPARGNE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 82 |
-| Présentation des crédits et des dépenses fiscales | 86 |
-| Justification au premier euro | 96 |
-| Analyse des coûts du programme et des actions | 102 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 86
+- Justification au premier euro — p. 96
+- Analyse des coûts du programme et des actions — p. 102
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -3575,15 +3569,13 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 
 ### MAJORATION DE RENTES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p107-t382 pages=107 -->
 MAJORATION DE RENTES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 108 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 113 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 113
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -3925,16 +3917,14 @@ Une demande d’information est faite systématiquement chaque année auprès de
 
 ### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p117-t382 pages=117 -->
 DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 118 |
-| Objectifs et indicateurs de performance | 122 |
-| Présentation des crédits et des dépenses fiscales | 124 |
-| Justification au premier euro | 128 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 118
+- Objectifs et indicateurs de performance — p. 122
+- Présentation des crédits et des dépenses fiscales — p. 124
+- Justification au premier euro — p. 128
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -4348,15 +4338,13 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p133-t382 pages=133 -->
 AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 134 |
-| Présentation des crédits et des dépenses fiscales | 135 |
-| Justification au premier euro | 138 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 134
+- Présentation des crédits et des dépenses fiscales — p. 135
+- Justification au premier euro — p. 138
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Augmentation de capital de la Banque européenne d’investissement Programme n° 338 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

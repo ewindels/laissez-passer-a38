@@ -112,15 +112,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-<!-- tableau id=p007-t331 pages=7 -->
 CULTURE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -529,17 +527,15 @@ L’analyse détaillée par programme fait ressortir les données significatives
 
 ### PATRIMOINES
 
-<!-- tableau id=p023-t331 pages=23 -->
 PATRIMOINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 34 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 54 |
-| Opérateurs | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 54
+- Opérateurs — p. 88
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -6154,17 +6150,15 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### CRÉATION
 
-<!-- tableau id=p155-t331 pages=155 -->
 CRÉATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 160 |
-| Présentation des crédits et des dépenses fiscales | 169 |
-| Justification au premier euro | 176 |
-| Opérateurs | 202 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 160
+- Présentation des crédits et des dépenses fiscales — p. 169
+- Justification au premier euro — p. 176
+- Opérateurs — p. 202
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -9957,17 +9951,15 @@ L'écart entre la prévision LFI 2016 et l’exécution des emplois (1 ETPT) s'e
 
 ### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
-<!-- tableau id=p247-t331 pages=247 -->
 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 248 |
-| Objectifs et indicateurs de performance | 254 |
-| Présentation des crédits et des dépenses fiscales | 262 |
-| Justification au premier euro | 268 |
-| Opérateurs | 310 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 248
+- Objectifs et indicateurs de performance — p. 254
+- Présentation des crédits et des dépenses fiscales — p. 262
+- Justification au premier euro — p. 268
+- Opérateurs — p. 310
+<!-- /sommaire -->
 
 <!-- p. 248 -->
 <!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

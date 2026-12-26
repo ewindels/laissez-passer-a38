@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SÉCURITÉS
 
-<!-- tableau id=p007-t331 pages=7 -->
 SÉCURITÉS
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -496,15 +494,13 @@ Nota : Par doctrine, les clés de déversement ETPT sont établies sur la base d
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p021-t409 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 41 |
-| Opérateurs | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 41
+- Opérateurs — p. 67
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2623,14 +2619,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p075-t409 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 81 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 102 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 81
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 102
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -4767,14 +4761,12 @@ L’action 05 regroupe l’ensemble des missions de nature militaire, accomplies
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p127-t409 pages=127 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 131 |
-| Présentation des crédits et des dépenses fiscales | 134 |
-| Justification au premier euro | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 131
+- Présentation des crédits et des dépenses fiscales — p. 134
+- Justification au premier euro — p. 137
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -5520,14 +5512,12 @@ Toutes les dépenses relatives au « permis de conduire à un euro » relèvent 
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p149-t409 pages=149 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 154 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 164 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 154
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 164
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

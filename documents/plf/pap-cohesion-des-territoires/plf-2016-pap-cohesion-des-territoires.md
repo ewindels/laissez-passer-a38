@@ -104,15 +104,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Égalité des territoires et logement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -477,14 +475,12 @@ Sauf mention particulière ci-dessous, les déversements de ces programmes sont 
 
 ### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p019-t408 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1321,14 +1317,12 @@ Un montant de 0,2 M€ est inscrit, en dépense de fonctionnement, au titre, not
 
 ### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p049-t408 pages=49 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits et des dépenses fiscales | 55 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits et des dépenses fiscales — p. 55
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Aide à l'accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1913,15 +1907,13 @@ Les crédits de cette action contribuent au financement de la « GRL 2 ». Le fi
 
 ### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p067-t408 pages=67 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 73 |
-| Présentation des crédits et des dépenses fiscales | 86 |
-| Justification au premier euro | 97 |
-| Opérateurs | 119 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 73
+- Présentation des crédits et des dépenses fiscales — p. 86
+- Justification au premier euro — p. 97
+- Opérateurs — p. 119
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3672,13 +3664,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p131-t408 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 132 |
-| Présentation des crédits et des dépenses fiscales | 133 |
-| Justification au premier euro | 136 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 132
+- Présentation des crédits et des dépenses fiscales — p. 133
+- Justification au premier euro — p. 136
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Conduite et pilotage des politiques du logement et de l’égalité des territoires Programme n° 337 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

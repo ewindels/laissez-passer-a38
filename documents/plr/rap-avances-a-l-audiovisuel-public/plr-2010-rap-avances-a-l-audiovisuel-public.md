@@ -306,17 +306,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p015-t211 pages=15 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 23 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 23
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1067,17 +1065,15 @@ COMPTE DE RESULTAT PAR NATURE
 
 #### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p039-t211 pages=39 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Rappel de la présentation du programme | 46 |
-| Objectifs et indicateurs de performance | 48 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Rappel de la présentation du programme — p. 46
+- Objectifs et indicateurs de performance — p. 48
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1748,17 +1744,15 @@ Les comptes sociaux ne seront arrêtés qu’en juin 2010. En voici la version p
 
 #### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p061-t211 pages=61 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Rappel de la présentation du programme | 69 |
-| Objectifs et indicateurs de performance | 71 |
-| Justification au premier euro | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Rappel de la présentation du programme — p. 69
+- Objectifs et indicateurs de performance — p. 71
+- Justification au premier euro — p. 76
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -2450,16 +2444,14 @@ BILAN - ACTIF
 
 #### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p085-t211 pages=85 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Rappel de la présentation du programme | 91 |
-| Justification au premier euro | 94 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Rappel de la présentation du programme — p. 91
+- Justification au premier euro — p. 94
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -2992,17 +2984,15 @@ Le résultat d’exploitation de la SA TV5 MONDE (structurellement déficitaire 
 
 #### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p103-t211 pages=103 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Rappel de la présentation du programme | 111 |
-| Objectifs et indicateurs de performance | 113 |
-| Justification au premier euro | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Rappel de la présentation du programme — p. 111
+- Objectifs et indicateurs de performance — p. 113
+- Justification au premier euro — p. 116
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

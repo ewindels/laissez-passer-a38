@@ -97,15 +97,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -458,16 +456,14 @@ L'écart entre les coûts directs et les dépenses directes en 2015, qui s'élè
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p019-t357 pages=19 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1708,17 +1704,15 @@ Le montant de CP pour l’année 2015 s’est élevé à 17,53 M€ et correspon
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p053-t369 pages=53 -->
 MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 54 |
-| Objectifs et indicateurs de performance | 58 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 70 |
-| Opérateurs | 111 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 54
+- Objectifs et indicateurs de performance — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 70
+- Opérateurs — p. 111
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Solidarité à l'égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

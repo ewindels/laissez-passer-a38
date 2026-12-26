@@ -389,15 +389,13 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### MINISTRE CONCERNÉ : FRANCK RIESTER, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 38 |
-| Opérateurs | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 38
+- Opérateurs — p. 78
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Patrimoines Programme n° 175 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3651,15 +3649,13 @@ En PLF 2020, le plafond des emplois rémunérés par l’opérateur et le plafon
 
 ### MINISTRE CONCERNÉ : FRANCK RIESTER, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p109-t450 pages=109 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 114 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 127 |
-| Opérateurs | 160 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 114
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 127
+- Opérateurs — p. 160
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Création Programme n° 131 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -6234,15 +6230,13 @@ En PLF 2020, le plafond des emplois rémunérés par l’opérateur (97 ETPT) es
 
 ### MINISTRE CONCERNÉ : FRANCK RIESTER, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p179-t450 pages=179 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 180 |
-| Objectifs et indicateurs de performance | 186 |
-| Présentation des crédits et des dépenses fiscales | 194 |
-| Justification au premier euro | 197 |
-| Opérateurs | 247 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 180
+- Objectifs et indicateurs de performance — p. 186
+- Présentation des crédits et des dépenses fiscales — p. 194
+- Justification au premier euro — p. 197
+- Opérateurs — p. 247
+<!-- /sommaire -->
 
 <!-- p. 180 -->
 <!-- entete-page: 180 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

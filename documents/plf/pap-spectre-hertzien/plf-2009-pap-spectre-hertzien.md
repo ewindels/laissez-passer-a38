@@ -187,15 +187,13 @@ Le montant des prévisions de recettes du compte d’affectation spéciale corre
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p013-t212 pages=13 -->
 DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 17
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Désendettement de l’État Programme n° 761 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -281,16 +279,14 @@ PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 ### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p019-t212 pages=19 -->
 OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Présentation du programme et des actions | 23 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Présentation du programme et des actions — p. 23
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Optimisation de l’usage du spectre hertzien Programme n° 762 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

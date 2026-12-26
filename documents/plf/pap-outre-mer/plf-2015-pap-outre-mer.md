@@ -1607,17 +1607,15 @@ Les déversements opérés en CAC majorent au global les crédits directs du pro
 
 ### CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p055-t370 pages=55 -->
 CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 58 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 69 |
-| Analyse des coûts du programme et des actions | 94 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 69
+- Analyse des coûts du programme et des actions — p. 94
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Conditions de vie outre-mer Programme n° 123 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

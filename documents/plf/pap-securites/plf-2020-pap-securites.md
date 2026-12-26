@@ -441,15 +441,13 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p019-t450 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 45 |
-| Opérateurs | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 45
+- Opérateurs — p. 78
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Police nationale Programme n° 176 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3055,14 +3053,12 @@ L’objectif de référence de l’INPS a fait l’objet d’une déflation de 1
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p085-t450 pages=85 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 115 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 115
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Gendarmerie nationale Programme n° 152 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -5511,14 +5507,12 @@ Exercice des missions militaires
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p143-t450 pages=143 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 148 |
-| Présentation des crédits et des dépenses fiscales | 152 |
-| Justification au premier euro | 155 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 148
+- Présentation des crédits et des dépenses fiscales — p. 152
+- Justification au premier euro — p. 155
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -6481,15 +6475,13 @@ Toutes les dépenses relatives au « permis de conduire à un euro » relèv
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p169-t450 pages=169 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 175 |
-| Présentation des crédits et des dépenses fiscales | 181 |
-| Justification au premier euro | 185 |
-| Opérateurs | 213 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 175
+- Présentation des crédits et des dépenses fiscales — p. 181
+- Justification au premier euro — p. 185
+- Opérateurs — p. 213
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Sécurité civile Programme n° 161 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

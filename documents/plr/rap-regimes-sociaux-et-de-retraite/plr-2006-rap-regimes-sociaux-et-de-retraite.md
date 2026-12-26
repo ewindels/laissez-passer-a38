@@ -177,15 +177,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ## RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-<!-- tableau id=p011-t225 pages=11 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 12 |
-| Présentation des crédits et des dépenses fiscales | 13 |
-| Rappel de la présentation du programme | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 12
+- Présentation des crédits et des dépenses fiscales — p. 13
+- Rappel de la présentation du programme — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -1416,15 +1414,13 @@ La construction de coûts complets assis exclusivement sur des données de compt
 
 ## RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p053-t213 pages=53 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 54 |
-| Présentation des crédits et des dépenses fiscales | 55 |
-| Rappel de la présentation du programme | 61 |
-| Objectifs et indicateurs de performance | 64 |
-| Justification au premier euro | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 55
+- Rappel de la présentation du programme — p. 61
+- Objectifs et indicateurs de performance — p. 64
+- Justification au premier euro — p. 68
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Régime de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->

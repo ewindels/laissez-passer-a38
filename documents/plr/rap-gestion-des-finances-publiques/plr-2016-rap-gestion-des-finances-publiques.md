@@ -122,15 +122,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-<!-- tableau id=p007-t331 pages=7 -->
 GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 14 |
-| Analyse des coûts | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 14
+- Analyse des coûts — p. 19
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -729,16 +727,14 @@ Ce montant s’élevait à 65 M€ en 2015.
 
 #### GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
-<!-- tableau id=p027-t331 pages=27 -->
 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3661,16 +3657,14 @@ Cette dépense de titre 7 non prévue correspond au versement par la direction s
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-<!-- tableau id=p097-t331 pages=97 -->
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 100 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 115 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 100
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 115
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -5608,16 +5602,14 @@ Evolutions métier et réglementaires : l’écart au budget prévisionnel des �
 
 #### FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-<!-- tableau id=p145-t331 pages=145 -->
 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 149 |
-| Présentation des crédits et des dépenses fiscales | 158 |
-| Justification au premier euro | 163 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 149
+- Présentation des crédits et des dépenses fiscales — p. 158
+- Justification au premier euro — p. 163
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -7784,16 +7776,14 @@ Les consommations de crédits de titre 6 de l’action n°06 représentent des t
 
 #### ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
-<!-- tableau id=p197-t331 pages=197 -->
 ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 198 |
-| Objectifs et indicateurs de performance | 200 |
-| Présentation des crédits et des dépenses fiscales | 201 |
-| Justification au premier euro | 206 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 198
+- Objectifs et indicateurs de performance — p. 200
+- Présentation des crédits et des dépenses fiscales — p. 201
+- Justification au premier euro — p. 206
+<!-- /sommaire -->
 
 <!-- p. 198 -->
 <!-- entete-page: 198 Entretien des bâtiments de l'État Programme n° 309 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -8519,17 +8509,15 @@ La consommation négative en AE correspond à des retraits d’engagements d’a
 
 #### FONCTION PUBLIQUE
 
-<!-- tableau id=p217-t331 pages=217 -->
 FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 218 |
-| Objectifs et indicateurs de performance | 222 |
-| Présentation des crédits et des dépenses fiscales | 228 |
-| Justification au premier euro | 233 |
-| Opérateurs | 246 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 218
+- Objectifs et indicateurs de performance — p. 222
+- Présentation des crédits et des dépenses fiscales — p. 228
+- Justification au premier euro — p. 233
+- Opérateurs — p. 246
+<!-- /sommaire -->
 
 <!-- p. 218 -->
 <!-- entete-page: 218 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

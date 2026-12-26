@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### TRAVAIL ET EMPLOI
 
-<!-- tableau id=p007-t331 pages=7 -->
 TRAVAIL ET EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -612,17 +610,15 @@ Cette variation s’explique par une écriture de provision de 65 M€ liée à 
 
 ### MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p023-t369 pages=23 -->
 MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 42 |
-| Opérateurs | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 42
+- Opérateurs — p. 70
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2958,17 +2954,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p083-t369 pages=83 -->
 MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 87 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 105 |
-| Opérateurs | 138 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 87
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 105
+- Opérateurs — p. 138
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -5319,17 +5313,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p141-t369 pages=141 -->
 MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 142 |
-| Objectifs et indicateurs de performance | 145 |
-| Présentation des crédits et des dépenses fiscales | 151 |
-| Justification au premier euro | 157 |
-| Opérateurs | 166 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 142
+- Objectifs et indicateurs de performance — p. 145
+- Présentation des crédits et des dépenses fiscales — p. 151
+- Justification au premier euro — p. 157
+- Opérateurs — p. 166
+<!-- /sommaire -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -6497,17 +6489,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p173-t369 pages=173 -->
 MINISTRE CONCERNÉE :MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 174 |
-| Objectifs et indicateurs de performance | 177 |
-| Présentation des crédits et des dépenses fiscales | 182 |
-| Justification au premier euro | 189 |
-| Opérateurs | 217 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 174
+- Objectifs et indicateurs de performance — p. 177
+- Présentation des crédits et des dépenses fiscales — p. 182
+- Justification au premier euro — p. 189
+- Opérateurs — p. 217
+<!-- /sommaire -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

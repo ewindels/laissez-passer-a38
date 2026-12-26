@@ -342,15 +342,13 @@ L’action 15 (« Affaires européennes et internationales ») du programme 124 
 
 ### MINISTRE CONCERNÉE :AGNÈS BUZYN, MINISTRE DES SOLIDARITÉSET DE LA SANTÉ
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 32 |
-| Opérateurs | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 32
+- Opérateurs — p. 57
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2353,14 +2351,12 @@ Compte tenu de cet impératif, le plafond d’emplois de l’INCa est fixé à 1
 
 ### MINISTRE CONCERNÉE :AGNÈS BUZYN, MINISTRE DES SOLIDARITÉSET DE LA SANTÉ
 
-<!-- tableau id=p073-t409 pages=73 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 75 |
-| Présentation des crédits et des dépenses fiscales | 78 |
-| Justification au premier euro | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 75
+- Présentation des crédits et des dépenses fiscales — p. 78
+- Justification au premier euro — p. 82
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

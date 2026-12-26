@@ -318,15 +318,13 @@ Indicateur P303.3.1 : Nombre de retours forcés exécutés (du point de vue du c
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-| Opérateurs | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+- Opérateurs — p. 47
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1637,15 +1635,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p053-t409 pages=53 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 54 |
-| Objectifs et indicateurs de performance | 56 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Justification au premier euro | 62 |
-| Opérateurs | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 54
+- Objectifs et indicateurs de performance — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Justification au premier euro — p. 62
+- Opérateurs — p. 73
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Intégration et accès à la nationalité française Programme n° 104 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

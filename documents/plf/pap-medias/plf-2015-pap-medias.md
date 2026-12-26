@@ -247,15 +247,13 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 
 ### PRESSE MINISTRE CONCERNÉ : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p015-t383 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 31 |
-| Analyse des coûts du programme et des actions | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 31
+- Analyse des coûts du programme et des actions — p. 43
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Presse Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -2535,15 +2533,13 @@ L’écart entre les crédits directs et les crédits complets s’élève à 11
 
 ### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p091-t383 pages=91 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 100 |
-| Analyse des coûts du programme et des actions | 105 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 100
+- Analyse des coûts du programme et des actions — p. 105
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

@@ -1772,15 +1772,13 @@ S’agissant de la répartition des coûts en interne, les crédits de l’actio
 
 ### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANCOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p057-t225 pages=57 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Présentation du programme et des actions | 63 |
-| Objectifs et indicateurs de performance | 70 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Présentation du programme et des actions — p. 63
+- Objectifs et indicateurs de performance — p. 70
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Interventions territoriales de l’État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

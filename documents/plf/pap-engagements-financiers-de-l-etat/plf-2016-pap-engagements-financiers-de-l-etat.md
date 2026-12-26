@@ -115,15 +115,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-| Analyse des coûts | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+- Analyse des coûts — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Engagements financiers de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -325,14 +323,12 @@ La mission « «Engagements financiers de l’État » étant uniquement bénéf
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p015-t422 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1095,14 +1091,12 @@ Pour 2015 les montants seront revus, comme il est d’usage, lors du collectif d
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p039-t422 pages=39 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 46 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2150,14 +2144,12 @@ Au 31 décembre 2014, l’encours théorique global concerné par les garanties 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p071-t422 pages=71 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 78 |
-| Justification au premier euro | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 78
+- Justification au premier euro — p. 86
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Épargne Programme n° 145 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2873,13 +2865,11 @@ Synthèse des prévisions pour l’ensemble de l’action 2 en 2015 :
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p099-t422 pages=99 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 100 |
-| Présentation des crédits et des dépenses fiscales | 101 |
-| Justification au premier euro | 104 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 100
+- Présentation des crédits et des dépenses fiscales — p. 101
+- Justification au premier euro — p. 104
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3130,14 +3120,12 @@ Le dispositif des majorations légales est appelé à s’éteindre progressivem
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p109-t422 pages=109 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 115 |
-| Présentation des crédits et des dépenses fiscales | 116 |
-| Justification au premier euro | 119 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 115
+- Présentation des crédits et des dépenses fiscales — p. 116
+- Justification au premier euro — p. 119
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3518,13 +3506,11 @@ Aucune dépense en AE ni en CP n’est prévue pour l’exercice 2016.
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p123-t422 pages=123 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 124 |
-| Présentation des crédits et des dépenses fiscales | 125 |
-| Justification au premier euro | 128 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 124
+- Présentation des crédits et des dépenses fiscales — p. 125
+- Justification au premier euro — p. 128
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3760,14 +3746,12 @@ Augmentation de capital de la Banque européenne d'investissement
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p131-t422 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 134 |
-| Présentation des crédits et des dépenses fiscales | 138 |
-| Justification au premier euro | 141 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 134
+- Présentation des crédits et des dépenses fiscales — p. 138
+- Justification au premier euro — p. 141
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

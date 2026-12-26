@@ -106,16 +106,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
-<!-- tableau id=p007-t391 pages=7 -->
 AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Bilan de la programmation pluriannuelle | 9 |
-| Équilibre du compte et recettes | 10 |
-| Récapitulation des crédits et des emplois | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Bilan de la programmation pluriannuelle — p. 9
+- Équilibre du compte et recettes — p. 10
+- Récapitulation des crédits et des emplois — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Aides à l'acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -279,14 +277,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES AU BÉNÉFICE DES PARTICULIERS
 
-<!-- tableau id=p015-t414 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits | 18 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers Programme n° 797 BILAN STRATÉGIQUE PLR 2019 -->
@@ -614,13 +610,11 @@ Les crédits transférés à l’Agence de services et de paiement sont légère
 
 ### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES AU BÉNÉFICE DES PERSONNES MORALES
 
-<!-- tableau id=p027-t414 pages=27 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Présentation des crédits | 29 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Présentation des crédits — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales Programme n° 798 BILAN STRATÉGIQUE PLR 2019 -->

@@ -388,15 +388,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 43 |
-| Opérateurs | 92 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 43
+- Opérateurs — p. 92
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 BILAN STRATÉGIQUE PLR 2019 -->
@@ -4711,14 +4709,12 @@ L'OFDT bénéficie de deux MAD à titre gracieux :
 
 ### PROTECTION DES DROITS ET LIBERTÉS
 
-<!-- tableau id=p111-t404 pages=111 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 112 |
-| Objectifs et indicateurs de performance | 114 |
-| Présentation des crédits | 135 |
-| Justification au premier euro | 140 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 112
+- Objectifs et indicateurs de performance — p. 114
+- Présentation des crédits — p. 135
+- Justification au premier euro — p. 140
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Protection des droits et libertés Programme n° 308 BILAN STRATÉGIQUE PLR 2019 -->
@@ -6933,14 +6929,12 @@ L’essentiel des dépenses de fonctionnement correspond au remboursement aux se
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
-<!-- tableau id=p167-t404 pages=167 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 168 |
-| Objectifs et indicateurs de performance | 170 |
-| Présentation des crédits | 175 |
-| Justification au premier euro | 181 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 168
+- Objectifs et indicateurs de performance — p. 170
+- Présentation des crédits — p. 175
+- Justification au premier euro — p. 181
+<!-- /sommaire -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Moyens mutualisés des administrations déconcentrées Programme n° 333 BILAN STRATÉGIQUE PLR 2019 -->

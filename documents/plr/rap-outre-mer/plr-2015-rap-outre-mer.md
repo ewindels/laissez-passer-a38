@@ -97,15 +97,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### OUTRE-MER
 
-<!-- tableau id=p007-t331 pages=7 -->
 OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 10 |
-| Analyse des coûts | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+- Analyse des coûts — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Outre-mer Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -429,17 +427,15 @@ L’écart de près de 11 M€ entre les dépenses directes et les coûts direct
 
 ### MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p019-t357 pages=19 -->
 MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 34 |
-| Opérateurs | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 34
+- Opérateurs — p. 65
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Emploi outre-mer Programme n° 138 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2440,16 +2436,14 @@ Le sous-plafond est en deçà du plafond ouvert en loi de finances en raison de 
 
 ### MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p073-t357 pages=73 -->
 MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 76 |
-| Présentation des crédits et des dépenses fiscales | 80 |
-| Justification au premier euro | 89 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 80
+- Justification au premier euro — p. 89
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

@@ -108,15 +108,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-<!-- tableau id=p007-t331 pages=7 -->
 SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -597,17 +595,15 @@ En 2015, l’EHB relatif à l’AAH a été fiabilisé en intégrant, pour la pr
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p025-t357 pages=25 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 31 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 46 |
-| Opérateurs | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 31
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 46
+- Opérateurs — p. 71
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2191,16 +2187,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p077-t357 pages=77 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 83 |
-| Présentation des crédits et des dépenses fiscales | 91 |
-| Justification au premier euro | 101 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 83
+- Présentation des crédits et des dépenses fiscales — p. 91
+- Justification au premier euro — p. 101
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3605,16 +3599,14 @@ Un montant de 507 778 € en AE=CP a été consommé au titre des subventions na
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p123-t357 pages=123 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 124 |
-| Objectifs et indicateurs de performance | 128 |
-| Présentation des crédits et des dépenses fiscales | 132 |
-| Justification au premier euro | 138 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 124
+- Objectifs et indicateurs de performance — p. 128
+- Présentation des crédits et des dépenses fiscales — p. 132
+- Justification au premier euro — p. 138
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -4686,17 +4678,15 @@ DÉPENSES D’INTERVENTION
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p153-t367 pages=153 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 156 |
-| Présentation des crédits et des dépenses fiscales | 162 |
-| Justification au premier euro | 171 |
-| Opérateurs | 202 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 156
+- Présentation des crédits et des dépenses fiscales — p. 162
+- Justification au premier euro — p. 171
+- Opérateurs — p. 202
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

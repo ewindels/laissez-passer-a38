@@ -198,15 +198,13 @@ Une recette globale de 850 M€ a été inscrite pour l’année 2011. Ce montan
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p013-t212 pages=13 -->
 DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Désendettement de l’État Programme n° 761 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -342,16 +340,14 @@ La présentation du programme vaut pour l’unique action qui lui est rattachée
 
 ### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : HERVÉ MORIN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p023-t212 pages=23 -->
 OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : HERVÉ MORIN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Présentation du programme et des actions | 28 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Présentation du programme et des actions — p. 28
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Optimisation de l’usage du spectre hertzien Programme n° 762 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

@@ -214,15 +214,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p013-t225 pages=13 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Rappel de la présentation du programme | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Rappel de la présentation du programme — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -775,15 +773,13 @@ Le montant des crédits de la DGD ouvert en loi de finances pour 2006 au titre d
 
 ## CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p035-t225 pages=35 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Rappel de la présentation du programme | 43 |
-| Objectifs et indicateurs de performance | 45 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Rappel de la présentation du programme — p. 43
+- Objectifs et indicateurs de performance — p. 45
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
@@ -1296,14 +1292,12 @@ Le montant du concours particulier de la DGD relatif aux ports maritimes ouvert 
 
 ## CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p055-t225 pages=55 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Rappel de la présentation du programme | 63 |
-| Justification au premier euro | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Rappel de la présentation du programme — p. 63
+- Justification au premier euro — p. 65
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->

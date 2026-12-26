@@ -122,15 +122,13 @@ Récapitulation des crédits 8
 
 ### PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p011-t210 pages=11 -->
 PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 12 |
-| Présentation du programme et des actions | 15 |
-| Justification au premier euro | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 12
+- Présentation du programme et des actions — p. 15
+- Justification au premier euro — p. 17
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->

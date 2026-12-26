@@ -348,15 +348,13 @@ de service civique (du point de vue du citoyen)
 
 ### MINISTRE CONCERNÉE : ROXANA MARACINEANU, MINISTRE DES SPORTS
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 43 |
-| Opérateurs | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 43
+- Opérateurs — p. 68
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Sport Programme n° 219 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2355,15 +2353,13 @@ Le plafond d’emploi du MNS augmente d’un ETPT en 2019. Ce nouvel emploi, non
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p077-t409 pages=77 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 82 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Justification au premier euro | 93 |
-| Opérateurs | 105 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Justification au premier euro — p. 93
+- Opérateurs — p. 105
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Jeunesse et vie associative Programme n° 163 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -3225,15 +3221,13 @@ Le plafond d’emplois de l’ASC pour l’année 2019 progresse, sous l’effet
 
 ### MINISTRE CONCERNÉE : ROXANA MARACINEANU, MINISTRE DES SPORTS
 
-<!-- tableau id=p109-t409 pages=109 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 112 |
-| Présentation des crédits et des dépenses fiscales | 114 |
-| Justification au premier euro | 117 |
-| Opérateurs | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 112
+- Présentation des crédits et des dépenses fiscales — p. 114
+- Justification au premier euro — p. 117
+- Opérateurs — p. 123
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Jeux olympiques et paralympiques 2024 Programme n° 350 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

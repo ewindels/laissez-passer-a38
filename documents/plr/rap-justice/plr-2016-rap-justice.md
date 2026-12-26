@@ -127,15 +127,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### JUSTICE
 
-<!-- tableau id=p007-t331 pages=7 -->
 JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -762,17 +760,15 @@ Les coûts directs, d’un montant de 4,1 M€ sont inférieurs de 0,2 M€ aux 
 
 ### JUSTICE JUDICIAIRE
 
-<!-- tableau id=p025-t331 pages=25 -->
 JUSTICE JUDICIAIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 58 |
-| Opérateurs | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 58
+- Opérateurs — p. 93
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Justice judiciaire Programme n° 166 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4033,17 +4029,15 @@ La différence de 22 ETPT entre le prévisionnel 2016 et le réalisé 2016 s’e
 
 ### ADMINISTRATION PÉNITENTIAIRE
 
-<!-- tableau id=p103-t331 pages=103 -->
 ADMINISTRATION PÉNITENTIAIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 107 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 128 |
-| Opérateurs | 157 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 107
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 128
+- Opérateurs — p. 157
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Administration pénitentiaire Programme n° 107 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -6591,16 +6585,14 @@ En 2016, l’ENAP a consommé 234 ETPT, soit un niveau proche de son plafond ini
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE
 
-<!-- tableau id=p165-t331 pages=165 -->
 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 166 |
-| Objectifs et indicateurs de performance | 168 |
-| Présentation des crédits et des dépenses fiscales | 173 |
-| Justification au premier euro | 178 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 166
+- Objectifs et indicateurs de performance — p. 168
+- Présentation des crédits et des dépenses fiscales — p. 173
+- Justification au premier euro — p. 178
+<!-- /sommaire -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -8016,16 +8008,14 @@ Ces dépenses correspondent à l'engagement de travaux sur le PTF de Marseille.
 
 ### ACCÈS AU DROIT ET À LA JUSTICE
 
-<!-- tableau id=p201-t331 pages=201 -->
 ACCÈS AU DROIT ET À LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 202 |
-| Objectifs et indicateurs de performance | 205 |
-| Présentation des crédits et des dépenses fiscales | 208 |
-| Justification au premier euro | 213 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 202
+- Objectifs et indicateurs de performance — p. 205
+- Présentation des crédits et des dépenses fiscales — p. 208
+- Justification au premier euro — p. 213
+<!-- /sommaire -->
 
 <!-- p. 202 -->
 <!-- entete-page: 202 Accès au droit et à la justice Programme n° 101 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -9117,17 +9107,15 @@ Ont été dépensés 2 500 € en AE et en CP pour soutenir, au titre de la rés
 
 ### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
-<!-- tableau id=p229-t331 pages=229 -->
 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 230 |
-| Objectifs et indicateurs de performance | 232 |
-| Présentation des crédits et des dépenses fiscales | 238 |
-| Justification au premier euro | 243 |
-| Opérateurs | 276 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 230
+- Objectifs et indicateurs de performance — p. 232
+- Présentation des crédits et des dépenses fiscales — p. 238
+- Justification au premier euro — p. 243
+- Opérateurs — p. 276
+<!-- /sommaire -->
 
 <!-- p. 230 -->
 <!-- entete-page: 230 Conduite et pilotage de la politique de la justice Programme n° 310 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -11762,16 +11750,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
-<!-- tableau id=p287-t331 pages=287 -->
 CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 288 |
-| Objectifs et indicateurs de performance | 290 |
-| Présentation des crédits et des dépenses fiscales | 292 |
-| Justification au premier euro | 296 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 288
+- Objectifs et indicateurs de performance — p. 290
+- Présentation des crédits et des dépenses fiscales — p. 292
+- Justification au premier euro — p. 296
+<!-- /sommaire -->
 
 <!-- p. 288 -->
 <!-- entete-page: 288 Conseil supérieur de la magistrature Programme n° 335 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

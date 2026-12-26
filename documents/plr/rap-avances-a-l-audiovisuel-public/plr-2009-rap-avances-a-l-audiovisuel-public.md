@@ -332,17 +332,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p017-t199 pages=17 -->
 FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Rappel de la présentation du programme | 24 |
-| Objectifs et indicateurs de performance | 26 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Rappel de la présentation du programme — p. 24
+- Objectifs et indicateurs de performance — p. 26
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -1039,17 +1037,15 @@ Compte de résultat par nature (compte résultat consolidé)
 
 ### ARTE FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p041-t199 pages=41 -->
 ARTE FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Rappel de la présentation du programme | 47 |
-| Objectifs et indicateurs de performance | 49 |
-| Justification au premier euro | 54 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Rappel de la présentation du programme — p. 47
+- Objectifs et indicateurs de performance — p. 49
+- Justification au premier euro — p. 54
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -1617,17 +1613,15 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p063-t199 pages=63 -->
 RADIO FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 64 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Rappel de la présentation du programme | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Justification au premier euro | 77 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Rappel de la présentation du programme — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Justification au premier euro — p. 77
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -2290,16 +2284,14 @@ BILAN - ACTIF
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p085-t199 pages=85 -->
 CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Rappel de la présentation du programme | 90 |
-| Justification au premier euro | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Rappel de la présentation du programme — p. 90
+- Justification au premier euro — p. 93
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -2809,17 +2801,15 @@ Programme  n° 845
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p103-t199 pages=103 -->
 INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Présentation des crédits et des dépenses fiscales | 105 |
-| Rappel de la présentation du programme | 109 |
-| Objectifs et indicateurs de performance | 111 |
-| Justification au premier euro | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Présentation des crédits et des dépenses fiscales — p. 105
+- Rappel de la présentation du programme — p. 109
+- Objectifs et indicateurs de performance — p. 111
+- Justification au premier euro — p. 114
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Institut national de l’audiovisuel PLR 2009 -->
@@ -3486,17 +3476,15 @@ Programme  n° 846
 
 ### PASSAGE À LA TÉLÉVISION TOUT NUMÉRIQUE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p123-t199 pages=123 -->
 PASSAGE À LA TÉLÉVISION TOUT NUMÉRIQUE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 124 |
-| Présentation des crédits et des dépenses fiscales | 126 |
-| Rappel de la présentation du programme | 128 |
-| Objectifs et indicateurs de performance | 131 |
-| Justification au premier euro | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 124
+- Présentation des crédits et des dépenses fiscales — p. 126
+- Rappel de la présentation du programme — p. 128
+- Objectifs et indicateurs de performance — p. 131
+- Justification au premier euro — p. 133
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Passage à la télévision tout numérique PLR 2009 -->

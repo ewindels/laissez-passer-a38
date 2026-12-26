@@ -3974,17 +3974,15 @@ A l’instar des années précédentes, les déversements internes et externes d
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p129-t357 pages=129 -->
 PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 130 |
-| Objectifs et indicateurs de performance | 132 |
-| Présentation des crédits et des dépenses fiscales | 141 |
-| Justification au premier euro | 144 |
-| Analyse des coûts du programme et des actions | 162 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 130
+- Objectifs et indicateurs de performance — p. 132
+- Présentation des crédits et des dépenses fiscales — p. 141
+- Justification au premier euro — p. 144
+- Analyse des coûts du programme et des actions — p. 162
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Protection judiciaire de la jeunesse Programme n° 182 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -5153,17 +5151,15 @@ La prise en compte de l’impact des dépenses de formation dans l’action de p
 
 ### ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p165-t357 pages=165 -->
 ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 166 |
-| Objectifs et indicateurs de performance | 169 |
-| Présentation des crédits et des dépenses fiscales | 174 |
-| Justification au premier euro | 178 |
-| Analyse des coûts du programme et des actions | 192 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 166
+- Objectifs et indicateurs de performance — p. 169
+- Présentation des crédits et des dépenses fiscales — p. 174
+- Justification au premier euro — p. 178
+- Analyse des coûts du programme et des actions — p. 192
+<!-- /sommaire -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Accès au droit et à la justice Programme n° 101 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -7794,16 +7790,14 @@ Seules les actions « État-major » et « Évaluation, contrôle, études et re
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p247-t357 pages=247 -->
 CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 248 |
-| Objectifs et indicateurs de performance | 250 |
-| Présentation des crédits et des dépenses fiscales | 252 |
-| Justification au premier euro | 255 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 248
+- Objectifs et indicateurs de performance — p. 250
+- Présentation des crédits et des dépenses fiscales — p. 252
+- Justification au premier euro — p. 255
+<!-- /sommaire -->
 
 <!-- p. 248 -->
 <!-- entete-page: 248 Conseil supérieur de la magistrature Programme n° 335 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

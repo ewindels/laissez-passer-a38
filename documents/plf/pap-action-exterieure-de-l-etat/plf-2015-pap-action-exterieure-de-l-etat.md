@@ -364,17 +364,15 @@ Le sous-indicateur 2.2.5 « Part du partenariat dans le budget d’Atout France 
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p017-t382 pages=17 -->
 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 44 |
-| Analyse des coûts du programme et des actions | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 44
+- Analyse des coûts du programme et des actions — p. 79
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -4717,17 +4715,15 @@ La variation crédits directs/coûts complets s’explique par le volume de l’
 
 ### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p149-t382 pages=149 -->
 FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 153 |
-| Présentation des crédits et des dépenses fiscales | 157 |
-| Justification au premier euro | 160 |
-| Analyse des coûts du programme et des actions | 173 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 153
+- Présentation des crédits et des dépenses fiscales — p. 157
+- Justification au premier euro — p. 160
+- Analyse des coûts du programme et des actions — p. 173
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Français à l’étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -5565,15 +5561,13 @@ Le coût complet du programme s’élève à 496,7 M€. Le programme 151 reçoi
 
 ### CONFÉRENCE ’PARIS CLIMAT 2015’ MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p175-t382 pages=175 -->
 CONFÉRENCE ’PARIS CLIMAT 2015’ MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 176 |
-| Présentation des crédits et des dépenses fiscales | 178 |
-| Justification au premier euro | 180 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 176
+- Présentation des crédits et des dépenses fiscales — p. 178
+- Justification au premier euro — p. 180
+<!-- /sommaire -->
 
 <!-- p. 176 -->
 <!-- entete-page: 176 Conférence ’Paris Climat 2015’ Programme n° 341 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

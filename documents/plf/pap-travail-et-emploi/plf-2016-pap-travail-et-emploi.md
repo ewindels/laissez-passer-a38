@@ -108,15 +108,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### TRAVAIL ET EMPLOI
 
-<!-- tableau id=p007-t331 pages=7 -->
 TRAVAIL ET EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Travail et emploi Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -465,15 +463,13 @@ Le programme 111 bénéficie en plus d’un déversement spécifique au titre de
 
 ### MINISTRE CONCERNÉ : MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p023-t408 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 41 |
-| Opérateurs | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 41
+- Opérateurs — p. 70
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2844,15 +2840,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p081-t408 pages=81 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 85 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 103 |
-| Opérateurs | 131 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 85
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 103
+- Opérateurs — p. 131
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -4767,15 +4761,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p135-t408 pages=135 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 136 |
-| Objectifs et indicateurs de performance | 140 |
-| Présentation des crédits et des dépenses fiscales | 146 |
-| Justification au premier euro | 151 |
-| Opérateurs | 159 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 136
+- Objectifs et indicateurs de performance — p. 140
+- Présentation des crédits et des dépenses fiscales — p. 146
+- Justification au premier euro — p. 151
+- Opérateurs — p. 159
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -5882,15 +5874,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : MYRIAM EL KHOMRI, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p167-t408 pages=167 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 168 |
-| Objectifs et indicateurs de performance | 170 |
-| Présentation des crédits et des dépenses fiscales | 177 |
-| Justification au premier euro | 182 |
-| Opérateurs | 203 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 168
+- Objectifs et indicateurs de performance — p. 170
+- Présentation des crédits et des dépenses fiscales — p. 177
+- Justification au premier euro — p. 182
+- Opérateurs — p. 203
+<!-- /sommaire -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

@@ -294,16 +294,14 @@ Le choix des deux indicateurs principaux de la mission « Relations avec les col
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p013-t382 pages=13 -->
 CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -776,15 +774,13 @@ La consommation des crédits s’est élevée pour l’année 2013 à 0,6 M€ e
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p033-t382 pages=33 -->
 CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1118,15 +1114,13 @@ La loi de finances rectificative a par ailleurs ouvert des crédits pour un mont
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p047-t382 pages=47 -->
 CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1427,17 +1421,15 @@ Le montant de la DGD « STIF » (Syndicat des transports d’Ile de France) ouve
 
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p059-t370 pages=59 -->
 CONCOURS SPÉCIFIQUES ET ADMINISTRATION MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 61 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 68 |
-| Analyse des coûts du programme et des actions | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 61
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 68
+- Analyse des coûts du programme et des actions — p. 81
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

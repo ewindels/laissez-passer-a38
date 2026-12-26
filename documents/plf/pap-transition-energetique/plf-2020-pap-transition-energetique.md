@@ -92,16 +92,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p007-t391 pages=7 -->
 TRANSITION ÉNERGÉTIQUE
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 10 |
-| Équilibre du compte et évaluation des recettes | 12 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 10
+- Équilibre du compte et évaluation des recettes — p. 12
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -321,14 +319,12 @@ La somme de ces trois recettes permettra de couvrir les crédits inscrits dans l
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -774,13 +770,11 @@ Cette dotation matérialise l’engagement de la France, pris auprès de la Comm
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p031-t450 pages=31 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 36
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

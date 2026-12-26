@@ -105,15 +105,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SÉCURITÉS
 
-<!-- tableau id=p007-t331 pages=7 -->
 SÉCURITÉS
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -480,15 +478,13 @@ b)     Les déversements externes. Le programme 176 « Police nationale » déve
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p021-t396 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 42 |
-| Opérateurs | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 42
+- Opérateurs — p. 66
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2693,14 +2689,12 @@ Le nombre d’ETPT inscrit au PLF 2016 est en progression de 60 par rapport à l
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p075-t396 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 80 |
-| Présentation des crédits et des dépenses fiscales | 97 |
-| Justification au premier euro | 101 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 97
+- Justification au premier euro — p. 101
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -4763,14 +4757,12 @@ Exercice des missions militaires
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p123-t396 pages=123 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 124 |
-| Objectifs et indicateurs de performance | 126 |
-| Présentation des crédits et des dépenses fiscales | 130 |
-| Justification au premier euro | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 124
+- Objectifs et indicateurs de performance — p. 126
+- Présentation des crédits et des dépenses fiscales — p. 130
+- Justification au premier euro — p. 133
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -5498,14 +5490,12 @@ Toutes les dépenses relatives au « permis de conduire à un euro » relèvent 
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p143-t396 pages=143 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 147 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Justification au premier euro | 157 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 147
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Justification au premier euro — p. 157
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

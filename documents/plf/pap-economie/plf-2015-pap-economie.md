@@ -2914,16 +2914,14 @@ Le déversement vers le programme 192 est en forte hausse par rapport au PLF 201
 
 ### PLAN ’FRANCE TRÈS HAUT DÉBIT’ MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p095-t382 pages=95 -->
 PLAN ’FRANCE TRÈS HAUT DÉBIT’ MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 102 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 102
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Plan ’France Très haut débit’ Programme n° 343 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -3191,17 +3189,15 @@ Le montant total des autorisations d’engagement devrait s’élever à environ
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p105-t370 pages=105 -->
 STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 109 |
-| Présentation des crédits et des dépenses fiscales | 113 |
-| Justification au premier euro | 116 |
-| Analyse des coûts du programme et des actions | 129 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 109
+- Présentation des crédits et des dépenses fiscales — p. 113
+- Justification au premier euro — p. 116
+- Analyse des coûts du programme et des actions — p. 129
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -4086,17 +4082,15 @@ Ce résultat s’explique par l’importance des moyens indivis qui couvrent pou
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p133-t370 pages=133 -->
 STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 134 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 142 |
-| Justification au premier euro | 147 |
-| Analyse des coûts du programme et des actions | 161 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 134
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 142
+- Justification au premier euro — p. 147
+- Analyse des coûts du programme et des actions — p. 161
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

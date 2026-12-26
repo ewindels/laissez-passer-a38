@@ -6440,15 +6440,13 @@ Les ventilations internes et externes ont été opérées selon les mêmes règl
 
 ### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-<!-- tableau id=p213-t213 pages=213 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 214 |
-| Présentation des crédits et des dépenses fiscales | 217 |
-| Rappel de la présentation du programme | 223 |
-| Objectifs et indicateurs de performance | 226 |
-| Justification au premier euro | 231 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 214
+- Présentation des crédits et des dépenses fiscales — p. 217
+- Rappel de la présentation du programme — p. 223
+- Objectifs et indicateurs de performance — p. 226
+- Justification au premier euro — p. 231
+<!-- /sommaire -->
 
 <!-- p. 214 -->
 <!-- entete-page: 214 Interventions territoriales de l’État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->

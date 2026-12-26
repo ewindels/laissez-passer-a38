@@ -3828,17 +3828,15 @@ La comptabilité d’analyse des coûts du programme est impactée par les modif
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p113-t357 pages=113 -->
 STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 114 |
-| Objectifs et indicateurs de performance | 117 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 124 |
-| Analyse des coûts du programme et des actions | 141 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 114
+- Objectifs et indicateurs de performance — p. 117
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 124
+- Analyse des coûts du programme et des actions — p. 141
+<!-- /sommaire -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -4977,17 +4975,15 @@ Comme les années précédentes, la part relative des crédits de soutien repré
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p145-t357 pages=145 -->
 STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 148 |
-| Présentation des crédits et des dépenses fiscales | 154 |
-| Justification au premier euro | 158 |
-| Analyse des coûts du programme et des actions | 174 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 148
+- Présentation des crédits et des dépenses fiscales — p. 154
+- Justification au premier euro — p. 158
+- Analyse des coûts du programme et des actions — p. 174
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

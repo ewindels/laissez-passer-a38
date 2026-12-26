@@ -112,15 +112,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-<!-- tableau id=p007-t331 pages=7 -->
 GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -479,14 +477,12 @@ La clé de ce déversement est calculée à partir du nombre d'ETPT qui se consa
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p021-t409 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3207,14 +3203,12 @@ Au titre de ces activités, 0,34 M€ en AE et en CP sont budgétés en crédits
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p087-t409 pages=87 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 88 |
-| Objectifs et indicateurs de performance | 90 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 101 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 88
+- Objectifs et indicateurs de performance — p. 90
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 101
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Conduite et pilotage des politiques économiques et financières Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -5070,14 +5064,12 @@ Une dotation de 15 M€ en AE et CP est prévue pour financer les projets innova
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p131-t409 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 134 |
-| Présentation des crédits et des dépenses fiscales | 142 |
-| Justification au premier euro | 145 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 134
+- Présentation des crédits et des dépenses fiscales — p. 142
+- Justification au premier euro — p. 145
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -6579,15 +6571,13 @@ Les crédits d’intervention correspondent au versement des subventions versée
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p169-t409 pages=169 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 174 |
-| Présentation des crédits et des dépenses fiscales | 181 |
-| Justification au premier euro | 184 |
-| Opérateurs | 195 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 174
+- Présentation des crédits et des dépenses fiscales — p. 181
+- Justification au premier euro — p. 184
+- Opérateurs — p. 195
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

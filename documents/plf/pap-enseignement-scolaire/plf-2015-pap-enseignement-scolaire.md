@@ -569,17 +569,15 @@ Le diplôme reste, dans un contexte de crise, le moyen le plus sûr pour accéde
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p025-t382 pages=25 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 45 |
-| Analyse des coûts du programme et des actions | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 45
+- Analyse des coûts du programme et des actions — p. 66
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -2035,17 +2033,15 @@ L’action « Personnels en situations diverses » concerne les personnels ensei
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p071-t382 pages=71 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 104 |
-| Analyse des coûts du programme et des actions | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 104
+- Analyse des coûts du programme et des actions — p. 137
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -4720,17 +4716,15 @@ L’action « Personnels en situations diverses » concerne les personnels ensei
 
 ### VIE DE L’ÉLÈVE MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p145-t382 pages=145 -->
 VIE DE L’ÉLÈVE MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 150 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 164 |
-| Analyse des coûts du programme et des actions | 190 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 150
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 164
+- Analyse des coûts du programme et des actions — p. 190
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Vie de l’élève Programme n° 230 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -6356,17 +6350,15 @@ L’écart entre les crédits directs et les crédits complets est de 12 575 K�
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p193-t382 pages=193 -->
 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 199 |
-| Présentation des crédits et des dépenses fiscales | 212 |
-| Justification au premier euro | 217 |
-| Analyse des coûts du programme et des actions | 242 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 199
+- Présentation des crédits et des dépenses fiscales — p. 212
+- Justification au premier euro — p. 217
+- Analyse des coûts du programme et des actions — p. 242
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -11296,17 +11288,15 @@ Conformément aux recommandations du comité interministériel d’audit des pro
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p327-t382 pages=327 -->
 ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 328 |
-| Objectifs et indicateurs de performance | 331 |
-| Présentation des crédits et des dépenses fiscales | 336 |
-| Justification au premier euro | 340 |
-| Analyse des coûts du programme et des actions | 358 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 328
+- Objectifs et indicateurs de performance — p. 331
+- Présentation des crédits et des dépenses fiscales — p. 336
+- Justification au premier euro — p. 340
+- Analyse des coûts du programme et des actions — p. 358
+<!-- /sommaire -->
 
 <!-- p. 328 -->
 <!-- entete-page: 328 Enseignement technique agricole Programme n° 143 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

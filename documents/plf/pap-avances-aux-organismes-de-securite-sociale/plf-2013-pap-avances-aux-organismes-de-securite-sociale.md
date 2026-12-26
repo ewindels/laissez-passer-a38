@@ -170,16 +170,14 @@ Ce compte retrace, en dépenses et en recettes, les versements à l’Agence cen
 
 ### AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA PRÉVUE AU 3° DE L’ARTICLE L. 241-2 DU CODE DE LA SÉCURITÉ SOCIALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t367 pages=13 -->
 AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA PRÉVUE AU 3° DE L’ARTICLE L. 241-2 DU CODE DE LA SÉCURITÉ SOCIALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale Programme n° 837 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -439,16 +437,14 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE EN COMPENSATION DES EXONÉRATIONS DE COTISATIONS SUR LES HEURES SUPPLÉMENTAIRES
 
-<!-- tableau id=p023-t361 pages=23 -->
 AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE EN COMPENSATION DES EXONÉRATIONS DE COTISATIONS SUR LES HEURES SUPPLÉMENTAIRES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires Programme n° 840 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

@@ -315,14 +315,12 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1228,15 +1226,13 @@ Pour 2020, il est prévu une population de 281 personnes pour le Titre II et de 
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p039-t450 pages=39 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 44 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Justification au premier euro | 50 |
-| Opérateurs | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Justification au premier euro — p. 50
+- Opérateurs — p. 57
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2006,14 +2002,12 @@ Des variantes étudiées dans le cadre de la COG conduisent à prendre en compte
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p059-t450 pages=59 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 62 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 68
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Régimes de retraite des mines de la SEITA et divers Programme n° 195 OPÉRATEURS PLF 2020 -->

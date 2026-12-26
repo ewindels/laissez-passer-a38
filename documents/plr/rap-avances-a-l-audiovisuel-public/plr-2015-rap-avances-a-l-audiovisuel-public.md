@@ -309,16 +309,14 @@ Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p013-t357 pages=13 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1120,16 +1118,14 @@ COMPTE DE RÉSULTAT PAR NATURE 2012-2015
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p037-t357 pages=37 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 40 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1900,16 +1896,14 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p057-t357 pages=57 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2638,16 +2632,14 @@ Les dépenses liées aux nouvelles opérations de la Maison de la radio (qui con
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p077-t357 pages=77 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 89 |
-| Justification au premier euro | 92 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 89
+- Justification au premier euro — p. 92
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 France Médias Monde Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3433,16 +3425,14 @@ Les effectifs de France Médias Monde en 2015 s’élèvent à 1808 équivalent 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p099-t357 pages=99 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 112 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 112
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Institut national de l'audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -4228,16 +4218,14 @@ La hausse des investissements de cette ligne est liée au premier appel de fonds
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p123-t357 pages=123 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 124 |
-| Objectifs et indicateurs de performance | 126 |
-| Présentation des crédits et des dépenses fiscales | 134 |
-| Justification au premier euro | 136 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 124
+- Objectifs et indicateurs de performance — p. 126
+- Présentation des crédits et des dépenses fiscales — p. 134
+- Justification au premier euro — p. 136
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 TV5 Monde Programme n° 847 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

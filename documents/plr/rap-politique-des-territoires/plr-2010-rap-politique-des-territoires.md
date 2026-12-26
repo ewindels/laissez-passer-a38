@@ -1748,15 +1748,13 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 
 ### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p057-t212 pages=57 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Rappel de la présentation du programme | 65 |
-| Objectifs et indicateurs de performance | 67 |
-| Justification au premier euro | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Rappel de la présentation du programme — p. 65
+- Objectifs et indicateurs de performance — p. 67
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Interventions territoriales de l’État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

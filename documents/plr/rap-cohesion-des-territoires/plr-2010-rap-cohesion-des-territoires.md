@@ -6203,15 +6203,13 @@ L’identification des coûts complets par action a été valorisée sur la base
 
 #### RÉNOVATION THERMIQUE DES LOGEMENTS MINISTRE CONCERNE : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p199-t224 pages=199 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 200 |
-| Présentation des crédits et des dépenses fiscales | 202 |
-| Rappel de la présentation du programme | 205 |
-| Objectifs et indicateurs de performance | 207 |
-| Justification au premier euro | 210 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 200
+- Présentation des crédits et des dépenses fiscales — p. 202
+- Rappel de la présentation du programme — p. 205
+- Objectifs et indicateurs de performance — p. 207
+- Justification au premier euro — p. 210
+<!-- /sommaire -->
 
 <!-- p. 200 -->
 <!-- entete-page: 200 Rénovation thermique des logements Programme n° 331 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

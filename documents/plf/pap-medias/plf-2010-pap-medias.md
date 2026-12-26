@@ -99,15 +99,13 @@ Sauf indication contraire, les montants de crédits figurant dans les tableaux d
 
 #### MÉDIAS
 
-<!-- tableau id=p007-t174 pages=7 -->
 MÉDIAS
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Indicateurs principaux de la mission | 12 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Indicateurs principaux de la mission — p. 12
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Médias Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
@@ -1396,15 +1394,13 @@ Il n'existe pas de retraitement pour la LFI 2009 et donc pas de déversement cor
 
 #### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p069-t225 pages=69 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 70 |
-| Présentation des crédits et des dépenses fiscales | 72 |
-| Présentation du programme et des actions | 76 |
-| Objectifs et indicateurs de performance | 80 |
-| Justification au premier euro | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Présentation du programme et des actions — p. 76
+- Objectifs et indicateurs de performance — p. 80
+- Justification au premier euro — p. 82
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Contribution au financement de l’audiovisuel Programme n° 313 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -1887,17 +1883,15 @@ Ce financement permettra ainsi la mise en œuvre par France Télé Numérique  d
 
 #### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p087-t212 pages=87 -->
 ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 88 |
-| Présentation des crédits et des dépenses fiscales | 90 |
-| Présentation du programme et des actions | 93 |
-| Objectifs et indicateurs de performance | 99 |
-| Justification au premier euro | 106 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 90
+- Présentation du programme et des actions — p. 93
+- Objectifs et indicateurs de performance — p. 99
+- Justification au premier euro — p. 106
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Action audiovisuelle extérieure Programme n° 115 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

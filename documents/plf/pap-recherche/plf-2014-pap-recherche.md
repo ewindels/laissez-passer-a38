@@ -13690,15 +13690,13 @@ Les crédits budgétaires du programme après ventilation progressent globalemen
 
 ### ÉCOSYSTÈMES D’EXCELLENCE MINISTRE CONCERNÉ : GENEVIÈVE FIORASO, MINISTRE DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p385-t395 pages=385 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 386 |
-| Objectifs et indicateurs de performance | 388 |
-| Présentation des crédits et des dépenses fiscales | 395 |
-| Justification au premier euro | 397 |
-| Opérateurs | 405 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 386
+- Objectifs et indicateurs de performance — p. 388
+- Présentation des crédits et des dépenses fiscales — p. 395
+- Justification au premier euro — p. 397
+- Opérateurs — p. 405
+<!-- /sommaire -->
 
 <!-- p. 386 -->
 <!-- entete-page: 386 Écosystèmes d’excellence Programme n° 409 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -16373,15 +16371,13 @@ Les crédits de rémunérations et de soutien déversés sur le programme 190 re
 
 ### RECHERCHE DANS LE DOMAINE DE L’AÉRONAUTIQUE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p477-t395 pages=477 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 478 |
-| Objectifs et indicateurs de performance | 479 |
-| Présentation des crédits et des dépenses fiscales | 481 |
-| Justification au premier euro | 483 |
-| Opérateurs | 485 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 478
+- Objectifs et indicateurs de performance — p. 479
+- Présentation des crédits et des dépenses fiscales — p. 481
+- Justification au premier euro — p. 483
+- Opérateurs — p. 485
+<!-- /sommaire -->
 
 <!-- p. 478 -->
 <!-- entete-page: 478 Recherche dans le domaine de l’aéronautique Programme n° 410 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

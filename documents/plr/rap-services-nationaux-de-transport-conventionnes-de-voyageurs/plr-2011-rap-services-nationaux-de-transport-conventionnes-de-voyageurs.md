@@ -230,15 +230,13 @@ Cet écart de recettes par rapport à la prévision correspond pour l’essentie
 
 CONTRIBUTION À L’EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p015-t224 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 21 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 21
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -690,15 +688,13 @@ Les autorisations d’engagement et les crédits de paiement qui n’ont pas ét
 
 CONTRIBUTION AU MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p029-t224 pages=29 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Rappel de la présentation du programme | 34 |
-| Objectifs et indicateurs de performance | 36 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Rappel de la présentation du programme — p. 34
+- Objectifs et indicateurs de performance — p. 36
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

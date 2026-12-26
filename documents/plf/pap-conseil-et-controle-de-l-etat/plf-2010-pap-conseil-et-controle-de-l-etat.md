@@ -1740,15 +1740,13 @@ Entre la LFI 2009 et le PLF 2010, la progression des crédits affectés à l’a
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p057-t225 pages=57 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Présentation du programme et des actions | 62 |
-| Objectifs et indicateurs de performance | 66 |
-| Justification au premier euro | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Présentation du programme et des actions — p. 62
+- Objectifs et indicateurs de performance — p. 66
+- Justification au premier euro — p. 69
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

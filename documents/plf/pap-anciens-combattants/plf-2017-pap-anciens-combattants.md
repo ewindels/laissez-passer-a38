@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-<!-- tableau id=p007-t331 pages=7 -->
 ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -385,14 +383,12 @@ L’action 02 « Indemnisation des victimes d’actes de barbarie durant la seco
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1019,15 +1015,13 @@ SYNTHÈSE ACTION 02
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p037-t396 pages=37 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 40 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 51 |
-| Opérateurs | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 51
+- Opérateurs — p. 71
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -2866,14 +2860,12 @@ Les emplois hors plafond et l’essentiel des contrats aidés correspondent aux 
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p083-t406 pages=83 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 85 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Justification au premier euro | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 85
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Justification au premier euro — p. 91
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

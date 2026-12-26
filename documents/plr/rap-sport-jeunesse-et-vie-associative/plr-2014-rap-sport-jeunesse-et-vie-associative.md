@@ -4345,16 +4345,14 @@ Enfin, le compte 40111 “fournisseurs achats” a lui aussi connu une forte bai
 
 ### MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-<!-- tableau id=p121-t357 pages=121 -->
 MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 122 |
-| Objectifs et indicateurs de performance | 124 |
-| Présentation des crédits et des dépenses fiscales | 126 |
-| Justification au premier euro | 129 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 122
+- Objectifs et indicateurs de performance — p. 124
+- Présentation des crédits et des dépenses fiscales — p. 126
+- Justification au premier euro — p. 129
+<!-- /sommaire -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 Projets innovants en faveur de la jeunesse Programme n° 411 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ACTION EXTÉRIEURE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Action extérieure de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -443,14 +441,12 @@ Il est à noter que les crédits de T2 sur le programme 185 sont regroupés sur 
 
 ### MINISTRE CONCERNÉ :JEAN-MARC AYRAULT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p019-t408 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 36
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -2809,15 +2805,13 @@ Le budget prévu en 2017 pour les véhicules blindés s’élève à 5,03 M€ e
 
 ### MINISTRE CONCERNÉ :JEAN-MARC AYRAULT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p077-t408 pages=77 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 83 |
-| Présentation des crédits et des dépenses fiscales | 92 |
-| Justification au premier euro | 95 |
-| Opérateurs | 120 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 83
+- Présentation des crédits et des dépenses fiscales — p. 92
+- Justification au premier euro — p. 95
+- Opérateurs — p. 120
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Diplomatie culturelle et d'influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -4934,14 +4928,12 @@ Une diminution de 3 ETPT sous plafond en PLF 2017 est appliquée à l’opérate
 
 ### MINISTRE CONCERNÉ :JEAN-MARC AYRAULT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p139-t408 pages=139 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 140 |
-| Objectifs et indicateurs de performance | 142 |
-| Présentation des crédits et des dépenses fiscales | 145 |
-| Justification au premier euro | 148 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 140
+- Objectifs et indicateurs de performance — p. 142
+- Présentation des crédits et des dépenses fiscales — p. 145
+- Justification au premier euro — p. 148
+<!-- /sommaire -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Français à l'étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

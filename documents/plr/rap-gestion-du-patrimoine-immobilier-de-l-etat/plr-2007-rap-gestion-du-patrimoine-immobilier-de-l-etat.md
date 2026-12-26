@@ -466,15 +466,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p019-t225 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Rappel de la présentation du programme | 25 |
-| Objectifs et indicateurs de performance | 27 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Rappel de la présentation du programme — p. 25
+- Objectifs et indicateurs de performance — p. 27
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -841,15 +839,13 @@ La contribution au désendettement, ventilée par ministère, apparaît dans le 
 
 ### DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p033-t225 pages=33 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Rappel de la présentation du programme | 38 |
-| Objectifs et indicateurs de performance | 41 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Rappel de la présentation du programme — p. 38
+- Objectifs et indicateurs de performance — p. 41
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Dépenses immobilières Programme n° 722 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

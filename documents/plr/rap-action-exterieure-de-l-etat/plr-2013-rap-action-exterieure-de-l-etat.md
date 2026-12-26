@@ -412,17 +412,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p021-t382 pages=21 -->
 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 69 |
-| Analyse des coûts du programme et des actions | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 69
+- Analyse des coûts du programme et des actions — p. 114
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -5749,17 +5747,15 @@ Le montant de 125 763 € correspond à l’amortissement du logiciel AGE pour l
 
 ### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p193-t382 pages=193 -->
 FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 196 |
-| Présentation des crédits et des dépenses fiscales | 202 |
-| Justification au premier euro | 208 |
-| Analyse des coûts du programme et des actions | 231 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 196
+- Présentation des crédits et des dépenses fiscales — p. 202
+- Justification au premier euro — p. 208
+- Analyse des coûts du programme et des actions — p. 231
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Français à l’étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

@@ -1143,16 +1143,14 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 
 ### APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-<!-- tableau id=p037-t331 pages=37 -->
 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2025,16 +2023,14 @@ S’agissant des garanties apportées aux prêts de la BEI dans le cadre de son 
 
 ### ÉPARGNE
 
-<!-- tableau id=p063-t331 pages=63 -->
 ÉPARGNE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 69 |
-| Justification au premier euro | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 69
+- Justification au premier euro — p. 78
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2667,15 +2663,13 @@ La dépense au titre de 2018 s’élève à 0,56 M€, soit une baisse de 28 % p
 
 ### MAJORATION DE RENTES
 
-<!-- tableau id=p085-t331 pages=85 -->
 MAJORATION DE RENTES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Justification au premier euro | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Justification au premier euro — p. 91
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

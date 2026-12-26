@@ -107,15 +107,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SÉCURITÉS
 
-<!-- tableau id=p007-t331 pages=7 -->
 SÉCURITÉS
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -677,17 +675,15 @@ Le programme 207 ne comprend plus depuis le 1er janvier 2015 de crédits de rém
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p023-t357 pages=23 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 45 |
-| Opérateurs | 74 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 45
+- Opérateurs — p. 74
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3177,16 +3173,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p085-t357 pages=85 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 89 |
-| Présentation des crédits et des dépenses fiscales | 103 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 89
+- Présentation des crédits et des dépenses fiscales — p. 103
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -5420,16 +5414,14 @@ L’action 05 regroupe l’ensemble des missions de nature militaire, accomplies
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p135-t357 pages=135 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 136 |
-| Objectifs et indicateurs de performance | 138 |
-| Présentation des crédits et des dépenses fiscales | 142 |
-| Justification au premier euro | 147 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 136
+- Objectifs et indicateurs de performance — p. 138
+- Présentation des crédits et des dépenses fiscales — p. 142
+- Justification au premier euro — p. 147
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -6407,16 +6399,14 @@ Les centres concernés par les dépenses présentées ci-dessus figurent dans le
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p161-t357 pages=161 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 162 |
-| Objectifs et indicateurs de performance | 165 |
-| Présentation des crédits et des dépenses fiscales | 172 |
-| Justification au premier euro | 179 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 162
+- Objectifs et indicateurs de performance — p. 165
+- Présentation des crédits et des dépenses fiscales — p. 172
+- Justification au premier euro — p. 179
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

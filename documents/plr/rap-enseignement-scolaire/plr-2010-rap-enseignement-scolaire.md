@@ -13591,15 +13591,13 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 
 ### INTERNATS D’EXCELLENCE ET ÉGALITÉ DES CHANCES MINISTRE CONCERNÉ : LUC CHATEL, MINISTRE DE L’ÉDUCATION NATIONALE, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
-<!-- tableau id=p381-t224 pages=381 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 382 |
-| Présentation des crédits et des dépenses fiscales | 385 |
-| Rappel de la présentation du programme | 388 |
-| Objectifs et indicateurs de performance | 390 |
-| Justification au premier euro | 394 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 382
+- Présentation des crédits et des dépenses fiscales — p. 385
+- Rappel de la présentation du programme — p. 388
+- Objectifs et indicateurs de performance — p. 390
+- Justification au premier euro — p. 394
+<!-- /sommaire -->
 
 <!-- p. 382 -->
 <!-- entete-page: 382 Internats d’excellence et égalité des chances Programme n° 324 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

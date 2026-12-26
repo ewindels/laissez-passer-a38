@@ -631,14 +631,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
-<!-- tableau id=p023-t404 pages=23 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1768,14 +1766,12 @@ Il est utile de préciser que ces écritures correspondent à un mouvement d’�
 
 ### AIDE À L'ACCÈS AU LOGEMENT
 
-<!-- tableau id=p059-t404 pages=59 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 63 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 63
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2390,15 +2386,13 @@ La convention État-Action Logement du 2 décembre 2014 prévoit en effet l’ar
 
 ### URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
-<!-- tableau id=p077-t404 pages=77 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 84 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 108 |
-| Opérateurs | 134 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 108
+- Opérateurs — p. 134
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Urbanisme territoires et amélioration de l'habitat Programme n° 135 BILAN STRATÉGIQUE PLR 2019 -->
@@ -5448,14 +5442,12 @@ DÉPENSES PAR DESTINATION
 
 ### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p155-t404 pages=155 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 162 |
-| Présentation des crédits et des dépenses fiscales | 166 |
-| Justification au premier euro | 175 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 162
+- Présentation des crédits et des dépenses fiscales — p. 166
+- Justification au premier euro — p. 175
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 BILAN STRATÉGIQUE PLR 2019 -->
@@ -7183,14 +7175,12 @@ A l'inverse, parmi les crédits mentionnés ci-dessus, seule la dotation à Busi
 
 ### INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-<!-- tableau id=p205-t404 pages=205 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 206 |
-| Objectifs et indicateurs de performance | 208 |
-| Présentation des crédits | 213 |
-| Justification au premier euro | 218 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 206
+- Objectifs et indicateurs de performance — p. 208
+- Présentation des crédits — p. 213
+- Justification au premier euro — p. 218
+<!-- /sommaire -->
 
 <!-- p. 206 -->
 <!-- entete-page: 206 Interventions territoriales de l'État Programme n° 162 BILAN STRATÉGIQUE PLR 2019 -->
@@ -8376,14 +8366,12 @@ Les principaux opérateurs financés dans le cadre du programme en 2019 sont les
 
 ### POLITIQUE DE LA VILLE
 
-<!-- tableau id=p235-t404 pages=235 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 236 |
-| Objectifs et indicateurs de performance | 240 |
-| Présentation des crédits et des dépenses fiscales | 244 |
-| Justification au premier euro | 254 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 236
+- Objectifs et indicateurs de performance — p. 240
+- Présentation des crédits et des dépenses fiscales — p. 244
+- Justification au premier euro — p. 254
+<!-- /sommaire -->
 
 <!-- p. 236 -->
 <!-- entete-page: 236 Politique de la ville Programme n° 147 BILAN STRATÉGIQUE PLR 2019 -->

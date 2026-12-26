@@ -266,17 +266,15 @@ L’avance octroyée au FPRNM début 2011, à hauteur de 100 M€, a vocation à
 
 ### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p015-t224 pages=15 -->
 PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Présentation du programme et des actions | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Présentation du programme et des actions — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances pour le logement des agents de l’État Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -597,17 +595,15 @@ La dotation proposée pour 2012 permet de verser 20 avances. Le montant moyen de
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p029-t212 pages=29 -->
 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Présentation du programme et des actions | 34 |
-| Objectifs et indicateurs de performance | 37 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Présentation du programme et des actions — p. 34
+- Objectifs et indicateurs de performance — p. 37
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -905,17 +901,15 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite re
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p043-t212 pages=43 -->
 PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Présentation du programme et des actions | 48 |
-| Objectifs et indicateurs de performance | 51 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Présentation du programme et des actions — p. 48
+- Objectifs et indicateurs de performance — p. 51
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -1187,16 +1181,14 @@ Il est attendu que les constructeurs poursuivent les axes de recherche et dével
 
 ### PRÊTS ET AVANCES AU FONDS DE PRÉVENTION DES RISQUES NATURELS MAJEURS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p057-t212 pages=57 -->
 PRÊTS ET AVANCES AU FONDS DE PRÉVENTION DES RISQUES NATURELS MAJEURS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Présentation du programme et des actions | 62 |
-| Justification au premier euro | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Présentation du programme et des actions — p. 62
+- Justification au premier euro — p. 65
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

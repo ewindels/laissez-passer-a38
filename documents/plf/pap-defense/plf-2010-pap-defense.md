@@ -107,16 +107,14 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### DÉFENSE
 
-<!-- tableau id=p007-t174 pages=7 -->
 DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Indicateurs principaux de la mission | 11 |
-| Introduction : le PAP 2010 est présenté selon le référentiel d’activités | 13 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Indicateurs principaux de la mission — p. 11
+- Introduction : le PAP 2010 est présenté selon le référentiel d’activités — p. 13
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Défense Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->

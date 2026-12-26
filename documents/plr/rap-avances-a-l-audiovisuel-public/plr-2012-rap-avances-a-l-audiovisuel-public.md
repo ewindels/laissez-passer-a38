@@ -286,14 +286,12 @@ Au total, les recettes s’élèvent à 3 290,4 M€.
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t407 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1092,14 +1090,12 @@ Au stade de la prévision, la masse salariale de l’entreprise unique (c'est-à
 
 ### ARTE FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p039-t407 pages=39 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 43 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 43
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1973,14 +1969,12 @@ Les comptes sociaux ne seront définitivement approuvés qu'en juin 2013. En voi
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p063-t407 pages=63 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 72 |
-| Justification au premier euro | 77 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Justification au premier euro — p. 77
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2751,13 +2745,11 @@ BILAN - PASSIF
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p085-t407 pages=85 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Justification au premier euro | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Justification au premier euro — p. 91
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -3372,14 +3364,12 @@ Le budget 2012 consolidé de TV5 Monde, incluant les filiales TV5 USA et TV5 Arg
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p103-t407 pages=103 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 106 |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Justification au premier euro | 115 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Justification au premier euro — p. 115
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

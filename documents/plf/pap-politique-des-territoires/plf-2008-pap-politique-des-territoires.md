@@ -1408,15 +1408,13 @@ Les crédits déversés par le programme « Coordination du travail gouvernement
 
 ## INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p053-t213 pages=53 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 54 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Présentation du programme et des actions | 61 |
-| Objectifs et indicateurs de performance | 68 |
-| Justification au premier euro | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Présentation du programme et des actions — p. 61
+- Objectifs et indicateurs de performance — p. 68
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Interventions territoriales de l’État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->

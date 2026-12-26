@@ -484,17 +484,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p019-t370 pages=19 -->
 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Justification au premier euro | 64 |
-| Analyse des coûts du programme et des actions | 106 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Justification au premier euro — p. 64
+- Analyse des coûts du programme et des actions — p. 106
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -6320,17 +6318,15 @@ L’analyse des coûts directs par action « se calque » sur l’analyse des d�
 
 ### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p195-t357 pages=195 -->
 FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 196 |
-| Objectifs et indicateurs de performance | 199 |
-| Présentation des crédits et des dépenses fiscales | 204 |
-| Justification au premier euro | 211 |
-| Analyse des coûts du programme et des actions | 235 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 196
+- Objectifs et indicateurs de performance — p. 199
+- Présentation des crédits et des dépenses fiscales — p. 204
+- Justification au premier euro — p. 211
+- Analyse des coûts du programme et des actions — p. 235
+<!-- /sommaire -->
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Français à l’étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -7647,15 +7643,13 @@ Les coûts directs du programme comprennent des charges décaissées (personnel,
 
 ### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8 MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p239-t370 pages=239 -->
 PRÉSIDENCE FRANÇAISE DU G20 ET DU G8 MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 240 |
-| Présentation des crédits et des dépenses fiscales | 242 |
-| Justification au premier euro | 247 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 240
+- Présentation des crédits et des dépenses fiscales — p. 242
+- Justification au premier euro — p. 247
+<!-- /sommaire -->
 
 <!-- p. 240 -->
 <!-- entete-page: 240 Présidence française du G20 et du G8 Programme n° 332 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

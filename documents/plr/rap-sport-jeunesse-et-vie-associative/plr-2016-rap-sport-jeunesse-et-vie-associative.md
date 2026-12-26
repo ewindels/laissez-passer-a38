@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sport, jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -452,17 +450,15 @@ Les autres EHB concernent les conventions pluriannuelles d’objectifs contract�
 
 ### SPORT
 
-<!-- tableau id=p021-t331 pages=21 -->
 SPORT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 45 |
-| Opérateurs | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 45
+- Opérateurs — p. 64
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2874,17 +2870,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### JEUNESSE ET VIE ASSOCIATIVE
 
-<!-- tableau id=p083-t331 pages=83 -->
 JEUNESSE ET VIE ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 87 |
-| Présentation des crédits et des dépenses fiscales | 92 |
-| Justification au premier euro | 100 |
-| Opérateurs | 113 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 87
+- Présentation des crédits et des dépenses fiscales — p. 92
+- Justification au premier euro — p. 100
+- Opérateurs — p. 113
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

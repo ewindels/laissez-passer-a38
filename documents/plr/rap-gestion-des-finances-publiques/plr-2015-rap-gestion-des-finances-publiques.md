@@ -114,15 +114,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-<!-- tableau id=p007-t331 pages=7 -->
 GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -694,16 +692,14 @@ Ce montant s’élevait à 80 M€ en 2014.
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p025-t357 pages=25 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 31 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 31
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3692,16 +3688,14 @@ Enfin, depuis 2013, la DGFiP est pleinement impliquée dans la conduite du plan 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p099-t357 pages=99 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 113 |
-| Justification au premier euro | 120 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 113
+- Justification au premier euro — p. 120
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -5926,16 +5920,14 @@ Les dépenses d’intervention sur l’action n° 07 sont des erreurs d’imputa
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p153-t357 pages=153 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 157 |
-| Présentation des crédits et des dépenses fiscales | 166 |
-| Justification au premier euro | 172 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 157
+- Présentation des crédits et des dépenses fiscales — p. 166
+- Justification au premier euro — p. 172
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -8188,16 +8180,14 @@ A l’issue de cette année 2015, l’EPA présente une situation budgétaire fa
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p209-t357 pages=209 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 210 |
-| Objectifs et indicateurs de performance | 212 |
-| Présentation des crédits et des dépenses fiscales | 214 |
-| Justification au premier euro | 219 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 210
+- Objectifs et indicateurs de performance — p. 212
+- Présentation des crédits et des dépenses fiscales — p. 214
+- Justification au premier euro — p. 219
+<!-- /sommaire -->
 
 <!-- p. 210 -->
 <!-- entete-page: 210 Entretien des bâtiments de l'État Programme n° 309 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -8949,17 +8939,15 @@ Plusieurs raisons sont à l'origine de cette baisse :
 
 ### MINISTRE CONCERNÉE EN 2015 : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p231-t369 pages=231 -->
 MINISTRE CONCERNÉE EN 2015 : MARYLISE LEBRANCHU, MINISTRE DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 232 |
-| Objectifs et indicateurs de performance | 236 |
-| Présentation des crédits et des dépenses fiscales | 241 |
-| Justification au premier euro | 246 |
-| Opérateurs | 258 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 232
+- Objectifs et indicateurs de performance — p. 236
+- Présentation des crédits et des dépenses fiscales — p. 241
+- Justification au premier euro — p. 246
+- Opérateurs — p. 258
+<!-- /sommaire -->
 
 <!-- p. 232 -->
 <!-- entete-page: 232 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

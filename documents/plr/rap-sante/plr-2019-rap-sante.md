@@ -373,15 +373,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 32 |
-| Opérateurs | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 32
+- Opérateurs — p. 55
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prévention sécurité sanitaire et offre de soins Programme n° 204 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2681,14 +2679,12 @@ Pour faire face au retour à temps plein des personnels en congé parental 2 ET
 
 ### PROTECTION MALADIE
 
-<!-- tableau id=p071-t404 pages=71 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Justification au premier euro | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Justification au premier euro — p. 83
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Protection maladie Programme n° 183 BILAN STRATÉGIQUE PLR 2019 -->

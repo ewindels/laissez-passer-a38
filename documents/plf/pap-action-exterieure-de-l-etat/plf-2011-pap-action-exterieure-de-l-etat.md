@@ -6533,17 +6533,15 @@ Le programme 151 «Français à l’étranger et affaires consulaires» reçoit 
 
 ### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8
 
-<!-- tableau id=p195-t173 pages=195 -->
 PRÉSIDENCE FRANÇAISE DU G20 ET DU G8
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 196 |
-| Présentation des crédits et des dépenses fiscales | 197 |
-| Présentation du programme et des actions | 199 |
-| Objectifs et indicateurs de performance | 202 |
-| Justification au premier euro | 203 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 196
+- Présentation des crédits et des dépenses fiscales — p. 197
+- Présentation du programme et des actions — p. 199
+- Objectifs et indicateurs de performance — p. 202
+- Justification au premier euro — p. 203
+<!-- /sommaire -->
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Présidence française du G20 et du G8 Programme n° 332 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

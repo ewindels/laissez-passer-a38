@@ -3526,14 +3526,12 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 
 #### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p117-t212 pages=117 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 118 |
-| Présentation des crédits et des dépenses fiscales | 119 |
-| Rappel de la présentation du programme | 123 |
-| Justification au premier euro | 125 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 119
+- Rappel de la présentation du programme — p. 123
+- Justification au premier euro — p. 125
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

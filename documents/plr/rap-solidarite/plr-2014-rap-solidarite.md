@@ -431,17 +431,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p017-t369 pages=17 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 31 |
-| Analyse des coûts du programme et des actions | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 31
+- Analyse des coûts du programme et des actions — p. 51
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -2927,17 +2925,15 @@ Le programme 106 est un programme sur lequel sont imputés 248 M€ de dépense.
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p091-t369 pages=91 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 96 |
-| Présentation des crédits et des dépenses fiscales | 104 |
-| Justification au premier euro | 114 |
-| Analyse des coûts du programme et des actions | 134 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 96
+- Présentation des crédits et des dépenses fiscales — p. 104
+- Justification au premier euro — p. 114
+- Analyse des coûts du programme et des actions — p. 134
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -4398,17 +4394,15 @@ Toutefois, ce sont les informations relatives aux engagements hors bilan (EHB) f
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p139-t369 pages=139 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 140 |
-| Objectifs et indicateurs de performance | 145 |
-| Présentation des crédits et des dépenses fiscales | 149 |
-| Justification au premier euro | 154 |
-| Analyse des coûts du programme et des actions | 169 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 140
+- Objectifs et indicateurs de performance — p. 145
+- Présentation des crédits et des dépenses fiscales — p. 149
+- Justification au premier euro — p. 154
+- Analyse des coûts du programme et des actions — p. 169
+<!-- /sommaire -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

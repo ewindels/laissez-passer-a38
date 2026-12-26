@@ -301,17 +301,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### EMPLOI OUTRE-MER
 
-<!-- tableau id=p015-t331 pages=15 -->
 EMPLOI OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 30 |
-| Opérateurs | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 30
+- Opérateurs — p. 62
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Emploi outre-mer Programme n° 138 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2344,16 +2342,14 @@ En effet, comme indiqué supra, l’Agence s’est engagée au cours de l’ann�
 
 ### CONDITIONS DE VIE OUTRE-MER
 
-<!-- tableau id=p073-t331 pages=73 -->
 CONDITIONS DE VIE OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 76 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Justification au premier euro | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Justification au premier euro — p. 88
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

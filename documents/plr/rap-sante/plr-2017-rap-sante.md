@@ -364,17 +364,15 @@ Le programme 204 « Prévention, sécurité sanitaire et offre de soins » compr
 
 ### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-<!-- tableau id=p019-t331 pages=19 -->
 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 37 |
-| Opérateurs | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 37
+- Opérateurs — p. 59
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3207,16 +3205,14 @@ Les objectifs se sont donc recentrés principalement sur les contrats à objet d
 
 ### PROTECTION MALADIE
 
-<!-- tableau id=p091-t331 pages=91 -->
 PROTECTION MALADIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 94 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 103 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 103
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

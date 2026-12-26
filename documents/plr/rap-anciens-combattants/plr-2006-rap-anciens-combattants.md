@@ -3920,15 +3920,13 @@ Pour cette première échéance des rapports annuels de performance, l’exercic
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-<!-- tableau id=p115-t223 pages=115 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 116 |
-| Présentation des crédits et des dépenses fiscales | 117 |
-| Rappel de la présentation du programme | 122 |
-| Justification au premier euro | 124 |
-| Analyse des coûts du programme et des actions | 129 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 116
+- Présentation des crédits et des dépenses fiscales — p. 117
+- Rappel de la présentation du programme — p. 122
+- Justification au premier euro — p. 124
+- Analyse des coûts du programme et des actions — p. 129
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->

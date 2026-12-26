@@ -226,15 +226,13 @@ La progression de la masse salariale, assiette de la taxe d’apprentissage, a c
 
 ### RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-<!-- tableau id=p015-t331 pages=15 -->
 RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -520,16 +518,14 @@ Le versement auprès des conseils régionaux a fait l’objet d’un acte de ges
 
 ### CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-<!-- tableau id=p025-t341 pages=25 -->
 CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

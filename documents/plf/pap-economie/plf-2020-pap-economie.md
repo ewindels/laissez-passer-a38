@@ -434,15 +434,13 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p019-t450 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 42 |
-| Opérateurs | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 42
+- Opérateurs — p. 71
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2357,14 +2355,12 @@ Pour réaliser ses missions, Business France s’appuie sur 1 536 ETPT à la fi
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p077-t450 pages=77 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 80 |
-| Présentation des crédits et des dépenses fiscales | 82 |
-| Justification au premier euro | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 82
+- Justification au premier euro — p. 86
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Plan France Très haut débit Programme n° 343 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2684,14 +2680,12 @@ Le Grand plan d’investissement (Initiative 19) poursuit le soutien au déploie
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p091-t450 pages=91 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 102 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 102
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Statistiques et études économiques Programme n° 220 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3789,14 +3783,12 @@ La formation de statisticiens-économistes pour l’administration et le secteur
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p119-t450 pages=119 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 122 |
-| Présentation des crédits et des dépenses fiscales | 129 |
-| Justification au premier euro | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 122
+- Présentation des crédits et des dépenses fiscales — p. 129
+- Justification au premier euro — p. 133
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

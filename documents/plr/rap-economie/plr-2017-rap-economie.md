@@ -115,15 +115,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCONOMIE
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCONOMIE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -605,17 +603,15 @@ Ainsi en 2017, les dépenses directes correspondent à une opération de verseme
 
 ### DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
 
-<!-- tableau id=p023-t331 pages=23 -->
 DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 49 |
-| Opérateurs | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 49
+- Opérateurs — p. 82
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -4201,16 +4197,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-<!-- tableau id=p105-t331 pages=105 -->
 PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Justification au premier euro | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Justification au premier euro — p. 114
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Plan 'France Très haut débit' Programme n° 343 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -4629,16 +4623,14 @@ Par ailleurs, sur décision du Premier ministre en date du 27/11/2017, un redép
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
-<!-- tableau id=p119-t331 pages=119 -->
 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 123 |
-| Présentation des crédits et des dépenses fiscales | 127 |
-| Justification au premier euro | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 123
+- Présentation des crédits et des dépenses fiscales — p. 127
+- Justification au premier euro — p. 133
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -6015,16 +6007,14 @@ Au titre de cette action, 122 ETPT ont été consommés, répartis en 29 ETPT d�
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE
 
-<!-- tableau id=p153-t331 pages=153 -->
 STRATÉGIE ÉCONOMIQUE ET FISCALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 157 |
-| Présentation des crédits et des dépenses fiscales | 164 |
-| Justification au premier euro | 171 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 157
+- Présentation des crédits et des dépenses fiscales — p. 164
+- Justification au premier euro — p. 171
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

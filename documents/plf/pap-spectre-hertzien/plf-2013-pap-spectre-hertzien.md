@@ -295,13 +295,11 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN ET INTERCEPTION ET TRAITEMENT DES ÉMISSIONS ÉLECTROMAGNÉTIQUES (MINISTÈRE DE LA DÉFENSE) MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p019-t393 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -647,15 +645,13 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 
 ### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN ET DES INFRASTRUCTURES DU RÉSEAU PHYSIQUE DE TÉLÉCOMMUNICATIONS DU MINISTÈRE DE L’INTÉRIEUR MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p029-t380 pages=29 -->
 OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN ET DES INFRASTRUCTURES DU RÉSEAU PHYSIQUE DE TÉLÉCOMMUNICATIONS DU MINISTÈRE DE L’INTÉRIEUR MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l’intérieur Programme n° 763 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

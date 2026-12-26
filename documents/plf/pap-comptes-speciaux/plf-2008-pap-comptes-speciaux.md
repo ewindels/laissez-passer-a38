@@ -537,17 +537,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p027-t200 pages=27 -->
 MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Présentation du programme et des actions | 35 |
-| Objectifs et indicateurs de performance | 41 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Présentation du programme et des actions — p. 35
+- Objectifs et indicateurs de performance — p. 41
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Industries cinématographiques Programme n° 711 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -1393,17 +1391,15 @@ La gestion de l’établissement public est financée à hauteur de 60 % par des
 
 ## MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p055-t200 pages=55 -->
 MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Présentation du programme et des actions | 63 |
-| Objectifs et indicateurs de performance | 67 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Présentation du programme et des actions — p. 63
+- Objectifs et indicateurs de performance — p. 67
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Industries audiovisuelles Programme n° 712 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -2043,17 +2039,15 @@ La gestion de l’établissement public est financée à hauteur de 60 % par des
 
 ## MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p077-t200 pages=77 -->
 MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Présentation du programme et des actions | 83 |
-| Objectifs et indicateurs de performance | 86 |
-| Justification au premier euro | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Présentation du programme et des actions — p. 83
+- Objectifs et indicateurs de performance — p. 86
+- Justification au premier euro — p. 88
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Soutien à l’expression radiophonique locale Programme n° 713 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -2510,17 +2504,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT ET DE L’AMÉNAGEMENT DURABLES
 
-<!-- tableau id=p097-t213 pages=97 -->
 MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT ET DE L’AMÉNAGEMENT DURABLES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Présentation du programme et des actions | 104 |
-| Objectifs et indicateurs de performance | 107 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Présentation du programme et des actions — p. 104
+- Objectifs et indicateurs de performance — p. 107
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -3006,17 +2998,15 @@ Remplacement des véhicules supports radars mobiles : 1 million € : Les véhic
 
 ## MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p117-t213 pages=117 -->
 MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 118 |
-| Présentation des crédits et des dépenses fiscales | 119 |
-| Présentation du programme et des actions | 123 |
-| Objectifs et indicateurs de performance | 126 |
-| Justification au premier euro | 127 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 119
+- Présentation du programme et des actions — p. 123
+- Objectifs et indicateurs de performance — p. 126
+- Justification au premier euro — p. 127
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -3391,17 +3381,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p135-t200 pages=135 -->
 MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 136 |
-| Présentation des crédits et des dépenses fiscales | 137 |
-| Présentation du programme et des actions | 141 |
-| Objectifs et indicateurs de performance | 144 |
-| Justification au premier euro | 145 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 137
+- Présentation du programme et des actions — p. 141
+- Objectifs et indicateurs de performance — p. 144
+- Justification au premier euro — p. 145
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Développement agricole et rural pluriannuel Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -3797,17 +3785,15 @@ La forte augmentation des crédits proposés est compensée par une diminution �
 
 ## MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p151-t200 pages=151 -->
 MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 152 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Présentation du programme et des actions | 156 |
-| Objectifs et indicateurs de performance | 159 |
-| Justification au premier euro | 161 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Présentation du programme et des actions — p. 156
+- Objectifs et indicateurs de performance — p. 159
+- Justification au premier euro — p. 161
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Innovation et partenariat Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -4237,16 +4223,14 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p173-t200 pages=173 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 174 |
-| Présentation des crédits et des dépenses fiscales | 175 |
-| Présentation du programme et des actions | 179 |
-| Justification au premier euro | 182 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 174
+- Présentation des crédits et des dépenses fiscales — p. 175
+- Présentation du programme et des actions — p. 179
+- Justification au premier euro — p. 182
+<!-- /sommaire -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -4490,17 +4474,15 @@ Ce taux de participation au désendettement de l’État est une fraction interm
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p185-t200 pages=185 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 186 |
-| Présentation des crédits et des dépenses fiscales | 188 |
-| Présentation du programme et des actions | 191 |
-| Objectifs et indicateurs de performance | 194 |
-| Justification au premier euro | 197 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 186
+- Présentation des crédits et des dépenses fiscales — p. 188
+- Présentation du programme et des actions — p. 191
+- Objectifs et indicateurs de performance — p. 194
+- Justification au premier euro — p. 197
+<!-- /sommaire -->
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Dépenses immobilières Programme n° 722 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -4965,17 +4947,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p207-t200 pages=207 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 208 |
-| Présentation des crédits et des dépenses fiscales | 209 |
-| Présentation du programme et des actions | 213 |
-| Objectifs et indicateurs de performance | 218 |
-| Justification au premier euro | 222 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 208
+- Présentation des crédits et des dépenses fiscales — p. 209
+- Présentation du programme et des actions — p. 213
+- Objectifs et indicateurs de performance — p. 218
+- Justification au premier euro — p. 222
+<!-- /sommaire -->
 
 <!-- p. 208 -->
 <!-- entete-page: 208 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -5571,17 +5551,15 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p227-t200 pages=227 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 228 |
-| Présentation des crédits et des dépenses fiscales | 229 |
-| Présentation du programme et des actions | 232 |
-| Objectifs et indicateurs de performance | 235 |
-| Justification au premier euro | 237 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 228
+- Présentation des crédits et des dépenses fiscales — p. 229
+- Présentation du programme et des actions — p. 232
+- Objectifs et indicateurs de performance — p. 235
+- Justification au premier euro — p. 237
+<!-- /sommaire -->
 
 <!-- p. 228 -->
 <!-- entete-page: 228 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -6216,17 +6194,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p251-t212 pages=251 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 252 |
-| Présentation des crédits et des dépenses fiscales | 253 |
-| Présentation du programme et des actions | 257 |
-| Objectifs et indicateurs de performance | 263 |
-| Justification au premier euro | 266 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 252
+- Présentation des crédits et des dépenses fiscales — p. 253
+- Présentation du programme et des actions — p. 257
+- Objectifs et indicateurs de performance — p. 263
+- Justification au premier euro — p. 266
+<!-- /sommaire -->
 
 <!-- p. 252 -->
 <!-- entete-page: 252 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -6848,17 +6824,15 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p271-t200 pages=271 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 272 |
-| Présentation des crédits et des dépenses fiscales | 273 |
-| Présentation du programme et des actions | 277 |
-| Objectifs et indicateurs de performance | 281 |
-| Justification au premier euro | 283 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 272
+- Présentation des crédits et des dépenses fiscales — p. 273
+- Présentation du programme et des actions — p. 277
+- Objectifs et indicateurs de performance — p. 281
+- Justification au premier euro — p. 283
+<!-- /sommaire -->
 
 <!-- p. 272 -->
 <!-- entete-page: 272 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -8174,16 +8148,14 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p317-t200 pages=317 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 318 |
-| Présentation des crédits et des dépenses fiscales | 319 |
-| Présentation du programme et des actions | 323 |
-| Justification au premier euro | 326 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 318
+- Présentation des crédits et des dépenses fiscales — p. 319
+- Présentation du programme et des actions — p. 323
+- Justification au premier euro — p. 326
+<!-- /sommaire -->
 
 <!-- p. 318 -->
 <!-- entete-page: 318 Relations avec l’Union monétaire ouest-africaine Programme n° 811 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -8416,16 +8388,14 @@ Aucun crédit n’est demandé en 2008 au titre de cette action. En effet, comme
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p329-t200 pages=329 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 330 |
-| Présentation des crédits et des dépenses fiscales | 331 |
-| Présentation du programme et des actions | 334 |
-| Justification au premier euro | 337 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 330
+- Présentation des crédits et des dépenses fiscales — p. 331
+- Présentation du programme et des actions — p. 334
+- Justification au premier euro — p. 337
+<!-- /sommaire -->
 
 <!-- p. 330 -->
 <!-- entete-page: 330 Relations avec l’Union monétaire d’Afrique centrale Programme n° 812 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -8642,16 +8612,14 @@ Aucun crédit n’est demandé en 2008 au titre de cette action. En effet, comme
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p341-t200 pages=341 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 342 |
-| Présentation des crédits et des dépenses fiscales | 343 |
-| Présentation du programme et des actions | 346 |
-| Justification au premier euro | 349 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 342
+- Présentation des crédits et des dépenses fiscales — p. 343
+- Présentation du programme et des actions — p. 346
+- Justification au premier euro — p. 349
+<!-- /sommaire -->
 
 <!-- p. 342 -->
 <!-- entete-page: 342 Relations avec l’Union des Comores Programme n° 813 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -8990,17 +8958,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p357-t212 pages=357 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 358 |
-| Présentation des crédits et des dépenses fiscales | 359 |
-| Présentation du programme et des actions | 363 |
-| Objectifs et indicateurs de performance | 366 |
-| Justification au premier euro | 368 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 358
+- Présentation des crédits et des dépenses fiscales — p. 359
+- Présentation du programme et des actions — p. 363
+- Objectifs et indicateurs de performance — p. 366
+- Justification au premier euro — p. 368
+<!-- /sommaire -->
 
 <!-- p. 358 -->
 <!-- entete-page: 358 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -9292,17 +9258,15 @@ Selon les derniers éléments disponibles, le besoin de trésorerie pour les ava
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p371-t212 pages=371 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 372 |
-| Présentation des crédits et des dépenses fiscales | 373 |
-| Présentation du programme et des actions | 376 |
-| Objectifs et indicateurs de performance | 379 |
-| Justification au premier euro | 381 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 372
+- Présentation des crédits et des dépenses fiscales — p. 373
+- Présentation du programme et des actions — p. 376
+- Objectifs et indicateurs de performance — p. 379
+- Justification au premier euro — p. 381
+<!-- /sommaire -->
 
 <!-- p. 372 -->
 <!-- entete-page: 372 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -9580,17 +9544,15 @@ Néanmoins, dans une perspective historique, un montant de crédits de 50 millio
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p385-t200 pages=385 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 386 |
-| Présentation des crédits et des dépenses fiscales | 387 |
-| Présentation du programme et des actions | 390 |
-| Objectifs et indicateurs de performance | 393 |
-| Justification au premier euro | 395 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 386
+- Présentation des crédits et des dépenses fiscales — p. 387
+- Présentation du programme et des actions — p. 390
+- Objectifs et indicateurs de performance — p. 393
+- Justification au premier euro — p. 395
+<!-- /sommaire -->
 
 <!-- p. 386 -->
 <!-- entete-page: 386 Avances à des services de l’État Programme n° 824 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -10063,17 +10025,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p405-t200 pages=405 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 406 |
-| Présentation des crédits et des dépenses fiscales | 408 |
-| Présentation du programme et des actions | 412 |
-| Objectifs et indicateurs de performance | 415 |
-| Justification au premier euro | 422 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 406
+- Présentation des crédits et des dépenses fiscales — p. 408
+- Présentation du programme et des actions — p. 412
+- Objectifs et indicateurs de performance — p. 415
+- Justification au premier euro — p. 422
+<!-- /sommaire -->
 
 <!-- p. 406 -->
 <!-- entete-page: 406 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -10616,17 +10576,15 @@ PLF 2008 PLF 2008 / Budget 2007 Écart Évol. 119,4 - 3,7 - 3,0 % 112,4 - 4,7 - 
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p427-t200 pages=427 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 428 |
-| Présentation des crédits et des dépenses fiscales | 430 |
-| Présentation du programme et des actions | 434 |
-| Objectifs et indicateurs de performance | 437 |
-| Justification au premier euro | 441 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 428
+- Présentation des crédits et des dépenses fiscales — p. 430
+- Présentation du programme et des actions — p. 434
+- Objectifs et indicateurs de performance — p. 437
+- Justification au premier euro — p. 441
+<!-- /sommaire -->
 
 <!-- p. 428 -->
 <!-- entete-page: 428 ARTE-France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -11078,17 +11036,15 @@ Le budget 2008 devrait donc se décomposer comme suit (avec pour mémoire le ré
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p445-t200 pages=445 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 446 |
-| Présentation des crédits et des dépenses fiscales | 448 |
-| Présentation du programme et des actions | 452 |
-| Objectifs et indicateurs de performance | 455 |
-| Justification au premier euro | 460 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 446
+- Présentation des crédits et des dépenses fiscales — p. 448
+- Présentation du programme et des actions — p. 452
+- Objectifs et indicateurs de performance — p. 455
+- Justification au premier euro — p. 460
+<!-- /sommaire -->
 
 <!-- p. 446 -->
 <!-- entete-page: 446 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -11653,17 +11609,15 @@ Financement de la réhabilitation de la Maison de la Radio :
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p465-t200 pages=465 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 466 |
-| Présentation des crédits et des dépenses fiscales | 467 |
-| Présentation du programme et des actions | 471 |
-| Objectifs et indicateurs de performance | 474 |
-| Justification au premier euro | 476 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 466
+- Présentation des crédits et des dépenses fiscales — p. 467
+- Présentation du programme et des actions — p. 471
+- Objectifs et indicateurs de performance — p. 474
+- Justification au premier euro — p. 476
+<!-- /sommaire -->
 
 <!-- p. 466 -->
 <!-- entete-page: 466 Radio France Internationale Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -12005,17 +11959,15 @@ Les projets de développements nouveaux envisagés pour l’année 2008 seront r
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p481-t200 pages=481 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 482 |
-| Présentation des crédits et des dépenses fiscales | 484 |
-| Présentation du programme et des actions | 488 |
-| Objectifs et indicateurs de performance | 491 |
-| Justification au premier euro | 494 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 482
+- Présentation des crédits et des dépenses fiscales — p. 484
+- Présentation du programme et des actions — p. 488
+- Objectifs et indicateurs de performance — p. 491
+- Justification au premier euro — p. 494
+<!-- /sommaire -->
 
 <!-- p. 482 -->
 <!-- entete-page: 482 Institut national de l’audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -12612,16 +12564,14 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p505-t212 pages=505 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 506 |
-| Présentation des crédits et des dépenses fiscales | 507 |
-| Présentation du programme et des actions | 511 |
-| Justification au premier euro | 515 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 506
+- Présentation des crédits et des dépenses fiscales — p. 507
+- Présentation du programme et des actions — p. 511
+- Justification au premier euro — p. 515
+<!-- /sommaire -->
 
 <!-- p. 506 -->
 <!-- entete-page: 506 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -13013,17 +12963,15 @@ PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, D�
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p521-t212 pages=521 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 522 |
-| Présentation des crédits et des dépenses fiscales | 523 |
-| Présentation du programme et des actions | 527 |
-| Objectifs et indicateurs de performance | 531 |
-| Justification au premier euro | 535 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 522
+- Présentation des crédits et des dépenses fiscales — p. 523
+- Présentation du programme et des actions — p. 527
+- Objectifs et indicateurs de performance — p. 531
+- Justification au premier euro — p. 535
+<!-- /sommaire -->
 
 <!-- p. 522 -->
 <!-- entete-page: 522 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -13614,17 +13562,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p547-t212 pages=547 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 548 |
-| Présentation des crédits et des dépenses fiscales | 549 |
-| Présentation du programme et des actions | 553 |
-| Objectifs et indicateurs de performance | 556 |
-| Justification au premier euro | 557 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 548
+- Présentation des crédits et des dépenses fiscales — p. 549
+- Présentation du programme et des actions — p. 553
+- Objectifs et indicateurs de performance — p. 556
+- Justification au premier euro — p. 557
+<!-- /sommaire -->
 
 <!-- p. 548 -->
 <!-- entete-page: 548 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -13908,17 +13854,15 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p561-t212 pages=561 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 562 |
-| Présentation des crédits et des dépenses fiscales | 563 |
-| Présentation du programme et des actions | 567 |
-| Objectifs et indicateurs de performance | 570 |
-| Justification au premier euro | 571 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 562
+- Présentation des crédits et des dépenses fiscales — p. 563
+- Présentation du programme et des actions — p. 567
+- Objectifs et indicateurs de performance — p. 570
+- Justification au premier euro — p. 571
+<!-- /sommaire -->
 
 <!-- p. 562 -->
 <!-- entete-page: 562 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -14177,16 +14121,14 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d'êt
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p575-t212 pages=575 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 576 |
-| Présentation des crédits et des dépenses fiscales | 577 |
-| Présentation du programme et des actions | 581 |
-| Justification au premier euro | 584 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 576
+- Présentation des crédits et des dépenses fiscales — p. 577
+- Présentation du programme et des actions — p. 581
+- Justification au premier euro — p. 584
+<!-- /sommaire -->
 
 <!-- p. 576 -->
 <!-- entete-page: 576 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -14593,17 +14535,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p595-t200 pages=595 -->
 MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 596 |
-| Présentation des crédits et des dépenses fiscales | 597 |
-| Présentation du programme et des actions | 601 |
-| Objectifs et indicateurs de performance | 605 |
-| Justification au premier euro | 606 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 596
+- Présentation des crédits et des dépenses fiscales — p. 597
+- Présentation du programme et des actions — p. 601
+- Objectifs et indicateurs de performance — p. 605
+- Justification au premier euro — p. 606
+<!-- /sommaire -->
 
 <!-- p. 596 -->
 <!-- entete-page: 596 Prêts et avances à des particuliers ou à des associations Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -15011,17 +14951,15 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 
 ## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-<!-- tableau id=p611-t200 pages=611 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 612 |
-| Présentation des crédits et des dépenses fiscales | 613 |
-| Présentation du programme et des actions | 616 |
-| Objectifs et indicateurs de performance | 619 |
-| Justification au premier euro | 620 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 612
+- Présentation des crédits et des dépenses fiscales — p. 613
+- Présentation du programme et des actions — p. 616
+- Objectifs et indicateurs de performance — p. 619
+- Justification au premier euro — p. 620
+<!-- /sommaire -->
 
 <!-- p. 612 -->
 <!-- entete-page: 612 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->

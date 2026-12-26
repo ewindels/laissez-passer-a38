@@ -430,17 +430,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-<!-- tableau id=p017-t331 pages=17 -->
 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 33 |
-| Opérateurs | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 33
+- Opérateurs — p. 57
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3303,17 +3301,15 @@ Au 31 décembre 2018 tous les postes sont pourvus en ETP.
 
 ##### PRÉPARATION ET EMPLOI DES FORCES
 
-<!-- tableau id=p081-t331 pages=81 -->
 PRÉPARATION ET EMPLOI DES FORCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 84 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 112 |
-| Opérateurs | 174 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 112
+- Opérateurs — p. 174
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -7744,17 +7740,15 @@ S'agissant des effectifs sous plafond, la vacance s'est réduite depuis la gesti
 
 ##### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
-<!-- tableau id=p181-t331 pages=181 -->
 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 185 |
-| Présentation des crédits et des dépenses fiscales | 194 |
-| Justification au premier euro | 215 |
-| Opérateurs | 294 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 185
+- Présentation des crédits et des dépenses fiscales — p. 194
+- Justification au premier euro — p. 215
+- Opérateurs — p. 294
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -14020,16 +14014,14 @@ Hors plafond, le nombre d’emplois rémunérés par le SHOM est de 35 ETPT. L�
 
 ##### ÉQUIPEMENT DES FORCES
 
-<!-- tableau id=p321-t331 pages=321 -->
 ÉQUIPEMENT DES FORCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 322 |
-| Objectifs et indicateurs de performance | 325 |
-| Présentation des crédits et des dépenses fiscales | 331 |
-| Justification au premier euro | 346 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 322
+- Objectifs et indicateurs de performance — p. 325
+- Présentation des crédits et des dépenses fiscales — p. 331
+- Justification au premier euro — p. 346
+<!-- /sommaire -->
 
 <!-- p. 322 -->
 <!-- entete-page: 322 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

@@ -111,16 +111,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PENSIONS
 
-<!-- tableau id=p007-t391 pages=7 -->
 PENSIONS
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Bilan de la programmation pluriannuelle | 9 |
-| Équilibre du compte et recettes | 16 |
-| Récapitulation des crédits et des emplois | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Bilan de la programmation pluriannuelle — p. 9
+- Équilibre du compte et recettes — p. 16
+- Récapitulation des crédits et des emplois — p. 26
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -862,14 +860,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D'INVALIDITÉ
 
-<!-- tableau id=p029-t404 pages=29 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits | 34 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits — p. 34
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1472,14 +1468,12 @@ Les autres dépenses correspondent aux intérêts moratoires et frais de justice
 
 ### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L'ÉTAT
 
-<!-- tableau id=p045-t404 pages=45 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 48 |
-| Présentation des crédits | 53 |
-| Justification au premier euro | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 48
+- Présentation des crédits — p. 53
+- Justification au premier euro — p. 56
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Ouvriers des établissements industriels de l'État Programme n° 742 BILAN STRATÉGIQUE PLR 2019 -->

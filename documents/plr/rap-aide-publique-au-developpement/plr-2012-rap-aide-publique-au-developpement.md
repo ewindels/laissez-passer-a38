@@ -334,17 +334,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t370 pages=15 -->
 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 29 |
-| Analyse des coûts du programme et des actions | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 29
+- Analyse des coûts du programme et des actions — p. 52
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -4912,17 +4910,15 @@ Les principaux postes de charges sont les suivants :
 
 #### DÉVELOPPEMENT SOLIDAIRE ET MIGRATIONS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p127-t370 pages=127 -->
 DÉVELOPPEMENT SOLIDAIRE ET MIGRATIONS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 129 |
-| Présentation des crédits et des dépenses fiscales | 131 |
-| Justification au premier euro | 137 |
-| Analyse des coûts du programme et des actions | 148 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 129
+- Présentation des crédits et des dépenses fiscales — p. 131
+- Justification au premier euro — p. 137
+- Analyse des coûts du programme et des actions — p. 148
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Développement solidaire et migrations Programme n° 301 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

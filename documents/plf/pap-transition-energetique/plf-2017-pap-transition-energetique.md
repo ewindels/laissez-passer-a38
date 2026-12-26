@@ -239,14 +239,12 @@ Justification des recettes prévues pour 2017:
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p015-t408 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -636,14 +634,12 @@ Dans sa délibération du 13 juillet 2016, la Commission de régulation de l’�
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p029-t408 pages=29 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 31 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 31
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Engagements financiers liés à la transition énergétique Programme n° 765 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

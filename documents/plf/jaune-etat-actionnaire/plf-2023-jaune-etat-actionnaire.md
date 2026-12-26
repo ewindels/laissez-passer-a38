@@ -208,21 +208,19 @@ Au sein de chaque secteur, la taille des cercles est proportionnelle à la part 
 
 <!-- p. 11 -->
 
-<!-- tableau id=p011-t421 pages=11 -->
-|  |  |
-| --- | --- |
-| Missions et doctrine | 12 |
-| Impacts de la guerre en Ukraine sur le portefeuille de l’État actionnaire | 13 |
-| L’APE face aux enjeux d’indépendance énergétique | 15 |
-| Responsabilité sociale, sociétale et environnementale | 17 |
-| Gouvernance et nominations | 19 |
-| Organisation | 21 |
-| 83 entités relevant du périmètre de l’Agence des participations de l’État | 22 |
-| Chiffres clés | 24 |
-| Faits marquants | 26 |
-| Gestion du portefeuille | 30 |
-| Synthèse des comptes combinés (2021) de l’État actionnaire | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Missions et doctrine — p. 12
+- Impacts de la guerre en Ukraine sur le portefeuille de l’État actionnaire — p. 13
+- L’APE face aux enjeux d’indépendance énergétique — p. 15
+- Responsabilité sociale, sociétale et environnementale — p. 17
+- Gouvernance et nominations — p. 19
+- Organisation — p. 21
+- 83 entités relevant du périmètre de l’Agence des participations de l’État — p. 22
+- Chiffres clés — p. 24
+- Faits marquants — p. 26
+- Gestion du portefeuille — p. 30
+- Synthèse des comptes combinés (2021) de l’État actionnaire — p. 36
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Rapport d’activité 2021 – 2022 de l’APE -->
@@ -1362,16 +1360,14 @@ Les capitaux propres part du groupe s’élèvent à 133,3 Md€ au 31 décem
 
 ### FICHES ENTREPRISES
 
-<!-- tableau id=p047-t674 pages=47 -->
 FICHES ENTREPRISES
 
-|  |  |
-| --- | --- |
-| Énergie | 48 |
-| Industrie | 60 |
-| Services & finance | 72 |
-| Transports | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Énergie — p. 48
+- Industrie — p. 60
+- Services & finance — p. 72
+- Transports — p. 86
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 

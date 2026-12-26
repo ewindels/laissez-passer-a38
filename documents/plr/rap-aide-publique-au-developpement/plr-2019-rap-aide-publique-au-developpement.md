@@ -334,14 +334,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1716,14 +1714,12 @@ Le montant de CP pour l’année 2019 s’est élevé à 22,76 M€ et correspo
 
 ### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
-<!-- tableau id=p049-t404 pages=49 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits | 66 |
-| Justification au premier euro | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits — p. 66
+- Justification au premier euro — p. 71
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Solidarité à l'égard des pays en développement Programme n° 209 BILAN STRATÉGIQUE PLR 2019 -->

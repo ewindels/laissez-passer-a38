@@ -2325,17 +2325,15 @@ L’écart entre les coûts directs 2013 et 2014 n’est pas significatif.
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p061-t357 pages=61 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Justification au premier euro | 73 |
-| Analyse des coûts du programme et des actions | 90 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 73
+- Analyse des coûts du programme et des actions — p. 90
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

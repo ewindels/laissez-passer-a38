@@ -142,15 +142,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Écologie, développement et mobilité durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -618,15 +616,13 @@ Pour répartir les déversements des programmes 159, 217 et 333, les effectifs d
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p025-t408 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 53 |
-| Opérateurs | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 53
+- Opérateurs — p. 91
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3466,15 +3462,13 @@ Au titre du PLF 2017, le nombre de 20 ETPT inscrit sur la ligne « DONT contrats
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p109-t408 pages=109 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 113 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 126 |
-| Opérateurs | 149 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 113
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 126
+- Opérateurs — p. 149
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -4893,15 +4887,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p155-t408 pages=155 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 161 |
-| Présentation des crédits et des dépenses fiscales | 168 |
-| Justification au premier euro | 173 |
-| Opérateurs | 200 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 161
+- Présentation des crédits et des dépenses fiscales — p. 168
+- Justification au premier euro — p. 173
+- Opérateurs — p. 200
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Paysages, eau et biodiversité Programme n° 113 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -7635,15 +7627,13 @@ Le plafond d’emplois au PLF 2017 est fixé à 795 ETPT, contre 858 ETPT en LFI
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p231-t408 pages=231 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 232 |
-| Objectifs et indicateurs de performance | 236 |
-| Présentation des crédits et des dépenses fiscales | 248 |
-| Justification au premier euro | 251 |
-| Opérateurs | 263 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 232
+- Objectifs et indicateurs de performance — p. 236
+- Présentation des crédits et des dépenses fiscales — p. 248
+- Justification au premier euro — p. 251
+- Opérateurs — p. 263
+<!-- /sommaire -->
 
 <!-- p. 232 -->
 <!-- entete-page: 232 Expertise, information géographique et météorologie Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -9348,15 +9338,13 @@ Au titre de l’année 2017, le schéma d’emplois du Cérema s’établit à -
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p279-t408 pages=279 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 280 |
-| Objectifs et indicateurs de performance | 285 |
-| Présentation des crédits et des dépenses fiscales | 295 |
-| Justification au premier euro | 299 |
-| Opérateurs | 340 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 280
+- Objectifs et indicateurs de performance — p. 285
+- Présentation des crédits et des dépenses fiscales — p. 295
+- Justification au premier euro — p. 299
+- Opérateurs — p. 340
+<!-- /sommaire -->
 
 <!-- p. 280 -->
 <!-- entete-page: 280 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -12429,15 +12417,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p359-t408 pages=359 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 360 |
-| Objectifs et indicateurs de performance | 363 |
-| Présentation des crédits et des dépenses fiscales | 367 |
-| Justification au premier euro | 374 |
-| Opérateurs | 387 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 360
+- Objectifs et indicateurs de performance — p. 363
+- Présentation des crédits et des dépenses fiscales — p. 367
+- Justification au premier euro — p. 374
+- Opérateurs — p. 387
+<!-- /sommaire -->
 
 <!-- p. 360 -->
 <!-- entete-page: 360 Énergie, climat et après-mines Programme n° 174 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -13645,14 +13631,12 @@ Le schéma d’emplois du CITEPA s’établit à 0 ETP en 2017 (ETP = ETPT), soi
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p399-t408 pages=399 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 400 |
-| Objectifs et indicateurs de performance | 402 |
-| Présentation des crédits et des dépenses fiscales | 403 |
-| Justification au premier euro | 406 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 400
+- Objectifs et indicateurs de performance — p. 402
+- Présentation des crédits et des dépenses fiscales — p. 403
+- Justification au premier euro — p. 406
+<!-- /sommaire -->
 
 <!-- p. 400 -->
 <!-- entete-page: 400 Service public de l'énergie Programme n° 345 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -14161,15 +14145,13 @@ La subvention au Médiateur de l’énergie est fixée en 2017 à 5,33 M€.
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p415-t418 pages=415 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 416 |
-| Objectifs et indicateurs de performance | 419 |
-| Présentation des crédits et des dépenses fiscales | 428 |
-| Justification au premier euro | 434 |
-| Opérateurs | 484 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 416
+- Objectifs et indicateurs de performance — p. 419
+- Présentation des crédits et des dépenses fiscales — p. 428
+- Justification au premier euro — p. 434
+- Opérateurs — p. 484
+<!-- /sommaire -->
 
 <!-- p. 416 -->
 <!-- entete-page: 416 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

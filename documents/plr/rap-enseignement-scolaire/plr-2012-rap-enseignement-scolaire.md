@@ -475,17 +475,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p021-t370 pages=21 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 47 |
-| Analyse des coûts du programme et des actions | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 47
+- Analyse des coûts du programme et des actions — p. 64
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2198,17 +2196,15 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p069-t383 pages=69 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 75 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 109 |
-| Analyse des coûts du programme et des actions | 136 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 75
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 109
+- Analyse des coûts du programme et des actions — p. 136
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -5097,17 +5093,15 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 
 ### VIE DE L’ÉLÈVE MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p143-t383 pages=143 -->
 VIE DE L’ÉLÈVE MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 148 |
-| Présentation des crédits et des dépenses fiscales | 158 |
-| Justification au premier euro | 166 |
-| Analyse des coûts du programme et des actions | 188 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 148
+- Présentation des crédits et des dépenses fiscales — p. 158
+- Justification au premier euro — p. 166
+- Analyse des coûts du programme et des actions — p. 188
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Vie de l’élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -6896,17 +6890,15 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p193-t383 pages=193 -->
 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 198 |
-| Présentation des crédits et des dépenses fiscales | 216 |
-| Justification au premier euro | 224 |
-| Analyse des coûts du programme et des actions | 246 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 198
+- Présentation des crédits et des dépenses fiscales — p. 216
+- Justification au premier euro — p. 224
+- Analyse des coûts du programme et des actions — p. 246
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -12355,17 +12347,15 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p333-t382 pages=333 -->
 ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 334 |
-| Objectifs et indicateurs de performance | 337 |
-| Présentation des crédits et des dépenses fiscales | 342 |
-| Justification au premier euro | 348 |
-| Analyse des coûts du programme et des actions | 373 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 334
+- Objectifs et indicateurs de performance — p. 337
+- Présentation des crédits et des dépenses fiscales — p. 342
+- Justification au premier euro — p. 348
+- Analyse des coûts du programme et des actions — p. 373
+<!-- /sommaire -->
 
 <!-- p. 334 -->
 <!-- entete-page: 334 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

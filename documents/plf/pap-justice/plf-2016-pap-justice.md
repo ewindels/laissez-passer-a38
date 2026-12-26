@@ -507,15 +507,13 @@ Les crédits issus du déversement du programme 309 vers les programmes 166, 107
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 47 |
-| Opérateurs | 74 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 47
+- Opérateurs — p. 74
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Justice judiciaire Programme n° 166 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3135,15 +3133,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p081-t396 pages=81 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 85 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 102 |
-| Opérateurs | 131 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 85
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 102
+- Opérateurs — p. 131
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Administration pénitentiaire Programme n° 107 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -5181,14 +5177,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p137-t396 pages=137 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 138 |
-| Objectifs et indicateurs de performance | 140 |
-| Présentation des crédits et des dépenses fiscales | 147 |
-| Justification au premier euro | 150 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 138
+- Objectifs et indicateurs de performance — p. 140
+- Présentation des crédits et des dépenses fiscales — p. 147
+- Justification au premier euro — p. 150
+<!-- /sommaire -->
 
 <!-- p. 138 -->
 <!-- entete-page: 138 Protection judiciaire de la jeunesse Programme n° 182 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -6295,14 +6289,12 @@ Il s’agit principalement des dépenses :
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p167-t396 pages=167 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 168 |
-| Objectifs et indicateurs de performance | 171 |
-| Présentation des crédits et des dépenses fiscales | 176 |
-| Justification au premier euro | 180 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 168
+- Objectifs et indicateurs de performance — p. 171
+- Présentation des crédits et des dépenses fiscales — p. 176
+- Justification au premier euro — p. 180
+<!-- /sommaire -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Accès au droit et à la justice Programme n° 101 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -7160,15 +7152,13 @@ Les expérimentations des deux dispositifs de « double convocation» (décret n
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p193-t396 pages=193 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 196 |
-| Présentation des crédits et des dépenses fiscales | 204 |
-| Justification au premier euro | 207 |
-| Opérateurs | 235 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 196
+- Présentation des crédits et des dépenses fiscales — p. 204
+- Justification au premier euro — p. 207
+- Opérateurs — p. 235
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Conduite et pilotage de la politique de la justice Programme n° 310 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -9098,14 +9088,12 @@ Emplois rémunérés par le GIP : personnes recrutées par le GIP sur la base de
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p247-t396 pages=247 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 248 |
-| Objectifs et indicateurs de performance | 250 |
-| Présentation des crédits et des dépenses fiscales | 252 |
-| Justification au premier euro | 255 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 248
+- Objectifs et indicateurs de performance — p. 250
+- Présentation des crédits et des dépenses fiscales — p. 252
+- Justification au premier euro — p. 255
+<!-- /sommaire -->
 
 <!-- p. 248 -->
 <!-- entete-page: 248 Conseil supérieur de la magistrature Programme n° 335 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

@@ -321,16 +321,14 @@ Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du 
 
 #### FRANCE TÉLÉVISIONS
 
-<!-- tableau id=p015-t331 pages=15 -->
 FRANCE TÉLÉVISIONS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1041,16 +1039,14 @@ Le programme régional (métropole et outre-mer) est sensiblement stable par rap
 
 #### ARTE FRANCE
 
-<!-- tableau id=p037-t331 pages=37 -->
 ARTE FRANCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 40 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1740,16 +1736,14 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 
 #### RADIO FRANCE
 
-<!-- tableau id=p057-t331 pages=57 -->
 RADIO FRANCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2469,16 +2463,14 @@ La diminution du besoin de financement par rapport au budget 2016 est liée au d
 
 #### FRANCE MÉDIAS MONDE
 
-<!-- tableau id=p077-t331 pages=77 -->
 FRANCE MÉDIAS MONDE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 80 |
-| Présentation des crédits et des dépenses fiscales | 90 |
-| Justification au premier euro | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 90
+- Justification au premier euro — p. 93
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 France Médias Monde Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3304,16 +3296,14 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 #### INSTITUT NATIONAL DE L'AUDIOVISUEL
 
-<!-- tableau id=p101-t331 pages=101 -->
 INSTITUT NATIONAL DE L'AUDIOVISUEL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 103 |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Justification au premier euro | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 103
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Justification au premier euro — p. 114
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4149,16 +4139,14 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 #### TV5 MONDE
 
-<!-- tableau id=p125-t331 pages=125 -->
 TV5 MONDE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 126 |
-| Objectifs et indicateurs de performance | 128 |
-| Présentation des crédits et des dépenses fiscales | 136 |
-| Justification au premier euro | 139 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 126
+- Objectifs et indicateurs de performance — p. 128
+- Présentation des crédits et des dépenses fiscales — p. 136
+- Justification au premier euro — p. 139
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 TV5 Monde Programme n° 847 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

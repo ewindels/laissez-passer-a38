@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Égalité des territoires et logement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -1414,16 +1412,14 @@ DÉPENSES D’INTERVENTION
 
 ### MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p059-t382 pages=59 -->
 MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 63 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 63
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 71
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1999,17 +1995,15 @@ La convention État-UESL du 2 décembre 2014 prévoit l’arrêt de la GRL au 1 
 
 ### MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p079-t382 pages=79 -->
 MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 86 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 111 |
-| Opérateurs | 136 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 111
+- Opérateurs — p. 136
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -4380,15 +4374,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p151-t382 pages=151 -->
 MINISTRE CONCERNÉE EN 2015 : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 152 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Justification au premier euro | 157 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Justification au premier euro — p. 157
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Conduite et pilotage des politiques du logement et de l’égalité des territoires Programme n° 337 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

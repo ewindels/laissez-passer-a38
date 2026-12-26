@@ -2853,17 +2853,15 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### GENDARMERIE NATIONALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p085-t370 pages=85 -->
 GENDARMERIE NATIONALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 89 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 114 |
-| Analyse des coûts du programme et des actions | 136 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 89
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 114
+- Analyse des coûts du programme et des actions — p. 136
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -4697,17 +4695,15 @@ Le coût complet du programme « Gendarmerie nationale » après prise en compte
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p141-t370 pages=141 -->
 SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 142 |
-| Objectifs et indicateurs de performance | 144 |
-| Présentation des crédits et des dépenses fiscales | 149 |
-| Justification au premier euro | 155 |
-| Analyse des coûts du programme et des actions | 178 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 142
+- Objectifs et indicateurs de performance — p. 144
+- Présentation des crédits et des dépenses fiscales — p. 149
+- Justification au premier euro — p. 155
+- Analyse des coûts du programme et des actions — p. 178
+<!-- /sommaire -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

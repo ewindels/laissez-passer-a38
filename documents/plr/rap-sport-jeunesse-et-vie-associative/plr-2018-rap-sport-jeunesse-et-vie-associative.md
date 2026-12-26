@@ -447,17 +447,15 @@ Indicateur P163.1.1 : Part des jeunes peu ou pas diplômés engagés dans le ser
 
 ### SPORT
 
-<!-- tableau id=p019-t331 pages=19 -->
 SPORT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 46 |
-| Opérateurs | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 46
+- Opérateurs — p. 69
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3189,17 +3187,15 @@ L’établissement mène actuellement une réflexion afin de stabiliser ces empl
 
 ### JEUNESSE ET VIE ASSOCIATIVE
 
-<!-- tableau id=p089-t331 pages=89 -->
 JEUNESSE ET VIE ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 94 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 107 |
-| Opérateurs | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 107
+- Opérateurs — p. 123
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

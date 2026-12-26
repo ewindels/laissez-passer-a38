@@ -338,15 +338,13 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACCÈS AU DROIT, PUBLICATIONS OFFICIELLES ET ANNONCES LÉGALES MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p015-t198 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 23 |
-| Objectifs et indicateurs de performance | 26 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 23
+- Objectifs et indicateurs de performance — p. 26
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Accès au droit, publications officielles et annonces légales Programme n° 621 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -974,15 +972,13 @@ Les dépenses d’investissement s’établissent pour 2007 à 1,7 M€ en AE et
 
 ### ÉDITION PUBLIQUE ET INFORMATION ADMINISTRATIVE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p037-t198 pages=37 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Rappel de la présentation du programme | 45 |
-| Objectifs et indicateurs de performance | 47 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Rappel de la présentation du programme — p. 45
+- Objectifs et indicateurs de performance — p. 47
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Édition publique et information administrative Programme n° 622 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

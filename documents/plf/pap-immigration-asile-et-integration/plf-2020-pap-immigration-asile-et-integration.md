@@ -373,15 +373,13 @@ Indicateur : Efficience de la formation linguistique dans le cadre du CAI/CIR (
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 33 |
-| Opérateurs | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 33
+- Opérateurs — p. 50
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Immigration et asile Programme n° 303 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1610,15 +1608,13 @@ Afin de permettre à l'OFPRA de réduire ses délais de traitement des demandes 
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p053-t450 pages=53 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 54 |
-| Objectifs et indicateurs de performance | 57 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 64 |
-| Opérateurs | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 54
+- Objectifs et indicateurs de performance — p. 57
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 64
+- Opérateurs — p. 78
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

@@ -174,17 +174,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p013-t196 pages=13 -->
 CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -578,17 +576,15 @@ N.B. : Le chiffre inscrit dans la colonne « Différence » correspond au montan
 
 ## CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p029-t196 pages=29 -->
 CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 31 |
-| Présentation du programme et des actions | 34 |
-| Objectifs et indicateurs de performance | 37 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 31
+- Présentation du programme et des actions — p. 34
+- Objectifs et indicateurs de performance — p. 37
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Concours financiers aux départements Programme n° 120 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -920,16 +916,14 @@ N.B. : Le chiffre inscrit dans la colonne « Différence » correspond au montan
 
 ## CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p045-t196 pages=45 -->
 CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 47 |
-| Présentation du programme et des actions | 50 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 47
+- Présentation du programme et des actions — p. 50
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Concours financiers aux régions Programme n° 121 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

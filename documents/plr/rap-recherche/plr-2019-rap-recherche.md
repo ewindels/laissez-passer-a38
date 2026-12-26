@@ -1007,15 +1007,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
-<!-- tableau id=p033-t404 pages=33 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Justification au premier euro | 72 |
-| Opérateurs | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Justification au premier euro — p. 72
+- Opérateurs — p. 123
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 BILAN STRATÉGIQUE PLR 2019 -->
@@ -6863,15 +6861,13 @@ CONSOLIDATION DES EMPLOIS
 
 ### VIE ÉTUDIANTE
 
-<!-- tableau id=p165-t404 pages=165 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 166 |
-| Objectifs et indicateurs de performance | 174 |
-| Présentation des crédits et des dépenses fiscales | 183 |
-| Justification au premier euro | 190 |
-| Opérateurs | 210 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 166
+- Objectifs et indicateurs de performance — p. 174
+- Présentation des crédits et des dépenses fiscales — p. 183
+- Justification au premier euro — p. 190
+- Opérateurs — p. 210
+<!-- /sommaire -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Vie étudiante Programme n° 231 BILAN STRATÉGIQUE PLR 2019 -->

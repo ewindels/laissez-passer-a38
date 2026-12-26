@@ -3640,15 +3640,13 @@ Cette ventilation secondaire fait apparaître les résultats suivants :
 
 ### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p099-t383 pages=99 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 124 |
-| Analyse des coûts du programme et des actions | 147 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 124
+- Analyse des coûts du programme et des actions — p. 147
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -5625,15 +5623,13 @@ Commission consultative du secret de la défense nationale, justifiant une hauss
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p151-t383 pages=151 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 154 |
-| Présentation des crédits et des dépenses fiscales | 158 |
-| Justification au premier euro | 161 |
-| Analyse des coûts du programme et des actions | 176 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 154
+- Présentation des crédits et des dépenses fiscales — p. 158
+- Justification au premier euro — p. 161
+- Analyse des coûts du programme et des actions — p. 176
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -6648,15 +6644,13 @@ S’agissant d’un programme dédié aux fonctions support, l’intégralité d
 
 ### TRANSITION NUMÉRIQUE DE L’ÉTAT ET MODERNISATION DE L’ACTION PUBLIQUE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p181-t383 pages=181 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 183 |
-| Présentation des crédits et des dépenses fiscales | 184 |
-| Justification au premier euro | 186 |
-| Opérateurs | 188 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 183
+- Présentation des crédits et des dépenses fiscales — p. 184
+- Justification au premier euro — p. 186
+- Opérateurs — p. 188
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Transition numérique de l’État et modernisation de l’action publique Programme n° 401 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

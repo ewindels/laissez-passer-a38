@@ -4914,17 +4914,15 @@ Les déversements reçus par le programme 205 représentent 92 % de ses crédits
 
 ### MÉTÉOROLOGIE MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p151-t369 pages=151 -->
 MÉTÉOROLOGIE MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 155 |
-| Présentation des crédits et des dépenses fiscales | 161 |
-| Justification au premier euro | 164 |
-| Opérateurs | 170 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 155
+- Présentation des crédits et des dépenses fiscales — p. 161
+- Justification au premier euro — p. 164
+- Opérateurs — p. 170
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -7809,17 +7807,15 @@ Le programme 113 recevant des déversements extérieurs et externes d’un monta
 
 ### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p249-t369 pages=249 -->
 INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 250 |
-| Objectifs et indicateurs de performance | 253 |
-| Présentation des crédits et des dépenses fiscales | 259 |
-| Justification au premier euro | 262 |
-| Opérateurs | 270 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 250
+- Objectifs et indicateurs de performance — p. 253
+- Présentation des crédits et des dépenses fiscales — p. 259
+- Justification au premier euro — p. 262
+- Opérateurs — p. 270
+<!-- /sommaire -->
 
 <!-- p. 250 -->
 <!-- entete-page: 250 Information géographique et cartographique Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

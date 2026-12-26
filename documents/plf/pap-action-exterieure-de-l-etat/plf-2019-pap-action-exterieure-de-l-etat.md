@@ -353,14 +353,12 @@ Indicateur P185.2.2 : Attractivité touristique de la France (du point de vue du
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2429,15 +2427,13 @@ L'enveloppe consacrée aux frais de déménagement des gendarmes est basée sur 
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p071-t409 pages=71 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 80 |
-| Présentation des crédits et des dépenses fiscales | 91 |
-| Justification au premier euro | 94 |
-| Opérateurs | 121 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 91
+- Justification au premier euro — p. 94
+- Opérateurs — p. 121
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Diplomatie culturelle et d'influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4630,14 +4626,12 @@ Le plafond d'emploi de l'Institut français en PLF 2019 est fixé à 141 ETPT et
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p133-t409 pages=133 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 134 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 140 |
-| Justification au premier euro | 143 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 134
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 140
+- Justification au premier euro — p. 143
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Français à l'étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -5498,13 +5492,11 @@ L’action 3 « Instruction des demandes de visas » porte les crédits de titre
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p161-t409 pages=161 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 162 |
-| Présentation des crédits et des dépenses fiscales | 163 |
-| Justification au premier euro | 166 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 162
+- Présentation des crédits et des dépenses fiscales — p. 163
+- Justification au premier euro — p. 166
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Présidence française du G7 Programme n° 347 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

@@ -329,15 +329,13 @@ Indicateur P146.1.1 : Taux de réalisation des équipements (du point de vue du 
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 26 |
-| Opérateurs | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 26
+- Opérateurs — p. 52
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Environnement et prospective de la politique de défense Programme n° 144 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2136,15 +2134,13 @@ L’accroissement des effectifs sous plafond prévu au PLF 2019 (+17) concerne u
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p063-t409 pages=63 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 68 |
-| Présentation des crédits et des dépenses fiscales | 86 |
-| Justification au premier euro | 94 |
-| Opérateurs | 168 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 86
+- Justification au premier euro — p. 94
+- Opérateurs — p. 168
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -6590,15 +6586,13 @@ Le plafond d'emplois 2018 (354 ETPT) est reconduit pour 2019.
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p173-t409 pages=173 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 174 |
-| Objectifs et indicateurs de performance | 177 |
-| Présentation des crédits et des dépenses fiscales | 186 |
-| Justification au premier euro | 200 |
-| Opérateurs | 270 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 174
+- Objectifs et indicateurs de performance — p. 177
+- Présentation des crédits et des dépenses fiscales — p. 186
+- Justification au premier euro — p. 200
+- Opérateurs — p. 270
+<!-- /sommaire -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Soutien de la politique de la défense Programme n° 212 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -10404,14 +10398,12 @@ Le SHOM a obtenu 6 emplois supplémentaires en raison de ses missions opération
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p279-t409 pages=279 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 280 |
-| Objectifs et indicateurs de performance | 282 |
-| Présentation des crédits et des dépenses fiscales | 286 |
-| Justification au premier euro | 295 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 280
+- Objectifs et indicateurs de performance — p. 282
+- Présentation des crédits et des dépenses fiscales — p. 286
+- Justification au premier euro — p. 295
+<!-- /sommaire -->
 
 <!-- p. 280 -->
 <!-- entete-page: 280 Équipement des forces Programme n° 146 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

@@ -323,14 +323,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### LIENS ENTRE LA NATION ET SON ARMÉE
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits | 20 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits — p. 20
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1164,15 +1162,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
 
-<!-- tableau id=p039-t404 pages=39 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Justification au premier euro | 54 |
-| Opérateurs | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Justification au premier euro — p. 54
+- Opérateurs — p. 82
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3829,14 +3825,12 @@ L'effectif réalisé au cours de l'exercice (14 ETPT) représente 93 % du plaf
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
 
-<!-- tableau id=p099-t414 pages=99 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 101 |
-| Présentation des crédits et des dépenses fiscales | 103 |
-| Justification au premier euro | 107 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 101
+- Présentation des crédits et des dépenses fiscales — p. 103
+- Justification au premier euro — p. 107
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 BILAN STRATÉGIQUE PLR 2019 -->

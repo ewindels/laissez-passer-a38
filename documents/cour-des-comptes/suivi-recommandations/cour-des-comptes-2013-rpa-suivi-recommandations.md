@@ -768,15 +768,13 @@ La Cour formule les recommandations suivantes :
 
 ##### Sommaire des réponses
 
-<!-- tableau id=p039-t227 pages=39 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Ministre des affaires sociales et de la santé | 40 |
-| Ministre de la défense | 41 |
-| Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre des affaires sociales et de la santé — p. 40
+- Ministre de la défense — p. 41
+- Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 43
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -1441,16 +1439,14 @@ Au terme de son contrôle, la Cour recommande :
 
 ##### Sommaire des réponses
 
-<!-- tableau id=p067-t210 pages=67 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 68 |
-| Réponse commune de la ministre de l’écologie, du développement durable et de l’énergie et du ministre délégué auprès de la ministre de l’écologie, du développement durable et de l’énergie, chargé des transports, de la mer et de la pêche | 69 |
-| Ministre des outre-mer | 72 |
-| Directeur général du port de la Guadeloupe | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 68
+- Réponse commune de la ministre de l’écologie, du développement durable et de l’énergie et du ministre délégué auprès de la ministre de l’écologie, du développement durable et de l’énergie, chargé des transports, de la mer et de la pêche — p. 69
+- Ministre des outre-mer — p. 72
+- Directeur général du port de la Guadeloupe — p. 73
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
@@ -1687,16 +1683,14 @@ La Cour rappelle donc sa recommandation de modifier les dispositions du code gé
 
 ##### Sommaire des réponses
 
-<!-- tableau id=p081-t215 pages=81 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Ministre de l’intérieur | 82 |
-| Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 83 |
-| Préfet du Pas-de-Calais | 84 |
-| Maire d’Hénin-Beaumont | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de l’intérieur — p. 82
+- Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 83
+- Préfet du Pas-de-Calais — p. 84
+- Maire d’Hénin-Beaumont — p. 85
+<!-- /sommaire -->
 
 ##### Destinataire n’ayant pas répondu
 
@@ -2087,15 +2081,13 @@ La Cour formule les recommandations suivantes :
 
 #### Sommaire des réponses
 
-<!-- tableau id=p103-t228 pages=103 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social et t du ministre délégué chargé de la formation professionnelle et de l’apprentissage | 104 |
-| Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 109 |
-| Président du fonds paritaire de sécurisation des parcours professionnels (FPSPP) | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social et t du ministre délégué chargé de la formation professionnelle et de l’apprentissage — p. 104
+- Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 109
+- Président du fonds paritaire de sécurisation des parcours professionnels (FPSPP) — p. 110
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
@@ -2909,16 +2901,14 @@ Pour l’État :
 
 ##### Sommaire des réponses
 
-<!-- tableau id=p143-t227 pages=143 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 144 |
-| Ministre de l’égalité des territoires et du logement | 146 |
-| Président du conseil d’administration de l’Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC) | 150 |
-| Président du conseil de surveillance de l’Union d’économie sociale pour le logement (UESL) | 151 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 144
+- Ministre de l’égalité des territoires et du logement — p. 146
+- Président du conseil d’administration de l’Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC) — p. 150
+- Président du conseil de surveillance de l’Union d’économie sociale pour le logement (UESL) — p. 151
+<!-- /sommaire -->
 
 ##### Destinataire n’ayant pas répondu
 
@@ -3717,17 +3707,15 @@ Recommandations nouvelles :
 
 ##### Sommaire des réponses
 
-<!-- tableau id=p181-t227 pages=181 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 182 |
-| Gouverneur de la Banque de France | 186 |
-| Présidente de la société de financement de l’économie française | 187 |
-| Président de la fédération bancaire française | 188 |
-| Médiatrice nationale du crédit | 190 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 182
+- Gouverneur de la Banque de France — p. 186
+- Présidente de la société de financement de l’économie française — p. 187
+- Président de la fédération bancaire française — p. 188
+- Médiatrice nationale du crédit — p. 190
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
@@ -4051,16 +4039,14 @@ La Cour et la chambre territoriale recommandent dès lors au syndicat de :
 
 #### Sommaire des réponses
 
-<!-- tableau id=p201-t228 pages=201 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Ministre de l’intérieur | 202 |
-| Ministre des outre-mer | 203 |
-| Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 204 |
-| Président-directeur général de la société anonyme des eaux de la Tontouta (SADET) | 205 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de l’intérieur — p. 202
+- Ministre des outre-mer — p. 203
+- Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 204
+- Président-directeur général de la société anonyme des eaux de la Tontouta (SADET) — p. 205
+<!-- /sommaire -->
 
 ##### Destinataires n’ayant pas répondu
 

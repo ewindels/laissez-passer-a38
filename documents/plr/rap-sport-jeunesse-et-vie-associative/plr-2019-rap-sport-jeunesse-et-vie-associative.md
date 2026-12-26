@@ -504,15 +504,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### SPORT
 
-<!-- tableau id=p021-t404 pages=21 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 52 |
-| Opérateurs | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 52
+- Opérateurs — p. 72
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Sport Programme n° 219 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3385,15 +3383,13 @@ Le nombre d'ETPT sous plafond constaté fin 2019 s'élève à 22 ce qui correspo
 
 ### JEUNESSE ET VIE ASSOCIATIVE
 
-<!-- tableau id=p089-t404 pages=89 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 94 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 107 |
-| Opérateurs | 124 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 107
+- Opérateurs — p. 124
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 BILAN STRATÉGIQUE PLR 2019 -->
@@ -4938,15 +4934,13 @@ La moindre consommation des emplois sous plafond (51,8 ETP) s'explique par des v
 
 ### JEUX OLYMPIQUES ET PARALYMPIQUES 2024
 
-<!-- tableau id=p131-t404 pages=131 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 134 |
-| Présentation des crédits | 135 |
-| Justification au premier euro | 139 |
-| Opérateurs | 146 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 134
+- Présentation des crédits — p. 135
+- Justification au premier euro — p. 139
+- Opérateurs — p. 146
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Jeux olympiques et paralympiques 2024 Programme n° 350 BILAN STRATÉGIQUE PLR 2019 -->

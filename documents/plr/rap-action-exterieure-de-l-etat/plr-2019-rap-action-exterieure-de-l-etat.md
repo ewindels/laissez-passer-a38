@@ -460,14 +460,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits | 35 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits — p. 35
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3633,15 +3631,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
-<!-- tableau id=p091-t404 pages=91 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits | 108 |
-| Justification au premier euro | 114 |
-| Opérateurs | 148 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits — p. 108
+- Justification au premier euro — p. 114
+- Opérateurs — p. 148
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 BILAN STRATÉGIQUE PLR 2019 -->
@@ -6886,14 +6882,12 @@ Par ailleurs, la LFI 2019 indiquait 2 ETPT hors plafond tandis que le réalisé 
 
 ### FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
-<!-- tableau id=p169-t404 pages=169 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 172 |
-| Présentation des crédits | 176 |
-| Justification au premier euro | 181 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 172
+- Présentation des crédits — p. 176
+- Justification au premier euro — p. 181
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Français à l'étranger et affaires consulaires Programme n° 151 BILAN STRATÉGIQUE PLR 2019 -->
@@ -8357,13 +8351,11 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### PRÉSIDENCE FRANÇAISE DU G7
 
-<!-- tableau id=p207-t404 pages=207 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 208 |
-| Présentation des crédits | 211 |
-| Justification au premier euro | 215 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 208
+- Présentation des crédits — p. 211
+- Justification au premier euro — p. 215
+<!-- /sommaire -->
 
 <!-- p. 208 -->
 <!-- entete-page: 208 Présidence française du G7 Programme n° 347 BILAN STRATÉGIQUE PLR 2019 -->

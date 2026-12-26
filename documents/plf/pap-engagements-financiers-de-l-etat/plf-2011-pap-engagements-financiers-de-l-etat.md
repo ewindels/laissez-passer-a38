@@ -3280,14 +3280,12 @@ Dans ce cadre, la diminution relative des déversements en provenance du program
 
 #### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p117-t225 pages=117 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 118 |
-| Présentation des crédits et des dépenses fiscales | 119 |
-| Présentation du programme et des actions | 122 |
-| Justification au premier euro | 125 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 119
+- Présentation du programme et des actions — p. 122
+- Justification au premier euro — p. 125
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

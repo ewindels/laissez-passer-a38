@@ -367,15 +367,13 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 45 |
-| Opérateurs | 94 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 45
+- Opérateurs — p. 94
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3816,14 +3814,12 @@ L'impact en 2020 du schéma d'emplois 2020, soit -9 ETP, se traduira par une dim
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p101-t450 pages=101 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 104 |
-| Présentation des crédits et des dépenses fiscales | 128 |
-| Justification au premier euro | 131 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 104
+- Présentation des crédits et des dépenses fiscales — p. 128
+- Justification au premier euro — p. 131
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Protection des droits et libertés Programme n° 308 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

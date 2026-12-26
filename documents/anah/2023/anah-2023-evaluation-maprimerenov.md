@@ -36,17 +36,15 @@ Margot HOCHÉ, Chargée d’études
 
 ## SOMMAIRE
 
-<!-- tableau id=p002-t148 pages=2 -->
 SOMMAIRE
 
-|  |  |
-| --- | --- |
-| MÉTHODOLOGIE | 3 |
-| RÉSULTATS DÉTAILLÉS | 6 |
-| LA CONNAISSANCE DU DISPOSITIF ET LE PARCOURS DES USAGERS | 7 |
-| LA PERCEPTION DE LA QUALITÉ DE SERVICE | 16 |
-| LA SATISFACTION DES USAGERS ENVERS LE DISPOSITIF | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- MÉTHODOLOGIE — p. 3
+- RÉSULTATS DÉTAILLÉS — p. 6
+- LA CONNAISSANCE DU DISPOSITIF ET LE PARCOURS DES USAGERS — p. 7
+- LA PERCEPTION DE LA QUALITÉ DE SERVICE — p. 16
+- LA SATISFACTION DES USAGERS ENVERS LE DISPOSITIF — p. 20
+<!-- /sommaire -->
 
 <!-- p. 3 -->
 <!-- pied-page: Anah - Agence Nationale de l’Habitat Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 3 3 -->

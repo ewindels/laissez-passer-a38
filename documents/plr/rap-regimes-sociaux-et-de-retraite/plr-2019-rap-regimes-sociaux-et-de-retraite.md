@@ -277,14 +277,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES
 
-<!-- tableau id=p013-t404 pages=13 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1015,15 +1013,13 @@ En 2019, le nombre d’entrées dans le dispositif s’élève à 2 193.
 
 ### RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
 
-<!-- tableau id=p031-t404 pages=31 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits | 35 |
-| Justification au premier euro | 38 |
-| Opérateurs | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits — p. 35
+- Justification au premier euro — p. 38
+- Opérateurs — p. 45
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1761,14 +1757,12 @@ La deuxième convention d’objectif et de gestion (COG) de l’Enim couvre la p
 
 ### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS
 
-<!-- tableau id=p051-t404 pages=51 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits | 56 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits — p. 56
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Régimes de retraite des mines de la SEITA et divers Programme n° 195 BILAN STRATÉGIQUE PLR 2019 -->

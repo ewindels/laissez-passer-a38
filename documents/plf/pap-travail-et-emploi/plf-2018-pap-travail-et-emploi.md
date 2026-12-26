@@ -113,15 +113,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### TRAVAIL ET EMPLOI
 
-<!-- tableau id=p007-t331 pages=7 -->
 TRAVAIL ET EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Travail et emploi Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -464,15 +462,13 @@ Le déversement comprend, en outre, une partie de crédits hors titre 2 (issue d
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p023-t409 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 41 |
-| Opérateurs | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 41
+- Opérateurs — p. 67
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2343,15 +2339,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p075-t409 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 80 |
-| Présentation des crédits et des dépenses fiscales | 90 |
-| Justification au premier euro | 97 |
-| Opérateurs | 127 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 90
+- Justification au premier euro — p. 97
+- Opérateurs — p. 127
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -4382,15 +4376,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p133-t409 pages=133 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 134 |
-| Objectifs et indicateurs de performance | 138 |
-| Présentation des crédits et des dépenses fiscales | 145 |
-| Justification au premier euro | 150 |
-| Opérateurs | 158 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 134
+- Objectifs et indicateurs de performance — p. 138
+- Présentation des crédits et des dépenses fiscales — p. 145
+- Justification au premier euro — p. 150
+- Opérateurs — p. 158
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -5458,15 +5450,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p165-t409 pages=165 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 166 |
-| Objectifs et indicateurs de performance | 168 |
-| Présentation des crédits et des dépenses fiscales | 176 |
-| Justification au premier euro | 181 |
-| Opérateurs | 198 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 166
+- Objectifs et indicateurs de performance — p. 168
+- Présentation des crédits et des dépenses fiscales — p. 176
+- Justification au premier euro — p. 181
+- Opérateurs — p. 198
+<!-- /sommaire -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

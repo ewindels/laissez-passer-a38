@@ -97,16 +97,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 10 |
-| Recettes constatées | 11 |
-| Récapitulation des crédits et des emplois | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 10
+- Recettes constatées — p. 11
+- Récapitulation des crédits et des emplois — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
@@ -469,17 +467,15 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 #### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p019-t357 pages=19 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 33 |
-| Analyse des coûts du programme et des actions | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 33
+- Analyse des coûts du programme et des actions — p. 43
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -1401,17 +1397,15 @@ L’écart de 2,358M€ constaté en 2014 entre les coûts directs et les dépen
 
 #### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p047-t357 pages=47 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 50 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Justification au premier euro | 58 |
-| Analyse des coûts du programme et des actions | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Justification au premier euro — p. 58
+- Analyse des coûts du programme et des actions — p. 70
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Pilotage et activités de développement des publications Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

@@ -499,15 +499,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p021-t210 pages=21 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Rappel de la présentation du programme | 29 |
-| Objectifs et indicateurs de performance | 33 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Rappel de la présentation du programme — p. 29
+- Objectifs et indicateurs de performance — p. 33
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1337,17 +1335,15 @@ La prévision des dépenses d'allocations temporaires d'invalidité pour 2010 es
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p045-t210 pages=45 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Rappel de la présentation du programme | 51 |
-| Objectifs et indicateurs de performance | 53 |
-| Justification au premier euro | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Rappel de la présentation du programme — p. 51
+- Objectifs et indicateurs de performance — p. 53
+- Justification au premier euro — p. 56
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1966,13 +1962,11 @@ DÉPENSES DE FONCTIONNEMENT
 
 PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p063-t198 pages=63 -->
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Rappel de la présentation du programme | 69 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Rappel de la présentation du programme — p. 69
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2010 -->

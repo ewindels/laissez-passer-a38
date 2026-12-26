@@ -422,15 +422,13 @@ Indicateur : Coût moyen des mesures de protection exercées par les services t
 
 ### MINISTRE CONCERNÉE : AGNÈS BUZYN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 37 |
-| Opérateurs | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 37
+- Opérateurs — p. 53
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1807,14 +1805,12 @@ La différence de SCSP entre le tableau de financement et lecompte de résultat 
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p055-t450 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 62 |
-| Présentation des crédits et des dépenses fiscales | 69 |
-| Justification au premier euro | 77 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 69
+- Justification au premier euro — p. 77
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Handicap et dépendance Programme n° 157 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2797,14 +2793,12 @@ Rappel du schéma d’emplois 2020 en ETP
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p089-t450 pages=89 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 105 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 105
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3557,15 +3551,13 @@ Le montant des crédits de l’action 23 s’élève à 1 534 357 € en AE et e
 
 ### MINISTRE CONCERNÉE : AGNÈS BUZYN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
-<!-- tableau id=p113-t461 pages=113 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 114 |
-| Objectifs et indicateurs de performance | 116 |
-| Présentation des crédits et des dépenses fiscales | 124 |
-| Justification au premier euro | 129 |
-| Opérateurs | 156 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 114
+- Objectifs et indicateurs de performance — p. 116
+- Présentation des crédits et des dépenses fiscales — p. 124
+- Justification au premier euro — p. 129
+- Opérateurs — p. 156
+<!-- /sommaire -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

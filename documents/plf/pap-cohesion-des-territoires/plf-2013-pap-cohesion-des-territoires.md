@@ -310,17 +310,15 @@ Indicateur 177-1.2 : Proportion des demandes adressées aux SIAO qui débouchent
 
 #### PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-<!-- tableau id=p015-t370 pages=15 -->
 PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 28 |
-| Analyse des coûts du programme et des actions | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 28
+- Analyse des coûts du programme et des actions — p. 43
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -1330,17 +1328,15 @@ Le coût complet des dépenses prévisibles 2013 du programme 177 s’élève à
 
 #### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-<!-- tableau id=p047-t370 pages=47 -->
 AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 50 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Justification au premier euro | 57 |
-| Analyse des coûts du programme et des actions | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Justification au premier euro — p. 57
+- Analyse des coûts du programme et des actions — p. 65
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Aide à l’accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -5955,14 +5951,12 @@ Au total, après déversement les crédits du programme sont majorés de 14,74 %
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES DE L’ÉGALITÉ DES TERRITOIRES, DU LOGEMENT ET DE LA VILLE MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-<!-- tableau id=p181-t383 pages=181 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 182 |
-| Présentation des crédits et des dépenses fiscales | 183 |
-| Justification au premier euro | 186 |
-| Analyse des coûts du programme et des actions | 195 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 182
+- Présentation des crédits et des dépenses fiscales — p. 183
+- Justification au premier euro — p. 186
+- Analyse des coûts du programme et des actions — p. 195
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

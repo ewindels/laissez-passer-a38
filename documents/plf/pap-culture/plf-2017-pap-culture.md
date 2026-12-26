@@ -108,15 +108,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-<!-- tableau id=p007-t331 pages=7 -->
 CULTURE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Culture Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -435,15 +433,13 @@ Les crédits déversés du programme 333 « Moyens mutualisés des administratio
 
 ### MINISTRE CONCERNÉE :AUDREY AZOULAY, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 40 |
-| Opérateurs | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 40
+- Opérateurs — p. 76
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -4735,15 +4731,13 @@ Le plafond des emplois rémunérés par l'établissement en PLF 2017 est stable 
 
 ### MINISTRE CONCERNÉE :AUDREY AZOULAY, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p131-t409 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 144 |
-| Justification au premier euro | 150 |
-| Opérateurs | 178 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 144
+- Justification au premier euro — p. 150
+- Opérateurs — p. 178
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Création Programme n° 131 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -7877,15 +7871,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE :AUDREY AZOULAY, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p211-t409 pages=211 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 212 |
-| Objectifs et indicateurs de performance | 216 |
-| Présentation des crédits et des dépenses fiscales | 226 |
-| Justification au premier euro | 229 |
-| Opérateurs | 275 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 212
+- Objectifs et indicateurs de performance — p. 216
+- Présentation des crédits et des dépenses fiscales — p. 226
+- Justification au premier euro — p. 229
+- Opérateurs — p. 275
+<!-- /sommaire -->
 
 <!-- p. 212 -->
 <!-- entete-page: 212 Transmission des savoirs et démocratisation de la culture Programme n° 224 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

@@ -304,16 +304,14 @@ Indicateur P334.1.1 : Fréquentation des bibliothèques (du point de vue du cito
 
 ### PRESSE ET MÉDIAS
 
-<!-- tableau id=p017-t331 pages=17 -->
 PRESSE ET MÉDIAS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse et médias Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1706,17 +1704,15 @@ Selon les dernières estimations, (les comptes 2018 n’étant pas encore dispon
 
 ### LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p055-t331 pages=55 -->
 LIVRE ET INDUSTRIES CULTURELLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 71 |
-| Opérateurs | 84 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 71
+- Opérateurs — p. 84
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

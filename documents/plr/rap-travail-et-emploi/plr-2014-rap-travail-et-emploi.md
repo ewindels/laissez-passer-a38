@@ -8518,16 +8518,14 @@ Suite à la fusion des fonctions supports des ministères sociaux, les investiss
 
 #### MINISTRE CONCERNÉ : FRANÇOIS REBSAMEN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p233-t369 pages=233 -->
 MINISTRE CONCERNÉ : FRANÇOIS REBSAMEN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 234 |
-| Objectifs et indicateurs de performance | 236 |
-| Présentation des crédits et des dépenses fiscales | 238 |
-| Justification au premier euro | 241 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 234
+- Objectifs et indicateurs de performance — p. 236
+- Présentation des crédits et des dépenses fiscales — p. 238
+- Justification au premier euro — p. 241
+<!-- /sommaire -->
 
 <!-- p. 234 -->
 <!-- entete-page: 234 Formation et mutations économiques Programme n° 412 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

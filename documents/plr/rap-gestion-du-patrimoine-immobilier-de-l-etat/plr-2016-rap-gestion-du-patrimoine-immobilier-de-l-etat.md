@@ -269,16 +269,14 @@ Près des trois quarts du montant total des encaissements concernent le ministè
 
 ### CONTRIBUTION AU DÉSENDETTEMENT DE L'ÉTAT
 
-<!-- tableau id=p017-t331 pages=17 -->
 CONTRIBUTION AU DÉSENDETTEMENT DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Contribution au désendettement de l'État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -595,16 +593,14 @@ La contribution au désendettement de l’État a été fixée en loi de finance
 
 ### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES
 
-<!-- tableau id=p029-t331 pages=29 -->
 CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

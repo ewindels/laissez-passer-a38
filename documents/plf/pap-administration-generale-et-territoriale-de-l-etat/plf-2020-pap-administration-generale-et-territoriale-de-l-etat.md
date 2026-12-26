@@ -423,15 +423,13 @@ Indicateur : Taux de sites en multi-occupation sur le périmètre du programme 
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 37 |
-| Opérateurs | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 37
+- Opérateurs — p. 65
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Administration territoriale de l'État Programme n° 354 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2720,14 +2718,12 @@ Le plafond d’emplois de l’ANTS pour le PLF 2020 a été diminué de -3 ETPT 
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p071-t450 pages=71 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 76 |
-| Justification au premier euro | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 76
+- Justification au premier euro — p. 79
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Vie politique cultuelle et associative Programme n° 232 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3513,15 +3509,13 @@ En 2020, le RNA ne sera plus financé par le programme 232, mais par le programm
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p093-t450 pages=93 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 109 |
-| Opérateurs | 143 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 109
+- Opérateurs — p. 143
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

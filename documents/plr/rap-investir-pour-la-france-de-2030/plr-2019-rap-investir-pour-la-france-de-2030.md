@@ -345,14 +345,12 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### SOUTIEN DES PROGRÈS DE L'ENSEIGNEMENT ET DE LA RECHERCHE
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits | 22 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits — p. 22
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1169,14 +1167,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### VALORISATION DE LA RECHERCHE
 
-<!-- tableau id=p039-t404 pages=39 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits | 44 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits — p. 44
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Valorisation de la recherche Programme n° 422 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1913,14 +1909,12 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ### ACCÉLÉRATION DE LA MODERNISATION DES ENTREPRISES
 
-<!-- tableau id=p061-t404 pages=61 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Présentation des crédits | 66 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Présentation des crédits — p. 66
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Accélération de la modernisation des entreprises Programme n° 423 BILAN STRATÉGIQUE PLR 2019 -->

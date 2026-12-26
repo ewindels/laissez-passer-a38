@@ -453,15 +453,13 @@ Enfin, les principales clés utilisées pour le déversement des crédits resten
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 32 |
-| Opérateurs | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 32
+- Opérateurs — p. 59
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2667,15 +2665,13 @@ Les prévisions de postes hors plafond sont également à la hausse et portées 
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p079-t409 pages=79 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 83 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 106 |
-| Opérateurs | 187 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 83
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 106
+- Opérateurs — p. 187
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -7088,15 +7084,13 @@ L’évolution du plafond d' emplois de l’opérateur est liée au transfert de
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p193-t409 pages=193 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 197 |
-| Présentation des crédits et des dépenses fiscales | 207 |
-| Justification au premier euro | 221 |
-| Opérateurs | 320 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 197
+- Présentation des crédits et des dépenses fiscales — p. 207
+- Justification au premier euro — p. 221
+- Opérateurs — p. 320
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Soutien de la politique de la défense Programme n° 212 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -12693,14 +12687,12 @@ Ces opérations sont programmées pour être achevées en 2017.
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p339-t409 pages=339 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 340 |
-| Objectifs et indicateurs de performance | 342 |
-| Présentation des crédits et des dépenses fiscales | 345 |
-| Justification au premier euro | 354 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 340
+- Objectifs et indicateurs de performance — p. 342
+- Présentation des crédits et des dépenses fiscales — p. 345
+- Justification au premier euro — p. 354
+<!-- /sommaire -->
 
 <!-- p. 340 -->
 <!-- entete-page: 340 Équipement des forces Programme n° 146 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

@@ -240,17 +240,15 @@ Des ressources additionnelles à destination des organismes de l’audiovisuel s
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p013-t212 pages=13 -->
 FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Présentation du programme et des actions | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Présentation du programme et des actions — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -918,17 +916,15 @@ La dotation publique allouée à France Télévisions via le programme 841 s’�
 
 ### ARTE FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p037-t212 pages=37 -->
 ARTE FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Présentation du programme et des actions | 43 |
-| Objectifs et indicateurs de performance | 46 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Présentation du programme et des actions — p. 43
+- Objectifs et indicateurs de performance — p. 46
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -1478,17 +1474,15 @@ Au total, les charges d’ARTE France devraient augmenter de 2,8 %, soit 6,8 M�
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p057-t212 pages=57 -->
 RADIO FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Présentation du programme et des actions | 64 |
-| Objectifs et indicateurs de performance | 67 |
-| Justification au premier euro | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Présentation du programme et des actions — p. 64
+- Objectifs et indicateurs de performance — p. 67
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -2098,16 +2092,14 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p079-t212 pages=79 -->
 CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 80 |
-| Présentation des crédits et des dépenses fiscales | 81 |
-| Présentation du programme et des actions | 84 |
-| Justification au premier euro | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 81
+- Présentation du programme et des actions — p. 84
+- Justification au premier euro — p. 88
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -2439,17 +2431,15 @@ TV5MONDE poursuivra en 2011 la mise en œuvre des mesures de son Plan stratégiq
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p095-t212 pages=95 -->
 INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 96 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Présentation du programme et des actions | 102 |
-| Objectifs et indicateurs de performance | 105 |
-| Justification au premier euro | 109 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 96
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Présentation du programme et des actions — p. 102
+- Objectifs et indicateurs de performance — p. 105
+- Justification au premier euro — p. 109
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Institut national de l’audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

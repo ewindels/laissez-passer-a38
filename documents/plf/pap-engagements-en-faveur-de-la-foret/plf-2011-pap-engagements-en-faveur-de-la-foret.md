@@ -431,16 +431,14 @@ Le Partenariat se réunit régulièrement au niveau politique ou technique, la F
 
 ### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p025-t222 pages=25 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Présentation du programme et des actions | 29 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Présentation du programme et des actions — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

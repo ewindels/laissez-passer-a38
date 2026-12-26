@@ -228,16 +228,14 @@ Aucune recette issue de la vente d’UQA n’a été reçue en 2011. C’est pou
 
 ### PROJETS DE LUTTE CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
 
-<!-- tableau id=p015-t212 pages=15 -->
 PROJETS DE LUTTE CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 20 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 20
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -473,16 +471,14 @@ Elle n’a toutefois jusqu’ici pas donné lieu à des dépenses faute de recet
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p027-t222 pages=27 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Rappel de la présentation du programme | 32 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Rappel de la présentation du programme — p. 32
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

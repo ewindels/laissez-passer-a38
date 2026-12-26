@@ -250,14 +250,12 @@ Comme en LFI 2018, le PLF 2019 prévoit d’affecter une fraction exprimée en m
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p015-t421 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -664,13 +662,11 @@ Cette dotation matérialise l’engagement de la France, pris auprès de la Comm
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p029-t421 pages=29 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Engagements financiers liés à la transition énergétique Programme n° 765 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

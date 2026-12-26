@@ -649,14 +649,12 @@ La dynamique globale engagée pour renforcer l'efficacité du recouvrement des p
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p021-t450 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3390,14 +3388,12 @@ Aussi, au titre de ces activités, 0,32 M€ en AE et en CP sont budgétés en 
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p089-t450 pages=89 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits et des dépenses fiscales | 101 |
-| Justification au premier euro | 104 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits et des dépenses fiscales — p. 101
+- Justification au premier euro — p. 104
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -5545,14 +5541,12 @@ Les crédits relatifs aux « opérations financières » concernent le financeme
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p141-t450 pages=141 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 142 |
-| Objectifs et indicateurs de performance | 144 |
-| Présentation des crédits et des dépenses fiscales | 152 |
-| Justification au premier euro | 156 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 142
+- Objectifs et indicateurs de performance — p. 144
+- Présentation des crédits et des dépenses fiscales — p. 152
+- Justification au premier euro — p. 156
+<!-- /sommaire -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -7213,15 +7207,13 @@ A noter que le montant total des crédits dédiés à la mise en oeuvre du proto
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p181-t450 pages=181 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 186 |
-| Présentation des crédits et des dépenses fiscales | 192 |
-| Justification au premier euro | 195 |
-| Opérateurs | 207 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 186
+- Présentation des crédits et des dépenses fiscales — p. 192
+- Justification au premier euro — p. 195
+- Opérateurs — p. 207
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Fonction publique Programme n° 148 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

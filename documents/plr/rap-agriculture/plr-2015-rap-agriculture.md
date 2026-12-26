@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-<!-- tableau id=p007-t331 pages=7 -->
 AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -524,17 +522,15 @@ Enfin, les reprises de provisions, en hausse de 2,4 M€ en 2014 à 3,2 M€, co
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p023-t369 pages=23 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 41 |
-| Opérateurs | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 41
+- Opérateurs — p. 66
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Économie et développement durable de l'agriculture et des territoires Programme n° 154 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3137,17 +3133,15 @@ L'ODEADOM a respecté le plafond d'emplois qui lui était assigné pour 2015.
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p089-t369 pages=89 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 91 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 102 |
-| Opérateurs | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 91
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 102
+- Opérateurs — p. 114
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Forêt Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -4444,17 +4438,15 @@ L’ONF respecte en 2015 son plafond d’emplois.
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p123-t369 pages=123 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 124 |
-| Objectifs et indicateurs de performance | 127 |
-| Présentation des crédits et des dépenses fiscales | 132 |
-| Justification au premier euro | 139 |
-| Opérateurs | 174 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 124
+- Objectifs et indicateurs de performance — p. 127
+- Présentation des crédits et des dépenses fiscales — p. 132
+- Justification au premier euro — p. 139
+- Opérateurs — p. 174
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -6998,17 +6990,15 @@ Les effectifs de l’établissement s’élèvent à 1281 ETPT sous plafond et 3
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p181-t369 pages=181 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 184 |
-| Présentation des crédits et des dépenses fiscales | 190 |
-| Justification au premier euro | 196 |
-| Opérateurs | 220 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 184
+- Présentation des crédits et des dépenses fiscales — p. 190
+- Justification au premier euro — p. 196
+- Opérateurs — p. 220
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Conduite et pilotage des politiques de l'agriculture Programme n° 215 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

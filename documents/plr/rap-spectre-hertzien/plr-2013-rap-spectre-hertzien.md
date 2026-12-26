@@ -360,15 +360,13 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN ET INTERCEPTION ET TRAITEMENT DES ÉMISSIONS ÉLECTROMAGNÉTIQUES (MINISTÈRE DE LA DÉFENSE) MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p021-t380 pages=21 -->
 OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN ET INTERCEPTION ET TRAITEMENT DES ÉMISSIONS ÉLECTROMAGNÉTIQUES (MINISTÈRE DE LA DÉFENSE) MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

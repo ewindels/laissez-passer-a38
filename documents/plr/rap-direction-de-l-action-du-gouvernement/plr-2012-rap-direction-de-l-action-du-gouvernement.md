@@ -4054,15 +4054,13 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 
 ### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p103-t383 pages=103 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 106 |
-| Présentation des crédits et des dépenses fiscales | 122 |
-| Justification au premier euro | 130 |
-| Analyse des coûts du programme et des actions | 156 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 122
+- Justification au premier euro — p. 130
+- Analyse des coûts du programme et des actions — p. 156
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -6000,15 +5998,13 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p161-t383 pages=161 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 162 |
-| Objectifs et indicateurs de performance | 164 |
-| Présentation des crédits et des dépenses fiscales | 168 |
-| Justification au premier euro | 174 |
-| Analyse des coûts du programme et des actions | 192 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 162
+- Objectifs et indicateurs de performance — p. 164
+- Présentation des crédits et des dépenses fiscales — p. 168
+- Justification au premier euro — p. 174
+- Analyse des coûts du programme et des actions — p. 192
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Moyens mutualisés des administrations déconcentrées Programme n° 333 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

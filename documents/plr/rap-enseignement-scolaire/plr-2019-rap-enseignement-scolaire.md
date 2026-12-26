@@ -919,14 +919,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
-<!-- tableau id=p029-t404 pages=29 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits | 42 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits — p. 42
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2432,14 +2430,12 @@ Les crédits versés aux opérateurs en catégorie 32 sont détaillés dans la p
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
-<!-- tableau id=p071-t404 pages=71 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 76 |
-| Présentation des crédits et des dépenses fiscales | 93 |
-| Justification au premier euro | 101 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 93
+- Justification au premier euro — p. 101
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 BILAN STRATÉGIQUE PLR 2019 -->
@@ -4882,14 +4878,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### VIE DE L'ÉLÈVE
 
-<!-- tableau id=p127-t404 pages=127 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 132 |
-| Présentation des crédits et des dépenses fiscales | 139 |
-| Justification au premier euro | 145 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 132
+- Présentation des crédits et des dépenses fiscales — p. 139
+- Justification au premier euro — p. 145
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Vie de l'élève Programme n° 230 BILAN STRATÉGIQUE PLR 2019 -->
@@ -6808,14 +6802,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
-<!-- tableau id=p173-t404 pages=173 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 174 |
-| Objectifs et indicateurs de performance | 177 |
-| Présentation des crédits | 189 |
-| Justification au premier euro | 194 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 174
+- Objectifs et indicateurs de performance — p. 177
+- Présentation des crédits — p. 189
+- Justification au premier euro — p. 194
+<!-- /sommaire -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Enseignement privé du premier et du second degrés Programme n° 139 BILAN STRATÉGIQUE PLR 2019 -->
@@ -8697,15 +8689,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
-<!-- tableau id=p217-t404 pages=217 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 218 |
-| Objectifs et indicateurs de performance | 222 |
-| Présentation des crédits | 239 |
-| Justification au premier euro | 246 |
-| Opérateurs | 304 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 218
+- Objectifs et indicateurs de performance — p. 222
+- Présentation des crédits — p. 239
+- Justification au premier euro — p. 246
+- Opérateurs — p. 304
+<!-- /sommaire -->
 
 <!-- p. 218 -->
 <!-- entete-page: 218 Soutien de la politique de l'éducation nationale Programme n° 214 BILAN STRATÉGIQUE PLR 2019 -->
@@ -13906,14 +13896,12 @@ L’établissement a par ailleurs consommé 9 ETPT hors plafond correspondant à
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE
 
-<!-- tableau id=p331-t404 pages=331 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 332 |
-| Objectifs et indicateurs de performance | 335 |
-| Présentation des crédits et des dépenses fiscales | 339 |
-| Justification au premier euro | 345 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 332
+- Objectifs et indicateurs de performance — p. 335
+- Présentation des crédits et des dépenses fiscales — p. 339
+- Justification au premier euro — p. 345
+<!-- /sommaire -->
 
 <!-- p. 332 -->
 <!-- entete-page: 332 Enseignement technique agricole Programme n° 143 BILAN STRATÉGIQUE PLR 2019 -->

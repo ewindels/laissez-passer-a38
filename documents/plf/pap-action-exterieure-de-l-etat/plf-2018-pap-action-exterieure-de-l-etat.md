@@ -442,14 +442,12 @@ Il est à noter que les crédits de T2 sur le programme 185 sont regroupés sur 
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2764,15 +2762,13 @@ Le budget prévu pour les véhicules blindés s'élève à 5,03 M€. Il doit pe
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p077-t409 pages=77 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 84 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 97 |
-| Opérateurs | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 97
+- Opérateurs — p. 123
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Diplomatie culturelle et d'influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -4938,14 +4934,12 @@ Le plafond d'emploi dans le cadre du PLF 2018 est en augmentation d'1 ETPT par r
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p141-t409 pages=141 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 142 |
-| Objectifs et indicateurs de performance | 144 |
-| Présentation des crédits et des dépenses fiscales | 147 |
-| Justification au premier euro | 150 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 142
+- Objectifs et indicateurs de performance — p. 144
+- Présentation des crédits et des dépenses fiscales — p. 147
+- Justification au premier euro — p. 150
+<!-- /sommaire -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Français à l'étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -5802,13 +5796,11 @@ L’action 3 « Instruction des demandes de visas » porte les crédits de titre
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p167-t409 pages=167 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 168 |
-| Présentation des crédits et des dépenses fiscales | 169 |
-| Justification au premier euro | 171 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 168
+- Présentation des crédits et des dépenses fiscales — p. 169
+- Justification au premier euro — p. 171
+<!-- /sommaire -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Présidence française du G7 Programme n° 347 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

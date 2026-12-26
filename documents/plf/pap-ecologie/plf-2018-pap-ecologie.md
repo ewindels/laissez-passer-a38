@@ -141,15 +141,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 19
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Écologie, développement et mobilité durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -709,15 +707,13 @@ Programme 205 « Sécurité et affaires maritimes, pêche et aquaculture » Les 
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p027-t421 pages=27 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Justification au premier euro | 56 |
-| Opérateurs | 95 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Justification au premier euro — p. 56
+- Opérateurs — p. 95
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3795,15 +3791,13 @@ En 2018, le plafond d’emploi de 4373 ETPT est commun à VNF et à la SCNSE. Le
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p109-t421 pages=109 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 113 |
-| Présentation des crédits et des dépenses fiscales | 120 |
-| Justification au premier euro | 125 |
-| Opérateurs | 144 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 113
+- Présentation des crédits et des dépenses fiscales — p. 120
+- Justification au premier euro — p. 125
+- Opérateurs — p. 144
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Affaires maritimes Programme n° 205 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -5122,15 +5116,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p149-t421 pages=149 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 156 |
-| Présentation des crédits et des dépenses fiscales | 163 |
-| Justification au premier euro | 168 |
-| Opérateurs | 203 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 156
+- Présentation des crédits et des dépenses fiscales — p. 163
+- Justification au premier euro — p. 168
+- Opérateurs — p. 203
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Paysages, eau et biodiversité Programme n° 113 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -7652,15 +7644,13 @@ Le plafond d’emplois au PLF 2018 est fixé à 792 ETPT, contre 795 ETPT en LFI
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p225-t421 pages=225 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 226 |
-| Objectifs et indicateurs de performance | 231 |
-| Présentation des crédits et des dépenses fiscales | 241 |
-| Justification au premier euro | 244 |
-| Opérateurs | 264 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 226
+- Objectifs et indicateurs de performance — p. 231
+- Présentation des crédits et des dépenses fiscales — p. 241
+- Justification au premier euro — p. 244
+- Opérateurs — p. 264
+<!-- /sommaire -->
 
 <!-- p. 226 -->
 <!-- entete-page: 226 Expertise, information géographique et météorologie Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -9432,15 +9422,13 @@ Au PLF 2018, le plafond d’emplois est fixé à 2 796 ETPT et le schéma d’em
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p281-t421 pages=281 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 282 |
-| Objectifs et indicateurs de performance | 288 |
-| Présentation des crédits et des dépenses fiscales | 296 |
-| Justification au premier euro | 300 |
-| Opérateurs | 343 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 282
+- Objectifs et indicateurs de performance — p. 288
+- Présentation des crédits et des dépenses fiscales — p. 296
+- Justification au premier euro — p. 300
+- Opérateurs — p. 343
+<!-- /sommaire -->
 
 <!-- p. 282 -->
 <!-- entete-page: 282 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -12295,15 +12283,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p359-t421 pages=359 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 360 |
-| Objectifs et indicateurs de performance | 363 |
-| Présentation des crédits et des dépenses fiscales | 368 |
-| Justification au premier euro | 375 |
-| Opérateurs | 392 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 360
+- Objectifs et indicateurs de performance — p. 363
+- Présentation des crédits et des dépenses fiscales — p. 368
+- Justification au premier euro — p. 375
+- Opérateurs — p. 392
+<!-- /sommaire -->
 
 <!-- p. 360 -->
 <!-- entete-page: 360 Énergie, climat et après-mines Programme n° 174 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -13554,14 +13540,12 @@ Le schéma d’emplois du CITEPA s’établit à 0 ETP en 2018 (ETP=ETPT), soit 
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p403-t421 pages=403 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 404 |
-| Objectifs et indicateurs de performance | 406 |
-| Présentation des crédits et des dépenses fiscales | 407 |
-| Justification au premier euro | 410 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 404
+- Objectifs et indicateurs de performance — p. 406
+- Présentation des crédits et des dépenses fiscales — p. 407
+- Justification au premier euro — p. 410
+<!-- /sommaire -->
 
 <!-- p. 404 -->
 <!-- entete-page: 404 Service public de l'énergie Programme n° 345 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -14016,15 +14000,13 @@ Le Médiateur national de l’énergie est une autorité administrative indépen
 
 ### MINISTRE CONCERNÉ : NICOLAS HULOT, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p417-t431 pages=417 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 418 |
-| Objectifs et indicateurs de performance | 420 |
-| Présentation des crédits et des dépenses fiscales | 426 |
-| Justification au premier euro | 432 |
-| Opérateurs | 474 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 418
+- Objectifs et indicateurs de performance — p. 420
+- Présentation des crédits et des dépenses fiscales — p. 426
+- Justification au premier euro — p. 432
+- Opérateurs — p. 474
+<!-- /sommaire -->
 
 <!-- p. 418 -->
 <!-- entete-page: 418 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

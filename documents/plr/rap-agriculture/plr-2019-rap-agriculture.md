@@ -491,15 +491,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
 
-<!-- tableau id=p019-t414 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 45 |
-| Opérateurs | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 45
+- Opérateurs — p. 82
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 BILAN STRATÉGIQUE PLR 2019 -->
@@ -5055,15 +5053,13 @@ Le schéma d’emplois de -80 ETP prévu en LFI 2019 a été réalisé.
 
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-<!-- tableau id=p123-t404 pages=123 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 124 |
-| Objectifs et indicateurs de performance | 126 |
-| Présentation des crédits | 132 |
-| Justification au premier euro | 138 |
-| Opérateurs | 175 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 124
+- Objectifs et indicateurs de performance — p. 126
+- Présentation des crédits — p. 132
+- Justification au premier euro — p. 138
+- Opérateurs — p. 175
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 BILAN STRATÉGIQUE PLR 2019 -->
@@ -7530,15 +7526,13 @@ En 2019, l'ANSES compte également 51,96 ETPT hors plafond contre une prévision
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
-<!-- tableau id=p181-t404 pages=181 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 184 |
-| Présentation des crédits | 193 |
-| Justification au premier euro | 199 |
-| Opérateurs | 230 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 184
+- Présentation des crédits — p. 193
+- Justification au premier euro — p. 199
+- Opérateurs — p. 230
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Conduite et pilotage des politiques de l'agriculture Programme n° 215 BILAN STRATÉGIQUE PLR 2019 -->

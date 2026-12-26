@@ -257,15 +257,13 @@ Mode de calcul : compilation des données issues des informations recueillies lo
 
 ### MINISTRE CONCERNÉE :AGNÈS BUZYN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
-<!-- tableau id=p013-t409 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 28 |
-| Opérateurs | 49 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 28
+- Opérateurs — p. 49
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1862,14 +1860,12 @@ En 2019, la répartition de l’effort sur les emplois a pris en compte une dimi
 
 ### MINISTRE CONCERNÉE :AGNÈS BUZYN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
-<!-- tableau id=p057-t409 pages=57 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

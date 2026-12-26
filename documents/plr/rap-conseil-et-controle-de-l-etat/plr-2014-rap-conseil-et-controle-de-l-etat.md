@@ -439,17 +439,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p019-t357 pages=19 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 38 |
-| Analyse des coûts du programme et des actions | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 38
+- Analyse des coûts du programme et des actions — p. 57
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -2225,16 +2223,14 @@ La variation de l’écart entre dépenses directes et coûts directs entre 2013
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p061-t357 pages=61 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 65 |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 65
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -3184,17 +3180,15 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p083-t357 pages=83 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 87 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 100 |
-| Analyse des coûts du programme et des actions | 121 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 87
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 100
+- Analyse des coûts du programme et des actions — p. 121
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -4852,16 +4846,14 @@ L’écart entre dépenses directes et coûts directs a fortement diminué entre
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p125-t357 pages=125 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 126 |
-| Objectifs et indicateurs de performance | 127 |
-| Présentation des crédits et des dépenses fiscales | 128 |
-| Justification au premier euro | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 126
+- Objectifs et indicateurs de performance — p. 127
+- Présentation des crédits et des dépenses fiscales — p. 128
+- Justification au premier euro — p. 132
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Haut Conseil des finances publiques Programme n° 340 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

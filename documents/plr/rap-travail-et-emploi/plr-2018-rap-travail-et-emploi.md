@@ -391,17 +391,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### ACCÈS ET RETOUR À L'EMPLOI
 
-<!-- tableau id=p019-t331 pages=19 -->
 ACCÈS ET RETOUR À L'EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 43 |
-| Opérateurs | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 43
+- Opérateurs — p. 72
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2638,17 +2636,15 @@ En 2018, le nombre d’emplois sous plafond rémunérés par l’opérateur s’
 
 ### ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
-<!-- tableau id=p083-t331 pages=83 -->
 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 90 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 108 |
-| Opérateurs | 140 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 90
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 108
+- Opérateurs — p. 140
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -4872,17 +4868,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
-<!-- tableau id=p147-t331 pages=147 -->
 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 148 |
-| Objectifs et indicateurs de performance | 152 |
-| Présentation des crédits et des dépenses fiscales | 159 |
-| Justification au premier euro | 165 |
-| Opérateurs | 175 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 148
+- Objectifs et indicateurs de performance — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 159
+- Justification au premier euro — p. 165
+- Opérateurs — p. 175
+<!-- /sommaire -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -6184,17 +6178,15 @@ La consommation des emplois sous plafond s’élève à 71 ETPT en 2018, contre 
 
 ### CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
-<!-- tableau id=p185-t331 pages=185 -->
 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 186 |
-| Objectifs et indicateurs de performance | 187 |
-| Présentation des crédits et des dépenses fiscales | 194 |
-| Justification au premier euro | 201 |
-| Opérateurs | 229 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 186
+- Objectifs et indicateurs de performance — p. 187
+- Présentation des crédits et des dépenses fiscales — p. 194
+- Justification au premier euro — p. 201
+- Opérateurs — p. 229
+<!-- /sommaire -->
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

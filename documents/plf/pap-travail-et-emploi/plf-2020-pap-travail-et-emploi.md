@@ -516,15 +516,13 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 
 ### MINISTRE CONCERNÉE : MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p021-t450 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 41 |
-| Opérateurs | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 41
+- Opérateurs — p. 73
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2641,15 +2639,13 @@ Ce recrutement se traduit en plafond d’emplois par une hausse en moyenne sur l
 
 ### MINISTRE CONCERNÉE : MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p079-t450 pages=79 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 84 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 103 |
-| Opérateurs | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 103
+- Opérateurs — p. 137
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -4907,15 +4903,13 @@ Pour 2020, le plafond d’emplois de France compétences s’élève à 70 ETPT.
 
 ### MINISTRE CONCERNÉE : MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p143-t450 pages=143 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 150 |
-| Présentation des crédits et des dépenses fiscales | 159 |
-| Justification au premier euro | 164 |
-| Opérateurs | 176 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 150
+- Présentation des crédits et des dépenses fiscales — p. 159
+- Justification au premier euro — p. 164
+- Opérateurs — p. 176
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -6060,15 +6054,13 @@ La réduction de 2 ETPT des emplois sous plafond correspond à l'application de 
 
 ### MINISTRE CONCERNÉE : MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p181-t450 pages=181 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 184 |
-| Présentation des crédits et des dépenses fiscales | 192 |
-| Justification au premier euro | 197 |
-| Opérateurs | 218 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 184
+- Présentation des crédits et des dépenses fiscales — p. 192
+- Justification au premier euro — p. 197
+- Opérateurs — p. 218
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

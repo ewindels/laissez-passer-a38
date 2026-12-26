@@ -410,17 +410,15 @@ Indicateur 148-1.2 : Part des agents des filières administrative, sociale et te
 
 ### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p019-t370 pages=19 -->
 GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 40 |
-| Analyse des coûts du programme et des actions | 84 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 40
+- Analyse des coûts du programme et des actions — p. 84
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -3263,17 +3261,15 @@ La projection pour les années 2012 à 2015 tient notamment compte d’une prév
 
 ### STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p089-t357 pages=89 -->
 STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 91 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 102 |
-| Analyse des coûts du programme et des actions | 125 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 91
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 102
+- Analyse des coûts du programme et des actions — p. 125
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -4839,17 +4835,15 @@ La diminution constatée dans les coûts complets du programme entre LFI 2012 et
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p129-t370 pages=129 -->
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 130 |
-| Objectifs et indicateurs de performance | 133 |
-| Présentation des crédits et des dépenses fiscales | 144 |
-| Justification au premier euro | 147 |
-| Analyse des coûts du programme et des actions | 175 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 130
+- Objectifs et indicateurs de performance — p. 133
+- Présentation des crédits et des dépenses fiscales — p. 144
+- Justification au premier euro — p. 147
+- Analyse des coûts du programme et des actions — p. 175
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Conduite et pilotage des politiques économique et financière Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -6623,17 +6617,15 @@ Sur les 885,9 M€ des crédits du programme, 123,9 M€ font l'objet d'une vent
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p179-t370 pages=179 -->
 FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 180 |
-| Objectifs et indicateurs de performance | 182 |
-| Présentation des crédits et des dépenses fiscales | 191 |
-| Justification au premier euro | 194 |
-| Analyse des coûts du programme et des actions | 227 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 180
+- Objectifs et indicateurs de performance — p. 182
+- Présentation des crédits et des dépenses fiscales — p. 191
+- Justification au premier euro — p. 194
+- Analyse des coûts du programme et des actions — p. 227
+<!-- /sommaire -->
 
 <!-- p. 180 -->
 <!-- entete-page: 180 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -8379,17 +8371,15 @@ A l’analyse, il apparaît que la part relative des fonctions support du progra
 
 ### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p231-t370 pages=231 -->
 ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 232 |
-| Objectifs et indicateurs de performance | 234 |
-| Présentation des crédits et des dépenses fiscales | 237 |
-| Justification au premier euro | 240 |
-| Analyse des coûts du programme et des actions | 247 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 232
+- Objectifs et indicateurs de performance — p. 234
+- Présentation des crédits et des dépenses fiscales — p. 237
+- Justification au premier euro — p. 240
+- Analyse des coûts du programme et des actions — p. 247
+<!-- /sommaire -->
 
 <!-- p. 232 -->
 <!-- entete-page: 232 Entretien des bâtiments de l’État Programme n° 309 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

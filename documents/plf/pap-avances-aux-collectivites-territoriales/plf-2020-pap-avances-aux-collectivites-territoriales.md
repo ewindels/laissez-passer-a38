@@ -92,16 +92,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p007-t391 pages=7 -->
 AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 9 |
-| Équilibre du compte et évaluation des recettes | 10 |
-| Récapitulation des crédits | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 9
+- Équilibre du compte et évaluation des recettes — p. 10
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLF 2020 -->

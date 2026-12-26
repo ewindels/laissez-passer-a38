@@ -111,15 +111,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-<!-- tableau id=p007-t331 pages=7 -->
 SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -456,15 +454,13 @@ Les crédits du programme 124 ont été déversés sur les programmes 303, 104, 
 
 ### MINISTRE CONCERNÉE :AGNÈS BUZYN, MINISTRE DES SOLIDARITÉSET DE LA SANTÉ
 
-<!-- tableau id=p021-t409 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 39 |
-| Opérateurs | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 39
+- Opérateurs — p. 52
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1700,14 +1696,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p057-t409 pages=57 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 62 |
-| Présentation des crédits et des dépenses fiscales | 69 |
-| Justification au premier euro | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 69
+- Justification au premier euro — p. 76
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2501,14 +2495,12 @@ Cette action porte également la subvention au Centre national de formation des 
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p087-t409 pages=87 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 88 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 103 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 88
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 103
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Égalité entre les femmes et les hommes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3358,15 +3350,13 @@ Ces associations ont bénéficié en 2016 d’un partenariat renouvelé dans le 
 
 ### MINISTRE CONCERNÉE :AGNÈS BUZYN, MINISTRE DES SOLIDARITÉSET DE LA SANTÉ
 
-<!-- tableau id=p115-t419 pages=115 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 116 |
-| Objectifs et indicateurs de performance | 118 |
-| Présentation des crédits et des dépenses fiscales | 126 |
-| Justification au premier euro | 131 |
-| Opérateurs | 153 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 116
+- Objectifs et indicateurs de performance — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 126
+- Justification au premier euro — p. 131
+- Opérateurs — p. 153
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

@@ -461,15 +461,13 @@ Indicateur : Concours publics à l'agriculture / Excédent brut d'exploitation 
 
 #### MINISTRE CONCERNÉ : DIDIER GUILLAUME, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
-<!-- tableau id=p019-t461 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 47 |
-| Opérateurs | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 47
+- Opérateurs — p. 80
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3306,15 +3304,13 @@ Le total des emplois pouvant être rémunérés par l’établissement en 2020 s
 
 #### MINISTRE CONCERNÉ : DIDIER GUILLAUME, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
-<!-- tableau id=p095-t450 pages=95 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 111 |
-| Opérateurs | 142 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 111
+- Opérateurs — p. 142
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -5248,15 +5244,13 @@ En 2020, l'effectif de l'ANSES sous plafond d'emplois législatif est de 1 337 E
 
 #### MINISTRE CONCERNÉ : DIDIER GUILLAUME, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
-<!-- tableau id=p145-t450 pages=145 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 148 |
-| Présentation des crédits et des dépenses fiscales | 156 |
-| Justification au premier euro | 159 |
-| Opérateurs | 187 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 148
+- Présentation des crédits et des dépenses fiscales — p. 156
+- Justification au premier euro — p. 159
+- Opérateurs — p. 187
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

@@ -124,15 +124,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 #### JUSTICE
 
-<!-- tableau id=p009-t174 pages=9 -->
 JUSTICE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 10 |
-| Indicateurs principaux de la mission | 13 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 10
+- Indicateurs principaux de la mission — p. 13
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Justice Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
@@ -8184,15 +8182,13 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 
 #### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (HORS CHORUS) MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE D’ÉTAT, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS
 
-<!-- tableau id=p263-t237 pages=263 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 264 |
-| Présentation des crédits et des dépenses fiscales | 265 |
-| Présentation du programme et des actions | 268 |
-| Justification au premier euro | 269 |
-| Analyse des coûts du programme et des actions | 275 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 264
+- Présentation des crédits et des dépenses fiscales — p. 265
+- Présentation du programme et des actions — p. 268
+- Justification au premier euro — p. 269
+- Analyse des coûts du programme et des actions — p. 275
+<!-- /sommaire -->
 
 <!-- p. 264 -->
 <!-- entete-page: 264 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

@@ -7631,15 +7631,13 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 
 ##### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE MINISTRE CONCERNÉ : RACHIDA DATI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p255-t225 pages=255 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 256 |
-| Présentation des crédits et des dépenses fiscales | 257 |
-| Présentation du programme et des actions | 260 |
-| Justification au premier euro | 261 |
-| Analyse des coûts du programme et des actions | 266 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 256
+- Présentation des crédits et des dépenses fiscales — p. 257
+- Présentation du programme et des actions — p. 260
+- Justification au premier euro — p. 261
+- Analyse des coûts du programme et des actions — p. 266
+<!-- /sommaire -->
 
 <!-- p. 256 -->
 <!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 213 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

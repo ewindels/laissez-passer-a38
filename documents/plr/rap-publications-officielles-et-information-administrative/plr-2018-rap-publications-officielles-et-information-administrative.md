@@ -102,16 +102,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Présentation budgétaire | 12 |
-| Recettes constatées | 13 |
-| Récapitulation des crédits et des emplois | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Présentation budgétaire — p. 12
+- Recettes constatées — p. 13
+- Récapitulation des crédits et des emplois — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
@@ -438,16 +436,14 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ÉDITION ET DIFFUSION
 
-<!-- tableau id=p019-t331 pages=19 -->
 ÉDITION ET DIFFUSION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1098,16 +1094,14 @@ Le tableau ci-après retrace l’ensemble des investissements réalisés en 2018
 
 ### PILOTAGE ET RESSOURCES HUMAINES
 
-<!-- tableau id=p039-t331 pages=39 -->
 PILOTAGE ET RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Pilotage et ressources humaines Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
