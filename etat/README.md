@@ -33,6 +33,7 @@ resserre le détecteur, et sa *pull request* montre les anomalies qu'il perd.
 | `somme-des-actions` | dans un tableau, le total d'un programme n'est pas la somme de ses actions (le texte du document) | 50 sur 50 (26 décembre 2026) : rangées coupées, montants collés, étiquettes interverties |
 | `caractere-prive` | sur le texte de tous les documents : un caractère de la zone d'usage privé (U+E000 à U+F8FF), qui ne dit aucun signe (le document) | exacte par construction |
 | `titre-ministre-colle` | sur le texte de tous les documents : un titre qui porte aussi « MINISTRE CONCERNÉ », qui s'écrit en deux titres (le document) | exacte par construction ; 15 sur 15 relus |
+| `montant-en-double` | sur le texte de tous les documents : une cellule de tableau qui imprime deux fois le même montant, et qui ne peut pas se lire comme un seul nombre (« 581 581 » en est un) : deux cellules fondues ou un texte lu deux fois (le document) | 100 sur 100 vérifiés sur le PDF (26 décembre 2026) ; un premier motif, sans la règle du nombre unique, en avait 6 faux sur 50 |
 
 Écarté : le contrôle des totaux de l'atelier, qui devine les termes d'un total d'après la mise en page. Sur tout
 le corpus, il trouve 10 698 écarts, mais sur 14 tirés au hasard, deux ou trois seulement sont des défauts : il additionne des pourcentages,

@@ -15,7 +15,7 @@
 
 ## Anomalies
 
-2886 anomalies dans 579 documents.
+6327 anomalies dans 1120 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -23,6 +23,7 @@
 | `cellules-indiscernables` | 390 | 18 |
 | `contradiction` | 253 | 54 |
 | `hors-vocabulaire` | 499 | 27 |
+| `montant-en-double` | 3441 | 704 |
 | `somme-des-actions` | 380 | 37 |
 | `titre-ministre-colle` | 912 | 418 |
 

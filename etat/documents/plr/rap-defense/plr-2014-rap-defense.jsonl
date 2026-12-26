@@ -1,1 +1,11 @@
 {"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "15a0283d8c743e52", "ligne": 4390, "texte": " nombre de jours de disponibilité technique non pondérés de la flotte « format 2020 »."}
+{"cellule": "47 47", "colonne": 8, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "01a931c6a9ba13b6", "ligne": 13065, "tableau": "p329-t627"}
+{"cellule": "25 25", "colonne": 9, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "153ef47f5f254156", "ligne": 13065, "tableau": "p329-t627"}
+{"cellule": "13 13", "colonne": 8, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "1ded28e00d735bf7", "ligne": 13059, "tableau": "p329-t627"}
+{"cellule": "21 21", "colonne": 12, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "3927a7d2d8001953", "ligne": 13059, "tableau": "p329-t627"}
+{"cellule": "12 12", "colonne": 13, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "3a65e07e392d6cee", "ligne": 13059, "tableau": "p329-t627"}
+{"cellule": "13 13", "colonne": 9, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "5ea386b2632aa10c", "ligne": 13059, "tableau": "p329-t627"}
+{"cellule": "1 104 1 104", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "6c908f05c43911d1", "ligne": 13065, "tableau": "p329-t627"}
+{"cellule": "12 12", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "863df3b8dd8a91ae", "ligne": 13059, "tableau": "p329-t627"}
+{"cellule": "20 20", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "aea7ead5b6385242", "ligne": 13059, "tableau": "p329-t627"}
+{"cellule": "69 69", "colonne": 12, "controle": "montant-en-double", "doc": "plr-2014-rap-defense", "documents": ["plr-2014-rap-defense"], "id": "fb2ccfcab030ea47", "ligne": 13065, "tableau": "p329-t627"}

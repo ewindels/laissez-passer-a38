@@ -9,3 +9,4 @@
 {"controle": "hors-vocabulaire", "doc": "plf-2025-vm-t1", "documents": ["plf-2025-vm-t1"], "exemple": "plf-2025-vm-t1#p017-t577:r4c1", "id": "d806645ab0d36d0a", "libelle": "Décalage comptable", "points": 3, "tag": "composante:decalage-comptable"}
 {"controle": "hors-vocabulaire", "doc": "plf-2025-vm-t1", "documents": ["plf-2025-vm-t1"], "exemple": "plf-2025-vm-t1#p027-t614:r4c1", "id": "e0391d0207fd0aa3", "libelle": "Autres", "points": 3, "tag": "composante:autres"}
 {"controle": "hors-vocabulaire", "doc": "plf-2025-vm-t1", "documents": ["plf-2025-vm-t1"], "exemple": "plf-2025-vm-t1#p017-t577:r10c1", "id": "e44da553e7ed31fd", "libelle": "PFO/PFU", "points": 3, "tag": "composante:pfo-pfu"}
+{"cellule": "1 000 1 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2025-vm-t1", "documents": ["plf-2025-vm-t1"], "id": "c6907649929fcbbe", "ligne": 2335, "tableau": "p086-t198"}

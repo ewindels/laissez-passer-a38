@@ -12,3 +12,5 @@
 {"controle": "hors-vocabulaire", "doc": "plf-2024-vm-t1", "documents": ["plf-2024-vm-t1"], "exemple": "plf-2024-vm-t1#p031-t134:r4c1", "id": "bd900b7cd71bf364", "libelle": "Autres", "points": 1, "tag": "composante:autres"}
 {"controle": "hors-vocabulaire", "doc": "plf-2024-vm-t1", "documents": ["plf-2024-vm-t1"], "exemple": "plf-2024-vm-t1#p031-t134:r3c1", "id": "da17492979408161", "libelle": "Transfert Île-de-France Mobilités (ex-STIF)", "points": 3, "tag": "composante:transfert-ile-de-france-mobilites-ex-stif"}
 {"controle": "hors-vocabulaire", "doc": "plf-2024-vm-t1", "documents": ["plf-2024-vm-t1"], "exemple": "plf-2024-vm-t1#p016-t114:r6c1", "id": "e5733309db67b804", "libelle": "Exercice courant", "points": 3, "tag": "composante:exercice-courant"}
+{"cellule": "11 203 120 11 203 120", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2024-vm-t1", "documents": ["plf-2024-vm-t1"], "id": "4a09080990314975", "ligne": 2471, "tableau": "p090-t198"}
+{"cellule": "11 203 120 11 203 120", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2024-vm-t1", "documents": ["plf-2024-vm-t1"], "id": "a4061a8887ca3986", "ligne": 2471, "tableau": "p090-t198"}
