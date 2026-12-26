@@ -52,6 +52,7 @@
 {"controle": "montant-en-double", "tableau": "p110-t173"}
 {"controle": "nombres-isoles", "page": 162}
 {"controle": "nombres-isoles", "page": 163}
+{"controle": "sous-code-sans-niveau", "tableau": "p176-t381"}
 {"controle": "suivi-cp-en-grille", "tableau": "p035-t173"}
 {"controle": "suivi-cp-en-grille", "tableau": "p063-t173"}
 {"controle": "suivi-cp-en-grille", "tableau": "p106-t173"}
