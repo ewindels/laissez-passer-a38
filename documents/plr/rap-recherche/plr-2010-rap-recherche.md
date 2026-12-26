@@ -27559,17 +27559,15 @@ Les coûts directs s’élèvent à 344,7 M€, soit 42,3 M€ de plus que les d
 
 ##### INSTITUTS THÉMATIQUES D’EXCELLENCE EN MATIÈRE D’ÉNERGIES DÉCARBONÉES
 
-<!-- tableau id=p719-t160 pages=719 -->
 INSTITUTS THÉMATIQUES D’EXCELLENCE EN MATIÈRE D’ÉNERGIES DÉCARBONÉES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 720 |
-| Présentation des crédits et des dépenses fiscales | 721 |
-| Rappel de la présentation du programme | 724 |
-| Objectifs et indicateurs de performance | 726 |
-| Justification au premier euro | 728 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 720
+- Présentation des crédits et des dépenses fiscales — p. 721
+- Rappel de la présentation du programme — p. 724
+- Objectifs et indicateurs de performance — p. 726
+- Justification au premier euro — p. 728
+<!-- /sommaire -->
 
 <!-- p. 720 -->
 <!-- entete-page: 720 Instituts thématiques d’excellence en matière d’énergies décarbonées Programme n° 325 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -27957,17 +27955,15 @@ Montant 1 000 M€
 
 ##### PROJETS THÉMATIQUES D’EXCELLENCE
 
-<!-- tableau id=p733-t160 pages=733 -->
 PROJETS THÉMATIQUES D’EXCELLENCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 734 |
-| Présentation des crédits et des dépenses fiscales | 736 |
-| Rappel de la présentation du programme | 739 |
-| Objectifs et indicateurs de performance | 741 |
-| Justification au premier euro | 744 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 734
+- Présentation des crédits et des dépenses fiscales — p. 736
+- Rappel de la présentation du programme — p. 739
+- Objectifs et indicateurs de performance — p. 741
+- Justification au premier euro — p. 744
+<!-- /sommaire -->
 
 <!-- p. 734 -->
 <!-- entete-page: 734 Projets thématiques d’excellence Programme n° 326 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -28438,17 +28434,15 @@ L’action « Espace » comporte deux volets, l’un sur la préparation du lanc
 
 ##### PÔLES D’EXCELLENCE
 
-<!-- tableau id=p751-t160 pages=751 -->
 PÔLES D’EXCELLENCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 752 |
-| Présentation des crédits et des dépenses fiscales | 755 |
-| Rappel de la présentation du programme | 758 |
-| Objectifs et indicateurs de performance | 760 |
-| Justification au premier euro | 765 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 752
+- Présentation des crédits et des dépenses fiscales — p. 755
+- Rappel de la présentation du programme — p. 758
+- Objectifs et indicateurs de performance — p. 760
+- Justification au premier euro — p. 765
+<!-- /sommaire -->
 
 <!-- p. 752 -->
 <!-- entete-page: 752 Pôles d’excellence Programme n° 327 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -29185,17 +29179,15 @@ Cette action est financée à hauteur de 850 M€, dont 170 M€ consomptibles. 
 
 ##### RECHERCHE DANS LE DOMAINE DE L’AÉRONAUTIQUE
 
-<!-- tableau id=p775-t160 pages=775 -->
 RECHERCHE DANS LE DOMAINE DE L’AÉRONAUTIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 776 |
-| Présentation des crédits et des dépenses fiscales | 777 |
-| Rappel de la présentation du programme | 780 |
-| Objectifs et indicateurs de performance | 782 |
-| Justification au premier euro | 783 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 776
+- Présentation des crédits et des dépenses fiscales — p. 777
+- Rappel de la présentation du programme — p. 780
+- Objectifs et indicateurs de performance — p. 782
+- Justification au premier euro — p. 783
+<!-- /sommaire -->
 
 <!-- p. 776 -->
 <!-- entete-page: 776 Recherche dans le domaine de l’aéronautique Programme n° 328 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -29546,17 +29538,15 @@ Au cours de l’année 2010, les actions suivantes ont été menées:
 
 ##### NUCLÉAIRE DE DEMAIN
 
-<!-- tableau id=p789-t160 pages=789 -->
 NUCLÉAIRE DE DEMAIN
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 790 |
-| Présentation des crédits et des dépenses fiscales | 791 |
-| Rappel de la présentation du programme | 794 |
-| Objectifs et indicateurs de performance | 796 |
-| Justification au premier euro | 797 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 790
+- Présentation des crédits et des dépenses fiscales — p. 791
+- Rappel de la présentation du programme — p. 794
+- Objectifs et indicateurs de performance — p. 796
+- Justification au premier euro — p. 797
+<!-- /sommaire -->
 
 <!-- p. 790 -->
 <!-- entete-page: 790 Nucléaire de demain Programme n° 329 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

@@ -1260,17 +1260,15 @@ Entre 2006 et 2007, les modalités de ventilation des crédits par action n’on
 
 ### CONSEIL ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-<!-- tableau id=p047-t184 pages=47 -->
 CONSEIL ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 49 |
-| Présentation du programme et des actions | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Justification au premier euro | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 49
+- Présentation du programme et des actions — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Justification au premier euro — p. 57
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Conseil économique et social Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

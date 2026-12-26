@@ -92,15 +92,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
-<!-- tableau id=p007-t391 pages=7 -->
 PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Équilibre du compte et évaluation des recettes | 10 |
-| Récapitulation des crédits | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et évaluation des recettes — p. 10
+- Récapitulation des crédits — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -376,14 +374,12 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

@@ -2426,17 +2426,15 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p067-t370 pages=67 -->
 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 70 |
-| Présentation des crédits et des dépenses fiscales | 73 |
-| Justification au premier euro | 79 |
-| Analyse des coûts du programme et des actions | 95 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 73
+- Justification au premier euro — p. 79
+- Analyse des coûts du programme et des actions — p. 95
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

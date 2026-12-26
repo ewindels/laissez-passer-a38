@@ -216,16 +216,14 @@ L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
-<!-- tableau id=p015-t331 pages=15 -->
 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -741,16 +739,14 @@ La fonction support du programme 775 couvre :
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
-<!-- tableau id=p031-t331 pages=31 -->
 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

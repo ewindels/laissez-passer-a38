@@ -229,16 +229,14 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 
 ### ÉLECTRIFICATION RURALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p015-t382 pages=15 -->
 ÉLECTRIFICATION RURALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Électrification rurale Programme n° 793 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -819,14 +817,12 @@ Cette action a pour objet d’aider au renforcement anticipé de départs de ré
 
 OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p033-t402 pages=33 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

@@ -289,17 +289,15 @@ Fondée sur les principes d’égalité de traitement, d’inconditionnalité de
 
 #### PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p015-t382 pages=15 -->
 PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 29 |
-| Analyse des coûts du programme et des actions | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 29
+- Analyse des coûts du programme et des actions — p. 42
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -1122,17 +1120,15 @@ Les déversements reçus par le programme 177 ne représentant que moins de 3 % 
 
 #### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p045-t382 pages=45 -->
 AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 49 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Justification au premier euro | 55 |
-| Analyse des coûts du programme et des actions | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Justification au premier euro — p. 55
+- Analyse des coûts du programme et des actions — p. 64
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Aide à l’accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -3882,16 +3878,14 @@ Les déversements nets reçus par le programme 135 représentent l’équivalent
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES MINISTRE CONCERNÉ : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p133-t382 pages=133 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES MINISTRE CONCERNÉ : SYLVIA PINEL, MINISTRE DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 134 |
-| Présentation des crédits et des dépenses fiscales | 135 |
-| Justification au premier euro | 138 |
-| Analyse des coûts du programme et des actions | 147 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 134
+- Présentation des crédits et des dépenses fiscales — p. 135
+- Justification au premier euro — p. 138
+- Analyse des coûts du programme et des actions — p. 147
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Conduite et pilotage des politiques du logement et de l’égalité des territoires Programme n° 337 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

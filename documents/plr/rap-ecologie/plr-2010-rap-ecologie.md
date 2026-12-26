@@ -20534,15 +20534,13 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 
 #### MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p563-t234 pages=563 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 564 |
-| Présentation des crédits et des dépenses fiscales | 565 |
-| Rappel de la présentation du programme | 568 |
-| Objectifs et indicateurs de performance | 570 |
-| Justification au premier euro | 572 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 564
+- Présentation des crédits et des dépenses fiscales — p. 565
+- Rappel de la présentation du programme — p. 568
+- Objectifs et indicateurs de performance — p. 570
+- Justification au premier euro — p. 572
+<!-- /sommaire -->
 
 <!-- p. 564 -->
 <!-- entete-page: 564 Démonstrateurs et plateformes technologiques en énergies renouvelables et décarbonées et chimie verte Programme n° 319 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -21024,15 +21022,13 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 #### TRANSPORT ET URBANISME DURABLES MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p579-t224 pages=579 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 580 |
-| Présentation des crédits et des dépenses fiscales | 581 |
-| Rappel de la présentation du programme | 584 |
-| Objectifs et indicateurs de performance | 586 |
-| Justification au premier euro | 589 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 580
+- Présentation des crédits et des dépenses fiscales — p. 581
+- Rappel de la présentation du programme — p. 584
+- Objectifs et indicateurs de performance — p. 586
+- Justification au premier euro — p. 589
+<!-- /sommaire -->
 
 <!-- p. 580 -->
 <!-- entete-page: 580 Transport et urbanisme durables Programme n° 320 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -21476,17 +21472,15 @@ Les crédits permettront au fonds de financer des prises de participation afin d
 
 #### VÉHICULE DU FUTUR MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p593-t211 pages=593 -->
 VÉHICULE DU FUTUR MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 594 |
-| Présentation des crédits et des dépenses fiscales | 595 |
-| Rappel de la présentation du programme | 598 |
-| Objectifs et indicateurs de performance | 600 |
-| Justification au premier euro | 601 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 594
+- Présentation des crédits et des dépenses fiscales — p. 595
+- Rappel de la présentation du programme — p. 598
+- Objectifs et indicateurs de performance — p. 600
+- Justification au premier euro — p. 601
+<!-- /sommaire -->
 
 <!-- p. 594 -->
 <!-- entete-page: 594 Véhicule du futur Programme n° 321 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

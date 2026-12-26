@@ -5066,17 +5066,15 @@ La maquette de la CAC a sensiblement changé par rapport à celle des années pr
 
 ### MÉTÉOROLOGIE MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, ET DE L’ÉNERGIE
 
-<!-- tableau id=p143-t382 pages=143 -->
 MÉTÉOROLOGIE MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 147 |
-| Présentation des crédits et des dépenses fiscales | 152 |
-| Justification au premier euro | 155 |
-| Opérateurs | 161 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 147
+- Présentation des crédits et des dépenses fiscales — p. 152
+- Justification au premier euro — p. 155
+- Opérateurs — p. 161
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -8546,17 +8544,15 @@ L’ensemble de ces crédits est directement déversé sur l’action 7 « Gesti
 
 ### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, ET DE L’ÉNERGIE
 
-<!-- tableau id=p239-t382 pages=239 -->
 INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 240 |
-| Objectifs et indicateurs de performance | 242 |
-| Présentation des crédits et des dépenses fiscales | 248 |
-| Justification au premier euro | 251 |
-| Opérateurs | 258 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 240
+- Objectifs et indicateurs de performance — p. 242
+- Présentation des crédits et des dépenses fiscales — p. 248
+- Justification au premier euro — p. 251
+- Opérateurs — p. 258
+<!-- /sommaire -->
 
 <!-- p. 240 -->
 <!-- entete-page: 240 Information géographique et cartographique Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

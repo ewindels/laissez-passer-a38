@@ -466,14 +466,12 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p019-t450 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1679,14 +1677,12 @@ Pour lui permettre de faire face à la hausse importante et régulière du conte
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p051-t450 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2373,14 +2369,12 @@ Les crédits de fonctionnement nécessaires sont évalués à 707 000€ ; ils 
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p069-t450 pages=69 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 80 |
-| Justification au premier euro | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 80
+- Justification au premier euro — p. 83
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3844,14 +3838,12 @@ Les crédits d’intervention inscrits sur l’action n°27 s’élèvent pour 2
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p105-t450 pages=105 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 107 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 111 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 107
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 111
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

@@ -119,15 +119,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-| Analyse des coûts | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+- Analyse des coûts — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Engagements financiers de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -329,14 +327,12 @@ La mission « Engagements financiers de l’État » étant uniquement bénéfic
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1106,14 +1102,12 @@ Pour 2017 les montants de dépense budgétaire seront revus lors de la loi de fi
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p039-t409 pages=39 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 46 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1986,14 +1980,12 @@ Un montant de 0,5 M€ est retenu à titre conservatoire pour 2018, en AE=CP, au
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p071-t409 pages=71 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 78 |
-| Justification au premier euro | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 78
+- Justification au premier euro — p. 85
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Épargne Programme n° 145 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2668,13 +2660,11 @@ Synthèse des prévisions pour l’ensemble de l’action 2 en 2018
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p097-t409 pages=97 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 102 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 102
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2927,13 +2917,11 @@ L’’âge moyen de la population des crédirentiers est de 79 ans.
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p107-t409 pages=107 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 108 |
-| Présentation des crédits et des dépenses fiscales | 113 |
-| Justification au premier euro | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 113
+- Justification au premier euro — p. 116
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3278,13 +3266,11 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p119-t409 pages=119 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 120 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 124 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 120
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 124
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3483,14 +3469,12 @@ Augmentation de capital de la Banque européenne d'investissement
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p127-t409 pages=127 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 130 |
-| Présentation des crédits et des dépenses fiscales | 132 |
-| Justification au premier euro | 135 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 130
+- Présentation des crédits et des dépenses fiscales — p. 132
+- Justification au premier euro — p. 135
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

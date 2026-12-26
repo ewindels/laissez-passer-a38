@@ -2699,15 +2699,13 @@ Les crédits après ventilation sont globalement supérieurs de 42,9 M€ à ceu
 
 ## PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p085-t213 pages=85 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 86 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Présentation du programme et des actions | 91 |
-| Objectifs et indicateurs de performance | 94 |
-| Justification au premier euro | 95 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Présentation du programme et des actions — p. 91
+- Objectifs et indicateurs de performance — p. 94
+- Justification au premier euro — p. 95
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Présidence française de l’Union européenne Programme n° 306 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->

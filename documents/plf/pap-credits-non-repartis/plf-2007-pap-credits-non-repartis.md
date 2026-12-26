@@ -118,15 +118,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p013-t181 pages=13 -->
 PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation des crédits du programme et des dépenses fiscales associées | 14 |
-| Présentation du programme et des actions | 17 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 14
+- Présentation du programme et des actions — p. 17
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLF 2007 -->

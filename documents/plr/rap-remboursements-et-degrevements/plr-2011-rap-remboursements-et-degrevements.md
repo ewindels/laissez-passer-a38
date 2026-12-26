@@ -203,15 +203,13 @@ Par ailleurs, l'exécution 2011 s'est soldée pour le programme 201 par un nivea
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS, ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p013-t224 pages=13 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Rappel de la présentation du programme | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Rappel de la présentation du programme — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -896,15 +894,13 @@ La LFI prévoyait une cible à 149 M€. Le montant dégrevé s’élève in fin
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS, ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p039-t224 pages=39 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Rappel de la présentation du programme | 45 |
-| Objectifs et indicateurs de performance | 47 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Rappel de la présentation du programme — p. 45
+- Objectifs et indicateurs de performance — p. 47
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

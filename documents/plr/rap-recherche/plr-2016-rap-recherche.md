@@ -153,15 +153,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-<!-- tableau id=p007-t331 pages=7 -->
 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 18 |
-| Analyse des coûts | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 18
+- Analyse des coûts — p. 26
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -1125,17 +1123,15 @@ Cette spécificité comptable a été introduite depuis 2014 pour homogénéiser
 
 ### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
-<!-- tableau id=p037-t331 pages=37 -->
 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Justification au premier euro | 78 |
-| Opérateurs | 122 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 78
+- Opérateurs — p. 122
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -6203,17 +6199,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### VIE ÉTUDIANTE
 
-<!-- tableau id=p157-t331 pages=157 -->
 VIE ÉTUDIANTE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 158 |
-| Objectifs et indicateurs de performance | 163 |
-| Présentation des crédits et des dépenses fiscales | 171 |
-| Justification au premier euro | 178 |
-| Opérateurs | 194 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 158
+- Objectifs et indicateurs de performance — p. 163
+- Présentation des crédits et des dépenses fiscales — p. 171
+- Justification au premier euro — p. 178
+- Opérateurs — p. 194
+<!-- /sommaire -->
 
 <!-- p. 158 -->
 <!-- entete-page: 158 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -8151,17 +8145,15 @@ Par rapport au Budget initial (DPGECP 2016), le nombre d’ETPT exécutés est i
 
 ### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
-<!-- tableau id=p209-t331 pages=209 -->
 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 210 |
-| Objectifs et indicateurs de performance | 213 |
-| Présentation des crédits et des dépenses fiscales | 224 |
-| Justification au premier euro | 232 |
-| Opérateurs | 261 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 210
+- Objectifs et indicateurs de performance — p. 213
+- Présentation des crédits et des dépenses fiscales — p. 224
+- Justification au premier euro — p. 232
+- Opérateurs — p. 261
+<!-- /sommaire -->
 
 <!-- p. 210 -->
 <!-- entete-page: 210 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -13792,17 +13784,15 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### RECHERCHE SPATIALE
 
-<!-- tableau id=p345-t331 pages=345 -->
 RECHERCHE SPATIALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 346 |
-| Objectifs et indicateurs de performance | 349 |
-| Présentation des crédits et des dépenses fiscales | 356 |
-| Justification au premier euro | 361 |
-| Opérateurs | 370 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 346
+- Objectifs et indicateurs de performance — p. 349
+- Présentation des crédits et des dépenses fiscales — p. 356
+- Justification au premier euro — p. 361
+- Opérateurs — p. 370
+<!-- /sommaire -->
 
 <!-- p. 346 -->
 <!-- entete-page: 346 Recherche spatiale Programme n° 193 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -15076,17 +15066,15 @@ En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 ### RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-<!-- tableau id=p379-t331 pages=379 -->
 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 380 |
-| Objectifs et indicateurs de performance | 384 |
-| Présentation des crédits et des dépenses fiscales | 393 |
-| Justification au premier euro | 404 |
-| Opérateurs | 429 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 380
+- Objectifs et indicateurs de performance — p. 384
+- Présentation des crédits et des dépenses fiscales — p. 393
+- Justification au premier euro — p. 404
+- Opérateurs — p. 429
+<!-- /sommaire -->
 
 <!-- p. 380 -->
 <!-- entete-page: 380 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -17624,17 +17612,15 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
-<!-- tableau id=p447-t331 pages=447 -->
 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 448 |
-| Objectifs et indicateurs de performance | 453 |
-| Présentation des crédits et des dépenses fiscales | 459 |
-| Justification au premier euro | 466 |
-| Opérateurs | 488 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 448
+- Objectifs et indicateurs de performance — p. 453
+- Présentation des crédits et des dépenses fiscales — p. 459
+- Justification au premier euro — p. 466
+- Opérateurs — p. 488
+<!-- /sommaire -->
 
 <!-- p. 448 -->
 <!-- entete-page: 448 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -20279,17 +20265,15 @@ Le schéma d’emploi n’a pas été totalement respecté en ETP mais il l’a 
 
 ### RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
-<!-- tableau id=p509-t331 pages=509 -->
 RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 510 |
-| Objectifs et indicateurs de performance | 512 |
-| Présentation des crédits et des dépenses fiscales | 513 |
-| Justification au premier euro | 517 |
-| Opérateurs | 527 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 510
+- Objectifs et indicateurs de performance — p. 512
+- Présentation des crédits et des dépenses fiscales — p. 513
+- Justification au premier euro — p. 517
+- Opérateurs — p. 527
+<!-- /sommaire -->
 
 <!-- p. 510 -->
 <!-- entete-page: 510 Recherche duale (civile et militaire) Programme n° 191 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -21095,17 +21079,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
-<!-- tableau id=p531-t331 pages=531 -->
 RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 532 |
-| Objectifs et indicateurs de performance | 534 |
-| Présentation des crédits et des dépenses fiscales | 537 |
-| Justification au premier euro | 542 |
-| Opérateurs | 555 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 532
+- Objectifs et indicateurs de performance — p. 534
+- Présentation des crédits et des dépenses fiscales — p. 537
+- Justification au premier euro — p. 542
+- Opérateurs — p. 555
+<!-- /sommaire -->
 
 <!-- p. 532 -->
 <!-- entete-page: 532 Recherche culturelle et culture scientifique Programme n° 186 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -22355,17 +22337,15 @@ L’écart entre le montant prévisionnel de crédits à recevoir en 2016 et le 
 
 ### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
-<!-- tableau id=p563-t331 pages=563 -->
 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 564 |
-| Objectifs et indicateurs de performance | 567 |
-| Présentation des crédits et des dépenses fiscales | 569 |
-| Justification au premier euro | 575 |
-| Opérateurs | 590 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 564
+- Objectifs et indicateurs de performance — p. 567
+- Présentation des crédits et des dépenses fiscales — p. 569
+- Justification au premier euro — p. 575
+- Opérateurs — p. 590
+<!-- /sommaire -->
 
 <!-- p. 564 -->
 <!-- entete-page: 564 Enseignement supérieur et recherche agricoles Programme n° 142 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

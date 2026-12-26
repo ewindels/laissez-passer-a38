@@ -446,17 +446,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p017-t369 pages=17 -->
 MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Justification au premier euro | 57 |
-| Analyse des coûts du programme et des actions | 99 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Justification au premier euro — p. 57
+- Analyse des coûts du programme et des actions — p. 99
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -6342,17 +6340,15 @@ L'écart, entre les coûts directs et les dépenses directes en 2014, s'explique
 
 ### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p171-t369 pages=171 -->
 MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 172 |
-| Objectifs et indicateurs de performance | 174 |
-| Présentation des crédits et des dépenses fiscales | 179 |
-| Justification au premier euro | 184 |
-| Analyse des coûts du programme et des actions | 207 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 172
+- Objectifs et indicateurs de performance — p. 174
+- Présentation des crédits et des dépenses fiscales — p. 179
+- Justification au premier euro — p. 184
+- Analyse des coûts du programme et des actions — p. 207
+<!-- /sommaire -->
 
 <!-- p. 172 -->
 <!-- entete-page: 172 Français à l'étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

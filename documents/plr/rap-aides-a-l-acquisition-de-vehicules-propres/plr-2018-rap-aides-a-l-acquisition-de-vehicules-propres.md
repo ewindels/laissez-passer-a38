@@ -234,16 +234,14 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 
 ### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
-<!-- tableau id=p015-t331 pages=15 -->
 CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -517,15 +515,13 @@ DÉPENSES D’INTERVENTION
 
 ### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS
 
-<!-- tableau id=p025-t331 pages=25 -->
 CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

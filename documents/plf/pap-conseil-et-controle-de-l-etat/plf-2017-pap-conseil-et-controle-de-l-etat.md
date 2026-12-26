@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CONSEIL ET CONTRÔLE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 CONSEIL ET CONTRÔLE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 15 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 15
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -552,14 +550,12 @@ Enfin, les autres crédits hors titre 2, y compris informatiques et immobiliers,
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p021-t396 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1614,14 +1610,12 @@ Les enjeux actuels de la Cour sont doubles :
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p047-t396 pages=47 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 50 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Justification au premier euro | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Justification au premier euro — p. 56
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -2372,14 +2366,12 @@ Les crédits de fonctionnement sont estimés à 460 000€. Ils sont destinés a
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p067-t396 pages=67 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 70 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Justification au premier euro | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Justification au premier euro — p. 82
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3572,14 +3564,12 @@ S’agissant des travaux immobiliers (0,49 M€ en CP), il s’agit d’une part
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p099-t396 pages=99 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 101 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Justification au premier euro | 105 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 101
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Justification au premier euro — p. 105
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Haut Conseil des finances publiques Programme n° 340 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

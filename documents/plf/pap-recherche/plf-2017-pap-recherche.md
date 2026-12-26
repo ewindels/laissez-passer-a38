@@ -149,15 +149,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-<!-- tableau id=p007-t331 pages=7 -->
 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 19 |
-| Analyse des coûts | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 19
+- Analyse des coûts — p. 25
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -719,15 +717,13 @@ Pour le programme 193 Les fonctions de soutien, exécutées par l’opérateur p
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p031-t408 pages=31 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 39 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 71 |
-| Opérateurs | 112 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 39
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 71
+- Opérateurs — p. 112
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Formations supérieures et recherche universitaire Programme n° 150 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -5037,15 +5033,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p145-t408 pages=145 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 150 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 165 |
-| Opérateurs | 178 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 150
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 165
+- Opérateurs — p. 178
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Vie étudiante Programme n° 231 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -6554,15 +6548,13 @@ Un transfert est réalisé pour la création de 5 emplois d’assistantes social
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p191-t408 pages=191 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 192 |
-| Objectifs et indicateurs de performance | 195 |
-| Présentation des crédits et des dépenses fiscales | 208 |
-| Justification au premier euro | 214 |
-| Opérateurs | 242 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 192
+- Objectifs et indicateurs de performance — p. 195
+- Présentation des crédits et des dépenses fiscales — p. 208
+- Justification au premier euro — p. 214
+- Opérateurs — p. 242
+<!-- /sommaire -->
 
 <!-- p. 192 -->
 <!-- entete-page: 192 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -11042,15 +11034,13 @@ Ces chiffres sont repris des RAP 2015. (2)  Prévision du montant des crédits e
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p319-t408 pages=319 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 320 |
-| Objectifs et indicateurs de performance | 322 |
-| Présentation des crédits et des dépenses fiscales | 328 |
-| Justification au premier euro | 331 |
-| Opérateurs | 341 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 320
+- Objectifs et indicateurs de performance — p. 322
+- Présentation des crédits et des dépenses fiscales — p. 328
+- Justification au premier euro — p. 331
+- Opérateurs — p. 341
+<!-- /sommaire -->
 
 <!-- p. 320 -->
 <!-- entete-page: 320 Recherche spatiale Programme n° 193 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -12201,15 +12191,13 @@ En tant qu’opérateur intermédiaire
 
 #### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p351-t408 pages=351 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 352 |
-| Objectifs et indicateurs de performance | 355 |
-| Présentation des crédits et des dépenses fiscales | 365 |
-| Justification au premier euro | 373 |
-| Opérateurs | 392 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 352
+- Objectifs et indicateurs de performance — p. 355
+- Présentation des crédits et des dépenses fiscales — p. 365
+- Justification au premier euro — p. 373
+- Opérateurs — p. 392
+<!-- /sommaire -->
 
 <!-- p. 352 -->
 <!-- entete-page: 352 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -14292,15 +14280,13 @@ Les fonds dont bénéficie l’IRSN s’inscrivent dans le cadre du projet « Re
 
 #### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p411-t422 pages=411 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 412 |
-| Objectifs et indicateurs de performance | 416 |
-| Présentation des crédits et des dépenses fiscales | 423 |
-| Justification au premier euro | 428 |
-| Opérateurs | 447 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 412
+- Objectifs et indicateurs de performance — p. 416
+- Présentation des crédits et des dépenses fiscales — p. 423
+- Justification au premier euro — p. 428
+- Opérateurs — p. 447
+<!-- /sommaire -->
 
 <!-- p. 412 -->
 <!-- entete-page: 412 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -16306,15 +16292,13 @@ L’évolution à la baisse des emplois hors plafond entre 2016 et 2017 doit con
 
 #### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p465-t396 pages=465 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 466 |
-| Objectifs et indicateurs de performance | 467 |
-| Présentation des crédits et des dépenses fiscales | 468 |
-| Justification au premier euro | 471 |
-| Opérateurs | 481 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 466
+- Objectifs et indicateurs de performance — p. 467
+- Présentation des crédits et des dépenses fiscales — p. 468
+- Justification au premier euro — p. 471
+- Opérateurs — p. 481
+<!-- /sommaire -->
 
 <!-- p. 466 -->
 <!-- entete-page: 466 Recherche duale (civile et militaire) Programme n° 191 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -16997,15 +16981,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 #### MINISTRE CONCERNÉE :AUDREY AZOULAY, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p485-t409 pages=485 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 486 |
-| Objectifs et indicateurs de performance | 489 |
-| Présentation des crédits et des dépenses fiscales | 492 |
-| Justification au premier euro | 495 |
-| Opérateurs | 508 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 486
+- Objectifs et indicateurs de performance — p. 489
+- Présentation des crédits et des dépenses fiscales — p. 492
+- Justification au premier euro — p. 495
+- Opérateurs — p. 508
+<!-- /sommaire -->
 
 <!-- p. 486 -->
 <!-- entete-page: 486 Recherche culturelle et culture scientifique Programme n° 186 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -17901,15 +17883,13 @@ Sur l’exercice 2016, les budgets positionnés au BI permettront de clore les p
 
 #### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p517-t408 pages=517 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 518 |
-| Objectifs et indicateurs de performance | 521 |
-| Présentation des crédits et des dépenses fiscales | 524 |
-| Justification au premier euro | 528 |
-| Opérateurs | 540 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 518
+- Objectifs et indicateurs de performance — p. 521
+- Présentation des crédits et des dépenses fiscales — p. 524
+- Justification au premier euro — p. 528
+- Opérateurs — p. 540
+<!-- /sommaire -->
 
 <!-- p. 518 -->
 <!-- entete-page: 518 Enseignement supérieur et recherche agricoles Programme n° 142 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

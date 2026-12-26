@@ -257,16 +257,14 @@ Le remboursement a été estimé en fonction des dispositions contractuelles des
 
 ### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t382 pages=15 -->
 PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances pour le logement des agents de l’État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -555,16 +553,14 @@ La hausse constatée dès le second semestre 2012 au titre des dépenses s’est
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p027-t382 pages=27 -->
 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -857,16 +853,14 @@ Les prêts du fonds de développement économique et social sont octroyés par l
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p039-t382 pages=39 -->
 PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

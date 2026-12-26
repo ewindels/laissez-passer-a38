@@ -2836,16 +2836,14 @@ A ce stade et malgré le peu de recul que permet le caractère récent de l’ex
 
 ### MAJORATION DE RENTES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p111-t194 pages=111 -->
 MAJORATION DE RENTES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 112 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 113 |
-| Présentation du programme et des actions | 116 |
-| Justification au premier euro | 119 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 112
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 113
+- Présentation du programme et des actions — p. 116
+- Justification au premier euro — p. 119
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

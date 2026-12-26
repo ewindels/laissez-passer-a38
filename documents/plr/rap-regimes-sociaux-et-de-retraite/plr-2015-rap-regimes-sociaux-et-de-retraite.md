@@ -251,16 +251,14 @@ Source des données : Caisses de retraite Mode de calcul : cet indicateur corres
 
 ### MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t369 pages=13 -->
 MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -925,17 +923,15 @@ Une diminution des besoins de financement public devrait s'amorcer à partir de 
 
 ### MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p031-t369 pages=31 -->
 MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 39 |
-| Opérateurs | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 39
+- Opérateurs — p. 44
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1605,16 +1601,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p051-t357 pages=51 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits et des dépenses fiscales | 56 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits et des dépenses fiscales — p. 56
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

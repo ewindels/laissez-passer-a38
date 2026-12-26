@@ -2095,17 +2095,15 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ### CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : VICTORIN LUREL, MINISTRE DE L’OUTRE-MER
 
-<!-- tableau id=p063-t370 pages=63 -->
 CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : VICTORIN LUREL, MINISTRE DE L’OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 74 |
-| Justification au premier euro | 84 |
-| Analyse des coûts du programme et des actions | 121 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 74
+- Justification au premier euro — p. 84
+- Analyse des coûts du programme et des actions — p. 121
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

@@ -305,14 +305,12 @@ Un mécanisme de garantie des ressources issues de la CAP est par ailleurs prév
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -913,14 +911,12 @@ N.B. : le rappel du plan d’affaires du COM 2016-2020 pour l’année 2018, pr�
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p033-t409 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1298,14 +1294,12 @@ N.B. : le tableau budgétaire ci-dessous est présenté à titre indicatif, le b
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p045-t409 pages=45 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 48 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 58
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1872,14 +1866,12 @@ N.B. : le rappel du plan d’affaires du COM 2015-2019 pour l’année 2018, pr�
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p063-t409 pages=63 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 80
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 France Médias Monde Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2556,14 +2548,12 @@ N.B. : le rappel du plan d’affaires du COM 2016-2020 pour l’année 2018, pr�
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p085-t409 pages=85 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 88 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 98 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 98
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Institut national de l'audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3219,14 +3209,12 @@ Les locaux loués actuellement pour le site de « Bry3 » seront abandonnés dè
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p105-t409 pages=105 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 107 |
-| Présentation des crédits et des dépenses fiscales | 117 |
-| Justification au premier euro | 120 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 107
+- Présentation des crédits et des dépenses fiscales — p. 117
+- Justification au premier euro — p. 120
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 TV5 Monde Programme n° 847 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

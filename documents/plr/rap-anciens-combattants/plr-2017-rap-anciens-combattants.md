@@ -467,16 +467,14 @@ Le solde résiduel s’explique par diverses autres charges calculées à hauteu
 
 ### LIENS ENTRE LA NATION ET SON ARMÉE
 
-<!-- tableau id=p021-t331 pages=21 -->
 LIENS ENTRE LA NATION ET SON ARMÉE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1327,17 +1325,15 @@ DÉPENSES D’INTERVENTION
 
 ### RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
 
-<!-- tableau id=p045-t331 pages=45 -->
 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 48 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 60 |
-| Opérateurs | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 60
+- Opérateurs — p. 83
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3496,16 +3492,14 @@ L’écart entre la prévision et la réalisation sous plafond est essentielleme
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
 
-<!-- tableau id=p097-t341 pages=97 -->
 INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 99 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 105 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 99
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 105
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

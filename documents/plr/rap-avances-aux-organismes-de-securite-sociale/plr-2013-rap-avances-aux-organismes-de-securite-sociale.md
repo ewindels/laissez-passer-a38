@@ -234,14 +234,12 @@ En raison d’une croissance des emplois taxables inférieure aux prévisions, s
 
 AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA PRÉVUE AU 3° DE L’ARTICLE L. 241-2 DU CODE DE LA SÉCURITÉ SOCIALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t392 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale Programme n° 837 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -478,14 +476,12 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE EN COMPENSATION DES EXONÉRATIONS DE COTISATIONS SUR LES HEURES SUPPLÉMENTAIRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p025-t412 pages=25 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires Programme n° 840 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -782,13 +778,11 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE EN COMPENSATION DE L’EXONÉRATION DE COTISATIONS SOCIALES SUR LES SERVICES À LA PERSONNE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p035-t412 pages=35 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne Programme n° 849 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

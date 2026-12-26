@@ -105,15 +105,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCONOMIE
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCONOMIE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -511,15 +509,13 @@ Le montant de ce déversement découle du dénombrement des agents qui participe
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p021-t408 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 46 |
-| Opérateurs | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 46
+- Opérateurs — p. 79
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Développement des entreprises et du tourisme Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3100,14 +3096,12 @@ En ce qui concerne l’exercice 2016, le plafond d’emplois s’élève à 1532
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p095-t408 pages=95 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 103 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 103
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Plan 'France Très haut débit' Programme n° 343 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3363,14 +3357,12 @@ Le montant total des autorisations d’engagement devrait s’élever à environ
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p107-t422 pages=107 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 111 |
-| Présentation des crédits et des dépenses fiscales | 115 |
-| Justification au premier euro | 118 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 111
+- Présentation des crédits et des dépenses fiscales — p. 115
+- Justification au premier euro — p. 118
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -4398,14 +4390,12 @@ Les dépenses de fonctionnement de cette action sont financées par des crédits
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p135-t422 pages=135 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 136 |
-| Objectifs et indicateurs de performance | 138 |
-| Présentation des crédits et des dépenses fiscales | 145 |
-| Justification au premier euro | 150 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 136
+- Objectifs et indicateurs de performance — p. 138
+- Présentation des crédits et des dépenses fiscales — p. 145
+- Justification au premier euro — p. 150
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

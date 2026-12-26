@@ -355,14 +355,12 @@ Enfin, le Fonds pour l'accélération du financement des startups d'État (FAST)
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -870,14 +868,12 @@ L’ensemble des crédits du programme 348 « Rénovation des cités administra
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p033-t450 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 36 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1536,14 +1532,12 @@ L'exécution au 30 juin 2019 est nulle car aucune dépense n'est directement eff
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p057-t450 pages=57 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Justification au premier euro | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Justification au premier euro — p. 67
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

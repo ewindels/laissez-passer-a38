@@ -542,14 +542,12 @@ La consommation totale de crédits en 2019 sur ce programme est de 47 691 €, p
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
-<!-- tableau id=p023-t404 pages=23 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits | 27 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits — p. 27
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1126,13 +1124,11 @@ Aucune structure financière adéquate n’ayant encore été rendue opérationn
 
 ### PRÊTS À LA SOCIÉTÉ CONCESSIONNAIRE DE LA LIAISON EXPRESS ENTRE PARIS ET L'AÉROPORT PARIS-CHARLES DE GAULLE
 
-<!-- tableau id=p041-t414 pages=41 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Présentation des crédits | 44 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Présentation des crédits — p. 44
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 BILAN STRATÉGIQUE PLR 2019 -->

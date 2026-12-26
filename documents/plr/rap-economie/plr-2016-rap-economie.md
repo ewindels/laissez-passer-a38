@@ -115,15 +115,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCONOMIE
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCONOMIE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -610,17 +608,15 @@ Ce programme étant nouvellement introduit dans les travaux d’analyse des coû
 
 ### DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
 
-<!-- tableau id=p023-t331 pages=23 -->
 DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 50 |
-| Opérateurs | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 50
+- Opérateurs — p. 86
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4324,16 +4320,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-<!-- tableau id=p109-t331 pages=109 -->
 PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 112 |
-| Présentation des crédits et des dépenses fiscales | 114 |
-| Justification au premier euro | 118 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 112
+- Présentation des crédits et des dépenses fiscales — p. 114
+- Justification au premier euro — p. 118
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Plan 'France Très haut débit' Programme n° 343 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4776,16 +4770,14 @@ Cette exécution représente le rétablissement de crédits opérés dans le cad
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
-<!-- tableau id=p125-t331 pages=125 -->
 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 126 |
-| Objectifs et indicateurs de performance | 129 |
-| Présentation des crédits et des dépenses fiscales | 133 |
-| Justification au premier euro | 139 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 126
+- Objectifs et indicateurs de performance — p. 129
+- Présentation des crédits et des dépenses fiscales — p. 133
+- Justification au premier euro — p. 139
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -6160,16 +6152,14 @@ Les dépenses sont pour l’essentiel, des dépenses d’impression, d’affranc
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE
 
-<!-- tableau id=p159-t331 pages=159 -->
 STRATÉGIE ÉCONOMIQUE ET FISCALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 160 |
-| Objectifs et indicateurs de performance | 163 |
-| Présentation des crédits et des dépenses fiscales | 169 |
-| Justification au premier euro | 176 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 160
+- Objectifs et indicateurs de performance — p. 163
+- Présentation des crédits et des dépenses fiscales — p. 169
+- Justification au premier euro — p. 176
+<!-- /sommaire -->
 
 <!-- p. 160 -->
 <!-- entete-page: 160 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

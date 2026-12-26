@@ -303,17 +303,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p013-t357 pages=13 -->
 MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 23 |
-| Analyse des coûts du programme et des actions | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 23
+- Analyse des coûts du programme et des actions — p. 42
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Liens entre la Nation et son armée Programme n° 167 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -3501,17 +3499,15 @@ Le passage des dépenses directes aux coûts directs sur le programme 169 « Rec
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p097-t367 pages=97 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 99 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 105 |
-| Analyse des coûts du programme et des actions | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 99
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 105
+- Analyse des coûts du programme et des actions — p. 117
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

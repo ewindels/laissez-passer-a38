@@ -181,15 +181,13 @@ Au total, il résulte de cette estimation un déficit prévisionnel du compte de
 
 AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-<!-- tableau id=p013-t224 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -460,15 +458,13 @@ Dans la projection réalisée, on a supposé que le volume des ventes restait en
 
 AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRES EN CAS DE DESTRUCTION SIMULTANÉE D’UN VÉHICULE DE PLUS DE QUINZE ANS MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-<!-- tableau id=p027-t234 pages=27 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Présentation du programme et des actions | 32 |
-| Objectifs et indicateurs de performance | 35 |
-| Justification au premier euro | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Présentation du programme et des actions — p. 32
+- Objectifs et indicateurs de performance — p. 35
+- Justification au premier euro — p. 36
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

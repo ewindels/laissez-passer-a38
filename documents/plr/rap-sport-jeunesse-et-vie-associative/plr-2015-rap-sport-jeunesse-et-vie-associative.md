@@ -98,15 +98,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sport, jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -463,17 +461,15 @@ L’appréciation globale de ce programme ne peut se faire qu’en tenant compte
 
 ### MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-<!-- tableau id=p021-t357 pages=21 -->
 MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 44 |
-| Opérateurs | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 44
+- Opérateurs — p. 62
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2772,17 +2768,15 @@ Le MNS consomme l’intégralité du plafond d’emplois qui lui est alloué en 
 
 ### MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-<!-- tableau id=p079-t357 pages=79 -->
 MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 82 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Justification au premier euro | 95 |
-| Opérateurs | 108 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Justification au premier euro — p. 95
+- Opérateurs — p. 108
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

@@ -346,14 +346,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-<!-- tableau id=p013-t404 pages=13 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1219,14 +1217,12 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 
 ### APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-<!-- tableau id=p037-t404 pages=37 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits | 46 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits — p. 46
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2085,14 +2081,12 @@ La France dispose d’un compte tampon dit MSCA (Member States Call Account) : c
 
 ### ÉPARGNE
 
-<!-- tableau id=p061-t404 pages=61 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Épargne Programme n° 145 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2722,13 +2716,11 @@ La dépense au titre de 2019 s’élève à 0,33 M€, soit une baisse de 40,7 %
 
 ### DOTATION DU MÉCANISME EUROPÉEN DE STABILITÉ
 
-<!-- tableau id=p083-t404 pages=83 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Présentation des crédits | 87 |
-| Justification au premier euro | 90 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Présentation des crédits — p. 87
+- Justification au premier euro — p. 90
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Dotation du Mécanisme européen de stabilité Programme n° 336 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3286,14 +3278,12 @@ Aucune dépense n'est intervenue sur ce programme en 2019.
 
 ### FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
 
-<!-- tableau id=p101-t404 pages=101 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 105 |
-| Présentation des crédits | 106 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 105
+- Présentation des crédits — p. 106
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 BILAN STRATÉGIQUE PLR 2019 -->

@@ -3413,17 +3413,15 @@ La contribution du programme « soutien de la politique de défense » représen
 
 ## INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p101-t194 pages=101 -->
 INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 102 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 103 |
-| Présentation du programme et des actions | 106 |
-| Justification au premier euro | 109 |
-| Analyse des coûts du programme et des actions | 113 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 102
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 103
+- Présentation du programme et des actions — p. 106
+- Justification au premier euro — p. 109
+- Analyse des coûts du programme et des actions — p. 113
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

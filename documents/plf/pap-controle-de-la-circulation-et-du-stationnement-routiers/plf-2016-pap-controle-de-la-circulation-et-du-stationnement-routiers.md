@@ -285,14 +285,12 @@ Ces recettes prévisionnelles, d’une quasi-stabilité par rapport à 2015 (+ 0
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t396 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -972,14 +970,12 @@ Depuis la LFI 2013, le programme 751 participe aux frais de fonctionnement que s
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p033-t396 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1262,15 +1258,13 @@ Ces dépenses seront exécutées à hauteur de 3,5 M€ sur le titre 3 et 3,85 M
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p043-t396 pages=43 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 45 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Justification au premier euro | 49 |
-| Opérateurs | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 45
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Justification au premier euro — p. 49
+- Opérateurs — p. 52
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1784,13 +1778,11 @@ En gestion 2015, les 20 emplois de l’ANTAI qui avaient été considérés comm
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p059-t406 pages=59 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 60 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 64
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2014,13 +2006,11 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p067-t422 pages=67 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Présentation des crédits et des dépenses fiscales | 69 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 69
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Désendettement de l'État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

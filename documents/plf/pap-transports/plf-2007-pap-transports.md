@@ -3969,17 +3969,15 @@ L'architecture du programme de soutien « Soutien et pilotage des politiques de 
 
 ### PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-<!-- tableau id=p145-t196 pages=145 -->
 PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 146 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 147 |
-| Présentation du programme et des actions | 150 |
-| Objectifs et indicateurs de performance | 153 |
-| Justification au premier euro | 154 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 146
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 147
+- Présentation du programme et des actions — p. 150
+- Objectifs et indicateurs de performance — p. 153
+- Justification au premier euro — p. 154
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Passifs financiers ferroviaires Programme n° 173 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

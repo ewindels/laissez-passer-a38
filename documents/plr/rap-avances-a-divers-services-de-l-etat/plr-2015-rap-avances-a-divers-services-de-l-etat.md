@@ -804,15 +804,13 @@ b) à des besoins de trésorerie identifiés et prévisibles, dont le remboursem
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p033-t357 pages=33 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Avances à des services de l'État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1026,15 +1024,13 @@ Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploit
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p041-t378 pages=41 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

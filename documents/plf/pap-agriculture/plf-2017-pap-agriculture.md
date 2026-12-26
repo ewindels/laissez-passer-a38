@@ -108,15 +108,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-<!-- tableau id=p007-t331 pages=7 -->
 AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -376,15 +374,13 @@ Les déversements en provenance de la mission « Gestion des finances publiques 
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p017-t418 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 40 |
-| Opérateurs | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 40
+- Opérateurs — p. 68
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3540,15 +3536,13 @@ En cohérence avec la cible fixée par le COP 2016-2020, le total des emplois po
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p101-t408 pages=101 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 104 |
-| Présentation des crédits et des dépenses fiscales | 111 |
-| Justification au premier euro | 114 |
-| Opérateurs | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 104
+- Présentation des crédits et des dépenses fiscales — p. 111
+- Justification au premier euro — p. 114
+- Opérateurs — p. 137
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -5213,15 +5207,13 @@ Une enveloppe de 70 ETPT hors plafond est prévue en 2017. Ces emplois hors-plaf
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p145-t408 pages=145 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 148 |
-| Présentation des crédits et des dépenses fiscales | 155 |
-| Justification au premier euro | 158 |
-| Opérateurs | 184 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 148
+- Présentation des crédits et des dépenses fiscales — p. 155
+- Justification au premier euro — p. 158
+- Opérateurs — p. 184
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Conduite et pilotage des politiques de l’agriculture Programme n° 215 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

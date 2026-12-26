@@ -349,17 +349,15 @@ Indicateur 157-1.1 : Qualité des processus de décision des maisons départemen
 
 ### LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p017-t370 pages=17 -->
 LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 28 |
-| Analyse des coûts du programme et des actions | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 28
+- Analyse des coûts du programme et des actions — p. 40
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -2245,17 +2243,15 @@ L’écart de +20,6 % entre les coûts directs et les coûts complets du program
 
 ### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p075-t370 pages=75 -->
 HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 85 |
-| Justification au premier euro | 93 |
-| Analyse des coûts du programme et des actions | 107 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 85
+- Justification au premier euro — p. 93
+- Analyse des coûts du programme et des actions — p. 107
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -3469,17 +3465,15 @@ L’écart de +0,9 % entre les coûts directs et les coûts complets traduit les
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM
 
-<!-- tableau id=p113-t370 pages=113 -->
 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 114 |
-| Objectifs et indicateurs de performance | 118 |
-| Présentation des crédits et des dépenses fiscales | 122 |
-| Justification au premier euro | 126 |
-| Analyse des coûts du programme et des actions | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 114
+- Objectifs et indicateurs de performance — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 122
+- Justification au premier euro — p. 126
+- Analyse des coûts du programme et des actions — p. 137
+<!-- /sommaire -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

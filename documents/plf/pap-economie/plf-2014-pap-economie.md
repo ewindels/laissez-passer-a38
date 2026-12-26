@@ -3640,17 +3640,15 @@ Conventionnellement, et dans la mesure où la plupart des agents de la DGCIS exe
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p109-t357 pages=109 -->
 STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 113 |
-| Présentation des crédits et des dépenses fiscales | 118 |
-| Justification au premier euro | 121 |
-| Analyse des coûts du programme et des actions | 135 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 113
+- Présentation des crédits et des dépenses fiscales — p. 118
+- Justification au premier euro — p. 121
+- Analyse des coûts du programme et des actions — p. 135
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -4779,17 +4777,15 @@ Ce résultat s’explique par l’importance des moyens indivis qui couvrent pou
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p139-t357 pages=139 -->
 STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 140 |
-| Objectifs et indicateurs de performance | 142 |
-| Présentation des crédits et des dépenses fiscales | 149 |
-| Justification au premier euro | 154 |
-| Analyse des coûts du programme et des actions | 168 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 140
+- Objectifs et indicateurs de performance — p. 142
+- Présentation des crédits et des dépenses fiscales — p. 149
+- Justification au premier euro — p. 154
+- Analyse des coûts du programme et des actions — p. 168
+<!-- /sommaire -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -5954,15 +5950,13 @@ L’ensemble des déversements externes de ces deux programmes s’élèvent à 
 
 ### PROJETS INDUSTRIELS MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF
 
-<!-- tableau id=p173-t383 pages=173 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 174 |
-| Objectifs et indicateurs de performance | 175 |
-| Présentation des crédits et des dépenses fiscales | 178 |
-| Justification au premier euro | 180 |
-| Opérateurs | 183 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 174
+- Objectifs et indicateurs de performance — p. 175
+- Présentation des crédits et des dépenses fiscales — p. 178
+- Justification au premier euro — p. 180
+- Opérateurs — p. 183
+<!-- /sommaire -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Projets industriels Programme n° 405 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -6284,17 +6278,15 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 
 ### INNOVATION MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF,
 
-<!-- tableau id=p185-t383 pages=185 -->
 INNOVATION MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF,
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 186 |
-| Objectifs et indicateurs de performance | 188 |
-| Présentation des crédits et des dépenses fiscales | 192 |
-| Justification au premier euro | 194 |
-| Opérateurs | 197 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 186
+- Objectifs et indicateurs de performance — p. 188
+- Présentation des crédits et des dépenses fiscales — p. 192
+- Justification au premier euro — p. 194
+- Opérateurs — p. 197
+<!-- /sommaire -->
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Innovation Programme n° 406 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

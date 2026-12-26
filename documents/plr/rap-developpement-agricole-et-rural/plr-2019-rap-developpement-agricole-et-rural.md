@@ -107,16 +107,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
-<!-- tableau id=p007-t391 pages=7 -->
 DÉVELOPPEMENT AGRICOLE ET RURAL
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Bilan de la programmation pluriannuelle | 9 |
-| Équilibre du compte et recettes | 11 |
-| Récapitulation des crédits et des emplois | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Bilan de la programmation pluriannuelle — p. 9
+- Équilibre du compte et recettes — p. 11
+- Récapitulation des crédits et des emplois — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -328,14 +326,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 BILAN STRATÉGIQUE PLR 2019 -->
@@ -754,14 +750,12 @@ Quant à l'exécution des crédits en CP, l'écart correspond au solde à payer 
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
-<!-- tableau id=p031-t404 pages=31 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits | 37 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits — p. 37
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 BILAN STRATÉGIQUE PLR 2019 -->

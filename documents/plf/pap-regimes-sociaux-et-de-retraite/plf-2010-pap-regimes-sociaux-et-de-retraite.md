@@ -207,15 +207,13 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 ### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-<!-- tableau id=p013-t237 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -1782,15 +1780,13 @@ L’action de soutien du programme «Sécurité et affaires maritimes» regroupe
 
 ### RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p063-t237 pages=63 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Présentation du programme et des actions | 68 |
-| Objectifs et indicateurs de performance | 72 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Présentation du programme et des actions — p. 68
+- Objectifs et indicateurs de performance — p. 72
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Régime de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

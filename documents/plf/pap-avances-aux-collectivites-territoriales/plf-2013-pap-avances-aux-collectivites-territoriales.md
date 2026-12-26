@@ -201,13 +201,11 @@ Ce compte de concours financiers est composé de deux sections :
 
 ### AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t383 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -575,14 +573,12 @@ Aucun crédit n’est ouvert en 2013 au titre de cette action.
 
 ### AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p025-t393 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

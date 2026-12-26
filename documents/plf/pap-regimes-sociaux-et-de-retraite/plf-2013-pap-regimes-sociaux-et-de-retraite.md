@@ -206,16 +206,14 @@ Précision méthodologique : cet indicateur correspond à la moyenne, pondérée
 
 #### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t382 pages=13 -->
 RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -1712,16 +1710,14 @@ Les crédits de fonctionnement des services des affaires maritimes inscrits sur 
 
 #### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p057-t370 pages=57 -->
 RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 64
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

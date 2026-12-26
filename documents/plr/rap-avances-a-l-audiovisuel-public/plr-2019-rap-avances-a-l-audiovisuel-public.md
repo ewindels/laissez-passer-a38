@@ -127,16 +127,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AVANCES À L'AUDIOVISUEL PUBLIC
 
-<!-- tableau id=p007-t391 pages=7 -->
 AVANCES À L'AUDIOVISUEL PUBLIC
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Bilan de la programmation pluriannuelle | 9 |
-| Équilibre du compte et recettes | 10 |
-| Récapitulation des crédits et des emplois | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Bilan de la programmation pluriannuelle — p. 9
+- Équilibre du compte et recettes — p. 10
+- Récapitulation des crédits et des emplois — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -375,14 +373,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### FRANCE TÉLÉVISIONS
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1143,14 +1139,12 @@ La situation de la trésorerie, au 31 décembre 2019, est positive à hauteur de
 
 ### ARTE FRANCE
 
-<!-- tableau id=p039-t404 pages=39 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits | 46 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits — p. 46
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 ARTE France Programme n° 842 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1603,14 +1597,12 @@ Le tableau budgétaire et les comptes sociaux seront définitivement approuvés 
 
 ### RADIO FRANCE
 
-<!-- tableau id=p057-t404 pages=57 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Radio France Programme n° 843 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2265,14 +2257,12 @@ Le tableau ci-dessous présente le financement de l’investissement nécessaire
 
 ### FRANCE MÉDIAS MONDE
 
-<!-- tableau id=p077-t404 pages=77 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 80 |
-| Présentation des crédits | 91 |
-| Justification au premier euro | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 80
+- Présentation des crédits — p. 91
+- Justification au premier euro — p. 93
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 France Médias Monde Programme n° 844 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3221,14 +3211,12 @@ Le taux de recours au personnel non permanent s’élève en 2019 à 22 %, en b
 
 ### INSTITUT NATIONAL DE L'AUDIOVISUEL
 
-<!-- tableau id=p101-t404 pages=101 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 103 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 111 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 103
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 111
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3824,14 +3812,12 @@ Conformément au COM4, qui prévoyait une augmentation régulière des ressource
 
 ### TV5 MONDE
 
-<!-- tableau id=p119-t404 pages=119 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 121 |
-| Présentation des crédits | 128 |
-| Justification au premier euro | 130 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 121
+- Présentation des crédits — p. 128
+- Justification au premier euro — p. 130
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 TV5 Monde Programme n° 847 BILAN STRATÉGIQUE PLR 2019 -->

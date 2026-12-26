@@ -92,15 +92,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
-<!-- tableau id=p007-t391 pages=7 -->
 PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Équilibre du compte et évaluation des recettes | 9 |
-| Récapitulation des crédits | 11 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et évaluation des recettes — p. 9
+- Récapitulation des crédits — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -225,13 +223,11 @@ Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t461 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -460,13 +456,11 @@ Pour 2020, l’ensemble des crédits nécessaires aux paiements jusqu’en 2022 
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t450 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

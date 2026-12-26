@@ -2362,17 +2362,15 @@ L’évolution du modèle du référentiel de suivi du titre 2, ayant pour effet
 
 ###### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p075-t370 pages=75 -->
 PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 105 |
-| Analyse des coûts du programme et des actions | 187 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 105
+- Analyse des coûts du programme et des actions — p. 187
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -11771,17 +11769,15 @@ Par ailleurs, le programme 212 « Soutien de la politique de la défense » bén
 
 ###### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p317-t370 pages=317 -->
 ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 318 |
-| Objectifs et indicateurs de performance | 320 |
-| Présentation des crédits et des dépenses fiscales | 324 |
-| Justification au premier euro | 337 |
-| Analyse des coûts du programme et des actions | 457 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 318
+- Objectifs et indicateurs de performance — p. 320
+- Présentation des crédits et des dépenses fiscales — p. 324
+- Justification au premier euro — p. 337
+- Analyse des coûts du programme et des actions — p. 457
+<!-- /sommaire -->
 
 <!-- p. 318 -->
 <!-- entete-page: 318 Équipement des forces Programme n° 146 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

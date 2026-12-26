@@ -4196,15 +4196,13 @@ Le déversement des coûts depuis le programme support du ministère illustre la
 
 #### PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-<!-- tableau id=p139-t225 pages=139 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 140 |
-| Présentation des crédits et des dépenses fiscales | 141 |
-| Rappel de la présentation du programme | 145 |
-| Justification au premier euro | 147 |
-| Analyse des coûts du programme et des actions | 151 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 140
+- Présentation des crédits et des dépenses fiscales — p. 141
+- Rappel de la présentation du programme — p. 145
+- Justification au premier euro — p. 147
+- Analyse des coûts du programme et des actions — p. 151
+<!-- /sommaire -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Passifs financiers ferroviaires Programme n° 173 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->

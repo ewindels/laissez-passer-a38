@@ -87,16 +87,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t330 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 10 |
-| Évaluation des recettes | 11 |
-| Récapitulation des crédits | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 10
+- Évaluation des recettes — p. 11
+- Récapitulation des crédits — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2013 -->
@@ -415,17 +413,15 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ÉDITION ET DIFFUSION MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p017-t370 pages=17 -->
 ÉDITION ET DIFFUSION MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 31 |
-| Analyse des coûts du programme et des actions | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 31
+- Analyse des coûts du programme et des actions — p. 40
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Édition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -1356,17 +1352,15 @@ Le total des crédits hors fonds de concours par action augmente de 6,75 M€ en
 
 ### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p043-t370 pages=43 -->
 PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 45 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 52 |
-| Analyse des coûts du programme et des actions | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 45
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 52
+- Analyse des coûts du programme et des actions — p. 61
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Pilotage et activités de développement des publications Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

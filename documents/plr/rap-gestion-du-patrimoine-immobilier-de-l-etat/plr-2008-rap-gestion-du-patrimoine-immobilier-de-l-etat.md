@@ -434,16 +434,14 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p019-t198 pages=19 -->
 CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Rappel de la présentation du programme | 25 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Rappel de la présentation du programme — p. 25
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -733,17 +731,15 @@ Tableau de désendettement :
 
 ### DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p031-t198 pages=31 -->
 DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Rappel de la présentation du programme | 37 |
-| Objectifs et indicateurs de performance | 39 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Rappel de la présentation du programme — p. 37
+- Objectifs et indicateurs de performance — p. 39
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Dépenses immobilières Programme n° 722 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

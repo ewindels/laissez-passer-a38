@@ -93,16 +93,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
-<!-- tableau id=p007-t391 pages=7 -->
 DÉVELOPPEMENT AGRICOLE ET RURAL
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 9 |
-| Équilibre du compte et évaluation des recettes | 12 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 9
+- Équilibre du compte et évaluation des recettes — p. 12
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -320,14 +318,12 @@ Comme tout compte d'affectation spéciale, le montant des engagements du CAS DAR
 
 ### MINISTRE CONCERNÉ : DIDIER GUILLAUME, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -712,14 +708,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : DIDIER GUILLAUME, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
-<!-- tableau id=p031-t450 pages=31 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 34 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

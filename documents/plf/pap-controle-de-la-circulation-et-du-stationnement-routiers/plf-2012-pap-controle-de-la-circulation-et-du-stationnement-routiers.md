@@ -255,17 +255,15 @@ La seconde section du compte, dont les recettes sont estimées à 1 206 M€, co
 
 ### RADARS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p013-t224 pages=13 -->
 RADARS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -1259,17 +1257,15 @@ Ces financements, en provenance de l’action 2 du programme 751, sont destinés
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p043-t224 pages=43 -->
 FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Présentation du programme et des actions | 48 |
-| Objectifs et indicateurs de performance | 51 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Présentation du programme et des actions — p. 48
+- Objectifs et indicateurs de performance — p. 51
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -2116,14 +2112,12 @@ Afin de faire face aux nouvelles missions confiées à l’établissement, relat
 
 CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p075-t234 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Présentation du programme et des actions | 80 |
-| Justification au premier euro | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Présentation du programme et des actions — p. 80
+- Justification au premier euro — p. 83
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -2368,16 +2362,14 @@ Ces prévisions sont basées sur les montants moyens encaissés par les collecti
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p087-t224 pages=87 -->
 DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 88 |
-| Présentation des crédits et des dépenses fiscales | 89 |
-| Présentation du programme et des actions | 92 |
-| Justification au premier euro | 95 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 89
+- Présentation du programme et des actions — p. 92
+- Justification au premier euro — p. 95
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Désendettement de l’État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

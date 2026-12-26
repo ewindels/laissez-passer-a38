@@ -6351,17 +6351,15 @@ L'écart de -215,2 M€ entre coûts directs et dépenses directes s'explique ma
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p151-t357 pages=151 -->
 MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 155 |
-| Présentation des crédits et des dépenses fiscales | 162 |
-| Justification au premier euro | 167 |
-| Analyse des coûts du programme et des actions | 188 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 155
+- Présentation des crédits et des dépenses fiscales — p. 162
+- Justification au premier euro — p. 167
+- Analyse des coûts du programme et des actions — p. 188
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Protection judiciaire de la jeunesse Programme n° 182 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -7986,17 +7984,15 @@ L'écart de -21,9 M€ entre coûts directs et dépenses directes s'explique ess
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p193-t357 pages=193 -->
 MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 196 |
-| Présentation des crédits et des dépenses fiscales | 200 |
-| Justification au premier euro | 205 |
-| Analyse des coûts du programme et des actions | 222 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 196
+- Présentation des crédits et des dépenses fiscales — p. 200
+- Justification au premier euro — p. 205
+- Analyse des coûts du programme et des actions — p. 222
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Accès au droit et à la justice Programme n° 101 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -11565,16 +11561,14 @@ L'écart de + 16 M€ entre coûts directs et dépenses directes s'explique majo
 
 ### MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p285-t357 pages=285 -->
 MINISTRE CONCERNÉE : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 286 |
-| Objectifs et indicateurs de performance | 288 |
-| Présentation des crédits et des dépenses fiscales | 291 |
-| Justification au premier euro | 295 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 286
+- Objectifs et indicateurs de performance — p. 288
+- Présentation des crédits et des dépenses fiscales — p. 291
+- Justification au premier euro — p. 295
+<!-- /sommaire -->
 
 <!-- p. 286 -->
 <!-- entete-page: 286 Conseil supérieur de la magistrature Programme n° 335 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

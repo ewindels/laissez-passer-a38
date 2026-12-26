@@ -3624,17 +3624,15 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ### SÉCURITÉ ET CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR,
 
-<!-- tableau id=p097-t357 pages=97 -->
 SÉCURITÉ ET CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR,
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 101 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 112 |
-| Analyse des coûts du programme et des actions | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 101
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 112
+- Analyse des coûts du programme et des actions — p. 132
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Sécurité et circulation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -6953,17 +6951,15 @@ Les interprétations relatives aux dépenses complètes sont par ailleurs valabl
 
 ### MÉTÉOROLOGIE MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p179-t382 pages=179 -->
 MÉTÉOROLOGIE MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 180 |
-| Objectifs et indicateurs de performance | 183 |
-| Présentation des crédits et des dépenses fiscales | 188 |
-| Justification au premier euro | 192 |
-| Opérateurs | 197 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 180
+- Objectifs et indicateurs de performance — p. 183
+- Présentation des crédits et des dépenses fiscales — p. 188
+- Justification au premier euro — p. 192
+- Opérateurs — p. 197
+<!-- /sommaire -->
 
 <!-- p. 180 -->
 <!-- entete-page: 180 Météorologie Programme n° 170 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -11320,17 +11316,15 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p299-t382 pages=299 -->
 INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 300 |
-| Objectifs et indicateurs de performance | 302 |
-| Présentation des crédits et des dépenses fiscales | 307 |
-| Justification au premier euro | 311 |
-| Opérateurs | 318 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 300
+- Objectifs et indicateurs de performance — p. 302
+- Présentation des crédits et des dépenses fiscales — p. 307
+- Justification au premier euro — p. 311
+- Opérateurs — p. 318
+<!-- /sommaire -->
 
 <!-- p. 300 -->
 <!-- entete-page: 300 Information géographique et cartographique Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

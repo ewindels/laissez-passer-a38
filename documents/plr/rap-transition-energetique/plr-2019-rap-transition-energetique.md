@@ -106,16 +106,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p007-t391 pages=7 -->
 TRANSITION ÉNERGÉTIQUE
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Bilan de la programmation pluriannuelle | 9 |
-| Équilibre du compte et recettes | 10 |
-| Récapitulation des crédits et des emplois | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Bilan de la programmation pluriannuelle — p. 9
+- Équilibre du compte et recettes — p. 10
+- Récapitulation des crédits et des emplois — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -324,14 +322,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 BILAN STRATÉGIQUE PLR 2019 -->
@@ -834,13 +830,11 @@ Les crédits inscrits au titre du budget 2019 représentent un montant modeste l
 
 ### ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p031-t404 pages=31 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Présentation des crédits | 34 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Présentation des crédits — p. 34
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 BILAN STRATÉGIQUE PLR 2019 -->

@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### DÉFENSE
 
-<!-- tableau id=p007-t331 pages=7 -->
 DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Défense Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -500,15 +498,13 @@ Les principales clés utilisées pour le déversement des crédits sont définie
 
 #### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p021-t396 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 33 |
-| Opérateurs | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 33
+- Opérateurs — p. 61
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Environnement et prospective de la politique de défense Programme n° 144 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2726,14 +2722,12 @@ Pour mémoire, ce plafond intègre depuis 2015 les 1 546 emplois correspondant a
 
 #### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p077-t396 pages=77 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 81 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 104 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 81
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 104
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -6603,15 +6597,13 @@ Cette action n’a pas de contenu physique, étant donné que les effectifs et l
 
 #### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p187-t396 pages=187 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 188 |
-| Objectifs et indicateurs de performance | 191 |
-| Présentation des crédits et des dépenses fiscales | 201 |
-| Justification au premier euro | 215 |
-| Opérateurs | 310 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 188
+- Objectifs et indicateurs de performance — p. 191
+- Présentation des crédits et des dépenses fiscales — p. 201
+- Justification au premier euro — p. 215
+- Opérateurs — p. 310
+<!-- /sommaire -->
 
 <!-- p. 188 -->
 <!-- entete-page: 188 Soutien de la politique de la défense Programme n° 212 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -12080,14 +12072,12 @@ Aucune donnée prévisionnelle n’est disponible à ce stade pour ces deux proj
 
 #### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p327-t396 pages=327 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 328 |
-| Objectifs et indicateurs de performance | 330 |
-| Présentation des crédits et des dépenses fiscales | 333 |
-| Justification au premier euro | 342 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 328
+- Objectifs et indicateurs de performance — p. 330
+- Présentation des crédits et des dépenses fiscales — p. 333
+- Justification au premier euro — p. 342
+<!-- /sommaire -->
 
 <!-- p. 328 -->
 <!-- entete-page: 328 Équipement des forces Programme n° 146 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

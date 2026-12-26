@@ -476,13 +476,11 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### AVANCES À L'AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE
 
-<!-- tableau id=p019-t414 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Présentation des crédits | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 BILAN STRATÉGIQUE PLR 2019 -->
@@ -781,13 +779,11 @@ La différence entre ces deux montants, qui s'élève à 1 140 908 917 €, est 
 
 ### AVANCES À DES ORGANISMES DISTINCTS DE L'ÉTAT ET GÉRANT DES SERVICES PUBLICS
 
-<!-- tableau id=p029-t404 pages=29 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Présentation des crédits | 31 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Présentation des crédits — p. 31
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1042,13 +1038,11 @@ Comme précisé dans « les éléments transversaux au programme », le montan
 
 ### AVANCES À DES SERVICES DE L'ÉTAT
 
-<!-- tableau id=p037-t404 pages=37 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Présentation des crédits | 39 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Présentation des crédits — p. 39
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Avances à des services de l'État Programme n° 824 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1270,13 +1264,11 @@ Le BACEA poursuit ainsi une trajectoire de désendettement initiée en 2015, not
 
 ### AVANCES À L'OFFICE NATIONAL D'INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AFFECTIONS IATROGÈNES ET DES INFECTIONS NOSOCOMIALES (ONIAM) AU TITRE DE L'INDEMNISATION DES VICTIMES DU BENFLUOREX
 
-<!-- tableau id=p045-t426 pages=45 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Présentation des crédits | 47 |
-| Justification au premier euro | 49 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Présentation des crédits — p. 47
+- Justification au premier euro — p. 49
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 BILAN STRATÉGIQUE PLR 2019 -->

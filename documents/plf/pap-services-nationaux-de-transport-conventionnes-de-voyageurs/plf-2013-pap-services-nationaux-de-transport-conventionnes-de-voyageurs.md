@@ -191,14 +191,12 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 
 ### EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t395 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -539,14 +537,12 @@ A cet effet, il est prévu une dotation de 200 000 € pour couvrir le coût des
 
 ### MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p025-t395 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

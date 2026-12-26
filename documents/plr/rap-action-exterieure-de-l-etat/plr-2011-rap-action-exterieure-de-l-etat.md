@@ -8346,15 +8346,13 @@ Il est à noter également que le temps de travail de certains consuls (consulat
 
 #### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8
 
-<!-- tableau id=p233-t212 pages=233 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 234 |
-| Présentation des crédits et des dépenses fiscales | 236 |
-| Rappel de la présentation du programme | 240 |
-| Objectifs et indicateurs de performance | 242 |
-| Justification au premier euro | 245 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 234
+- Présentation des crédits et des dépenses fiscales — p. 236
+- Rappel de la présentation du programme — p. 240
+- Objectifs et indicateurs de performance — p. 242
+- Justification au premier euro — p. 245
+<!-- /sommaire -->
 
 <!-- p. 234 -->
 <!-- entete-page: 234 Présidence française du G20 et du G8 Programme n° 332 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

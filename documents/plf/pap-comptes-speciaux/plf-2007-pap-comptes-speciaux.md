@@ -577,17 +577,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p029-t196 pages=29 -->
 MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 32 |
-| Présentation du programme et des actions | 36 |
-| Objectifs et indicateurs de performance | 42 |
-| Justification au premier euro | 49 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 32
+- Présentation du programme et des actions — p. 36
+- Objectifs et indicateurs de performance — p. 42
+- Justification au premier euro — p. 49
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Industries cinématographiques Programme n° 711 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -1387,17 +1385,15 @@ Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées au
 
 ## MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p057-t196 pages=57 -->
 MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 59 |
-| Présentation du programme et des actions | 63 |
-| Objectifs et indicateurs de performance | 67 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 59
+- Présentation du programme et des actions — p. 63
+- Objectifs et indicateurs de performance — p. 67
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Industries audiovisuelles Programme n° 712 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -1990,17 +1986,15 @@ Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées au
 
 ## MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p077-t196 pages=77 -->
 MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 79 |
-| Présentation du programme et des actions | 82 |
-| Objectifs et indicateurs de performance | 86 |
-| Justification au premier euro | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 79
+- Présentation du programme et des actions — p. 82
+- Objectifs et indicateurs de performance — p. 86
+- Justification au premier euro — p. 88
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Soutien à l’expression radiophonique locale Programme n° 713 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -2431,17 +2425,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-<!-- tableau id=p099-t197 pages=99 -->
 MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 100 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 101 |
-| Présentation du programme et des actions | 104 |
-| Objectifs et indicateurs de performance | 107 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 100
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 101
+- Présentation du programme et des actions — p. 104
+- Objectifs et indicateurs de performance — p. 107
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -2866,17 +2858,15 @@ L’installation et l’exploitation d’un centre de « Back-up » multi-infrac
 
 ## MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p117-t197 pages=117 -->
 MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 118 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 119 |
-| Présentation du programme et des actions | 122 |
-| Objectifs et indicateurs de performance | 125 |
-| Justification au premier euro | 126 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 118
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 119
+- Présentation du programme et des actions — p. 122
+- Objectifs et indicateurs de performance — p. 125
+- Justification au premier euro — p. 126
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -3269,17 +3259,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : DOMINIQUE BUSSEREAU, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p135-t184 pages=135 -->
 MINISTRE CONCERNÉ : DOMINIQUE BUSSEREAU, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 136 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 137 |
-| Présentation du programme et des actions | 140 |
-| Objectifs et indicateurs de performance | 143 |
-| Justification au premier euro | 144 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 136
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 137
+- Présentation du programme et des actions — p. 140
+- Objectifs et indicateurs de performance — p. 143
+- Justification au premier euro — p. 144
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Développement agricole et rural pluriannuel Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -3632,17 +3620,15 @@ Ils doivent également permettre, en 2007, le développement d’une base de don
 
 ## MINISTRE CONCERNÉ : DOMINIQUE BUSSEREAU, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p149-t184 pages=149 -->
 MINISTRE CONCERNÉ : DOMINIQUE BUSSEREAU, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 150 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 151 |
-| Présentation du programme et des actions | 153 |
-| Objectifs et indicateurs de performance | 156 |
-| Justification au premier euro | 158 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 150
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 151
+- Présentation du programme et des actions — p. 153
+- Objectifs et indicateurs de performance — p. 156
+- Justification au premier euro — p. 158
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Innovation et partenariat Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -4082,17 +4068,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p169-t196 pages=169 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 170 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 171 |
-| Présentation du programme et des actions | 174 |
-| Objectifs et indicateurs de performance | 177 |
-| Justification au premier euro | 178 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 170
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 171
+- Présentation du programme et des actions — p. 174
+- Objectifs et indicateurs de performance — p. 177
+- Justification au premier euro — p. 178
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -4347,17 +4331,15 @@ Ce taux de participation au désendettement de l’État est une fraction interm
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p183-t196 pages=183 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 184 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 185 |
-| Présentation du programme et des actions | 187 |
-| Objectifs et indicateurs de performance | 190 |
-| Justification au premier euro | 192 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 184
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 185
+- Présentation du programme et des actions — p. 187
+- Objectifs et indicateurs de performance — p. 190
+- Justification au premier euro — p. 192
+<!-- /sommaire -->
 
 <!-- p. 184 -->
 <!-- entete-page: 184 Dépenses immobilières Programme n° 722 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -4790,17 +4772,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p203-t184 pages=203 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 204 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 205 |
-| Présentation du programme et des actions | 209 |
-| Objectifs et indicateurs de performance | 214 |
-| Justification au premier euro | 218 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 204
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 205
+- Présentation du programme et des actions — p. 209
+- Objectifs et indicateurs de performance — p. 214
+- Justification au premier euro — p. 218
+<!-- /sommaire -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -5406,17 +5386,15 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p223-t184 pages=223 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 224 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 225 |
-| Présentation du programme et des actions | 227 |
-| Objectifs et indicateurs de performance | 230 |
-| Justification au premier euro | 232 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 224
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 225
+- Présentation du programme et des actions — p. 227
+- Objectifs et indicateurs de performance — p. 230
+- Justification au premier euro — p. 232
+<!-- /sommaire -->
 
 <!-- p. 224 -->
 <!-- entete-page: 224 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -5988,17 +5966,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p247-t208 pages=247 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 248 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 249 |
-| Présentation du programme et des actions | 252 |
-| Objectifs et indicateurs de performance | 258 |
-| Justification au premier euro | 261 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 248
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 249
+- Présentation du programme et des actions — p. 252
+- Objectifs et indicateurs de performance — p. 258
+- Justification au premier euro — p. 261
+<!-- /sommaire -->
 
 <!-- p. 248 -->
 <!-- entete-page: 248 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -6547,17 +6523,15 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p267-t196 pages=267 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 268 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 269 |
-| Présentation du programme et des actions | 272 |
-| Objectifs et indicateurs de performance | 276 |
-| Justification au premier euro | 279 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 268
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 269
+- Présentation du programme et des actions — p. 272
+- Objectifs et indicateurs de performance — p. 276
+- Justification au premier euro — p. 279
+<!-- /sommaire -->
 
 <!-- p. 268 -->
 <!-- entete-page: 268 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -7796,17 +7770,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p315-t184 pages=315 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 316 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 317 |
-| Présentation du programme et des actions | 320 |
-| Objectifs et indicateurs de performance | 324 |
-| Justification au premier euro | 325 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 316
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 317
+- Présentation du programme et des actions — p. 320
+- Objectifs et indicateurs de performance — p. 324
+- Justification au premier euro — p. 325
+<!-- /sommaire -->
 
 <!-- p. 316 -->
 <!-- entete-page: 316 Relations avec l’Union monétaire ouest-africaine Programme n° 811 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -8057,17 +8029,15 @@ DÉPENSES D’INTERVENTION
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p329-t184 pages=329 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 330 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 331 |
-| Présentation du programme et des actions | 333 |
-| Objectifs et indicateurs de performance | 337 |
-| Justification au premier euro | 338 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 330
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 331
+- Présentation du programme et des actions — p. 333
+- Objectifs et indicateurs de performance — p. 337
+- Justification au premier euro — p. 338
+<!-- /sommaire -->
 
 <!-- p. 330 -->
 <!-- entete-page: 330 Relations avec l’Union monétaire d’Afrique centrale Programme n° 812 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -8293,17 +8263,15 @@ DÉPENSES D’INTERVENTION
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p341-t184 pages=341 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 342 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 343 |
-| Présentation du programme et des actions | 345 |
-| Objectifs et indicateurs de performance | 349 |
-| Justification au premier euro | 350 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 342
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 343
+- Présentation du programme et des actions — p. 345
+- Objectifs et indicateurs de performance — p. 349
+- Justification au premier euro — p. 350
+<!-- /sommaire -->
 
 <!-- p. 342 -->
 <!-- entete-page: 342 Relations avec l’Union des Comores Programme n° 813 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -8661,17 +8629,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p361-t196 pages=361 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 362 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 363 |
-| Présentation du programme et des actions | 366 |
-| Objectifs et indicateurs de performance | 370 |
-| Justification au premier euro | 372 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 362
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 363
+- Présentation du programme et des actions — p. 366
+- Objectifs et indicateurs de performance — p. 370
+- Justification au premier euro — p. 372
+<!-- /sommaire -->
 
 <!-- p. 362 -->
 <!-- entete-page: 362 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -8943,17 +8909,15 @@ Selon les derniers éléments disponibles, le besoin de trésorerie pour les ava
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p377-t196 pages=377 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 378 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 379 |
-| Présentation du programme et des actions | 381 |
-| Objectifs et indicateurs de performance | 384 |
-| Justification au premier euro | 386 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 378
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 379
+- Présentation du programme et des actions — p. 381
+- Objectifs et indicateurs de performance — p. 384
+- Justification au premier euro — p. 386
+<!-- /sommaire -->
 
 <!-- p. 378 -->
 <!-- entete-page: 378 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -9206,17 +9170,15 @@ Répondant soit à des situations d'urgence -qu'il s'agisse d'assurer la continu
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p389-t184 pages=389 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 390 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 391 |
-| Présentation du programme et des actions | 393 |
-| Objectifs et indicateurs de performance | 396 |
-| Justification au premier euro | 398 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 390
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 391
+- Présentation du programme et des actions — p. 393
+- Objectifs et indicateurs de performance — p. 396
+- Justification au premier euro — p. 398
+<!-- /sommaire -->
 
 <!-- p. 390 -->
 <!-- entete-page: 390 Avances à des services de l’État Programme n° 824 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -9644,17 +9606,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p409-t196 pages=409 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 410 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 411 |
-| Présentation du programme et des actions | 415 |
-| Objectifs et indicateurs de performance | 419 |
-| Justification au premier euro | 424 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 410
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 411
+- Présentation du programme et des actions — p. 415
+- Objectifs et indicateurs de performance — p. 419
+- Justification au premier euro — p. 424
+<!-- /sommaire -->
 
 <!-- p. 410 -->
 <!-- entete-page: 410 Télévision Programme n° 822 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -10171,17 +10131,15 @@ Les dépenses d’ARTE France devraient se décomposer en 2007 comme suit :
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p429-t196 pages=429 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 430 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 431 |
-| Présentation du programme et des actions | 434 |
-| Objectifs et indicateurs de performance | 438 |
-| Justification au premier euro | 443 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 430
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 431
+- Présentation du programme et des actions — p. 434
+- Objectifs et indicateurs de performance — p. 438
+- Justification au premier euro — p. 443
+<!-- /sommaire -->
 
 <!-- p. 430 -->
 <!-- entete-page: 430 Radio Programme n° 825 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -10665,17 +10623,15 @@ La dotation publique allouée à RFI au titre de la redevance en PLF 2007 s’é
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p449-t196 pages=449 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 450 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 451 |
-| Présentation du programme et des actions | 454 |
-| Objectifs et indicateurs de performance | 457 |
-| Justification au premier euro | 460 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 450
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 451
+- Présentation du programme et des actions — p. 454
+- Objectifs et indicateurs de performance — p. 457
+- Justification au premier euro — p. 460
+<!-- /sommaire -->
 
 <!-- p. 450 -->
 <!-- entete-page: 450 Patrimoine audiovisuel Programme n° 826 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -11153,17 +11109,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p471-t196 pages=471 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 472 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 473 |
-| Présentation du programme et des actions | 476 |
-| Objectifs et indicateurs de performance | 480 |
-| Justification au premier euro | 481 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 472
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 473
+- Présentation du programme et des actions — p. 476
+- Objectifs et indicateurs de performance — p. 480
+- Justification au premier euro — p. 481
+<!-- /sommaire -->
 
 <!-- p. 472 -->
 <!-- entete-page: 472 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -11513,17 +11467,15 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p487-t208 pages=487 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 488 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 489 |
-| Présentation du programme et des actions | 492 |
-| Objectifs et indicateurs de performance | 496 |
-| Justification au premier euro | 499 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 488
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 489
+- Présentation du programme et des actions — p. 492
+- Objectifs et indicateurs de performance — p. 496
+- Justification au premier euro — p. 499
+<!-- /sommaire -->
 
 <!-- p. 488 -->
 <!-- entete-page: 488 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -12057,17 +12009,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p511-t196 pages=511 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 512 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 513 |
-| Présentation du programme et des actions | 516 |
-| Objectifs et indicateurs de performance | 519 |
-| Justification au premier euro | 520 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 512
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 513
+- Présentation du programme et des actions — p. 516
+- Objectifs et indicateurs de performance — p. 519
+- Justification au premier euro — p. 520
+<!-- /sommaire -->
 
 <!-- p. 512 -->
 <!-- entete-page: 512 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -12326,17 +12276,15 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p525-t196 pages=525 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 526 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 527 |
-| Présentation du programme et des actions | 530 |
-| Objectifs et indicateurs de performance | 533 |
-| Justification au premier euro | 534 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 526
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 527
+- Présentation du programme et des actions — p. 530
+- Objectifs et indicateurs de performance — p. 533
+- Justification au premier euro — p. 534
+<!-- /sommaire -->
 
 <!-- p. 526 -->
 <!-- entete-page: 526 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -12578,17 +12526,15 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d'êt
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p537-t196 pages=537 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 538 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 539 |
-| Présentation du programme et des actions | 542 |
-| Objectifs et indicateurs de performance | 545 |
-| Justification au premier euro | 546 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 538
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 539
+- Présentation du programme et des actions — p. 542
+- Objectifs et indicateurs de performance — p. 545
+- Justification au premier euro — p. 546
+<!-- /sommaire -->
 
 <!-- p. 538 -->
 <!-- entete-page: 538 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -12997,17 +12943,15 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p557-t196 pages=557 -->
 MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 558 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 559 |
-| Présentation du programme et des actions | 562 |
-| Objectifs et indicateurs de performance | 566 |
-| Justification au premier euro | 567 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 558
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 559
+- Présentation du programme et des actions — p. 562
+- Objectifs et indicateurs de performance — p. 566
+- Justification au premier euro — p. 567
+<!-- /sommaire -->
 
 <!-- p. 558 -->
 <!-- entete-page: 558 Prêts et avances à des particuliers ou à des associations Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -13396,17 +13340,15 @@ Pour 2007, le crédit demandé est augmenté de 60 000 € par rapport à 2006.
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p573-t184 pages=573 -->
 MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 574 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 575 |
-| Présentation du programme et des actions | 577 |
-| Objectifs et indicateurs de performance | 580 |
-| Justification au premier euro | 581 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 574
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 575
+- Présentation du programme et des actions — p. 577
+- Objectifs et indicateurs de performance — p. 580
+- Justification au premier euro — p. 581
+<!-- /sommaire -->
 
 <!-- p. 574 -->
 <!-- entete-page: 574 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

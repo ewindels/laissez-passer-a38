@@ -3135,17 +3135,15 @@ Un écart de + 50,8 M€ des coûts directs entre 2013 et 2014 s’explique esse
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p079-t357 pages=79 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 83 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 106 |
-| Analyse des coûts du programme et des actions | 128 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 83
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 106
+- Analyse des coûts du programme et des actions — p. 128
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -5332,17 +5330,15 @@ L’écart des coûts directs entre 2013 et 2014 représente un montant jugé no
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p133-t357 pages=133 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 134 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 141 |
-| Justification au premier euro | 146 |
-| Analyse des coûts du programme et des actions | 165 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 134
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 141
+- Justification au premier euro — p. 146
+- Analyse des coûts du programme et des actions — p. 165
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -6846,17 +6842,15 @@ L’écart de 2,9 M€ des coûts directs entre 2013 et 2014 s’explique par un
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p169-t357 pages=169 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 174 |
-| Présentation des crédits et des dépenses fiscales | 183 |
-| Justification au premier euro | 191 |
-| Analyse des coûts du programme et des actions | 217 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 174
+- Présentation des crédits et des dépenses fiscales — p. 183
+- Justification au premier euro — p. 191
+- Analyse des coûts du programme et des actions — p. 217
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

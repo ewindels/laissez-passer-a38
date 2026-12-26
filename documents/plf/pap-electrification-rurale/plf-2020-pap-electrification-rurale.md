@@ -92,16 +92,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
-<!-- tableau id=p007-t391 pages=7 -->
 FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 9 |
-| Équilibre du compte et évaluation des recettes | 11 |
-| Récapitulation des crédits | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 9
+- Équilibre du compte et évaluation des recettes — p. 11
+- Récapitulation des crédits — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -302,14 +300,12 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -843,13 +839,11 @@ La dotation 2020 est stable par rapport à 2019. Il peut être rappelé qu’une
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p033-t473 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

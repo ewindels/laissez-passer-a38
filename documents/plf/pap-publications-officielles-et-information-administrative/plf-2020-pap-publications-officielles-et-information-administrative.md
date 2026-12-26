@@ -103,16 +103,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t391 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Présentation budgétaire | 13 |
-| Evaluation des recettes | 14 |
-| Récapitulation des crédits et des emplois | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Présentation budgétaire — p. 13
+- Evaluation des recettes — p. 14
+- Récapitulation des crédits et des emplois — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
@@ -462,14 +460,12 @@ RÉCAPITULATION DES CRÉDITS
 
 #### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p019-t450 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits | 26 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits — p. 26
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Édition et diffusion Programme n° 623 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1012,14 +1008,12 @@ Le tableau ci-après retrace les projets d'investissement programmés sur 2020 
 
 #### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p035-t450 pages=35 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits | 43 |
-| Justification au premier euro | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits — p. 43
+- Justification au premier euro — p. 45
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

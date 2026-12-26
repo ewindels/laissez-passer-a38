@@ -294,17 +294,15 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 
 ### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t370 pages=13 -->
 CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 30 |
-| Analyse des coûts du programme et des actions | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 30
+- Analyse des coûts du programme et des actions — p. 42
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1607,17 +1605,15 @@ Les coûts en provenance du programme 305 sont prépondérants et représentent 
 
 ### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p045-t370 pages=45 -->
 APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Justification au premier euro | 64 |
-| Analyse des coûts du programme et des actions | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Justification au premier euro — p. 64
+- Analyse des coûts du programme et des actions — p. 71
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2464,17 +2460,15 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 
 ### ÉPARGNE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p075-t370 pages=75 -->
 ÉPARGNE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 78 |
-| Présentation des crédits et des dépenses fiscales | 82 |
-| Justification au premier euro | 91 |
-| Analyse des coûts du programme et des actions | 97 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 78
+- Présentation des crédits et des dépenses fiscales — p. 82
+- Justification au premier euro — p. 91
+- Analyse des coûts du programme et des actions — p. 97
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -3432,15 +3426,13 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 
 ### MAJORATION DE RENTES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p101-t370 pages=101 -->
 MAJORATION DE RENTES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Présentation des crédits et des dépenses fiscales | 103 |
-| Justification au premier euro | 106 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 103
+- Justification au premier euro — p. 106
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -3648,16 +3640,14 @@ Le montant des remboursements aux sociétés d’assurance et aux mutuelles a é
 
 ### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p109-t370 pages=109 -->
 DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 115 |
-| Présentation des crédits et des dépenses fiscales | 118 |
-| Justification au premier euro | 121 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 115
+- Présentation des crédits et des dépenses fiscales — p. 118
+- Justification au premier euro — p. 121
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -4158,15 +4148,13 @@ Les crédits consommés en 2012 au titre de l’unique action du présent progra
 
 ### RECAPITALISATION DE DEXIA
 
-<!-- tableau id=p125-t331 pages=125 -->
 RECAPITALISATION DE DEXIA
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 126 |
-| Présentation des crédits et des dépenses fiscales | 127 |
-| Justification au premier euro | 130 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 126
+- Présentation des crédits et des dépenses fiscales — p. 127
+- Justification au premier euro — p. 130
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Recapitalisation de Dexia Programme n° 339 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

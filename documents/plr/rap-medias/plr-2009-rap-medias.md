@@ -1445,15 +1445,13 @@ Le montant total des charges à payer et des provisions pour charges ainsi calcu
 
 ### SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p055-t212 pages=55 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Rappel de la présentation du programme | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Rappel de la présentation du programme — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Soutien à l’expression radiophonique locale Programme n° 312 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -1866,14 +1864,12 @@ Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’étu
 
 ### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL PUBLIC MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p071-t212 pages=71 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 72 |
-| Présentation des crédits et des dépenses fiscales | 73 |
-| Rappel de la présentation du programme | 76 |
-| Justification au premier euro | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 73
+- Rappel de la présentation du programme — p. 76
+- Justification au premier euro — p. 79
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Contribution au financement de l’audiovisuel public Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -2207,15 +2203,13 @@ NB : les catégories « Transferts aux entreprises » et « Transferts aux colle
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p085-t212 pages=85 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Rappel de la présentation du programme | 93 |
-| Objectifs et indicateurs de performance | 96 |
-| Justification au premier euro | 105 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Rappel de la présentation du programme — p. 93
+- Objectifs et indicateurs de performance — p. 96
+- Justification au premier euro — p. 105
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

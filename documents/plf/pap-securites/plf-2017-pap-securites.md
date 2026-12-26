@@ -111,15 +111,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SÉCURITÉS
 
-<!-- tableau id=p007-t331 pages=7 -->
 SÉCURITÉS
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -458,15 +456,13 @@ b)     Les déversements externes. Le programme 176 « Police nationale » déve
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 41 |
-| Opérateurs | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 41
+- Opérateurs — p. 69
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -2808,14 +2804,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p081-t396 pages=81 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 86 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Justification au premier euro | 106 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Justification au premier euro — p. 106
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -5011,14 +5005,12 @@ Exercice des missions militaires
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p131-t396 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 134 |
-| Présentation des crédits et des dépenses fiscales | 137 |
-| Justification au premier euro | 140 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 134
+- Présentation des crédits et des dépenses fiscales — p. 137
+- Justification au premier euro — p. 140
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -5651,14 +5643,12 @@ Toutes les dépenses relatives au « permis de conduire à un euro » relèvent 
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p151-t396 pages=151 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 156 |
-| Présentation des crédits et des dépenses fiscales | 162 |
-| Justification au premier euro | 167 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 156
+- Présentation des crédits et des dépenses fiscales — p. 162
+- Justification au premier euro — p. 167
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

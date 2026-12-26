@@ -341,14 +341,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits | 23 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits — p. 23
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 BILAN STRATÉGIQUE PLR 2019 -->
@@ -998,14 +996,12 @@ L'ensemble des dépenses de cette action contribue au Grand plan d'investissemen
 
 ### FONDS POUR LA TRANSFORMATION DE L'ACTION PUBLIQUE
 
-<!-- tableau id=p035-t404 pages=35 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits | 41 |
-| Justification au premier euro | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits — p. 41
+- Justification au premier euro — p. 45
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Fonds pour la transformation de l'action publique Programme n° 349 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1593,14 +1589,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### FONDS D'ACCOMPAGNEMENT INTERMINISTÉRIEL RESSOURCES HUMAINES
 
-<!-- tableau id=p055-t404 pages=55 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 57 |
-| Présentation des crédits | 58 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 57
+- Présentation des crédits — p. 58
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1978,14 +1972,12 @@ L'ensemble des crédits du programme 351 sont labélisés grand plan d'investiss
 
 ### FONDS POUR L'ACCÉLÉRATION DU FINANCEMENT DES START-UP D'ÉTAT
 
-<!-- tableau id=p067-t404 pages=67 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 69 |
-| Présentation des crédits | 73 |
-| Justification au premier euro | 77 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 69
+- Présentation des crédits — p. 73
+- Justification au premier euro — p. 77
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 BILAN STRATÉGIQUE PLR 2019 -->

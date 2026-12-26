@@ -374,17 +374,15 @@ Indicateur 151-1.1 : Délais de traitement des documents administratifs et des d
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p017-t370 pages=17 -->
 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 48 |
-| Analyse des coûts du programme et des actions | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 48
+- Analyse des coûts du programme et des actions — p. 88
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -5451,17 +5449,15 @@ Le programme 185 déverse 3,6 M€ sur le programme 105 ; Le programme 185 déve
 
 ### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p155-t357 pages=155 -->
 FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 158 |
-| Présentation des crédits et des dépenses fiscales | 163 |
-| Justification au premier euro | 166 |
-| Analyse des coûts du programme et des actions | 183 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 158
+- Présentation des crédits et des dépenses fiscales — p. 163
+- Justification au premier euro — p. 166
+- Analyse des coûts du programme et des actions — p. 183
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Français à l’étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

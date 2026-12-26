@@ -173,14 +173,12 @@ L’augmentation de recettes anticipées en 2013 par rapport à 2012 prend en co
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ATTRIBUTION D’AIDES À L’ACQUISITION DE VÉHICULES PROPRES MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t395 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -490,14 +488,12 @@ La gestion du dispositif de bonus-malus ayant été confiée à l’Agence de se
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ATTRIBUTION D’AIDES AU RETRAIT DE VÉHICULES POLLUANTS MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p023-t395 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

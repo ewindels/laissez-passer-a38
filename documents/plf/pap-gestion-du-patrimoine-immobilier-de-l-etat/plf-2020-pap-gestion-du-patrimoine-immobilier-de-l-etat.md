@@ -92,16 +92,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
-<!-- tableau id=p007-t391 pages=7 -->
 GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 10 |
-| Équilibre du compte et évaluation des recettes | 13 |
-| Récapitulation des crédits | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 10
+- Équilibre du compte et évaluation des recettes — p. 13
+- Récapitulation des crédits — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -586,14 +584,12 @@ En l'absence de programmation de crédits pour 2020, il n'y a pas de CP demandé
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p027-t450 pages=27 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

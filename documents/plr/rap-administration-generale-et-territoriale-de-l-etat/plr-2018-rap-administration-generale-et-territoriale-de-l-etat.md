@@ -353,17 +353,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ADMINISTRATION TERRITORIALE
 
-<!-- tableau id=p015-t331 pages=15 -->
 ADMINISTRATION TERRITORIALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 33 |
-| Opérateurs | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 33
+- Opérateurs — p. 56
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2553,16 +2551,14 @@ Le plafond d’emplois 2018, s’établissant à 129 ETPT n’a pu, de manière 
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-<!-- tableau id=p067-t331 pages=67 -->
 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 69 |
-| Présentation des crédits et des dépenses fiscales | 71 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 69
+- Présentation des crédits et des dépenses fiscales — p. 71
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3472,17 +3468,15 @@ Ces dépenses correspondaient initialement aux subventions aux associations vers
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
-<!-- tableau id=p089-t331 pages=89 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 108 |
-| Opérateurs | 138 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 108
+- Opérateurs — p. 138
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Conduite et pilotage des politiques de l'intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

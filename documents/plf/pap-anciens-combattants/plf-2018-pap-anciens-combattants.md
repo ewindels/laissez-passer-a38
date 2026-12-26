@@ -369,14 +369,12 @@ L’action 2 « Indemnisation des victimes d’actes de barbarie durant la secon
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Liens entre la Nation et son armée Programme n° 167 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -997,15 +995,13 @@ SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p035-t409 pages=35 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 49 |
-| Opérateurs | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 49
+- Opérateurs — p. 67
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2901,14 +2897,12 @@ Le plafond d’emplois de l’établissement (14 ETPT) reste stable, en cohéren
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p081-t419 pages=81 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 82 |
-| Objectifs et indicateurs de performance | 83 |
-| Présentation des crédits et des dépenses fiscales | 85 |
-| Justification au premier euro | 89 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 82
+- Objectifs et indicateurs de performance — p. 83
+- Présentation des crédits et des dépenses fiscales — p. 85
+- Justification au premier euro — p. 89
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

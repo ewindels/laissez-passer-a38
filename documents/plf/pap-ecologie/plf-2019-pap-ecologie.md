@@ -512,15 +512,13 @@ Indicateur P174.2.1 : Emissions de gaz à effet de serre par habitant (du point 
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p021-t421 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 50 |
-| Opérateurs | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 50
+- Opérateurs — p. 88
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -3210,15 +3208,13 @@ En LFI 2018, VNF et la société du canal Seine-Nord Europe (SCSNE) disposaient 
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p097-t421 pages=97 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 101 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 114 |
-| Opérateurs | 131 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 101
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 114
+- Opérateurs — p. 131
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Affaires maritimes Programme n° 205 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4443,15 +4439,13 @@ Pour l’exécution 2017, les emplois rémunérés par l’opérateur ont été 
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p135-t421 pages=135 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 136 |
-| Objectifs et indicateurs de performance | 143 |
-| Présentation des crédits et des dépenses fiscales | 150 |
-| Justification au premier euro | 155 |
-| Opérateurs | 195 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 136
+- Objectifs et indicateurs de performance — p. 143
+- Présentation des crédits et des dépenses fiscales — p. 150
+- Justification au premier euro — p. 155
+- Opérateurs — p. 195
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Paysages, eau et biodiversité Programme n° 113 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -6983,15 +6977,13 @@ Les autres emplois en fonction dans les parcs nationaux sont constitués notamme
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p211-t421 pages=211 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 212 |
-| Objectifs et indicateurs de performance | 216 |
-| Présentation des crédits et des dépenses fiscales | 226 |
-| Justification au premier euro | 229 |
-| Opérateurs | 247 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 212
+- Objectifs et indicateurs de performance — p. 216
+- Présentation des crédits et des dépenses fiscales — p. 226
+- Justification au premier euro — p. 229
+- Opérateurs — p. 247
+<!-- /sommaire -->
 
 <!-- p. 212 -->
 <!-- entete-page: 212 Expertise, information géographique et météorologie Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -8436,15 +8428,13 @@ Au PLF 2019, le plafond d’emplois est fixé à 2 695 ETPT et le schéma d’em
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p255-t421 pages=255 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 256 |
-| Objectifs et indicateurs de performance | 262 |
-| Présentation des crédits et des dépenses fiscales | 269 |
-| Justification au premier euro | 273 |
-| Opérateurs | 315 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 256
+- Objectifs et indicateurs de performance — p. 262
+- Présentation des crédits et des dépenses fiscales — p. 269
+- Justification au premier euro — p. 273
+- Opérateurs — p. 315
+<!-- /sommaire -->
 
 <!-- p. 256 -->
 <!-- entete-page: 256 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -11177,15 +11167,13 @@ Le schéma d’emplois de l’INERIS s’établit à -11 ETP en 2019 (ETP=ETPT),
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p327-t421 pages=327 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 328 |
-| Objectifs et indicateurs de performance | 330 |
-| Présentation des crédits et des dépenses fiscales | 334 |
-| Justification au premier euro | 341 |
-| Opérateurs | 357 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 328
+- Objectifs et indicateurs de performance — p. 330
+- Présentation des crédits et des dépenses fiscales — p. 334
+- Justification au premier euro — p. 341
+- Opérateurs — p. 357
+<!-- /sommaire -->
 
 <!-- p. 328 -->
 <!-- entete-page: 328 Énergie, climat et après-mines Programme n° 174 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -12272,14 +12260,12 @@ Le schéma d’emplois du CITEPA s’établit à 0 ETP en 2019 (ETP=ETPT), soit 
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p365-t421 pages=365 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 366 |
-| Objectifs et indicateurs de performance | 368 |
-| Présentation des crédits et des dépenses fiscales | 369 |
-| Justification au premier euro | 372 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 366
+- Objectifs et indicateurs de performance — p. 368
+- Présentation des crédits et des dépenses fiscales — p. 369
+- Justification au premier euro — p. 372
+<!-- /sommaire -->
 
 <!-- p. 366 -->
 <!-- entete-page: 366 Service public de l'énergie Programme n° 345 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -12732,15 +12718,13 @@ Sur cette enveloppe globale, 91 M€ de crédits de paiement sont ouverts au tit
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p379-t431 pages=379 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 380 |
-| Objectifs et indicateurs de performance | 382 |
-| Présentation des crédits et des dépenses fiscales | 389 |
-| Justification au premier euro | 395 |
-| Opérateurs | 439 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 380
+- Objectifs et indicateurs de performance — p. 382
+- Présentation des crédits et des dépenses fiscales — p. 389
+- Justification au premier euro — p. 395
+- Opérateurs — p. 439
+<!-- /sommaire -->
 
 <!-- p. 380 -->
 <!-- entete-page: 380 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

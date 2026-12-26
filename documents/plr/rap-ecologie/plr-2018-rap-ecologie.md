@@ -640,17 +640,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
-<!-- tableau id=p021-t331 pages=21 -->
 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 49 |
-| Opérateurs | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 49
+- Opérateurs — p. 85
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Infrastructures et services de transports Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -4189,17 +4187,15 @@ VNF bénéficiait d’une autorisation au titre de son plafond d’emplois de 4 
 
 ### AFFAIRES MARITIMES
 
-<!-- tableau id=p103-t331 pages=103 -->
 AFFAIRES MARITIMES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 106 |
-| Présentation des crédits et des dépenses fiscales | 111 |
-| Justification au premier euro | 118 |
-| Opérateurs | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 111
+- Justification au premier euro — p. 118
+- Opérateurs — p. 132
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Affaires maritimes Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -5591,17 +5587,15 @@ La priorité de l’établissement sera donc de parvenir en 2019 à la stabilisa
 
 ### PAYSAGES, EAU ET BIODIVERSITÉ
 
-<!-- tableau id=p139-t331 pages=139 -->
 PAYSAGES, EAU ET BIODIVERSITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 140 |
-| Objectifs et indicateurs de performance | 147 |
-| Présentation des crédits et des dépenses fiscales | 152 |
-| Justification au premier euro | 159 |
-| Opérateurs | 192 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 140
+- Objectifs et indicateurs de performance — p. 147
+- Présentation des crédits et des dépenses fiscales — p. 152
+- Justification au premier euro — p. 159
+- Opérateurs — p. 192
+<!-- /sommaire -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Paysages, eau et biodiversité Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -9225,17 +9219,15 @@ Concernant les emplois hors plafond (56 ETPT), ceux-ci sont essentiellement en 2
 
 ### EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
-<!-- tableau id=p235-t331 pages=235 -->
 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 236 |
-| Objectifs et indicateurs de performance | 239 |
-| Présentation des crédits et des dépenses fiscales | 246 |
-| Justification au premier euro | 251 |
-| Opérateurs | 272 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 236
+- Objectifs et indicateurs de performance — p. 239
+- Présentation des crédits et des dépenses fiscales — p. 246
+- Justification au premier euro — p. 251
+- Opérateurs — p. 272
+<!-- /sommaire -->
 
 <!-- p. 236 -->
 <!-- entete-page: 236 Expertise, information géographique et météorologie Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -11512,17 +11504,15 @@ L’établissement comptait en conséquence 2 712 ETP au 31 décembre 2018.
 
 ### PRÉVENTION DES RISQUES
 
-<!-- tableau id=p293-t331 pages=293 -->
 PRÉVENTION DES RISQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 294 |
-| Objectifs et indicateurs de performance | 299 |
-| Présentation des crédits et des dépenses fiscales | 305 |
-| Justification au premier euro | 311 |
-| Opérateurs | 355 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 294
+- Objectifs et indicateurs de performance — p. 299
+- Présentation des crédits et des dépenses fiscales — p. 305
+- Justification au premier euro — p. 311
+- Opérateurs — p. 355
+<!-- /sommaire -->
 
 <!-- p. 294 -->
 <!-- entete-page: 294 Prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -14632,17 +14622,15 @@ Le plafond d’emplois de l’INERIS était fixé à 522 ETPT pour 2018, soit -2
 
 ### ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-<!-- tableau id=p369-t331 pages=369 -->
 ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 370 |
-| Objectifs et indicateurs de performance | 371 |
-| Présentation des crédits et des dépenses fiscales | 375 |
-| Justification au premier euro | 384 |
-| Opérateurs | 403 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 370
+- Objectifs et indicateurs de performance — p. 371
+- Présentation des crédits et des dépenses fiscales — p. 375
+- Justification au premier euro — p. 384
+- Opérateurs — p. 403
+<!-- /sommaire -->
 
 <!-- p. 370 -->
 <!-- entete-page: 370 Énergie, climat et après-mines Programme n° 174 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -16364,16 +16352,14 @@ Le CITEPA a respecté son plafond d’emplois 2018 ainsi que son schéma d’emp
 
 ### SERVICE PUBLIC DE L'ÉNERGIE
 
-<!-- tableau id=p417-t331 pages=417 -->
 SERVICE PUBLIC DE L'ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 418 |
-| Objectifs et indicateurs de performance | 420 |
-| Présentation des crédits et des dépenses fiscales | 421 |
-| Justification au premier euro | 425 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 418
+- Objectifs et indicateurs de performance — p. 420
+- Présentation des crédits et des dépenses fiscales — p. 421
+- Justification au premier euro — p. 425
+<!-- /sommaire -->
 
 <!-- p. 418 -->
 <!-- entete-page: 418 Service public de l'énergie Programme n° 345 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -16966,17 +16952,15 @@ ACTION N° 07 Fermeture de la centrale de Fessenheim
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-<!-- tableau id=p435-t341 pages=435 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 436 |
-| Objectifs et indicateurs de performance | 438 |
-| Présentation des crédits et des dépenses fiscales | 442 |
-| Justification au premier euro | 454 |
-| Opérateurs | 494 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 436
+- Objectifs et indicateurs de performance — p. 438
+- Présentation des crédits et des dépenses fiscales — p. 442
+- Justification au premier euro — p. 454
+- Opérateurs — p. 494
+<!-- /sommaire -->
 
 <!-- p. 436 -->
 <!-- entete-page: 436 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

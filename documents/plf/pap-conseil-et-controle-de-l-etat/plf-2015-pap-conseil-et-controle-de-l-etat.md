@@ -338,17 +338,15 @@ L’indicateur 1.1 « Production intellectuelle du CESE » représente le cœur 
 
 ### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p017-t357 pages=17 -->
 CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 30 |
-| Analyse des coûts du programme et des actions | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 30
+- Analyse des coûts du programme et des actions — p. 44
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -2206,17 +2204,15 @@ Les crédits de fonctionnement sont estimés à 460 000€. Ils sont destinés a
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p067-t357 pages=67 -->
 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 70 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 80 |
-| Analyse des coûts du programme et des actions | 98 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 80
+- Analyse des coûts du programme et des actions — p. 98
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

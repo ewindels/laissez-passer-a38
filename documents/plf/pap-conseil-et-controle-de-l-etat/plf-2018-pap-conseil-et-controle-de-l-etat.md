@@ -537,14 +537,12 @@ Enfin, les autres crédits hors titre 2, y compris informatiques et immobiliers,
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p021-t409 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1584,14 +1582,12 @@ Les enjeux actuels de la Cour sont doubles :
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p047-t409 pages=47 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 49 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2202,14 +2198,12 @@ Communication et international
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p063-t409 pages=63 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 72 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3428,14 +3422,12 @@ S’agissant des travaux immobiliers (0,5 M€ en CP), il s’agit réaliser div
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p093-t409 pages=93 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 99 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 99
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Haut Conseil des finances publiques Programme n° 340 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

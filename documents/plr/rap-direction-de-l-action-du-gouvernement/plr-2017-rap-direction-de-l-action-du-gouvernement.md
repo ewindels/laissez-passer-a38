@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 10 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -511,17 +509,15 @@ Le rattachement des charges à l’exercice : Les charges à rattacher à l’ex
 
 ### COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-<!-- tableau id=p021-t331 pages=21 -->
 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Justification au premier euro | 55 |
-| Opérateurs | 100 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Justification au premier euro — p. 55
+- Opérateurs — p. 100
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -5021,16 +5017,14 @@ L’emploi hors plafond correspond à un financement de l’EMCDDA (European mon
 
 ### PROTECTION DES DROITS ET LIBERTÉS
 
-<!-- tableau id=p121-t331 pages=121 -->
 PROTECTION DES DROITS ET LIBERTÉS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 122 |
-| Objectifs et indicateurs de performance | 123 |
-| Présentation des crédits et des dépenses fiscales | 142 |
-| Justification au premier euro | 147 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 122
+- Objectifs et indicateurs de performance — p. 123
+- Présentation des crédits et des dépenses fiscales — p. 142
+- Justification au premier euro — p. 147
+<!-- /sommaire -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -7130,16 +7124,14 @@ Les dépenses de fonctionnement correspondent principalement aux honoraires des 
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
-<!-- tableau id=p169-t331 pages=169 -->
 MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 172 |
-| Présentation des crédits et des dépenses fiscales | 176 |
-| Justification au premier euro | 181 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 172
+- Présentation des crédits et des dépenses fiscales — p. 176
+- Justification au premier euro — p. 181
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Moyens mutualisés des administrations déconcentrées Programme n° 333 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

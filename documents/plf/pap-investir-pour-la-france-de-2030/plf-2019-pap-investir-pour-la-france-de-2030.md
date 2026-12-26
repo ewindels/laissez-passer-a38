@@ -255,14 +255,12 @@ Initiative majeure des cinq prochaines années, le Grand plan d'investissement (
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p013-t409 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -869,14 +867,12 @@ L’action « Territoires d’innovation pédagogique » (TIP), dotée de 250 M�
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p033-t409 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 36 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Valorisation de la recherche Programme n° 422 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1370,14 +1366,12 @@ Les crédits ouverts en 2019 permettront de financer le volet de l'action confi�
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p051-t409 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 56 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 56
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Accélération de la modernisation des entreprises Programme n° 423 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

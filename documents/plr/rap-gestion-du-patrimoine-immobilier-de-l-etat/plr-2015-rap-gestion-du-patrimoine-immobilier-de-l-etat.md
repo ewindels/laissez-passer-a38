@@ -297,16 +297,14 @@ Trois ministères représentent à eux seuls plus des trois quarts du montant to
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p017-t357 pages=17 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Contribution au désendettement de l'État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -606,16 +604,14 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p029-t357 pages=29 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

@@ -116,15 +116,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-<!-- tableau id=p007-t331 pages=7 -->
 SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -637,17 +635,15 @@ L’année 2016 a été marquée par la création de la prime d’activité, iss
 
 ### INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
-<!-- tableau id=p023-t331 pages=23 -->
 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 31 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 45 |
-| Opérateurs | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 31
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 45
+- Opérateurs — p. 66
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2259,16 +2255,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### HANDICAP ET DÉPENDANCE
 
-<!-- tableau id=p073-t331 pages=73 -->
 HANDICAP ET DÉPENDANCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Justification au premier euro | 97 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Justification au premier euro — p. 97
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3588,16 +3582,14 @@ Un montant de 480 000 € en AE et 472 000 en CP a été consommé au titre des 
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
-<!-- tableau id=p115-t331 pages=115 -->
 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 116 |
-| Objectifs et indicateurs de performance | 120 |
-| Présentation des crédits et des dépenses fiscales | 124 |
-| Justification au premier euro | 130 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 116
+- Objectifs et indicateurs de performance — p. 120
+- Présentation des crédits et des dépenses fiscales — p. 124
+- Justification au premier euro — p. 130
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4635,17 +4627,15 @@ Par ailleurs, les crédits déconcentrés ont financé des actions locales, pour
 
 ### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
-<!-- tableau id=p145-t341 pages=145 -->
 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 148 |
-| Présentation des crédits et des dépenses fiscales | 154 |
-| Justification au premier euro | 163 |
-| Opérateurs | 195 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 148
+- Présentation des crédits et des dépenses fiscales — p. 154
+- Justification au premier euro — p. 163
+- Opérateurs — p. 195
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

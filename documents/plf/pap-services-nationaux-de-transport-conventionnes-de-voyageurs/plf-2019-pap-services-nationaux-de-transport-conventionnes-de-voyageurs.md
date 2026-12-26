@@ -198,14 +198,12 @@ d) les contributions versées par l’État aux régions au titre de sa particip
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p011-t421 pages=11 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 12 |
-| Objectifs et indicateurs de performance | 14 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 12
+- Objectifs et indicateurs de performance — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -631,14 +629,12 @@ Les crédits de l’action n° 03 correspondent ainsi aux contributions qui sero
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p025-t421 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

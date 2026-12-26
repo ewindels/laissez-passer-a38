@@ -246,16 +246,14 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 
 ### OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t382 pages=15 -->
 OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -958,16 +956,14 @@ Cette action créée en octobre 2012 au sein du programme 731 a pour but de retr
 
 ### DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p033-t382 pages=33 -->
 DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

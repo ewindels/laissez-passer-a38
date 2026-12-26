@@ -2801,15 +2801,13 @@ A ce stade, l’analyse des coûts du programme a permis de mettre en évidence 
 
 ###### MINISTRE CONCERNÉ : ERIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p093-t247 pages=93 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Présentation du programme et des actions | 98 |
-| Justification au premier euro | 104 |
-| Analyse des coûts du programme et des actions | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Présentation du programme et des actions — p. 98
+- Justification au premier euro — p. 104
+- Analyse des coûts du programme et des actions — p. 110
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

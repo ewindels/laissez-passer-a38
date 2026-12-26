@@ -114,15 +114,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Égalité des territoires et logement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -536,16 +534,14 @@ L’écart entre les coûts directs définitifs (552 M€) et les dépenses dire
 
 ### HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
-<!-- tableau id=p021-t331 pages=21 -->
 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1680,16 +1676,14 @@ DÉPENSES D’INTERVENTION
 
 ### AIDE À L'ACCÈS AU LOGEMENT
 
-<!-- tableau id=p055-t331 pages=55 -->
 AIDE À L'ACCÈS AU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 67
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Aide à l'accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -2290,17 +2284,15 @@ La convention État-Action Logement du 2 décembre 2014 prévoit l’arrêt de l
 
 ### URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
-<!-- tableau id=p075-t331 pages=75 -->
 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 82 |
-| Présentation des crédits et des dépenses fiscales | 92 |
-| Justification au premier euro | 106 |
-| Opérateurs | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 92
+- Justification au premier euro — p. 106
+- Opérateurs — p. 132
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

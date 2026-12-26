@@ -344,14 +344,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### PRESSE ET MÉDIAS
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse et médias Programme n° 180 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1772,15 +1770,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p057-t404 pages=57 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 62 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 71 |
-| Opérateurs | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 71
+- Opérateurs — p. 86
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Livre et industries culturelles Programme n° 334 BILAN STRATÉGIQUE PLR 2019 -->

@@ -214,15 +214,13 @@ L’écart entre les recettes prévues et les recettes réalisées tient au dyna
 
 ### RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-<!-- tableau id=p013-t331 pages=13 -->
 RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -509,16 +507,14 @@ Le versement auprès des conseils régionaux a fait l’objet d’un acte de ges
 
 ### CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-<!-- tableau id=p023-t341 pages=23 -->
 CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

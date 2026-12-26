@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### POLITIQUE DES TERRITOIRES
 
-<!-- tableau id=p007-t331 pages=7 -->
 POLITIQUE DES TERRITOIRES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -604,16 +602,14 @@ Comme en 2016, l’écart en 2017 entre dépenses directes et coûts directs est
 
 ### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p023-t331 pages=23 -->
 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -2208,16 +2204,14 @@ Les crédits exécutés au titre de l’assistance technique par les BOP région
 
 ### INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-<!-- tableau id=p069-t331 pages=69 -->
 INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 78 |
-| Justification au premier euro | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 78
+- Justification au premier euro — p. 83
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Interventions territoriales de l'État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3407,17 +3401,15 @@ L’action 19 dédiée à l’accompagnement des marins-pêcheurs comporte :
 
 ### POLITIQUE DE LA VILLE
 
-<!-- tableau id=p101-t331 pages=101 -->
 POLITIQUE DE LA VILLE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 106 |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Justification au premier euro | 118 |
-| Opérateurs | 144 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Justification au premier euro — p. 118
+- Opérateurs — p. 144
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

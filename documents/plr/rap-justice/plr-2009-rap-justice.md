@@ -10072,15 +10072,13 @@ La ventilation interne des coûts directs au sein du programme des actions 1, 2 
 
 #### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE MINISTRE CONCERNÉ : MICHELE ALLIOT-MARIE, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS
 
-<!-- tableau id=p291-t224 pages=291 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 292 |
-| Présentation des crédits et des dépenses fiscales | 293 |
-| Rappel de la présentation du programme | 299 |
-| Justification au premier euro | 301 |
-| Analyse des coûts du programme et des actions | 308 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 292
+- Présentation des crédits et des dépenses fiscales — p. 293
+- Rappel de la présentation du programme — p. 299
+- Justification au premier euro — p. 301
+- Analyse des coûts du programme et des actions — p. 308
+<!-- /sommaire -->
 
 <!-- p. 292 -->
 <!-- entete-page: 292 Conduite et pilotage de la politique de la justice Programme n° 213 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

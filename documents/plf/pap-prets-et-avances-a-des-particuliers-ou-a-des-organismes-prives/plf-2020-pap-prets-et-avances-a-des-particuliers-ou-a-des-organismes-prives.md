@@ -285,13 +285,11 @@ La troisième section comporte une unique action : « Prêts à la société con
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t450 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -482,14 +480,12 @@ Compte tenu du nombre de dossiers constaté ces dernières années, le montant d
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t450 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -781,13 +777,11 @@ Une dotation budgétaire de 75 M€ est prévue pour 2020.
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p033-t450 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -930,13 +924,11 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p041-t461 pages=41 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

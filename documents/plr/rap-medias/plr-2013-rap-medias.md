@@ -359,15 +359,13 @@ L’indicateur retraçant la diffusion des titres les plus aidés mesure concrè
 
 ### PRESSE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p017-t395 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 34 |
-| Analyse des coûts du programme et des actions | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 34
+- Analyse des coûts du programme et des actions — p. 51
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -3019,15 +3017,13 @@ Les modalités de déversement de la CAC de ce programme sont décrites au sein 
 
 ### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p095-t395 pages=95 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 105 |
-| Analyse des coûts du programme et des actions | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 105
+- Analyse des coûts du programme et des actions — p. 110
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -3691,16 +3687,14 @@ Les modalités de déversement de la CAC de ce programme sont décrites au sein 
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p115-t370 pages=115 -->
 ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 116 |
-| Objectifs et indicateurs de performance | 118 |
-| Présentation des crédits et des dépenses fiscales | 130 |
-| Justification au premier euro | 134 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 116
+- Objectifs et indicateurs de performance — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 130
+- Justification au premier euro — p. 134
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

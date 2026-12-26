@@ -297,15 +297,13 @@ Indicateur P129.5.1 : Niveau de sécurité des systèmes d’information de l’
 
 #### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 43 |
-| Opérateurs | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 43
+- Opérateurs — p. 85
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -3432,14 +3430,12 @@ Deux emplois en fonction au sein de l'OFDT sont rémunérés par d'autres progra
 
 #### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p093-t409 pages=93 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 117 |
-| Justification au premier euro | 120 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 117
+- Justification au premier euro — p. 120
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -5336,14 +5332,12 @@ Les crédits de fonctionnement de la CSDN s'élèvent à 73 176 € en AE et CP 
 
 #### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p143-t409 pages=143 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 145 |
-| Présentation des crédits et des dépenses fiscales | 151 |
-| Justification au premier euro | 155 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 145
+- Présentation des crédits et des dépenses fiscales — p. 151
+- Justification au premier euro — p. 155
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

@@ -457,17 +457,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p017-t382 pages=17 -->
 LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 32 |
-| Analyse des coûts du programme et des actions | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 32
+- Analyse des coûts du programme et des actions — p. 52
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -3045,17 +3043,15 @@ L’essentiel des dotations et reprises des provisions du programme 106 concerne
 
 ### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p093-t382 pages=93 -->
 HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 117 |
-| Analyse des coûts du programme et des actions | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 117
+- Analyse des coûts du programme et des actions — p. 137
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -4756,15 +4752,13 @@ Les charges à payer du programme 157 s’élèvent à plus de 921 M€ et s’e
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : NAJAT VALLAUD-BELKACEM, MINISTRE DES DROITS DES FEMMES, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p143-t395 pages=143 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 148 |
-| Présentation des crédits et des dépenses fiscales | 151 |
-| Justification au premier euro | 157 |
-| Analyse des coûts du programme et des actions | 168 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 148
+- Présentation des crédits et des dépenses fiscales — p. 151
+- Justification au premier euro — p. 157
+- Analyse des coûts du programme et des actions — p. 168
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

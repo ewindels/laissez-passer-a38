@@ -217,17 +217,15 @@ Par ailleurs, afin de pouvoir répondre à des besoins imprévus, il est propos�
 
 ### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p013-t222 pages=13 -->
 MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -518,17 +516,15 @@ Compte tenu du niveau relativement stable des aides directes versées par l’Un
 
 ### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p027-t212 pages=27 -->
 AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Présentation du programme et des actions | 32 |
-| Objectifs et indicateurs de performance | 35 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Présentation du programme et des actions — p. 32
+- Objectifs et indicateurs de performance — p. 35
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -842,17 +838,15 @@ Aucun besoin n’est actuellement planifié pour l’année 2011 ; il est cepend
 
 ### AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p041-t212 pages=41 -->
 AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Présentation du programme et des actions | 46 |
-| Objectifs et indicateurs de performance | 49 |
-| Justification au premier euro | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Présentation du programme et des actions — p. 46
+- Objectifs et indicateurs de performance — p. 49
+- Justification au premier euro — p. 51
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Avances à des services de l’État Programme n° 824 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

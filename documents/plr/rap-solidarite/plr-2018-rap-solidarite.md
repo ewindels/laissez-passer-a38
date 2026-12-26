@@ -400,17 +400,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
-<!-- tableau id=p017-t331 pages=17 -->
 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 38 |
-| Opérateurs | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 38
+- Opérateurs — p. 56
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1996,16 +1994,14 @@ La sous-consommation s’explique par plusieurs vacances de poste et le retard p
 
 ### HANDICAP ET DÉPENDANCE
 
-<!-- tableau id=p063-t331 pages=63 -->
 HANDICAP ET DÉPENDANCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 68 |
-| Présentation des crédits et des dépenses fiscales | 75 |
-| Justification au premier euro | 84 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 75
+- Justification au premier euro — p. 84
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2948,16 +2944,14 @@ Les crédits destinés à l’ingénierie, à l’observation et à la recherche
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
-<!-- tableau id=p099-t331 pages=99 -->
 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 105 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 105
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 114
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3908,17 +3902,15 @@ Par ailleurs, les crédits déconcentrés ont financé des actions locales, pour
 
 ### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
-<!-- tableau id=p127-t341 pages=127 -->
 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 130 |
-| Présentation des crédits et des dépenses fiscales | 138 |
-| Justification au premier euro | 146 |
-| Opérateurs | 179 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 130
+- Présentation des crédits et des dépenses fiscales — p. 138
+- Justification au premier euro — p. 146
+- Opérateurs — p. 179
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

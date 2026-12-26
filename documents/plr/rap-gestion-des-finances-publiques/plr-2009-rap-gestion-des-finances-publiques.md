@@ -3422,17 +3422,15 @@ b) en coûts complets : le coût des fonctions soutien déversé sur le programm
 
 #### MINISTRE CONCERNÉ : FRANCOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, ET DE LA RÉFORME DE L’ETAT.
 
-<!-- tableau id=p099-t221 pages=99 -->
 MINISTRE CONCERNÉ : FRANCOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, ET DE LA RÉFORME DE L’ETAT.
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Rappel de la présentation du programme | 108 |
-| Justification au premier euro | 110 |
-| Analyse des coûts du programme et des actions | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Rappel de la présentation du programme — p. 108
+- Justification au premier euro — p. 110
+- Analyse des coûts du programme et des actions — p. 116
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

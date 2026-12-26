@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Égalité des territoires et logement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -445,14 +443,12 @@ Sauf mention particulière ci-dessous, les déversements de ces programmes sont 
 
 ### MINISTRE CONCERNÉE :EMMANUELLE COSSE, MINISTRE DU LOGEMENT ET DE L’HABITAT DURABLE
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1374,14 +1370,12 @@ Quinze régions, pourvues de fédérations locales, bénéficient de ces crédit
 
 ### MINISTRE CONCERNÉE :EMMANUELLE COSSE, MINISTRE DU LOGEMENT ET DE L’HABITAT DURABLE
 
-<!-- tableau id=p049-t409 pages=49 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 52 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 58
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Aide à l'accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1944,15 +1938,13 @@ Les crédits de cette action contribuent au financement de la GRL (essentielleme
 
 ### MINISTRE CONCERNÉE :EMMANUELLE COSSE, MINISTRE DU LOGEMENT ET DE L’HABITAT DURABLE
 
-<!-- tableau id=p067-t409 pages=67 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Justification au premier euro | 99 |
-| Opérateurs | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Justification au premier euro — p. 99
+- Opérateurs — p. 123
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -4087,13 +4079,11 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 
 ### MINISTRE CONCERNÉE :EMMANUELLE COSSE, MINISTRE DU LOGEMENT ET DE L’HABITAT DURABLE
 
-<!-- tableau id=p143-t409 pages=143 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 144 |
-| Présentation des crédits et des dépenses fiscales | 145 |
-| Justification au premier euro | 148 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 144
+- Présentation des crédits et des dépenses fiscales — p. 145
+- Justification au premier euro — p. 148
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Conduite et pilotage des politiques du logement et de l'habitat durable Programme n° 337 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

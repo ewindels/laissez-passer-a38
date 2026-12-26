@@ -146,17 +146,15 @@ La mission « remboursements et dégrèvements » comporte deux programmes dont 
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p013-t224 pages=13 -->
 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -790,17 +788,15 @@ Au total, le coût est prévu à 0,2 Md€ pour 2012.
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p037-t224 pages=37 -->
 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Présentation du programme et des actions | 42 |
-| Objectifs et indicateurs de performance | 47 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Présentation du programme et des actions — p. 42
+- Objectifs et indicateurs de performance — p. 47
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

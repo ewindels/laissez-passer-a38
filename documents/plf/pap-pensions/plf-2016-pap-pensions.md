@@ -719,14 +719,12 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p029-t422 pages=29 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1468,14 +1466,12 @@ La charge liée aux allocations temporaires d’invalidité (ATI) est estimée p
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p051-t422 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2007,13 +2003,11 @@ Le compte prévisionnel pour 2016 du Fonds relatif aux rentes d’accidents du t
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p067-t422 pages=67 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Présentation des crédits et des dépenses fiscales | 70 |
-| Justification au premier euro | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 70
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

@@ -513,16 +513,14 @@ L’écart entre la budgétisation et l’exécution, s’explique par le caract
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p025-t357 pages=25 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

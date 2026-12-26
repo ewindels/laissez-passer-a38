@@ -295,14 +295,12 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p015-t422 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1001,14 +999,12 @@ Dans ce contexte, la Présidente de France Télévisions a indiqué clairement s
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p039-t422 pages=39 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1480,14 +1476,12 @@ Dans le détail :
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p057-t422 pages=57 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2107,14 +2101,12 @@ Le compte de résultat ci-dessous est présenté à titre indicatif, le Contrat 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p077-t422 pages=77 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Justification au premier euro | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Justification au premier euro — p. 91
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 France Médias Monde Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2727,14 +2719,12 @@ France Médias Monde Compte de résultat analytique (base PLF 2016)
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p097-t422 pages=97 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 100 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 100
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Institut national de l'audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3278,14 +3268,12 @@ Il convient de souligner que les locaux loués actuellement pour le site de Bry 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p117-t422 pages=117 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 118 |
-| Objectifs et indicateurs de performance | 120 |
-| Présentation des crédits et des dépenses fiscales | 129 |
-| Justification au premier euro | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 118
+- Objectifs et indicateurs de performance — p. 120
+- Présentation des crédits et des dépenses fiscales — p. 129
+- Justification au premier euro — p. 132
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 TV5 Monde Programme n° 847 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

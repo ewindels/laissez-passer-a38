@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -540,17 +538,15 @@ Le rattachement des charges à l’exercice Les charges à rattacher à l’exer
 
 ### COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-<!-- tableau id=p021-t331 pages=21 -->
 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 52 |
-| Opérateurs | 95 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 52
+- Opérateurs — p. 95
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4851,16 +4847,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PROTECTION DES DROITS ET LIBERTÉS
 
-<!-- tableau id=p117-t331 pages=117 -->
 PROTECTION DES DROITS ET LIBERTÉS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 118 |
-| Objectifs et indicateurs de performance | 120 |
-| Présentation des crédits et des dépenses fiscales | 140 |
-| Justification au premier euro | 146 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 118
+- Objectifs et indicateurs de performance — p. 120
+- Présentation des crédits et des dépenses fiscales — p. 140
+- Justification au premier euro — p. 146
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -6960,16 +6954,14 @@ Les dépenses de fonctionnement correspondent principalement aux honoraires des 
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
-<!-- tableau id=p167-t331 pages=167 -->
 MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 168 |
-| Objectifs et indicateurs de performance | 169 |
-| Présentation des crédits et des dépenses fiscales | 173 |
-| Justification au premier euro | 179 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 168
+- Objectifs et indicateurs de performance — p. 169
+- Présentation des crédits et des dépenses fiscales — p. 173
+- Justification au premier euro — p. 179
+<!-- /sommaire -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Moyens mutualisés des administrations déconcentrées Programme n° 333 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

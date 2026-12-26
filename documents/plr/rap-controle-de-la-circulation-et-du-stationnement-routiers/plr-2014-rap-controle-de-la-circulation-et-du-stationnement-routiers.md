@@ -284,16 +284,14 @@ Le solde budgétaire du compte s’élève, en 2014, à -16.9 M€, en raison d�
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p015-t357 pages=15 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -1040,16 +1038,14 @@ Des dépenses d’études qu’il était initialement prévu d’imputer sur du 
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p039-t357 pages=39 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -1390,17 +1386,15 @@ La présentation des dépenses en coûts synthétiques permet d’identifier l�
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p051-t357 pages=51 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 57 |
-| Opérateurs | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 57
+- Opérateurs — p. 61
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

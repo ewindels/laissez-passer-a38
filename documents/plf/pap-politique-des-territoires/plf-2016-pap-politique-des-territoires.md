@@ -101,15 +101,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### POLITIQUE DES TERRITOIRES
 
-<!-- tableau id=p007-t331 pages=7 -->
 POLITIQUE DES TERRITOIRES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 14 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 14
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Politique des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -458,15 +456,13 @@ Enfin, le programme 112 ne bénéficie d'aucun déversement depuis un autre prog
 
 ### MINISTRES CONCERNÉS : MANUEL VALLS, PREMIER MINISTRE SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p021-t434 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 42 |
-| Opérateurs | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 42
+- Opérateurs — p. 66
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1993,14 +1989,12 @@ Business France poursuit la rationalisation de sa gestion dans plusieurs directi
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p069-t396 pages=69 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 80
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Interventions territoriales de l'État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2626,15 +2620,13 @@ Enfin, il intègre également pour une grande part l'accompagnement et la reconv
 
 ### MINISTRES CONCERNÉS : MANUEL VALLS, PREMIER MINISTRE PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-<!-- tableau id=p091-t422 pages=91 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 101 |
-| Justification au premier euro | 107 |
-| Opérateurs | 129 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 101
+- Justification au premier euro — p. 107
+- Opérateurs — p. 129
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Politique de la ville Programme n° 147 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

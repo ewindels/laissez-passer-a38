@@ -105,15 +105,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p007-t174 pages=7 -->
 RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Indicateurs principaux de la mission | 11 |
-| Récapitulation des crédits | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Indicateurs principaux de la mission — p. 11
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
@@ -260,15 +258,13 @@ Indicateur : Volumes financiers relatifs consacrés à la péréquation
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p015-t237 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Présentation du programme et des actions | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Présentation du programme et des actions — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -734,14 +730,12 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p037-t237 pages=37 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Présentation du programme et des actions | 42 |
-| Justification au premier euro | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Présentation du programme et des actions — p. 42
+- Justification au premier euro — p. 45
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Concours financiers aux départements Programme n° 120 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -1038,14 +1032,12 @@ Une seule mesure inscrite en PLF 2010 impacte, négativement, la DGD des départ
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p051-t237 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Présentation du programme et des actions | 56 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Présentation du programme et des actions — p. 56
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Concours financiers aux régions Programme n° 121 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

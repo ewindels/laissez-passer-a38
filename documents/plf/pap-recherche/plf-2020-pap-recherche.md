@@ -1004,15 +1004,13 @@ La cible de 66,5 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2022
 
 ### MINISTRE CONCERNÉE : FRÉDÉRIQUE VIDAL, MINISTRE DE L'ENSEIGNEMENT SUPÉRIEUR, DE LA RECHERCHE ET DE L'INNOVATION
 
-<!-- tableau id=p033-t461 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 70 |
-| Justification au premier euro | 74 |
-| Opérateurs | 120 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 70
+- Justification au premier euro — p. 74
+- Opérateurs — p. 120
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -5226,15 +5224,13 @@ Les emplois sous plafond et hors plafond évoluent en raison des transferts déc
 
 ### MINISTRE CONCERNÉE : FRÉDÉRIQUE VIDAL, MINISTRE DE L'ENSEIGNEMENT SUPÉRIEUR, DE LA RECHERCHE ET DE L'INNOVATION
 
-<!-- tableau id=p137-t461 pages=137 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 138 |
-| Objectifs et indicateurs de performance | 145 |
-| Présentation des crédits et des dépenses fiscales | 155 |
-| Justification au premier euro | 160 |
-| Opérateurs | 177 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 138
+- Objectifs et indicateurs de performance — p. 145
+- Présentation des crédits et des dépenses fiscales — p. 155
+- Justification au premier euro — p. 160
+- Opérateurs — p. 177
+<!-- /sommaire -->
 
 <!-- p. 138 -->
 <!-- entete-page: 138 Vie étudiante Programme n° 231 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -6848,15 +6844,13 @@ La différence de SCSP entre le tableau de financement et le compte de résultat
 
 ### MINISTRE CONCERNÉE : FRÉDÉRIQUE VIDAL, MINISTRE DE L'ENSEIGNEMENT SUPÉRIEUR, DE LA RECHERCHE ET DE L'INNOVATION
 
-<!-- tableau id=p181-t461 pages=181 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 185 |
-| Présentation des crédits et des dépenses fiscales | 198 |
-| Justification au premier euro | 204 |
-| Opérateurs | 237 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 185
+- Présentation des crédits et des dépenses fiscales — p. 198
+- Justification au premier euro — p. 204
+- Opérateurs — p. 237
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -10164,15 +10158,13 @@ Une part de la hausse des crédits correspond à une mesure technique de consoli
 
 ### MINISTRE CONCERNÉE : FRÉDÉRIQUE VIDAL, MINISTRE DE L'ENSEIGNEMENT SUPÉRIEUR, DE LA RECHERCHE ET DE L'INNOVATION
 
-<!-- tableau id=p273-t461 pages=273 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 274 |
-| Objectifs et indicateurs de performance | 277 |
-| Présentation des crédits et des dépenses fiscales | 285 |
-| Justification au premier euro | 288 |
-| Opérateurs | 301 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 274
+- Objectifs et indicateurs de performance — p. 277
+- Présentation des crédits et des dépenses fiscales — p. 285
+- Justification au premier euro — p. 288
+- Opérateurs — p. 301
+<!-- /sommaire -->
 
 <!-- p. 274 -->
 <!-- entete-page: 274 Recherche spatiale Programme n° 193 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -11260,15 +11252,13 @@ Le nombre d'ETPT reste stable.
 
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p305-t450 pages=305 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 306 |
-| Objectifs et indicateurs de performance | 310 |
-| Présentation des crédits et des dépenses fiscales | 321 |
-| Justification au premier euro | 328 |
-| Opérateurs | 352 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 306
+- Objectifs et indicateurs de performance — p. 310
+- Présentation des crédits et des dépenses fiscales — p. 321
+- Justification au premier euro — p. 328
+- Opérateurs — p. 352
+<!-- /sommaire -->
 
 <!-- p. 306 -->
 <!-- entete-page: 306 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -13140,15 +13130,13 @@ Par ailleurs, le montant des emplois sous plafond diminue compte tenu d’un tra
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p357-t450 pages=357 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 358 |
-| Objectifs et indicateurs de performance | 362 |
-| Présentation des crédits et des dépenses fiscales | 367 |
-| Justification au premier euro | 372 |
-| Opérateurs | 392 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 358
+- Objectifs et indicateurs de performance — p. 362
+- Présentation des crédits et des dépenses fiscales — p. 367
+- Justification au premier euro — p. 372
+- Opérateurs — p. 392
+<!-- /sommaire -->
 
 <!-- p. 358 -->
 <!-- entete-page: 358 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -14663,14 +14651,12 @@ Cette progression s’explique par l’évolution des métiers du LNE, en lien a
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p401-t450 pages=401 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 402 |
-| Objectifs et indicateurs de performance | 403 |
-| Présentation des crédits et des dépenses fiscales | 404 |
-| Justification au premier euro | 407 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 402
+- Objectifs et indicateurs de performance — p. 403
+- Présentation des crédits et des dépenses fiscales — p. 404
+- Justification au premier euro — p. 407
+<!-- /sommaire -->
 
 <!-- p. 402 -->
 <!-- entete-page: 402 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -15227,15 +15213,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : FRANCK RIESTER, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p419-t450 pages=419 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 420 |
-| Objectifs et indicateurs de performance | 423 |
-| Présentation des crédits et des dépenses fiscales | 426 |
-| Justification au premier euro | 429 |
-| Opérateurs | 441 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 420
+- Objectifs et indicateurs de performance — p. 423
+- Présentation des crédits et des dépenses fiscales — p. 426
+- Justification au premier euro — p. 429
+- Opérateurs — p. 441
+<!-- /sommaire -->
 
 <!-- p. 420 -->
 <!-- entete-page: 420 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -16010,15 +15994,13 @@ A la suite du transfert d’1 ETPT du plafond d’emploi de l’opérateur vers 
 
 ### MINISTRE CONCERNÉ : DIDIER GUILLAUME, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
-<!-- tableau id=p445-t450 pages=445 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 446 |
-| Objectifs et indicateurs de performance | 449 |
-| Présentation des crédits et des dépenses fiscales | 452 |
-| Justification au premier euro | 456 |
-| Opérateurs | 470 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 446
+- Objectifs et indicateurs de performance — p. 449
+- Présentation des crédits et des dépenses fiscales — p. 452
+- Justification au premier euro — p. 456
+- Opérateurs — p. 470
+<!-- /sommaire -->
 
 <!-- p. 446 -->
 <!-- entete-page: 446 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

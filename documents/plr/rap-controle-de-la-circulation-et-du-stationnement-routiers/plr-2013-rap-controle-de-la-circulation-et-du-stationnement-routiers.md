@@ -280,16 +280,14 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 
 ### RADARS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p015-t370 pages=15 -->
 RADARS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1234,16 +1232,14 @@ Ont été financées, pour un montant total de 459 833 € en AE et de 178 007 �
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p039-t370 pages=39 -->
 FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1575,17 +1571,15 @@ La constitution de la plate-forme de secours de cette application programmée en
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p051-t370 pages=51 -->
 CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 53 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 58 |
-| Opérateurs | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 53
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 58
+- Opérateurs — p. 62
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -2088,15 +2082,13 @@ Fin 2013, les effectifs de l’ANTAI étaient, en ETP, au nombre de 23 pour un p
 
 ### CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p069-t380 pages=69 -->
 CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Présentation des crédits et des dépenses fiscales | 71 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 71
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2373,15 +2365,13 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p081-t382 pages=81 -->
 DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 82 |
-| Présentation des crédits et des dépenses fiscales | 83 |
-| Justification au premier euro | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 83
+- Justification au premier euro — p. 87
+<!-- /sommaire -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Désendettement de l’État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

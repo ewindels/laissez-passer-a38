@@ -421,15 +421,13 @@ Avertissement Il convient de souligner que l’exécution 2006 intégrait la ré
 
 ### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p019-t225 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Rappel de la présentation du programme | 27 |
-| Objectifs et indicateurs de performance | 31 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Rappel de la présentation du programme — p. 27
+- Objectifs et indicateurs de performance — p. 31
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -1105,15 +1103,13 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p041-t225 pages=41 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Rappel de la présentation du programme | 47 |
-| Objectifs et indicateurs de performance | 49 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Rappel de la présentation du programme — p. 47
+- Objectifs et indicateurs de performance — p. 49
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -1674,15 +1670,13 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; l’exp
 
 ### PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p059-t212 pages=59 -->
 PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Rappel de la présentation du programme | 65 |
-| Justification au premier euro | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Rappel de la présentation du programme — p. 65
+- Justification au premier euro — p. 68
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2007 -->

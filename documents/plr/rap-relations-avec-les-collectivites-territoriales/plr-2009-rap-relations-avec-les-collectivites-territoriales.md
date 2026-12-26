@@ -248,15 +248,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p015-t224 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -677,14 +675,12 @@ L’action 2 regroupe les crédits de la DGD affectés :
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p035-t224 pages=35 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Rappel de la présentation du programme | 41 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Rappel de la présentation du programme — p. 41
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -1106,16 +1102,14 @@ Au total, 0,3 M€ en AE et CP ont été ouverts et consommés en 2009.
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p051-t211 pages=51 -->
 CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Rappel de la présentation du programme | 57 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Rappel de la présentation du programme — p. 57
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

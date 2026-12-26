@@ -183,14 +183,12 @@ La prévision de la part des véhicules soumis au malus dans les ventes totales 
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ATTRIBUTION D’AIDES À L’ACQUISITION DE VÉHICULES PROPRES MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t395 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -489,14 +487,12 @@ Ces modifications visent :
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ATTRIBUTION D’AIDES AU RETRAIT DE VÉHICULES POLLUANTS MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p025-t395 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

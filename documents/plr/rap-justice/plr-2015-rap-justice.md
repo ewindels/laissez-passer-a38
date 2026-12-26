@@ -119,15 +119,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### JUSTICE
 
-<!-- tableau id=p007-t331 pages=7 -->
 JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -761,17 +759,15 @@ Elles s’élèvent à un montant net de 7 M€, dont 6,8 M€ consacrés à l�
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p025-t370 pages=25 -->
 MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 48 |
-| Justification au premier euro | 55 |
-| Opérateurs | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 48
+- Justification au premier euro — p. 55
+- Opérateurs — p. 93
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Justice judiciaire Programme n° 166 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -4074,17 +4070,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p103-t370 pages=103 -->
 MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 107 |
-| Présentation des crédits et des dépenses fiscales | 118 |
-| Justification au premier euro | 125 |
-| Opérateurs | 154 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 107
+- Présentation des crédits et des dépenses fiscales — p. 118
+- Justification au premier euro — p. 125
+- Opérateurs — p. 154
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Administration pénitentiaire Programme n° 107 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -6395,16 +6389,14 @@ Compte tenu du plan de charge de l’école dont le schéma de recrutement de pe
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p161-t370 pages=161 -->
 MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 162 |
-| Objectifs et indicateurs de performance | 164 |
-| Présentation des crédits et des dépenses fiscales | 169 |
-| Justification au premier euro | 174 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 162
+- Objectifs et indicateurs de performance — p. 164
+- Présentation des crédits et des dépenses fiscales — p. 169
+- Justification au premier euro — p. 174
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Protection judiciaire de la jeunesse Programme n° 182 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -7874,16 +7866,14 @@ Pour l’année 2015, la consommation correspond à une subvention dédiée au f
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p197-t370 pages=197 -->
 MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 198 |
-| Objectifs et indicateurs de performance | 201 |
-| Présentation des crédits et des dépenses fiscales | 204 |
-| Justification au premier euro | 209 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 198
+- Objectifs et indicateurs de performance — p. 201
+- Présentation des crédits et des dépenses fiscales — p. 204
+- Justification au premier euro — p. 209
+<!-- /sommaire -->
 
 <!-- p. 198 -->
 <!-- entete-page: 198 Accès au droit et à la justice Programme n° 101 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -8989,17 +8979,15 @@ DÉPENSES D’INTERVENTION
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p227-t370 pages=227 -->
 MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 228 |
-| Objectifs et indicateurs de performance | 230 |
-| Présentation des crédits et des dépenses fiscales | 236 |
-| Justification au premier euro | 241 |
-| Opérateurs | 275 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 228
+- Objectifs et indicateurs de performance — p. 230
+- Présentation des crédits et des dépenses fiscales — p. 236
+- Justification au premier euro — p. 241
+- Opérateurs — p. 275
+<!-- /sommaire -->
 
 <!-- p. 228 -->
 <!-- entete-page: 228 Conduite et pilotage de la politique de la justice Programme n° 310 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -11304,16 +11292,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p285-t370 pages=285 -->
 MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 286 |
-| Objectifs et indicateurs de performance | 288 |
-| Présentation des crédits et des dépenses fiscales | 289 |
-| Justification au premier euro | 294 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 286
+- Objectifs et indicateurs de performance — p. 288
+- Présentation des crédits et des dépenses fiscales — p. 289
+- Justification au premier euro — p. 294
+<!-- /sommaire -->
 
 <!-- p. 286 -->
 <!-- entete-page: 286 Conseil supérieur de la magistrature Programme n° 335 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

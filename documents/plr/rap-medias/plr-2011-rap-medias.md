@@ -3606,17 +3606,15 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p123-t199 pages=123 -->
 ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 124 |
-| Présentation des crédits et des dépenses fiscales | 126 |
-| Rappel de la présentation du programme | 130 |
-| Objectifs et indicateurs de performance | 133 |
-| Justification au premier euro | 143 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 124
+- Présentation des crédits et des dépenses fiscales — p. 126
+- Rappel de la présentation du programme — p. 130
+- Objectifs et indicateurs de performance — p. 133
+- Justification au premier euro — p. 143
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

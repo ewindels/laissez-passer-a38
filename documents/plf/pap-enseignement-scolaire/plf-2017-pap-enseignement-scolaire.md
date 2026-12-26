@@ -121,15 +121,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENSEIGNEMENT SCOLAIRE
 
-<!-- tableau id=p007-t331 pages=7 -->
 ENSEIGNEMENT SCOLAIRE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 18 |
-| Analyse des coûts | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 18
+- Analyse des coûts — p. 23
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -711,14 +709,12 @@ Les crédits relatifs aux fonctions d’état-major (cabinet du ministre, bureau
 
 ### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p029-t408 pages=29 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -2331,14 +2327,12 @@ Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’é
 
 ### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p075-t408 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 82 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 112 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 112
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -4953,14 +4947,12 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 
 ### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p153-t408 pages=153 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 159 |
-| Présentation des crédits et des dépenses fiscales | 168 |
-| Justification au premier euro | 172 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 159
+- Présentation des crédits et des dépenses fiscales — p. 168
+- Justification au premier euro — p. 172
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Vie de l'élève Programme n° 230 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -6568,14 +6560,12 @@ Les subventions attribuées aux associations en 2017 bénéficient d’une envel
 
 ### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p203-t408 pages=203 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 204 |
-| Objectifs et indicateurs de performance | 210 |
-| Présentation des crédits et des dépenses fiscales | 225 |
-| Justification au premier euro | 228 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 204
+- Objectifs et indicateurs de performance — p. 210
+- Présentation des crédits et des dépenses fiscales — p. 225
+- Justification au premier euro — p. 228
+<!-- /sommaire -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -8815,15 +8805,13 @@ La prévision de dépense pour 2017 au titre des contrôles médicaux obligatoir
 
 ### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p257-t408 pages=257 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 258 |
-| Objectifs et indicateurs de performance | 263 |
-| Présentation des crédits et des dépenses fiscales | 282 |
-| Justification au premier euro | 285 |
-| Opérateurs | 330 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 258
+- Objectifs et indicateurs de performance — p. 263
+- Présentation des crédits et des dépenses fiscales — p. 282
+- Justification au premier euro — p. 285
+- Opérateurs — p. 330
+<!-- /sommaire -->
 
 <!-- p. 258 -->
 <!-- entete-page: 258 Soutien de la politique de l'éducation nationale Programme n° 214 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -12281,14 +12269,12 @@ Le plafond d’emplois du Réseau Canopé est diminué en 2017 de 15 ETPT au tit
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p353-t408 pages=353 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 354 |
-| Objectifs et indicateurs de performance | 356 |
-| Présentation des crédits et des dépenses fiscales | 360 |
-| Justification au premier euro | 364 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 354
+- Objectifs et indicateurs de performance — p. 356
+- Présentation des crédits et des dépenses fiscales — p. 360
+- Justification au premier euro — p. 364
+<!-- /sommaire -->
 
 <!-- p. 354 -->
 <!-- entete-page: 354 Enseignement technique agricole Programme n° 143 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

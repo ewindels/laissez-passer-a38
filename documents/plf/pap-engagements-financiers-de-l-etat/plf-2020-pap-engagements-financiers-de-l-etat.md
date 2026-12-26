@@ -315,14 +315,12 @@ Indicateur : Prélèvement effectué par l'État sur le fonds d'épargne (P145)
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1079,14 +1077,12 @@ Pour 2019 les montants de dépense budgétaire seront revus lors du collectif de
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p039-t450 pages=39 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 44 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1886,14 +1882,12 @@ Aucune dotation n’a été prévue pour la prise en charge d’appels en garant
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p063-t450 pages=63 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 70 |
-| Justification au premier euro | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 70
+- Justification au premier euro — p. 78
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Épargne Programme n° 145 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2663,13 +2657,11 @@ L’objectif pour l’exercice 2019/2020 est fixé à 1 416 prêts d’accession
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p089-t450 pages=89 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 90 |
-| Présentation des crédits et des dépenses fiscales | 92 |
-| Justification au premier euro | 95 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 90
+- Présentation des crédits et des dépenses fiscales — p. 92
+- Justification au premier euro — p. 95
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Dotation du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2867,13 +2859,11 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p097-t450 pages=97 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 103 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 103
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3063,14 +3053,12 @@ Il est enfin à noter que le Luxembourg a également annoncé vouloir monter au 
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p107-t450 pages=107 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 110 |
-| Présentation des crédits et des dépenses fiscales | 112 |
-| Justification au premier euro | 115 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 110
+- Présentation des crédits et des dépenses fiscales — p. 112
+- Justification au premier euro — p. 115
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

@@ -228,16 +228,14 @@ A noter également que l’arrêté du 13 février 2012 a procédé au report su
 
 ### PÉRÉQUATION ENTRE RÉGIONS DES RESSOURCES DE LA TAXE D’APPRENTISSAGE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-<!-- tableau id=p015-t212 pages=15 -->
 PÉRÉQUATION ENTRE RÉGIONS DES RESSOURCES DE LA TAXE D’APPRENTISSAGE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 20 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 20
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -513,17 +511,15 @@ Il en ressort la répartition suivante :
 
 ### CONTRACTUALISATION POUR LE DÉVELOPPEMENT ET LA MODERNISATION DE L’APPRENTISSAGE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-<!-- tableau id=p027-t212 pages=27 -->
 CONTRACTUALISATION POUR LE DÉVELOPPEMENT ET LA MODERNISATION DE L’APPRENTISSAGE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Rappel de la présentation du programme | 32 |
-| Objectifs et indicateurs de performance | 34 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Rappel de la présentation du programme — p. 32
+- Objectifs et indicateurs de performance — p. 34
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -988,17 +984,15 @@ Ce montant a été imputé à tort sur l’action 01 en raison de problèmes tec
 
 ### INCITATIONS FINANCIÈRES EN DIRECTION DES ENTREPRISES RESPECTANT LES QUOTAS EN ALTERNANCE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-<!-- tableau id=p041-t212 pages=41 -->
 INCITATIONS FINANCIÈRES EN DIRECTION DES ENTREPRISES RESPECTANT LES QUOTAS EN ALTERNANCE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Rappel de la présentation du programme | 46 |
-| Objectifs et indicateurs de performance | 48 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Rappel de la présentation du programme — p. 46
+- Objectifs et indicateurs de performance — p. 48
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

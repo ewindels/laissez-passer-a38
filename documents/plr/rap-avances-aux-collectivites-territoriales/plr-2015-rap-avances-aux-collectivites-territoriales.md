@@ -448,16 +448,14 @@ Aucune avance n’a été octroyée au titre de l’année 2015. Aucune dépense
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p023-t367 pages=23 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

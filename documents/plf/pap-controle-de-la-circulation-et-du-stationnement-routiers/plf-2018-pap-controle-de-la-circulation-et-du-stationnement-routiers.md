@@ -314,14 +314,12 @@ Ces recettes prévisionnelles sont stables par rapport à 2017 et s’expliquent
 
 #### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Structures et dispositifs de sécurité routière Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1059,15 +1057,13 @@ Le fonctionnement et la modernisation du SNPC nécessitent en 2018 les dépenses
 
 #### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p035-t409 pages=35 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 42 |
-| Opérateurs | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 42
+- Opérateurs — p. 45
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1680,13 +1676,11 @@ Le PLF 2018 prévoit de fixer le plafond d’emplois à 41 ETPT pour permettre �
 
 #### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p053-t419 pages=53 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 54 |
-| Présentation des crédits et des dépenses fiscales | 55 |
-| Justification au premier euro | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 55
+- Justification au premier euro — p. 58
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1880,13 +1874,11 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 
 #### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p061-t409 pages=61 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 62 |
-| Présentation des crédits et des dépenses fiscales | 63 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 63
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Désendettement de l'État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

@@ -115,16 +115,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t391 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Présentation budgétaire | 14 |
-| Constatation des recettes | 15 |
-| Récapitulation des crédits et des emplois | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Présentation budgétaire — p. 14
+- Constatation des recettes — p. 15
+- Récapitulation des crédits et des emplois — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
@@ -407,14 +405,12 @@ Enfin, les autres activités sont en nette réduction de 1,5 M€ par rapport à
 
 ### ÉDITION ET DIFFUSION
 
-<!-- tableau id=p019-t404 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Édition et diffusion Programme n° 623 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1082,14 +1078,12 @@ Le tableau ci-après retrace l’ensemble des dépenses d’investissement réal
 
 ### PILOTAGE ET RESSOURCES HUMAINES
 
-<!-- tableau id=p039-t404 pages=39 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Pilotage et ressources humaines Programme n° 624 BILAN STRATÉGIQUE PLR 2019 -->

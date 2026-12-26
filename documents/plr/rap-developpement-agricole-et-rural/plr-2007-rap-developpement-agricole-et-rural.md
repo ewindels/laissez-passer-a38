@@ -228,15 +228,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### DÉVELOPPEMENT AGRICOLE ET RURAL PLURIANNUEL MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p015-t212 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Développement agricole et rural pluriannuel Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -683,15 +681,13 @@ Ils ont également permis la poursuite du développement d’une base de donnée
 
 ### INNOVATION ET PARTENARIAT MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p031-t212 pages=31 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Rappel de la présentation du programme | 37 |
-| Objectifs et indicateurs de performance | 39 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Rappel de la présentation du programme — p. 37
+- Objectifs et indicateurs de performance — p. 39
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Innovation et partenariat Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

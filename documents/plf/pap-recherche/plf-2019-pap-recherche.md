@@ -737,15 +737,13 @@ La cible de 66,6 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2020
 
 ### MINISTRE CONCERNÉE : FRÉDÉRIQUE VIDAL MINISTRE DE L’ENSEIGNEMENT SUPÉRIEUR, DE LA RECHERCHE ET DE L’INNOVATION
 
-<!-- tableau id=p027-t421 pages=27 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 63 |
-| Justification au premier euro | 67 |
-| Opérateurs | 106 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 63
+- Justification au premier euro — p. 67
+- Opérateurs — p. 106
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Formations supérieures et recherche universitaire Programme n° 150 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4314,15 +4312,13 @@ Les emplois rémunérés par l’Etat concernent les emplois de titulaires des �
 
 ### MINISTRE CONCERNÉE : FRÉDÉRIQUE VIDAL MINISTRE DE L’ENSEIGNEMENT SUPÉRIEUR, DE LA RECHERCHE ET DE L’INNOVATION
 
-<!-- tableau id=p127-t421 pages=127 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 132 |
-| Présentation des crédits et des dépenses fiscales | 142 |
-| Justification au premier euro | 147 |
-| Opérateurs | 161 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 132
+- Présentation des crédits et des dépenses fiscales — p. 142
+- Justification au premier euro — p. 147
+- Opérateurs — p. 161
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Vie étudiante Programme n° 231 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -5678,15 +5674,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : FRÉDÉRIQUE VIDAL MINISTRE DE L’ENSEIGNEMENT SUPÉRIEUR, DE LA RECHERCHE ET DE L’INNOVATION
 
-<!-- tableau id=p165-t421 pages=165 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 166 |
-| Objectifs et indicateurs de performance | 169 |
-| Présentation des crédits et des dépenses fiscales | 182 |
-| Justification au premier euro | 188 |
-| Opérateurs | 216 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 166
+- Objectifs et indicateurs de performance — p. 169
+- Présentation des crédits et des dépenses fiscales — p. 182
+- Justification au premier euro — p. 188
+- Opérateurs — p. 216
+<!-- /sommaire -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -8488,15 +8482,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : FRÉDÉRIQUE VIDAL MINISTRE DE L’ENSEIGNEMENT SUPÉRIEUR, DE LA RECHERCHE ET DE L’INNOVATION
 
-<!-- tableau id=p247-t421 pages=247 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 248 |
-| Objectifs et indicateurs de performance | 251 |
-| Présentation des crédits et des dépenses fiscales | 258 |
-| Justification au premier euro | 261 |
-| Opérateurs | 271 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 248
+- Objectifs et indicateurs de performance — p. 251
+- Présentation des crédits et des dépenses fiscales — p. 258
+- Justification au premier euro — p. 261
+- Opérateurs — p. 271
+<!-- /sommaire -->
 
 <!-- p. 248 -->
 <!-- entete-page: 248 Recherche spatiale Programme n° 193 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -9476,15 +9468,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : FRANÇOIS DE RUGY, MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
-<!-- tableau id=p275-t421 pages=275 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 276 |
-| Objectifs et indicateurs de performance | 280 |
-| Présentation des crédits et des dépenses fiscales | 291 |
-| Justification au premier euro | 299 |
-| Opérateurs | 320 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 276
+- Objectifs et indicateurs de performance — p. 280
+- Présentation des crédits et des dépenses fiscales — p. 291
+- Justification au premier euro — p. 299
+- Opérateurs — p. 320
+<!-- /sommaire -->
 
 <!-- p. 276 -->
 <!-- entete-page: 276 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -11264,15 +11254,13 @@ Le plafond d’emplois 2019 de l’IRSN tient compte d’un transfert de 3 ETPT 
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p327-t409 pages=327 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 328 |
-| Objectifs et indicateurs de performance | 332 |
-| Présentation des crédits et des dépenses fiscales | 339 |
-| Justification au premier euro | 344 |
-| Opérateurs | 362 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 328
+- Objectifs et indicateurs de performance — p. 332
+- Présentation des crédits et des dépenses fiscales — p. 339
+- Justification au premier euro — p. 344
+- Opérateurs — p. 362
+<!-- /sommaire -->
 
 <!-- p. 328 -->
 <!-- entete-page: 328 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -12770,14 +12758,12 @@ Concernant les contrats aidés, le chiffre indiqué correspond à des ETPT. Les 
 
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
-<!-- tableau id=p373-t409 pages=373 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 374 |
-| Objectifs et indicateurs de performance | 375 |
-| Présentation des crédits et des dépenses fiscales | 376 |
-| Justification au premier euro | 379 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 374
+- Objectifs et indicateurs de performance — p. 375
+- Présentation des crédits et des dépenses fiscales — p. 376
+- Justification au premier euro — p. 379
+<!-- /sommaire -->
 
 <!-- p. 374 -->
 <!-- entete-page: 374 Recherche duale (civile et militaire) Programme n° 191 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -13316,15 +13302,13 @@ Les autres orientations principales des recherches duales hors NRBC-E porteront 
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p389-t409 pages=389 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 390 |
-| Objectifs et indicateurs de performance | 393 |
-| Présentation des crédits et des dépenses fiscales | 396 |
-| Justification au premier euro | 399 |
-| Opérateurs | 410 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 390
+- Objectifs et indicateurs de performance — p. 393
+- Présentation des crédits et des dépenses fiscales — p. 396
+- Justification au premier euro — p. 399
+- Opérateurs — p. 410
+<!-- /sommaire -->
 
 <!-- p. 390 -->
 <!-- entete-page: 390 Recherche culturelle et culture scientifique Programme n° 186 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -14086,15 +14070,13 @@ Le plafond des emplois rémunérés par l'opérateur s'établit à 1036 ETPT au 
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p415-t409 pages=415 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 416 |
-| Objectifs et indicateurs de performance | 419 |
-| Présentation des crédits et des dépenses fiscales | 422 |
-| Justification au premier euro | 426 |
-| Opérateurs | 437 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 416
+- Objectifs et indicateurs de performance — p. 419
+- Présentation des crédits et des dépenses fiscales — p. 422
+- Justification au premier euro — p. 426
+- Opérateurs — p. 437
+<!-- /sommaire -->
 
 <!-- p. 416 -->
 <!-- entete-page: 416 Enseignement supérieur et recherche agricoles Programme n° 142 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

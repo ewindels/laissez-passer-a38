@@ -99,15 +99,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### CULTURE
 
-<!-- tableau id=p007-t174 pages=7 -->
 CULTURE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Indicateurs principaux de la mission | 14 |
-| Récapitulation des crédits | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Indicateurs principaux de la mission — p. 14
+- Récapitulation des crédits — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Culture Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->

@@ -226,16 +226,14 @@ Les recettes 2015 du compte s’élèvent à 375,2 M€.
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t369 pages=13 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Électrification rurale Programme n° 793 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -884,16 +882,14 @@ Les demandes d’aides doivent faire l’objet d’un dossier établi par l’au
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p031-t390 pages=31 -->
 MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 35 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2015 -->

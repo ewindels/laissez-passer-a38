@@ -1525,15 +1525,13 @@ Les crédits déversés par le programme « Entretien des bâtiments de l’Éta
 
 ### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANCOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p055-t225 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Présentation du programme et des actions | 61 |
-| Objectifs et indicateurs de performance | 67 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Présentation du programme et des actions — p. 61
+- Objectifs et indicateurs de performance — p. 67
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Interventions territoriales de l’État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

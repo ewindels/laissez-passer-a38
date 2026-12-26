@@ -279,17 +279,15 @@ Mode de calcul de l’indicateur : Compilation des données issues des informati
 
 ### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-<!-- tableau id=p015-t331 pages=15 -->
 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 32 |
-| Opérateurs | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 32
+- Opérateurs — p. 52
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2516,16 +2514,14 @@ Le plafond d’emplois (147 ETPT contre 149 ETPT en 2017) a été respecté en 2
 
 ### PROTECTION MALADIE
 
-<!-- tableau id=p071-t331 pages=71 -->
 PROTECTION MALADIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 78 |
-| Justification au premier euro | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 78
+- Justification au premier euro — p. 83
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

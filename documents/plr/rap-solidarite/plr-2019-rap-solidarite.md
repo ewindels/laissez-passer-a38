@@ -468,15 +468,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 37 |
-| Opérateurs | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 37
+- Opérateurs — p. 64
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2368,14 +2366,12 @@ La sous-exécution du plafond d’emplois résulte notamment de vacances de post
 
 ### HANDICAP ET DÉPENDANCE
 
-<!-- tableau id=p069-t404 pages=69 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Justification au premier euro | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Justification au premier euro — p. 88
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Handicap et dépendance Programme n° 157 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3417,14 +3413,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
-<!-- tableau id=p101-t404 pages=101 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 111 |
-| Justification au premier euro | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 111
+- Justification au premier euro — p. 116
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Égalité entre les femmes et les hommes Programme n° 137 BILAN STRATÉGIQUE PLR 2019 -->
@@ -4434,15 +4428,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
-<!-- tableau id=p129-t414 pages=129 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 130 |
-| Objectifs et indicateurs de performance | 132 |
-| Présentation des crédits | 140 |
-| Justification au premier euro | 148 |
-| Opérateurs | 187 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 130
+- Objectifs et indicateurs de performance — p. 132
+- Présentation des crédits — p. 140
+- Justification au premier euro — p. 148
+- Opérateurs — p. 187
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 BILAN STRATÉGIQUE PLR 2019 -->

@@ -4515,17 +4515,15 @@ Il est à noter que, compte tenu des critères retenus pour la CAC, une  écritu
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p119-t357 pages=119 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 123 |
-| Présentation des crédits et des dépenses fiscales | 127 |
-| Justification au premier euro | 134 |
-| Analyse des coûts du programme et des actions | 152 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 123
+- Présentation des crédits et des dépenses fiscales — p. 127
+- Justification au premier euro — p. 134
+- Analyse des coûts du programme et des actions — p. 152
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -5991,17 +5989,15 @@ L’écart entre coûts directs et dépenses directes apparaît peu significatif
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p155-t357 pages=155 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 159 |
-| Présentation des crédits et des dépenses fiscales | 166 |
-| Justification au premier euro | 173 |
-| Analyse des coûts du programme et des actions | 188 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 159
+- Présentation des crédits et des dépenses fiscales — p. 166
+- Justification au premier euro — p. 173
+- Analyse des coûts du programme et des actions — p. 188
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -7496,16 +7492,14 @@ Les charges calculées entrant dans la composition des coûts directs contribuen
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p193-t369 pages=193 -->
 MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 195 |
-| Présentation des crédits et des dépenses fiscales | 197 |
-| Justification au premier euro | 199 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 195
+- Présentation des crédits et des dépenses fiscales — p. 197
+- Justification au premier euro — p. 199
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Projets industriels Programme n° 405 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -7948,16 +7942,14 @@ Cf. explication supra/Dépenses d’intervention.
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p205-t369 pages=205 -->
 MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 206 |
-| Objectifs et indicateurs de performance | 208 |
-| Présentation des crédits et des dépenses fiscales | 211 |
-| Justification au premier euro | 214 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 206
+- Objectifs et indicateurs de performance — p. 208
+- Présentation des crédits et des dépenses fiscales — p. 211
+- Justification au premier euro — p. 214
+<!-- /sommaire -->
 
 <!-- p. 206 -->
 <!-- entete-page: 206 Innovation Programme n° 406 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -8561,16 +8553,14 @@ L’écart de -44,9 M€ constaté entre la LFI et l’exécution s’explique p
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p223-t369 pages=223 -->
 MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 224 |
-| Objectifs et indicateurs de performance | 225 |
-| Présentation des crédits et des dépenses fiscales | 227 |
-| Justification au premier euro | 229 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 224
+- Objectifs et indicateurs de performance — p. 225
+- Présentation des crédits et des dépenses fiscales — p. 227
+- Justification au premier euro — p. 229
+<!-- /sommaire -->
 
 <!-- p. 224 -->
 <!-- entete-page: 224 Économie numérique Programme n° 407 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

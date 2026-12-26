@@ -228,14 +228,12 @@ L’arrêté du 13 novembre 2012 portant ouverture de crédits du ministre dél�
 
 ### EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉE : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p015-t420 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -747,14 +745,12 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 
 ### MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS MINISTRE CONCERNÉE : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p029-t420 pages=29 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 31 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 31
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 36
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

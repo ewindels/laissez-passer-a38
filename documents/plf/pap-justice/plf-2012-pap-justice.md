@@ -9636,17 +9636,15 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : MICHEL MERCIER, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS
 
-<!-- tableau id=p283-t212 pages=283 -->
 CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : MICHEL MERCIER, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 284 |
-| Présentation des crédits et des dépenses fiscales | 285 |
-| Présentation du programme et des actions | 287 |
-| Objectifs et indicateurs de performance | 290 |
-| Justification au premier euro | 292 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 284
+- Présentation des crédits et des dépenses fiscales — p. 285
+- Présentation du programme et des actions — p. 287
+- Objectifs et indicateurs de performance — p. 290
+- Justification au premier euro — p. 292
+<!-- /sommaire -->
 
 <!-- p. 284 -->
 <!-- entete-page: 284 Conseil supérieur de la magistrature Programme n° 335 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

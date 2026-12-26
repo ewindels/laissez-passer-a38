@@ -339,17 +339,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 #### PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-<!-- tableau id=p015-t382 pages=15 -->
 PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 35 |
-| Analyse des coûts du programme et des actions | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 35
+- Analyse des coûts du programme et des actions — p. 57
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1578,17 +1576,15 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 
 #### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-<!-- tableau id=p061-t382 pages=61 -->
 AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 74 |
-| Analyse des coûts du programme et des actions | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 74
+- Analyse des coûts du programme et des actions — p. 80
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Aide à l’accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -6365,16 +6361,14 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES DE L’ÉGALITÉ DES TERRITOIRES, DU LOGEMENT ET DE LA VILLE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-<!-- tableau id=p213-t382 pages=213 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L’ÉGALITÉ DES TERRITOIRES, DU LOGEMENT ET DE LA VILLE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 214 |
-| Présentation des crédits et des dépenses fiscales | 215 |
-| Justification au premier euro | 219 |
-| Analyse des coûts du programme et des actions | 223 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 214
+- Présentation des crédits et des dépenses fiscales — p. 215
+- Justification au premier euro — p. 219
+- Analyse des coûts du programme et des actions — p. 223
+<!-- /sommaire -->
 
 <!-- p. 214 -->
 <!-- entete-page: 214 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

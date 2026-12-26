@@ -214,15 +214,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p011-t224 pages=11 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 12 |
-| Présentation des crédits et des dépenses fiscales | 14 |
-| Rappel de la présentation du programme | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 12
+- Présentation des crédits et des dépenses fiscales — p. 14
+- Rappel de la présentation du programme — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -1616,15 +1614,13 @@ L’architecture du programme SPPE a évolué suite à la fusion, en 2007, des p
 
 ### RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p057-t224 pages=57 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Rappel de la présentation du programme | 65 |
-| Objectifs et indicateurs de performance | 67 |
-| Justification au premier euro | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Rappel de la présentation du programme — p. 65
+- Objectifs et indicateurs de performance — p. 67
+- Justification au premier euro — p. 71
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Régime de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

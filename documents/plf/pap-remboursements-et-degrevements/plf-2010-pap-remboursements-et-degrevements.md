@@ -132,15 +132,13 @@ Récapitulation des crédits 8
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p011-t237 pages=11 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 12 |
-| Présentation des crédits et des dépenses fiscales | 13 |
-| Présentation du programme et des actions | 16 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 12
+- Présentation des crédits et des dépenses fiscales — p. 13
+- Présentation du programme et des actions — p. 16
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -786,15 +784,13 @@ Les dégrèvements, remboursements et rectifications suite à erreur d’imputat
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p037-t237 pages=37 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Présentation du programme et des actions | 42 |
-| Objectifs et indicateurs de performance | 49 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Présentation du programme et des actions — p. 42
+- Objectifs et indicateurs de performance — p. 49
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

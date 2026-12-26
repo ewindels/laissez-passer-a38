@@ -294,17 +294,15 @@ Au total, les recettes s’élèvent à 3 221,8 M€.
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p015-t224 pages=15 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 23 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 23
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -1124,17 +1122,15 @@ Le résultat avant impôt est à l’équilibre à 0,1 M€.
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p041-t224 pages=41 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Rappel de la présentation du programme | 48 |
-| Objectifs et indicateurs de performance | 50 |
-| Justification au premier euro | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Rappel de la présentation du programme — p. 48
+- Objectifs et indicateurs de performance — p. 50
+- Justification au premier euro — p. 57
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -2015,17 +2011,15 @@ Les comptes sociaux ne seront arrêtés qu'en juin 2012. En voici la version pro
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p067-t224 pages=67 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 68 |
-| Présentation des crédits et des dépenses fiscales | 70 |
-| Rappel de la présentation du programme | 75 |
-| Objectifs et indicateurs de performance | 77 |
-| Justification au premier euro | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 70
+- Rappel de la présentation du programme — p. 75
+- Objectifs et indicateurs de performance — p. 77
+- Justification au premier euro — p. 83
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -2845,16 +2839,14 @@ BILAN
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p091-t224 pages=91 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Présentation des crédits et des dépenses fiscales | 93 |
-| Rappel de la présentation du programme | 97 |
-| Justification au premier euro | 99 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Présentation des crédits et des dépenses fiscales — p. 93
+- Rappel de la présentation du programme — p. 97
+- Justification au premier euro — p. 99
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -3437,17 +3429,15 @@ Amortissement / écarts d'acquisition, intérêts minoritaires, autres (0,5) (0,
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p109-t224 pages=109 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 110 |
-| Présentation des crédits et des dépenses fiscales | 112 |
-| Rappel de la présentation du programme | 117 |
-| Objectifs et indicateurs de performance | 119 |
-| Justification au premier euro | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 110
+- Présentation des crédits et des dépenses fiscales — p. 112
+- Rappel de la présentation du programme — p. 117
+- Objectifs et indicateurs de performance — p. 119
+- Justification au premier euro — p. 123
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

@@ -426,17 +426,15 @@ Le programme 204 comprend 478 M€ de dépenses directes et 489 M€ de coûts d
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p019-t357 pages=19 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 43 |
-| Opérateurs | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 43
+- Opérateurs — p. 66
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3661,16 +3659,14 @@ Le plafond d’autorisations d’emplois votés en LFI 2015 était de 392 ETPT. 
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p099-t357 pages=99 -->
 MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 105 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 105
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

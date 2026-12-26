@@ -3593,15 +3593,13 @@ Comparés aux crédits inscrits en LFI 2012 après ventilation, les crédits fig
 
 ### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p093-t383 pages=93 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 96 |
-| Présentation des crédits et des dépenses fiscales | 114 |
-| Justification au premier euro | 117 |
-| Analyse des coûts du programme et des actions | 140 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 96
+- Présentation des crédits et des dépenses fiscales — p. 114
+- Justification au premier euro — p. 117
+- Analyse des coûts du programme et des actions — p. 140
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -5480,15 +5478,13 @@ S'agissant de l'action 09 « Défenseur des droits », l’écart après ventila
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p143-t383 pages=143 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 146 |
-| Présentation des crédits et des dépenses fiscales | 149 |
-| Justification au premier euro | 152 |
-| Analyse des coûts du programme et des actions | 165 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 146
+- Présentation des crédits et des dépenses fiscales — p. 149
+- Justification au premier euro — p. 152
+- Analyse des coûts du programme et des actions — p. 165
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

@@ -194,17 +194,15 @@ Le déséquilibre entre recettes et dépenses, soit 5,00 M€, résulte de l’o
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p013-t212 pages=13 -->
 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -554,17 +552,15 @@ Les crédits de l’action 2  permettent de couvrir les frais de logistique inh�
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p029-t212 pages=29 -->
 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Présentation du programme et des actions | 34 |
-| Objectifs et indicateurs de performance | 38 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Présentation du programme et des actions — p. 34
+- Objectifs et indicateurs de performance — p. 38
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

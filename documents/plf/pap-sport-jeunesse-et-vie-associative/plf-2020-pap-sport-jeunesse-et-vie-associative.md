@@ -437,15 +437,13 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 
 ### MINISTRE CONCERNÉE : ROXANA MARACINEANU, MINISTRE DES SPORTS
 
-<!-- tableau id=p023-t450 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 25 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 55 |
-| Opérateurs | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 25
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 55
+- Opérateurs — p. 87
+<!-- /sommaire -->
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 25 -->
@@ -3025,15 +3023,13 @@ Le plafond d’emploi du MNS est fixé à 23 ETPT en 2020 contre 22 en 2019, soi
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
-<!-- tableau id=p095-t450 pages=95 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 97 |
-| Objectifs et indicateurs de performance | 103 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 115 |
-| Opérateurs | 129 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 97
+- Objectifs et indicateurs de performance — p. 103
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 115
+- Opérateurs — p. 129
+<!-- /sommaire -->
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Jeunesse et vie associative Programme n° 163 97 -->
@@ -4045,15 +4041,13 @@ Au total, l’ASC disposera en 2020 de 91,5 ETPT se décomposant en 54 ETPT sous
 
 ### MINISTRE CONCERNÉE : ROXANA MARACINEANU, MINISTRE DES SPORTS
 
-<!-- tableau id=p131-t450 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 133 |
-| Objectifs et indicateurs de performance | 135 |
-| Présentation des crédits et des dépenses fiscales | 137 |
-| Justification au premier euro | 141 |
-| Opérateurs | 149 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 133
+- Objectifs et indicateurs de performance — p. 135
+- Présentation des crédits et des dépenses fiscales — p. 137
+- Justification au premier euro — p. 141
+- Opérateurs — p. 149
+<!-- /sommaire -->
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Jeux olympiques et paralympiques 2024 Programme n° 350 133 -->

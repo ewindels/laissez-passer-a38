@@ -228,17 +228,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p015-t198 pages=15 -->
 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 21 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 21
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -686,17 +684,15 @@ Ces crédits ont financé les frais de logistique inhérents à la gestion et à
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p031-t198 pages=31 -->
 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Rappel de la présentation du programme | 38 |
-| Objectifs et indicateurs de performance | 40 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Rappel de la présentation du programme — p. 38
+- Objectifs et indicateurs de performance — p. 40
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

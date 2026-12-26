@@ -101,16 +101,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ##### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la deuxième année de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 10 |
-| Recettes constatées | 11 |
-| Récapitulation des crédits et des emplois | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 10
+- Recettes constatées — p. 11
+- Récapitulation des crédits et des emplois — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
@@ -457,17 +455,15 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### EDITION ET DIFFUSION MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p019-t370 pages=19 -->
 EDITION ET DIFFUSION MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 33 |
-| Analyse des coûts du programme et des actions | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 33
+- Analyse des coûts du programme et des actions — p. 43
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Edition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1440,17 +1436,15 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ##### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p047-t370 pages=47 -->
 PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 50 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Justification au premier euro | 59 |
-| Analyse des coûts du programme et des actions | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Justification au premier euro — p. 59
+- Analyse des coûts du programme et des actions — p. 70
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Pilotage et activités de développement des publications Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

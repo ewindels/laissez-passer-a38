@@ -101,15 +101,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### OUTRE-MER
 
-<!-- tableau id=p007-t331 pages=7 -->
 OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Outre-mer Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -376,15 +374,13 @@ Le modèle de déversement du PLF 2017 ne connaissant aucune modification de maq
 
 ### MINISTRE CONCERNÉE : ERICKA BAREIGTS, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 31 |
-| Opérateurs | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 31
+- Opérateurs — p. 51
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Emploi outre-mer Programme n° 138 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1829,14 +1825,12 @@ L’augmentation du nombre d’emplois rémunérés par les « autres collectivi
 
 ### MINISTRE CONCERNÉE : ERICKA BAREIGTS, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p061-t396 pages=61 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Conditions de vie outre-mer Programme n° 123 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

@@ -108,15 +108,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-<!-- tableau id=p007-t331 pages=7 -->
 AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -383,15 +381,13 @@ Les déversements en provenance de la mission « Gestion des finances publiques 
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p017-t408 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 34 |
-| Opérateurs | 54 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 34
+- Opérateurs — p. 54
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Économie et développement durable de l'agriculture et des territoires Programme n° 154 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2590,15 +2586,13 @@ Le plafond d'emplois de l'ODEADOM est fixé à 41 ETPT pour 2016.
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p075-t408 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 78 |
-| Présentation des crédits et des dépenses fiscales | 82 |
-| Justification au premier euro | 87 |
-| Opérateurs | 96 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 78
+- Présentation des crédits et des dépenses fiscales — p. 82
+- Justification au premier euro — p. 87
+- Opérateurs — p. 96
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Forêt Programme n° 149 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3624,15 +3618,13 @@ Le plafond d’emplois 2016 s’établit à 8 762 ETPT et est associé à un sch
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p105-t408 pages=105 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 115 |
-| Justification au premier euro | 119 |
-| Opérateurs | 142 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 115
+- Justification au premier euro — p. 119
+- Opérateurs — p. 142
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -5136,15 +5128,13 @@ Pour le PLF 2016, 70 ETPT hors plafond sont prévus. Ces emplois hors plafond de
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p149-t408 pages=149 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 152 |
-| Présentation des crédits et des dépenses fiscales | 159 |
-| Justification au premier euro | 162 |
-| Opérateurs | 187 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 159
+- Justification au premier euro — p. 162
+- Opérateurs — p. 187
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

@@ -433,17 +433,15 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 #### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p019-t369 pages=19 -->
 MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 39 |
-| Analyse des coûts du programme et des actions | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 39
+- Analyse des coûts du programme et des actions — p. 58
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -1608,17 +1606,15 @@ L’écart entre les coûts directs et les dépenses directes en 2014 apparaît 
 
 #### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p061-t369 pages=61 -->
 MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 65 |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Justification au premier euro | 74 |
-| Analyse des coûts du programme et des actions | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 65
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 74
+- Analyse des coûts du programme et des actions — p. 81
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -6734,16 +6730,14 @@ La diminution du montant des coûts directs entre 2013 et 2014 suit en grande pa
 
 #### MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-<!-- tableau id=p213-t369 pages=213 -->
 MINISTRE CONCERNÉE : SYLVIA PINEL, MINISTRE DU LOGEMENT, DE L’ÉGALITÉ DES TERRITOIRES ET DE LA RURALITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 214 |
-| Présentation des crédits et des dépenses fiscales | 215 |
-| Justification au premier euro | 219 |
-| Analyse des coûts du programme et des actions | 224 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 214
+- Présentation des crédits et des dépenses fiscales — p. 215
+- Justification au premier euro — p. 219
+- Analyse des coûts du programme et des actions — p. 224
+<!-- /sommaire -->
 
 <!-- p. 214 -->
 <!-- entete-page: 214 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

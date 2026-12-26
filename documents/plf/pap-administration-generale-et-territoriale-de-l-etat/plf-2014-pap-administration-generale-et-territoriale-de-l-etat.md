@@ -1686,17 +1686,15 @@ Le montant total des crédits du programme « Administration territoriale », ap
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p053-t370 pages=53 -->
 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 54 |
-| Objectifs et indicateurs de performance | 56 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Justification au premier euro | 62 |
-| Analyse des coûts du programme et des actions | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 54
+- Objectifs et indicateurs de performance — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Justification au premier euro — p. 62
+- Analyse des coûts du programme et des actions — p. 75
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Vie politique, cultuelle et associative Programme n° 232 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

@@ -192,16 +192,14 @@ c) les « recettes diverses et accidentelles » comportent notamment les pénali
 
 ### PÉRÉQUATION ENTRE RÉGIONS DES RESSOURCES DE LA TAXE D’APPRENTISSAGE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-<!-- tableau id=p013-t212 pages=13 -->
 PÉRÉQUATION ENTRE RÉGIONS DES RESSOURCES DE LA TAXE D’APPRENTISSAGE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -452,17 +450,15 @@ Il est prévu une dépense pour 2012 d’un montant de 200 M€ en AE = CP.
 
 ### CONTRACTUALISATION POUR LE DÉVELOPPEMENT ET LA MODERNISATION DE L’APPRENTISSAGE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-<!-- tableau id=p025-t212 pages=25 -->
 CONTRACTUALISATION POUR LE DÉVELOPPEMENT ET LA MODERNISATION DE L’APPRENTISSAGE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Présentation du programme et des actions | 30 |
-| Objectifs et indicateurs de performance | 33 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Présentation du programme et des actions — p. 30
+- Objectifs et indicateurs de performance — p. 33
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -833,17 +829,15 @@ De 3 à 4 CFA d’intérêt national devraient ainsi être financés en 2012, po
 
 ### INCITATIONS FINANCIÈRES EN DIRECTION DES ENTREPRISES RESPECTANT LES QUOTAS EN ALTERNANCE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-<!-- tableau id=p039-t212 pages=39 -->
 INCITATIONS FINANCIÈRES EN DIRECTION DES ENTREPRISES RESPECTANT LES QUOTAS EN ALTERNANCE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Présentation du programme et des actions | 45 |
-| Objectifs et indicateurs de performance | 48 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Présentation du programme et des actions — p. 45
+- Objectifs et indicateurs de performance — p. 48
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

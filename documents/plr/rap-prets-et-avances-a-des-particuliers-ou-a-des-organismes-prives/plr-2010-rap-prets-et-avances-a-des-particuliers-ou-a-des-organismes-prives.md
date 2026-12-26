@@ -279,17 +279,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p015-t210 pages=15 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Rappel de la présentation du programme | 21 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Rappel de la présentation du programme — p. 21
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -703,17 +701,15 @@ En 2010, 20 agents ont bénéficié du dispositif.
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p031-t198 pages=31 -->
 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Rappel de la présentation du programme | 37 |
-| Objectifs et indicateurs de performance | 39 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Rappel de la présentation du programme — p. 37
+- Objectifs et indicateurs de performance — p. 39
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1055,17 +1051,15 @@ Au cours de l’exercice, un retrait d’AE antérieures à 2010 de 2,51 M€ a 
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p045-t198 pages=45 -->
 PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Rappel de la présentation du programme | 51 |
-| Objectifs et indicateurs de performance | 53 |
-| Justification au premier euro | 54 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Rappel de la présentation du programme — p. 51
+- Objectifs et indicateurs de performance — p. 53
+- Justification au premier euro — p. 54
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1425,16 +1419,14 @@ Quatre nouveaux dossiers sont actuellement en cours d'instruction.
 
 ### PRÊTS AUX PETITES ET MOYENNES ENTREPRISES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p059-t198 pages=59 -->
 PRÊTS AUX PETITES ET MOYENNES ENTREPRISES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Rappel de la présentation du programme | 64 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Rappel de la présentation du programme — p. 64
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Prêts aux petites et moyennes entreprises Programme n° 864 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

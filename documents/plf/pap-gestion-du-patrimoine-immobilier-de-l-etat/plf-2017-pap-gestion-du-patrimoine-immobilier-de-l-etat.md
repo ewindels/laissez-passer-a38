@@ -290,13 +290,11 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p017-t422 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -495,14 +493,12 @@ Contribution au désendettement de l'État
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p025-t422 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Opérations immobilières nationales et des administrations centrales Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -946,14 +942,12 @@ Les crédits de cette action sont majoritairement inscrits en investissement (66
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p039-t422 pages=39 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 46
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Opérations immobilières déconcentrées Programme n° 724 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

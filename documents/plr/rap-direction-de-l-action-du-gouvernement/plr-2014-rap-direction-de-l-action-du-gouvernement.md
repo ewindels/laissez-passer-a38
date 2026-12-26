@@ -3722,17 +3722,15 @@ Les  dotations aux amortissements comptabilisées en 2014 représentent 9,2 M€
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p095-t357 pages=95 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 116 |
-| Justification au premier euro | 122 |
-| Analyse des coûts du programme et des actions | 142 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 116
+- Justification au premier euro — p. 122
+- Analyse des coûts du programme et des actions — p. 142
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -5788,17 +5786,15 @@ Le rattachement des charges à l’exercice : Les charges à payer 2014, qui s�
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p147-t357 pages=147 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 148 |
-| Objectifs et indicateurs de performance | 149 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Justification au premier euro | 158 |
-| Analyse des coûts du programme et des actions | 178 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 148
+- Objectifs et indicateurs de performance — p. 149
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Justification au premier euro — p. 158
+- Analyse des coûts du programme et des actions — p. 178
+<!-- /sommaire -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Moyens mutualisés des administrations déconcentrées Programme n° 333 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -7438,16 +7434,14 @@ Les événements patrimoniaux sans impact immédiat en caisse, ne sont retracés
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p183-t357 pages=183 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 184 |
-| Objectifs et indicateurs de performance | 185 |
-| Présentation des crédits et des dépenses fiscales | 186 |
-| Justification au premier euro | 189 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 184
+- Objectifs et indicateurs de performance — p. 185
+- Présentation des crédits et des dépenses fiscales — p. 186
+- Justification au premier euro — p. 189
+<!-- /sommaire -->
 
 <!-- p. 184 -->
 <!-- entete-page: 184 Transition numérique de l'État et modernisation de l'action publique Programme n° 401 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

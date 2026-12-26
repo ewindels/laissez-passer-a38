@@ -105,15 +105,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 10 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -551,17 +549,15 @@ Le programme 216 comprend :
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p021-t357 pages=21 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 39 |
-| Opérateurs | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 39
+- Opérateurs — p. 58
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2509,16 +2505,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p065-t357 pages=65 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 66 |
-| Objectifs et indicateurs de performance | 68 |
-| Présentation des crédits et des dépenses fiscales | 72 |
-| Justification au premier euro | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 66
+- Objectifs et indicateurs de performance — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Justification au premier euro — p. 76
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3617,17 +3611,15 @@ L’écart entre la consommation et les crédits inscrits en loi de finances ini
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p093-t357 pages=93 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 94 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 113 |
-| Opérateurs | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 94
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 113
+- Opérateurs — p. 137
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Conduite et pilotage des politiques de l'intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

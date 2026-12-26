@@ -171,14 +171,12 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p011-t409 pages=11 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 12 |
-| Objectifs et indicateurs de performance | 14 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 12
+- Objectifs et indicateurs de performance — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -893,14 +891,12 @@ Cette sous-action retrace les dégrèvements de PAS suite à contentieux avant �
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p033-t409 pages=33 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

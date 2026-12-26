@@ -245,16 +245,14 @@ L’exercice 2013 confirme la tendance, observée depuis 2009, de changements de
 
 ### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t382 pages=13 -->
 RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -940,17 +938,15 @@ Les dépenses au titre du congé de fin d’activité (CFA) ont été supérieur
 
 ### RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p029-t382 pages=29 -->
 RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 31 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 37 |
-| Opérateurs | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 31
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 37
+- Opérateurs — p. 43
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1665,16 +1661,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p049-t382 pages=49 -->
 RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 51 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 51
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

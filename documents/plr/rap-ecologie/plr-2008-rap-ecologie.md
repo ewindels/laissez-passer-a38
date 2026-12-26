@@ -4830,17 +4830,15 @@ L’identification des coûts complets par action a été réalisée sur la base
 
 #### PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ETAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p139-t211 pages=139 -->
 PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ETAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 140 |
-| Présentation des crédits et des dépenses fiscales | 141 |
-| Rappel de la présentation du programme | 145 |
-| Objectifs et indicateurs de performance | 147 |
-| Justification au premier euro | 149 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 140
+- Présentation des crédits et des dépenses fiscales — p. 141
+- Rappel de la présentation du programme — p. 145
+- Objectifs et indicateurs de performance — p. 147
+- Justification au premier euro — p. 149
+<!-- /sommaire -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Passifs financiers ferroviaires Programme n° 173 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

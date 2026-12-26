@@ -362,15 +362,13 @@ Indicateur P161.1.1 : Efficacité du dispositif de protection des forêts pendan
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 38 |
-| Opérateurs | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 38
+- Opérateurs — p. 67
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2622,14 +2620,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p075-t409 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 81 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 103 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 81
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 103
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4752,14 +4748,12 @@ Cette action ne comprend que des dépenses de personnels (cf explications supra)
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p129-t409 pages=129 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 130 |
-| Objectifs et indicateurs de performance | 134 |
-| Présentation des crédits et des dépenses fiscales | 138 |
-| Justification au premier euro | 141 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 130
+- Objectifs et indicateurs de performance — p. 134
+- Présentation des crédits et des dépenses fiscales — p. 138
+- Justification au premier euro — p. 141
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -5385,15 +5379,13 @@ Toutes les dépenses relatives au « permis de conduire à un euro » relèvent 
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p153-t409 pages=153 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 158 |
-| Présentation des crédits et des dépenses fiscales | 164 |
-| Justification au premier euro | 168 |
-| Opérateurs | 194 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 158
+- Présentation des crédits et des dépenses fiscales — p. 164
+- Justification au premier euro — p. 168
+- Opérateurs — p. 194
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

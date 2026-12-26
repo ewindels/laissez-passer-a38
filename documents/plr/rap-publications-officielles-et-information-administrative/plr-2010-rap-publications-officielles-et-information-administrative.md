@@ -88,16 +88,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t174 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la deuxième année de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 10 |
-| Recettes constatées | 11 |
-| Récapitulation des crédits et des emplois | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 10
+- Recettes constatées — p. 11
+- Récapitulation des crédits et des emplois — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
@@ -533,15 +531,13 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### EDITION ET DIFFUSION MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p021-t212 pages=21 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Rappel de la présentation du programme | 29 |
-| Objectifs et indicateurs de performance | 31 |
-| Justification au premier euro | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Rappel de la présentation du programme — p. 29
+- Objectifs et indicateurs de performance — p. 31
+- Justification au premier euro — p. 36
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Edition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1440,15 +1436,13 @@ Total 10 834 893,44
 
 ### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p047-t212 pages=47 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Rappel de la présentation du programme | 55 |
-| Objectifs et indicateurs de performance | 57 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Rappel de la présentation du programme — p. 55
+- Objectifs et indicateurs de performance — p. 57
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Pilotage et activités de développement des publications Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

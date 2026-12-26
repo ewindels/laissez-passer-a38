@@ -321,14 +321,12 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 
 ### MINISTRE CONCERNÉ : FRANCK RIESTER, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 19 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 19
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Presse et médias Programme n° 180 19 -->
@@ -1310,15 +1308,13 @@ Le niveau de dotation prévu en 2020, en reconduction par rapport à 2019, perme
 
 ### MINISTRE CONCERNÉ : FRANCK RIESTER, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p049-t450 pages=49 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 51 |
-| Objectifs et indicateurs de performance | 55 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 66 |
-| Opérateurs | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 51
+- Objectifs et indicateurs de performance — p. 55
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 66
+- Opérateurs — p. 82
+<!-- /sommaire -->
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Livre et industries culturelles Programme n° 334 51 -->

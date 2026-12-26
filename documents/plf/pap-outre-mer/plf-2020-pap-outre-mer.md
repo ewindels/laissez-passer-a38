@@ -366,15 +366,13 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 30 |
-| Opérateurs | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 30
+- Opérateurs — p. 58
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Emploi outre-mer Programme n° 138 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1889,14 +1887,12 @@ Dans la continuité du PLF 2019, le schéma d'emploi de LADOM est fixé en PLF 2
 
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p061-t450 pages=61 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 64 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

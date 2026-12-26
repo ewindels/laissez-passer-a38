@@ -458,15 +458,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits | 25 |
-| Justification au premier euro | 31 |
-| Opérateurs | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits — p. 25
+- Justification au premier euro — p. 31
+- Opérateurs — p. 60
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3328,15 +3326,13 @@ L'exécution des emplois sous plafond s'établit à 99,5 % en 2019. Le nombre d'
 
 ### PRÉPARATION ET EMPLOI DES FORCES
 
-<!-- tableau id=p085-t404 pages=85 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 88 |
-| Présentation des crédits et des dépenses fiscales | 103 |
-| Justification au premier euro | 114 |
-| Opérateurs | 183 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 103
+- Justification au premier euro — p. 114
+- Opérateurs — p. 183
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Préparation et emploi des forces Programme n° 178 BILAN STRATÉGIQUE PLR 2019 -->
@@ -7508,15 +7504,13 @@ Depuis l'été 2018, l'école navale met en œuvre un ensemble de leviers lui pe
 
 ### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
-<!-- tableau id=p189-t404 pages=189 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 190 |
-| Objectifs et indicateurs de performance | 193 |
-| Présentation des crédits et des dépenses fiscales | 201 |
-| Justification au premier euro | 223 |
-| Opérateurs | 325 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 190
+- Objectifs et indicateurs de performance — p. 193
+- Présentation des crédits et des dépenses fiscales — p. 201
+- Justification au premier euro — p. 223
+- Opérateurs — p. 325
+<!-- /sommaire -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Soutien de la politique de la défense Programme n° 212 BILAN STRATÉGIQUE PLR 2019 -->
@@ -13886,14 +13880,12 @@ Contrairement au chiffre indiqué pour la prévision 2019, les emplois hors plaf
 
 ### ÉQUIPEMENT DES FORCES
 
-<!-- tableau id=p351-t404 pages=351 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 352 |
-| Objectifs et indicateurs de performance | 354 |
-| Présentation des crédits | 359 |
-| Justification au premier euro | 372 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 352
+- Objectifs et indicateurs de performance — p. 354
+- Présentation des crédits — p. 359
+- Justification au premier euro — p. 372
+<!-- /sommaire -->
 
 <!-- p. 352 -->
 <!-- entete-page: 352 Équipement des forces Programme n° 146 BILAN STRATÉGIQUE PLR 2019 -->

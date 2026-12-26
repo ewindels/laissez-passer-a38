@@ -681,14 +681,12 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p027-t409 pages=27 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2157,14 +2155,12 @@ En fonction de l’état de santé des personnels et de leur projet professionne
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p075-t409 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 86 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 114
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4894,14 +4890,12 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p159-t409 pages=159 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 160 |
-| Objectifs et indicateurs de performance | 166 |
-| Présentation des crédits et des dépenses fiscales | 175 |
-| Justification au premier euro | 179 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 160
+- Objectifs et indicateurs de performance — p. 166
+- Présentation des crédits et des dépenses fiscales — p. 175
+- Justification au premier euro — p. 179
+<!-- /sommaire -->
 
 <!-- p. 160 -->
 <!-- entete-page: 160 Vie de l'élève Programme n° 230 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -6411,14 +6405,12 @@ En 2019, plusieurs projets de conventions pluriannuelles d’objectifs feront l�
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p207-t409 pages=207 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 208 |
-| Objectifs et indicateurs de performance | 215 |
-| Présentation des crédits et des dépenses fiscales | 230 |
-| Justification au premier euro | 234 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 208
+- Objectifs et indicateurs de performance — p. 215
+- Présentation des crédits et des dépenses fiscales — p. 230
+- Justification au premier euro — p. 234
+<!-- /sommaire -->
 
 <!-- p. 208 -->
 <!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -8627,15 +8619,13 @@ La prévision de dépense pour 2019 au titre de ces contrôles est de 300 000 �
 
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p265-t409 pages=265 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 266 |
-| Objectifs et indicateurs de performance | 270 |
-| Présentation des crédits et des dépenses fiscales | 289 |
-| Justification au premier euro | 292 |
-| Opérateurs | 337 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 266
+- Objectifs et indicateurs de performance — p. 270
+- Présentation des crédits et des dépenses fiscales — p. 289
+- Justification au premier euro — p. 292
+- Opérateurs — p. 337
+<!-- /sommaire -->
 
 <!-- p. 266 -->
 <!-- entete-page: 266 Soutien de la politique de l'éducation nationale Programme n° 214 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -11987,14 +11977,12 @@ Deux mesures conduisent à une réduction du plafond d’emplois de l’opérate
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p349-t409 pages=349 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 350 |
-| Objectifs et indicateurs de performance | 352 |
-| Présentation des crédits et des dépenses fiscales | 356 |
-| Justification au premier euro | 360 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 350
+- Objectifs et indicateurs de performance — p. 352
+- Présentation des crédits et des dépenses fiscales — p. 356
+- Justification au premier euro — p. 360
+<!-- /sommaire -->
 
 <!-- p. 350 -->
 <!-- entete-page: 350 Enseignement technique agricole Programme n° 143 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

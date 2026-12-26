@@ -271,14 +271,12 @@ Plafonds de la mission (en millions d’euros)
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p013-t396 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Soutien des progrès de l’enseignement et de la recherche Programme n° 421 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -907,14 +905,12 @@ Cette action est dotée de 400 M€ de subventions et de100 M€ de dotations d�
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p031-t396 pages=31 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 34 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Valorisation de la recherche Programme n° 422 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1516,14 +1512,12 @@ Cette action est dotée de 50 M€ en avances remboursables.
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p049-t396 pages=49 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 52 |
-| Présentation des crédits et des dépenses fiscales | 55 |
-| Justification au premier euro | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 55
+- Justification au premier euro — p. 57
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Accélération de la modernisation des entreprises Programme n° 423 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

@@ -84,14 +84,12 @@ L’évaluation détaillée de cette dépense fiscale ainsi que celles relatives
 
 # I - AMÉLIORATION DE L’HABITAT
 
-<!-- tableau id=p007-t420 pages=7 -->
-|  |  |
-| --- | --- |
-| 1. La TVA au taux réduit de 10% pour les travaux entrepris sur des logements de plus de 2 ans | 8 |
-| 2. La déduction de l’impôt sur le revenu des dépenses de réparation, amélioration | 10 |
-| 3. L’éco prêt à taux zéro (éco PTZ) en faveur des travaux de rénovation énergétique | 11 |
-| 4. La TVA au taux réduit de 5,5 % pour les travaux de rénovation énergétique | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- 1. La TVA au taux réduit de 10% pour les travaux entrepris sur des logements de plus de 2 ans — p. 8
+- 2. La déduction de l’impôt sur le revenu des dépenses de réparation, amélioration — p. 10
+- 3. L’éco prêt à taux zéro (éco PTZ) en faveur des travaux de rénovation énergétique — p. 11
+- 4. La TVA au taux réduit de 5,5 % pour les travaux de rénovation énergétique — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
@@ -306,14 +304,12 @@ Ce mécanisme est en outre d’une plus simple application qu’un dispositif de
 
 # II - DÉVELOPPEMENT DE L'OFFRE DE LOGEMENTS
 
-<!-- tableau id=p017-t445 pages=17 -->
-|  |  |
-| --- | --- |
-| 1. L’investissement locatif intermédiaire : le « PINEL » | 18 |
-| 2. Le soutien à l’offre locative du parc existant : le « Louer abordable » | 21 |
-| 3. L’accession à la propriété : le prêt à taux zéro (PTZ) | 24 |
-| 4. Le développement de l’offre en résidences : le « Censi-Bouvard » | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- 1. L’investissement locatif intermédiaire : le « PINEL » — p. 18
+- 2. Le soutien à l’offre locative du parc existant : le « Louer abordable » — p. 21
+- 3. L’accession à la propriété : le prêt à taux zéro (PTZ) — p. 24
+- 4. Le développement de l’offre en résidences : le « Censi-Bouvard » — p. 27
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->

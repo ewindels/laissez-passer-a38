@@ -10891,15 +10891,13 @@ Le déversement des coûts directs du programme vers les autres programmes est i
 
 ##### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (HORS CHORUS) MINISTRE CONCERNÉ : MICHEL MERCIER, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS
 
-<!-- tableau id=p301-t212 pages=301 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 302 |
-| Présentation des crédits et des dépenses fiscales | 303 |
-| Rappel de la présentation du programme | 309 |
-| Justification au premier euro | 311 |
-| Analyse des coûts du programme et des actions | 318 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 302
+- Présentation des crédits et des dépenses fiscales — p. 303
+- Rappel de la présentation du programme — p. 309
+- Justification au premier euro — p. 311
+- Analyse des coûts du programme et des actions — p. 318
+<!-- /sommaire -->
 
 <!-- p. 302 -->
 <!-- entete-page: 302 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

@@ -104,15 +104,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -475,16 +473,14 @@ L'écart entre les coûts directs et les dépenses directes en 2017, qui s'élè
 
 ### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
-<!-- tableau id=p021-t331 pages=21 -->
 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1662,16 +1658,14 @@ Le montant de CP pour l’année 2017 s’est élevé à 23,21 M€ et correspon
 
 ### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
-<!-- tableau id=p051-t331 pages=51 -->
 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 56 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Solidarité à l'égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

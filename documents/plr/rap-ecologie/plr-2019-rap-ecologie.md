@@ -677,15 +677,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
-<!-- tableau id=p021-t404 pages=21 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 49 |
-| Opérateurs | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 49
+- Opérateurs — p. 87
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Infrastructures et services de transports Programme n° 203 BILAN STRATÉGIQUE PLR 2019 -->

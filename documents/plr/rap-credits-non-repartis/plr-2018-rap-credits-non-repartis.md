@@ -260,15 +260,13 @@ En conséquence, un amendement a minoré de 290,5 M€ les autorisations d’eng
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
-<!-- tableau id=p015-t331 pages=15 -->
 DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Dépenses accidentelles et imprévisibles Programme n° 552 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

@@ -747,16 +747,14 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
-<!-- tableau id=p025-t331 pages=25 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2040,16 +2038,14 @@ ACTION N° 07 Personnels en situations diverses
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
-<!-- tableau id=p061-t331 pages=61 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 84 |
-| Justification au premier euro | 92 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 84
+- Justification au premier euro — p. 92
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -4180,16 +4176,14 @@ ACTION N° 13 Personnels en situations diverses
 
 ### VIE DE L'ÉLÈVE
 
-<!-- tableau id=p119-t331 pages=119 -->
 VIE DE L'ÉLÈVE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 123 |
-| Présentation des crédits et des dépenses fiscales | 130 |
-| Justification au premier euro | 136 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 123
+- Présentation des crédits et des dépenses fiscales — p. 130
+- Justification au premier euro — p. 136
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Vie de l'élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -5812,16 +5806,14 @@ Une subvention attribuée à l’Union sportive de l’enseignement du premier d
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
-<!-- tableau id=p161-t331 pages=161 -->
 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 162 |
-| Objectifs et indicateurs de performance | 165 |
-| Présentation des crédits et des dépenses fiscales | 178 |
-| Justification au premier euro | 184 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 162
+- Objectifs et indicateurs de performance — p. 165
+- Présentation des crédits et des dépenses fiscales — p. 178
+- Justification au premier euro — p. 184
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -7524,17 +7516,15 @@ L’exécution retracée ici correspond à une erreur d’imputation. Ces crédi
 
 ### SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
-<!-- tableau id=p203-t331 pages=203 -->
 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 204 |
-| Objectifs et indicateurs de performance | 208 |
-| Présentation des crédits et des dépenses fiscales | 224 |
-| Justification au premier euro | 232 |
-| Opérateurs | 278 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 204
+- Objectifs et indicateurs de performance — p. 208
+- Présentation des crédits et des dépenses fiscales — p. 224
+- Justification au premier euro — p. 232
+- Opérateurs — p. 278
+<!-- /sommaire -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Soutien de la politique de l'éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -11971,16 +11961,14 @@ L’établissement a par ailleurs consommé 19 ETPT hors plafond correspondant �
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE
 
-<!-- tableau id=p305-t331 pages=305 -->
 ENSEIGNEMENT TECHNIQUE AGRICOLE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 306 |
-| Objectifs et indicateurs de performance | 309 |
-| Présentation des crédits et des dépenses fiscales | 312 |
-| Justification au premier euro | 317 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 306
+- Objectifs et indicateurs de performance — p. 309
+- Présentation des crédits et des dépenses fiscales — p. 312
+- Justification au premier euro — p. 317
+<!-- /sommaire -->
 
 <!-- p. 306 -->
 <!-- entete-page: 306 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

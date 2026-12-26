@@ -229,14 +229,12 @@ Enfin, en cohérence avec le principe général de ré-allocation des crédits d
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p013-t409 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -537,14 +535,12 @@ L'ensemble des crédits de cette action participe au grand plan d'investissement
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p023-t409 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Fonds pour la transformation de l'action publique Programme n° 349 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

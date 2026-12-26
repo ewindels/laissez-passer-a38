@@ -513,15 +513,13 @@ Le plan de transformation numérique du ministère de la justice a été initié
 
 ### MINISTRE CONCERNÉE : NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p021-t450 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Justification au premier euro | 56 |
-| Opérateurs | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Justification au premier euro — p. 56
+- Opérateurs — p. 85
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Justice judiciaire Programme n° 166 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3210,15 +3208,13 @@ Au-delà de la formation initiale et continue, l'activité est orientée de faç
 
 ### MINISTRE CONCERNÉE : NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p087-t450 pages=87 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 112 |
-| Opérateurs | 143 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 112
+- Opérateurs — p. 143
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Administration pénitentiaire Programme n° 107 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -5442,14 +5438,12 @@ Le plafond d'autorisation d'emplois (PAE) de l'ENAP est augmenté de 1 ETPT, fin
 
 ### MINISTRE CONCERNÉE : NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p143-t450 pages=143 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 150 |
-| Présentation des crédits et des dépenses fiscales | 158 |
-| Justification au premier euro | 161 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 150
+- Présentation des crédits et des dépenses fiscales — p. 158
+- Justification au premier euro — p. 161
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -7000,14 +6994,12 @@ Ces crédits de titre 5 permettront de financer des travaux concernant le bâtim
 
 ### MINISTRE CONCERNÉE : NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p185-t450 pages=185 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 188 |
-| Objectifs et indicateurs de performance | 192 |
-| Présentation des crédits et des dépenses fiscales | 198 |
-| Justification au premier euro | 203 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 188
+- Objectifs et indicateurs de performance — p. 192
+- Présentation des crédits et des dépenses fiscales — p. 198
+- Justification au premier euro — p. 203
+<!-- /sommaire -->
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Accès au droit et à la justice Programme n° 101 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -8058,15 +8050,13 @@ Indemnisation des avoués
 
 ### MINISTRE CONCERNÉE : NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p217-t450 pages=217 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 220 |
-| Objectifs et indicateurs de performance | 223 |
-| Présentation des crédits et des dépenses fiscales | 232 |
-| Justification au premier euro | 235 |
-| Opérateurs | 274 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 220
+- Objectifs et indicateurs de performance — p. 223
+- Présentation des crédits et des dépenses fiscales — p. 232
+- Justification au premier euro — p. 235
+- Opérateurs — p. 274
+<!-- /sommaire -->
 
 <!-- p. 218 -->
 <!-- entete-page: 218 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -10649,14 +10639,12 @@ A compter de la gestion 2019, le GIP recrute et rémunère directement l'ETPT in
 
 ### MINISTRE CONCERNÉE : NICOLE BELLOUBET, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p277-t450 pages=277 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 280 |
-| Objectifs et indicateurs de performance | 282 |
-| Présentation des crédits et des dépenses fiscales | 284 |
-| Justification au premier euro | 287 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 280
+- Objectifs et indicateurs de performance — p. 282
+- Présentation des crédits et des dépenses fiscales — p. 284
+- Justification au premier euro — p. 287
+<!-- /sommaire -->
 
 <!-- p. 278 -->
 <!-- entete-page: 278 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

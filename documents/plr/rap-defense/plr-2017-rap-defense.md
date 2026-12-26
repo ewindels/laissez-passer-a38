@@ -669,17 +669,15 @@ Il se compose des opérations suivantes :
 
 ### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-<!-- tableau id=p023-t331 pages=23 -->
 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 41 |
-| Opérateurs | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 41
+- Opérateurs — p. 71
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3652,17 +3650,15 @@ Les effectifs progressent, conformément au COP. S’agissant des emplois sous p
 
 ### PRÉPARATION ET EMPLOI DES FORCES
 
-<!-- tableau id=p097-t331 pages=97 -->
 PRÉPARATION ET EMPLOI DES FORCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 100 |
-| Présentation des crédits et des dépenses fiscales | 115 |
-| Justification au premier euro | 129 |
-| Opérateurs | 193 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 100
+- Présentation des crédits et des dépenses fiscales — p. 115
+- Justification au premier euro — p. 129
+- Opérateurs — p. 193
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -7171,17 +7167,15 @@ En 2017, l'École navale n'a pas été en mesure de réaliser les recrutements n
 
 ### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
-<!-- tableau id=p201-t331 pages=201 -->
 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 202 |
-| Objectifs et indicateurs de performance | 205 |
-| Présentation des crédits et des dépenses fiscales | 215 |
-| Justification au premier euro | 238 |
-| Opérateurs | 339 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 202
+- Objectifs et indicateurs de performance — p. 205
+- Présentation des crédits et des dépenses fiscales — p. 215
+- Justification au premier euro — p. 238
+- Opérateurs — p. 339
+<!-- /sommaire -->
 
 <!-- p. 202 -->
 <!-- entete-page: 202 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -14421,16 +14415,14 @@ L'exécution du projet PING s'est en revanche poursuivie en 2017, au travers de 
 
 ### ÉQUIPEMENT DES FORCES
 
-<!-- tableau id=p369-t331 pages=369 -->
 ÉQUIPEMENT DES FORCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 370 |
-| Objectifs et indicateurs de performance | 373 |
-| Présentation des crédits et des dépenses fiscales | 379 |
-| Justification au premier euro | 394 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 370
+- Objectifs et indicateurs de performance — p. 373
+- Présentation des crédits et des dépenses fiscales — p. 379
+- Justification au premier euro — p. 394
+<!-- /sommaire -->
 
 <!-- p. 370 -->
 <!-- entete-page: 370 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

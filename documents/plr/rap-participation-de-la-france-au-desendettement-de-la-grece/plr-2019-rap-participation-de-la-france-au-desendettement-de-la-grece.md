@@ -266,13 +266,11 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### VERSEMENT DE LA FRANCE À LA GRÈCE AU TITRE DE LA RESTITUTION À CET ÉTAT DES REVENUS PERÇUS SUR LES TITRES GRECS
 
-<!-- tableau id=p015-t414 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 BILAN STRATÉGIQUE PLR 2019 -->
@@ -602,13 +600,11 @@ Les revenus perçus sur les titres grecs détenus au titre de l’année 2017 (1
 
 ### RÉTROCESSIONS DE TROP-PERÇUS À LA BANQUE DE FRANCE
 
-<!-- tableau id=p025-t404 pages=25 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Présentation des crédits | 27 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Présentation des crédits — p. 27
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 BILAN STRATÉGIQUE PLR 2019 -->

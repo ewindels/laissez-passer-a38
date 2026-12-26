@@ -361,15 +361,13 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 
 ### MINISTRE CONCERNÉE : AGNÈS BUZYN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 30 |
-| Opérateurs | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 30
+- Opérateurs — p. 56
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1850,14 +1848,12 @@ En 2020, le niveau global d’emplois autorisés se situe à 149 ETPT  dont 134
 
 ### MINISTRE CONCERNÉE : AGNÈS BUZYN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
-<!-- tableau id=p059-t450 pages=59 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 61 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 61
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 69
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Protection maladie Programme n° 183 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

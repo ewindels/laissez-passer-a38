@@ -1881,15 +1881,13 @@ Les coûts directs du programme comprennent des charges de personnel et de fonct
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p057-t212 pages=57 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Rappel de la présentation du programme | 64 |
-| Objectifs et indicateurs de performance | 66 |
-| Justification au premier euro | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Rappel de la présentation du programme — p. 64
+- Objectifs et indicateurs de performance — p. 66
+- Justification au premier euro — p. 69
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

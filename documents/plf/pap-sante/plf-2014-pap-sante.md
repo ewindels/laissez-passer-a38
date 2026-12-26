@@ -3792,17 +3792,15 @@ Il s'agit de deux transferts de l'action 15 du programme 124 vers :
 
 ### PROTECTION MALADIE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p109-t370 pages=109 -->
 PROTECTION MALADIE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 111 |
-| Présentation des crédits et des dépenses fiscales | 114 |
-| Justification au premier euro | 118 |
-| Analyse des coûts du programme et des actions | 126 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 111
+- Présentation des crédits et des dépenses fiscales — p. 114
+- Justification au premier euro — p. 118
+- Analyse des coûts du programme et des actions — p. 126
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

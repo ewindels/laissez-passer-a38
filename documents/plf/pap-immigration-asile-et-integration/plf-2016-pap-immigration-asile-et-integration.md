@@ -102,15 +102,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### IMMIGRATION, ASILE ET INTÉGRATION
 
-<!-- tableau id=p007-t331 pages=7 -->
 IMMIGRATION, ASILE ET INTÉGRATION
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Immigration, asile et intégration Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -326,15 +324,13 @@ Les actions 02 « Garantie de l’exercice du droit d’asile » et 03 « Lutte 
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p017-t396 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-| Opérateurs | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+- Opérateurs — p. 44
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1558,15 +1554,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p051-t396 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Justification au premier euro | 61 |
-| Opérateurs | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Justification au premier euro — p. 61
+- Opérateurs — p. 70
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Intégration et accès à la nationalité française Programme n° 104 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

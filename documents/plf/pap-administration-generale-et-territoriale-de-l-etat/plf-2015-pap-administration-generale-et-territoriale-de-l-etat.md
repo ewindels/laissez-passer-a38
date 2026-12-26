@@ -1626,17 +1626,15 @@ Ainsi, le montant total des crédits du programme « Administration territoriale
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-<!-- tableau id=p051-t370 pages=51 -->
 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Justification au premier euro | 61 |
-| Analyse des coûts du programme et des actions | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Justification au premier euro — p. 61
+- Analyse des coûts du programme et des actions — p. 73
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Vie politique, cultuelle et associative Programme n° 232 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

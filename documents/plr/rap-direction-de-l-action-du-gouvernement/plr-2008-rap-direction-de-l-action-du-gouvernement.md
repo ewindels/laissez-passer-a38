@@ -3020,15 +3020,13 @@ L’écart avant déversement entre les dépenses constatées en 2008 et les cha
 
 ### PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p093-t212 pages=93 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 94 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Rappel de la présentation du programme | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Justification au premier euro | 103 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Rappel de la présentation du programme — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Justification au premier euro — p. 103
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Présidence française de l’Union européenne Programme n° 306 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

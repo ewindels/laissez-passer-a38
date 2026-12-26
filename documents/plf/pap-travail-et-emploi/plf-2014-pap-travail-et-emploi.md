@@ -7267,17 +7267,15 @@ En raison du poids des effectifs du ministère du travail mobilisés à la polit
 
 #### FORMATION ET MUTATIONS ÉCONOMIQUES
 
-<!-- tableau id=p207-t331 pages=207 -->
 FORMATION ET MUTATIONS ÉCONOMIQUES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 208 |
-| Objectifs et indicateurs de performance | 210 |
-| Présentation des crédits et des dépenses fiscales | 212 |
-| Justification au premier euro | 214 |
-| Opérateurs | 215 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 208
+- Objectifs et indicateurs de performance — p. 210
+- Présentation des crédits et des dépenses fiscales — p. 212
+- Justification au premier euro — p. 214
+- Opérateurs — p. 215
+<!-- /sommaire -->
 
 <!-- p. 208 -->
 <!-- entete-page: 208 Formation et mutations économiques Programme n° 412 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

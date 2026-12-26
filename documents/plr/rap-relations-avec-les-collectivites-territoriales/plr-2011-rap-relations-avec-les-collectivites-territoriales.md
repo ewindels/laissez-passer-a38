@@ -294,15 +294,13 @@ Indicateur : Volumes financiers relatifs consacrés à la péréquation
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p015-t224 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 24 |
-| Objectifs et indicateurs de performance | 26 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 24
+- Objectifs et indicateurs de performance — p. 26
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -911,14 +909,12 @@ Le montant des crédits disponibles au 31 décembre 2011 s’élève à 0,06 M�
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p039-t224 pages=39 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Rappel de la présentation du programme | 46 |
-| Justification au premier euro | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Rappel de la présentation du programme — p. 46
+- Justification au premier euro — p. 48
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -1500,14 +1496,12 @@ Le montant des crédits disponibles au 31 décembre 2011 s’élève à 0,2 M€
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p057-t224 pages=57 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Rappel de la présentation du programme | 64 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Rappel de la présentation du programme — p. 64
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

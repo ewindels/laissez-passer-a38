@@ -559,15 +559,13 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 
 PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p021-t224 pages=21 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Rappel de la présentation du programme | 29 |
-| Objectifs et indicateurs de performance | 33 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Rappel de la présentation du programme — p. 29
+- Objectifs et indicateurs de performance — p. 33
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -1497,17 +1495,15 @@ La prévision des dépenses d'allocations temporaires d'invalidité pour 2010 es
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p047-t224 pages=47 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Rappel de la présentation du programme | 54 |
-| Objectifs et indicateurs de performance | 56 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Rappel de la présentation du programme — p. 54
+- Objectifs et indicateurs de performance — p. 56
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -2134,15 +2130,13 @@ Les crédits consommés correspondent aux frais de gestion engagés par la CDC a
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p067-t211 pages=67 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Rappel de la présentation du programme | 73 |
-| Justification au premier euro | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Rappel de la présentation du programme — p. 73
+- Justification au premier euro — p. 76
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2011 -->

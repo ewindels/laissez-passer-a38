@@ -289,13 +289,11 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -455,14 +453,12 @@ Il n'y a pas d’engagements non couverts par des paiements au 31/12/2018 pour l
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p023-t409 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

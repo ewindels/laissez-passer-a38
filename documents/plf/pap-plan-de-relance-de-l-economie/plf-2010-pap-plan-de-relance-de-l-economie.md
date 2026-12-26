@@ -220,15 +220,13 @@ Ce programme est doté de 290 M€ en autorisations d’engagement et de 598 M�
 
 ### PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC MINISTRE CONCERNÉ : PATRICK DEVEDJIAN, MINISTRE AUPRÈS DU PREMIER MINISTRE, CHARGÉ DE LA MISE EN ŒUVRE DU PLAN DE RELANCE
 
-<!-- tableau id=p015-t237 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Présentation du programme et des actions | 27 |
-| Objectifs et indicateurs de performance | 37 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Présentation du programme et des actions — p. 27
+- Objectifs et indicateurs de performance — p. 37
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Programme exceptionnel d’investissement public Programme n° 315 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -1229,15 +1227,13 @@ Il est proposé 1,292 M€ en CP au bénéfice des établissements (Bibliothèqu
 
 ### SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI MINISTRE CONCERNÉ : PATRICK DEVEDJIAN, MINISTRE AUPRÈS DU PREMIER MINISTRE, CHARGÉ DE LA MISE EN ŒUVRE DU PLAN DE RELANCE
 
-<!-- tableau id=p049-t237 pages=49 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Présentation du programme et des actions | 55 |
-| Objectifs et indicateurs de performance | 60 |
-| Justification au premier euro | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Présentation du programme et des actions — p. 55
+- Objectifs et indicateurs de performance — p. 60
+- Justification au premier euro — p. 65
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -2128,15 +2124,13 @@ L'action a été réalisée au cours de l'exercice 2009. Elle ne donne donc lieu
 
 ### EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ MINISTRE CONCERNÉ : PATRICK DEVEDJIAN, MINISTRE AUPRÈS DU PREMIER MINISTRE, CHARGÉ DE LA MISE EN ŒUVRE DU PLAN DE RELANCE
 
-<!-- tableau id=p079-t237 pages=79 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 80 |
-| Présentation des crédits et des dépenses fiscales | 83 |
-| Présentation du programme et des actions | 87 |
-| Objectifs et indicateurs de performance | 92 |
-| Justification au premier euro | 95 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 83
+- Présentation du programme et des actions — p. 87
+- Objectifs et indicateurs de performance — p. 92
+- Justification au premier euro — p. 95
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

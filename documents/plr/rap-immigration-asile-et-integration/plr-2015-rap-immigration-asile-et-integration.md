@@ -98,15 +98,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### IMMIGRATION, ASILE ET INTÉGRATION
 
-<!-- tableau id=p007-t331 pages=7 -->
 IMMIGRATION, ASILE ET INTÉGRATION
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Immigration, asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -412,17 +410,15 @@ Cet écart a également pour origine des charges à payer, en augmentation très
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p019-t357 pages=19 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 31 |
-| Opérateurs | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 31
+- Opérateurs — p. 51
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Immigration et asile Programme n° 303 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2066,17 +2062,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p057-t357 pages=57 -->
 MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 68 |
-| Opérateurs | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 68
+- Opérateurs — p. 81
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Intégration et accès à la nationalité française Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

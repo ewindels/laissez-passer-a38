@@ -264,14 +264,12 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t419 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -532,14 +530,12 @@ Pour les AE comme pour les CP, il est important de garder en mémoire que la con
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p027-t409 pages=27 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -804,13 +800,11 @@ Les montants d'AE et de CP demandés pour le PLF 2019 correspondent pour l'essen
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p037-t419 pages=37 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1005,13 +999,11 @@ En effet, l’exécution du programme 853 est pluriannuelle : les AE ouvertes à
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p045-t409 pages=45 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

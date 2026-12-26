@@ -182,17 +182,15 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p013-t212 pages=13 -->
 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Présentation du programme et des actions | 19 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Présentation du programme et des actions — p. 19
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -594,17 +592,15 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
 
-<!-- tableau id=p031-t212 pages=31 -->
 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Présentation du programme et des actions | 37 |
-| Objectifs et indicateurs de performance | 41 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Présentation du programme et des actions — p. 37
+- Objectifs et indicateurs de performance — p. 41
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

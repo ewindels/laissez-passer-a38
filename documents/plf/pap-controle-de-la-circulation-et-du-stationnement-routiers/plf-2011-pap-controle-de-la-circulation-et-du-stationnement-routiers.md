@@ -250,17 +250,15 @@ La seconde section du compte, dont les recettes sont estimées à 1 089 M€, co
 
 ### MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-<!-- tableau id=p013-t224 pages=13 -->
 MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Présentation du programme et des actions | 19 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Présentation du programme et des actions — p. 19
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -1228,17 +1226,15 @@ Une enveloppe de 0,35 M€ est destinée à couvrir les dépenses des services a
 
 ### MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p043-t225 pages=43 -->
 MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 44 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Présentation du programme et des actions | 48 |
-| Objectifs et indicateurs de performance | 51 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Présentation du programme et des actions — p. 48
+- Objectifs et indicateurs de performance — p. 51
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -1510,17 +1506,15 @@ CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT
 
 ### ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p057-t225 pages=57 -->
 ET DES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Présentation du programme et des actions | 61 |
-| Objectifs et indicateurs de performance | 64 |
-| Justification au premier euro | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Présentation du programme et des actions — p. 61
+- Objectifs et indicateurs de performance — p. 64
+- Justification au premier euro — p. 65
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -1854,16 +1848,14 @@ CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLI
 
 ### ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p071-t235 pages=71 -->
 ET DES COLLECTIVITÉS TERRITORIALES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Présentation des crédits et des dépenses fiscales | 73 |
-| Présentation du programme et des actions | 75 |
-| Justification au premier euro | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 73
+- Présentation du programme et des actions — p. 75
+- Justification au premier euro — p. 78
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -2071,16 +2063,14 @@ En 2011, ces dépenses, d’un montant de 627,09 M€, se décomposent comme sui
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p083-t212 pages=83 -->
 DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Présentation des crédits et des dépenses fiscales | 85 |
-| Présentation du programme et des actions | 87 |
-| Justification au premier euro | 90 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 85
+- Présentation du programme et des actions — p. 87
+- Justification au premier euro — p. 90
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Désendettement de l’État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

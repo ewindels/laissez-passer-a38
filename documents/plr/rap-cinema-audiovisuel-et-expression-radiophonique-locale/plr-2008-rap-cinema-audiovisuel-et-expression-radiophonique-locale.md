@@ -327,17 +327,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### INDUSTRIES CINÉMATOGRAPHIQUES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p015-t199 pages=15 -->
 INDUSTRIES CINÉMATOGRAPHIQUES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Rappel de la présentation du programme | 25 |
-| Objectifs et indicateurs de performance | 28 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Rappel de la présentation du programme — p. 25
+- Objectifs et indicateurs de performance — p. 28
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Industries cinématographiques Programme n° 711 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -1330,17 +1328,15 @@ En 2008, la subvention de fonctionnement auparavant versée par le ministère de
 
 ### INDUSTRIES AUDIOVISUELLES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p047-t199 pages=47 -->
 INDUSTRIES AUDIOVISUELLES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Rappel de la présentation du programme | 56 |
-| Objectifs et indicateurs de performance | 59 |
-| Justification au premier euro | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Rappel de la présentation du programme — p. 56
+- Objectifs et indicateurs de performance — p. 59
+- Justification au premier euro — p. 62
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Industries audiovisuelles Programme n° 712 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -2072,17 +2068,15 @@ En 2008, la subvention de fonctionnement auparavant versée par le ministère de
 
 ### SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p069-t199 pages=69 -->
 SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Présentation des crédits et des dépenses fiscales | 72 |
-| Rappel de la présentation du programme | 76 |
-| Objectifs et indicateurs de performance | 78 |
-| Justification au premier euro | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Rappel de la présentation du programme — p. 76
+- Objectifs et indicateurs de performance — p. 78
+- Justification au premier euro — p. 80
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Soutien à l’expression radiophonique locale Programme n° 713 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

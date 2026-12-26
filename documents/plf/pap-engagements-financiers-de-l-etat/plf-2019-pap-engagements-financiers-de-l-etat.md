@@ -252,14 +252,12 @@ Indicateur P145.1.2 : Prélèvement effectué par l'État sur le fonds d'épargn
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t409 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1005,14 +1003,12 @@ Pour 2018 les montants de dépense budgétaire seront revus lors du collectif de
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p037-t409 pages=37 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 44 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1822,14 +1818,12 @@ Au 30 juin 2018, l’encours théorique global concerné par les garanties des �
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p067-t409 pages=67 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 70 |
-| Présentation des crédits et des dépenses fiscales | 74 |
-| Justification au premier euro | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 74
+- Justification au premier euro — p. 81
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Épargne Programme n° 145 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2547,13 +2541,11 @@ La dépense s’est élevée à 781 193 € en 2017. L’année 2018, pour laque
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p093-t409 pages=93 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 94 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 99 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 94
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 99
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Dotation du Mécanisme européen de stabilité Programme n° 336 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2904,14 +2896,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p109-t409 pages=109 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 112 |
-| Présentation des crédits et des dépenses fiscales | 114 |
-| Justification au premier euro | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 112
+- Présentation des crédits et des dépenses fiscales — p. 114
+- Justification au premier euro — p. 117
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

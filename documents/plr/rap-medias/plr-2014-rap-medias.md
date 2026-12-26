@@ -365,17 +365,15 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p017-t370 pages=17 -->
 MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 34 |
-| Analyse des coûts du programme et des actions | 49 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 34
+- Analyse des coûts du programme et des actions — p. 49
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -3194,17 +3192,15 @@ Les dépenses directes supérieures de 24,16 M€ aux coûts directs s’expliqu
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p095-t370 pages=95 -->
 MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 105 |
-| Analyse des coûts du programme et des actions | 111 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 105
+- Analyse des coûts du programme et des actions — p. 111
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -3837,16 +3833,14 @@ Ces coûts directs résultent donc des données de la comptabilité générale a
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p115-t357 pages=115 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 116 |
-| Objectifs et indicateurs de performance | 118 |
-| Présentation des crédits et des dépenses fiscales | 132 |
-| Justification au premier euro | 135 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 116
+- Objectifs et indicateurs de performance — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 132
+- Justification au premier euro — p. 135
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

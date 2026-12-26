@@ -239,15 +239,13 @@ L’écart entre la budgétisation et la recette effective est très limité à 
 
 ### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p015-t392 pages=15 -->
 MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -654,16 +652,14 @@ Les crédits prévus en LFI 2013, s’élevaient à 250M€ en autorisations d�
 
 ### CONTRACTUALISATION POUR LE DÉVELOPPEMENT ET LA MODERNISATION DE L’APPRENTISSAGE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p027-t382 pages=27 -->
 CONTRACTUALISATION POUR LE DÉVELOPPEMENT ET LA MODERNISATION DE L’APPRENTISSAGE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1044,16 +1040,14 @@ Les crédits de cette action sont consacrés au financement des mesures de déve
 
 ### INCITATIONS FINANCIÈRES EN DIRECTION DES ENTREPRISES RESPECTANT LES QUOTAS EN ALTERNANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-<!-- tableau id=p039-t382 pages=39 -->
 INCITATIONS FINANCIÈRES EN DIRECTION DES ENTREPRISES RESPECTANT LES QUOTAS EN ALTERNANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 41 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 41
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

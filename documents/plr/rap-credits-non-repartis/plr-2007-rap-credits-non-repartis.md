@@ -176,15 +176,13 @@ Aucun crédit n’a été voté en 2007 au titre de la présente provision. Tous
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p015-t210 pages=15 -->
 DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Rappel de la présentation du programme | 20 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Rappel de la présentation du programme — p. 20
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2007 -->

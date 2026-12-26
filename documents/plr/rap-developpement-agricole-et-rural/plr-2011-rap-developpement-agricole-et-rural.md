@@ -218,17 +218,15 @@ Ce compte d’affectation spéciale retrace :
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’AGRICULTURE, DE L’ALIMENTATION, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p015-t224 pages=15 -->
 MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’AGRICULTURE, DE L’ALIMENTATION, DE LA PÊCHE, DE LA RURALITÉ ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

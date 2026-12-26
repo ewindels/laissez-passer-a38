@@ -88,16 +88,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t174 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la première année de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 9 |
-| Recettes constatées | 10 |
-| Récapitulation des crédits et des emplois | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la première année de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 9
+- Recettes constatées — p. 10
+- Récapitulation des crédits et des emplois — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
@@ -395,15 +393,13 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACCÈS AU DROIT, PUBLICATIONS OFFICIELLES ET ANNONCES LÉGALES MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p019-t212 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Rappel de la présentation du programme | 27 |
-| Objectifs et indicateurs de performance | 29 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Rappel de la présentation du programme — p. 27
+- Objectifs et indicateurs de performance — p. 29
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Accès au droit, publications officielles et annonces légales Programme n° 621 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -1218,15 +1214,13 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 
 ### ÉDITION PUBLIQUE ET INFORMATION ADMINISTRATIVE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p043-t212 pages=43 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Rappel de la présentation du programme | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Justification au premier euro | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Rappel de la présentation du programme — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Justification au premier euro — p. 58
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Édition publique et information administrative Programme n° 622 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->

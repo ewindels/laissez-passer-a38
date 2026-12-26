@@ -277,15 +277,13 @@ Indicateur P123.1.1 : Fluidité du parc de logements sociaux (du point de vue du
 
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 27 |
-| Opérateurs | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 27
+- Opérateurs — p. 51
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Emploi outre-mer Programme n° 138 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1728,14 +1726,12 @@ En PLF 2019, conformément à l’objectif de redressement des comptes publics e
 
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p057-t409 pages=57 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 58 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 63 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 58
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 63
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Conditions de vie outre-mer Programme n° 123 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

@@ -100,15 +100,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Direction de l'action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -419,15 +417,13 @@ S'agissant des crédits de personnel du programme 333, seule une partie des cré
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Justification au premier euro | 47 |
-| Opérateurs | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Justification au premier euro — p. 47
+- Opérateurs — p. 87
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3999,14 +3995,12 @@ Pour l'année 2016, l'effectif permanent de l'OFDT n’est pas modifié. Il est 
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p105-t396 pages=105 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 136 |
-| Justification au premier euro | 139 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 136
+- Justification au premier euro — p. 139
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -6171,14 +6165,12 @@ Les dépenses de fonctionnement de l'ARDP s'élèvent, en autorisations d'engage
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p161-t396 pages=161 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 162 |
-| Objectifs et indicateurs de performance | 164 |
-| Présentation des crédits et des dépenses fiscales | 169 |
-| Justification au premier euro | 172 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 162
+- Objectifs et indicateurs de performance — p. 164
+- Présentation des crédits et des dépenses fiscales — p. 169
+- Justification au premier euro — p. 172
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

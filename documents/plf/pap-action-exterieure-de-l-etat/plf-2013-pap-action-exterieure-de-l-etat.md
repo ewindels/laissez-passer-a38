@@ -376,17 +376,15 @@ Indicateur 151-1.1 : Délais de traitement des documents administratifs et des d
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p017-t370 pages=17 -->
 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 45 |
-| Analyse des coûts du programme et des actions | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 45
+- Analyse des coûts du programme et des actions — p. 82
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

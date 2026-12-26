@@ -107,15 +107,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-<!-- tableau id=p007-t331 pages=7 -->
 AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-| Analyse des coûts | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+- Analyse des coûts — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -362,15 +360,13 @@ Enfin, le programme reçoit des déversements des missions « Économie » et «
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p017-t419 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 46 |
-| Opérateurs | 77 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 46
+- Opérateurs — p. 77
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3660,15 +3656,13 @@ En cohérence avec la cible fixée par le COP 2016-2020, le total des emplois po
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p107-t409 pages=107 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 110 |
-| Présentation des crédits et des dépenses fiscales | 118 |
-| Justification au premier euro | 121 |
-| Opérateurs | 146 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 110
+- Présentation des crédits et des dépenses fiscales — p. 118
+- Justification au premier euro — p. 121
+- Opérateurs — p. 146
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -5352,15 +5346,13 @@ Une enveloppe de 62 ETPT hors plafond est prévue en 2018. Ces emplois hors-plaf
 
 ### MINISTRE CONCERNÉ : STÉPHANE TRAVERT, MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
-<!-- tableau id=p151-t409 pages=151 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 154 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 163 |
-| Opérateurs | 190 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 154
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 163
+- Opérateurs — p. 190
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

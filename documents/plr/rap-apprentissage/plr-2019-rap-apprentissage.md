@@ -107,15 +107,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
-<!-- tableau id=p007-t391 pages=7 -->
 FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Équilibre du compte et recettes | 9 |
-| Récapitulation des crédits et des emplois | 11 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et recettes — p. 9
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Financement national du développement et de la modernisation de l'apprentissage Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -290,13 +288,11 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits | 17 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits — p. 17
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 BILAN STRATÉGIQUE PLR 2019 -->
@@ -575,14 +571,12 @@ La part dynamique de la ressource régionale pour l’apprentissage, définie à
 
 ### CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-<!-- tableau id=p023-t414 pages=23 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits | 26 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits — p. 26
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 BILAN STRATÉGIQUE PLR 2019 -->

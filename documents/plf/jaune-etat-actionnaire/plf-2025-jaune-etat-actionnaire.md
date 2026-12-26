@@ -175,20 +175,18 @@ SNCF SA, entièrement détenue par l’État, est désormais la maison-mère d�
 
 <!-- p. 10 -->
 
-<!-- tableau id=p010-t454 pages=10 -->
-|  |  |
-| --- | --- |
-| Principales participations de l’État | 13 |
-| 85 entités relevant du périmètre de l’Agence des participations de l’État | 14 |
-| Les entreprises de l’APE mobilisées pour les JOP 2024 | 17 |
-| Les équipes de l’APE | 20 |
-| Chiffres clés | 21 |
-| Faits marquants | 23 |
-| Missions et doctrine | 28 |
-| Performance | 30 |
-| Résilience | 50 |
-| Responsabilité | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Principales participations de l’État — p. 13
+- 85 entités relevant du périmètre de l’Agence des participations de l’État — p. 14
+- Les entreprises de l’APE mobilisées pour les JOP 2024 — p. 17
+- Les équipes de l’APE — p. 20
+- Chiffres clés — p. 21
+- Faits marquants — p. 23
+- Missions et doctrine — p. 28
+- Performance — p. 30
+- Résilience — p. 50
+- Responsabilité — p. 56
+<!-- /sommaire -->
 
 <!-- p. 11 -->
 <!-- entete-page: Panorama général  13 -->
@@ -1528,16 +1526,14 @@ L’APE soutient le développement de l’actionnariat salarié, principalement 
 
 #### FICHES ENTREPRISES
 
-<!-- tableau id=p059-t661 pages=59 -->
 FICHES ENTREPRISES
 
-|  |  |
-| --- | --- |
-| Énergie | 64 |
-| Industrie | 76 |
-| Services et finance | 88 |
-| Transports | 102 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Énergie — p. 64
+- Industrie — p. 76
+- Services et finance — p. 88
+- Transports — p. 102
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 

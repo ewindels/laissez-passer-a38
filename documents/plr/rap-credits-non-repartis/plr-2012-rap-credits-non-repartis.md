@@ -153,15 +153,13 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DÉLÉGUÉ AUPRES DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 
-<!-- tableau id=p013-t369 pages=13 -->
 DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DÉLÉGUÉ AUPRES DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Dépenses accidentelles et imprévisibles Programme n° 552 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

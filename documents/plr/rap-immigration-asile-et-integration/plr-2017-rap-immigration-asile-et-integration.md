@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### IMMIGRATION, ASILE ET INTÉGRATION
 
-<!-- tableau id=p007-t331 pages=7 -->
 IMMIGRATION, ASILE ET INTÉGRATION
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Immigration, asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -388,17 +386,15 @@ Au titre du programme 303, le différentiel entre les coûts directs et les dép
 
 ### IMMIGRATION ET ASILE
 
-<!-- tableau id=p021-t331 pages=21 -->
 IMMIGRATION ET ASILE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 34 |
-| Opérateurs | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 34
+- Opérateurs — p. 56
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Immigration et asile Programme n° 303 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -2117,17 +2113,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
-<!-- tableau id=p063-t331 pages=63 -->
 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Justification au premier euro | 73 |
-| Opérateurs | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 73
+- Opérateurs — p. 85
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

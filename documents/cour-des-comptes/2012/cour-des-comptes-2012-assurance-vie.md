@@ -3946,16 +3946,14 @@ Restitution des résultats des calculs pour les cas des plus-values mobilières
 
 # SOMMAIRE
 
-<!-- tableau id=p160-t307 pages=160 -->
-|  |  |
-| --- | --- |
-| Ministre de l’économie, des finances et de l’industrie | 167 |
-| Ministre du travail, de l’emploi et de la santé | 171 |
-| Président de l’Autorité des marchés financiers (AMF) | 172 |
-| Président de l’Autorité de contrôle prudentiel | 174 |
-| Médiateur de la Fédération française des sociétés d’assurances (FFSA) | 175 |
-| Président de la Confédération générale des petites et moyennes entreprises (CGPME) | 176 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de l’économie, des finances et de l’industrie — p. 167
+- Ministre du travail, de l’emploi et de la santé — p. 171
+- Président de l’Autorité des marchés financiers (AMF) — p. 172
+- Président de l’Autorité de contrôle prudentiel — p. 174
+- Médiateur de la Fédération française des sociétés d’assurances (FFSA) — p. 175
+- Président de la Confédération générale des petites et moyennes entreprises (CGPME) — p. 176
+<!-- /sommaire -->
 
 #### Destinataire n’ayant pas répondu
 

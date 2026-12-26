@@ -263,14 +263,12 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 
 ### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t407 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 17 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 17
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances pour le logement des agents de l’État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -663,14 +661,12 @@ Les dépenses liées à ce dispositif se distinguent par leur nature difficileme
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p025-t407 pages=25 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1055,14 +1051,12 @@ Les prêts pour le développement économique et social sont octroyés par le CI
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p037-t407 pages=37 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 39 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 39
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1350,13 +1344,11 @@ En 2012, compte tenu des difficultés rencontrées par le marché du véhicule �
 
 ### PRÊTS ET AVANCES AU FONDS DE PRÉVENTION DES RISQUES NATURELS MAJEURS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p049-t407 pages=49 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 50 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Justification au premier euro | 54 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Justification au premier euro — p. 54
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

@@ -534,16 +534,14 @@ L’écart entre la budgétisation et l’exécution, s’explique par le caract
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
-<!-- tableau id=p025-t331 pages=25 -->
 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -862,15 +860,13 @@ En LFI 2016, le montant des autorisations d’engagement (AE) et des crédits de
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE
 
-<!-- tableau id=p037-t331 pages=37 -->
 PRÊTS À LA FILIÈRE AUTOMOBILE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1122,15 +1118,13 @@ Aucune dépense n’a été constatée sur l’exercice 2016.
 
 ### SOUTIEN À LA FILIÈRE NICKEL EN NOUVELLE-CALÉDONIE
 
-<!-- tableau id=p047-t331 pages=47 -->
 SOUTIEN À LA FILIÈRE NICKEL EN NOUVELLE-CALÉDONIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Soutien à la filière nickel en Nouvelle-Calédonie Programme n° 867 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

@@ -115,15 +115,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SÉCURITÉS
 
-<!-- tableau id=p007-t331 pages=7 -->
 SÉCURITÉS
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -592,17 +590,15 @@ L’écart de -11 M€ entre les coûts directs et les dépenses directes du pro
 
 ### POLICE NATIONALE
 
-<!-- tableau id=p021-t331 pages=21 -->
 POLICE NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 46 |
-| Opérateurs | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 46
+- Opérateurs — p. 79
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3419,16 +3415,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### GENDARMERIE NATIONALE
 
-<!-- tableau id=p091-t331 pages=91 -->
 GENDARMERIE NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 95 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 115 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 95
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 115
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -5606,16 +5600,14 @@ ACTION N° 05 Exercice des missions militaires
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
-<!-- tableau id=p141-t331 pages=141 -->
 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 142 |
-| Objectifs et indicateurs de performance | 145 |
-| Présentation des crédits et des dépenses fiscales | 149 |
-| Justification au premier euro | 154 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 142
+- Objectifs et indicateurs de performance — p. 145
+- Présentation des crédits et des dépenses fiscales — p. 149
+- Justification au premier euro — p. 154
+<!-- /sommaire -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -6558,16 +6550,14 @@ Les centres concernés par les dépenses présentées ci-dessus figurent dans le
 
 ### SÉCURITÉ CIVILE
 
-<!-- tableau id=p169-t331 pages=169 -->
 SÉCURITÉ CIVILE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 174 |
-| Présentation des crédits et des dépenses fiscales | 179 |
-| Justification au premier euro | 186 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 174
+- Présentation des crédits et des dépenses fiscales — p. 179
+- Justification au premier euro — p. 186
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

@@ -584,17 +584,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p021-t357 pages=21 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 48 |
-| Analyse des coûts du programme et des actions | 74 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 48
+- Analyse des coûts du programme et des actions — p. 74
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -3532,17 +3530,15 @@ Les charges calculées entrant dans la composition des coûts directs contribuen
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p095-t357 pages=95 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Justification au premier euro | 107 |
-| Analyse des coûts du programme et des actions | 129 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Justification au premier euro — p. 107
+- Analyse des coûts du programme et des actions — p. 129
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Stratégie des finances publiques et modernisation de l'État Programme n° 221 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -5051,17 +5047,15 @@ En 2014, les immobilisations en cours ont été mises au rebut et la dépréciat
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p133-t357 pages=133 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 134 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 146 |
-| Justification au premier euro | 153 |
-| Analyse des coûts du programme et des actions | 182 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 134
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 146
+- Justification au premier euro — p. 153
+- Analyse des coûts du programme et des actions — p. 182
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Conduite et pilotage des politiques économique et financière Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -7287,17 +7281,15 @@ L’écart entre coûts directs et dépenses directes apparaît peu significatif
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p187-t357 pages=187 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 188 |
-| Objectifs et indicateurs de performance | 191 |
-| Présentation des crédits et des dépenses fiscales | 199 |
-| Justification au premier euro | 205 |
-| Analyse des coûts du programme et des actions | 240 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 188
+- Objectifs et indicateurs de performance — p. 191
+- Présentation des crédits et des dépenses fiscales — p. 199
+- Justification au premier euro — p. 205
+- Analyse des coûts du programme et des actions — p. 240
+<!-- /sommaire -->
 
 <!-- p. 188 -->
 <!-- entete-page: 188 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -9526,17 +9518,15 @@ L’écart entre coûts directs et dépenses directes apparaît peu significatif
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p243-t357 pages=243 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 244 |
-| Objectifs et indicateurs de performance | 246 |
-| Présentation des crédits et des dépenses fiscales | 248 |
-| Justification au premier euro | 253 |
-| Analyse des coûts du programme et des actions | 268 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 244
+- Objectifs et indicateurs de performance — p. 246
+- Présentation des crédits et des dépenses fiscales — p. 248
+- Justification au premier euro — p. 253
+- Analyse des coûts du programme et des actions — p. 268
+<!-- /sommaire -->
 
 <!-- p. 244 -->
 <!-- entete-page: 244 Entretien des bâtiments de l'État Programme n° 309 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

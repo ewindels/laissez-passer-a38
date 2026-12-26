@@ -341,15 +341,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p015-t383 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 33 |
-| Analyse des coûts du programme et des actions | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 33
+- Analyse des coûts du programme et des actions — p. 55
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Conseil d’État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2034,14 +2032,12 @@ Les coûts directs du programme comprennent les charges de personnel et de fonct
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p059-t383 pages=59 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 62 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2900,15 +2896,13 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p077-t383 pages=77 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 80 |
-| Présentation des crédits et des dépenses fiscales | 86 |
-| Justification au premier euro | 92 |
-| Analyse des coûts du programme et des actions | 112 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 80
+- Présentation des crédits et des dépenses fiscales — p. 86
+- Justification au premier euro — p. 92
+- Analyse des coûts du programme et des actions — p. 112
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

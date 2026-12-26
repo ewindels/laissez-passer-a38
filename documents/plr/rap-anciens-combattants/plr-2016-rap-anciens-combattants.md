@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-<!-- tableau id=p007-t331 pages=7 -->
 ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -462,16 +460,14 @@ L’écart entre dépenses directes et coûts directs sur le programme 158 « In
 
 ### LIENS ENTRE LA NATION ET SON ARMÉE
 
-<!-- tableau id=p021-t331 pages=21 -->
 LIENS ENTRE LA NATION ET SON ARMÉE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1313,17 +1309,15 @@ Il y a un écart de 135 425 €, en AE et en CP, entre l’exécution par opéra
 
 ### RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
 
-<!-- tableau id=p047-t331 pages=47 -->
 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 50 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 63 |
-| Opérateurs | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 63
+- Opérateurs — p. 87
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3477,16 +3471,14 @@ La diminution du nombre d’ETPT en 2016 correspond à la baisse du plafond d’
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
 
-<!-- tableau id=p101-t341 pages=101 -->
 INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 103 |
-| Présentation des crédits et des dépenses fiscales | 104 |
-| Justification au premier euro | 109 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 103
+- Présentation des crédits et des dépenses fiscales — p. 104
+- Justification au premier euro — p. 109
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

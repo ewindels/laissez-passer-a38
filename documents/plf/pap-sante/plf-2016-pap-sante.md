@@ -306,15 +306,13 @@ L’action 15 (« Affaires européennes et internationales ») du programme 124 
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p017-t408 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 34 |
-| Opérateurs | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 34
+- Opérateurs — p. 64
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3127,14 +3125,12 @@ A ce stade, le nombre des ETPT hors plafond inscrit dans le PAP 2015 est recondu
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p095-t408 pages=95 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 96 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 104 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 96
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 104
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

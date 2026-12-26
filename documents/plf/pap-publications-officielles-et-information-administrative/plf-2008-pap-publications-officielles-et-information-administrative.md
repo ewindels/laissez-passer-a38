@@ -354,15 +354,13 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## ACCÈS AU DROIT, PUBLICATIONS OFFICIELLES ET ANNONCES LÉGALES MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p017-t213 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Présentation du programme et des actions | 24 |
-| Objectifs et indicateurs de performance | 30 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Présentation du programme et des actions — p. 24
+- Objectifs et indicateurs de performance — p. 30
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Accès au droit, publications officielles et annonces légales Programme n° 621 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -1070,15 +1068,13 @@ Les dépenses d’investissement s’établissent à 4,14 millions d’euros en 
 
 ## ÉDITION PUBLIQUE ET INFORMATION ADMINISTRATIVE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p041-t213 pages=41 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Présentation du programme et des actions | 48 |
-| Objectifs et indicateurs de performance | 52 |
-| Justification au premier euro | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Présentation du programme et des actions — p. 48
+- Objectifs et indicateurs de performance — p. 52
+- Justification au premier euro — p. 57
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Édition publique et information administrative Programme n° 622 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->

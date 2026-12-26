@@ -204,16 +204,14 @@ Ce compte d’affectation spéciale retrace :
 
 ### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
-<!-- tableau id=p013-t331 pages=13 -->
 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -652,16 +650,14 @@ La fonction support du programme 775 couvre :
 
 ### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
-<!-- tableau id=p025-t331 pages=25 -->
 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

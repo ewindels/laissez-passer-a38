@@ -137,15 +137,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Écologie, développement et mobilité durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -578,15 +576,13 @@ Sauf mention particulière ci-dessous, les déversements des programmes 217, 309
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p025-t408 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 45 |
-| Justification au premier euro | 50 |
-| Opérateurs | 87 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 45
+- Justification au premier euro — p. 50
+- Opérateurs — p. 87
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -3281,15 +3277,13 @@ Le plafond d’emplois 2016 est fixé à 4 542 ETPT et le schéma d’emplois à
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p103-t408 pages=103 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 107 |
-| Présentation des crédits et des dépenses fiscales | 114 |
-| Justification au premier euro | 119 |
-| Opérateurs | 138 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 107
+- Présentation des crédits et des dépenses fiscales — p. 114
+- Justification au premier euro — p. 119
+- Opérateurs — p. 138
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -4592,15 +4586,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p143-t408 pages=143 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 144 |
-| Objectifs et indicateurs de performance | 147 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Justification au premier euro | 156 |
-| Opérateurs | 162 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 144
+- Objectifs et indicateurs de performance — p. 147
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Justification au premier euro — p. 156
+- Opérateurs — p. 162
+<!-- /sommaire -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -5379,15 +5371,13 @@ Le projet "ArClim" de Météo-France a été retenu dans le cadre du PIA relatif
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p169-t408 pages=169 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 174 |
-| Présentation des crédits et des dépenses fiscales | 181 |
-| Justification au premier euro | 186 |
-| Opérateurs | 210 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 174
+- Présentation des crédits et des dépenses fiscales — p. 181
+- Justification au premier euro — p. 186
+- Opérateurs — p. 210
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Paysages, eau et biodiversité Programme n° 113 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -7790,15 +7780,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p235-t408 pages=235 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 236 |
-| Objectifs et indicateurs de performance | 239 |
-| Présentation des crédits et des dépenses fiscales | 246 |
-| Justification au premier euro | 249 |
-| Opérateurs | 256 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 236
+- Objectifs et indicateurs de performance — p. 239
+- Présentation des crédits et des dépenses fiscales — p. 246
+- Justification au premier euro — p. 249
+- Opérateurs — p. 256
+<!-- /sommaire -->
 
 <!-- p. 236 -->
 <!-- entete-page: 236 Information géographique et cartographique Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -8689,15 +8677,13 @@ En tant que bénéficiaire final (en milliers d’euros)
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p263-t408 pages=263 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 264 |
-| Objectifs et indicateurs de performance | 269 |
-| Présentation des crédits et des dépenses fiscales | 280 |
-| Justification au premier euro | 284 |
-| Opérateurs | 322 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 264
+- Objectifs et indicateurs de performance — p. 269
+- Présentation des crédits et des dépenses fiscales — p. 280
+- Justification au premier euro — p. 284
+- Opérateurs — p. 322
+<!-- /sommaire -->
 
 <!-- p. 264 -->
 <!-- entete-page: 264 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -11677,15 +11663,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p339-t408 pages=339 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 340 |
-| Objectifs et indicateurs de performance | 342 |
-| Présentation des crédits et des dépenses fiscales | 346 |
-| Justification au premier euro | 353 |
-| Opérateurs | 369 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 340
+- Objectifs et indicateurs de performance — p. 342
+- Présentation des crédits et des dépenses fiscales — p. 346
+- Justification au premier euro — p. 353
+- Opérateurs — p. 369
+<!-- /sommaire -->
 
 <!-- p. 340 -->
 <!-- entete-page: 340 Énergie, climat et après-mines Programme n° 174 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -12909,15 +12893,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p379-t418 pages=379 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 380 |
-| Objectifs et indicateurs de performance | 383 |
-| Présentation des crédits et des dépenses fiscales | 392 |
-| Justification au premier euro | 399 |
-| Opérateurs | 444 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 380
+- Objectifs et indicateurs de performance — p. 383
+- Présentation des crédits et des dépenses fiscales — p. 392
+- Justification au premier euro — p. 399
+- Opérateurs — p. 444
+<!-- /sommaire -->
 
 <!-- p. 380 -->
 <!-- entete-page: 380 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

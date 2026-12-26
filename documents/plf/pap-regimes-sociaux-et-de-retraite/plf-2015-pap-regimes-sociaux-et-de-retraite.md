@@ -197,16 +197,14 @@ Les principaux régimes de retraite subventionnés par la mission disposent dés
 
 #### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p013-t369 pages=13 -->
 RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -874,17 +872,15 @@ L’État finance intégralement via la CARCEPT (Caisse Autonome de Retraites Co
 
 #### RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p033-t369 pages=33 -->
 RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 43 |
-| Opérateurs | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 43
+- Opérateurs — p. 48
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -1609,16 +1605,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 #### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p055-t370 pages=55 -->
 RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 57 |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Justification au premier euro | 63 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 57
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Justification au premier euro — p. 63
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

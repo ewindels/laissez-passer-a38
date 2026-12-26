@@ -201,15 +201,13 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 
 ### VERSEMENT DE LA FRANCE À LA GRÈCE AU TITRE DE LA RESTITUTION À CET ÉTAT DES REVENUS PERÇUS SUR LES TITRES GRECS
 
-<!-- tableau id=p013-t341 pages=13 -->
 VERSEMENT DE LA FRANCE À LA GRÈCE AU TITRE DE LA RESTITUTION À CET ÉTAT DES REVENUS PERÇUS SUR LES TITRES GRECS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Justification au premier euro | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Justification au premier euro — p. 18
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

@@ -104,15 +104,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ACTION EXTÉRIEURE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 14 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 14
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Action extérieure de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -466,14 +464,12 @@ A noter, que les crédits de T2 sur le programme 185 sont regroupés sur l'actio
 
 ### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p021-t408 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2807,15 +2803,13 @@ Ces dépenses s’inscrivent dans l’effort global porté sur la sécurité pas
 
 ### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p083-t408 pages=83 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 89 |
-| Présentation des crédits et des dépenses fiscales | 97 |
-| Justification au premier euro | 100 |
-| Opérateurs | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 89
+- Présentation des crédits et des dépenses fiscales — p. 97
+- Justification au premier euro — p. 100
+- Opérateurs — p. 133
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Diplomatie culturelle et d'influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -5133,14 +5127,12 @@ Dans ce contexte de contraction tendancielle des finances publiques, où il est 
 
 ### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p149-t408 pages=149 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 153 |
-| Présentation des crédits et des dépenses fiscales | 157 |
-| Justification au premier euro | 160 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 153
+- Présentation des crédits et des dépenses fiscales — p. 157
+- Justification au premier euro — p. 160
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Français à l'étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -6015,13 +6007,11 @@ Le montant indiqué pour 2016, soit 600 000 €, est une estimation réalisée s
 
 ### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p177-t408 pages=177 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 178 |
-| Présentation des crédits et des dépenses fiscales | 180 |
-| Justification au premier euro | 183 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 178
+- Présentation des crédits et des dépenses fiscales — p. 180
+- Justification au premier euro — p. 183
+<!-- /sommaire -->
 
 <!-- p. 178 -->
 <!-- entete-page: 178 Conférence 'Paris Climat 2015' Programme n° 341 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

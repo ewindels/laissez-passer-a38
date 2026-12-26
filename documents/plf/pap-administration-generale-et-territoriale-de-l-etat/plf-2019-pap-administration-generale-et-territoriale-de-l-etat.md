@@ -295,15 +295,13 @@ judiciaires (du point de vue du citoyen)
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 30 |
-| Opérateurs | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 30
+- Opérateurs — p. 47
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: Programme n° 307 16 Administration territoriale PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1783,14 +1781,12 @@ Ce relèvement du plafond d’emploi lui permettra de réaliser pleinement les m
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p053-t409 pages=53 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 54 |
-| Objectifs et indicateurs de performance | 55 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 54
+- Objectifs et indicateurs de performance — p. 55
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: Programme n° 232 54 Vie politique, cultuelle et associative PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2465,15 +2461,13 @@ Cet outil interministériel a pour objet de permettre aux préfectures, sous-pr�
 
 ### MINISTRE CONCERNÉ : GÉRARD COLLOMB, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p071-t409 pages=71 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 75 |
-| Présentation des crédits et des dépenses fiscales | 83 |
-| Justification au premier euro | 86 |
-| Opérateurs | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 75
+- Présentation des crédits et des dépenses fiscales — p. 83
+- Justification au premier euro — p. 86
+- Opérateurs — p. 110
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: Programme n° 216 72 Conduite et pilotage des politiques de l'intérieur PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

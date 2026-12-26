@@ -137,15 +137,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ##### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-<!-- tableau id=p009-t174 pages=9 -->
 GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 10 |
-| Indicateurs principaux de la mission | 15 |
-| Récapitulation des crédits | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 10
+- Indicateurs principaux de la mission — p. 15
+- Récapitulation des crédits — p. 16
+<!-- /sommaire -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
@@ -3250,15 +3248,13 @@ La prévision à la hausse du ratio pour 2009 s’explique, d’une part, par la
 
 ##### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p101-t247 pages=101 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 102 |
-| Présentation des crédits et des dépenses fiscales | 103 |
-| Présentation du programme et des actions | 106 |
-| Justification au premier euro | 111 |
-| Analyse des coûts du programme et des actions | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 103
+- Présentation du programme et des actions — p. 106
+- Justification au premier euro — p. 111
+- Analyse des coûts du programme et des actions — p. 117
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -7304,17 +7300,15 @@ Dans la continuité des exercices précédents et en application notamment de re
 
 ##### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE (HORS CHORUS)
 
-<!-- tableau id=p229-t173 pages=229 -->
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE (HORS CHORUS)
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 230 |
-| Présentation des crédits et des dépenses fiscales | 231 |
-| Présentation du programme et des actions | 234 |
-| Justification au premier euro | 237 |
-| Analyse des coûts du programme et des actions | 246 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 230
+- Présentation des crédits et des dépenses fiscales — p. 231
+- Présentation du programme et des actions — p. 234
+- Justification au premier euro — p. 237
+- Analyse des coûts du programme et des actions — p. 246
+<!-- /sommaire -->
 
 <!-- p. 230 -->
 <!-- entete-page: 230 Conduite et pilotage des politiques économique et financière (hors Chorus) Programme n° 318 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

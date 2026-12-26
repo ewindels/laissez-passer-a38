@@ -170,15 +170,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p011-t225 pages=11 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 12 |
-| Présentation des crédits et des dépenses fiscales | 13 |
-| Présentation du programme et des actions | 17 |
-| Objectifs et indicateurs de performance | 20 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 12
+- Présentation des crédits et des dépenses fiscales — p. 13
+- Présentation du programme et des actions — p. 17
+- Objectifs et indicateurs de performance — p. 20
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Concours financiers aux communes et groupements de communes Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -610,14 +608,12 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 
 ## CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p029-t225 pages=29 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Présentation du programme et des actions | 35 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Présentation du programme et des actions — p. 35
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Concours financiers aux départements Programme n° 120 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
@@ -952,14 +948,12 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 
 ## CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p045-t225 pages=45 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Présentation du programme et des actions | 51 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Présentation du programme et des actions — p. 51
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Concours financiers aux régions Programme n° 121 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->

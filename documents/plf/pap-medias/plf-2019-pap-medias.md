@@ -248,14 +248,12 @@ Indicateur P334.1.1 : Fréquentation des bibliothèques (du point de vue du cito
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p015-t409 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Presse et médias Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1155,15 +1153,13 @@ Le niveau de dotation prévu en 2019, en reconduction par rapport à 2018, perme
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p047-t409 pages=47 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 51 |
-| Présentation des crédits et des dépenses fiscales | 55 |
-| Justification au premier euro | 59 |
-| Opérateurs | 74 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 51
+- Présentation des crédits et des dépenses fiscales — p. 55
+- Justification au premier euro — p. 59
+- Opérateurs — p. 74
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Livre et industries culturelles Programme n° 334 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

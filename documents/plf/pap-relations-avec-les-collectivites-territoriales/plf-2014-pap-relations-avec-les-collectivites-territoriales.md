@@ -265,16 +265,14 @@ La trajectoire 2014-2015 des indicateurs relatifs à la péréquation verticale 
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p013-t382 pages=13 -->
 CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
@@ -674,15 +672,13 @@ L’action n°02 du programme 119 « Concours financiers aux communes » regroup
 
 ### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p029-t382 pages=29 -->
 CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Concours financiers aux départements Programme n° 120 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2014 -->
@@ -1210,17 +1206,15 @@ La DGD inclut notamment : - la DGD Corse qui correspond à une partie de la comp
 
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p049-t370 pages=49 -->
 CONCOURS SPÉCIFIQUES ET ADMINISTRATION MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 52 |
-| Présentation des crédits et des dépenses fiscales | 53 |
-| Justification au premier euro | 56 |
-| Analyse des coûts du programme et des actions | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 53
+- Justification au premier euro — p. 56
+- Analyse des coûts du programme et des actions — p. 66
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->

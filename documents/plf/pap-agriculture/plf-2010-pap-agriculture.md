@@ -107,15 +107,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### AGRICULTURE, PÊCHE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-<!-- tableau id=p007-t174 pages=7 -->
 AGRICULTURE, PÊCHE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Indicateurs principaux de la mission | 15 |
-| Récapitulation des crédits | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Indicateurs principaux de la mission — p. 15
+- Récapitulation des crédits — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, pêche, alimentation, forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->

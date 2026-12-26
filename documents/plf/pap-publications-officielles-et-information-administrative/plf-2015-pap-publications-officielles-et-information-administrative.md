@@ -97,16 +97,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 10 |
-| Évaluation des recettes | 11 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 10
+- Évaluation des recettes — p. 11
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
@@ -409,17 +407,15 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ÉDITION ET DIFFUSION MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p019-t357 pages=19 -->
 ÉDITION ET DIFFUSION MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 32 |
-| Analyse des coûts du programme et des actions | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 32
+- Analyse des coûts du programme et des actions — p. 39
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Édition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -1050,17 +1046,15 @@ La répartition des crédits entre actions du programme 623 passe respectivement
 
 ### PILOTAGE ET RESSOURCES HUMAINES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p041-t357 pages=41 -->
 PILOTAGE ET RESSOURCES HUMAINES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 42 |
-| Objectifs et indicateurs de performance | 44 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Justification au premier euro | 53 |
-| Analyse des coûts du programme et des actions | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 42
+- Objectifs et indicateurs de performance — p. 44
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Justification au premier euro — p. 53
+- Analyse des coûts du programme et des actions — p. 62
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

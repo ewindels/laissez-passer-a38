@@ -237,20 +237,18 @@ Adit, Airbus Defence and Space Holding France SAS, ArianeGroup SAS, Aubert & Du
 
 <!-- p. 13 -->
 
-<!-- tableau id=p013-t442 pages=13 -->
-|  |  |
-| --- | --- |
-| Missions et doctrine | 14 |
-| Les équipes de l’APE | 15 |
-| Chiffres clés | 16 |
-| Faits marquants | 18 |
-| Responsabilité sociale, sociétale et environnementale | 22 |
-| L’État, actionnaire unique d’EDF, pour quels enjeux ? | 24 |
-| L’« Industrie Verte », une feuille de route pour les entreprises du portefeuille de l’État | 25 |
-| Gouvernance et nominations | 27 |
-| Gestion du portefeuille | 29 |
-| Synthèse des comptes combinés (2022) de l’État actionnaire | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Missions et doctrine — p. 14
+- Les équipes de l’APE — p. 15
+- Chiffres clés — p. 16
+- Faits marquants — p. 18
+- Responsabilité sociale, sociétale et environnementale — p. 22
+- L’État, actionnaire unique d’EDF, pour quels enjeux ? — p. 24
+- L’« Industrie Verte », une feuille de route pour les entreprises du portefeuille de l’État — p. 25
+- Gouvernance et nominations — p. 27
+- Gestion du portefeuille — p. 29
+- Synthèse des comptes combinés (2022) de l’État actionnaire — p. 36
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Rapport d’activité 2022 – 2023 de l’APE -->
@@ -1494,16 +1492,14 @@ Les capitaux propres part du groupe s’élèvent à 131,3 Md€ au 31 décemb
 
 ### FICHES ENTREPRISES
 
-<!-- tableau id=p047-t661 pages=47 -->
 FICHES ENTREPRISES
 
-|  |  |
-| --- | --- |
-| Énergie | 48 |
-| Industrie | 60 |
-| Services & finance | 72 |
-| Transports | 86 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Énergie — p. 48
+- Industrie — p. 60
+- Services & finance — p. 72
+- Transports — p. 86
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 

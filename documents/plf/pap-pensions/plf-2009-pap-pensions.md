@@ -462,17 +462,15 @@ Ces recettes ne proviennent pas de versements du budget général.
 
 ### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p019-t212 pages=19 -->
 PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Présentation du programme et des actions | 24 |
-| Objectifs et indicateurs de performance | 31 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Présentation du programme et des actions — p. 24
+- Objectifs et indicateurs de performance — p. 31
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -1102,17 +1100,15 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 
 ### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p041-t212 pages=41 -->
 OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Présentation du programme et des actions | 46 |
-| Objectifs et indicateurs de performance | 50 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Présentation du programme et des actions — p. 46
+- Objectifs et indicateurs de performance — p. 50
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

@@ -1246,15 +1246,13 @@ La Cour formule les nouvelles recommandations suivantes :
 
 ## Sommaire des réponses
 
-<!-- tableau id=p061-t207 pages=61 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Garde des sceaux, ministre de la justice | 62 |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 65 |
-| Ministre de l’intérieur | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Garde des sceaux, ministre de la justice — p. 62
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 65
+- Ministre de l’intérieur — p. 66
+<!-- /sommaire -->
 
 ## Destinataire n’ayant pas répondu
 
@@ -1521,15 +1519,13 @@ La Cour formule ainsi les recommandations suivantes :
 
 ## Sommaire des réponses
 
-<!-- tableau id=p075-t207 pages=75 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Ministre de l’éducation nationale | 76 |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 78 |
-| Ministre de la réforme de l’État, de la décentralisation et de la fonction publique | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de l’éducation nationale — p. 76
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 78
+- Ministre de la réforme de l’État, de la décentralisation et de la fonction publique — p. 81
+<!-- /sommaire -->
 
 ## Destinataire n’ayant pas répondu
 
@@ -1841,17 +1837,15 @@ Tout en prenant acte des progrès accomplis, la Cour formule les recommandations
 
 ## Sommaire des réponses
 
-<!-- tableau id=p095-t195 pages=95 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 96 |
-| Ministre de l’enseignement supérieur et de la recherche | 97 |
-| Ministre des outre-mer | 98 |
-| Préfet, administrateur supérieur des terres australes et antarctiques françaises | 100 |
-| Directeur de l’Institut polaire français Paul-Émile Victor | 101 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 96
+- Ministre de l’enseignement supérieur et de la recherche — p. 97
+- Ministre des outre-mer — p. 98
+- Préfet, administrateur supérieur des terres australes et antarctiques françaises — p. 100
+- Directeur de l’Institut polaire français Paul-Émile Victor — p. 101
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
@@ -2478,19 +2472,17 @@ Source : Cour de comptes
 
 ## Sommaire des réponses
 
-<!-- tableau id=p125-t195 pages=125 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 126 |
-| Ministre de l’intérieur | 127 |
-| Ministre de l’écologie, du développement durable et de l’énergie | 131 |
-| Ministre de la réforme de l’État, de la décentralisation et de la fonction publique | 136 |
-| Président de l’assemblée des communautés de France (ADCF) | 140 |
-| Président de l’agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 146 |
-| Président de l’association AMORCE | 148 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 126
+- Ministre de l’intérieur — p. 127
+- Ministre de l’écologie, du développement durable et de l’énergie — p. 131
+- Ministre de la réforme de l’État, de la décentralisation et de la fonction publique — p. 136
+- Président de l’assemblée des communautés de France (ADCF) — p. 140
+- Président de l’agence de l’environnement et de la maîtrise de l’énergie (ADEME) — p. 146
+- Président de l’association AMORCE — p. 148
+<!-- /sommaire -->
 
 ## Destinataires n’ayant pas répondu
 
@@ -3094,23 +3086,21 @@ La Cour et la chambre régionale des comptes recommandent au syndicat mixte de :
 
 ## Sommaire des réponses
 
-<!-- tableau id=p159-t195 pages=159 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 160 |
-| Ministre de l’égalité des territoires et du logement | 161 |
-| Ministre de l’intérieur | 162 |
-| Préfet de la région Rhône-Alpes | 163 |
-| Préfet de l’Ain | 164 |
-| Président du conseil régional de Rhône-Alpes | 166 |
-| Président du conseil général de l’Ain | 167 |
-| Président de la communauté urbaine de Lyon | 169 |
-| Président de la communauté de communes de la Plaine de l’Ain | 170 |
-| Président du syndicat mixte du parc industriel de la Plaine de l’Ain | 172 |
-| Maire de la commune de Lagnieu | 176 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 160
+- Ministre de l’égalité des territoires et du logement — p. 161
+- Ministre de l’intérieur — p. 162
+- Préfet de la région Rhône-Alpes — p. 163
+- Préfet de l’Ain — p. 164
+- Président du conseil régional de Rhône-Alpes — p. 166
+- Président du conseil général de l’Ain — p. 167
+- Président de la communauté urbaine de Lyon — p. 169
+- Président de la communauté de communes de la Plaine de l’Ain — p. 170
+- Président du syndicat mixte du parc industriel de la Plaine de l’Ain — p. 172
+- Maire de la commune de Lagnieu — p. 176
+<!-- /sommaire -->
 
 ## Destinataires n’ayant pas répondu
 
@@ -3703,18 +3693,16 @@ En ce qui concerne, les tutelles de l’agence :
 
 ## Sommaire des réponses
 
-<!-- tableau id=p191-t201 pages=191 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Ministre des affaires étrangères | 192 |
-| Garde des sceaux, ministre de la justice | 197 |
-| Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 199 |
-| Ministre des affaires sociales et de la santé | 200 |
-| Directrice générale de l’Agence française de l’adoption | 202 |
-| Président de l’Assemblée des départements de France (ADF) | 204 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre des affaires étrangères — p. 192
+- Garde des sceaux, ministre de la justice — p. 197
+- Ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 199
+- Ministre des affaires sociales et de la santé — p. 200
+- Directrice générale de l’Agence française de l’adoption — p. 202
+- Président de l’Assemblée des départements de France (ADF) — p. 204
+<!-- /sommaire -->
 
 ## Destinataire n’ayant pas répondu
 
@@ -4245,20 +4233,18 @@ LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSU
 
 ## Sommaire des réponses
 
-<!-- tableau id=p219-t195 pages=219 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Garde des sceaux, ministre de la justice | 220 |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 223 |
-| Réponse commune de la ministre des affaires sociales et de la santé et de la ministre déléguée auprès de la ministre des affaires sociales et de la santé, chargée des personnes handicapées et de la lutte contre l’exclusion | 224 |
-| Réponse commune de la présidente et de la directrice du groupement d’intérêt public enfance en danger (GIPED) | 227 |
-| Présidente de l’association française d’information et de recherche sur l’enfance maltraitée (AFIREM) | 239 |
-| Président de la Convention nationale des associations de protection de l’enfance (CNAPE) | 240 |
-| Président de l’Union nationale des associations familiales (UNAF) | 242 |
-| Président de La Voix de l’Enfant | 245 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Garde des sceaux, ministre de la justice — p. 220
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 223
+- Réponse commune de la ministre des affaires sociales et de la santé et de la ministre déléguée auprès de la ministre des affaires sociales et de la santé, chargée des personnes handicapées et de la lutte contre l’exclusion — p. 224
+- Réponse commune de la présidente et de la directrice du groupement d’intérêt public enfance en danger (GIPED) — p. 227
+- Présidente de l’association française d’information et de recherche sur l’enfance maltraitée (AFIREM) — p. 239
+- Président de la Convention nationale des associations de protection de l’enfance (CNAPE) — p. 240
+- Président de l’Union nationale des associations familiales (UNAF) — p. 242
+- Président de La Voix de l’Enfant — p. 245
+<!-- /sommaire -->
 
 ## Destinataires n’ayant pas répondu
 
@@ -5015,16 +5001,14 @@ La Cour ajoute les recommandations suivantes à l’attention de Pôle emploi :
 
 ## Sommaire des réponses
 
-<!-- tableau id=p259-t195 pages=259 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 260 |
-| Ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social | 261 |
-| Directeur général de Pôle emploi | 263 |
-| Directeur général de l’Unédic | 265 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 260
+- Ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social — p. 261
+- Directeur général de Pôle emploi — p. 263
+- Directeur général de l’Unédic — p. 265
+<!-- /sommaire -->
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
@@ -5636,16 +5620,14 @@ La Cour formule ainsi les recommandations suivantes :
 
 ## Sommaire des réponses
 
-<!-- tableau id=p293-t207 pages=293 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances, du ministre des affaires sociales et de la santé, du ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 294 |
-| Réponse commune de la présidente du conseil d’administration du fonds d’indemnisation des victimes de l’amiante et de la directrice du Fonds d’indemnisation des victimes de l’amiante (FIVA) | 299 |
-| Présidente du conseil de surveillance du Fonds de cessation anticipée d’activité des travailleurs de l’amiante (FCAATA) | 302 |
-| Directeur général de la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) | 303 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances, du ministre des affaires sociales et de la santé, du ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 294
+- Réponse commune de la présidente du conseil d’administration du fonds d’indemnisation des victimes de l’amiante et de la directrice du Fonds d’indemnisation des victimes de l’amiante (FIVA) — p. 299
+- Présidente du conseil de surveillance du Fonds de cessation anticipée d’activité des travailleurs de l’amiante (FCAATA) — p. 302
+- Directeur général de la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) — p. 303
+<!-- /sommaire -->
 
 ## Destinataire n’ayant pas répondu
 
@@ -6055,15 +6037,13 @@ La Cour formule les recommandations suivantes :
 
 ## Sommaire des réponses
 
-<!-- tableau id=p317-t210 pages=317 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Premier ministre | 318 |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 320 |
-| Président de la société anonyme de composition et d’impression des journaux officiels (SACI-JO) | 321 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Premier ministre — p. 318
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 320
+- Président de la société anonyme de composition et d’impression des journaux officiels (SACI-JO) — p. 321
+<!-- /sommaire -->
 
 <!-- p. 318 -->
 <!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
@@ -6457,16 +6437,14 @@ LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE
 
 ## Sommaire des réponses
 
-<!-- tableau id=p339-t210 pages=339 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 340 |
-| Ministre délégué auprès du ministre de l’écologie, du développement durable et de l’énergie, chargé des transports, de la mer et de la pêche | 341 |
-| Président de la Société nationale des chemins de fer français (SNCF) | 343 |
-| Directeur de l’Agence centrale des organismes de sécurité sociale (ACOSS) | 345 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 340
+- Ministre délégué auprès du ministre de l’écologie, du développement durable et de l’énergie, chargé des transports, de la mer et de la pêche — p. 341
+- Président de la Société nationale des chemins de fer français (SNCF) — p. 343
+- Directeur de l’Agence centrale des organismes de sécurité sociale (ACOSS) — p. 345
+<!-- /sommaire -->
 
 ## Destinataire n’ayant pas répondu
 
@@ -7528,22 +7506,20 @@ En conséquence, la Cour recommande de supprimer l’établissement public de la
 
 ## Sommaire des réponses
 
-<!-- tableau id=p397-t210 pages=397 -->
 Sommaire des réponses
 
-|  |  |
-| --- | --- |
-| Ministre de l’éducation nationale | 398 |
-| Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget | 399 |
-| Ministre de l’enseignement supérieur et de la recherche | 404 |
-| Recteur de l’académie de Paris et président de l’établissement public de la Chancellerie de Paris | 406 |
-| Locataire du F6 de la rue Jacob | 423 |
-| Locataire du F3 de la rue Jacob | 424 |
-| Locataire du duplex F3 de la rue Jacob | 425 |
-| Locataire du studio de la rue Jacob | 426 |
-| Locataire du F4 de la rue de l’Annonciation | 427 |
-| Locataire de la rue Champollion | 428 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de l’éducation nationale — p. 398
+- Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 399
+- Ministre de l’enseignement supérieur et de la recherche — p. 404
+- Recteur de l’académie de Paris et président de l’établissement public de la Chancellerie de Paris — p. 406
+- Locataire du F6 de la rue Jacob — p. 423
+- Locataire du F3 de la rue Jacob — p. 424
+- Locataire du duplex F3 de la rue Jacob — p. 425
+- Locataire du studio de la rue Jacob — p. 426
+- Locataire du F4 de la rue de l’Annonciation — p. 427
+- Locataire de la rue Champollion — p. 428
+<!-- /sommaire -->
 
 <!-- p. 398 -->
 <!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->

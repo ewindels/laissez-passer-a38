@@ -263,16 +263,14 @@ L’affectation de recettes au CAS a été ajustée en loi de finances rectifica
 
 ### SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p015-t331 pages=15 -->
 SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

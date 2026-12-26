@@ -99,15 +99,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Aide publique au développement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -326,14 +324,12 @@ Les crédits de soutien ainsi déversés sur le programme 110 sont répartis sur
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1183,14 +1179,12 @@ La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette d
 
 ### MINISTRE CONCERNÉ :JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p047-t409 pages=47 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 52 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Solidarité à l'égard des pays en développement Programme n° 209 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

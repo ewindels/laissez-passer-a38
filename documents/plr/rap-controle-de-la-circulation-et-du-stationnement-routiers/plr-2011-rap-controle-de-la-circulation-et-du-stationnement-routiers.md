@@ -404,17 +404,15 @@ Le montant des recettes reversées à la première section du compte d’affecta
 
 ### MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p015-t224 pages=15 -->
 MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -1929,17 +1927,15 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 
 ### MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p047-t224 pages=47 -->
 MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Rappel de la présentation du programme | 53 |
-| Objectifs et indicateurs de performance | 55 |
-| Justification au premier euro | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Rappel de la présentation du programme — p. 53
+- Objectifs et indicateurs de performance — p. 55
+- Justification au premier euro — p. 56
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -2258,15 +2254,13 @@ Les dépenses réalisées en investissement portent sur le marché d’assistanc
 
 CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p061-t224 pages=61 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Présentation des crédits et des dépenses fiscales | 63 |
-| Rappel de la présentation du programme | 66 |
-| Objectifs et indicateurs de performance | 68 |
-| Justification au premier euro | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 63
+- Rappel de la présentation du programme — p. 66
+- Objectifs et indicateurs de performance — p. 68
+- Justification au premier euro — p. 69
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -2646,14 +2640,12 @@ Les dépenses de l’ANTAI en 2011 ont supporté au titre du PVé des dépenses 
 
 CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION
 
-<!-- tableau id=p073-t234 pages=73 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Présentation des crédits et des dépenses fiscales | 75 |
-| Rappel de la présentation du programme | 78 |
-| Justification au premier euro | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 75
+- Rappel de la présentation du programme — p. 78
+- Justification au premier euro — p. 80
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
@@ -3038,16 +3030,14 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en Co
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p087-t224 pages=87 -->
 MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 88 |
-| Présentation des crédits et des dépenses fiscales | 89 |
-| Rappel de la présentation du programme | 92 |
-| Justification au premier euro | 94 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 89
+- Rappel de la présentation du programme — p. 92
+- Justification au premier euro — p. 94
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Désendettement de l’État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->

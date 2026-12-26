@@ -239,15 +239,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p015-t212 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 27 |
-| Objectifs et indicateurs de performance | 29 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 27
+- Objectifs et indicateurs de performance — p. 29
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Programme exceptionnel d’investissement public Programme n° 315 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -2390,15 +2388,13 @@ En 2009, les trois établissements publics susvisés ont bénéficié de crédit
 
 ### SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p073-t212 pages=73 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Présentation des crédits et des dépenses fiscales | 76 |
-| Rappel de la présentation du programme | 82 |
-| Objectifs et indicateurs de performance | 84 |
-| Justification au premier euro | 92 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 76
+- Rappel de la présentation du programme — p. 82
+- Objectifs et indicateurs de performance — p. 84
+- Justification au premier euro — p. 92
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -3885,15 +3881,13 @@ Du fait d'un coût de la mesure inférieur aux prévisions, un rétablissement d
 
 ### EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p115-t212 pages=115 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 116 |
-| Présentation des crédits et des dépenses fiscales | 118 |
-| Rappel de la présentation du programme | 124 |
-| Objectifs et indicateurs de performance | 126 |
-| Justification au premier euro | 132 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 116
+- Présentation des crédits et des dépenses fiscales — p. 118
+- Rappel de la présentation du programme — p. 124
+- Objectifs et indicateurs de performance — p. 126
+- Justification au premier euro — p. 132
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

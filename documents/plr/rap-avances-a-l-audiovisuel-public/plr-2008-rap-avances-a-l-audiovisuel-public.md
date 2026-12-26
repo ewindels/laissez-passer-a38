@@ -291,17 +291,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p015-t199 pages=15 -->
 FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -1024,17 +1022,15 @@ BILAN CONSOLIDE - PASSIF
 
 ### ARTE-FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p039-t199 pages=39 -->
 ARTE-FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Rappel de la présentation du programme | 46 |
-| Objectifs et indicateurs de performance | 48 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Rappel de la présentation du programme — p. 46
+- Objectifs et indicateurs de performance — p. 48
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 ARTE-France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -1735,17 +1731,15 @@ BILAN PROVISOIRE D’ARTE FRANCE – PASSIF :
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p061-t199 pages=61 -->
 RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Rappel de la présentation du programme | 68 |
-| Objectifs et indicateurs de performance | 70 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Rappel de la présentation du programme — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -2441,17 +2435,15 @@ Bilan – passif :
 
 ### RADIO FRANCE INTERNATIONALE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p083-t199 pages=83 -->
 RADIO FRANCE INTERNATIONALE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Présentation des crédits et des dépenses fiscales | 85 |
-| Rappel de la présentation du programme | 89 |
-| Objectifs et indicateurs de performance | 91 |
-| Justification au premier euro | 94 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Présentation des crédits et des dépenses fiscales — p. 85
+- Rappel de la présentation du programme — p. 89
+- Objectifs et indicateurs de performance — p. 91
+- Justification au premier euro — p. 94
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Radio France Internationale Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
@@ -2890,17 +2882,15 @@ Par ailleurs, au regard de la situation des capitaux propres de RFI qui sont dev
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p099-t199 pages=99 -->
 INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Présentation des crédits et des dépenses fiscales | 101 |
-| Rappel de la présentation du programme | 105 |
-| Objectifs et indicateurs de performance | 107 |
-| Justification au premier euro | 111 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Présentation des crédits et des dépenses fiscales — p. 101
+- Rappel de la présentation du programme — p. 105
+- Objectifs et indicateurs de performance — p. 107
+- Justification au premier euro — p. 111
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

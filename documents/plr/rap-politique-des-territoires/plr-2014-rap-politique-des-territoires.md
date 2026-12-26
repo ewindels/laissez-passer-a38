@@ -2204,16 +2204,14 @@ Les dépenses d’investissement, si elles ont un impact budgétaire, ne traduis
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p069-t357 pages=69 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 78 |
-| Justification au premier euro | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 78
+- Justification au premier euro — p. 82
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Interventions territoriales de l'État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

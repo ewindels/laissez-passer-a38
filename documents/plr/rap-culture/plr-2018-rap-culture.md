@@ -412,17 +412,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### PATRIMOINES
 
-<!-- tableau id=p019-t331 pages=19 -->
 PATRIMOINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 45 |
-| Opérateurs | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 45
+- Opérateurs — p. 76
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -5679,17 +5677,15 @@ L’écart entre la prévision des emplois et la réalisation en 2018 est consé
 
 ### CRÉATION
 
-<!-- tableau id=p145-t331 pages=145 -->
 CRÉATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 149 |
-| Présentation des crédits et des dépenses fiscales | 156 |
-| Justification au premier euro | 164 |
-| Opérateurs | 188 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 149
+- Présentation des crédits et des dépenses fiscales — p. 156
+- Justification au premier euro — p. 164
+- Opérateurs — p. 188
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -9136,17 +9132,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
-<!-- tableau id=p231-t331 pages=231 -->
 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 232 |
-| Objectifs et indicateurs de performance | 238 |
-| Présentation des crédits et des dépenses fiscales | 246 |
-| Justification au premier euro | 251 |
-| Opérateurs | 291 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 232
+- Objectifs et indicateurs de performance — p. 238
+- Présentation des crédits et des dépenses fiscales — p. 246
+- Justification au premier euro — p. 251
+- Opérateurs — p. 291
+<!-- /sommaire -->
 
 <!-- p. 232 -->
 <!-- entete-page: 232 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

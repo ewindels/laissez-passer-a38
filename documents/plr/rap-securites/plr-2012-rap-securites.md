@@ -3041,17 +3041,15 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### GENDARMERIE NATIONALE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p087-t370 pages=87 -->
 GENDARMERIE NATIONALE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 88 |
-| Objectifs et indicateurs de performance | 91 |
-| Présentation des crédits et des dépenses fiscales | 111 |
-| Justification au premier euro | 118 |
-| Analyse des coûts du programme et des actions | 140 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 88
+- Objectifs et indicateurs de performance — p. 91
+- Présentation des crédits et des dépenses fiscales — p. 111
+- Justification au premier euro — p. 118
+- Analyse des coûts du programme et des actions — p. 140
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

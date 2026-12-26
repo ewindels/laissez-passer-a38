@@ -200,13 +200,11 @@ La prévision de recettes du CAS FNDMA pour 2018 a été établie sur le base de
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p013-t409 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -459,14 +457,12 @@ La répartition régionale de ce montant est la suivante :
 
 ### MINISTRE CONCERNÉE :MURIEL PÉNICAUD, MINISTRE DU TRAVAIL
 
-<!-- tableau id=p023-t419 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

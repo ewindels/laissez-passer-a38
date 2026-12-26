@@ -321,15 +321,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### INDUSTRIES CINÉMATOGRAPHIQUES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p015-t212 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 23 |
-| Objectifs et indicateurs de performance | 26 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 23
+- Objectifs et indicateurs de performance — p. 26
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Industries cinématographiques Programme n° 711 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -1147,15 +1145,13 @@ Le transfert en 2007 au CNC du recouvrement de la taxe sur le prix des entrées 
 
 ### INDUSTRIES AUDIOVISUELLES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p041-t212 pages=41 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Rappel de la présentation du programme | 50 |
-| Objectifs et indicateurs de performance | 52 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Rappel de la présentation du programme — p. 50
+- Objectifs et indicateurs de performance — p. 52
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Industries audiovisuelles Programme n° 712 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -1773,15 +1769,13 @@ Le transfert en 2007 au CNC du recouvrement de la taxe sur le prix des entrées 
 
 ### SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p061-t212 pages=61 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Rappel de la présentation du programme | 68 |
-| Objectifs et indicateurs de performance | 70 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Rappel de la présentation du programme — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Soutien à l’expression radiophonique locale Programme n° 713 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

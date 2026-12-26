@@ -102,16 +102,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-<!-- tableau id=p007-t391 pages=7 -->
 CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 11 |
-| Équilibre du compte et évaluation des recettes | 12 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 11
+- Équilibre du compte et évaluation des recettes — p. 12
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -346,14 +344,12 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1189,15 +1185,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p039-t450 pages=39 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Objectifs et indicateurs de performance | 42 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Justification au premier euro | 46 |
-| Opérateurs | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Objectifs et indicateurs de performance — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Justification au premier euro — p. 46
+- Opérateurs — p. 51
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1666,13 +1660,11 @@ S’agissant des emplois hors plafond, il est prévu de les porter à 8 ETPT afi
 
 ### MINISTRE CONCERNÉ : CHRISTOPHE CASTANER, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p055-t461 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1873,13 +1865,11 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p063-t450 pages=63 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 68
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Désendettement de l'État Programme n° 755 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

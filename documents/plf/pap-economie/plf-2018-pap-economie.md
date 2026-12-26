@@ -110,15 +110,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCONOMIE
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCONOMIE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -524,15 +522,13 @@ Le montant de ce déversement du programme 134 vers le programme 149 « Économi
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t409 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 43 |
-| Opérateurs | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 43
+- Opérateurs — p. 73
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -2872,14 +2868,12 @@ En ce qui concerne l’exercice 2018, le plafond d’emplois s’élève à 1 51
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p085-t409 pages=85 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 88 |
-| Présentation des crédits et des dépenses fiscales | 90 |
-| Justification au premier euro | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 90
+- Justification au premier euro — p. 93
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Plan 'France Très haut débit' Programme n° 343 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -3164,14 +3158,12 @@ Le Grand plan d’investissement poursuit le soutien au déploiement du très ha
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p097-t409 pages=97 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 101 |
-| Présentation des crédits et des dépenses fiscales | 105 |
-| Justification au premier euro | 108 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 101
+- Présentation des crédits et des dépenses fiscales — p. 105
+- Justification au premier euro — p. 108
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -4263,14 +4255,12 @@ La formation de statisticiens-économistes pour l’administration et le secteur
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p125-t409 pages=125 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 126 |
-| Objectifs et indicateurs de performance | 128 |
-| Présentation des crédits et des dépenses fiscales | 135 |
-| Justification au premier euro | 139 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 126
+- Objectifs et indicateurs de performance — p. 128
+- Présentation des crédits et des dépenses fiscales — p. 135
+- Justification au premier euro — p. 139
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

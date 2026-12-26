@@ -101,15 +101,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Administration générale et territoriale de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -413,15 +411,13 @@ Les programmes 307 et 216 de la mission « Administration générale et territor
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p019-t396 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 33 |
-| Opérateurs | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 33
+- Opérateurs — p. 47
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Administration territoriale Programme n° 307 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1800,14 +1796,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p055-t396 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 57 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 57
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 64
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Vie politique, cultuelle et associative Programme n° 232 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2582,15 +2576,13 @@ En 2016, il est prévu :
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p077-t396 pages=77 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 81 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Justification au premier euro | 91 |
-| Opérateurs | 111 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 81
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Justification au premier euro — p. 91
+- Opérateurs — p. 111
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

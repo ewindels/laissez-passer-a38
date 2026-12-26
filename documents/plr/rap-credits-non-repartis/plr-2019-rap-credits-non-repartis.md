@@ -160,13 +160,11 @@ Récapitulation des crédits 8
 
 ### PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
 
-<!-- tableau id=p011-t404 pages=11 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 12 |
-| Présentation des crédits | 13 |
-| Justification au premier euro | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 12
+- Présentation des crédits — p. 13
+- Justification au premier euro — p. 16
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 BILAN STRATÉGIQUE PLR 2019 -->
@@ -343,13 +341,11 @@ PASSAGE DU PLF À LA LFI
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Présentation des crédits | 19 |
-| Justification au premier euro | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Présentation des crédits — p. 19
+- Justification au premier euro — p. 22
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 BILAN STRATÉGIQUE PLR 2019 -->

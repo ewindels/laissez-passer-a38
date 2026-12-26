@@ -86,16 +86,14 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t174 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 11 |
-| Évaluation des recettes | 12 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 11
+- Évaluation des recettes — p. 12
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
@@ -427,15 +425,13 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### EDITION ET DIFFUSION MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p019-t225 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Présentation du programme et des actions | 25 |
-| Objectifs et indicateurs de performance | 28 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Présentation du programme et des actions — p. 25
+- Objectifs et indicateurs de performance — p. 28
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Edition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -1262,15 +1258,13 @@ Elles représentent 3 360 000 € d'AE et 13 975 000 € de CP. Elles concernent
 
 ### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p045-t225 pages=45 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Présentation du programme et des actions | 51 |
-| Objectifs et indicateurs de performance | 54 |
-| Justification au premier euro | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Présentation du programme et des actions — p. 51
+- Objectifs et indicateurs de performance — p. 54
+- Justification au premier euro — p. 57
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Pilotage et activités de développement des publications Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

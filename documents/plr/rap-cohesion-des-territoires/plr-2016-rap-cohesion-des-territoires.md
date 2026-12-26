@@ -114,15 +114,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Égalité des territoires et logement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -540,16 +538,14 @@ L’écart entre les coûts directs (700 M€) et les dépenses directes (828 M�
 
 ### HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
-<!-- tableau id=p021-t331 pages=21 -->
 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1621,16 +1617,14 @@ DÉPENSES D’INTERVENTION
 
 ### AIDE À L'ACCÈS AU LOGEMENT
 
-<!-- tableau id=p055-t331 pages=55 -->
 AIDE À L'ACCÈS AU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 67
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Aide à l'accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2205,17 +2199,15 @@ En 2015, un versement avait été effectué au fonds GURL pour un montant de 3 7
 
 ### URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
-<!-- tableau id=p075-t331 pages=75 -->
 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 82 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 108 |
-| Opérateurs | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 108
+- Opérateurs — p. 133
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4800,15 +4792,13 @@ En exécution 2016, le niveau des emplois de l’ANCOLS s’établit à 149,7 ET
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES
 
-<!-- tableau id=p151-t331 pages=151 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 152 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Justification au premier euro | 157 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Justification au premier euro — p. 157
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Conduite et pilotage des politiques du logement et de l’égalité des territoires Programme n° 337 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

@@ -3217,17 +3217,15 @@ Les actions 07 « Prospective de défense » et 08 « Relations internationales 
 
 ### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p087-t370 pages=87 -->
 PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 88 |
-| Objectifs et indicateurs de performance | 91 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 116 |
-| Analyse des coûts du programme et des actions | 216 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 88
+- Objectifs et indicateurs de performance — p. 91
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 116
+- Analyse des coûts du programme et des actions — p. 216
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -14728,17 +14726,15 @@ L’action 05 « Systèmes d'information, d'administration et de gestion » regr
 
 ### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-<!-- tableau id=p369-t370 pages=369 -->
 ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 370 |
-| Objectifs et indicateurs de performance | 372 |
-| Présentation des crédits et des dépenses fiscales | 377 |
-| Justification au premier euro | 390 |
-| Analyse des coûts du programme et des actions | 558 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 370
+- Objectifs et indicateurs de performance — p. 372
+- Présentation des crédits et des dépenses fiscales — p. 377
+- Justification au premier euro — p. 390
+- Analyse des coûts du programme et des actions — p. 558
+<!-- /sommaire -->
 
 <!-- p. 370 -->
 <!-- entete-page: 370 Équipement des forces Programme n° 146 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -22798,17 +22794,15 @@ L’ensemble des actions du programme bénéficient par ailleurs des prestations
 
 ### EXCELLENCE TECHNOLOGIQUE DES INDUSTRIES DE DÉFENSE
 
-<!-- tableau id=p563-t331 pages=563 -->
 EXCELLENCE TECHNOLOGIQUE DES INDUSTRIES DE DÉFENSE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 564 |
-| Objectifs et indicateurs de performance | 565 |
-| Présentation des crédits et des dépenses fiscales | 566 |
-| Justification au premier euro | 568 |
-| Opérateurs | 570 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 564
+- Objectifs et indicateurs de performance — p. 565
+- Présentation des crédits et des dépenses fiscales — p. 566
+- Justification au premier euro — p. 568
+- Opérateurs — p. 570
+<!-- /sommaire -->
 
 <!-- p. 564 -->
 <!-- entete-page: 564 Excellence technologique des industries de défense Programme n° 402 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

@@ -182,17 +182,15 @@ Compte tenu des prévisions de dépenses de bonus et de super-bonus évaluées r
 
 ### AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRES MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p013-t224 pages=13 -->
 AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRES MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Présentation du programme et des actions | 19 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Présentation du programme et des actions — p. 19
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -529,15 +527,13 @@ Dans la projection réalisée, le volume de véhicules immatriculés en 2012 est
 
 AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRES EN CAS DE DESTRUCTION SIMULTANÉE D’UN VÉHICULE DE PLUS DE QUINZE ANS MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p029-t234 pages=29 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Présentation du programme et des actions | 34 |
-| Objectifs et indicateurs de performance | 37 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Présentation du programme et des actions — p. 34
+- Objectifs et indicateurs de performance — p. 37
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

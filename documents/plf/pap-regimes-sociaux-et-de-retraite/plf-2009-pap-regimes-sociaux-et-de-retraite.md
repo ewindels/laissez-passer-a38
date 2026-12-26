@@ -205,15 +205,13 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 
 ### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p015-t237 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Présentation du programme et des actions | 21 |
-| Objectifs et indicateurs de performance | 27 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Présentation du programme et des actions — p. 21
+- Objectifs et indicateurs de performance — p. 27
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
@@ -1651,15 +1649,13 @@ Présentation des fonctions de soutien :
 
 ### RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : ERIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p067-t237 pages=67 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Présentation des crédits et des dépenses fiscales | 69 |
-| Présentation du programme et des actions | 72 |
-| Objectifs et indicateurs de performance | 76 |
-| Justification au premier euro | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Présentation des crédits et des dépenses fiscales — p. 69
+- Présentation du programme et des actions — p. 72
+- Objectifs et indicateurs de performance — p. 76
+- Justification au premier euro — p. 80
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Régime de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

@@ -86,16 +86,14 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t174 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 10 |
-| Évaluation des recettes | 11 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 10
+- Évaluation des recettes — p. 11
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
@@ -393,15 +391,13 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### EDITION ET DIFFUSION MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p021-t225 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Présentation du programme et des actions | 27 |
-| Objectifs et indicateurs de performance | 30 |
-| Justification au premier euro | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Présentation du programme et des actions — p. 27
+- Objectifs et indicateurs de performance — p. 30
+- Justification au premier euro — p. 36
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Edition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -1011,15 +1007,13 @@ La poursuite de l’opération de fiabilisation du courant  commencée dès 2006
 
 ### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p047-t225 pages=47 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Présentation des crédits et des dépenses fiscales | 49 |
-| Présentation du programme et des actions | 53 |
-| Objectifs et indicateurs de performance | 57 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Présentation des crédits et des dépenses fiscales — p. 49
+- Présentation du programme et des actions — p. 53
+- Objectifs et indicateurs de performance — p. 57
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Pilotage et activités de développement des publications Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

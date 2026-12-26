@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CONSEIL ET CONTRÔLE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 CONSEIL ET CONTRÔLE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -643,16 +641,14 @@ Il convient de souligner que l’écart en 2015 entre dépenses directes et coû
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p023-t357 pages=23 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 40 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2089,16 +2085,14 @@ Les dépenses hors titre 2 constatées sur cette action résultent d'une erreur 
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p059-t357 pages=59 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 63 |
-| Présentation des crédits et des dépenses fiscales | 66 |
-| Justification au premier euro | 70 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 63
+- Présentation des crédits et des dépenses fiscales — p. 66
+- Justification au premier euro — p. 70
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3080,16 +3074,14 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p083-t357 pages=83 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 86 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 100 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 86
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 100
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -4629,16 +4621,14 @@ L’unique dépense d’intervention du programme 164, d’un montant de 0,04 M�
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p121-t357 pages=121 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 122 |
-| Objectifs et indicateurs de performance | 123 |
-| Présentation des crédits et des dépenses fiscales | 124 |
-| Justification au premier euro | 128 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 122
+- Objectifs et indicateurs de performance — p. 123
+- Présentation des crédits et des dépenses fiscales — p. 124
+- Justification au premier euro — p. 128
+<!-- /sommaire -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 Haut Conseil des finances publiques Programme n° 340 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

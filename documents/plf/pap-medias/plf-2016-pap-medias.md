@@ -98,15 +98,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
@@ -365,14 +363,12 @@ Directions régionales des affaires culturelles (DRAC), et ce, au prorata des ef
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Presse Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1216,15 +1212,13 @@ Les aides du FSDP sont versées sous forme de subventions ou d’avances rembour
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p047-t409 pages=47 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 51 |
-| Présentation des crédits et des dépenses fiscales | 56 |
-| Justification au premier euro | 61 |
-| Opérateurs | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 51
+- Présentation des crédits et des dépenses fiscales — p. 56
+- Justification au premier euro — p. 61
+- Opérateurs — p. 75
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Livre et industries culturelles Programme n° 334 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -2827,14 +2821,12 @@ A noter que 10 emplois hors plafonds dont un contrat aidé n’ont pas été ins
 
 ### MINISTRE CONCERNÉE : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p091-t409 pages=91 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 100 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 100
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->

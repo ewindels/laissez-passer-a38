@@ -107,15 +107,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCONOMIE
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCONOMIE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -679,17 +677,15 @@ Pour rappel, toutefois, les charges calculées entrant dans la composition des c
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p025-t369 pages=25 -->
 MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 52 |
-| Opérateurs | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 52
+- Opérateurs — p. 88
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3881,16 +3877,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-<!-- tableau id=p103-t369 pages=103 -->
 MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 106 |
-| Présentation des crédits et des dépenses fiscales | 107 |
-| Justification au premier euro | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 107
+- Justification au premier euro — p. 110
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Plan 'France Très haut débit' Programme n° 343 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -4209,16 +4203,14 @@ Cette exécution représente le rétablissement de crédits opérés dans le cad
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p115-t357 pages=115 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 116 |
-| Objectifs et indicateurs de performance | 119 |
-| Présentation des crédits et des dépenses fiscales | 123 |
-| Justification au premier euro | 130 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 116
+- Objectifs et indicateurs de performance — p. 119
+- Présentation des crédits et des dépenses fiscales — p. 123
+- Justification au premier euro — p. 130
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -5543,16 +5535,14 @@ Les dépenses sont pour l’essentiel, des dépenses d’impression, d’affranc
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p149-t357 pages=149 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 152 |
-| Présentation des crédits et des dépenses fiscales | 158 |
-| Justification au premier euro | 166 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 158
+- Justification au premier euro — p. 166
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

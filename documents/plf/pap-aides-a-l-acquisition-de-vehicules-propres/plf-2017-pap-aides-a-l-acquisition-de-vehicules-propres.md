@@ -188,14 +188,12 @@ Au total, 347 M€ issus de la taxe additionnelle à la taxe sur les certificats
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p013-t408 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -448,13 +446,11 @@ La prévision de dépenses s’appuie par ailleurs sur des hypothèses de ventes
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT
 
-<!-- tableau id=p023-t408 pages=23 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

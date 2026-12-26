@@ -218,15 +218,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT
 
-<!-- tableau id=p013-t224 pages=13 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Rappel de la présentation du programme | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Rappel de la présentation du programme — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -1745,15 +1743,13 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 
 #### RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p059-t224 pages=59 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Rappel de la présentation du programme | 67 |
-| Objectifs et indicateurs de performance | 69 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Rappel de la présentation du programme — p. 67
+- Objectifs et indicateurs de performance — p. 69
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Régime de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

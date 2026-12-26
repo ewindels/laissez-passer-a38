@@ -100,15 +100,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -464,16 +462,14 @@ Les écarts entre les dépenses directes et les coûts directs ont une double or
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p021-t370 pages=21 -->
 MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1700,17 +1696,15 @@ Il s’agit des avances remboursables du fonds stratégique pour le développeme
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p055-t370 pages=55 -->
 MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 70 |
-| Opérateurs | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 70
+- Opérateurs — p. 82
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3485,16 +3479,14 @@ En 2015, la Cinémathèque française s’est encore largement impliquée dans l
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p101-t370 pages=101 -->
 MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 103 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 111 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 103
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 111
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

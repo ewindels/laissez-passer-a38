@@ -3389,17 +3389,15 @@ Le programme 157 représente ainsi 13,2 % de l’ensemble des crédits déversé
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM
 
-<!-- tableau id=p107-t370 pages=107 -->
 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 112 |
-| Présentation des crédits et des dépenses fiscales | 115 |
-| Justification au premier euro | 119 |
-| Analyse des coûts du programme et des actions | 128 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 112
+- Présentation des crédits et des dépenses fiscales — p. 115
+- Justification au premier euro — p. 119
+- Analyse des coûts du programme et des actions — p. 128
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Égalité entre les femmes et les hommes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

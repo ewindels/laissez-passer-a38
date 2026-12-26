@@ -258,15 +258,13 @@ Les moindres recettes de CSPE sont notamment dues à l’extension du régime de
 
 ### SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p015-t331 pages=15 -->
 SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -561,15 +559,13 @@ Dans sa délibération du 15 octobre 2015, la Commission de régulation de l’�
 
 ### ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p025-t331 pages=25 -->
 ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Engagements financiers liés à la transition énergétique Programme n° 765 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

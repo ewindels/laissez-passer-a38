@@ -358,14 +358,12 @@ européenne d'opérateur économique agréé (du point de vue de l'usager)
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2870,14 +2868,12 @@ Enfin, 0,01 M€ en AE et en CP sont prévus au titre de participation financiè
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p077-t409 pages=77 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 78 |
-| Objectifs et indicateurs de performance | 81 |
-| Présentation des crédits et des dépenses fiscales | 89 |
-| Justification au premier euro | 92 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 78
+- Objectifs et indicateurs de performance — p. 81
+- Présentation des crédits et des dépenses fiscales — p. 89
+- Justification au premier euro — p. 92
+<!-- /sommaire -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Conduite et pilotage des politiques économiques et financières Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -4975,14 +4971,12 @@ Ces dépenses sont liées à la mise en place de partenariats avec des acteurs d
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p127-t409 pages=127 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 130 |
-| Présentation des crédits et des dépenses fiscales | 137 |
-| Justification au premier euro | 141 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 130
+- Présentation des crédits et des dépenses fiscales — p. 137
+- Justification au premier euro — p. 141
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -6594,15 +6588,13 @@ L’« indemnité de fin d’activité » est réservée aux buralistes qui souh
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p165-t409 pages=165 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 166 |
-| Objectifs et indicateurs de performance | 170 |
-| Présentation des crédits et des dépenses fiscales | 175 |
-| Justification au premier euro | 178 |
-| Opérateurs | 190 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 166
+- Objectifs et indicateurs de performance — p. 170
+- Présentation des crédits et des dépenses fiscales — p. 175
+- Justification au premier euro — p. 178
+- Opérateurs — p. 190
+<!-- /sommaire -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

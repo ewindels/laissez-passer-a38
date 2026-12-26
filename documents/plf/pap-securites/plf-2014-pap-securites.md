@@ -2516,15 +2516,13 @@ Le montant total des crédits du programme « Police nationale », après déver
 
 ### GENDARMERIE NATIONALE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p075-t383 pages=75 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 76 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 97 |
-| Justification au premier euro | 101 |
-| Analyse des coûts du programme et des actions | 120 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 76
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 97
+- Justification au premier euro — p. 101
+- Analyse des coûts du programme et des actions — p. 120
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -4266,17 +4264,15 @@ Le montant total des crédits du programme « Gendarmerie nationale », après d
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p123-t357 pages=123 -->
 SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 124 |
-| Objectifs et indicateurs de performance | 126 |
-| Présentation des crédits et des dépenses fiscales | 131 |
-| Justification au premier euro | 134 |
-| Analyse des coûts du programme et des actions | 153 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 124
+- Objectifs et indicateurs de performance — p. 126
+- Présentation des crédits et des dépenses fiscales — p. 131
+- Justification au premier euro — p. 134
+- Analyse des coûts du programme et des actions — p. 153
+<!-- /sommaire -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -5762,17 +5758,15 @@ Le montant total des crédits du programme « Sécurité et éducation routière
 
 ### SÉCURITÉ CIVILE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p157-t370 pages=157 -->
 SÉCURITÉ CIVILE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 158 |
-| Objectifs et indicateurs de performance | 161 |
-| Présentation des crédits et des dépenses fiscales | 170 |
-| Justification au premier euro | 174 |
-| Analyse des coûts du programme et des actions | 196 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 158
+- Objectifs et indicateurs de performance — p. 161
+- Présentation des crédits et des dépenses fiscales — p. 170
+- Justification au premier euro — p. 174
+- Analyse des coûts du programme et des actions — p. 196
+<!-- /sommaire -->
 
 <!-- p. 158 -->
 <!-- entete-page: 158 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

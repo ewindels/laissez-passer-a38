@@ -534,16 +534,14 @@ Les dotations pour provisions les plus significatives pour la mission concernent
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-<!-- tableau id=p021-t331 pages=21 -->
 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3381,17 +3379,15 @@ Les dépenses indiquées ci-dessus relèvent d’activités pour lesquelles le t
 
 ### DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
-<!-- tableau id=p089-t331 pages=89 -->
 DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 114 |
-| Opérateurs | 144 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 114
+- Opérateurs — p. 144
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -6509,16 +6505,14 @@ L'exécution du plafond d'emplois est de 140 ETPT. Le plafond d'emplois est donc
 
 ### FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
-<!-- tableau id=p163-t331 pages=163 -->
 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 164 |
-| Objectifs et indicateurs de performance | 166 |
-| Présentation des crédits et des dépenses fiscales | 169 |
-| Justification au premier euro | 174 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 164
+- Objectifs et indicateurs de performance — p. 166
+- Présentation des crédits et des dépenses fiscales — p. 169
+- Justification au premier euro — p. 174
+<!-- /sommaire -->
 
 <!-- p. 164 -->
 <!-- entete-page: 164 Français à l'étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

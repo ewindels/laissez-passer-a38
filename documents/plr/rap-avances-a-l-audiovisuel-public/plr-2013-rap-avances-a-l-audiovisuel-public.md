@@ -262,16 +262,14 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p015-t382 pages=15 -->
 FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -894,16 +892,14 @@ Le coût des programmes nationaux devrait être inférieur de 18 M€ au montant
 
 ### ARTE FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p043-t382 pages=43 -->
 ARTE FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 46 |
-| Présentation des crédits et des dépenses fiscales | 52 |
-| Justification au premier euro | 56 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 52
+- Justification au premier euro — p. 56
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -1452,16 +1448,14 @@ La masse salariale s'élève à 23,1 M€ pour un effectif de 265 équivalents t
 
 ### RADIO FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p067-t382 pages=67 -->
 RADIO FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 70 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 82
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -2145,15 +2139,13 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p091-t382 pages=91 -->
 CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 98 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 98
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -2414,16 +2406,14 @@ Les produits d’exploitation de France Médias Monde sont en recul de 0,5 M€ 
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p105-t382 pages=105 -->
 INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 112 |
-| Justification au premier euro | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 112
+- Justification au premier euro — p. 117
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

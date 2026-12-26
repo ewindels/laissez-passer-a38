@@ -508,15 +508,13 @@ Ces recettes ne proviennent pas de versements du budget général.
 
 PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p021-t224 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Présentation du programme et des actions | 26 |
-| Objectifs et indicateurs de performance | 32 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Présentation du programme et des actions — p. 26
+- Objectifs et indicateurs de performance — p. 32
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -1158,17 +1156,15 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p041-t224 pages=41 -->
 MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 42 |
-| Présentation des crédits et des dépenses fiscales | 43 |
-| Présentation du programme et des actions | 46 |
-| Objectifs et indicateurs de performance | 50 |
-| Justification au premier euro | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 42
+- Présentation des crédits et des dépenses fiscales — p. 43
+- Présentation du programme et des actions — p. 46
+- Objectifs et indicateurs de performance — p. 50
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
@@ -1754,13 +1750,11 @@ DÉPENSES DE FONCTIONNEMENT
 
 PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p061-t211 pages=61 -->
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Présentation du programme et des actions | 65 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Présentation du programme et des actions — p. 65
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->

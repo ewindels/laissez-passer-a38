@@ -193,15 +193,13 @@ Le projet de loi sur la réforme des retraites discuté à l’automne 2010 par 
 
 #### MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER, EN CHARGE DES TECHNOLOGIES VERTES ET DES NEGOCIATIONS SUR LE CLIMAT
 
-<!-- tableau id=p013-t249 pages=13 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
@@ -1738,15 +1736,13 @@ Programme ministériel de soutien « Conduite et  pilotage des politiques de l�
 
 #### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p061-t237 pages=61 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 62 |
-| Présentation des crédits et des dépenses fiscales | 63 |
-| Présentation du programme et des actions | 66 |
-| Objectifs et indicateurs de performance | 70 |
-| Justification au premier euro | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 63
+- Présentation du programme et des actions — p. 66
+- Objectifs et indicateurs de performance — p. 70
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

@@ -3077,14 +3077,12 @@ Compte tenu de ces éléments, le plafond d’emploi de l’INCa est fixé à 14
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p091-t396 pages=91 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits et des dépenses fiscales | 96 |
-| Justification au premier euro | 100 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits et des dépenses fiscales — p. 96
+- Justification au premier euro — p. 100
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

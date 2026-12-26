@@ -580,16 +580,14 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
-<!-- tableau id=p021-t331 pages=21 -->
 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 36
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -1486,16 +1484,14 @@ DÉPENSES D’INTERVENTION
 
 ### AIDE À L'ACCÈS AU LOGEMENT
 
-<!-- tableau id=p051-t331 pages=51 -->
 AIDE À L'ACCÈS AU LOGEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 55 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Justification au premier euro | 63 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 55
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Justification au premier euro — p. 63
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Aide à l'accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -4786,16 +4782,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
-<!-- tableau id=p147-t331 pages=147 -->
 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 148 |
-| Objectifs et indicateurs de performance | 152 |
-| Présentation des crédits et des dépenses fiscales | 156 |
-| Justification au premier euro | 165 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 148
+- Objectifs et indicateurs de performance — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 156
+- Justification au premier euro — p. 165
+<!-- /sommaire -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -6429,16 +6423,14 @@ D’autre part, les dépenses d’intervention de l’action 04 concernent, pour
 
 ### INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-<!-- tableau id=p195-t331 pages=195 -->
 INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 196 |
-| Objectifs et indicateurs de performance | 198 |
-| Présentation des crédits et des dépenses fiscales | 204 |
-| Justification au premier euro | 209 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 196
+- Objectifs et indicateurs de performance — p. 198
+- Présentation des crédits et des dépenses fiscales — p. 204
+- Justification au premier euro — p. 209
+<!-- /sommaire -->
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Interventions territoriales de l'État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -7742,17 +7734,15 @@ L’opération d’aménagement de la station touristique de Port-la-Nouvelle a 
 
 ### POLITIQUE DE LA VILLE
 
-<!-- tableau id=p229-t331 pages=229 -->
 POLITIQUE DE LA VILLE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 230 |
-| Objectifs et indicateurs de performance | 234 |
-| Présentation des crédits et des dépenses fiscales | 238 |
-| Justification au premier euro | 246 |
-| Opérateurs | 273 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 230
+- Objectifs et indicateurs de performance — p. 234
+- Présentation des crédits et des dépenses fiscales — p. 238
+- Justification au premier euro — p. 246
+- Opérateurs — p. 273
+<!-- /sommaire -->
 
 <!-- p. 230 -->
 <!-- entete-page: 230 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

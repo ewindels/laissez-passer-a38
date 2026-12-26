@@ -1688,16 +1688,14 @@ En 2024, l’APE a formalisé ses attentes dans une notice dédiée sur l’acti
 
 #### FICHES ENTREPRISES
 
-<!-- tableau id=p062-t661 pages=62 -->
 FICHES ENTREPRISES
 
-|  |  |
-| --- | --- |
-| Énergie | 68 |
-| Industrie | 80 |
-| Services et finance | 94 |
-| Transports | 108 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Énergie — p. 68
+- Industrie — p. 80
+- Services et finance — p. 94
+- Transports — p. 108
+<!-- /sommaire -->
 
 <!-- p. 63 -->
 

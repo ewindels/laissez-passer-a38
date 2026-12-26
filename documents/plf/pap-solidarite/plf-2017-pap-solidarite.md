@@ -112,15 +112,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-<!-- tableau id=p007-t331 pages=7 -->
 SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 15 |
-| Analyse des coûts | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 15
+- Analyse des coûts — p. 19
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -521,15 +519,13 @@ Les crédits du programme 124 ont été déversés sur les programmes 303, 104, 
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p025-t396 pages=25 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 33 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 46 |
-| Opérateurs | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 33
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 46
+- Opérateurs — p. 62
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1970,14 +1966,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p067-t396 pages=67 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 68 |
-| Objectifs et indicateurs de performance | 73 |
-| Présentation des crédits et des dépenses fiscales | 80 |
-| Justification au premier euro | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 73
+- Présentation des crédits et des dépenses fiscales — p. 80
+- Justification au premier euro — p. 88
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3026,14 +3020,12 @@ Ces crédits de fonctionnement qui connaissent une hausse de 56 % par rapport à
 
 ### MINISTRE CONCERNÉE : LAURENCE ROSSIGNOL, MINISTRE DES FAMILLES, DE L’ENFANCE ET DES DROITS DES FEMMES
 
-<!-- tableau id=p103-t408 pages=103 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 113 |
-| Justification au premier euro | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 113
+- Justification au premier euro — p. 117
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Égalité entre les femmes et les hommes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3871,15 +3863,13 @@ Ces associations ont bénéficié en 2016 d’un partenariat renouvelé dans le 
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p131-t406 pages=131 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 134 |
-| Présentation des crédits et des dépenses fiscales | 142 |
-| Justification au premier euro | 147 |
-| Opérateurs | 171 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 134
+- Présentation des crédits et des dépenses fiscales — p. 142
+- Justification au premier euro — p. 147
+- Opérateurs — p. 171
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

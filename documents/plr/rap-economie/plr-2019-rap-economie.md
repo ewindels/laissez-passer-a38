@@ -468,15 +468,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
-<!-- tableau id=p019-t404 pages=19 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 45 |
-| Opérateurs | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 45
+- Opérateurs — p. 76
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 BILAN STRATÉGIQUE PLR 2019 -->
@@ -3746,14 +3744,12 @@ CONSOLIDATION DES EMPLOIS
 
 ### PLAN FRANCE TRÈS HAUT DÉBIT
 
-<!-- tableau id=p099-t404 pages=99 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits | 104 |
-| Justification au premier euro | 107 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits — p. 104
+- Justification au premier euro — p. 107
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Développement des entreprises et régulations Programme n° 343 BILAN STRATÉGIQUE PLR 2019 -->
@@ -4130,14 +4126,12 @@ Le programme 343 fait partie des programmes budgétaires relevant du Grand plan 
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
-<!-- tableau id=p113-t404 pages=113 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 114 |
-| Objectifs et indicateurs de performance | 117 |
-| Présentation des crédits | 120 |
-| Justification au premier euro | 126 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 114
+- Objectifs et indicateurs de performance — p. 117
+- Présentation des crédits — p. 120
+- Justification au premier euro — p. 126
+<!-- /sommaire -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Statistiques et études économiques Programme n° 220 BILAN STRATÉGIQUE PLR 2019 -->
@@ -5588,14 +5582,12 @@ Les dépenses de fonctionnement correspondent à un marché de formation à dest
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE
 
-<!-- tableau id=p149-t404 pages=149 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 153 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 166 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 153
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 166
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Stratégie économique et fiscale Programme n° 305 BILAN STRATÉGIQUE PLR 2019 -->

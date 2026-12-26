@@ -332,17 +332,15 @@ Indicateur P303.3.1 : Nombre de retours forcés exécutés (du point de vue du c
 
 ### IMMIGRATION ET ASILE
 
-<!-- tableau id=p017-t331 pages=17 -->
 IMMIGRATION ET ASILE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 31 |
-| Opérateurs | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 31
+- Opérateurs — p. 53
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Immigration et asile Programme n° 303 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2077,17 +2075,15 @@ L’écart entre la prévision et l’exécution du plafond d’emploi s’expli
 
 ### INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
-<!-- tableau id=p061-t331 pages=61 -->
 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 65 |
-| Présentation des crédits et des dépenses fiscales | 68 |
-| Justification au premier euro | 73 |
-| Opérateurs | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 65
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 73
+- Opérateurs — p. 85
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Intégration et accès à la nationalité française Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

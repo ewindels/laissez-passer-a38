@@ -5640,17 +5640,15 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p155-t370 pages=155 -->
 STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 156 |
-| Objectifs et indicateurs de performance | 159 |
-| Présentation des crédits et des dépenses fiscales | 164 |
-| Justification au premier euro | 171 |
-| Analyse des coûts du programme et des actions | 190 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 156
+- Objectifs et indicateurs de performance — p. 159
+- Présentation des crédits et des dépenses fiscales — p. 164
+- Justification au premier euro — p. 171
+- Analyse des coûts du programme et des actions — p. 190
+<!-- /sommaire -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -7137,17 +7135,15 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p195-t370 pages=195 -->
 STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 196 |
-| Objectifs et indicateurs de performance | 198 |
-| Présentation des crédits et des dépenses fiscales | 204 |
-| Justification au premier euro | 211 |
-| Analyse des coûts du programme et des actions | 227 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 196
+- Objectifs et indicateurs de performance — p. 198
+- Présentation des crédits et des dépenses fiscales — p. 204
+- Justification au premier euro — p. 211
+- Analyse des coûts du programme et des actions — p. 227
+<!-- /sommaire -->
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

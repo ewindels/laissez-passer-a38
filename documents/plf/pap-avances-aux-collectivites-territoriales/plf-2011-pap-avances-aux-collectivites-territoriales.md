@@ -654,16 +654,14 @@ Aucun crédit n’est ouvert en 2011 au titre de cette action.
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-<!-- tableau id=p031-t209 pages=31 -->
 MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-|  |  |
-| --- | --- |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Présentation du programme et des actions | 36 |
-| Objectifs et indicateurs de performance | 40 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Présentation du programme et des actions — p. 36
+- Objectifs et indicateurs de performance — p. 40
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->

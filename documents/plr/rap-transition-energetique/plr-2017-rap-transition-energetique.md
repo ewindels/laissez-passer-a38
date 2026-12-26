@@ -246,16 +246,14 @@ L’affectation de recettes au CAS a été ajustée en loi de finances rectifica
 
 ### SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p013-t331 pages=13 -->
 SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Soutien à la transition énergétique Programme n° 764 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -694,16 +692,14 @@ Dans sa délibération du 13 juillet 2017 relative à l’évaluation des charge
 
 ### ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
 
-<!-- tableau id=p027-t331 pages=27 -->
 ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 28 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 34 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 28
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Engagements financiers liés à la transition énergétique Programme n° 765 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

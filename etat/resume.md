@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-66956 anomalies dans 3320 documents.
+63872 anomalies dans 3243 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -26,7 +26,6 @@
 | `nombres-isoles` | 9328 | 1382 |
 | `plusieurs-montants` | 4988 | 1194 |
 | `rangee-coupee` | 988 | 512 |
-| `sommaire-en-tableau` | 3084 | 1018 |
 | `somme-des-actions` | 122 | 37 |
 | `sous-code-sans-niveau` | 191 | 61 |
 | `suivi-cp-bandeau-fondu` | 253 | 122 |

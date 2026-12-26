@@ -288,17 +288,15 @@ Indicateur 128-2.2 : Taux d’adhésion des SDIS à l’infrastructure compléme
 
 ### INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t370 pages=15 -->
 INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 29 |
-| Analyse des coûts du programme et des actions | 45 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 29
+- Analyse des coûts du programme et des actions — p. 45
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Intervention des services opérationnels Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -1652,17 +1650,15 @@ nombre d’ETPT par action. Le programme « Intervention des services opération
 
 ### COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p049-t370 pages=49 -->
 COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 52 |
-| Présentation des crédits et des dépenses fiscales | 56 |
-| Justification au premier euro | 60 |
-| Analyse des coûts du programme et des actions | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 56
+- Justification au premier euro — p. 60
+- Analyse des coûts du programme et des actions — p. 72
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Coordination des moyens de secours Programme n° 128 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

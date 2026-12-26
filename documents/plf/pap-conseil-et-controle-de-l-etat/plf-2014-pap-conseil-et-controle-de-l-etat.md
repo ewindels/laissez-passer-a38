@@ -395,15 +395,13 @@ Indicateur 164-2.1 : Suites données aux recommandations de la Cour et des chamb
 
 ### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p017-t383 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 31 |
-| Analyse des coûts du programme et des actions | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 31
+- Analyse des coûts du programme et des actions — p. 47
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -1665,14 +1663,12 @@ La CNDA présente l’évolution la plus marquée (+52 %) en raison de l’inté
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p051-t383 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -2423,15 +2419,13 @@ Effectifs Les crédits de l’action 3 sont fixés à hauteur de 725 361 € au 
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p069-t383 pages=69 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Justification au premier euro | 82 |
-| Analyse des coûts du programme et des actions | 99 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Justification au premier euro — p. 82
+- Analyse des coûts du programme et des actions — p. 99
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -3710,14 +3704,12 @@ Après ventilation des crédits indirects (55,52 M€) selon la clé déterminé
 
 ### HAUT CONSEIL DES FINANCES PUBLIQUES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p103-t383 pages=103 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 105 |
-| Présentation des crédits et des dépenses fiscales | 106 |
-| Justification au premier euro | 108 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 105
+- Présentation des crédits et des dépenses fiscales — p. 106
+- Justification au premier euro — p. 108
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Haut Conseil des finances publiques Programme n° 340 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

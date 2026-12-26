@@ -2051,15 +2051,13 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### ADMINISTRATION TERRITORIALE : EXPÉRIMENTATIONS CHORUS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p063-t224 pages=63 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 64 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Rappel de la présentation du programme | 72 |
-| Justification au premier euro | 74 |
-| Analyse des coûts du programme et des actions | 85 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Rappel de la présentation du programme — p. 72
+- Justification au premier euro — p. 74
+- Analyse des coûts du programme et des actions — p. 85
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Administration territoriale : expérimentations Chorus Programme n° 307 ANALYSE DES COÛTS PLF 2008 -->

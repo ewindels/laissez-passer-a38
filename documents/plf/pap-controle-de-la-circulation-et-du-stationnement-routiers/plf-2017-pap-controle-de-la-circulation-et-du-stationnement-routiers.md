@@ -278,14 +278,12 @@ Ces recettes prévisionnelles, en forte augmentation par rapport à 2016 (+ 10 %
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p015-t396 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 19 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 19
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Structures et dispositifs de sécurité routière Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1072,15 +1070,13 @@ Ces dépenses seront exécutées à hauteur de 7,08 M€ sur le titre 3 et 20,92
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p037-t396 pages=37 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 38 |
-| Objectifs et indicateurs de performance | 39 |
-| Présentation des crédits et des dépenses fiscales | 40 |
-| Justification au premier euro | 43 |
-| Opérateurs | 46 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 38
+- Objectifs et indicateurs de performance — p. 39
+- Présentation des crédits et des dépenses fiscales — p. 40
+- Justification au premier euro — p. 43
+- Opérateurs — p. 46
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1676,13 +1672,11 @@ Le schéma d’emplois 2017 prévoit la création de 2 emplois au 1er janvier 20
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p055-t406 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 57 |
-| Justification au premier euro | 60 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 57
+- Justification au premier euro — p. 60
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1903,13 +1897,11 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p063-t422 pages=63 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 68
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Désendettement de l'État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

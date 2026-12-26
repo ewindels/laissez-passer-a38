@@ -117,15 +117,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENSEIGNEMENT SCOLAIRE
 
-<!-- tableau id=p007-t331 pages=7 -->
 ENSEIGNEMENT SCOLAIRE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 16 |
-| Analyse des coûts | 22 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 16
+- Analyse des coûts — p. 22
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -846,16 +844,14 @@ Les charges à payer, dont le montant est en hausse (8,2 M€ en 2015 contre 7,1
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p031-t369 pages=31 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Objectifs et indicateurs de performance | 36 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Objectifs et indicateurs de performance — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2193,16 +2189,14 @@ ACTION N° 07 Personnels en situations diverses
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p069-t369 pages=69 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Justification au premier euro | 96 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Justification au premier euro — p. 96
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -4360,16 +4354,14 @@ La dépense effectuée concerne des frais de déplacement.
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p125-t369 pages=125 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 126 |
-| Objectifs et indicateurs de performance | 130 |
-| Présentation des crédits et des dépenses fiscales | 140 |
-| Justification au premier euro | 146 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 126
+- Objectifs et indicateurs de performance — p. 130
+- Présentation des crédits et des dépenses fiscales — p. 140
+- Justification au premier euro — p. 146
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Vie de l'élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -6181,16 +6173,14 @@ La subvention attribuée à l’Union sportive de l’enseignement du premier de
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p173-t369 pages=173 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 174 |
-| Objectifs et indicateurs de performance | 177 |
-| Présentation des crédits et des dépenses fiscales | 188 |
-| Justification au premier euro | 194 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 174
+- Objectifs et indicateurs de performance — p. 177
+- Présentation des crédits et des dépenses fiscales — p. 188
+- Justification au premier euro — p. 194
+<!-- /sommaire -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -7974,17 +7964,15 @@ L’exécution retracée ici correspond à une erreur d’imputation.
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-<!-- tableau id=p215-t369 pages=215 -->
 MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 216 |
-| Objectifs et indicateurs de performance | 219 |
-| Présentation des crédits et des dépenses fiscales | 236 |
-| Justification au premier euro | 245 |
-| Opérateurs | 284 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 216
+- Objectifs et indicateurs de performance — p. 219
+- Présentation des crédits et des dépenses fiscales — p. 236
+- Justification au premier euro — p. 245
+- Opérateurs — p. 284
+<!-- /sommaire -->
 
 <!-- p. 216 -->
 <!-- entete-page: 216 Soutien de la politique de l'éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -11559,16 +11547,14 @@ L’établissement a eu recours en 2015 à des emplois hors plafond (48 ETPT) co
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p303-t369 pages=303 -->
 MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 304 |
-| Objectifs et indicateurs de performance | 306 |
-| Présentation des crédits et des dépenses fiscales | 310 |
-| Justification au premier euro | 316 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 304
+- Objectifs et indicateurs de performance — p. 306
+- Présentation des crédits et des dépenses fiscales — p. 310
+- Justification au premier euro — p. 316
+<!-- /sommaire -->
 
 <!-- p. 304 -->
 <!-- entete-page: 304 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

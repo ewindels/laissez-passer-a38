@@ -96,17 +96,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-<!-- tableau id=p007-t331 pages=7 -->
 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Tableau d’équilibre | 10 |
-| Recettes constatées | 11 |
-| Récapitulation des crédits et des emplois | 14 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Tableau d’équilibre — p. 10
+- Recettes constatées — p. 11
+- Récapitulation des crédits et des emplois — p. 14
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -531,16 +529,14 @@ Les données comptables ci-dessous sont issues du compte de résultat au 31 déc
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p023-t357 pages=23 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 36 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 36
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -1219,16 +1215,14 @@ Le tableau présenté ci-dessous répertorie les principales opérations réalis
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p045-t357 pages=45 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Objectifs et indicateurs de performance | 47 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Justification au premier euro | 55 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Objectifs et indicateurs de performance — p. 47
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Justification au premier euro — p. 55
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

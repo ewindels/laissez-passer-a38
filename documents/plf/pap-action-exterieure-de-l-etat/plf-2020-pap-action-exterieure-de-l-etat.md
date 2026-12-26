@@ -403,14 +403,12 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p017-t450 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 41 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 41
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2839,15 +2837,13 @@ L'enveloppe de 2,4 M€ consacrée aux frais de déménagement des gendarmes est
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p079-t450 pages=79 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 87 |
-| Présentation des crédits et des dépenses fiscales | 100 |
-| Justification au premier euro | 103 |
-| Opérateurs | 138 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 87
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 103
+- Opérateurs — p. 138
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -5243,14 +5239,12 @@ Les financements qui apparaissent en transferts (titre 6) dans les programmes 18
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
-<!-- tableau id=p149-t450 pages=149 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 152 |
-| Présentation des crédits et des dépenses fiscales | 156 |
-| Justification au premier euro | 159 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 156
+- Justification au premier euro — p. 159
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

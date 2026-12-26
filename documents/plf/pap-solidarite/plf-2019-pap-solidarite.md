@@ -322,15 +322,13 @@ Indicateur P304.3.1 : Coût moyen des mesures de protection exercées par les se
 
 ### MINISTRE CONCERNÉE :AGNÈS BUZYN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 29 |
-| Justification au premier euro | 35 |
-| Opérateurs | 51 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 29
+- Justification au premier euro — p. 35
+- Opérateurs — p. 51
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -1573,14 +1571,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p055-t409 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 60 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 72 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 60
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 72
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2348,14 +2344,12 @@ Ils sont stables par rapport à 2018.
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p083-t409 pages=83 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 89 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 98 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 89
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 98
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Égalité entre les femmes et les hommes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2999,15 +2993,13 @@ Le montant des crédits de l’action 23 s’élève à 1 560 107 € en AE et e
 
 ### MINISTRE CONCERNÉE :AGNÈS BUZYN, MINISTRE DES SOLIDARITÉSET DE LA SANTÉ
 
-<!-- tableau id=p105-t419 pages=105 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 115 |
-| Justification au premier euro | 120 |
-| Opérateurs | 141 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 115
+- Justification au premier euro — p. 120
+- Opérateurs — p. 141
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

@@ -103,15 +103,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### POLITIQUE DES TERRITOIRES
 
-<!-- tableau id=p007-t331 pages=7 -->
 POLITIQUE DES TERRITOIRES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -540,17 +538,15 @@ Enfin, le rattachement des charges à l’exercice explique l’écart restant e
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p023-t370 pages=23 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 30 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 43 |
-| Opérateurs | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 30
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 43
+- Opérateurs — p. 65
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -2151,16 +2147,14 @@ La consolidation des emplois de l’organisme Business France, issu de la fusion
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-<!-- tableau id=p069-t357 pages=69 -->
 MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 72 |
-| Présentation des crédits et des dépenses fiscales | 78 |
-| Justification au premier euro | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 72
+- Présentation des crédits et des dépenses fiscales — p. 78
+- Justification au premier euro — p. 83
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Interventions territoriales de l'État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3423,17 +3417,15 @@ La rédaction d'un guide technique destiné aux agriculteurs et aux éleveurs a 
 
 ### MINISTRES CONCERNÉS : MANUEL VALLS, PREMIER MINISTRE PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-<!-- tableau id=p103-t383 pages=103 -->
 MINISTRES CONCERNÉS : MANUEL VALLS, PREMIER MINISTRE PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 108 |
-| Présentation des crédits et des dépenses fiscales | 112 |
-| Justification au premier euro | 120 |
-| Opérateurs | 139 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 112
+- Justification au premier euro — p. 120
+- Opérateurs — p. 139
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

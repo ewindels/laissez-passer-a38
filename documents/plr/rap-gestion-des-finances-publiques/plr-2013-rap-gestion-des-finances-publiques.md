@@ -538,17 +538,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t382 pages=21 -->
 GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 51 |
-| Analyse des coûts du programme et des actions | 91 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 51
+- Analyse des coûts du programme et des actions — p. 91
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -3288,17 +3286,15 @@ Il correspond au rapport suivant : - au numérateur : les coûts complets de ges
 
 #### STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p097-t382 pages=97 -->
 STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 101 |
-| Présentation des crédits et des dépenses fiscales | 107 |
-| Justification au premier euro | 112 |
-| Analyse des coûts du programme et des actions | 135 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 101
+- Présentation des crédits et des dépenses fiscales — p. 107
+- Justification au premier euro — p. 112
+- Analyse des coûts du programme et des actions — p. 135
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Stratégie des finances publiques et modernisation de l’État Programme n° 221 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -4754,17 +4750,15 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p141-t382 pages=141 -->
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 142 |
-| Objectifs et indicateurs de performance | 144 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Justification au premier euro | 160 |
-| Analyse des coûts du programme et des actions | 190 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 142
+- Objectifs et indicateurs de performance — p. 144
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Justification au premier euro — p. 160
+- Analyse des coûts du programme et des actions — p. 190
+<!-- /sommaire -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Conduite et pilotage des politiques économique et financière Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -7050,17 +7044,15 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 
 #### FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p197-t382 pages=197 -->
 FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 198 |
-| Objectifs et indicateurs de performance | 201 |
-| Présentation des crédits et des dépenses fiscales | 209 |
-| Justification au premier euro | 215 |
-| Analyse des coûts du programme et des actions | 248 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 198
+- Objectifs et indicateurs de performance — p. 201
+- Présentation des crédits et des dépenses fiscales — p. 209
+- Justification au premier euro — p. 215
+- Analyse des coûts du programme et des actions — p. 248
+<!-- /sommaire -->
 
 <!-- p. 198 -->
 <!-- entete-page: 198 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -9088,17 +9080,15 @@ Les coûts en provenance des programmes de soutien 218 et 309 représentent 2,9 
 
 #### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p253-t382 pages=253 -->
 ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 254 |
-| Objectifs et indicateurs de performance | 256 |
-| Présentation des crédits et des dépenses fiscales | 258 |
-| Justification au premier euro | 264 |
-| Analyse des coûts du programme et des actions | 276 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 254
+- Objectifs et indicateurs de performance — p. 256
+- Présentation des crédits et des dépenses fiscales — p. 258
+- Justification au premier euro — p. 264
+- Analyse des coûts du programme et des actions — p. 276
+<!-- /sommaire -->
 
 <!-- p. 254 -->
 <!-- entete-page: 254 Entretien des bâtiments de l’État Programme n° 309 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

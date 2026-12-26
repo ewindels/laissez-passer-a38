@@ -3542,15 +3542,13 @@ Les crédits directs du programme 313 « Contribution à l’audiovisuel et à l
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p121-t225 pages=121 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 122 |
-| Présentation des crédits et des dépenses fiscales | 124 |
-| Présentation du programme et des actions | 127 |
-| Objectifs et indicateurs de performance | 132 |
-| Justification au premier euro | 141 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 122
+- Présentation des crédits et des dépenses fiscales — p. 124
+- Présentation du programme et des actions — p. 127
+- Objectifs et indicateurs de performance — p. 132
+- Justification au premier euro — p. 141
+<!-- /sommaire -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 Action audiovisuelle extérieure Programme n° 115 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

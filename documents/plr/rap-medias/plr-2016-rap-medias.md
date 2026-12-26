@@ -108,15 +108,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -448,16 +446,14 @@ L’analyse par programme livre les enseignements suivants :
 
 ### PRESSE
 
-<!-- tableau id=p021-t331 pages=21 -->
 PRESSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 31 |
-| Justification au premier euro | 37 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 37
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1540,17 +1536,15 @@ Il s’agit des avances remboursables du fonds stratégique pour le développeme
 
 ### LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p051-t331 pages=51 -->
 LIVRE ET INDUSTRIES CULTURELLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 56 |
-| Présentation des crédits et des dépenses fiscales | 61 |
-| Justification au premier euro | 67 |
-| Opérateurs | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 61
+- Justification au premier euro — p. 67
+- Opérateurs — p. 80
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3739,16 +3733,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CONTRIBUTION À L'AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE
 
-<!-- tableau id=p105-t331 pages=105 -->
 CONTRIBUTION À L'AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 106 |
-| Objectifs et indicateurs de performance | 107 |
-| Présentation des crédits et des dépenses fiscales | 109 |
-| Justification au premier euro | 114 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 106
+- Objectifs et indicateurs de performance — p. 107
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 114
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

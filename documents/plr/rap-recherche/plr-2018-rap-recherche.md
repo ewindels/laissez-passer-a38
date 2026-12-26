@@ -875,17 +875,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
-<!-- tableau id=p029-t331 pages=29 -->
 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 37 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 70 |
-| Opérateurs | 110 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 37
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 70
+- Opérateurs — p. 110
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -5673,17 +5671,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### VIE ÉTUDIANTE
 
-<!-- tableau id=p149-t331 pages=149 -->
 VIE ÉTUDIANTE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 154 |
-| Présentation des crédits et des dépenses fiscales | 161 |
-| Justification au premier euro | 168 |
-| Opérateurs | 184 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 154
+- Présentation des crédits et des dépenses fiscales — p. 161
+- Justification au premier euro — p. 168
+- Opérateurs — p. 184
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -7238,17 +7234,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
-<!-- tableau id=p193-t331 pages=193 -->
 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 194 |
-| Objectifs et indicateurs de performance | 197 |
-| Présentation des crédits et des dépenses fiscales | 208 |
-| Justification au premier euro | 216 |
-| Opérateurs | 244 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 194
+- Objectifs et indicateurs de performance — p. 197
+- Présentation des crédits et des dépenses fiscales — p. 208
+- Justification au premier euro — p. 216
+- Opérateurs — p. 244
+<!-- /sommaire -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -12823,17 +12817,15 @@ Quant aux emplois hors plafonds, le nombre d’ETPT inscrits dépend des projets
 
 ### RECHERCHE SPATIALE
 
-<!-- tableau id=p329-t331 pages=329 -->
 RECHERCHE SPATIALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 330 |
-| Objectifs et indicateurs de performance | 335 |
-| Présentation des crédits et des dépenses fiscales | 342 |
-| Justification au premier euro | 346 |
-| Opérateurs | 355 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 330
+- Objectifs et indicateurs de performance — p. 335
+- Présentation des crédits et des dépenses fiscales — p. 342
+- Justification au premier euro — p. 346
+- Opérateurs — p. 355
+<!-- /sommaire -->
 
 <!-- p. 330 -->
 <!-- entete-page: 330 Recherche spatiale Programme n° 193 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -14027,17 +14019,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-<!-- tableau id=p361-t331 pages=361 -->
 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 362 |
-| Objectifs et indicateurs de performance | 366 |
-| Présentation des crédits et des dépenses fiscales | 376 |
-| Justification au premier euro | 386 |
-| Opérateurs | 409 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 362
+- Objectifs et indicateurs de performance — p. 366
+- Présentation des crédits et des dépenses fiscales — p. 376
+- Justification au premier euro — p. 386
+- Opérateurs — p. 409
+<!-- /sommaire -->
 
 <!-- p. 362 -->
 <!-- entete-page: 362 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -16432,17 +16422,15 @@ L’écart de réalisation de 32 ETPT par rapport à la prévision s’explique 
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
-<!-- tableau id=p425-t331 pages=425 -->
 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 426 |
-| Objectifs et indicateurs de performance | 431 |
-| Présentation des crédits et des dépenses fiscales | 436 |
-| Justification au premier euro | 442 |
-| Opérateurs | 463 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 426
+- Objectifs et indicateurs de performance — p. 431
+- Présentation des crédits et des dépenses fiscales — p. 436
+- Justification au premier euro — p. 442
+- Opérateurs — p. 463
+<!-- /sommaire -->
 
 <!-- p. 426 -->
 <!-- entete-page: 426 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -18578,16 +18566,14 @@ Le nombre de contrats aidés s’élève à 30, qui se répartissent en 23 contr
 
 ### RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
-<!-- tableau id=p477-t331 pages=477 -->
 RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 478 |
-| Objectifs et indicateurs de performance | 480 |
-| Présentation des crédits et des dépenses fiscales | 481 |
-| Justification au premier euro | 485 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 478
+- Objectifs et indicateurs de performance — p. 480
+- Présentation des crédits et des dépenses fiscales — p. 481
+- Justification au premier euro — p. 485
+<!-- /sommaire -->
 
 <!-- p. 478 -->
 <!-- entete-page: 478 Recherche duale (civile et militaire) Programme n° 191 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -19278,17 +19264,15 @@ ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 
 ### RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
-<!-- tableau id=p497-t331 pages=497 -->
 RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 498 |
-| Objectifs et indicateurs de performance | 500 |
-| Présentation des crédits et des dépenses fiscales | 503 |
-| Justification au premier euro | 508 |
-| Opérateurs | 519 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 498
+- Objectifs et indicateurs de performance — p. 500
+- Présentation des crédits et des dépenses fiscales — p. 503
+- Justification au premier euro — p. 508
+- Opérateurs — p. 519
+<!-- /sommaire -->
 
 <!-- p. 498 -->
 <!-- entete-page: 498 Recherche culturelle et culture scientifique Programme n° 186 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -20227,17 +20211,15 @@ Le plafond d’emplois arrêté par la LFI 2018 est de 1046 ETPT (-5 ETPT). En e
 
 ### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
-<!-- tableau id=p527-t331 pages=527 -->
 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 528 |
-| Objectifs et indicateurs de performance | 530 |
-| Présentation des crédits et des dépenses fiscales | 533 |
-| Justification au premier euro | 538 |
-| Opérateurs | 552 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 528
+- Objectifs et indicateurs de performance — p. 530
+- Présentation des crédits et des dépenses fiscales — p. 533
+- Justification au premier euro — p. 538
+- Opérateurs — p. 552
+<!-- /sommaire -->
 
 <!-- p. 528 -->
 <!-- entete-page: 528 Enseignement supérieur et recherche agricoles Programme n° 142 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

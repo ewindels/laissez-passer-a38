@@ -463,15 +463,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### POLICE NATIONALE
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 44 |
-| Opérateurs | 89 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 44
+- Opérateurs — p. 89
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Police nationale Programme n° 176 BILAN STRATÉGIQUE PLR 2019 -->

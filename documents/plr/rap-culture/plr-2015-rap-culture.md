@@ -104,15 +104,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CULTURE
 
-<!-- tableau id=p007-t331 pages=7 -->
 CULTURE
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -536,17 +534,15 @@ Ainsi, la baisse du second bloc et l’importance des dépenses d’investisseme
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p021-t370 pages=21 -->
 MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 29 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 48 |
-| Opérateurs | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 48
+- Opérateurs — p. 82
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -5053,17 +5049,15 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p131-t370 pages=131 -->
 MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 132 |
-| Objectifs et indicateurs de performance | 136 |
-| Présentation des crédits et des dépenses fiscales | 145 |
-| Justification au premier euro | 153 |
-| Opérateurs | 175 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 132
+- Objectifs et indicateurs de performance — p. 136
+- Présentation des crédits et des dépenses fiscales — p. 145
+- Justification au premier euro — p. 153
+- Opérateurs — p. 175
+<!-- /sommaire -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -8304,17 +8298,15 @@ L’écart entre la prévision 2015 et l’exécution 2015 s’explique par le d
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-<!-- tableau id=p211-t370 pages=211 -->
 MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 212 |
-| Objectifs et indicateurs de performance | 218 |
-| Présentation des crédits et des dépenses fiscales | 226 |
-| Justification au premier euro | 233 |
-| Opérateurs | 274 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 212
+- Objectifs et indicateurs de performance — p. 218
+- Présentation des crédits et des dépenses fiscales — p. 226
+- Justification au premier euro — p. 233
+- Opérateurs — p. 274
+<!-- /sommaire -->
 
 <!-- p. 212 -->
 <!-- entete-page: 212 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

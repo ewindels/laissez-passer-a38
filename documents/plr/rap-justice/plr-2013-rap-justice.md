@@ -5744,17 +5744,15 @@ Les coûts directs des actions comprennent des charges décaissées (personnel, 
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p163-t382 pages=163 -->
 PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 164 |
-| Objectifs et indicateurs de performance | 167 |
-| Présentation des crédits et des dépenses fiscales | 174 |
-| Justification au premier euro | 180 |
-| Analyse des coûts du programme et des actions | 207 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 164
+- Objectifs et indicateurs de performance — p. 167
+- Présentation des crédits et des dépenses fiscales — p. 174
+- Justification au premier euro — p. 180
+- Analyse des coûts du programme et des actions — p. 207
+<!-- /sommaire -->
 
 <!-- p. 164 -->
 <!-- entete-page: 164 Protection judiciaire de la jeunesse Programme n° 182 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -7665,17 +7663,15 @@ La méthode de calcul des coûts complets des actions de politique publique a é
 
 ### ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p213-t382 pages=213 -->
 ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 214 |
-| Objectifs et indicateurs de performance | 216 |
-| Présentation des crédits et des dépenses fiscales | 221 |
-| Justification au premier euro | 227 |
-| Analyse des coûts du programme et des actions | 243 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 214
+- Objectifs et indicateurs de performance — p. 216
+- Présentation des crédits et des dépenses fiscales — p. 221
+- Justification au premier euro — p. 227
+- Analyse des coûts du programme et des actions — p. 243
+<!-- /sommaire -->
 
 <!-- p. 214 -->
 <!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -10850,16 +10846,14 @@ La méthode de calcul des coûts complets des actions de politique publique a é
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-<!-- tableau id=p307-t382 pages=307 -->
 CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 308 |
-| Objectifs et indicateurs de performance | 310 |
-| Présentation des crédits et des dépenses fiscales | 312 |
-| Justification au premier euro | 316 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 308
+- Objectifs et indicateurs de performance — p. 310
+- Présentation des crédits et des dépenses fiscales — p. 312
+- Justification au premier euro — p. 316
+<!-- /sommaire -->
 
 <!-- p. 308 -->
 <!-- entete-page: 308 Conseil supérieur de la magistrature Programme n° 335 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

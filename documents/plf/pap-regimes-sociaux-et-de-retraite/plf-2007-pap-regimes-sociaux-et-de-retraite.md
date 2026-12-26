@@ -150,17 +150,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-<!-- tableau id=p013-t196 pages=13 -->
 RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 15 |
-| Présentation du programme et des actions | 18 |
-| Objectifs et indicateurs de performance | 22 |
-| Justification au premier euro | 26 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 15
+- Présentation du programme et des actions — p. 18
+- Objectifs et indicateurs de performance — p. 22
+- Justification au premier euro — p. 26
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -1459,17 +1457,15 @@ Modalités de rapprochement et de ventilation des crédits :
 
 ## RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p061-t194 pages=61 -->
 RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 62 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 63 |
-| Présentation du programme et des actions | 66 |
-| Objectifs et indicateurs de performance | 70 |
-| Justification au premier euro | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 62
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 63
+- Présentation du programme et des actions — p. 66
+- Objectifs et indicateurs de performance — p. 70
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Régime de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

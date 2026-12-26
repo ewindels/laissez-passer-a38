@@ -5418,15 +5418,13 @@ L’écart entre les déversements issus des données de comptabilité général
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p151-t222 pages=151 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 152 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Rappel de la présentation du programme | 158 |
-| Justification au premier euro | 160 |
-| Analyse des coûts du programme et des actions | 165 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 152
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Rappel de la présentation du programme — p. 158
+- Justification au premier euro — p. 160
+- Analyse des coûts du programme et des actions — p. 165
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

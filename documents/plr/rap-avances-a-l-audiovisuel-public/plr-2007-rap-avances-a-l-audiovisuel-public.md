@@ -310,15 +310,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### MINISTRES CONCERNÉS : FRANÇOIS FILLON, PREMIER MINISTRE ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p015-t238 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 18 |
-| Rappel de la présentation du programme | 21 |
-| Objectifs et indicateurs de performance | 23 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Rappel de la présentation du programme — p. 21
+- Objectifs et indicateurs de performance — p. 23
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -834,15 +832,13 @@ BILAN CONSOLIDÉ – PASSIF :
 
 #### MINISTRES CONCERNÉS : FRANÇOIS FILLON, PREMIER MINISTRE ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p037-t238 pages=37 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 38 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Rappel de la présentation du programme | 41 |
-| Objectifs et indicateurs de performance | 43 |
-| Justification au premier euro | 47 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Rappel de la présentation du programme — p. 41
+- Objectifs et indicateurs de performance — p. 43
+- Justification au premier euro — p. 47
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 ARTE-France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -1245,15 +1241,13 @@ BILAN PROVISOIRE D’ARTE FRANCE – PASSIF :
 
 #### MINISTRES CONCERNÉS : FRANÇOIS FILLON, PREMIER MINISTRE ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p055-t238 pages=55 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Rappel de la présentation du programme | 60 |
-| Objectifs et indicateurs de performance | 62 |
-| Justification au premier euro | 66 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Rappel de la présentation du programme — p. 60
+- Objectifs et indicateurs de performance — p. 62
+- Justification au premier euro — p. 66
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -1788,14 +1782,12 @@ BILAN - PASSIF
 
 #### MINISTRES CONCERNÉS : FRANÇOIS FILLON, PREMIER MINISTRE ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p075-t238 pages=75 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 76 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Rappel de la présentation du programme | 79 |
-| Justification au premier euro | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Rappel de la présentation du programme — p. 79
+- Justification au premier euro — p. 83
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Radio France Internationale Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
@@ -2103,15 +2095,13 @@ La dégradation des capitaux propres, qui sont négatifs, se poursuit donc. La l
 
 #### MINISTRES CONCERNÉS : FRANÇOIS FILLON, PREMIER MINISTRE ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p089-t238 pages=89 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Présentation des crédits et des dépenses fiscales | 91 |
-| Rappel de la présentation du programme | 93 |
-| Objectifs et indicateurs de performance | 95 |
-| Justification au premier euro | 99 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Présentation des crédits et des dépenses fiscales — p. 91
+- Rappel de la présentation du programme — p. 93
+- Objectifs et indicateurs de performance — p. 95
+- Justification au premier euro — p. 99
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->

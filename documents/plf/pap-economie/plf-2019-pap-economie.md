@@ -355,15 +355,13 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p017-t409 pages=17 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 25 |
-| Justification au premier euro | 39 |
-| Opérateurs | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 25
+- Justification au premier euro — p. 39
+- Opérateurs — p. 62
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Développement des entreprises et régulations Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2155,14 +2153,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p071-t409 pages=71 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 76 |
-| Justification au premier euro | 79 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 76
+- Justification au premier euro — p. 79
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Plan France Très haut débit Programme n° 343 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -2440,14 +2436,12 @@ Le Grand plan d’investissement (Initiative 19) poursuit le soutien au déploie
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p083-t409 pages=83 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 87 |
-| Présentation des crédits et des dépenses fiscales | 91 |
-| Justification au premier euro | 94 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 87
+- Présentation des crédits et des dépenses fiscales — p. 91
+- Justification au premier euro — p. 94
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -3544,14 +3538,12 @@ La formation de statisticiens-économistes pour l’administration et le secteur
 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p111-t409 pages=111 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 112 |
-| Objectifs et indicateurs de performance | 114 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 125 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 112
+- Objectifs et indicateurs de performance — p. 114
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 125
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->

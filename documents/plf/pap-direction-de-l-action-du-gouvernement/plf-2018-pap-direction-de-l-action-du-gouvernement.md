@@ -105,15 +105,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-<!-- tableau id=p007-t331 pages=7 -->
 DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Direction de l'action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -464,15 +462,13 @@ Les crédits de titre 2 relatifs à la rémunération des directeurs et directeu
 
 #### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Justification au premier euro | 50 |
-| Opérateurs | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Justification au premier euro — p. 50
+- Opérateurs — p. 93
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -4150,14 +4146,12 @@ Deux emplois en fonction au sein de l'OFDT sont rémunérés par d'autres progra
 
 #### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p109-t409 pages=109 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 110 |
-| Objectifs et indicateurs de performance | 112 |
-| Présentation des crédits et des dépenses fiscales | 134 |
-| Justification au premier euro | 137 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 110
+- Objectifs et indicateurs de performance — p. 112
+- Présentation des crédits et des dépenses fiscales — p. 134
+- Justification au premier euro — p. 137
+<!-- /sommaire -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -5976,14 +5970,12 @@ Les crédits de fonctionnement de la CSDN s'élèvent à 73 613 € en AE et CP 
 
 #### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p161-t409 pages=161 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 162 |
-| Objectifs et indicateurs de performance | 164 |
-| Présentation des crédits et des dépenses fiscales | 169 |
-| Justification au premier euro | 172 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 162
+- Objectifs et indicateurs de performance — p. 164
+- Présentation des crédits et des dépenses fiscales — p. 169
+- Justification au premier euro — p. 172
+<!-- /sommaire -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

@@ -3942,17 +3942,15 @@ Les coûts complets sont constitués des charges (hors immobilisation), des char
 
 ### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p111-t370 pages=111 -->
 PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 112 |
-| Objectifs et indicateurs de performance | 114 |
-| Présentation des crédits et des dépenses fiscales | 133 |
-| Justification au premier euro | 139 |
-| Analyse des coûts du programme et des actions | 159 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 112
+- Objectifs et indicateurs de performance — p. 114
+- Présentation des crédits et des dépenses fiscales — p. 133
+- Justification au premier euro — p. 139
+- Analyse des coûts du programme et des actions — p. 159
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -5870,17 +5868,15 @@ Les coûts complets sont constitués des charges (hors immobilisation), des char
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-<!-- tableau id=p165-t370 pages=165 -->
 MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 166 |
-| Objectifs et indicateurs de performance | 168 |
-| Présentation des crédits et des dépenses fiscales | 172 |
-| Justification au premier euro | 178 |
-| Analyse des coûts du programme et des actions | 202 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 166
+- Objectifs et indicateurs de performance — p. 168
+- Présentation des crédits et des dépenses fiscales — p. 172
+- Justification au premier euro — p. 178
+- Analyse des coûts du programme et des actions — p. 202
+<!-- /sommaire -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Moyens mutualisés des administrations déconcentrées Programme n° 333 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

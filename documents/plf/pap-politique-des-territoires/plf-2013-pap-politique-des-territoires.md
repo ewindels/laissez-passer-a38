@@ -1557,15 +1557,13 @@ Sur la ventilation des coûts internes : La masse salariale figurant sur l’act
 
 ### MINISTRES CONCERNÉS : JEAN-MARC AYRAULT, PREMIER MINISTRE MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p051-t408 pages=51 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 52 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Justification au premier euro | 62 |
-| Opérateurs | 76 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 52
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Justification au premier euro — p. 62
+- Opérateurs — p. 76
+<!-- /sommaire -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Interventions territoriales de l’État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

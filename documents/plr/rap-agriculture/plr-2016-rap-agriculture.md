@@ -118,15 +118,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-<!-- tableau id=p007-t331 pages=7 -->
 AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -570,17 +568,15 @@ Enfin, les reprises de provisions, en forte hausse (de 3,2 M€ en 2015 à 7,4 M
 
 ### ÉCONOMIE ET DÉVELOPPEMENT DURABLE DE L'AGRICULTURE ET DES TERRITOIRES
 
-<!-- tableau id=p021-t331 pages=21 -->
 ÉCONOMIE ET DÉVELOPPEMENT DURABLE DE L'AGRICULTURE ET DES TERRITOIRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 38 |
-| Opérateurs | 63 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 38
+- Opérateurs — p. 63
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Économie et développement durable de l'agriculture et des territoires Programme n° 154 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3708,17 +3704,15 @@ L'effectif total au 31 décembre 2016 est de 39,91 ETPT, dont 27,19 ETPT pour le
 
 ### FORÊT
 
-<!-- tableau id=p091-t331 pages=91 -->
 FORÊT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 93 |
-| Présentation des crédits et des dépenses fiscales | 97 |
-| Justification au premier euro | 105 |
-| Opérateurs | 117 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 93
+- Présentation des crédits et des dépenses fiscales — p. 97
+- Justification au premier euro — p. 105
+- Opérateurs — p. 117
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Forêt Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -5190,17 +5184,15 @@ L'ONF respecte en 2016 son plafond d'emplois.
 
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-<!-- tableau id=p127-t331 pages=127 -->
 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 130 |
-| Présentation des crédits et des dépenses fiscales | 136 |
-| Justification au premier euro | 142 |
-| Opérateurs | 180 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 130
+- Présentation des crédits et des dépenses fiscales — p. 136
+- Justification au premier euro — p. 142
+- Opérateurs — p. 180
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -7335,17 +7327,15 @@ Les effectifs de l'établissement s'élèvent à 1285 ETPT sous plafond et 45 ET
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
-<!-- tableau id=p189-t331 pages=189 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 190 |
-| Objectifs et indicateurs de performance | 192 |
-| Présentation des crédits et des dépenses fiscales | 199 |
-| Justification au premier euro | 205 |
-| Opérateurs | 229 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 190
+- Objectifs et indicateurs de performance — p. 192
+- Présentation des crédits et des dépenses fiscales — p. 199
+- Justification au premier euro — p. 205
+- Opérateurs — p. 229
+<!-- /sommaire -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Conduite et pilotage des politiques de l'agriculture Programme n° 215 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

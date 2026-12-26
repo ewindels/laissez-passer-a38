@@ -387,15 +387,13 @@ Enfin, la part mutualisée prélevée sur les produits de cession s'est élevée
 
 ### CONTRIBUTIONS DES CESSIONS IMMOBILIÈRES À L'ÉTRANGER AU DÉSENDETTEMENT DE L'ÉTAT
 
-<!-- tableau id=p019-t331 pages=19 -->
 CONTRIBUTIONS DES CESSIONS IMMOBILIÈRES À L'ÉTRANGER AU DÉSENDETTEMENT DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -647,16 +645,14 @@ Le montant exécuté correspond à la contribution exceptionnelle forfaitaire du
 
 ### OPÉRATIONS IMMOBILIÈRES NATIONALES ET DES ADMINISTRATIONS CENTRALES
 
-<!-- tableau id=p029-t331 pages=29 -->
 OPÉRATIONS IMMOBILIÈRES NATIONALES ET DES ADMINISTRATIONS CENTRALES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 32 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Opérations immobilières nationales et des administrations centrales Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -1338,16 +1334,14 @@ La part des dépenses d'investissement au titre des travaux de gros entretien �
 
 ### OPÉRATIONS IMMOBILIÈRES DÉCONCENTRÉES
 
-<!-- tableau id=p047-t331 pages=47 -->
 OPÉRATIONS IMMOBILIÈRES DÉCONCENTRÉES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 49 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Justification au premier euro | 54 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Justification au premier euro — p. 54
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Opérations immobilières déconcentrées Programme n° 724 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

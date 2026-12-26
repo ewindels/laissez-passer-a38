@@ -3565,16 +3565,14 @@ Enfin, en matière de fiscalité indirecte, la DGFiP a poursuivi les travaux rel
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-<!-- tableau id=p089-t331 pages=89 -->
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 90 |
-| Objectifs et indicateurs de performance | 92 |
-| Présentation des crédits et des dépenses fiscales | 99 |
-| Justification au premier euro | 105 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 90
+- Objectifs et indicateurs de performance — p. 92
+- Présentation des crédits et des dépenses fiscales — p. 99
+- Justification au premier euro — p. 105
+<!-- /sommaire -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Conduite et pilotage des politiques économiques et financières Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -5541,16 +5539,14 @@ La consommation de crédits d’intervention, d’un montant de 0,09 M€ en AE 
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-<!-- tableau id=p135-t331 pages=135 -->
 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 136 |
-| Objectifs et indicateurs de performance | 138 |
-| Présentation des crédits et des dépenses fiscales | 145 |
-| Justification au premier euro | 150 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 136
+- Objectifs et indicateurs de performance — p. 138
+- Présentation des crédits et des dépenses fiscales — p. 145
+- Justification au premier euro — p. 150
+<!-- /sommaire -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -7229,17 +7225,15 @@ Par ailleurs, la Douane a participé au financement de plusieurs organisations i
 
 ### FONCTION PUBLIQUE
 
-<!-- tableau id=p175-t331 pages=175 -->
 FONCTION PUBLIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 176 |
-| Objectifs et indicateurs de performance | 180 |
-| Présentation des crédits et des dépenses fiscales | 185 |
-| Justification au premier euro | 190 |
-| Opérateurs | 205 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 176
+- Objectifs et indicateurs de performance — p. 180
+- Présentation des crédits et des dépenses fiscales — p. 185
+- Justification au premier euro — p. 190
+- Opérateurs — p. 205
+<!-- /sommaire -->
 
 <!-- p. 176 -->
 <!-- entete-page: 176 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

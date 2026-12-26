@@ -112,15 +112,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-<!-- tableau id=p007-t331 pages=7 -->
 AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -553,17 +551,15 @@ Les CAP automatiques sont en augmentation en administration centrale (2,1 M€ c
 
 ### ÉCONOMIE ET DÉVELOPPEMENT DURABLE DES ENTREPRISES AGRICOLES, AGROALIMENTAIRES ET FORESTIÈRES
 
-<!-- tableau id=p023-t341 pages=23 -->
 ÉCONOMIE ET DÉVELOPPEMENT DURABLE DES ENTREPRISES AGRICOLES, AGROALIMENTAIRES ET FORESTIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 27 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 49 |
-| Opérateurs | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 27
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 49
+- Opérateurs — p. 81
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -4601,17 +4597,15 @@ L'ONF respecte en 2017 son plafond d'emplois.
 
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-<!-- tableau id=p119-t331 pages=119 -->
 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 120 |
-| Objectifs et indicateurs de performance | 123 |
-| Présentation des crédits et des dépenses fiscales | 130 |
-| Justification au premier euro | 136 |
-| Opérateurs | 176 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 120
+- Objectifs et indicateurs de performance — p. 123
+- Présentation des crédits et des dépenses fiscales — p. 130
+- Justification au premier euro — p. 136
+- Opérateurs — p. 176
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -6865,17 +6859,15 @@ L’effectif total au 31 décembre 2017 est de 1279 ETPT exécuté sous plafond 
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
-<!-- tableau id=p185-t331 pages=185 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 186 |
-| Objectifs et indicateurs de performance | 188 |
-| Présentation des crédits et des dépenses fiscales | 195 |
-| Justification au premier euro | 200 |
-| Opérateurs | 224 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 186
+- Objectifs et indicateurs de performance — p. 188
+- Présentation des crédits et des dépenses fiscales — p. 195
+- Justification au premier euro — p. 200
+- Opérateurs — p. 224
+<!-- /sommaire -->
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Conduite et pilotage des politiques de l'agriculture Programme n° 215 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

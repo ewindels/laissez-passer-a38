@@ -113,16 +113,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AVANCES À L'AUDIOVISUEL PUBLIC
 
-<!-- tableau id=p007-t391 pages=7 -->
 AVANCES À L'AUDIOVISUEL PUBLIC
 
-|  |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 9 |
-| Équilibre du compte et évaluation des recettes | 10 |
-| Récapitulation des crédits | 12 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 9
+- Équilibre du compte et évaluation des recettes — p. 10
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLF 2020 -->
@@ -405,14 +403,12 @@ Un mécanisme de garantie des ressources issues de la CAP est par ailleurs prév
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p015-t450 pages=15 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 28 |
-| Justification au premier euro | 32 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 28
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 France Télévisions Programme n° 841 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1053,14 +1049,12 @@ Le budget 2020 de la société sera présenté à son conseil d’administration
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p035-t450 pages=35 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 37 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 37
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 ARTE France Programme n° 842 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1451,14 +1445,12 @@ N.B. : Le budget 2020 d’ARTE France sera soumis aux instances de gouvernance 
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p049-t450 pages=49 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 52 |
-| Présentation des crédits et des dépenses fiscales | 59 |
-| Justification au premier euro | 62 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 52
+- Présentation des crédits et des dépenses fiscales — p. 59
+- Justification au premier euro — p. 62
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Radio France Programme n° 843 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1992,14 +1984,12 @@ Conformément au projet stratégique Radio France 2022 présenté aux instances 
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p065-t450 pages=65 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 66 |
-| Objectifs et indicateurs de performance | 67 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Justification au premier euro | 82 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 66
+- Objectifs et indicateurs de performance — p. 67
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Justification au premier euro — p. 82
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2736,14 +2726,12 @@ Les pistes choisies par France Médias Monde pour la mise en œuvre de ces orien
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p085-t450 pages=85 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 86 |
-| Objectifs et indicateurs de performance | 88 |
-| Présentation des crédits et des dépenses fiscales | 95 |
-| Justification au premier euro | 98 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 86
+- Objectifs et indicateurs de performance — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 95
+- Justification au premier euro — p. 98
+<!-- /sommaire -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -3290,14 +3278,12 @@ Dans le cadre de sa stratégie, l’INA entend en 2020 :
 
 ### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
 
-<!-- tableau id=p103-t450 pages=103 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 104 |
-| Objectifs et indicateurs de performance | 105 |
-| Présentation des crédits et des dépenses fiscales | 115 |
-| Justification au premier euro | 118 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 104
+- Objectifs et indicateurs de performance — p. 105
+- Présentation des crédits et des dépenses fiscales — p. 115
+- Justification au premier euro — p. 118
+<!-- /sommaire -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 TV5 Monde Programme n° 847 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

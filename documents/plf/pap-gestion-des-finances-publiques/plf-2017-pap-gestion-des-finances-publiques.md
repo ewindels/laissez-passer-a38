@@ -113,15 +113,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-<!-- tableau id=p007-t331 pages=7 -->
 GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -497,14 +495,12 @@ La clé de ce déversement est calculée à partir du nombre d’ETPT qui se con
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t422 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 39 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3169,14 +3165,12 @@ Au titre de ces activités, 0,35 M€ en AE et en CP sont budgétés en crédits
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p087-t422 pages=87 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 88 |
-| Objectifs et indicateurs de performance | 90 |
-| Présentation des crédits et des dépenses fiscales | 98 |
-| Justification au premier euro | 101 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 88
+- Objectifs et indicateurs de performance — p. 90
+- Présentation des crédits et des dépenses fiscales — p. 98
+- Justification au premier euro — p. 101
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Conduite et pilotage des politiques économiques et financières Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -5131,14 +5125,12 @@ La dotation attribuée à ce service permettra de financer :
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p133-t422 pages=133 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 134 |
-| Objectifs et indicateurs de performance | 138 |
-| Présentation des crédits et des dépenses fiscales | 151 |
-| Justification au premier euro | 154 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 134
+- Objectifs et indicateurs de performance — p. 138
+- Présentation des crédits et des dépenses fiscales — p. 151
+- Justification au premier euro — p. 154
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -7149,15 +7141,13 @@ Enfin une nouvelle politique de logement sera mise en place, La gestion du patri
 
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DE LA FONCTION PUBLIQUE
 
-<!-- tableau id=p189-t396 pages=189 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 190 |
-| Objectifs et indicateurs de performance | 194 |
-| Présentation des crédits et des dépenses fiscales | 200 |
-| Justification au premier euro | 203 |
-| Opérateurs | 215 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 190
+- Objectifs et indicateurs de performance — p. 194
+- Présentation des crédits et des dépenses fiscales — p. 200
+- Justification au premier euro — p. 203
+- Opérateurs — p. 215
+<!-- /sommaire -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

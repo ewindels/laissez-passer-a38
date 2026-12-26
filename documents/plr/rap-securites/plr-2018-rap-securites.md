@@ -466,17 +466,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### POLICE NATIONALE
 
-<!-- tableau id=p017-t331 pages=17 -->
 POLICE NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 38 |
-| Opérateurs | 73 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 38
+- Opérateurs — p. 73
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3612,16 +3610,14 @@ Les emplois de L’INPS étant couverts par le plafond d’emplois du programme 
 
 ### GENDARMERIE NATIONALE
 
-<!-- tableau id=p091-t331 pages=91 -->
 GENDARMERIE NATIONALE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 97 |
-| Présentation des crédits et des dépenses fiscales | 110 |
-| Justification au premier euro | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 97
+- Présentation des crédits et des dépenses fiscales — p. 110
+- Justification au premier euro — p. 116
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -5960,16 +5956,14 @@ L’action n° 05 regroupe l’ensemble dépenses de personnel relatives aux mis
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
-<!-- tableau id=p145-t331 pages=145 -->
 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 149 |
-| Présentation des crédits et des dépenses fiscales | 153 |
-| Justification au premier euro | 158 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 149
+- Présentation des crédits et des dépenses fiscales — p. 153
+- Justification au premier euro — p. 158
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -7111,16 +7105,14 @@ Les centres concernés par les dépenses présentées ci-dessus figurent dans le
 
 ### SÉCURITÉ CIVILE
 
-<!-- tableau id=p175-t331 pages=175 -->
 SÉCURITÉ CIVILE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 176 |
-| Objectifs et indicateurs de performance | 180 |
-| Présentation des crédits et des dépenses fiscales | 185 |
-| Justification au premier euro | 193 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 176
+- Objectifs et indicateurs de performance — p. 180
+- Présentation des crédits et des dépenses fiscales — p. 185
+- Justification au premier euro — p. 193
+<!-- /sommaire -->
 
 <!-- p. 176 -->
 <!-- entete-page: 176 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

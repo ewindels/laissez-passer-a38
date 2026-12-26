@@ -106,15 +106,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ACTION EXTÉRIEURE DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 17 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
@@ -590,16 +588,14 @@ Les reprises sur provisions les plus significatives on trait aux paiements effec
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p021-t369 pages=21 -->
 MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 46 |
-| Justification au premier euro | 52 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 46
+- Justification au premier euro — p. 52
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -3708,17 +3704,15 @@ Les dépenses indiquées ci-dessus relèvent du titre 3 de l'action 7. Il s’ag
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p101-t369 pages=101 -->
 MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 102 |
-| Objectifs et indicateurs de performance | 107 |
-| Présentation des crédits et des dépenses fiscales | 116 |
-| Justification au premier euro | 122 |
-| Opérateurs | 153 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 102
+- Objectifs et indicateurs de performance — p. 107
+- Présentation des crédits et des dépenses fiscales — p. 116
+- Justification au premier euro — p. 122
+- Opérateurs — p. 153
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -6438,16 +6432,14 @@ L’Institut français respecte le plafond d’emplois fixé à 145 ETPT, avec u
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p169-t369 pages=169 -->
 MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 172 |
-| Présentation des crédits et des dépenses fiscales | 175 |
-| Justification au premier euro | 181 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 172
+- Présentation des crédits et des dépenses fiscales — p. 175
+- Justification au premier euro — p. 181
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Français à l'étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
@@ -7745,15 +7737,13 @@ Les crédits issus du fonds européen FSI ont également couvert les frais relat
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-<!-- tableau id=p203-t369 pages=203 -->
 MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 204 |
-| Présentation des crédits et des dépenses fiscales | 206 |
-| Justification au premier euro | 210 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 204
+- Présentation des crédits et des dépenses fiscales — p. 206
+- Justification au premier euro — p. 210
+<!-- /sommaire -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Conférence 'Paris Climat 2015' Programme n° 341 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

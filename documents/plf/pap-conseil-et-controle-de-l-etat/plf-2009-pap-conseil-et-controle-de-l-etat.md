@@ -1639,15 +1639,13 @@ Entre la LFI 2008 et le PLF 2009, les modalités d’imputation des crédits par
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p055-t225 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Présentation du programme et des actions | 61 |
-| Objectifs et indicateurs de performance | 65 |
-| Justification au premier euro | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Présentation du programme et des actions — p. 61
+- Objectifs et indicateurs de performance — p. 65
+- Justification au premier euro — p. 68
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->

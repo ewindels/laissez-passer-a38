@@ -739,19 +739,17 @@ Dans le prolongement de cette enquête et de celle qu’elle avait réalisée en
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p034-t250 pages=34 -->
 SOMMAIRE DES REPONSES
 
-|  |  |
-| --- | --- |
-| Ministre du travail, de l’emploi et de la santé | 40 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 41 |
-| Ministre de l’enseignement supérieur et de la recherche | 43 |
-| Présidente de l’Institut national du cancer (INCA) | 45 |
-| Président directeur général de l’Institut national de la santé et de la recherche médicale (INSERM) | 46 |
-| Directrice de l’Institut de veille sanitaire (INVS) | 47 |
-| Directeur général de la Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) | 48 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre du travail, de l’emploi et de la santé — p. 40
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 41
+- Ministre de l’enseignement supérieur et de la recherche — p. 43
+- Présidente de l’Institut national du cancer (INCA) — p. 45
+- Président directeur général de l’Institut national de la santé et de la recherche médicale (INSERM) — p. 46
+- Directrice de l’Institut de veille sanitaire (INVS) — p. 47
+- Directeur général de la Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) — p. 48
+<!-- /sommaire -->
 
 <!-- p. 35 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -1023,15 +1021,13 @@ Enfin, au-delà des juridictions administratives, comme le rappelle fréquemment
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p050-t251 pages=50 -->
 SOMMAIRE DES REPONSES
 
-|  |  |
-| --- | --- |
-| Premier ministre | 56 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 57 |
-| Vice-président du Conseil d’Etat | 58 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Premier ministre — p. 56
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 57
+- Vice-président du Conseil d’Etat — p. 58
+<!-- /sommaire -->
 
 <!-- p. 51 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
@@ -1186,13 +1182,11 @@ Il lui reste maintenant, pour parvenir à exercer une véritable mission de rég
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p059-t271 pages=59 -->
-|  |  |
-| --- | --- |
-| Garde des sceaux, ministre de la justice et des libertés | 66 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 67 |
-| Présidente du Conseil des ventes volontaires de meubles aux enchères publiques | 68 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Garde des sceaux, ministre de la justice et des libertés — p. 66
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 67
+- Présidente du Conseil des ventes volontaires de meubles aux enchères publiques — p. 68
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
@@ -2566,19 +2560,17 @@ concernant les grands ports maritimes eux-mêmes : 1. - se dégager, le plus rap
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p130-t271 pages=130 -->
-|  |  |
-| --- | --- |
-| Ministre de l’économie, des finances et de l’industrie | 142 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 144 |
-| Président du directoire du grand port maritime de Bordeaux | 145 |
-| Président par intérim du directoire du grand port maritime de Dunkerque | 146 |
-| Président du directoire du grand port maritime du Havre | 147 |
-| Directeur général du grand port maritime de Marseille | 154 |
-| Président du directoire du port Atlantique Nantes Saint-Nazaire | 155 |
-| Directeur général du grand port maritime de la Rochelle | 156 |
-| Directeur général du grand port maritime de Rouen | 157 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de l’économie, des finances et de l’industrie — p. 142
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 144
+- Président du directoire du grand port maritime de Bordeaux — p. 145
+- Président par intérim du directoire du grand port maritime de Dunkerque — p. 146
+- Président du directoire du grand port maritime du Havre — p. 147
+- Directeur général du grand port maritime de Marseille — p. 154
+- Président du directoire du port Atlantique Nantes Saint-Nazaire — p. 155
+- Directeur général du grand port maritime de la Rochelle — p. 156
+- Directeur général du grand port maritime de Rouen — p. 157
+<!-- /sommaire -->
 
 <!-- tableau id=p130-t475 pages=130 -->
 |  |
@@ -3512,19 +3504,17 @@ Dans cette perspective, la Cour recommande de :
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p179-t251 pages=179 -->
 SOMMAIRE DES REPONSES
 
-|  |  |
-| --- | --- |
-| Ministre du travail, de l’emploi et de la santé | 194 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 196 |
-| Ministre des solidarités et de la cohésion sociale | 199 |
-| Ministre de l’enseignement supérieur et de la recherche | 205 |
-| Président de la Haute autorité de santé | 207 |
-| Directeur général de l’agence française de sécurité sanitaire de produits de santé (AFSSAPS) | 208 |
-| Directrice générale de l’Institut de veille sanitaire (INVS) | 209 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre du travail, de l’emploi et de la santé — p. 194
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 196
+- Ministre des solidarités et de la cohésion sociale — p. 199
+- Ministre de l’enseignement supérieur et de la recherche — p. 205
+- Président de la Haute autorité de santé — p. 207
+- Directeur général de l’agence française de sécurité sanitaire de produits de santé (AFSSAPS) — p. 208
+- Directrice générale de l’Institut de veille sanitaire (INVS) — p. 209
+<!-- /sommaire -->
 
 <!-- p. 180 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
@@ -4013,13 +4003,11 @@ En conclusion, deux points doivent être soulignés :
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p204-t271 pages=204 -->
-|  |  |
-| --- | --- |
-| Ministre de la défense et des anciens combattants | 220 |
-| Ministre de l’économie, des finances et de l’industrie | 223 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 226 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de la défense et des anciens combattants — p. 220
+- Ministre de l’économie, des finances et de l’industrie — p. 223
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 226
+<!-- /sommaire -->
 
 <!-- p. 205 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
@@ -4635,23 +4623,21 @@ Palais Royal, manufacture de Sèvres, manufacture des Gobelins et Mobilier natio
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p241-t271 pages=241 -->
-|  |  |
-| --- | --- |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 260 |
-| Ministre de la culture et de la communication | 262 |
-| Président de l’Opérateur du patrimoine et des projets immobiliers de la culture | 267 |
-| Président de l’association philharmonie de Paris | 268 |
-| Président de la Bibliothèque nationale de France | 269 |
-| Président de la Cité de l’architecture et du patrimoine | 270 |
-| Président de la Maison de l’histoire de France | 271 |
-| Président de la Réunion des musées nationaux (RMN) | 272 |
-| Présidente du Centre des monuments nationaux | 273 |
-| Directeur du musée des civilisations Europe méditerranée | 275 |
-| Président du musée d’Orsay | 276 |
-| Président directeur du musée du Louvre | 277 |
-| Présidente du musée Picasso | 278 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 260
+- Ministre de la culture et de la communication — p. 262
+- Président de l’Opérateur du patrimoine et des projets immobiliers de la culture — p. 267
+- Président de l’association philharmonie de Paris — p. 268
+- Président de la Bibliothèque nationale de France — p. 269
+- Président de la Cité de l’architecture et du patrimoine — p. 270
+- Président de la Maison de l’histoire de France — p. 271
+- Président de la Réunion des musées nationaux (RMN) — p. 272
+- Présidente du Centre des monuments nationaux — p. 273
+- Directeur du musée des civilisations Europe méditerranée — p. 275
+- Président du musée d’Orsay — p. 276
+- Président directeur du musée du Louvre — p. 277
+- Présidente du musée Picasso — p. 278
+<!-- /sommaire -->
 
 <!-- p. 242 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
@@ -5336,14 +5322,12 @@ Pour faire face à ces enjeux très évolutifs, France Télévisions entend renf
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p281-t271 pages=281 -->
-|  |  |
-| --- | --- |
-| Ministre de l’économie, des finances et de l’industrie | 302 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 306 |
-| Ministre de la culture et de la communication | 308 |
-| Président directeur général de France Télévisions | 312 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de l’économie, des finances et de l’industrie — p. 302
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 306
+- Ministre de la culture et de la communication — p. 308
+- Président directeur général de France Télévisions — p. 312
+<!-- /sommaire -->
 
 <!-- p. 282 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
@@ -6077,15 +6061,13 @@ En conséquence, la Cour recommande :
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p318-t251 pages=318 -->
 SOMMAIRE DES REPONSES
 
-|  |  |
-| --- | --- |
-| Ministre du travail, de l’emploi et de la santé | 340 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 345 |
-| Directeur général de Pôle emploi | 346 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre du travail, de l’emploi et de la santé — p. 340
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 345
+- Directeur général de Pôle emploi — p. 346
+<!-- /sommaire -->
 
 <!-- p. 319 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
@@ -6342,16 +6324,14 @@ La Cour demande que cette amélioration, qui paraît indispensable dans une situ
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p332-t271 pages=332 -->
-|  |  |
-| --- | --- |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 354 |
-| Ministre auprès du ministre de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration, chargé des collectivités territoriales | 355 |
-| Préfet du département du Gard | 357 |
-| Maire de la commune de Pont-Saint-Esprit | 359 |
-| Ancien maire de la commune de Pont-Saint-Esprit (maire de 1971 à janvier 2011) | 361 |
-| Ancien maire de la commune de Pont-Saint-Esprit (maire d’ | 364 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 354
+- Ministre auprès du ministre de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration, chargé des collectivités territoriales — p. 355
+- Préfet du département du Gard — p. 357
+- Maire de la commune de Pont-Saint-Esprit — p. 359
+- Ancien maire de la commune de Pont-Saint-Esprit (maire de 1971 à janvier 2011) — p. 361
+- Ancien maire de la commune de Pont-Saint-Esprit (maire d’ — p. 364
+<!-- /sommaire -->
 
 <!-- p. 333 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
@@ -6913,18 +6893,16 @@ Elle leur recommande :
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p358-t251 pages=358 -->
 SOMMAIRE DES REPONSES
 
-|  |  |
-| --- | --- |
-| Ministre du travail, de l’emploi et de la santé | 382 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 385 |
-| Ministre de la culture et de la communication | 386 |
-| Président de l’UNEDIC | 389 |
-| Directeur général de Pôle emploi | 390 |
-| Président du fonds de professionnalisation et de solidarité (FPS) | 391 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre du travail, de l’emploi et de la santé — p. 382
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 385
+- Ministre de la culture et de la communication — p. 386
+- Président de l’UNEDIC — p. 389
+- Directeur général de Pôle emploi — p. 390
+- Président du fonds de professionnalisation et de solidarité (FPS) — p. 391
+<!-- /sommaire -->
 
 <!-- p. 359 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
@@ -7497,18 +7475,16 @@ Ainsi, la Cour réitère ses recommandations antérieures et en formule cinq sup
 
 #### SOMMAIRE DES REPONSES
 
-<!-- tableau id=p391-t231 pages=391 -->
 SOMMAIRE DES REPONSES
 
-|  |  |
-| --- | --- |
-| Ministre de l’économie, des finances et de l’industrie | 416 |
-| Ministre du travail, de l’emploi et de la santé | 417 |
-| Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement | 421 |
-| Président de l’assemblée des départements de France | 423 |
-| Président de la Haute autorité de santé | 426 |
-| Président directeur général de l’institut national de la santé et de la recherche médicale (INSERM) | 427 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Ministre de l’économie, des finances et de l’industrie — p. 416
+- Ministre du travail, de l’emploi et de la santé — p. 417
+- Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 421
+- Président de l’assemblée des départements de France — p. 423
+- Président de la Haute autorité de santé — p. 426
+- Président directeur général de l’institut national de la santé et de la recherche médicale (INSERM) — p. 427
+<!-- /sommaire -->
 
 ##### Destinataire n’ayant pas répondu
 

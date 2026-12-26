@@ -482,17 +482,15 @@ Indicateur 143-1.2 : Taux d’insertion professionnelle
 
 #### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p019-t370 pages=19 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 39 |
-| Analyse des coûts du programme et des actions | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 39
+- Analyse des coûts du programme et des actions — p. 59
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
@@ -2143,17 +2141,15 @@ Les déversements nets reçus par le programme représentent 3,2 % du total des 
 
 #### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p063-t370 pages=63 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 64 |
-| Objectifs et indicateurs de performance | 71 |
-| Présentation des crédits et des dépenses fiscales | 92 |
-| Justification au premier euro | 98 |
-| Analyse des coûts du programme et des actions | 130 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 64
+- Objectifs et indicateurs de performance — p. 71
+- Présentation des crédits et des dépenses fiscales — p. 92
+- Justification au premier euro — p. 98
+- Analyse des coûts du programme et des actions — p. 130
+<!-- /sommaire -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

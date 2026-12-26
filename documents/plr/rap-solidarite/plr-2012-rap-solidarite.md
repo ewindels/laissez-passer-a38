@@ -403,17 +403,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p017-t357 pages=17 -->
 LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 21 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 29 |
-| Analyse des coûts du programme et des actions | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 21
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 29
+- Analyse des coûts du programme et des actions — p. 44
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2616,17 +2614,15 @@ Au total, les coûts complets constatés pour le programme 106 sont inférieurs 
 
 #### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DES DROITS DES FEMMES, PORTE-PAROLE DU GOUVERNEMENT
 
-<!-- tableau id=p083-t369 pages=83 -->
 HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DES DROITS DES FEMMES, PORTE-PAROLE DU GOUVERNEMENT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 84 |
-| Objectifs et indicateurs de performance | 88 |
-| Présentation des crédits et des dépenses fiscales | 94 |
-| Justification au premier euro | 105 |
-| Analyse des coûts du programme et des actions | 124 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 84
+- Objectifs et indicateurs de performance — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 94
+- Justification au premier euro — p. 105
+- Analyse des coûts du programme et des actions — p. 124
+<!-- /sommaire -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -4335,17 +4331,15 @@ Au total, les coûts complets constatés en 2012 pour le programme 157 sont sup�
 
 #### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-<!-- tableau id=p129-t357 pages=129 -->
 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 130 |
-| Objectifs et indicateurs de performance | 133 |
-| Présentation des crédits et des dépenses fiscales | 136 |
-| Justification au premier euro | 143 |
-| Analyse des coûts du programme et des actions | 153 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 130
+- Objectifs et indicateurs de performance — p. 133
+- Présentation des crédits et des dépenses fiscales — p. 136
+- Justification au premier euro — p. 143
+- Analyse des coûts du programme et des actions — p. 153
+<!-- /sommaire -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

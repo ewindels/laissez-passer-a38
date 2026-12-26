@@ -3599,16 +3599,14 @@ Il peut, par ailleurs, être noté que les dépenses de soutien ne représentent
 
 #### MAJORATION DE RENTES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p119-t212 pages=119 -->
 MAJORATION DE RENTES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 120 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Présentation du programme et des actions | 124 |
-| Justification au premier euro | 127 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 120
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Présentation du programme et des actions — p. 124
+- Justification au premier euro — p. 127
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

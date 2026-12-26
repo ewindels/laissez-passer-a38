@@ -100,15 +100,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### OUTRE-MER
 
-<!-- tableau id=p007-t331 pages=7 -->
 OUTRE-MER
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-| Analyse des coûts | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Outre-mer Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -405,15 +403,13 @@ Le modèle de déversement du PLF 2018 ne connaissant aucune modification de maq
 
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 31 |
-| Opérateurs | 50 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 31
+- Opérateurs — p. 50
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Emploi outre-mer Programme n° 138 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1855,14 +1851,12 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DES OUTRE-MER
 
-<!-- tableau id=p059-t409 pages=59 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 62 |
-| Présentation des crédits et des dépenses fiscales | 65 |
-| Justification au premier euro | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 62
+- Présentation des crédits et des dépenses fiscales — p. 65
+- Justification au premier euro — p. 71
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Conditions de vie outre-mer Programme n° 123 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

@@ -511,17 +511,15 @@ OBJECTIF : Assurer un enseignement général, technologique et professionnel con
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p021-t370 pages=21 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 28 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 44 |
-| Analyse des coûts du programme et des actions | 65 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 28
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 44
+- Analyse des coûts du programme et des actions — p. 65
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -2242,17 +2240,15 @@ L’action « Personnels en situations diverses » concerne les personnels ensei
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p071-t370 pages=71 -->
 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 79 |
-| Présentation des crédits et des dépenses fiscales | 102 |
-| Justification au premier euro | 108 |
-| Analyse des coûts du programme et des actions | 142 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 79
+- Présentation des crédits et des dépenses fiscales — p. 102
+- Justification au premier euro — p. 108
+- Analyse des coûts du programme et des actions — p. 142
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -5054,15 +5050,13 @@ L’action « Personnels en situations diverses » concerne les personnels ensei
 
 ### VIE DE L’ÉLÈVE MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p149-t383 pages=149 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 150 |
-| Objectifs et indicateurs de performance | 153 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 164 |
-| Analyse des coûts du programme et des actions | 187 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 150
+- Objectifs et indicateurs de performance — p. 153
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 164
+- Analyse des coûts du programme et des actions — p. 187
+<!-- /sommaire -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Vie de l’élève Programme n° 230 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -6594,17 +6588,15 @@ L’écart entre les crédits directs et les crédits complets est de 2 474 K€
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p191-t370 pages=191 -->
 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 192 |
-| Objectifs et indicateurs de performance | 197 |
-| Présentation des crédits et des dépenses fiscales | 216 |
-| Justification au premier euro | 221 |
-| Analyse des coûts du programme et des actions | 248 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 192
+- Objectifs et indicateurs de performance — p. 197
+- Présentation des crédits et des dépenses fiscales — p. 216
+- Justification au premier euro — p. 221
+- Analyse des coûts du programme et des actions — p. 248
+<!-- /sommaire -->
 
 <!-- p. 192 -->
 <!-- entete-page: 192 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -11815,15 +11807,13 @@ La majeure partie des crédits est ventilée sur les actions de politique publiq
 
 ### INTERNATS DE LA RÉUSSITE MINISTRE CONCERNÉ : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p327-t383 pages=327 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 328 |
-| Objectifs et indicateurs de performance | 330 |
-| Présentation des crédits et des dépenses fiscales | 334 |
-| Justification au premier euro | 336 |
-| Opérateurs | 338 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 328
+- Objectifs et indicateurs de performance — p. 330
+- Présentation des crédits et des dépenses fiscales — p. 334
+- Justification au premier euro — p. 336
+- Opérateurs — p. 338
+<!-- /sommaire -->
 
 <!-- p. 328 -->
 <!-- entete-page: 328 Internats de la réussite Programme n° 408 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -12175,17 +12165,15 @@ La  convention, qui sera conclue entre l’ANRU, le ministère de l’éducation
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ :STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-<!-- tableau id=p339-t382 pages=339 -->
 ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ :STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 340 |
-| Objectifs et indicateurs de performance | 343 |
-| Présentation des crédits et des dépenses fiscales | 349 |
-| Justification au premier euro | 353 |
-| Analyse des coûts du programme et des actions | 371 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 340
+- Objectifs et indicateurs de performance — p. 343
+- Présentation des crédits et des dépenses fiscales — p. 349
+- Justification au premier euro — p. 353
+- Analyse des coûts du programme et des actions — p. 371
+<!-- /sommaire -->
 
 <!-- p. 340 -->
 <!-- entete-page: 340 Enseignement technique agricole Programme n° 143 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

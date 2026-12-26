@@ -115,15 +115,13 @@ Récapitulation des crédits 8
 
 ### PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
 
-<!-- tableau id=p009-t331 pages=9 -->
 PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 10 |
-| Présentation des crédits et des dépenses fiscales | 11 |
-| Justification au premier euro | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 10
+- Présentation des crédits et des dépenses fiscales — p. 11
+- Justification au premier euro — p. 15
+<!-- /sommaire -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Provision relative aux rémunérations publiques Programme n° 551 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -334,15 +332,13 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
-<!-- tableau id=p017-t331 pages=17 -->
 DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Présentation des crédits et des dépenses fiscales | 19 |
-| Justification au premier euro | 23 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 19
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

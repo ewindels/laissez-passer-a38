@@ -539,14 +539,12 @@ En  2020, le montant des financements GPI mobilisés par l'Agence est en hausse
 
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p021-t461 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 30 |
-| Justification au premier euro | 35 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 30
+- Justification au premier euro — p. 35
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -1394,14 +1392,12 @@ Onze régions, pourvues de fédérations locales, bénéficient de ces crédits.
 
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p049-t461 pages=49 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 50 |
-| Objectifs et indicateurs de performance | 54 |
-| Présentation des crédits et des dépenses fiscales | 56 |
-| Justification au premier euro | 61 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 50
+- Objectifs et indicateurs de performance — p. 54
+- Présentation des crédits et des dépenses fiscales — p. 56
+- Justification au premier euro — p. 61
+<!-- /sommaire -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Aide à l'accès au logement Programme n° 109 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -2069,15 +2065,13 @@ Les dépenses associées à la GRL devraient continuer à diminuer à décroîtr
 
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p069-t461 pages=69 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 70 |
-| Objectifs et indicateurs de performance | 77 |
-| Présentation des crédits et des dépenses fiscales | 89 |
-| Justification au premier euro | 100 |
-| Opérateurs | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 70
+- Objectifs et indicateurs de performance — p. 77
+- Présentation des crédits et des dépenses fiscales — p. 89
+- Justification au premier euro — p. 100
+- Opérateurs — p. 123
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -4231,15 +4225,13 @@ FINANCEMENT DE L'ÉTAT
 
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p133-t461 pages=133 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 134 |
-| Objectifs et indicateurs de performance | 138 |
-| Présentation des crédits et des dépenses fiscales | 142 |
-| Justification au premier euro | 150 |
-| Opérateurs | 167 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 134
+- Objectifs et indicateurs de performance — p. 138
+- Présentation des crédits et des dépenses fiscales — p. 142
+- Justification au premier euro — p. 150
+- Opérateurs — p. 167
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -5409,14 +5401,12 @@ Les 331 ETPT (dont 4 hors plafond) se décomposent comme suit :
 
 ### MINISTRE CONCERNÉ : ÉDOUARD PHILIPPE, PREMIER MINISTRE
 
-<!-- tableau id=p169-t450 pages=169 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 170 |
-| Objectifs et indicateurs de performance | 172 |
-| Présentation des crédits et des dépenses fiscales | 176 |
-| Justification au premier euro | 179 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 170
+- Objectifs et indicateurs de performance — p. 172
+- Présentation des crédits et des dépenses fiscales — p. 176
+- Justification au premier euro — p. 179
+<!-- /sommaire -->
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
@@ -6594,14 +6584,12 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p201-t461 pages=201 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 202 |
-| Objectifs et indicateurs de performance | 206 |
-| Présentation des crédits et des dépenses fiscales | 210 |
-| Justification au premier euro | 218 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 202
+- Objectifs et indicateurs de performance — p. 206
+- Présentation des crédits et des dépenses fiscales — p. 210
+- Justification au premier euro — p. 218
+<!-- /sommaire -->
 
 <!-- p. 202 -->
 <!-- entete-page: 202 Politique de la ville Programme n° 147 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

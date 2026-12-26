@@ -715,14 +715,12 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p029-t422 pages=29 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1460,14 +1458,12 @@ La charge liée aux allocations temporaires d’invalidité (ATI) a été estim�
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p053-t422 pages=53 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 54 |
-| Objectifs et indicateurs de performance | 56 |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Justification au premier euro | 63 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 54
+- Objectifs et indicateurs de performance — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Justification au premier euro — p. 63
+<!-- /sommaire -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -1973,13 +1969,11 @@ Le compte prévisionnel pour 2017 du Fonds relatif aux rentes d’accidents du t
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p069-t422 pages=69 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 70 |
-| Présentation des crédits et des dépenses fiscales | 72 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

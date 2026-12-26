@@ -1674,15 +1674,13 @@ Gouvernement »)
 
 ### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-<!-- tableau id=p055-t212 pages=55 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 56 |
-| Présentation des crédits et des dépenses fiscales | 60 |
-| Rappel de la présentation du programme | 66 |
-| Objectifs et indicateurs de performance | 69 |
-| Justification au premier euro | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 56
+- Présentation des crédits et des dépenses fiscales — p. 60
+- Rappel de la présentation du programme — p. 66
+- Objectifs et indicateurs de performance — p. 69
+- Justification au premier euro — p. 75
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Interventions territoriales de l’État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->

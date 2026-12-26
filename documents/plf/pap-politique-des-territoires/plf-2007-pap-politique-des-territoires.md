@@ -4799,17 +4799,15 @@ Après application du schéma et des règles de déversement analytique, l’act
 
 ## INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-<!-- tableau id=p157-t184 pages=157 -->
 INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 158 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 160 |
-| Présentation du programme et des actions | 163 |
-| Objectifs et indicateurs de performance | 170 |
-| Justification au premier euro | 175 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 158
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 160
+- Présentation du programme et des actions — p. 163
+- Objectifs et indicateurs de performance — p. 170
+- Justification au premier euro — p. 175
+<!-- /sommaire -->
 
 <!-- p. 158 -->
 <!-- entete-page: 158 Interventions territoriales de l’État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

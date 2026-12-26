@@ -8628,15 +8628,13 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 
 ### CROISSANCE DES PETITES ET MOYENNES ENTREPRISES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p233-t212 pages=233 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 234 |
-| Présentation des crédits et des dépenses fiscales | 235 |
-| Rappel de la présentation du programme | 238 |
-| Objectifs et indicateurs de performance | 240 |
-| Justification au premier euro | 242 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 234
+- Présentation des crédits et des dépenses fiscales — p. 235
+- Rappel de la présentation du programme — p. 238
+- Objectifs et indicateurs de performance — p. 240
+- Justification au premier euro — p. 242
+<!-- /sommaire -->
 
 <!-- p. 234 -->
 <!-- entete-page: 234 Croissance des petites et moyennes entreprises Programme n° 322 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
@@ -9060,15 +9058,13 @@ DÉPENSES D’INTERVENTION
 
 ### DÉVELOPPEMENT DE L’ÉCONOMIE NUMÉRIQUE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p249-t212 pages=249 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 250 |
-| Présentation des crédits et des dépenses fiscales | 252 |
-| Rappel de la présentation du programme | 255 |
-| Objectifs et indicateurs de performance | 257 |
-| Justification au premier euro | 259 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 250
+- Présentation des crédits et des dépenses fiscales — p. 252
+- Rappel de la présentation du programme — p. 255
+- Objectifs et indicateurs de performance — p. 257
+- Justification au premier euro — p. 259
+<!-- /sommaire -->
 
 <!-- p. 250 -->
 <!-- entete-page: 250 Développement de l’économie numérique Programme n° 323 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->

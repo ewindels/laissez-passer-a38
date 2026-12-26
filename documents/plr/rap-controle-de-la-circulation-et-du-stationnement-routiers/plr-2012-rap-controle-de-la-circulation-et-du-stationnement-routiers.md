@@ -368,14 +368,12 @@ Les recettes 2012 des amendes de la circulation et du stationnement routiers se 
 
 ### RADARS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p017-t407 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits et des dépenses fiscales | 23 |
-| Justification au premier euro | 27 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 23
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1504,14 +1502,12 @@ Aucune erreur d’imputation n’a été détectée sur le titre 6. Cette dépen
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p047-t417 pages=47 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 49 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Justification au premier euro | 54 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Justification au premier euro — p. 54
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -1828,15 +1824,13 @@ Les crédits consacrés au projet FAETON ont permis notamment :
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p059-t417 pages=59 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 60 |
-| Objectifs et indicateurs de performance | 61 |
-| Présentation des crédits et des dépenses fiscales | 62 |
-| Justification au premier euro | 66 |
-| Opérateurs | 69 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 60
+- Objectifs et indicateurs de performance — p. 61
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 66
+- Opérateurs — p. 69
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2355,13 +2349,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-<!-- tableau id=p075-t428 pages=75 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 76 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 81
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
@@ -2660,13 +2652,11 @@ aménagement de carrefours; e) différenciation du trafic; f) travaux commandés
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p087-t396 pages=87 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 88 |
-| Présentation des crédits et des dépenses fiscales | 89 |
-| Justification au premier euro | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 88
+- Présentation des crédits et des dépenses fiscales — p. 89
+- Justification au premier euro — p. 93
+<!-- /sommaire -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Désendettement de l’État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

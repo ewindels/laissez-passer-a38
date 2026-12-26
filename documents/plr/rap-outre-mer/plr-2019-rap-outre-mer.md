@@ -345,15 +345,13 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### EMPLOI OUTRE-MER
 
-<!-- tableau id=p015-t404 pages=15 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 22 |
-| Justification au premier euro | 29 |
-| Opérateurs | 64 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Justification au premier euro — p. 29
+- Opérateurs — p. 64
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Emploi outre-mer Programme n° 138 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2530,14 +2528,12 @@ Enfin, LADOM a limité le recours à l’intérim, même si l'activité 2019 d'a
 
 ### CONDITIONS DE VIE OUTRE-MER
 
-<!-- tableau id=p071-t404 pages=71 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 72 |
-| Objectifs et indicateurs de performance | 74 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 72
+- Objectifs et indicateurs de performance — p. 74
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 88
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 BILAN STRATÉGIQUE PLR 2019 -->

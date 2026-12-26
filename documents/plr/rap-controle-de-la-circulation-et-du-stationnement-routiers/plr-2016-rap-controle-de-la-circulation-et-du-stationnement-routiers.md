@@ -303,16 +303,14 @@ En 2016, le solde budgétaire du compte s’est élevé à 79,4 M€ en raison d
 
 ### RADARS
 
-<!-- tableau id=p015-t331 pages=15 -->
 RADARS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Objectifs et indicateurs de performance | 18 |
-| Présentation des crédits et des dépenses fiscales | 20 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Objectifs et indicateurs de performance — p. 18
+- Présentation des crédits et des dépenses fiscales — p. 20
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1089,16 +1087,14 @@ Une partie du budget des études (1 M€ en AE et 0,57 M€ en CP) a été exéc
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
-<!-- tableau id=p035-t331 pages=35 -->
 FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Objectifs et indicateurs de performance | 37 |
-| Présentation des crédits et des dépenses fiscales | 38 |
-| Justification au premier euro | 42 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Objectifs et indicateurs de performance — p. 37
+- Présentation des crédits et des dépenses fiscales — p. 38
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1473,17 +1469,15 @@ L’écart en AE et CP sur l’exécution budgétaire 2016 s’explique par un r
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-<!-- tableau id=p047-t331 pages=47 -->
 CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 48 |
-| Objectifs et indicateurs de performance | 49 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Justification au premier euro | 53 |
-| Opérateurs | 57 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Justification au premier euro — p. 53
+- Opérateurs — p. 57
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2102,15 +2096,13 @@ L’ensemble des recrutements autorisés (+6 ETPT en LFI 2016) ont été réalis
 
 ### CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
-<!-- tableau id=p065-t341 pages=65 -->
 CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 66 |
-| Présentation des crédits et des dépenses fiscales | 67 |
-| Justification au premier euro | 71 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 67
+- Justification au premier euro — p. 71
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2398,15 +2390,13 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 
 ### DÉSENDETTEMENT DE L'ÉTAT
 
-<!-- tableau id=p075-t331 pages=75 -->
 DÉSENDETTEMENT DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 76 |
-| Présentation des crédits et des dépenses fiscales | 77 |
-| Justification au premier euro | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 77
+- Justification au premier euro — p. 80
+<!-- /sommaire -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Désendettement de l'État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

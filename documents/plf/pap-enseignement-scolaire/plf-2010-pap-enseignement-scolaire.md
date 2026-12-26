@@ -125,15 +125,13 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### ENSEIGNEMENT SCOLAIRE
 
-<!-- tableau id=p009-t174 pages=9 -->
 ENSEIGNEMENT SCOLAIRE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 10 |
-| Indicateurs principaux de la mission | 13 |
-| Récapitulation des crédits | 15 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 10
+- Indicateurs principaux de la mission — p. 13
+- Récapitulation des crédits — p. 15
+<!-- /sommaire -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->

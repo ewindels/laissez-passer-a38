@@ -5774,17 +5774,15 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 
 ### MÉTÉOROLOGIE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p153-t382 pages=153 -->
 MÉTÉOROLOGIE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 156 |
-| Présentation des crédits et des dépenses fiscales | 161 |
-| Justification au premier euro | 165 |
-| Opérateurs | 170 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 156
+- Présentation des crédits et des dépenses fiscales — p. 161
+- Justification au premier euro — p. 165
+- Opérateurs — p. 170
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Météorologie Programme n° 170 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
@@ -9529,17 +9527,15 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 
 ### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-<!-- tableau id=p263-t382 pages=263 -->
 INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 264 |
-| Objectifs et indicateurs de performance | 266 |
-| Présentation des crédits et des dépenses fiscales | 271 |
-| Justification au premier euro | 275 |
-| Opérateurs | 282 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 264
+- Objectifs et indicateurs de performance — p. 266
+- Présentation des crédits et des dépenses fiscales — p. 271
+- Justification au premier euro — p. 275
+- Opérateurs — p. 282
+<!-- /sommaire -->
 
 <!-- p. 264 -->
 <!-- entete-page: 264 Information géographique et cartographique Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->

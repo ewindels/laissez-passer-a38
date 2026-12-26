@@ -148,15 +148,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 20
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Écologie, développement et mobilité durables Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -887,17 +885,15 @@ L’écart entre les coûts directs définitifs (2 504 M€) et les dépenses di
 
 ### INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
-<!-- tableau id=p029-t331 pages=29 -->
 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 40 |
-| Présentation des crédits et des dépenses fiscales | 51 |
-| Justification au premier euro | 60 |
-| Opérateurs | 94 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 51
+- Justification au premier euro — p. 60
+- Opérateurs — p. 94
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -4286,17 +4282,15 @@ VNF bénéficiait d’une autorisation au titre de son plafond d’emploi de 4 4
 
 ### SÉCURITÉ ET AFFAIRES MARITIMES, PÊCHE ET AQUACULTURE
 
-<!-- tableau id=p113-t331 pages=113 -->
 SÉCURITÉ ET AFFAIRES MARITIMES, PÊCHE ET AQUACULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 114 |
-| Objectifs et indicateurs de performance | 116 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 128 |
-| Opérateurs | 145 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 114
+- Objectifs et indicateurs de performance — p. 116
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 128
+- Opérateurs — p. 145
+<!-- /sommaire -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -5873,17 +5867,15 @@ Depuis sa création, la mise en œuvre du projet pédagogique de l’ENSM s’es
 
 ### PAYSAGES, EAU ET BIODIVERSITÉ
 
-<!-- tableau id=p151-t331 pages=151 -->
 PAYSAGES, EAU ET BIODIVERSITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 152 |
-| Objectifs et indicateurs de performance | 159 |
-| Présentation des crédits et des dépenses fiscales | 165 |
-| Justification au premier euro | 172 |
-| Opérateurs | 204 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 152
+- Objectifs et indicateurs de performance — p. 159
+- Présentation des crédits et des dépenses fiscales — p. 165
+- Justification au premier euro — p. 172
+- Opérateurs — p. 204
+<!-- /sommaire -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Paysages, eau et biodiversité Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -9515,17 +9507,15 @@ Concernant les emplois hors plafond, ceux-ci sont essentiellement en 2017 des co
 
 ### EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
-<!-- tableau id=p245-t331 pages=245 -->
 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 246 |
-| Objectifs et indicateurs de performance | 250 |
-| Présentation des crédits et des dépenses fiscales | 259 |
-| Justification au premier euro | 264 |
-| Opérateurs | 275 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 246
+- Objectifs et indicateurs de performance — p. 250
+- Présentation des crédits et des dépenses fiscales — p. 259
+- Justification au premier euro — p. 264
+- Opérateurs — p. 275
+<!-- /sommaire -->
 
 <!-- p. 246 -->
 <!-- entete-page: 246 Expertise, information géographique et météorologie Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -11592,17 +11582,15 @@ En 2017,14 ETPT relèvent de l’apprentissage et 6 ETPT sont des contractuels f
 
 ### PRÉVENTION DES RISQUES
 
-<!-- tableau id=p299-t331 pages=299 -->
 PRÉVENTION DES RISQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 300 |
-| Objectifs et indicateurs de performance | 304 |
-| Présentation des crédits et des dépenses fiscales | 311 |
-| Justification au premier euro | 319 |
-| Opérateurs | 362 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 300
+- Objectifs et indicateurs de performance — p. 304
+- Présentation des crédits et des dépenses fiscales — p. 311
+- Justification au premier euro — p. 319
+- Opérateurs — p. 362
+<!-- /sommaire -->
 
 <!-- p. 300 -->
 <!-- entete-page: 300 Prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -14907,17 +14895,15 @@ Le plafond d’emplois de l’INERIS était fixé à 533 ETPT pour 2017, soit -2
 
 ### ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-<!-- tableau id=p377-t331 pages=377 -->
 ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 378 |
-| Objectifs et indicateurs de performance | 379 |
-| Présentation des crédits et des dépenses fiscales | 383 |
-| Justification au premier euro | 392 |
-| Opérateurs | 411 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 378
+- Objectifs et indicateurs de performance — p. 379
+- Présentation des crédits et des dépenses fiscales — p. 383
+- Justification au premier euro — p. 392
+- Opérateurs — p. 411
+<!-- /sommaire -->
 
 <!-- p. 378 -->
 <!-- entete-page: 378 Énergie, climat et après-mines Programme n° 174 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -16576,16 +16562,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### SERVICE PUBLIC DE L'ÉNERGIE
 
-<!-- tableau id=p423-t331 pages=423 -->
 SERVICE PUBLIC DE L'ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 424 |
-| Objectifs et indicateurs de performance | 426 |
-| Présentation des crédits et des dépenses fiscales | 427 |
-| Justification au premier euro | 431 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 424
+- Objectifs et indicateurs de performance — p. 426
+- Présentation des crédits et des dépenses fiscales — p. 427
+- Justification au premier euro — p. 431
+<!-- /sommaire -->
 
 <!-- p. 424 -->
 <!-- entete-page: 424 Service public de l'énergie Programme n° 345 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -17199,17 +17183,15 @@ DÉPENSES D’INTERVENTION
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-<!-- tableau id=p441-t341 pages=441 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 442 |
-| Objectifs et indicateurs de performance | 445 |
-| Présentation des crédits et des dépenses fiscales | 453 |
-| Justification au premier euro | 465 |
-| Opérateurs | 516 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 442
+- Objectifs et indicateurs de performance — p. 445
+- Présentation des crédits et des dépenses fiscales — p. 453
+- Justification au premier euro — p. 465
+- Opérateurs — p. 516
+<!-- /sommaire -->
 
 <!-- p. 442 -->
 <!-- entete-page: 442 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

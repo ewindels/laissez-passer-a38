@@ -111,15 +111,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCONOMIE
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCONOMIE
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
@@ -542,15 +540,13 @@ Le montant de ce déversement du programme 134 vers le programme 205 « Sécurit
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p021-t422 pages=21 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 22 |
-| Objectifs et indicateurs de performance | 26 |
-| Présentation des crédits et des dépenses fiscales | 32 |
-| Justification au premier euro | 47 |
-| Opérateurs | 81 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 22
+- Objectifs et indicateurs de performance — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 32
+- Justification au premier euro — p. 47
+- Opérateurs — p. 81
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Développement des entreprises et du tourisme Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3402,14 +3398,12 @@ Ce solde de -9 ETPT s’explique par l’effort de -12 ETPT au titre du schéma 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p099-t422 pages=99 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 100 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 104 |
-| Justification au premier euro | 107 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 100
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 104
+- Justification au premier euro — p. 107
+<!-- /sommaire -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Plan 'France Très haut débit' Programme n° 343 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -3698,14 +3692,12 @@ S’agissant des crédits de paiement, aucune ouverture n’est prévue pour 201
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p111-t422 pages=111 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 112 |
-| Objectifs et indicateurs de performance | 116 |
-| Présentation des crédits et des dépenses fiscales | 120 |
-| Justification au premier euro | 123 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 112
+- Objectifs et indicateurs de performance — p. 116
+- Présentation des crédits et des dépenses fiscales — p. 120
+- Justification au premier euro — p. 123
+<!-- /sommaire -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -4845,14 +4837,12 @@ Cette nouvelle action créée en 2017 correspond à la formation des élèves fo
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p141-t422 pages=141 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 142 |
-| Objectifs et indicateurs de performance | 145 |
-| Présentation des crédits et des dépenses fiscales | 152 |
-| Justification au premier euro | 157 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 142
+- Objectifs et indicateurs de performance — p. 145
+- Présentation des crédits et des dépenses fiscales — p. 152
+- Justification au premier euro — p. 157
+<!-- /sommaire -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->

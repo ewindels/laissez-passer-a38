@@ -417,14 +417,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
 
-<!-- tableau id=p017-t404 pages=17 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 18 |
-| Objectifs et indicateurs de performance | 20 |
-| Présentation des crédits | 24 |
-| Justification au premier euro | 28 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 18
+- Objectifs et indicateurs de performance — p. 20
+- Présentation des crédits — p. 24
+- Justification au premier euro — p. 28
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 BILAN STRATÉGIQUE PLR 2019 -->
@@ -1398,15 +1396,13 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-<!-- tableau id=p041-t404 pages=41 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 42 |
-| Objectifs et indicateurs de performance | 44 |
-| Présentation des crédits | 45 |
-| Justification au premier euro | 47 |
-| Opérateurs | 53 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 42
+- Objectifs et indicateurs de performance — p. 44
+- Présentation des crédits — p. 45
+- Justification au premier euro — p. 47
+- Opérateurs — p. 53
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2070,13 +2066,11 @@ Le nouveau recrutement autorisé hors plafond d’emplois(1 ETPT) a été réali
 
 ### CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
-<!-- tableau id=p061-t414 pages=61 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 62 |
-| Présentation des crédits | 64 |
-| Justification au premier euro | 67 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Présentation des crédits — p. 64
+- Justification au premier euro — p. 67
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 BILAN STRATÉGIQUE PLR 2019 -->
@@ -2428,13 +2422,11 @@ En revanche, l’affectation du produit des amendes de police relevées en 2017 
 
 ### DÉSENDETTEMENT DE L'ÉTAT
 
-<!-- tableau id=p073-t404 pages=73 -->
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Présentation des crédits | 75 |
-| Justification au premier euro | 78 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Présentation des crédits — p. 75
+- Justification au premier euro — p. 78
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Désendettement de l'État Programme n° 755 BILAN STRATÉGIQUE PLR 2019 -->

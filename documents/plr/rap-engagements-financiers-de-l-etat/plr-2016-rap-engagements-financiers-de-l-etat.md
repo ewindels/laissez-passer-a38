@@ -125,15 +125,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-<!-- tableau id=p007-t331 pages=7 -->
 ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-| Analyse des coûts | 13 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+- Analyse des coûts — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Engagements financiers de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -477,16 +475,14 @@ En 2016, l’écart entre les coûts directs et les dépenses directes est princ
 
 ### CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-<!-- tableau id=p019-t331 pages=19 -->
 CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -1309,16 +1305,14 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 
 ### APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-<!-- tableau id=p043-t331 pages=43 -->
 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 50 |
-| Présentation des crédits et des dépenses fiscales | 54 |
-| Justification au premier euro | 59 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 50
+- Présentation des crédits et des dépenses fiscales — p. 54
+- Justification au premier euro — p. 59
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2293,16 +2287,14 @@ Au 31 décembre 2016, les sinistres pris en charge sur cette facilité (d’un m
 
 ### ÉPARGNE
 
-<!-- tableau id=p073-t331 pages=73 -->
 ÉPARGNE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 74 |
-| Objectifs et indicateurs de performance | 76 |
-| Présentation des crédits et des dépenses fiscales | 79 |
-| Justification au premier euro | 88 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 74
+- Objectifs et indicateurs de performance — p. 76
+- Présentation des crédits et des dépenses fiscales — p. 79
+- Justification au premier euro — p. 88
+<!-- /sommaire -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -2955,15 +2947,13 @@ La dépense au titre de 2016 s’élève à 0,964 M€, soit une baisse de 28 % 
 
 ### MAJORATION DE RENTES
 
-<!-- tableau id=p095-t331 pages=95 -->
 MAJORATION DE RENTES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 96 |
-| Présentation des crédits et des dépenses fiscales | 97 |
-| Justification au premier euro | 101 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Présentation des crédits et des dépenses fiscales — p. 97
+- Justification au premier euro — p. 101
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3292,16 +3282,14 @@ Les demandes de remboursement en 2016, au titre de 2015, ont émané de 29 soci�
 
 ### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ
 
-<!-- tableau id=p107-t331 pages=107 -->
 DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 108 |
-| Objectifs et indicateurs de performance | 112 |
-| Présentation des crédits et des dépenses fiscales | 113 |
-| Justification au premier euro | 116 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 108
+- Objectifs et indicateurs de performance — p. 112
+- Présentation des crédits et des dépenses fiscales — p. 113
+- Justification au premier euro — p. 116
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -3859,16 +3847,14 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
 
-<!-- tableau id=p127-t331 pages=127 -->
 FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 128 |
-| Objectifs et indicateurs de performance | 131 |
-| Présentation des crédits et des dépenses fiscales | 134 |
-| Justification au premier euro | 138 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 128
+- Objectifs et indicateurs de performance — p. 131
+- Présentation des crédits et des dépenses fiscales — p. 134
+- Justification au premier euro — p. 138
+<!-- /sommaire -->
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

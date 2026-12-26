@@ -3337,14 +3337,12 @@ Par ailleurs il peut être remarqué que, confortant les enseignements de l’ex
 
 #### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-<!-- tableau id=p125-t225 pages=125 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 126 |
-| Présentation des crédits et des dépenses fiscales | 127 |
-| Présentation du programme et des actions | 130 |
-| Justification au premier euro | 133 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 126
+- Présentation des crédits et des dépenses fiscales — p. 127
+- Présentation du programme et des actions — p. 130
+- Justification au premier euro — p. 133
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

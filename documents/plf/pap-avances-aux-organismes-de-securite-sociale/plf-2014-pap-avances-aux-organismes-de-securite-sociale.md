@@ -191,16 +191,14 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 
 ### AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA PRÉVUE AU 3° DE L’ARTICLE L. 241-2 DU CODE DE LA SÉCURITÉ SOCIALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-<!-- tableau id=p013-t367 pages=13 -->
 AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA PRÉVUE AU 3° DE L’ARTICLE L. 241-2 DU CODE DE LA SÉCURITÉ SOCIALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 15 |
-| Présentation des crédits et des dépenses fiscales | 16 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 15
+- Présentation des crédits et des dépenses fiscales — p. 16
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale Programme n° 837 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -403,16 +401,14 @@ Les crédits de l’action correspondent à la fraction des encaissements budgé
 
 ### AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE EN COMPENSATION DES EXONÉRATIONS DE COTISATIONS SUR LES HEURES SUPPLÉMENTAIRES
 
-<!-- tableau id=p023-t361 pages=23 -->
 AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE EN COMPENSATION DES EXONÉRATIONS DE COTISATIONS SUR LES HEURES SUPPLÉMENTAIRES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 26 |
-| Justification au premier euro | 29 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 26
+- Justification au premier euro — p. 29
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires Programme n° 840 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
@@ -623,16 +619,14 @@ Les crédits de l’action correspondent à la fraction des encaissements budgé
 
 ### AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE EN COMPENSATION DE L’EXONÉRATION DE COTISATIONS SOCIALES SUR LES SERVICES À LA PERSONNE
 
-<!-- tableau id=p033-t361 pages=33 -->
 AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE EN COMPENSATION DE L’EXONÉRATION DE COTISATIONS SOCIALES SUR LES SERVICES À LA PERSONNE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 34 |
-| Objectifs et indicateurs de performance | 35 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 34
+- Objectifs et indicateurs de performance — p. 35
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne Programme n° 849 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

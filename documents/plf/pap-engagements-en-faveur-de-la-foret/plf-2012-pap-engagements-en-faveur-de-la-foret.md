@@ -200,16 +200,14 @@ Le montant précis des recettes dépendra de l’évolution de l’offre et de l
 
 ### PROJETS DE LUTTE CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
 
-<!-- tableau id=p013-t224 pages=13 -->
 PROJETS DE LUTTE CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 14 |
-| Présentation des crédits et des dépenses fiscales | 15 |
-| Présentation du programme et des actions | 18 |
-| Justification au premier euro | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 15
+- Présentation du programme et des actions — p. 18
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
@@ -452,16 +450,14 @@ Le Partenariat intérimaire se réunit régulièrement au niveau politique ou te
 
 ### ACTIONS DES FONDS ENVIRONNEMENTAUX CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-<!-- tableau id=p025-t222 pages=25 -->
 ACTIONS DES FONDS ENVIRONNEMENTAUX CONTRE LA DÉFORESTATION DANS LE CADRE DU FINANCEMENT PRÉCOCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 26 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Présentation du programme et des actions | 30 |
-| Justification au premier euro | 33 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 26
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Présentation du programme et des actions — p. 30
+- Justification au premier euro — p. 33
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->

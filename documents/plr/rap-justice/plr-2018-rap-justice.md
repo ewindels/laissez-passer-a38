@@ -519,17 +519,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### JUSTICE JUDICIAIRE
 
-<!-- tableau id=p019-t331 pages=19 -->
 JUSTICE JUDICIAIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 44 |
-| Justification au premier euro | 50 |
-| Opérateurs | 83 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 44
+- Justification au premier euro — p. 50
+- Opérateurs — p. 83
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Justice judiciaire Programme n° 166 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3370,17 +3368,15 @@ Les autres emplois en fonction dans l'opérateur rémunérés par l’État par 
 
 ### ADMINISTRATION PÉNITENTIAIRE
 
-<!-- tableau id=p091-t331 pages=91 -->
 ADMINISTRATION PÉNITENTIAIRE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 92 |
-| Objectifs et indicateurs de performance | 98 |
-| Présentation des crédits et des dépenses fiscales | 108 |
-| Justification au premier euro | 114 |
-| Opérateurs | 139 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 92
+- Objectifs et indicateurs de performance — p. 98
+- Présentation des crédits et des dépenses fiscales — p. 108
+- Justification au premier euro — p. 114
+- Opérateurs — p. 139
+<!-- /sommaire -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Administration pénitentiaire Programme n° 107 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -5493,16 +5489,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE
 
-<!-- tableau id=p145-t331 pages=145 -->
 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 146 |
-| Objectifs et indicateurs de performance | 149 |
-| Présentation des crédits et des dépenses fiscales | 154 |
-| Justification au premier euro | 159 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 146
+- Objectifs et indicateurs de performance — p. 149
+- Présentation des crédits et des dépenses fiscales — p. 154
+- Justification au premier euro — p. 159
+<!-- /sommaire -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Protection judiciaire de la jeunesse Programme n° 182 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -6952,16 +6946,14 @@ Cette dépense correspond à la subvention dédiée au financement du festival d
 
 ### ACCÈS AU DROIT ET À LA JUSTICE
 
-<!-- tableau id=p183-t331 pages=183 -->
 ACCÈS AU DROIT ET À LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 184 |
-| Objectifs et indicateurs de performance | 187 |
-| Présentation des crédits et des dépenses fiscales | 191 |
-| Justification au premier euro | 197 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 184
+- Objectifs et indicateurs de performance — p. 187
+- Présentation des crédits et des dépenses fiscales — p. 191
+- Justification au premier euro — p. 197
+<!-- /sommaire -->
 
 <!-- p. 184 -->
 <!-- entete-page: 184 Accès au droit et à la justice Programme n° 101 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -8197,17 +8189,15 @@ La croissance des dépenses tient à la participation d'une fédération et du G
 
 ### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
-<!-- tableau id=p215-t331 pages=215 -->
 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 216 |
-| Objectifs et indicateurs de performance | 218 |
-| Présentation des crédits et des dépenses fiscales | 225 |
-| Justification au premier euro | 230 |
-| Opérateurs | 269 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 216
+- Objectifs et indicateurs de performance — p. 218
+- Présentation des crédits et des dépenses fiscales — p. 225
+- Justification au premier euro — p. 230
+- Opérateurs — p. 269
+<!-- /sommaire -->
 
 <!-- p. 216 -->
 <!-- entete-page: 216 Conduite et pilotage de la politique de la justice Programme n° 310 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -10974,16 +10964,14 @@ Bien que disposant d’un ETPT sous plafond au PAP 2018, le GIP MRDJ n’a pas f
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
-<!-- tableau id=p281-t331 pages=281 -->
 CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 282 |
-| Objectifs et indicateurs de performance | 284 |
-| Présentation des crédits et des dépenses fiscales | 285 |
-| Justification au premier euro | 289 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 282
+- Objectifs et indicateurs de performance — p. 284
+- Présentation des crédits et des dépenses fiscales — p. 285
+- Justification au premier euro — p. 289
+<!-- /sommaire -->
 
 <!-- p. 282 -->
 <!-- entete-page: 282 Conseil supérieur de la magistrature Programme n° 335 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

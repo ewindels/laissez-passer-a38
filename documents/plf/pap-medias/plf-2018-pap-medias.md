@@ -98,15 +98,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-|  |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 13 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
@@ -344,14 +342,12 @@ Les autres déversements perçus proviennent du programme 333 « Moyens mutualis
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p019-t409 pages=19 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 23 |
-| Présentation des crédits et des dépenses fiscales | 33 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 23
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Presse et médias Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
@@ -1542,15 +1538,13 @@ Le niveau de dotation prévu en 2018 permet d’assurer la couverture des coûts
 
 ### MINISTRE CONCERNÉE :FRANÇOISE NYSSEN, MINISTRE DE LA CULTURE
 
-<!-- tableau id=p055-t409 pages=55 -->
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 56 |
-| Objectifs et indicateurs de performance | 59 |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Justification au premier euro | 68 |
-| Opérateurs | 80 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 56
+- Objectifs et indicateurs de performance — p. 59
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Justification au premier euro — p. 68
+- Opérateurs — p. 80
+<!-- /sommaire -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Livre et industries culturelles Programme n° 334 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->

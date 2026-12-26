@@ -1645,17 +1645,15 @@ L’écart de +68,5 M€ entre les crédits directs et les crédits complets (so
 
 ### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p061-t382 pages=61 -->
 HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 62 |
-| Objectifs et indicateurs de performance | 66 |
-| Présentation des crédits et des dépenses fiscales | 72 |
-| Justification au premier euro | 80 |
-| Analyse des coûts du programme et des actions | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 62
+- Objectifs et indicateurs de performance — p. 66
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Justification au premier euro — p. 80
+- Analyse des coûts du programme et des actions — p. 93
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
@@ -2757,17 +2755,15 @@ L’écart de +95,1 M€ entre les crédits directs et les crédits complets (so
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-<!-- tableau id=p097-t382 pages=97 -->
 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-|  |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 98 |
-| Objectifs et indicateurs de performance | 102 |
-| Présentation des crédits et des dépenses fiscales | 107 |
-| Justification au premier euro | 111 |
-| Analyse des coûts du programme et des actions | 124 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 98
+- Objectifs et indicateurs de performance — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 107
+- Justification au premier euro — p. 111
+- Analyse des coûts du programme et des actions — p. 124
+<!-- /sommaire -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Égalité entre les femmes et les hommes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->

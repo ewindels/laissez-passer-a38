@@ -315,17 +315,15 @@ Indicateur 145-1.1 Part des ressources du fonds d’épargne employée au financ
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p013-t357 pages=13 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 24 |
-| Justification au premier euro | 28 |
-| Analyse des coûts du programme et des actions | 39 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 24
+- Justification au premier euro — p. 28
+- Analyse des coûts du programme et des actions — p. 39
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -1443,17 +1441,15 @@ Il n’y a pas d’écart entre coûts directs et dépenses directes sur ce prog
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p043-t357 pages=43 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 44 |
-| Objectifs et indicateurs de performance | 51 |
-| Présentation des crédits et des dépenses fiscales | 58 |
-| Justification au premier euro | 64 |
-| Analyse des coûts du programme et des actions | 75 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 44
+- Objectifs et indicateurs de performance — p. 51
+- Présentation des crédits et des dépenses fiscales — p. 58
+- Justification au premier euro — p. 64
+- Analyse des coûts du programme et des actions — p. 75
+<!-- /sommaire -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -2632,17 +2628,15 @@ Il est à noter que les charges calculées entrant dans la composition des coût
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p079-t357 pages=79 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 80 |
-| Objectifs et indicateurs de performance | 82 |
-| Présentation des crédits et des dépenses fiscales | 87 |
-| Justification au premier euro | 95 |
-| Analyse des coûts du programme et des actions | 102 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 80
+- Objectifs et indicateurs de performance — p. 82
+- Présentation des crédits et des dépenses fiscales — p. 87
+- Justification au premier euro — p. 95
+- Analyse des coûts du programme et des actions — p. 102
+<!-- /sommaire -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -3451,15 +3445,13 @@ Annuellement, la variation de la provision pour primes des plans d’épargne lo
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p105-t357 pages=105 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 106 |
-| Présentation des crédits et des dépenses fiscales | 107 |
-| Justification au premier euro | 111 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 106
+- Présentation des crédits et des dépenses fiscales — p. 107
+- Justification au premier euro — p. 111
+<!-- /sommaire -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -3761,16 +3753,14 @@ Les demandes de remboursement en 2014 ont émané de 31 sociétés d’assurance
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-<!-- tableau id=p117-t357 pages=117 -->
 MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 118 |
-| Objectifs et indicateurs de performance | 122 |
-| Présentation des crédits et des dépenses fiscales | 123 |
-| Justification au premier euro | 126 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 118
+- Objectifs et indicateurs de performance — p. 122
+- Présentation des crédits et des dépenses fiscales — p. 123
+- Justification au premier euro — p. 126
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

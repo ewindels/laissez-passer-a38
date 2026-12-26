@@ -153,15 +153,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-<!-- tableau id=p007-t331 pages=7 -->
 ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 20 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 20
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Écologie, développement et mobilité durables Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
@@ -818,17 +816,15 @@ L’écart entre les coûts directs (2 638 M€) et les dépenses directes (1 95
 
 ### INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
-<!-- tableau id=p029-t331 pages=29 -->
 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 30 |
-| Objectifs et indicateurs de performance | 38 |
-| Présentation des crédits et des dépenses fiscales | 50 |
-| Justification au premier euro | 58 |
-| Opérateurs | 93 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 30
+- Objectifs et indicateurs de performance — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Justification au premier euro — p. 58
+- Opérateurs — p. 93
+<!-- /sommaire -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -4236,17 +4232,15 @@ L’EPA VNF bénéficiait d’une autorisation au titre de son plafond d’emplo
 
 ### SÉCURITÉ ET AFFAIRES MARITIMES, PÊCHE ET AQUACULTURE
 
-<!-- tableau id=p113-t331 pages=113 -->
 SÉCURITÉ ET AFFAIRES MARITIMES, PÊCHE ET AQUACULTURE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 114 |
-| Objectifs et indicateurs de performance | 116 |
-| Présentation des crédits et des dépenses fiscales | 122 |
-| Justification au premier euro | 129 |
-| Opérateurs | 147 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 114
+- Objectifs et indicateurs de performance — p. 116
+- Présentation des crédits et des dépenses fiscales — p. 122
+- Justification au premier euro — p. 129
+- Opérateurs — p. 147
+<!-- /sommaire -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -5766,17 +5760,15 @@ La mise en œuvre du projet pédagogique de l’ENSM s’est traduite par une dy
 
 ### MÉTÉOROLOGIE
 
-<!-- tableau id=p153-t331 pages=153 -->
 MÉTÉOROLOGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 154 |
-| Objectifs et indicateurs de performance | 156 |
-| Présentation des crédits et des dépenses fiscales | 160 |
-| Justification au premier euro | 165 |
-| Opérateurs | 172 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 154
+- Objectifs et indicateurs de performance — p. 156
+- Présentation des crédits et des dépenses fiscales — p. 160
+- Justification au premier euro — p. 165
+- Opérateurs — p. 172
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Météorologie Programme n° 170 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -6728,17 +6720,15 @@ Le montant correspond au financement d’un dossier PIA par voie de fonds de con
 
 ### PAYSAGES, EAU ET BIODIVERSITÉ
 
-<!-- tableau id=p181-t331 pages=181 -->
 PAYSAGES, EAU ET BIODIVERSITÉ
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 182 |
-| Objectifs et indicateurs de performance | 188 |
-| Présentation des crédits et des dépenses fiscales | 193 |
-| Justification au premier euro | 200 |
-| Opérateurs | 234 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 182
+- Objectifs et indicateurs de performance — p. 188
+- Présentation des crédits et des dépenses fiscales — p. 193
+- Justification au premier euro — p. 200
+- Opérateurs — p. 234
+<!-- /sommaire -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Paysages, eau et biodiversité Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -10854,17 +10844,15 @@ Le total des emplois comptabilise les personnels rattachés au Parc national de 
 
 ### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE
 
-<!-- tableau id=p285-t331 pages=285 -->
 INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 286 |
-| Objectifs et indicateurs de performance | 288 |
-| Présentation des crédits et des dépenses fiscales | 293 |
-| Justification au premier euro | 298 |
-| Opérateurs | 308 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 286
+- Objectifs et indicateurs de performance — p. 288
+- Présentation des crédits et des dépenses fiscales — p. 293
+- Justification au premier euro — p. 298
+- Opérateurs — p. 308
+<!-- /sommaire -->
 
 <!-- p. 286 -->
 <!-- entete-page: 286 Information géographique et cartographique Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -12076,17 +12064,15 @@ L’IGN a perçu 1,9 M€ au titre du programme d’investissements d’avenir n
 
 ### PRÉVENTION DES RISQUES
 
-<!-- tableau id=p319-t331 pages=319 -->
 PRÉVENTION DES RISQUES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 320 |
-| Objectifs et indicateurs de performance | 324 |
-| Présentation des crédits et des dépenses fiscales | 332 |
-| Justification au premier euro | 339 |
-| Opérateurs | 381 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 320
+- Objectifs et indicateurs de performance — p. 324
+- Présentation des crédits et des dépenses fiscales — p. 332
+- Justification au premier euro — p. 339
+- Opérateurs — p. 381
+<!-- /sommaire -->
 
 <!-- p. 320 -->
 <!-- entete-page: 320 Prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -15554,17 +15540,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-<!-- tableau id=p399-t331 pages=399 -->
 ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 400 |
-| Objectifs et indicateurs de performance | 401 |
-| Présentation des crédits et des dépenses fiscales | 405 |
-| Justification au premier euro | 412 |
-| Opérateurs | 430 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 400
+- Objectifs et indicateurs de performance — p. 401
+- Présentation des crédits et des dépenses fiscales — p. 405
+- Justification au premier euro — p. 412
+- Opérateurs — p. 430
+<!-- /sommaire -->
 
 <!-- p. 400 -->
 <!-- entete-page: 400 Énergie, climat et après-mines Programme n° 174 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -17183,15 +17167,13 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### SERVICE PUBLIC DE L'ÉNERGIE
 
-<!-- tableau id=p441-t331 pages=441 -->
 SERVICE PUBLIC DE L'ÉNERGIE
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 442 |
-| Présentation des crédits et des dépenses fiscales | 444 |
-| Justification au premier euro | 447 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 442
+- Présentation des crédits et des dépenses fiscales — p. 444
+- Justification au premier euro — p. 447
+<!-- /sommaire -->
 
 <!-- p. 442 -->
 <!-- entete-page: 442 Service public de l'énergie Programme n° 345 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
@@ -17755,17 +17737,15 @@ En raison de la création tardive du programme, les crédits du Médiateur natio
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-<!-- tableau id=p457-t341 pages=457 -->
 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
-|  |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 458 |
-| Objectifs et indicateurs de performance | 461 |
-| Présentation des crédits et des dépenses fiscales | 468 |
-| Justification au premier euro | 480 |
-| Opérateurs | 534 |
-<!-- /tableau -->
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 458
+- Objectifs et indicateurs de performance — p. 461
+- Présentation des crédits et des dépenses fiscales — p. 468
+- Justification au premier euro — p. 480
+- Opérateurs — p. 534
+<!-- /sommaire -->
 
 <!-- p. 458 -->
 <!-- entete-page: 458 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
