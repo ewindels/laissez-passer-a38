@@ -1,0 +1,335 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p006-t004	0	2	23212000000	1000000	budget:budget-general categorie-recette:recettes-non-fiscales etape:execution exercice:2024 grandeur:recette unite:euro
+p006-t004	0	3	20968000000	1000000	budget:budget-general categorie-recette:recettes-non-fiscales etape:lfi exercice:2025 grandeur:recette unite:euro
+p006-t004	0	4	23217000000	1000000	budget:budget-general categorie-recette:recettes-non-fiscales edition:2026 etape:prevision-revisee exercice:2025 grandeur:recette unite:euro
+p006-t004	0	9	28696000000	1000000	budget:budget-general categorie-recette:recettes-non-fiscales etape:plf exercice:2026 grandeur:recette unite:euro
+p006-t004	1	2	4784000000	1000000	etape:execution exercice:2024 ligne-recette:21 unite:euro
+p006-t004	1	3	5953000000	1000000	etape:lfi exercice:2025 ligne-recette:21 unite:euro
+p006-t004	1	4	6299000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:21 unite:euro
+p006-t004	1	9	5099000000	1000000	etape:plf exercice:2026 ligne-recette:21 unite:euro
+p006-t004	2	2	1441000000	1000000	etape:execution exercice:2024 ligne-recette:2110 unite:euro
+p006-t004	2	3	1467000000	1000000	etape:lfi exercice:2025 ligne-recette:2110 unite:euro
+p006-t004	2	4	1679000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2110 unite:euro
+p006-t004	2	9	1257000000	1000000	etape:plf exercice:2026 ligne-recette:2110 unite:euro
+p006-t004	3	2	2492000000	1000000	etape:execution exercice:2024 ligne-recette:2116 unite:euro
+p006-t004	3	3	4472000000	1000000	etape:lfi exercice:2025 ligne-recette:2116 unite:euro
+p006-t004	3	4	4451000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2116 unite:euro
+p006-t004	3	9	3835000000	1000000	etape:plf exercice:2026 ligne-recette:2116 unite:euro
+p006-t004	4	2	851000000	1000000	etape:execution exercice:2024 ligne-recette:2199 unite:euro
+p006-t004	4	3	15000000	1000000	etape:lfi exercice:2025 ligne-recette:2199 unite:euro
+p006-t004	4	4	168000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2199 unite:euro
+p006-t004	4	9	6000000	1000000	etape:plf exercice:2026 ligne-recette:2199 unite:euro
+p006-t004	5	2	1792000000	1000000	etape:execution exercice:2024 ligne-recette:22 unite:euro
+p006-t004	5	3	1624000000	1000000	etape:lfi exercice:2025 ligne-recette:22 unite:euro
+p006-t004	5	4	1648000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:22 unite:euro
+p006-t004	5	9	1360000000	1000000	etape:plf exercice:2026 ligne-recette:22 unite:euro
+p006-t004	6	2	1095000000	1000000	etape:execution exercice:2024 ligne-recette:2201 unite:euro
+p006-t004	6	3	911000000	1000000	etape:lfi exercice:2025 ligne-recette:2201 unite:euro
+p006-t004	6	4	900000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2201 unite:euro
+p006-t004	6	9	600000000	1000000	etape:plf exercice:2026 ligne-recette:2201 unite:euro
+p006-t004	7	2	9000000	1000000	etape:execution exercice:2024 ligne-recette:2202 unite:euro
+p006-t004	7	3	11000000	1000000	etape:lfi exercice:2025 ligne-recette:2202 unite:euro
+p006-t004	7	4	9000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2202 unite:euro
+p006-t004	7	9	9000000	1000000	etape:plf exercice:2026 ligne-recette:2202 unite:euro
+p006-t004	8	2	314000000	1000000	etape:execution exercice:2024 ligne-recette:2203 unite:euro
+p006-t004	8	3	382000000	1000000	etape:lfi exercice:2025 ligne-recette:2203 unite:euro
+p006-t004	8	4	321000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2203 unite:euro
+p006-t004	8	9	314000000	1000000	etape:plf exercice:2026 ligne-recette:2203 unite:euro
+p006-t004	9	2	371000000	1000000	etape:execution exercice:2024 ligne-recette:2204 unite:euro
+p006-t004	9	3	319000000	1000000	etape:lfi exercice:2025 ligne-recette:2204 unite:euro
+p006-t004	9	4	319000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2204 unite:euro
+p006-t004	9	9	435000000	1000000	etape:plf exercice:2026 ligne-recette:2204 unite:euro
+p006-t004	10	2	0	1000000	etape:execution exercice:2024 ligne-recette:2209 unite:euro
+p006-t004	11	4	97000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2212 unite:euro
+p006-t004	12	2	2000000	1000000	etape:execution exercice:2024 ligne-recette:2299 unite:euro
+p006-t004	12	3	1000000	1000000	etape:lfi exercice:2025 ligne-recette:2299 unite:euro
+p006-t004	12	4	2000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2299 unite:euro
+p006-t004	12	9	2000000	1000000	etape:plf exercice:2026 ligne-recette:2299 unite:euro
+p006-t004	13	2	2489000000	1000000	etape:execution exercice:2024 ligne-recette:23 unite:euro
+p006-t004	13	3	2467000000	1000000	etape:lfi exercice:2025 ligne-recette:23 unite:euro
+p006-t004	13	4	2454000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:23 unite:euro
+p006-t004	13	9	2475000000	1000000	etape:plf exercice:2026 ligne-recette:23 unite:euro
+p006-t004	14	2	665000000	1000000	etape:execution exercice:2024 ligne-recette:2301 unite:euro
+p006-t004	14	3	667000000	1000000	etape:lfi exercice:2025 ligne-recette:2301 unite:euro
+p006-t004	14	4	657000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2301 unite:euro
+p006-t004	14	9	677000000	1000000	etape:plf exercice:2026 ligne-recette:2301 unite:euro
+p006-t004	15	2	950000000	1000000	etape:execution exercice:2024 ligne-recette:2303 unite:euro
+p006-t004	15	3	1062000000	1000000	etape:lfi exercice:2025 ligne-recette:2303 unite:euro
+p006-t004	15	4	971000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2303 unite:euro
+p006-t004	15	9	996000000	1000000	etape:plf exercice:2026 ligne-recette:2303 unite:euro
+p006-t004	16	2	32000000	1000000	etape:execution exercice:2024 ligne-recette:2304 unite:euro
+p006-t004	16	3	37000000	1000000	etape:lfi exercice:2025 ligne-recette:2304 unite:euro
+p006-t004	16	4	33000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2304 unite:euro
+p006-t004	16	9	34000000	1000000	etape:plf exercice:2026 ligne-recette:2304 unite:euro
+p006-t004	17	2	0	1000000	etape:execution exercice:2024 ligne-recette:2305 unite:euro
+p006-t004	17	3	0	1000000	etape:lfi exercice:2025 ligne-recette:2305 unite:euro
+p006-t004	17	4	0	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2305 unite:euro
+p006-t004	17	9	0	1000000	etape:plf exercice:2026 ligne-recette:2305 unite:euro
+p006-t004	18	2	3000000	1000000	etape:execution exercice:2024 ligne-recette:2306 unite:euro
+p006-t004	18	3	4000000	1000000	etape:lfi exercice:2025 ligne-recette:2306 unite:euro
+p006-t004	18	4	4000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2306 unite:euro
+p006-t004	18	9	4000000	1000000	etape:plf exercice:2026 ligne-recette:2306 unite:euro
+p006-t004	19	2	838000000	1000000	etape:execution exercice:2024 ligne-recette:2399 unite:euro
+p006-t004	19	3	697000000	1000000	etape:lfi exercice:2025 ligne-recette:2399 unite:euro
+p006-t004	19	4	790000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2399 unite:euro
+p006-t004	19	9	765000000	1000000	etape:plf exercice:2026 ligne-recette:2399 unite:euro
+p006-t004	20	2	1116000000	1000000	etape:execution exercice:2024 ligne-recette:24 unite:euro
+p006-t004	20	3	1204000000	1000000	etape:lfi exercice:2025 ligne-recette:24 unite:euro
+p006-t004	20	4	909000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:24 unite:euro
+p006-t004	20	9	7928000000	1000000	etape:plf exercice:2026 ligne-recette:24 unite:euro
+p006-t004	21	2	413000000	1000000	etape:execution exercice:2024 ligne-recette:2401 unite:euro
+p006-t004	21	3	289000000	1000000	etape:lfi exercice:2025 ligne-recette:2401 unite:euro
+p006-t004	21	4	236000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2401 unite:euro
+p006-t004	21	9	216000000	1000000	etape:plf exercice:2026 ligne-recette:2401 unite:euro
+p006-t004	22	2	12000000	1000000	etape:execution exercice:2024 ligne-recette:2402 unite:euro
+p006-t004	22	3	38000000	1000000	etape:lfi exercice:2025 ligne-recette:2402 unite:euro
+p006-t004	22	4	32000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2402 unite:euro
+p006-t004	22	9	26000000	1000000	etape:plf exercice:2026 ligne-recette:2402 unite:euro
+p006-t004	23	2	78000000	1000000	etape:execution exercice:2024 ligne-recette:2403 unite:euro
+p006-t004	23	3	73000000	1000000	etape:lfi exercice:2025 ligne-recette:2403 unite:euro
+p006-t004	23	4	51000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2403 unite:euro
+p006-t004	23	9	47000000	1000000	etape:plf exercice:2026 ligne-recette:2403 unite:euro
+p006-t004	24	2	328000000	1000000	etape:execution exercice:2024 ligne-recette:2409 unite:euro
+p006-t004	24	3	130000000	1000000	etape:lfi exercice:2025 ligne-recette:2409 unite:euro
+p006-t004	24	4	135000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2409 unite:euro
+p006-t004	24	9	135000000	1000000	etape:plf exercice:2026 ligne-recette:2409 unite:euro
+p006-t004	25	2	121000000	1000000	etape:execution exercice:2024 ligne-recette:2411 unite:euro
+p006-t004	25	3	101000000	1000000	etape:lfi exercice:2025 ligne-recette:2411 unite:euro
+p006-t004	25	4	101000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2411 unite:euro
+p006-t004	25	9	184000000	1000000	etape:plf exercice:2026 ligne-recette:2411 unite:euro
+p006-t004	27	2	13000000	1000000	etape:execution exercice:2024 ligne-recette:2413 unite:euro
+p006-t004	27	3	7000000	1000000	etape:lfi exercice:2025 ligne-recette:2413 unite:euro
+p006-t004	27	4	13000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2413 unite:euro
+p006-t004	27	9	13000000	1000000	etape:plf exercice:2026 ligne-recette:2413 unite:euro
+p006-t004	28	2	153000000	1000000	etape:execution exercice:2024 ligne-recette:2499 unite:euro
+p006-t004	28	3	567000000	1000000	etape:lfi exercice:2025 ligne-recette:2499 unite:euro
+p006-t004	28	4	341000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2499 unite:euro
+p006-t004	28	9	7306000000	1000000	etape:plf exercice:2026 ligne-recette:2499 unite:euro
+p006-t004	29	2	2440000000	1000000	etape:execution exercice:2024 ligne-recette:25 unite:euro
+p006-t004	29	3	2753000000	1000000	etape:lfi exercice:2025 ligne-recette:25 unite:euro
+p006-t004	29	4	4474000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:25 unite:euro
+p006-t004	29	9	2696000000	1000000	etape:plf exercice:2026 ligne-recette:25 unite:euro
+p006-t004	30	2	760000000	1000000	etape:execution exercice:2024 ligne-recette:2501 unite:euro
+p006-t004	30	3	770000000	1000000	etape:lfi exercice:2025 ligne-recette:2501 unite:euro
+p006-t004	30	4	774000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2501 unite:euro
+p006-t004	30	9	796000000	1000000	etape:plf exercice:2026 ligne-recette:2501 unite:euro
+p006-t004	31	2	512000000	1000000	etape:execution exercice:2024 ligne-recette:2502 unite:euro
+p006-t004	31	3	728000000	1000000	etape:lfi exercice:2025 ligne-recette:2502 unite:euro
+p006-t004	31	4	1294000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2502 unite:euro
+p006-t004	31	9	708000000	1000000	etape:plf exercice:2026 ligne-recette:2502 unite:euro
+p006-t004	32	2	94000000	1000000	etape:execution exercice:2024 ligne-recette:2503 unite:euro
+p006-t004	32	3	116000000	1000000	etape:lfi exercice:2025 ligne-recette:2503 unite:euro
+p006-t004	32	4	471000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2503 unite:euro
+p006-t004	32	9	114000000	1000000	etape:plf exercice:2026 ligne-recette:2503 unite:euro
+p006-t004	33	2	10000000	1000000	etape:execution exercice:2024 ligne-recette:2504 unite:euro
+p006-t004	33	3	13000000	1000000	etape:lfi exercice:2025 ligne-recette:2504 unite:euro
+p006-t004	33	4	10000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2504 unite:euro
+p006-t004	33	9	12000000	1000000	etape:plf exercice:2026 ligne-recette:2504 unite:euro
+p006-t004	34	2	1048000000	1000000	etape:execution exercice:2024 ligne-recette:2505 unite:euro
+p006-t004	34	3	1092000000	1000000	etape:lfi exercice:2025 ligne-recette:2505 unite:euro
+p006-t004	34	4	1778000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2505 unite:euro
+p006-t004	34	9	1048000000	1000000	etape:plf exercice:2026 ligne-recette:2505 unite:euro
+p006-t004	35	2	5000000	1000000	etape:execution exercice:2024 ligne-recette:2510 unite:euro
+p006-t004	35	3	7000000	1000000	etape:lfi exercice:2025 ligne-recette:2510 unite:euro
+p006-t004	35	4	5000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2510 unite:euro
+p006-t004	35	9	5000000	1000000	etape:plf exercice:2026 ligne-recette:2510 unite:euro
+p006-t004	36	2	7000000	1000000	etape:execution exercice:2024 ligne-recette:2511 unite:euro
+p006-t004	36	3	23000000	1000000	etape:lfi exercice:2025 ligne-recette:2511 unite:euro
+p006-t004	36	4	7000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2511 unite:euro
+p006-t004	36	9	8000000	1000000	etape:plf exercice:2026 ligne-recette:2511 unite:euro
+p006-t004	37	2	0	1000000	etape:execution exercice:2024 ligne-recette:2512 unite:euro
+p006-t004	37	3	0	1000000	etape:lfi exercice:2025 ligne-recette:2512 unite:euro
+p006-t004	37	4	0	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2512 unite:euro
+p006-t004	37	9	0	1000000	etape:plf exercice:2026 ligne-recette:2512 unite:euro
+p006-t004	38	2	4000000	1000000	etape:execution exercice:2024 ligne-recette:2513 unite:euro
+p006-t004	38	3	3000000	1000000	etape:lfi exercice:2025 ligne-recette:2513 unite:euro
+p006-t004	38	4	134000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2513 unite:euro
+p006-t004	38	9	4000000	1000000	etape:plf exercice:2026 ligne-recette:2513 unite:euro
+p006-t004	39	2	10591000000	1000000	etape:execution exercice:2024 ligne-recette:26 unite:euro
+p006-t004	39	3	6967000000	1000000	etape:lfi exercice:2025 ligne-recette:26 unite:euro
+p006-t004	39	4	7433000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:26 unite:euro
+p006-t004	39	9	9138000000	1000000	etape:plf exercice:2026 ligne-recette:26 unite:euro
+p006-t004	40	2	219000000	1000000	etape:execution exercice:2024 ligne-recette:2601 unite:euro
+p006-t004	40	3	2000000	1000000	etape:lfi exercice:2025 ligne-recette:2601 unite:euro
+p006-t004	40	4	0	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2601 unite:euro
+p006-t004	41	2	341000000	1000000	etape:execution exercice:2024 ligne-recette:2602 unite:euro
+p006-t004	41	3	698000000	1000000	etape:lfi exercice:2025 ligne-recette:2602 unite:euro
+p006-t004	41	4	848000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2602 unite:euro
+p006-t004	41	9	402000000	1000000	etape:plf exercice:2026 ligne-recette:2602 unite:euro
+p006-t004	42	2	516000000	1000000	etape:execution exercice:2024 ligne-recette:2603 unite:euro
+p006-t004	42	3	200000000	1000000	etape:lfi exercice:2025 ligne-recette:2603 unite:euro
+p006-t004	42	4	396000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2603 unite:euro
+p006-t004	42	9	596000000	1000000	etape:plf exercice:2026 ligne-recette:2603 unite:euro
+p006-t004	43	2	309000000	1000000	etape:execution exercice:2024 ligne-recette:2604 unite:euro
+p006-t004	43	3	288000000	1000000	etape:lfi exercice:2025 ligne-recette:2604 unite:euro
+p006-t004	43	4	292000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2604 unite:euro
+p006-t004	43	9	332000000	1000000	etape:plf exercice:2026 ligne-recette:2604 unite:euro
+p006-t004	44	2	287000000	1000000	etape:execution exercice:2024 ligne-recette:2611 unite:euro
+p006-t004	44	3	289000000	1000000	etape:lfi exercice:2025 ligne-recette:2611 unite:euro
+p006-t004	44	4	289000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2611 unite:euro
+p006-t004	44	9	289000000	1000000	etape:plf exercice:2026 ligne-recette:2611 unite:euro
+p006-t004	45	2	13000000	1000000	etape:execution exercice:2024 ligne-recette:2612 unite:euro
+p006-t004	45	3	14000000	1000000	etape:lfi exercice:2025 ligne-recette:2612 unite:euro
+p006-t004	45	4	13000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2612 unite:euro
+p006-t004	45	9	14000000	1000000	etape:plf exercice:2026 ligne-recette:2612 unite:euro
+p006-t004	46	2	0	1000000	etape:execution exercice:2024 ligne-recette:2613 unite:euro
+p006-t004	46	4	0	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2613 unite:euro
+p006-t004	46	9	0	1000000	etape:plf exercice:2026 ligne-recette:2613 unite:euro
+p006-t004	48	2	0	1000000	etape:execution exercice:2024 ligne-recette:2615 unite:euro
+p006-t004	48	3	0	1000000	etape:lfi exercice:2025 ligne-recette:2615 unite:euro
+p006-t004	48	4	0	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2615 unite:euro
+p006-t004	48	9	0	1000000	etape:plf exercice:2026 ligne-recette:2615 unite:euro
+p006-t004	49	2	7000000	1000000	etape:execution exercice:2024 ligne-recette:2616 unite:euro
+p006-t004	49	3	7000000	1000000	etape:lfi exercice:2025 ligne-recette:2616 unite:euro
+p006-t004	49	4	7000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2616 unite:euro
+p006-t004	49	9	7000000	1000000	etape:plf exercice:2026 ligne-recette:2616 unite:euro
+p006-t004	50	2	6000000	1000000	etape:execution exercice:2024 ligne-recette:2617 unite:euro
+p006-t004	50	3	7000000	1000000	etape:lfi exercice:2025 ligne-recette:2617 unite:euro
+p006-t004	50	4	6000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2617 unite:euro
+p006-t004	50	9	6000000	1000000	etape:plf exercice:2026 ligne-recette:2617 unite:euro
+p006-t004	51	2	5000000	1000000	etape:execution exercice:2024 ligne-recette:2618 unite:euro
+p006-t004	51	3	6000000	1000000	etape:lfi exercice:2025 ligne-recette:2618 unite:euro
+p006-t004	51	4	6000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2618 unite:euro
+p006-t004	51	9	6000000	1000000	etape:plf exercice:2026 ligne-recette:2618 unite:euro
+p006-t004	52	2	106000000	1000000	etape:execution exercice:2024 ligne-recette:2620 unite:euro
+p006-t004	52	3	63000000	1000000	etape:lfi exercice:2025 ligne-recette:2620 unite:euro
+p006-t004	52	4	97000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2620 unite:euro
+p006-t004	52	9	63000000	1000000	etape:plf exercice:2026 ligne-recette:2620 unite:euro
+p006-t004	53	2	119000000	1000000	etape:execution exercice:2024 ligne-recette:2621 unite:euro
+p006-t004	53	3	118000000	1000000	etape:lfi exercice:2025 ligne-recette:2621 unite:euro
+p006-t004	53	4	122000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2621 unite:euro
+p006-t004	53	9	125000000	1000000	etape:plf exercice:2026 ligne-recette:2621 unite:euro
+p006-t004	54	2	7483000000	1000000	etape:execution exercice:2024 ligne-recette:2622 unite:euro
+p006-t004	54	3	3262000000	1000000	etape:lfi exercice:2025 ligne-recette:2622 unite:euro
+p006-t004	54	4	3262000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2622 unite:euro
+p006-t004	54	9	6140000000	1000000	etape:plf exercice:2026 ligne-recette:2622 unite:euro
+p006-t004	55	2	96000000	1000000	etape:execution exercice:2024 ligne-recette:2623 unite:euro
+p006-t004	55	3	53000000	1000000	etape:lfi exercice:2025 ligne-recette:2623 unite:euro
+p006-t004	55	4	99000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2623 unite:euro
+p006-t004	55	9	101000000	1000000	etape:plf exercice:2026 ligne-recette:2623 unite:euro
+p006-t004	56	2	49000000	1000000	etape:execution exercice:2024 ligne-recette:2624 unite:euro
+p006-t004	56	3	40000000	1000000	etape:lfi exercice:2025 ligne-recette:2624 unite:euro
+p006-t004	56	4	51000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2624 unite:euro
+p006-t004	56	9	52000000	1000000	etape:plf exercice:2026 ligne-recette:2624 unite:euro
+p006-t004	57	2	3000000	1000000	etape:execution exercice:2024 ligne-recette:2625 unite:euro
+p006-t004	57	3	3000000	1000000	etape:lfi exercice:2025 ligne-recette:2625 unite:euro
+p006-t004	57	4	3000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2625 unite:euro
+p006-t004	57	9	3000000	1000000	etape:plf exercice:2026 ligne-recette:2625 unite:euro
+p006-t004	58	2	4000000	1000000	etape:execution exercice:2024 ligne-recette:2626 unite:euro
+p006-t004	58	3	4000000	1000000	etape:lfi exercice:2025 ligne-recette:2626 unite:euro
+p006-t004	58	4	4000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2626 unite:euro
+p006-t004	58	9	4000000	1000000	etape:plf exercice:2026 ligne-recette:2626 unite:euro
+p006-t004	60	2	361000000	1000000	etape:execution exercice:2024 ligne-recette:2697 unite:euro
+p006-t004	60	3	412000000	1000000	etape:lfi exercice:2025 ligne-recette:2697 unite:euro
+p006-t004	60	4	457000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2697 unite:euro
+p006-t004	60	9	378000000	1000000	etape:plf exercice:2026 ligne-recette:2697 unite:euro
+p006-t004	61	2	68000000	1000000	etape:execution exercice:2024 ligne-recette:2698 unite:euro
+p006-t004	61	3	1039000000	1000000	etape:lfi exercice:2025 ligne-recette:2698 unite:euro
+p006-t004	61	4	1017000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2698 unite:euro
+p006-t004	61	9	156000000	1000000	etape:plf exercice:2026 ligne-recette:2698 unite:euro
+p006-t004	62	2	597000000	1000000	etape:execution exercice:2024 ligne-recette:2699 unite:euro
+p006-t004	62	3	464000000	1000000	etape:lfi exercice:2025 ligne-recette:2699 unite:euro
+p006-t004	62	4	464000000	1000000	edition:2026 etape:prevision-revisee exercice:2025 ligne-recette:2699 unite:euro
+p006-t004	62	9	464000000	1000000	etape:plf exercice:2026 ligne-recette:2699 unite:euro
+p008-t004	0	2	141568000000	1000000	budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	0	3	143577000000	1000000	budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	0	4	141262000000	1000000	budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	0	9	140845000000	1000000	budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	1	2	107982000000	1000000	action:p200-11 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	1	3	108549000000	1000000	action:p200-11 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	1	4	105686000000	1000000	action:p200-11 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	1	9	107113000000	1000000	action:p200-11 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	2	2	18006000000	1000000	action:p200-11 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p008-t004	2	3	15821000000	1000000	action:p200-11 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p008-t004	2	4	17197000000	1000000	action:p200-11 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p008-t004	2	9	17680000000	1000000	action:p200-11 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p008-t004	3	2	75250000000	1000000	action:p200-11 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p008-t004	3	3	78259000000	1000000	action:p200-11 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p008-t004	3	4	74922000000	1000000	action:p200-11 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p008-t004	3	9	75931000000	1000000	action:p200-11 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p008-t004	5	2	683000000	1000000	action:p200-11 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p008-t004	5	3	606000000	1000000	action:p200-11 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p008-t004	5	4	506000000	1000000	action:p200-11 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p008-t004	5	9	496000000	1000000	action:p200-11 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p008-t004	6	2	13527000000	1000000	action:p200-11 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p008-t004	6	3	13314000000	1000000	action:p200-11 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p008-t004	6	4	12510000000	1000000	action:p200-11 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p008-t004	6	9	12457000000	1000000	action:p200-11 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p008-t004	7	2	516000000	1000000	action:p200-11 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p008-t004	7	3	550000000	1000000	action:p200-11 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p008-t004	7	4	550000000	1000000	action:p200-11 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p008-t004	7	9	550000000	1000000	action:p200-11 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p008-t004	8	2	17935000000	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	8	3	18498000000	1000000	action:p200-12 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	8	4	18373000000	1000000	action:p200-12 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	8	9	19418000000	1000000	action:p200-12 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	9	2	2163000000	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p008-t004	9	3	2229000000	1000000	action:p200-12 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p008-t004	9	4	2317000000	1000000	action:p200-12 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p008-t004	9	9	2292000000	1000000	action:p200-12 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p008-t004	10	2	6593000000	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p008-t004	10	3	6702000000	1000000	action:p200-12 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p008-t004	10	4	6713000000	1000000	action:p200-12 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p008-t004	10	9	6718000000	1000000	action:p200-12 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p008-t004	11	2	2008000000	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p008-t004	11	3	1573000000	1000000	action:p200-12 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p008-t004	11	4	1573000000	1000000	action:p200-12 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p008-t004	11	9	1502000000	1000000	action:p200-12 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p008-t004	12	2	64000000	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p008-t004	12	3	64000000	1000000	action:p200-12 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p008-t004	12	4	110000000	1000000	action:p200-12 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p008-t004	12	9	113000000	1000000	action:p200-12 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p008-t004	13	2	0	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-06 unite:euro
+p008-t004	14	2	5762000000	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p008-t004	14	3	5729000000	1000000	action:p200-12 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p008-t004	14	4	5777000000	1000000	action:p200-12 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p008-t004	14	9	6248000000	1000000	action:p200-12 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p008-t004	15	2	78000000	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p008-t004	15	3	128000000	1000000	action:p200-12 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p008-t004	15	4	128000000	1000000	action:p200-12 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p008-t004	15	9	200000000	1000000	action:p200-12 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p008-t004	16	2	1267000000	1000000	action:p200-12 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p008-t004	16	3	2072000000	1000000	action:p200-12 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p008-t004	16	4	1754000000	1000000	action:p200-12 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p008-t004	16	9	2345000000	1000000	action:p200-12 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p008-t004	17	2	15651000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	17	3	16530000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	17	4	17203000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	17	9	14314000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	18	2	3669000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p008-t004	18	3	2700000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p008-t004	18	4	3600000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p008-t004	18	9	2700000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p008-t004	19	2	1234000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p008-t004	19	3	1300000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p008-t004	19	4	1300000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p008-t004	19	9	1300000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p008-t004	20	2	2393000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p008-t004	20	3	3299000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p008-t004	20	4	3220000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p008-t004	20	9	1949000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p008-t004	21	2	3297000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p008-t004	21	3	3355000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p008-t004	21	4	3291000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p008-t004	21	9	3339000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p008-t004	22	2	993000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p008-t004	22	3	1000000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p008-t004	22	4	780000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p008-t004	22	9	500000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p008-t004	23	2	928000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p008-t004	23	3	950000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p008-t004	23	4	1250000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p008-t004	23	9	1464000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p008-t004	24	2	2664000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p008-t004	24	3	3217000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p008-t004	24	4	3222000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p008-t004	24	9	2526000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p008-t004	25	2	398000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p008-t004	25	3	609000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p008-t004	25	4	440000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p008-t004	25	9	387000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p008-t004	26	2	75000000	1000000	action:p200-13 budget:budget-general etape:execution exercice:2024 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p008-t004	26	3	100000000	1000000	action:p200-13 budget:budget-general etape:lfi exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p008-t004	26	4	100000000	1000000	action:p200-13 budget:budget-general edition:2026 etape:prevision-revisee exercice:2025 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p008-t004	26	9	100000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p008-t004	27	9	50000000	1000000	action:p200-13 budget:budget-general etape:plf exercice:2026 grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-10 unite:euro

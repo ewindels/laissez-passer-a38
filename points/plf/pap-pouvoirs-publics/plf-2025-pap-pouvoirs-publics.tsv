@@ -1,0 +1,61 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p007-t239	0	2	122563852		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p501 unite:euro
+p007-t239	0	5	122563852		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p501 unite:euro
+p007-t239	1	2	125662386		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p501 unite:euro
+p007-t239	1	5	125662386		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p501 unite:euro
+p007-t239	2	2	122563852		action:p501-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p501 unite:euro
+p007-t239	2	5	122563852		action:p501-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p501 unite:euro
+p007-t239	3	2	125662386		action:p501-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p501 unite:euro
+p007-t239	3	5	125662386		action:p501-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p501 unite:euro
+p007-t239	4	2	607647569		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p511 unite:euro
+p007-t239	4	5	607647569		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p511 unite:euro
+p007-t239	5	2	617977578		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p511 unite:euro
+p007-t239	5	5	617977578		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p511 unite:euro
+p007-t239	6	2	607647569		action:p511-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p511 unite:euro
+p007-t239	6	5	607647569		action:p511-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p511 unite:euro
+p007-t239	7	2	617977578		action:p511-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p511 unite:euro
+p007-t239	7	5	617977578		action:p511-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p511 unite:euro
+p007-t239	8	2	353470900		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	8	5	353470900		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	9	2	359479900		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	9	5	359479900		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	10	2	341864000		action:p521-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	10	5	341864000		action:p521-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	11	2	347675700		action:p521-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	11	5	347675700		action:p521-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	12	2	11606900		action:p521-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	12	5	11606900		action:p521-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	13	2	11804200		action:p521-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	13	5	11804200		action:p521-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
+p007-t239	14	2	35245822		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	14	5	35245822		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	15	2	35552822		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	15	5	35552822		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	16	2	17597822		action:p541-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	16	5	17597822		action:p541-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	17	2	17597822		action:p541-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	17	5	17597822		action:p541-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	18	2	17648000		action:p541-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	18	5	17648000		action:p541-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	19	2	17955000		action:p541-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	19	5	17955000		action:p541-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
+p007-t239	20	2	17930000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p531 unite:euro
+p007-t239	20	5	17930000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p531 unite:euro
+p007-t239	21	2	16850000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p531 unite:euro
+p007-t239	21	5	16850000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p531 unite:euro
+p007-t239	22	2	17930000		action:p531-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p531 unite:euro
+p007-t239	22	5	17930000		action:p531-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p531 unite:euro
+p007-t239	23	2	16850000		action:p531-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p531 unite:euro
+p007-t239	23	5	16850000		action:p531-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p531 unite:euro
+p007-t239	24	2	984000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p533 unite:euro
+p007-t239	24	5	984000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p533 unite:euro
+p007-t239	25	2	984000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p533 unite:euro
+p007-t239	25	5	984000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p533 unite:euro
+p007-t239	26	2	984000		action:p533-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics programme:p533 unite:euro
+p007-t239	26	5	984000		action:p533-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics programme:p533 unite:euro
+p007-t239	27	2	984000		action:p533-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics programme:p533 unite:euro
+p007-t239	27	5	984000		action:p533-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics programme:p533 unite:euro
+p007-t239	28	2	1137842143		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:pouvoirs-publics unite:euro
+p007-t239	28	5	1137842143		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:pouvoirs-publics unite:euro
+p007-t239	29	2	1156506686		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:pouvoirs-publics unite:euro
+p007-t239	29	5	1156506686		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:pouvoirs-publics unite:euro
