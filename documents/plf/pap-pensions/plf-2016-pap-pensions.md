@@ -44,17 +44,12 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d’affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
-
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
-
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
-
+- les évaluations de recettes annuelles du compte ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 - présentation stratégique du PAP du programme ;
-
 - objectifs et indicateurs de performances du programme ;
-
-### – la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
+- la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -196,12 +191,10 @@ Le programme 741 comporte, en dépenses :
 
 Ces dépenses sont intégralement financées par des recettes propres, provenant principalement des contributions des employeurs, créées par l’article 63 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites et de la retenue pour pension supportée par les fonctionnaires relevant du code des pensions civiles et militaires de retraite (art. L. 61).
 
-### Trois taux de contribution de l’État-employeur sont distingués, en lien avec les trois actions du programme : un taux « civil », un taux « allocations temporaires d’invalidité », un taux « militaire ». Les contributions des autres employeurs
+Trois taux de contribution de l’État-employeur sont distingués, en lien avec les trois actions du programme : un taux « civil », un taux « allocations temporaires d’invalidité », un taux « militaire ». Les contributions des autres employeurs de fonctionnaires et militaires de l’État, prévues à l’article 46 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État, à l’article L. 4138-8 du code de la défense et à l’article R. 81 du code des pensions civiles et militaires de retraite, sont réalisées selon un taux aligné depuis 2009 sur le taux « civil » à la charge de l’État. Enfin, les contributions de La Poste et Orange SA pour les fonctionnaires que ces entreprises emploient sont calculées sur la base d’un taux d’équité concurrentiel (TEC).
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 11 -->
-
-de fonctionnaires et militaires de l’État, prévues à l’article 46 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État, à l’article L. 4138-8 du code de la défense et à l’article R. 81 du code des pensions civiles et militaires de retraite, sont réalisées selon un taux aligné depuis 2009 sur le taux « civil » à la charge de l’État. Enfin, les contributions de La Poste et Orange SA pour les fonctionnaires que ces entreprises emploient sont calculées sur la base d’un taux d’équité concurrentiel (TEC).
 
 Le programme 741 reçoit également d’autres recettes : cotisations salariales et versements des affiliés pour le rachat d’années d’études, recettes de validations de services, reversement par la CNRACL des cotisations et contributions d’agents transférés aux collectivités locales dans le cadre du dispositif de neutralisation financière susmentionné.
 
@@ -1301,10 +1294,12 @@ Les dépenses de pensions civiles, y compris pensionnés du secteur de l’ex-PT
 - effets cumulés de la réforme des retraites de 2010 et du décret du 2 juillet 2012 sur l’extension de l’accès à la retraite anticipée pour carrières longues : - 246 M€.
 
 <!-- tableau id=p046-t664 pages=46 -->
-| N = 2015 N = 2014 N = 2016 (prévision (RAP) (PAP) en M€ actualisée) | N = 2015 N = 2014 N = 2016 (prévision (RAP) (PAP) en M€ actualisée) |
-| --- | --- |
-| Dépenses N-1 40 501 | 41 268 41 847 |
-| › Dépenses non reconduites - 552 Dépenses non reconduites : sortants N-1 - 517 Dépenses non reconduites : rappels au titre des révisions N-1 - 35 | - 563 - 581 - 532 - 548 - 31 - 29 |
+| en M€ | N = 2014 (RAP) | N = 2015 (prévision actualisée) | N = 2016 (PAP) |
+| --- | --- | --- | --- |
+| Dépenses N-1 | 40 501 | 41 268 | 41 847 |
+| Dépenses non reconduites | - 552 | - 563 | - 581 |
+| Dépenses non reconduites : sortants N-1 | - 517 | - 532 | - 548 |
+| Dépenses non reconduites : rappels au titre des révisions N-1 | - 35 | - 31 | - 29 |
 <!-- /tableau -->
 
 [^10]: 10 La revalorisation des pensions serait ainsi fondée sur les dernières données d’inflation (hors tabac) publiées par l’INSEE et appréciées en moyenne annuelle sur les douze derniers mois, soit la progression de la valeur moyenne de l’indice sur la période février N-1 à janvier N par rapport à la valeur moyenne de l’indice sur la période février N-2 à janvier N-1 pour les revalorisations intervenant au 1 er avril et la progression de la valeur moyenne de l’indice sur la période août N-1 à juillet N par rapport à la valeur moyenne de l’indice sur la période août N-2 à juillet N-1 pour les revalorisations intervenant au 1er octobre.
@@ -1524,7 +1519,10 @@ Les recettes du programme pour 2016 seront en diminution de -4,4 % (soit -86,6 M
 
 Ce programme est structuré en 4 actions (l’action 2 ayant été supprimée à partir de l’exercice 2011) :
 
-Action n°1 : Prestations vieillesse et invalidité Action n° 3 : Autres dépenses spécifiques Action n° 4 : Gestion du régime Action n°5 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
+- Action n°1 : Prestations vieillesse et invalidité
+- Action n° 3 : Autres dépenses spécifiques
+- Action n° 4 : Gestion du régime
+- Action n°5 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1794,47 +1792,13 @@ PRESTATIONS SOCIALES
 
 ### ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
-Engagements sur années
+<!-- tableau id=p062-t187 pages=62 -->
+ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
-Engagements sur années antérieures non couverts par des paiements au 31/12/2014
-
-AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril
-
-CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP
-
-Évaluation des engagements non couverts
-
-antérieures non couverts
-
-par des paiements
-
-par des paiements
-
-au 31/12/2014
-
-y.c. travaux de fin de gestion
-
-+ décret n°2015-402 du
-
-au 31/12/2015
-
-(RAP 2014)
-
-postérieurs au RAP 2014
-
-2015 portant ouverture et annulation de crédits à titre
-
-9 avril 2015 portant ouverture et annulation de
-
-d’avance + décret n°2015-639 du
-
-crédits à titre d’avance + décret n°2015-639 du
-
-9 juin 2015 portant annulation de crédits
-
-9 juin 2015 portant annulation de crédits
-
-9 320 000 9 320 000
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 9 320 000 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 9 320 000 | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
+<!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
 
@@ -2084,7 +2048,7 @@ Ce programme fait également intervenir d’autres gestionnaires et comptables :
 
 - l’Office national des anciens combattants et victimes de guerre (ONAC-VG) qui assure, depuis 2015, pour le compte de l’État la gestion des allocations de reconnaissance des anciens supplétifs de l’armée française ;
 
-12En cours de refonte.
+[^12]: 12 En cours de refonte.
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2016 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PROJET ANNUEL DE PERFORMANCES Programme n° 743 69 -->
