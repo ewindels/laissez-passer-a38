@@ -2621,7 +2621,8 @@ L’action  « Voies navigables » (anciennement part de l’action 11« Infrast
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 251 415 663 251 415 663 | 251 415 663 251 415 663 |
+| Dépenses de fonctionnement | 251 415 663 | 251 415 663 |
+| › Subventions pour charges de service public | 251 415 663 | 251 415 663 |
 | Total | 251 415 663 | 251 415 663 |
 <!-- /tableau -->
 
@@ -8545,7 +8546,8 @@ L’action 11 du programme 159 « Expertise, information géographique et mété
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 206 040 570 206 040 570 | 206 040 570 206 040 570 |
+| Dépenses de fonctionnement | 206 040 570 | 206 040 570 |
+| › Subventions pour charges de service public | 206 040 570 | 206 040 570 |
 | Total | 206 040 570 | 206 040 570 |
 <!-- /tableau -->
 
@@ -8734,7 +8736,8 @@ Actuellement, les principaux axes de recherche menés par Météo-France sont le
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 188 846 545 188 846 545 | 188 846 545 188 846 545 |
+| Dépenses de fonctionnement | 188 846 545 | 188 846 545 |
+| › Subventions pour charges de service public | 188 846 545 | 188 846 545 |
 | Total | 188 846 545 | 188 846 545 |
 <!-- /tableau -->
 
@@ -11637,7 +11640,8 @@ Il est prévu de remplacer cette modalité de financement par une dotation budg�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 612 700 000 612 700 000 | 612 700 000 612 700 000 |
+| Dépenses de fonctionnement | 612 700 000 | 612 700 000 |
+| › Subventions pour charges de service public | 612 700 000 | 612 700 000 |
 | Total | 612 700 000 | 612 700 000 |
 <!-- /tableau -->
 
@@ -13905,7 +13909,8 @@ Soutien à la cogénération
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 691 467 824 691 467 824 | 691 467 824 691 467 824 |
+| Dépenses d'intervention | 691 467 824 | 691 467 824 |
+| › Transferts aux entreprises | 691 467 824 | 691 467 824 |
 | Total | 691 467 824 | 691 467 824 |
 <!-- /tableau -->
 

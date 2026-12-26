@@ -11280,7 +11280,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 141 272 753 141 272 753 | 141 272 753 141 272 753 |
+| Dépenses de fonctionnement | 141 272 753 | 141 272 753 |
+| › Dépenses de fonctionnement autres que celles de personnel | 141 272 753 | 141 272 753 |
 | Dépenses d'investissement Dépenses pour immobilisations corporelles de l’État | 446 950 446 950 | 446 950 446 950 |
 | Dépenses d'intervention Transferts aux autres collectivités | 100 000 100 000 | 100 000 100 000 |
 | Total | 141 819 703 | 141 819 703 |

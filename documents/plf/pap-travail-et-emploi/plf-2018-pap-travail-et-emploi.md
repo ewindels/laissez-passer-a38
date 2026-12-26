@@ -4073,7 +4073,8 @@ Il financera, à hauteur d’environ 14,6milliards d’euros (dont 13,8 Md€ en
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 751 650 282 751 650 282 | 428 204 032 428 204 032 |
+| Dépenses d'intervention | 751 650 282 | 428 204 032 |
+| › Transferts aux collectivités territoriales | 751 650 282 | 428 204 032 |
 | Total | 751 650 282 | 428 204 032 |
 <!-- /tableau -->
 

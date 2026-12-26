@@ -1085,7 +1085,8 @@ Pour 2017 les montants de dépense budgétaire seront revus lors de la loi de fi
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dettes Charges financières diverses | 962 000 000 962 000 000 | 962 000 000 962 000 000 |
+| Dettes | 962 000 000 | 962 000 000 |
+| › Charges financières diverses | 962 000 000 | 962 000 000 |
 | Total | 962 000 000 | 962 000 000 |
 <!-- /tableau -->
 
@@ -2887,7 +2888,8 @@ Dans le cadre du présent projet de loi de finances, il est proposé de supprime
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 141 800 000 141 800 000 | 141 800 000 141 800 000 |
+| Dépenses d'intervention | 141 800 000 | 141 800 000 |
+| › Transferts aux entreprises | 141 800 000 | 141 800 000 |
 | Total | 141 800 000 | 141 800 000 |
 <!-- /tableau -->
 

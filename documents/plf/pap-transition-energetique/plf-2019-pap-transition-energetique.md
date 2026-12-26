@@ -615,7 +615,8 @@ La politique du gouvernement en faveur de la transition énergétique repose sur
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 132 090 003 132 090 003 | 132 090 003 132 090 003 |
+| Dépenses d'intervention | 132 090 003 | 132 090 003 |
+| › Transferts aux entreprises | 132 090 003 | 132 090 003 |
 | Total | 132 090 003 | 132 090 003 |
 <!-- /tableau -->
 

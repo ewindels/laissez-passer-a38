@@ -908,7 +908,8 @@ Avances aux départements sur les frais de gestion de la taxe foncière sur les 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 959 261 559 959 261 559 | 959 261 559 959 261 559 |
+| Dépenses d'opérations financières | 959 261 559 | 959 261 559 |
+| › Prêts et avances | 959 261 559 | 959 261 559 |
 | Total | 959 261 559 | 959 261 559 |
 <!-- /tableau -->
 
@@ -934,7 +935,8 @@ Avances aux régions sur les frais de gestion de la contribution foncière des e
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 963 657 402 963 657 402 | 963 657 402 963 657 402 |
+| Dépenses d'opérations financières | 963 657 402 | 963 657 402 |
+| › Prêts et avances | 963 657 402 | 963 657 402 |
 | Total | 963 657 402 | 963 657 402 |
 <!-- /tableau -->
 

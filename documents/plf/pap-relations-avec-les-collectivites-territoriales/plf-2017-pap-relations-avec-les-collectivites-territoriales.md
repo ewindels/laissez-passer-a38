@@ -703,7 +703,8 @@ Dotation générale de décentralisation des communes
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux collectivités territoriales | 130 308 258 130 308 258 | 130 308 258 130 308 258 |
+| Dépenses d’intervention | 130 308 258 | 130 308 258 |
+| › Transferts aux collectivités territoriales | 130 308 258 | 130 308 258 |
 | Total | 130 308 258 | 130 308 258 |
 <!-- /tableau -->
 
@@ -752,7 +753,8 @@ Soutien aux projets des départements
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux collectivités territoriales | 215 855 969 215 855 969 | 215 855 969 215 855 969 |
+| Dépenses d’intervention | 215 855 969 | 215 855 969 |
+| › Transferts aux collectivités territoriales | 215 855 969 | 215 855 969 |
 | Total | 215 855 969 | 215 855 969 |
 <!-- /tableau -->
 
@@ -785,7 +787,8 @@ Dotation générale de décentralisation des départements
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux collectivités territoriales | 265 153 924 265 153 924 | 265 153 924 265 153 924 |
+| Dépenses d’intervention | 265 153 924 | 265 153 924 |
+| › Transferts aux collectivités territoriales | 265 153 924 | 265 153 924 |
 | Total | 265 153 924 | 265 153 924 |
 <!-- /tableau -->
 
@@ -815,7 +818,8 @@ Dotation générale de décentralisation des régions
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux collectivités territoriales | 993 674 895 993 674 895 | 993 674 895 993 674 895 |
+| Dépenses d’intervention | 993 674 895 | 993 674 895 |
+| › Transferts aux collectivités territoriales | 993 674 895 | 993 674 895 |
 | Total | 993 674 895 | 993 674 895 |
 <!-- /tableau -->
 
@@ -856,7 +860,8 @@ Dotation générale de décentralisation concours particuliers
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux collectivités territoriales | 226 174 859 226 174 859 | 226 174 859 226 174 859 |
+| Dépenses d’intervention | 226 174 859 | 226 174 859 |
+| › Transferts aux collectivités territoriales | 226 174 859 | 226 174 859 |
 | Total | 226 174 859 | 226 174 859 |
 <!-- /tableau -->
 
@@ -1286,7 +1291,8 @@ Dotations Outre-Mer
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux collectivités territoriales | 139 320 030 139 320 030 | 139 320 030 139 320 030 |
+| Dépenses d’intervention | 139 320 030 | 139 320 030 |
+| › Transferts aux collectivités territoriales | 139 320 030 | 139 320 030 |
 | Total | 139 320 030 | 139 320 030 |
 <!-- /tableau -->
 

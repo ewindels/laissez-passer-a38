@@ -2712,7 +2712,8 @@ PIR sont déclinés en Programmes d’action annuels (PAA) afin d’établir une
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux autres collectivités | 742 446 124 742 446 124 | 742 446 124 742 446 124 |
+| Dépenses d’intervention | 742 446 124 | 742 446 124 |
+| › Transferts aux autres collectivités | 742 446 124 | 742 446 124 |
 | Total | 742 446 124 | 742 446 124 |
 <!-- /tableau -->
 

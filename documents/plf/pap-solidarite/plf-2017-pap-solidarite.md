@@ -1564,7 +1564,8 @@ Des travaux sont en cours avec les Fédérations représentatives du secteur pou
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux autres collectivités | 650 000 000 650 000 000 | 650 000 000 650 000 000 |
+| Dépenses d’intervention | 650 000 000 | 650 000 000 |
+| › Transferts aux autres collectivités | 650 000 000 | 650 000 000 |
 | Total | 650 000 000 | 650 000 000 |
 <!-- /tableau -->
 
@@ -5321,7 +5322,8 @@ Cette action recouvre la subvention pour charges de service public versée aux a
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 604 267 500 604 267 500 | 604 267 500 604 267 500 |
+| Dépenses de fonctionnement | 604 267 500 | 604 267 500 |
+| › Subventions pour charges de service public | 604 267 500 | 604 267 500 |
 | Total | 604 267 500 | 604 267 500 |
 <!-- /tableau -->
 

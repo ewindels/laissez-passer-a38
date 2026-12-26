@@ -504,7 +504,8 @@ Sur le plan sectoriel, la prédominance des transports s’explique pour une lar
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 900 000 000 900 000 000 | 453 100 000 453 100 000 |
+| Dépenses d'opérations financières | 900 000 000 | 453 100 000 |
+| › Prêts et avances | 900 000 000 | 453 100 000 |
 | Total | 900 000 000 | 453 100 000 |
 <!-- /tableau -->
 
@@ -807,7 +808,8 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d’�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 268 450 000 268 450 000 | 268 450 000 268 450 000 |
+| Dépenses d'opérations financières | 268 450 000 | 268 450 000 |
+| › Prêts et avances | 268 450 000 | 268 450 000 |
 | Total | 268 450 000 | 268 450 000 |
 <!-- /tableau -->
 

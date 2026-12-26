@@ -479,7 +479,8 @@ Le Gouvernement réalisera l’équilibre financier du dispositif par un ajustem
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 261 000 000 261 000 000 | 261 000 000 261 000 000 |
+| Dépenses d'intervention | 261 000 000 | 261 000 000 |
+| › Transferts aux ménages | 261 000 000 | 261 000 000 |
 | Total | 261 000 000 | 261 000 000 |
 <!-- /tableau -->
 
@@ -691,7 +692,8 @@ Les dépenses de prime à la conversion pour 2018 sont évaluées à 127 M€. C
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 127 000 000 127 000 000 | 127 000 000 127 000 000 |
+| Dépenses d'intervention | 127 000 000 | 127 000 000 |
+| › Transferts aux ménages | 127 000 000 | 127 000 000 |
 | Total | 127 000 000 | 127 000 000 |
 <!-- /tableau -->
 

@@ -3483,7 +3483,8 @@ Cette évolution de la tarification des soins hospitaliers est sans effet sur l�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 815 213 193 815 213 193 | 815 213 193 815 213 193 |
+| Dépenses d'intervention | 815 213 193 | 815 213 193 |
+| › Transferts aux ménages | 815 213 193 | 815 213 193 |
 | Total | 815 213 193 | 815 213 193 |
 <!-- /tableau -->
 

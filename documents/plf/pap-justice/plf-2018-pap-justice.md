@@ -2431,7 +2431,8 @@ Les crédits hors titre 2 de l'action 2 ne comprennent que les frais de justice.
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 414 324 391 414 324 391 | 424 324 391 424 324 391 |
+| Dépenses de fonctionnement | 414 324 391 | 424 324 391 |
+| › Dépenses de fonctionnement autres que celles de personnel | 414 324 391 | 424 324 391 |
 | Total | 414 324 391 | 424 324 391 |
 <!-- /tableau -->
 
@@ -4457,8 +4458,10 @@ Le développement des alternatives à l’incarcération, et notamment du placem
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 210 000 000 210 000 000 | 211 400 000 211 400 000 |
-| Dépenses d'investissement Dépenses pour immobilisations corporelles de l’État | 399 400 000 399 400 000 | 236 556 639 236 556 639 |
+| Dépenses de fonctionnement | 210 000 000 | 211 400 000 |
+| › Dépenses de fonctionnement autres que celles de personnel | 210 000 000 | 211 400 000 |
+| Dépenses d'investissement | 399 400 000 | 236 556 639 |
+| › Dépenses pour immobilisations corporelles de l’État | 399 400 000 | 236 556 639 |
 | Total | 609 400 000 | 447 956 639 |
 <!-- /tableau -->
 

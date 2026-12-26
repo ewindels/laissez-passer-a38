@@ -3241,7 +3241,8 @@ Les crédits alloués à l’Agence du service civique sont, pour l’essentiel 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 390 000 000 390 000 000 | 390 000 000 390 000 000 |
+| Dépenses de fonctionnement | 390 000 000 | 390 000 000 |
+| › Subventions pour charges de service public | 390 000 000 | 390 000 000 |
 | Total | 390 000 000 | 390 000 000 |
 <!-- /tableau -->
 

@@ -2292,7 +2292,8 @@ Le programme n° 129 : « Coordination du travail gouvernemental », placé sous
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 749 263 500 749 263 500 | 749 263 500 749 263 500 |
+| Dépenses d'intervention | 749 263 500 | 749 263 500 |
+| › Transferts aux ménages | 749 263 500 | 749 263 500 |
 | Total | 749 263 500 | 749 263 500 |
 <!-- /tableau -->
 

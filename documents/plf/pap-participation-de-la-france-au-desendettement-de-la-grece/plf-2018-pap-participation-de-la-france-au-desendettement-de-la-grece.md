@@ -399,7 +399,8 @@ L’action 2 de ce programme concerne la mise en œuvre de l’accord de l’Eur
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 148 000 000 148 000 000 | 148 000 000 148 000 000 |
+| Dépenses d'intervention | 148 000 000 | 148 000 000 |
+| › Transferts aux autres collectivités | 148 000 000 | 148 000 000 |
 | Total | 148 000 000 | 148 000 000 |
 <!-- /tableau -->
 

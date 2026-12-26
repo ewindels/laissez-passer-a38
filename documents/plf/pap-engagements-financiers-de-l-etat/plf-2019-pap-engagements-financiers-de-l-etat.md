@@ -988,7 +988,8 @@ Pour 2018 les montants de dépense budgétaire seront revus lors du collectif de
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dettes Charges financières diverses | 956 000 000 956 000 000 | 956 000 000 956 000 000 |
+| Dettes | 956 000 000 | 956 000 000 |
+| › Charges financières diverses | 956 000 000 | 956 000 000 |
 | Total | 956 000 000 | 956 000 000 |
 <!-- /tableau -->
 

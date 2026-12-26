@@ -10980,7 +10980,8 @@ Une description détaillée des missions et des budgets de ces établissements e
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 158 078 457 158 078 457 | 158 078 457 158 078 457 |
+| Dépenses de fonctionnement | 158 078 457 | 158 078 457 |
+| › Subventions pour charges de service public | 158 078 457 | 158 078 457 |
 | Total | 158 078 457 | 158 078 457 |
 <!-- /tableau -->
 
@@ -12759,7 +12760,8 @@ Ces moyens se répartissent principalement en :
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 354 800 901 354 800 901 | 354 800 901 354 800 901 |
+| Dépenses d'intervention | 354 800 901 | 354 800 901 |
+| › Transferts aux autres collectivités | 354 800 901 | 354 800 901 |
 | Total | 354 800 901 | 354 800 901 |
 <!-- /tableau -->
 

@@ -744,7 +744,8 @@ Le montant des autorisations d’engagement (AE) et des crédits de paiement (CP
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 100 000 000 100 000 000 | 100 000 000 100 000 000 |
+| Dépenses d'opérations financières | 100 000 000 | 100 000 000 |
+| › Prêts et avances | 100 000 000 | 100 000 000 |
 | Total | 100 000 000 | 100 000 000 |
 <!-- /tableau -->
 

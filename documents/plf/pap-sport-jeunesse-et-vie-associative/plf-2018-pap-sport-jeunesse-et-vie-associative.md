@@ -3295,7 +3295,8 @@ Le service civique est valorisé dans le parcours du jeune par la remise d’une
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 447 639 627 447 639 627 | 447 639 627 447 639 627 |
+| Dépenses de fonctionnement | 447 639 627 | 447 639 627 |
+| › Subventions pour charges de service public | 447 639 627 | 447 639 627 |
 | Total | 447 639 627 | 447 639 627 |
 <!-- /tableau -->
 

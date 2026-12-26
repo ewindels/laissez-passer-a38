@@ -781,7 +781,8 @@ Avances sur le montant des impositions revenant aux régions, départements, com
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 102 727 800 351 102 727 800 351 | 102 727 800 351 102 727 800 351 |
+| Dépenses d'opérations financières | 102 727 800 351 | 102 727 800 351 |
+| › Prêts et avances | 102 727 800 351 | 102 727 800 351 |
 | Total | 102 727 800 351 | 102 727 800 351 |
 <!-- /tableau -->
 
@@ -840,7 +841,8 @@ Avances aux départements sur les frais de gestion de la taxe foncière sur les 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 970 009 914 970 009 914 | 970 009 914 970 009 914 |
+| Dépenses d'opérations financières | 970 009 914 | 970 009 914 |
+| › Prêts et avances | 970 009 914 | 970 009 914 |
 | Total | 970 009 914 | 970 009 914 |
 <!-- /tableau -->
 

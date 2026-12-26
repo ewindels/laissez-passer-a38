@@ -2728,7 +2728,8 @@ En ce qui concerne les moyens de fonctionnement courant des services judiciaires
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 426 948 121 426 948 121 | 426 948 121 426 948 121 |
+| Dépenses de fonctionnement | 426 948 121 | 426 948 121 |
+| › Dépenses de fonctionnement autres que celles de personnel | 426 948 121 | 426 948 121 |
 | Total | 426 948 121 | 426 948 121 |
 <!-- /tableau -->
 

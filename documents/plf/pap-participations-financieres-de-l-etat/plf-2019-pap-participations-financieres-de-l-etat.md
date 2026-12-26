@@ -895,7 +895,8 @@ Les opérations pouvant donner lieu à de tels frais ou commissions sont :
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 200 000 000 200 000 000 | 200 000 000 200 000 000 |
+| Dépenses de fonctionnement | 200 000 000 | 200 000 000 |
+| › Dépenses de fonctionnement autres que celles de personnel | 200 000 000 | 200 000 000 |
 | Total | 200 000 000 | 200 000 000 |
 <!-- /tableau -->
 

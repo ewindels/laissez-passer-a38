@@ -1673,7 +1673,8 @@ L’action 25 finance aussi des actions relatives à la réglementation et la s�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux autres collectivités | 918 354 327 918 354 327 | 918 354 327 918 354 327 |
+| Dépenses d’intervention | 918 354 327 | 918 354 327 |
+| › Transferts aux autres collectivités | 918 354 327 | 918 354 327 |
 | Total | 918 354 327 | 918 354 327 |
 <!-- /tableau -->
 

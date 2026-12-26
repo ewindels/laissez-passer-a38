@@ -2256,7 +2256,8 @@ L’établissement public Voies navigables de France (VNF) est en charge de l’
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 251 415 663 251 415 663 | 251 415 663 251 415 663 |
+| Dépenses de fonctionnement | 251 415 663 | 251 415 663 |
+| › Subventions pour charges de service public | 251 415 663 | 251 415 663 |
 | Total | 251 415 663 | 251 415 663 |
 <!-- /tableau -->
 
@@ -7860,7 +7861,8 @@ L’action 11 du programme 159 « Expertise, information géographique et mété
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 201 406 683 201 406 683 | 201 406 683 201 406 683 |
+| Dépenses de fonctionnement | 201 406 683 | 201 406 683 |
+| › Subventions pour charges de service public | 201 406 683 | 201 406 683 |
 | Total | 201 406 683 | 201 406 683 |
 <!-- /tableau -->
 
@@ -10689,7 +10691,8 @@ Enfin, ce mode de financement permet une meilleure lisibilité du budget génér
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 603 247 558 603 247 558 | 603 247 558 603 247 558 |
+| Dépenses de fonctionnement | 603 247 558 | 603 247 558 |
+| › Subventions pour charges de service public | 603 247 558 | 603 247 558 |
 | Total | 603 247 558 | 603 247 558 |
 <!-- /tableau -->
 
@@ -12615,7 +12618,8 @@ La cogénération désigne le processus de production simultanée de chaleur et 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 725 871 151 725 871 151 | 725 871 151 725 871 151 |
+| Dépenses d'intervention | 725 871 151 | 725 871 151 |
+| › Transferts aux entreprises | 725 871 151 | 725 871 151 |
 | Total | 725 871 151 | 725 871 151 |
 <!-- /tableau -->
 

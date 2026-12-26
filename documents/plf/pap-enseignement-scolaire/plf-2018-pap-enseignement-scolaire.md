@@ -10951,7 +10951,8 @@ Les missions des établissements dont le programme 214 est chef de file sont les
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 156 668 611 156 668 611 | 156 668 611 156 668 611 |
+| Dépenses de fonctionnement | 156 668 611 | 156 668 611 |
+| › Subventions pour charges de service public | 156 668 611 | 156 668 611 |
 | Total | 156 668 611 | 156 668 611 |
 <!-- /tableau -->
 
@@ -13085,7 +13086,8 @@ Ces moyens se répartissent principalement en :
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 346 596 242 346 596 242 | 346 596 242 346 596 242 |
+| Dépenses d'intervention | 346 596 242 | 346 596 242 |
+| › Transferts aux autres collectivités | 346 596 242 | 346 596 242 |
 | Total | 346 596 242 | 346 596 242 |
 <!-- /tableau -->
 

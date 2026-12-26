@@ -923,7 +923,8 @@ Les engagements du régime de retraite de la RATP sont estimés à 54,47 milliar
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 736 202 666 736 202 666 | 736 202 666 736 202 666 |
+| Dépenses d'intervention | 736 202 666 | 736 202 666 |
+| › Transferts aux autres collectivités | 736 202 666 | 736 202 666 |
 | Total | 736 202 666 | 736 202 666 |
 <!-- /tableau -->
 
@@ -2158,7 +2159,8 @@ La gestion opérationnelle du régime de retraite de la SEITA est confiée à l�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 146 914 555 146 914 555 | 146 914 555 146 914 555 |
+| Dépenses d'intervention | 146 914 555 | 146 914 555 |
+| › Transferts aux autres collectivités | 146 914 555 | 146 914 555 |
 | Total | 146 914 555 | 146 914 555 |
 <!-- /tableau -->
 

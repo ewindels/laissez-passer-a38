@@ -1302,7 +1302,8 @@ pr mémoire
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 283 330 563 283 330 563 | 283 330 563 283 330 563 |
+| Dépenses d'opérations financières | 283 330 563 | 283 330 563 |
+| › Prêts et avances | 283 330 563 | 283 330 563 |
 | Total | 283 330 563 | 283 330 563 |
 <!-- /tableau -->
 
@@ -1828,7 +1829,8 @@ N.B. : le rappel du plan d’affaires du COM 2015-2019 pour l’année 2019, pr�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 604 707 670 604 707 670 | 604 707 670 604 707 670 |
+| Dépenses d'opérations financières | 604 707 670 | 604 707 670 |
+| › Prêts et avances | 604 707 670 | 604 707 670 |
 | Total | 604 707 670 | 604 707 670 |
 <!-- /tableau -->
 
@@ -2439,7 +2441,8 @@ Au regard des objectifs de la politique d’influence française et du contexte 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 261 529 150 261 529 150 | 261 529 150 261 529 150 |
+| Dépenses d'opérations financières | 261 529 150 | 261 529 150 |
+| › Prêts et avances | 261 529 150 | 261 529 150 |
 | Total | 261 529 150 | 261 529 150 |
 <!-- /tableau -->
 

@@ -731,7 +731,8 @@ Ainsi qu’exposé dans la présentation stratégique du présent programme, les
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 346 600 000 346 600 000 | 346 600 000 346 600 000 |
+| Dépenses d'opérations financières | 346 600 000 | 346 600 000 |
+| › Prêts et avances | 346 600 000 | 346 600 000 |
 | Total | 346 600 000 | 346 600 000 |
 <!-- /tableau -->
 
@@ -949,7 +950,8 @@ Le BACEA perçoit essentiellement en recettes des redevances de navigation aéri
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 102 602 000 102 602 000 | 102 602 000 102 602 000 |
+| Dépenses d'opérations financières | 102 602 000 | 102 602 000 |
+| › Prêts et avances | 102 602 000 | 102 602 000 |
 | Total | 102 602 000 | 102 602 000 |
 <!-- /tableau -->
 

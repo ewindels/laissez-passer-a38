@@ -2204,7 +2204,8 @@ Le programme n° 129 : « Coordination du travail gouvernemental », placé sous
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 709 300 000 709 300 000 | 709 300 000 709 300 000 |
+| Dépenses d'intervention | 709 300 000 | 709 300 000 |
+| › Transferts aux ménages | 709 300 000 | 709 300 000 |
 | Total | 709 300 000 | 709 300 000 |
 <!-- /tableau -->
 
@@ -2246,7 +2247,8 @@ Le montant inscrit en dépenses de fonctionnement (0,1 M€) correspond aux int�
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 100 000 100 000 | 100 000 100 000 |
-| Dépenses d'intervention Transferts aux ménages | 965 200 000 965 200 000 | 965 200 000 965 200 000 |
+| Dépenses d'intervention | 965 200 000 | 965 200 000 |
+| › Transferts aux ménages | 965 200 000 | 965 200 000 |
 | Total | 965 300 000 | 965 300 000 |
 <!-- /tableau -->
 

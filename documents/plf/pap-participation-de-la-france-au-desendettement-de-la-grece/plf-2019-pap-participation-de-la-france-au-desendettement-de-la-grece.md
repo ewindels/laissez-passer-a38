@@ -413,7 +413,8 @@ L’action 02 de ce programme concerne la mise en œuvre de l’accord de l’Eu
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 118 000 000 118 000 000 | 118 000 000 118 000 000 |
+| Dépenses d'intervention | 118 000 000 | 118 000 000 |
+| › Transferts aux autres collectivités | 118 000 000 | 118 000 000 |
 | Total | 118 000 000 | 118 000 000 |
 <!-- /tableau -->
 

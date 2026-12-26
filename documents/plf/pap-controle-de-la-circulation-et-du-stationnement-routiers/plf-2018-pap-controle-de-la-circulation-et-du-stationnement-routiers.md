@@ -1851,7 +1851,8 @@ ACTION N° 01 100,0 % Contribution à l'équipement des collectivités territori
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 516 557 675 516 557 675 | 516 557 675 516 557 675 |
+| Dépenses d'intervention | 516 557 675 | 516 557 675 |
+| › Transferts aux collectivités territoriales | 516 557 675 | 516 557 675 |
 | Total | 516 557 675 | 516 557 675 |
 <!-- /tableau -->
 
@@ -2047,7 +2048,8 @@ Désendettement de l'État
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 486 570 013 486 570 013 | 486 570 013 486 570 013 |
+| Dépenses de fonctionnement | 486 570 013 | 486 570 013 |
+| › Dépenses de fonctionnement autres que celles de personnel | 486 570 013 | 486 570 013 |
 | Total | 486 570 013 | 486 570 013 |
 <!-- /tableau -->
 

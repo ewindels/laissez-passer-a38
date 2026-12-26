@@ -766,7 +766,8 @@ Dotation générale de décentralisation des communes
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 130 308 258 130 308 258 | 130 308 258 130 308 258 |
+| Dépenses d'intervention | 130 308 258 | 130 308 258 |
+| › Transferts aux collectivités territoriales | 130 308 258 | 130 308 258 |
 | Total | 130 308 258 | 130 308 258 |
 <!-- /tableau -->
 
@@ -809,7 +810,8 @@ Soutien aux projets des départements et des régions
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 211 855 969 211 855 969 | 461 855 969 461 855 969 |
+| Dépenses d'intervention | 211 855 969 | 461 855 969 |
+| › Transferts aux collectivités territoriales | 211 855 969 | 461 855 969 |
 | Total | 211 855 969 | 461 855 969 |
 <!-- /tableau -->
 
@@ -843,7 +845,8 @@ Dotation générale de décentralisation des départements
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 265 337 672 265 337 672 | 265 337 672 265 337 672 |
+| Dépenses d'intervention | 265 337 672 | 265 337 672 |
+| › Transferts aux collectivités territoriales | 265 337 672 | 265 337 672 |
 | Total | 265 337 672 | 265 337 672 |
 <!-- /tableau -->
 
@@ -876,7 +879,8 @@ Dotation générale de décentralisation des régions
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 908 104 567 908 104 567 | 908 104 567 908 104 567 |
+| Dépenses d'intervention | 908 104 567 | 908 104 567 |
+| › Transferts aux collectivités territoriales | 908 104 567 | 908 104 567 |
 | Total | 908 104 567 | 908 104 567 |
 <!-- /tableau -->
 
@@ -917,7 +921,8 @@ Dotation générale de décentralisation concours particuliers
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 227 575 588 227 575 588 | 227 575 588 227 575 588 |
+| Dépenses d'intervention | 227 575 588 | 227 575 588 |
+| › Transferts aux collectivités territoriales | 227 575 588 | 227 575 588 |
 | Total | 227 575 588 | 227 575 588 |
 <!-- /tableau -->
 
@@ -1338,7 +1343,8 @@ Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Mart
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 140 208 046 140 208 046 | 140 208 046 140 208 046 |
+| Dépenses d'intervention | 140 208 046 | 140 208 046 |
+| › Transferts aux collectivités territoriales | 140 208 046 | 140 208 046 |
 | Total | 140 208 046 | 140 208 046 |
 <!-- /tableau -->
 
