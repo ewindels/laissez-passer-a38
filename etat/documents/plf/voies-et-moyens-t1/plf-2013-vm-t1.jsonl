@@ -32,4 +32,5 @@
 {"controle": "hors-vocabulaire", "tableau": "p054-t212", "tag": "composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
 {"controle": "montant-en-double", "tableau": "p123-t187"}
 {"controle": "nombres-isoles", "page": 72}
+{"controle": "plusieurs-montants", "tableau": "p072-t172"}
 {"controle": "plusieurs-montants", "tableau": "p123-t187"}

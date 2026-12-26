@@ -6,3 +6,6 @@
 {"controle": "montant-en-double", "tableau": "p030-t741"}
 {"controle": "montant-en-double", "tableau": "p032-t156"}
 {"controle": "montant-en-double", "tableau": "p045-t638"}
+{"controle": "plusieurs-montants", "tableau": "p050-t564"}
+{"controle": "sommaire-en-tableau", "tableau": "p013-t409"}
+{"controle": "sommaire-en-tableau", "tableau": "p035-t409"}
