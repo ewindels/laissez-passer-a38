@@ -2465,14 +2465,15 @@ Encadré 1 ● Présentation des principales contributions et taxes - Les prél�
 <!-- tableau id=p055-t090 pages=55 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2015 % | 2016 % | 2017 (p) % | 2018 (p) % |
-| › Prélèvements sociaux sur les revenus du capital (hors CSG et yc "préciput") Forfait social | 9 172 1,2 5 020 1,8 | 8 451 - 7,9 5 246 4,5 | 8 679 2,7 5 406 3,1 | 8 900 2,6 5 576 3,1 |
-| ›› Taxes Tabac | 11 751 1,6 | 11 547 - 1,7 | 11 794 2,1 | 11 794 - |
-| › Taxe sur les salaires | 13 165 0,4 | 13 515 2,7 | 13 896 2,8 | 14 235 2,4 |
-| ›› Contribution sociale de solidarité des sociétés (yc additionelle et supplémentaire) | 4 639 - 28,5 | 3 552 - 23,4 | 4 097 15,4 | 3 719 - 9,2 |
-| › TSCA automobile - TSCA maladie - TSA TVA nette (fraction affectée à la Sécurité Sociale) | 5 541 2,4 11 174 - 10,0 | 5 756 3,9 11 694 4,7 | 5 975 3,8 11 379 - 2,7 | 6 139 2,7 11 747 3,2 |
+|  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Prélèvements sociaux sur les revenus du capital (hors CSG et yc "préciput") | 9 172 | 1,2 | 8 451 | -7,9 | 8 679 | 2,7 | 8 900 | 2,6 |
+| Forfait social | 5 020 | 1,8 | 5 246 | 4,5 | 5 406 | 3,1 | 5 576 | 3,1 |
+| Taxes Tabac | 11 751 | 1,6 | 11 547 | -1,7 | 11 794 | 2,1 | 11 794 | - |
+| Taxe sur les salaires | 13 165 | 0,4 | 13 515 | 2,7 | 13 896 | 2,8 | 14 235 | 2,4 |
+| Contribution sociale de solidarité des sociétés (yc additionelle et supplémentaire) | 4 639 | -28,5 | 3 552 | -23,4 | 4 097 | 15,4 | 3 719 | -9,2 |
+| TSCA automobile - TSCA maladie - TSA | 5 541 | 2,4 | 5 756 | 3,9 | 5 975 | 3,8 | 6 139 | 2,7 |
+| TVA nette (fraction affectée à la Sécurité Sociale) | 11 174 | -10,0 | 11 694 | 4,7 | 11 379 | -2,7 | 11 747 | 3,2 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A

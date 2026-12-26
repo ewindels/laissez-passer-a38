@@ -2450,11 +2450,35 @@ Par ailleurs, la hausse de la fiscalité sur les tabacs représenterait un surpl
 <!-- tableau id=p051-t090 pages=51 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2016 % | 2017 % | 2018 (p) % | 2019 (p) % |
-| › Contribution sociales et recettes fiscales brutes - Tous affectataires | 71 272 -1,3 | 72 354 1,5 | 61 734 -14,7 | 79 680 29,1 |
-| › Taxe sur les salaires* TVA nette Taxes tabacs Prélèvement social et de solidarité sur le capital Forfait social Taxes alcools, boissons non alcoolisées Contribution sociale de solidarité des sociétés (yc additionelle et supplémentaire) Contribution solidarité autonomie (CSA) sur les revenus d'activité Contribution tarifaire d'acheminement Taxe de solidarité additionnelle (TSA) Taxes médicaments TSCA automobile Contribution add. de solidarité autonomie (CASA) sur les revenus de remplacement Taxe sur les véhicules de société (ART 1010 CGI) Contributions sur avantages de retraite et de préretraite Contribution add. au prélèvement social (CAPS) sur les revenus du capital Prélèvements sur stock-options et attributions gratuites d'actions Contribution sur les jeux et paris Taxes sur les produits alimentaires Contribution des OC au financement forfaitaire des médecins traitants Droits de plaidorie Redevance au titre de l'utilisation des fréquences (licence UMTS) Préciput - assurance vie Redevance sur les hydrocarbures Autres contributions, impôts et taxes Recettes fiscales en compensation de la fusion AG/CICE | 13 515 2,7 11 694 6,1 11 547 -1,7 8 077 2,0 5 246 4,5 4 468 0,6 3 552 -23,4 1 920 1,6 1 436 0,4 4 736 6,7 1 024 -0,5 1 021 -7,3 742 2,9 542 -10,2 425 0,2 373 6,0 213 --232 5,3 194 2,8 148 2,5 79 -8,9 30 -19,6 -5 --2 -18,1 64 ++ 0 - | 13 531 0,1 10 327 -11,7 11 868 2,8 8 559 6,0 5 496 4,8 4 510 1,0 3 562 0,3 1 976 3,0 1 435 -0,1 4 810 1,6 984 -3,9 1 010 -1,0 744 0,3 798 47,2 397 -6,5 394 5,6 294 37,9 241 3,8 200 2,9 146 -1,2 86 9,0 27 -10,5 0 ++ 1 -21,0 957 ++ 0 - | 14 315 5,8 582 --12 507 5,4 6 228 -27,2 5 793 5,4 4 588 1,7 3 750 5,3 2 041 3,3 1 450 1,0 4 858 1,0 1 008 2,5 1 033 2,2 767 3,1 697 -12,7 361 -9,2 415 5,2 446 ++ 282 17,0 200 0,1 246 ++ 89 3,2 26 -1,5 0 - 1 -8,5 52 --0 - | 14 724 2,9 603 3,6 12 810 2,4 6 159 -1,1 6 001 3,6 4 685 2,1 3 844 2,5 2 107 3,3 1 493 3,0 4 955 2,0 1 029 2,1 1 065 3,1 794 3,6 662 -5,0 368 1,9 411 -1,1 456 2,4 312 10,7 200 0,0 246 0,0 92 3,1 26 0,0 0 - 1 -6,2 52 0,0 16 585 - |
+|  | 2016 | % | 2017 | % | 2018 (p) | % | 2019 (p) | % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contribution sociales et recettes fiscales brutes - Tous affectataires | 71 272 | -1,3 | 72 354 | 1,5 | 61 734 | -14,7 | 79 680 | 29,1 |
+| Taxe sur les salaires* | 13 515 | 2,7 | 13 531 | 0,1 | 14 315 | 5,8 | 14 724 | 2,9 |
+| TVA nette | 11 694 | 6,1 | 10 327 | -11,7 | 582 | -- | 603 | 3,6 |
+| Taxes tabacs | 11 547 | -1,7 | 11 868 | 2,8 | 12 507 | 5,4 | 12 810 | 2,4 |
+| Prélèvement social et de solidarité sur le capital | 8 077 | 2,0 | 8 559 | 6,0 | 6 228 | -27,2 | 6 159 | -1,1 |
+| Forfait social | 5 246 | 4,5 | 5 496 | 4,8 | 5 793 | 5,4 | 6 001 | 3,6 |
+| Taxes alcools, boissons non alcoolisées | 4 468 | 0,6 | 4 510 | 1,0 | 4 588 | 1,7 | 4 685 | 2,1 |
+| Contribution sociale de solidarité des sociétés (yc additionelle et supplémentaire) | 3 552 | -23,4 | 3 562 | 0,3 | 3 750 | 5,3 | 3 844 | 2,5 |
+| Contribution solidarité autonomie (CSA) sur les revenus d'activité | 1 920 | 1,6 | 1 976 | 3,0 | 2 041 | 3,3 | 2 107 | 3,3 |
+| Contribution tarifaire d'acheminement | 1 436 | 0,4 | 1 435 | -0,1 | 1 450 | 1,0 | 1 493 | 3,0 |
+| Taxe de solidarité additionnelle (TSA) | 4 736 | 6,7 | 4 810 | 1,6 | 4 858 | 1,0 | 4 955 | 2,0 |
+| Taxes médicaments | 1 024 | -0,5 | 984 | -3,9 | 1 008 | 2,5 | 1 029 | 2,1 |
+| TSCA automobile | 1 021 | -7,3 | 1 010 | -1,0 | 1 033 | 2,2 | 1 065 | 3,1 |
+| Contribution add. de solidarité autonomie (CASA) sur les revenus de remplacement | 742 | 2,9 | 744 | 0,3 | 767 | 3,1 | 794 | 3,6 |
+| Taxe sur les véhicules de société (ART 1010 CGI) | 542 | -10,2 | 798 | 47,2 | 697 | -12,7 | 662 | -5,0 |
+| Contributions sur avantages de retraite et de préretraite | 425 | 0,2 | 397 | -6,5 | 361 | -9,2 | 368 | 1,9 |
+| Contribution add. au prélèvement social (CAPS) sur les revenus du capital | 373 | 6,0 | 394 | 5,6 | 415 | 5,2 | 411 | -1,1 |
+| Prélèvements sur stock-options et attributions gratuites d'actions | 213 | -- | 294 | 37,9 | 446 | \++ | 456 | 2,4 |
+| Contribution sur les jeux et paris | 232 | 5,3 | 241 | 3,8 | 282 | 17,0 | 312 | 10,7 |
+| Taxes sur les produits alimentaires | 194 | 2,8 | 200 | 2,9 | 200 | 0,1 | 200 | 0,0 |
+| Contribution des OC au financement forfaitaire des médecins traitants | 148 | 2,5 | 146 | -1,2 | 246 | \++ | 246 | 0,0 |
+| Droits de plaidorie | 79 | -8,9 | 86 | 9,0 | 89 | 3,2 | 92 | 3,1 |
+| Redevance au titre de l'utilisation des fréquences (licence UMTS) | 30 | -19,6 | 27 | -10,5 | 26 | -1,5 | 26 | 0,0 |
+| Préciput - assurance vie | -5 | -- | 0 | \++ | 0 | - | 0 | - |
+| Redevance sur les hydrocarbures | 2 | -18,1 | 1 | -21,0 | 1 | -8,5 | 1 | -6,2 |
+| Autres contributions, impôts et taxes | 64 | \++ | 957 | \++ | 52 | -- | 52 | 0,0 |
+| Recettes fiscales en compensation de la fusion AG/CICE | 0 | - | 0 | - | 0 | - | 16 585 | - |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A
