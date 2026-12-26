@@ -29,7 +29,7 @@ errata: []
 
 ### Tome II L’organisation, les missions, le suivi des recommandations
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2017 – février 2017 -->
@@ -82,7 +82,7 @@ errata: []
 - Annexes — p. 509
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2017 – février 2017 -->
@@ -472,7 +472,7 @@ Les principales recommandations de ces revues par les pairs ont été mises en �
 
 Une mission du Tribunal de Contas réalisera en 2017 un suivi des recommandations de la « revue par les pairs » que cette institution supérieure de contrôle avait conduite en 2012.
 
-
+⁂
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -1221,15 +1221,15 @@ Le redressement budgétaire d’une commune qui consacre plus de 60 % de ses rec
 
 Une gestion est considérée comme performante si elle est conforme aux principes d’efficacité, d’efficience et d’économie. Pour l’apprécier, le contrôle de la gestion doit répondre aux questions suivantes :
 
- les résultats obtenus sont-ils conformes aux objectifs fixés ? (principe
+• les résultats obtenus sont-ils conformes aux objectifs fixés ? (principe
 
 d’efficacité) ;
 
- les résultats obtenus sont-ils proportionnés aux ressources mobilisées ?
+• les résultats obtenus sont-ils proportionnés aux ressources mobilisées ?
 
 (principe d’efficience) ;
 
- les ressources mobilisées sont-elles les moins consommatrices possibles
+• les ressources mobilisées sont-elles les moins consommatrices possibles
 
 des deniers publics ? (principe d’économie).
 
@@ -1745,7 +1745,7 @@ Les rapports issus de demandes du Parlement sont systématiquement présentés d
 <!-- entete-page: 88 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2017 – février 2017 -->
 
-
+⁂
 
 La collaboration entre la Cour et le Parlement s’est fortement intensifiée ces dernières années, notamment en application des dispositions de la LOLF et dans le prolongement de la révision constitutionnelle de 2008.
 
@@ -1996,7 +1996,7 @@ Il sera rendu compte régulièrement du déroulement de ces travaux par la Cour 
 
 LES MISSIONS 101
 
-
+⁂
 
 Nouveauté instaurée par la LOLF qui lui imposait de développer un nouveau métier, de nature très différente de ses anciennes missions de juger et contrôler, la certification des comptes de l’État et du régime général de sécurité sociale est une mission dont la Cour a su se servir pour contribuer à la modernisation de la gestion publique.
 
@@ -3143,7 +3143,7 @@ Dans son rapport consacré aux finances publiques locales de 2014124, la Cour a 
 
 Cette recommandation fait l’objet d’un refus de mise en œuvre au motif que la contribution des collectivités est le résultat d’un consensus au sein du Comité des finances locales et que le Gouvernement ne souhaite pas « ouvrir à nouveau le débat ».
 
-
+⁂
 
 Par l’absence ou le refus de mise en œuvre des recommandations de la Cour, les administrations renoncent, souvent, à la réalisation d’économies dont sont porteuses ces recommandations.
 
@@ -3964,15 +3964,15 @@ L’ACCUEIL ET L’ACCOMPAGNEMENT DES GENS DU VOYAGE : DES PROGRÈS LENTS ET IN�
 
 211
 
- le taux de réalisation est particulièrement faible en Île-de-France où il
+• le taux de réalisation est particulièrement faible en Île-de-France où il
 
 reste 3 104 places à créer sur les 5 471 envisagées, en Provence-Alpes-Côte d’Azur, où il manque 1 724 places sur 2 774, et en Nord – Pas-de-Calais, où 936 places sont manquantes sur 2 498 ;
 
- 17 départements seulement, tous situés en dehors de ces trois
+• 17 départements seulement, tous situés en dehors de ces trois
 
 régions, ont totalement rempli leurs obligations ;
 
- enfin, au-delà de ce constat quantitatif, une analyse plus qualitative
+• enfin, au-delà de ce constat quantitatif, une analyse plus qualitative
 
 est nécessaire : de nombreuses aires sont en effet peu fréquentées, en raison d’une implantation géographique inadaptée.
 
@@ -4048,11 +4048,11 @@ L’ACCUEIL ET L’ACCOMPAGNEMENT DES GENS DU VOYAGE : DES PROGRÈS LENTS ET IN�
 
 En revanche, une enquête nationale lancée par la DGESCO auprès des CASNAV indique que ses directives sont appliquées de façon hétérogène, comme le montrent deux indicateurs significatifs :
 
- 13 % seulement des académies confirment un déploiement total des
+• 13 % seulement des académies confirment un déploiement total des
 
 médiateurs scolaires prévus pour la scolarisation des enfants du voyage, 53 % font état d’un déploiement partiel, et 33 % d’aucune mise en place ;
 
- 29 % des académies ont déployé totalement des outils de suivi de la
+• 29 % des académies ont déployé totalement des outils de suivi de la
 
 scolarité, particulièrement nécessaires pour acquérir une approche complète de la scolarisation en itinérance, 46 % les utilisent partiellement, et 25 % ne les utilisent pas.
 
@@ -4905,7 +4905,7 @@ Ainsi, bien que certaines évolutions soulignées par la Cour soient nécessaire
 
 Je souhaite souligner que, bien qu'il soit trop tôt pour en mesurer quantitativement les gains, la mise en œuvre de la réforme portuaire présente d'ores et déjà des évolutions très positives pour l'attractivité et la compétitivité de nos ports.
 
-######  Les principes de la réforme portuaire de 2008 sont pleinement appliqués et constituent un socle solide pour le développement du système portuaire français.
+###### • Les principes de la réforme portuaire de 2008 sont pleinement appliqués et constituent un socle solide pour le développement du système portuaire français.
 
 J'estime que la réforme portuaire est, aujourd'hui, pleinement effective. En effet, les activités de manutention des grands ports maritimes français sont désormais assurées par des entreprises privées ce qui a permis un profond changement de modèle avec l'affirmation de ports aménageurs et gestionnaires de leur domaine. De plus, la gouvernance renouvelée permet une plus grande efficience, l'image des ports français – bien qu'impactée par les mouvements sociaux de 2016 – s'est, à juste titre, fortement améliorée et la coordination interportuaire se développe de manière très positive, notamment sur l'axe Seine et, plus récemment sur les axes Nord et Rhône-Saône.
 
@@ -4936,7 +4936,7 @@ S'agissant enfin du transfert des personnels de conduite d'engins et de maintena
 
 Enfin, l'analyse de la Cour, consistant à considérer que le commandement unifié n'est effectif que dans les cas de transferts, semble excessive. En effet, d'un point de vue opérationnel, les personnels détachés sont bien placés sous l'autorité hiérarchique des entreprises de manutention. Il en résulte bien l'unification du commandement des activités de manutention, d'exploitation et de maintenance des outillages.
 
-######  La performance et la compétitivité des ports français ne peuvent se mesurer aux seuls trafics
+###### • La performance et la compétitivité des ports français ne peuvent se mesurer aux seuls trafics
 
 Je ne partage pas l'analyse de la Cour qui conclut à la non-atteinte des objectifs de performance et de compétitivité fixés par la loi de 2008, sur la base de la seule lecture des trafics.
 
@@ -4955,7 +4955,7 @@ En outre, bien que la Cour semble en douter, je confirme que la chute des trafic
 
 Il n'en demeure pas moins que la baisse des trafics pétroliers met en exergue la nécessité de faire évoluer le modèle économique des grands ports maritimes, notamment en poursuivant la mise en œuvre de nouveaux relais de croissance et en développant la connexion avec l'hinterland.
 
-######  Le développement de la desserte terrestre des ports et la poursuite d'une stratégie de valorisation de leur domaine sont essentiels à la compétitivité des ports
+###### • Le développement de la desserte terrestre des ports et la poursuite d'une stratégie de valorisation de leur domaine sont essentiels à la compétitivité des ports
 
 Je partage totalement les observations de la Cour quant à l'amélioration des dessertes des ports ainsi qu'à la valorisation de leur domaine, qui constituent deux leviers essentiels du renforcement de la compétitivité des GPM.
 
@@ -6407,7 +6407,7 @@ In uno scenario come quello appena descritto, il ruolo dei due Governi risulta f
 
 Per concludere, sottolineo come l’orizzonte temporale di questa fase debba essere adeguato agli investimenti richiesti e come il consolidamento della collaborazione tra i due gruppi transalpini nel nuovo progetto e nell’Autostrada Ferroviaria Alpina risulti di fondamentale importanza per il raggiungimento degli sfidanti obiettivi, finalizzati a rendere sostenibile il sistema Ferroviario alpino come alternativa al trasporto su gomma, anche in assenza di forme di tassazione dell’autotrasporto di tipo svizzero.
 
-
+⁂
 
 (Traduction de la réponse en langue française)
 
@@ -8489,15 +8489,15 @@ La « réponse » de la CAVOM sera limitée, puisque le rapport de la Cour porte
 
 Cinq thèmes seront abordés :
 
- la fusion recommandée des caisses du Groupe Berri ;
+• la fusion recommandée des caisses du Groupe Berri ;
 
- la notion de « taille critique » ;
+• la notion de « taille critique » ;
 
- les coûts informatiques ;
+• les coûts informatiques ;
 
- le périmètre de la CIPAV ;
+• le périmètre de la CIPAV ;
 
- la gestion des réserves.
+• la gestion des réserves.
 
 ###### 1) La fusion recommandée des caisses du Groupe Berri
 
@@ -9585,17 +9585,17 @@ L’évolution de l’effectif de personnel non médical a été de :
 
 39,5 postes :
 
- filière administrative : + 4 (AMA) ;
+• filière administrative : + 4 (AMA) ;
 
- filière personnels de soins : + 24,5 ;
+• filière personnels de soins : + 24,5 ;
 
- sages-femmes : + 4 (mise en sécurité de la maternité de niveau 2B) ;
+• sages-femmes : + 4 (mise en sécurité de la maternité de niveau 2B) ;
 
- filière technique : + 5 (personnels de sécurité H24) ;
+• filière technique : + 5 (personnels de sécurité H24) ;
 
- filière médicotechnique : + 1,5 ;
+• filière médicotechnique : + 1,5 ;
 
- filière rééducation : + 0,5.
+• filière rééducation : + 0,5.
 
 On observe aussi qu’en 2014, 13 postes ont été créés en sortie de conflit social, 4,5 postes pour la création d’une unité EVC et 12 postes pour des raisons liées à la sécurité.
 
@@ -9622,11 +9622,11 @@ La CRC a dénoncé dans son rapport « des libéralités indues accordées au pe
 
 Une étude réalisée par la direction de la recherche, des études, de l’évaluation et des statistiques (DREES) en octobre 2003, montrait sur un échantillon de centres hospitaliers non CHU et non hôpitaux locaux :
 
- une variation sensible des jours travaillés : entre 204 et 209 pour les
+• une variation sensible des jours travaillés : entre 204 et 209 pour les
 
 agents en repos fixe, entre 198 et 207 pour les personnels en repos variable avec 20 dimanches et fériés travaillés au plus, entre 196 et 205 pour les personnels en repos variable avec plus de 20 dimanches et fériés travaillés, entre 150 et 154 pour les personnels de nuit ;
 
- une variation importante des heures travaillées : entre 1 547 et 1 568
+• une variation importante des heures travaillées : entre 1 547 et 1 568
 
 pour les personnels en repos fixe, entre 1502 et 1554 pour les personnels en repos variable avec 20 dimanches et fériés travaillés au plus, entre 1 486 et 1 540 pour les personnels en repos variable avec plus de 20 dimanches et fériés travaillés, entre 1 500 et 1 540 pour les personnels de nuit.
 
@@ -9636,7 +9636,7 @@ Pour 2015 les données suivantes du CHB peuvent être mises en regard avec les d
 
 On observe qu’en termes de nombre de jours travaillés, le CHB se situe, hors l’effet du lundi de Pentecôte conservé férié dans un territoire marqué par une culture chrétienne forte, par rapport à l’échantillon :
 
- avec 204 jours et 1 550 heures travaillés, dans la fourchette basse pour
+• avec 204 jours et 1 550 heures travaillés, dans la fourchette basse pour
 
 les personnels en repos fixe ;
 
@@ -9644,15 +9644,15 @@ les personnels en repos fixe ;
 <!-- entete-page: 506 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2017 – février 2017 -->
 
- avec 202 jours et 1 535 heures travaillés, dans la fourchette moyenne
+• avec 202 jours et 1 535 heures travaillés, dans la fourchette moyenne
 
 pour les personnels en repos variable avec 20 dimanches et fériés au plus ;
 
- avec 200 jours et 1 520 heures travaillés, dans la fourchette moyenne
+• avec 200 jours et 1 520 heures travaillés, dans la fourchette moyenne
 
 pour les personnels en repos variable avec 20 dimanches et fériés au plus ;
 
- avec 143 jours et 1 430 heures travaillés, dans une fourchette plus basse
+• avec 143 jours et 1 430 heures travaillés, dans une fourchette plus basse
 
 que l’échantillon pour les personnels de nuit du fait de 2 jours de repos compensateurs supplémentaires du fait que les équipes de nuit sont conduites à travailler plus de 20 dimanches et fériés par an.
 
@@ -9662,11 +9662,11 @@ L’accord local concernant la réduction du temps de travail encadre strictemen
 
 Les termes de l’accord local sur le temps de travail au CHB sont les suivants :
 
- temps de restauration, page 15-74 du guide relatif à l’accord : « Ce
+• temps de restauration, page 15-74 du guide relatif à l’accord : « Ce
 
 temps est considéré comme temps de travail effectif […] lorsque l’agent peut intervenir immédiatement et assurer son service » ;
 
- temps d’habillage et de déshabillage, page 16-74 du guide relatif à
+• temps d’habillage et de déshabillage, page 16-74 du guide relatif à
 
 l’accord : « Lorsque le port d’une tenue est rendu obligatoire par le chef d’établissement après avis du CHSCT, le temps d’habillage et de déshabillage est considéré comme du temps de travail ».
 

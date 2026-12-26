@@ -2360,13 +2360,13 @@ Résultats : la dette courante des organismes de sécurité sociale évolue en f
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde cumulé du régime général net des reprises de dette | -17,3 | 3,9 | -26,9 | 7,3 | -31,3 | 6,2 | -35,4 |  |
 | Solde cumulé du FSV net des reprises de dette | -3,8 | 3,8 | -2,7 | 2,7 | -3,7 | 3,8 | -2,8 | Solde |
-| Solde cumulé du régime des  net des exploitants agricoles reprises de dette | -2,2 | 0,0 | -2,8 | 0,0 | -3,1 | 0,0 | -3,3 | positif ou nul |
+| Solde cumulé du régime des ∗ net des exploitants agricoles reprises de dette | -2,2 | 0,0 | -2,8 | 0,0 | -3,1 | 0,0 | -3,3 | positif ou nul |
 | Total | -23,2 | 7,7 | -32,4 | 10,0 | -38,1 | 10,0 | -41,5 |  |
 <!-- /tableau -->
 
 Source : DSS. (p) : montant prévisionnel.
 
- La LFSS pour 2009 a intégré financièrement la branche maladie du régime des exploitants agricoles au régime général. Les soldes repris dans le tableau ci-dessus ne concernent que la branche vieillesse.
+∗ La LFSS pour 2009 a intégré financièrement la branche maladie du régime des exploitants agricoles au régime général. Les soldes repris dans le tableau ci-dessus ne concernent que la branche vieillesse.
 
 La LFSS pour 2012 a prévu la reprise par la CADES des déficits 2009 et 2010 de la branche vieillesse du régime des exploitants agricoles, pour un montant de 2,5 Md€. La CADES a ainsi versé cette somme à la Caisse centrale de la mutualité sociale agricole (CCMSA) en fin d’année 2011.
 
@@ -2975,9 +2975,9 @@ Ces résultats indiquent que les ressources transférées à la CADES à l’occ
 
 L’élargissement programmé par la LFSS pour 2014 du schéma de  reprise inscrit en LFSS pour 2011 n’aura pas pour effet de retarder la date d’extinction de la Caisse. En effet, cette réforme s’est faite à plafonds constants, ce qui signifie que
 
- comme précédemment
+− comme précédemment
 
- les transferts ne peuvent excéder 10 Md€/an et 62 Md€ sur la période. De ce fait, l’enveloppe des déficits repris reste inchangée dans les simulations réalisées par la CADES pour définir l’horizon d’extinction de la dette.
+− les transferts ne peuvent excéder 10 Md€/an et 62 Md€ sur la période. De ce fait, l’enveloppe des déficits repris reste inchangée dans les simulations réalisées par la CADES pour définir l’horizon d’extinction de la dette.
 
 Pour mémoire, la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale a autorisé la loi de financement de la sécurité sociale pour 2011, à titre dérogatoire, à porter un schéma de reprise de dette conduisant à l’allongement de quatre années, en prévision, de la date de fin de vie de la Caisse (cf. article 4 bis modifié de l’ordonnance n°96-50 du 24 janvier 1996). Cet aménagement à titre exceptionnel de la règle organique de non allongement s’était traduit par un report de la date prévisionnelle d’extinction de la CADES de 2021 à 2025. Le raccourcissement de cet horizon constaté dès la LFSS pour 2013 est le résultat cumulé de transferts de dette effectifs un peu inférieurs ex post aux montants limites financés par les lois de financement et de conditions de financement particulièrement favorables (c’est-à-dire de taux d’intérêt faibles) dans un contexte de bonne tenue des recettes de la Caisse malgré la crise économique.
 

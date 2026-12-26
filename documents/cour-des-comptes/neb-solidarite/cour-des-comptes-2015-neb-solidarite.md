@@ -120,7 +120,7 @@ Nombre de dépenses fiscales :
 
 ###### Principaux opérateurs :
 
- 26 Agences régionaux de santé (ARS)  Agence française de l’adoption (AFA)
+• 26 Agences régionaux de santé (ARS) • Agence française de l’adoption (AFA)
 
 Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 

@@ -4551,7 +4551,7 @@ Les dépenses réalisées en territoire d’outre-mer sont de même nature que c
 
 En termes d’investissement, il s’agit essentiellement :
 
- pour les AE : réhabilitation et rénovation de logements et de bâtiments en Guadeloupe, Guyane et à la Réunion ;  pour les CP : poursuite et finalisation de l’opération de réhabilitation des anciens bâtiments de la base aérienne BA 365 pour le transfert du siège de la direction à la Martinique.
+⇨ pour les AE : réhabilitation et rénovation de logements et de bâtiments en Guadeloupe, Guyane et à la Réunion ; ⇨ pour les CP : poursuite et finalisation de l’opération de réhabilitation des anciens bâtiments de la base aérienne BA 365 pour le transfert du siège de la direction à la Martinique.
 
 <!-- tableau id=p137-t451 pages=137 -->
 |  | Exécution 2017 › AE | Exécution 2017 › CP | 2018 › AE | 2018 › CP | PLF 2019 › AE | PLF 2019 › CP |

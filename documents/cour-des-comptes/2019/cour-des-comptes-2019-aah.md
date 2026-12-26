@@ -23,7 +23,7 @@ errata: []
 
 ###### Rapport public thématique
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
@@ -108,7 +108,7 @@ errata: []
 - Réponses des administrations et des organismes concernés — p. 179
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 7 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
@@ -204,11 +204,11 @@ Bien qu’ancienne, l’AAH connaît une croissance ininterrompue depuis sa cré
 
 Il existe en réalité deux AAH distinctes :
 
-l’AAH-1 pour les personnes dont l’incapacité reconnue est supérieure à
+•l’AAH-1 pour les personnes dont l’incapacité reconnue est supérieure à
 
 80 % (handicaps lourds), dont le nombre de bénéficiaires croît à peu près au même rythme que la croissance démographique ;
 
-l’AAH-2 pour les personnes dont l’incapacité est évaluée entre 50 % et
+•l’AAH-2 pour les personnes dont l’incapacité est évaluée entre 50 % et
 
 80 % et qui sont considérées comme éloignées de l’emploi : le nombre de ces allocataires augmente de près de 7 % par an depuis 2008.
 
@@ -391,15 +391,15 @@ Plusieurs études et rapports ont été consacrés à l’AAH, en tout ou partie
 
 La Cour des comptes a déjà consacré plusieurs publications à l’AAH depuis 2005, mais elle n’avait pas encore dressé un tableau d’ensemble de cette allocation.
 
-Dans le cadre des rapports annuels sur l’exécution du budget de l’État,
+•Dans le cadre des rapports annuels sur l’exécution du budget de l’État,
 
 la Cour a régulièrement critiqué la tendance marquée du gouvernement à sous-budgétiser les crédits destinés à l’AAH, à la limite de l’insincérité.
 
-Dans un rapport fondé sur l’article 58-2 de la LOLF destiné à la
+•Dans un rapport fondé sur l’article 58-2 de la LOLF destiné à la
 
 commission des finances du Sénat (« Évaluation des coûts de l’allocation aux adultes handicapés », octobre 2010), la Cour a relevé les coûts de l’AAH et mis en évidence son rythme de croissance très élevé, à la fois en nombre d’allocataires et en montant.
 
-La place de l’AAH au sein des minima sociaux et son évolution en
+•La place de l’AAH au sein des minima sociaux et son évolution en
 
 termes de nombre d’allocataires et de montants financés par l’État ont été abordées dans le cadre du référé de la Cour sur les minima sociaux adressé au Premier ministre en septembre 2015.
 
@@ -418,7 +418,7 @@ handicapées (MDPH). L’allocation d’éducation de l’enfant handicapé (AEE
 
 Le rapport est organisé en cinq chapitres, qui analysent successivement : la place de l’AAH dans les minima sociaux et les dispositifs de la politique du handicap ; l’évolution de la notion de handicap, en particulier depuis la loi du 11 février 2005 et le défi que pose sa définition pour la détermination de critères d’attribution objectifs ; les ambiguïtés associées à l’objectif de parcours vers l’emploi assigné à l’AAH ; le circuit de décision d’attribution ou de renouvellement de l’AAH ; les rôles respectifs de l’État, des départements et des associations dans ce mécanisme. En conclusion sont présentées des perspectives d’évolution et de réforme, à organisation inchangée ou dans le cadre des chantiers déjà ouverts par le gouvernement.
 
-
+•
 
 [^8]: 8 En annexe, sont présentés des éléments qui permettent de constater un accroissement important du nombre d’allocataires de l’AEEH, et donc d’anticiper un accroissement, décalé dans le temps, du nombre d’adultes susceptibles de percevoir l’AAH.
 
@@ -629,7 +629,7 @@ Au vu de ces différences marquées et durables, il est raisonnable de déduire 
 
 L’année 2008 a correspondu, pour l’AAH, à la première année d’application pleine et entière de la réforme de 2005, cumulée au début d’une phase de revalorisation de + 16 % au-delà de l’inflation sur la période 2008-2013, suite à un engagement pris pendant la campagne présidentielle du printemps 2007. Ces deux évolutions simultanées ont eu un effet sensible sur le nombre d’allocataires.
 
-Comme toute revalorisation, celle des années 2008-2013 a augmenté le
+•Comme toute revalorisation, celle des années 2008-2013 a augmenté le
 
 total des sommes versées aux allocataires déjà présents, mais elle a aussi rendu éligibles des ménages dont les ressources étaient jusqu’alors supérieures au plafond. De surcroît, en accentuant l’écart de montant avec le RSA, elle est susceptible d’avoir incité des personnes en situation de précarité à reconsidérer leur situation sous l’angle du handicap.
 
@@ -642,7 +642,7 @@ UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛME
 
 39
 
-Seconde évolution majeure, les modalités et critères d’attribution de
+•Seconde évolution majeure, les modalités et critères d’attribution de
 
 l’AAH-1 et de l’AAH-2 ont été réformés en application de la loi du 11 février 2005 : création des MDPH, mise en place des CDAPH, guide-barème, notion de restriction substantielle et durable dans l’accès à l’emploi.
 
@@ -731,11 +731,11 @@ Les dépenses d’AAH sont financées par le budget de l’État. Du fait des re
 
 Plusieurs éléments permettent de prendre la mesure de leur importance dans le budget de l’État :
 
-L’AAH représente, en 2018, 11 % des dépenses d’intervention de l’État
+•L’AAH représente, en 2018, 11 % des dépenses d’intervention de l’État
 
 (90,2 Md€), c’est-à-dire de l’ensemble des aides et transferts que l’État finance sur son budget ;
 
-Depuis 2008, la croissance moyenne annuelle des dépenses d’AAH
+•Depuis 2008, la croissance moyenne annuelle des dépenses d’AAH
 
 (+ 5,8 % par an) est nettement supérieure à celle des dépenses du budget de l’État à périmètre constant (+ 0,2 % par an). L’AAH voit ainsi son poids augmenter régulièrement dans le budget de l’État, de 2,8 % en 2008 à 4,5 % en 201731.
 
@@ -1021,11 +1021,11 @@ Au total, les chapitres du guide-barème sont hétérogènes et obéissent à le
 
 Pour renforcer l’approche sociale et environnementale du handicap, et tenir compte de la nouvelle définition introduite par loi du 11 février 2005, le guide-barème a été revu en 2007. Cette réforme a introduit des principes généraux en introduction du guide46. Superposée aux critères déjà présents dans les chapitres, une nouvelle définition très générale des seuils de 50 % et 80 % est proposée :
 
-L’incapacité comprise entre 50 % à 79 % résulte de « troubles
+•L’incapacité comprise entre 50 % à 79 % résulte de « troubles
 
 importants entraînant une gêne notable dans la vie sociale de la personne, alors même que l’autonomie est conservée pour les actes élémentaires de la vie quotidienne » ;
 
-L’incapacité supérieure à 80 % résulte de « troubles graves entraînant
+•L’incapacité supérieure à 80 % résulte de « troubles graves entraînant
 
 une entrave majeure dans la vie quotidienne de la personne avec une atteinte de son autonomie individuelle ».
 
@@ -1041,11 +1041,11 @@ Dans ce schéma conceptuel, le diagnostic médical est un élément utile à la 
 
 Cette modification apportée au guide-barème, qui semble a priori limitée à des principes, a cependant plusieurs conséquences concrètes :
 
-Tout d’abord elle dispose que le taux d’incapacité de 50 % est atteint dès
+•Tout d’abord elle dispose que le taux d’incapacité de 50 % est atteint dès
 
 lors qu’une « gêne notable » est observée dans la seule vie sociale, quand bien même la vie quotidienne ou professionnelle ne serait pas perturbée. Les marges d’interprétation qui en résultent sont particulièrement larges. La notion de vie sociale n’est pas définie, pas plus que le moment à partir duquel celle-ci peut être considérée comme altérée « notablement ». Par comparaison, la notion d’actes de la vie quotidienne (seuil à 80 %) est définie par des exemples concrets et relativement clairs – même s’ils peuvent être sujets à interprétation.
 
-Par ailleurs, pour le taux de 50 % à 79 %, elle entre en contradiction avec
+•Par ailleurs, pour le taux de 50 % à 79 %, elle entre en contradiction avec
 
 les critères détaillés dans chacun des chapitres par déficience, qui prévoient que les retentissements pris en compte doivent concerner, non seulement la vie sociale, mais aussi la vie professionnelle et quotidienne. Quelques exemples sont présentés en annexe.
 
@@ -1117,11 +1117,11 @@ La loi du 28 décembre 2015 relative à l’adaptation de la société au vieill
 
 Cette nouvelle étape a donné l’occasion à la CNSA et aux conseils départementaux de relancer le projet. Mais en dépit de la volonté très claire du législateur, la situation reste encore très éloignée de l’objectif de la loi de 2005 :
 
-Plutôt qu’un système unique, le choix a été fait, après concertation avec
+•Plutôt qu’un système unique, le choix a été fait, après concertation avec
 
 l’ADF et l’association des directeurs de MDPH, de conserver les trois types de systèmes existants actuellement, et de les faire converger par des adaptations à réaliser par les éditeurs de logiciels. Au terme du projet, tous les systèmes devront respecter un cahier des charges commun.
 
-Concernant la connaissance du handicap, le cahier des charges défini par
+•Concernant la connaissance du handicap, le cahier des charges défini par
 
 la CNSA ne prévoit le codage des déficiences dans un premier temps que pour un sous-ensemble limité de situations et comme condition du versement du solde de subventions aux MDPH pour le changement de leur système d’information. Ont été retenues à ce stade trois catégories de demandes : (i) les demandes de PCH ; (ii) les orientations en établissement ou en service médico-social et (iii) les dossiers des bénéficiaires usagers de moins de 20 ans. L’AAH ne figure donc pas parmi ces premiers domaines de codage. Cette évolution est considérée par la CNSA comme étant d’ores et déjà un objectif exigeant au regard de la diversité des réalités locales et l’exhaustivité reste un objectif qui ne fera partie des conventions négociées qu’à partir de 2020 entre les départements et la CNSA.
 
@@ -1666,7 +1666,7 @@ La loi prévoit que la composition de l’équipe pluridisciplinaire « peut var
 
 De fait, les MDPH ont déployé des organisations variables qui tiennent compte de la complexité des dossiers, des contraintes de fonctionnement, des impératifs de délais et des ressources humaines disponibles. La composition des équipes pluridisciplinaires est très variable, ainsi que leur mode de fonctionnement, avec un ou plusieurs niveaux d’examens :
 
-Certaines demandes courantes (qui peuvent concerner des renouvellements d’AAH) peuvent être examinées par une personne seule qui, en cas de doute, peut soumettre le dossier à l’examen d’une équipe plus large.
+•Certaines demandes courantes (qui peuvent concerner des renouvellements d’AAH) peuvent être examinées par une personne seule qui, en cas de doute, peut soumettre le dossier à l’examen d’une équipe plus large.
 
 [^85]: 85 Secrétariat général pour la modernisation de l’action publique (SGMAP), comité de pilotage du projet IMPACT, janvier 2016. 86 Article L. 146-8 du code de l’action sociale et des familles. 87 Source : CNSA. 88 Soit une moyenne d’environ 20 ETP par département.
 
@@ -1674,11 +1674,11 @@ De fait, les MDPH ont déployé des organisations variables qui tiennent compte 
 <!-- entete-page: 90 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
-L’organisation par binômes d’évaluation en premier niveau reste la plus
+•L’organisation par binômes d’évaluation en premier niveau reste la plus
 
 fréquente, même si, selon la CNSA, elle n’est pas garantie dans 25 % des MDPH89. L’une des deux personnes constituant l’équipe pluridisciplinaire peut avoir des compétences administratives et être chargée de saisir les informations dans le dossier, tandis que l’autre analyse le contenu des pièces.
 
-Les équipes de plus de deux personnes interviennent plutôt comme
+•Les équipes de plus de deux personnes interviennent plutôt comme
 
 instances de second niveau, pour les dossiers les plus complexes.
 
@@ -1853,19 +1853,19 @@ UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 99
 
 Plusieurs paramètres font donc apparaître une zone d’incertitude sur la capacité du système en place à détecter des tentatives de fraude ou plus simplement des demandes non conformes aux principes fixés par le législateur et au principe d’équité :
 
-En dehors des éventuels résultats d’examens médicaux, les informations les
+•En dehors des éventuels résultats d’examens médicaux, les informations les
 
 plus importantes fournies par les demandeurs ont un caractère déclaratif.
 
-Les équipes pluridisciplinaires considèrent a priori les informations
+•Les équipes pluridisciplinaires considèrent a priori les informations
 
 comme exactes et estiment qu’il ne leur revient pas spécifiquement de distinguer entre le juste et l’exagéré, ou encore de détecter un éventuel certificat de complaisance, alors même qu’une partie importante des dossiers ne feront à aucun moment l’objet d’une contre-expertise ou même d’un entretien ou d’une visite médicale.
 
-Les MDPH n’enregistrent pas les noms des médecins délivrant les
+•Les MDPH n’enregistrent pas les noms des médecins délivrant les
 
 certificats, et se privent par là-même de la possibilité de vérifier s’ils émanent de praticiens complaisants qu’elles auraient par ailleurs identifiés. Cette situation contraste avec celle qui prévaut dans le régime général de l’assurance maladie : les CPAM disposent par exemple de statistiques précises de prescription d’arrêts maladie par professionnel de santé106.
 
-Les MDPH mettent rarement en œuvre des poursuites pour tentative
+•Les MDPH mettent rarement en œuvre des poursuites pour tentative
 
 d’obtention frauduleuse de l’AAH (pas d’identification ou de dépôts de plaintes). Ce point ne fait pas l’objet d’un suivi par la CNSA.
 
@@ -2037,15 +2037,15 @@ DDCS : direction départementale de la cohésion sociale ; DIRECCTE : direction 
 
 Le rôle prépondérant donné dès l’origine aux départements dans la direction des MDPH s’est accentué, au fur et à mesure que l’engagement de l’État dans leur fonctionnement matériel s’est réduit. Les données de la CNSA116 montrent ainsi que :
 
-Les fonctions support et logistique des MDPH sont mutualisées avec
+•Les fonctions support et logistique des MDPH sont mutualisées avec
 
 celles des départements ou mises à disposition par les départements dans neuf cas sur dix environ, et totalement intégrées dans 68 % des cas pour les locaux, 64 % pour l’informatique et 47 % pour la logistique.
 
-Les départements financent la majeure partie des moyens en
+•Les départements financent la majeure partie des moyens en
 
 personnel des MDPH, alors que l’État a globalement figé son apport initial de 2005. Ainsi, les départements prennent directement à leur charge 55 % des moyens humains (salaires et mises à disposition non refacturées), contre 30 % pour les MDPH elles-mêmes sur leurs ressources et 13 % pour l’État117.
 
-Les deux tiers (65 %) des directeurs de MDPH sont totalement
+•Les deux tiers (65 %) des directeurs de MDPH sont totalement
 
 intégrés hiérarchiquement et fonctionnellement aux services départementaux. Il est fréquent que le directeur de la MDPH soit en même temps directeur du Pôle autonomie ou des services sociaux du conseil départemental.
 
@@ -2181,11 +2181,11 @@ Tel est le cas de l’Unapei qui est une union de 550 associations, gestionnaire
 
 De façon classique, les associations siègent dans les instances consultatives créées par les lois de 1975 et de 2005 :
 
-Le conseil national consultatif des personnes handicapées (CNCPH),
+•Le conseil national consultatif des personnes handicapées (CNCPH),
 
 créé en 1975, « assure la participation des personnes handicapées à l’élaboration et à la mise en œuvre des politiques les concernant »125. Les quatre vice-présidents du CNCPH sont des représentants d’associations.
 
-La conférence nationale du handicap (CNH), créée en 2005, réunit tous
+•La conférence nationale du handicap (CNH), créée en 2005, réunit tous
 
 les trois ans l’ensemble des acteurs du handicap – associations, départements, organismes de sécurité sociale, organisations syndicales et patronales – « afin de débattre des orientations et des moyens de la politique concernant les personnes handicapées ».
 
@@ -2195,21 +2195,21 @@ les trois ans l’ensemble des acteurs du handicap – associations, départemen
 <!-- entete-page: 116 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
-Les conseils départementaux consultatifs de l’autonomie (CDCA)
+•Les conseils départementaux consultatifs de l’autonomie (CDCA)
 
 comportent un collège de représentants d’associations de personnes handicapées ou de leurs proches. Créée en 2015, cette instance émet des avis et recommandations sur les orientations locales et est consultée sur les schémas départementaux relatifs aux personnes handicapées126.
 
 De façon plus singulière, les associations sont systématiquement membres des organes de gouvernance, de gestion et de décision des entités créées par la loi de 2005 :
 
-Le conseil de la CNSA est à la fois un organe de gouvernance classique,
+•Le conseil de la CNSA est à la fois un organe de gouvernance classique,
 
 qui décide des orientations et de la gestion de l’organisme, mais est aussi conçu comme un lieu d’échange et de débat sur tous les aspects de la politique de l’autonomie et du handicap. Les personnes handicapées y sont représentées par six membres titulaires, parmi lesquels est élu un des trois vice-présidents du conseil. L’État est en minorité dans ce conseil, puisqu’il n’y détient que 41 voix sur 92.
 
-Les commissions exécutives (Comex) des MDPH, instances de
+•Les commissions exécutives (Comex) des MDPH, instances de
 
 direction, réservent un quart des voix aux associations représentant des personnes concernées par le handicap (cf. supra).
 
-Les commissions des droits et de l’autonomie des personnes handicapées
+•Les commissions des droits et de l’autonomie des personnes handicapées
 
 (CDAPH) (cf. supra), qui sont les instances collégiales de décision pour les droits et prestations liées au handicap, sont composées pour près d’un tiers de représentants d’associations (cf. supra).
 
@@ -2324,7 +2324,7 @@ Dans ces conditions, la Cour formule les recommandations suivantes :
 
 \9. donner la majorité des voix à l’État, en tant que financeur, en CDAPH pour les décisions relatives à l’AAH.
 
-
+•
 
 <!-- p. 123 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
@@ -2577,15 +2577,15 @@ L’invalidité est une notion qui renvoie à l’activité professionnelle et a
 
 Cette invalidité est appréciée au cas par cas par un médecin-conseil des caisses primaires d'assurance maladie (ou des caisses de MSA). Il existe plusieurs niveaux d’invalidité mais pas de barème spécifique puisque c’est la perte de capacité de gain de chaque personne par rapport à sa situation antérieure qui prévaut en théorie :
 
-La première catégorie d'invalidité concerne les personnes ayant subi une
+•La première catégorie d'invalidité concerne les personnes ayant subi une
 
 perte de capacités mais qui sont encore en mesure d'exercer une activité rémunérée ;
 
-La deuxième catégorie d'invalidité correspond aux situations où
+•La deuxième catégorie d'invalidité correspond aux situations où
 
 l’activité professionnelle est impossible ;
 
-La troisième catégorie d'invalidité concerne les personnes qui ne peuvent
+•La troisième catégorie d'invalidité concerne les personnes qui ne peuvent
 
 exercer une activité professionnelle et doivent en outre, être aidées par un tiers pour effectuer les actes de la vie courante.
 
@@ -2599,11 +2599,11 @@ Le niveau des pensions d’invalidité dépend des salaires perçus antérieurem
 
 La Cour a régulièrement souligné les problèmes d’articulation entre le dispositif de l’AAH et celui des pensions d’invalidité. Ils concernent plus particulièrement :
 
-Les conditions d’attribution, plus favorables pour l’AAH que pour les
+•Les conditions d’attribution, plus favorables pour l’AAH que pour les
 
 pensions d’invalidité, avec comme conséquence le fait que des situations qui devraient être prises en charge au titre de l’assurance sociale (pension) sont orientées vers le champ de la solidarité nationale (AAH et ASI) ;
 
-Les défauts d’articulation, au sein du champ de la solidarité nationale,
+•Les défauts d’articulation, au sein du champ de la solidarité nationale,
 
 entre l’AAH et l’ASI.
 
@@ -2963,7 +2963,7 @@ Le taux d’emploi salarié des bénéficiaires de l’AAH était en 2017 de 18 
 
 Ce taux d’emploi se dégrade avec l’âge :
 
-25 % pour les 16 à 24 ans ; 22 % pour les 25 à 49 ans ; 11 % pour les 50 à 64 ans.
+•25 % pour les 16 à 24 ans ; •22 % pour les 25 à 49 ans ; •11 % pour les 50 à 64 ans.
 
 La situation des allocataires est, logiquement, contrastée selon leur taux d’incapacité. Fin 2017, et rapportés à la population des allocataires de moins de 60 ans, ce sont 21 % des allocataires AAH-1 et 22 % des allocataires AAH-2 de moins de 60 ans qui occupent un emploi.
 
@@ -3088,11 +3088,11 @@ Source : Cour des comptes d’après DataCaf
 
 La DREES, à la fois pour ses analyses rétrospectives et pour ses projections, décompose la progression du nombre d’allocataires en distinguant plusieurs effets :
 
-Les évolutions démographiques constatées ;
+•Les évolutions démographiques constatées ;
 
-Les effets de la réforme de l’âge de départ à la retraite depuis 2010 ;
+•Les effets de la réforme de l’âge de départ à la retraite depuis 2010 ;
 
-Les tendances observées au cours des années passées, c’est-à-dire les
+•Les tendances observées au cours des années passées, c’est-à-dire les
 
 augmentations de la prévalence de l’AAH selon les âges. Il s’agit de l’effet dit « tendanciel ».
 
@@ -4054,7 +4054,7 @@ Les observations de l’ADF se limiteront donc à quelques précisions apportée
 
 Cet avis tient compte également de la concertation récemment lancée par le gouvernement, avec la perspective d’un futur revenu universel d’activité (RUA) qui pourrait, selon les scenarii en cours d’examen, éventuellement intégrer l’AAH actuelle, tout comme le RSA – voire d’autres allocations ou prestations sociales.
 
-
+⁂
 
 L’ADF confirme la très grande porosité de la frontière posée entre l’AAH et le revenu de solidarité active (RSA), dans les deux sens : les Départements constatent fréquemment que des personnes en situation de handicap (quelle qu’en soit la forme) sont orientées vers le dispositif du RSA alors que leur capacité très partielle d’exercer une activité ou un travail les prédispose davantage à être soutenus par le versement d’un minimum de ressources, en l’occurrence l’AAH. L’insertion selon laquelle « les Départements (…) peuvent avoir un intérêt financier immédiat à ce que l’AAH prenne en charge leurs allocataires du RSA » doit donc être nuancée.
 
@@ -4204,15 +4204,15 @@ Finalement, c’est une décentralisation non aboutie : l’État et les départ
 
 Pour exemples :
 
-Il y a besoin d’un observatoire national à même de décrire la situation
+•Il y a besoin d’un observatoire national à même de décrire la situation
 
 et les besoins des personnes handicapées, leurs lieux de vie, les caractéristiques des déficiences… En un mot, c’est se donner des éléments statistiques pour construire et piloter une (vraie) politique publique du handicap. Dès la création des MDPH, il est laissé aux départements le choix de leur système d’information. Quinze ans après, on dépense des budgets conséquents pour réaliser la convergence des applications informatiques.
 
-L’État a laissé faire la création des MDPH. Maintenant, le citoyen
+•L’État a laissé faire la création des MDPH. Maintenant, le citoyen
 
 handicapé n’est pas un citoyen comme un autre car selon le département dans lequel il habite, les règles de l’application du droit peuvent s’apprécier différemment.
 
-Les personnes en établissements : un reste à vivre entre 223 euros et
+•Les personnes en établissements : un reste à vivre entre 223 euros et
 
 450 euros (étude de la FFAIMC sur 7 départements limitrophes ou quasi-limitrophes). Ceci pose la question de l’égalité entre les départements. Ceci pose également la question de quel montant d’AAH on parle pour ces personnes titulaires d’une AAH-1 ?
 
@@ -4328,7 +4328,7 @@ Nous vous exposons ici nos remarques quant à son contenu et en particulier sur 
 
 En remarques préliminaires, nous souhaitons commenter deux aspects du rapport qui nous ont interpellés :
 
-L’appréciation de la Cour sur l’AAH porte essentiellement sur le poids
+•L’appréciation de la Cour sur l’AAH porte essentiellement sur le poids
 
 budgétaire de cette allocation au sein du budget de l’État et sur la nécessité d’en maîtriser l’évolution.
 
@@ -4340,7 +4340,7 @@ L’APAJH considère que les droits instaurés par la loi du 30 juin 1975 et ré
 
 Pour sa part, l’APAJH se réjouit de voir davantage de bénéficiaires potentiels de l’AAH solliciter et parfois obtenir l’ouverture de leur droit garanti par la loi, et ne considère pas cet état de fait comme un « risque » comme le stipule le rapport.
 
-Le regard porté par la Cour sur le rôle des associations représentant les
+•Le regard porté par la Cour sur le rôle des associations représentant les
 
 personnes en situation de handicap nous semble empreint d'une défiance injustifiée.
 
@@ -4451,25 +4451,25 @@ Il s’agit d’une population dont les troubles s’expriment plus particulièr
 
 Les troubles cognitifs spécifiques développementaux comprennent (à partir de la classification internationale DSM-5) :
 
-le trouble spécifique des apprentissages avec déficit en lecture
+•le trouble spécifique des apprentissages avec déficit en lecture
 
 (communément nommé dyslexie)
 
-le trouble spécifique des apprentissages avec déficit de l’expression
+•le trouble spécifique des apprentissages avec déficit de l’expression
 
 ###### écrite (dysorthographie)
 
-le trouble spécifique des apprentissages avec déficit du calcul
+•le trouble spécifique des apprentissages avec déficit du calcul
 
 ###### (dyscalculie)
 
-le trouble du langage oral (dysphasie)
+•le trouble du langage oral (dysphasie)
 
-le trouble développemental de la coordination (dyspraxie), incluant
+•le trouble développemental de la coordination (dyspraxie), incluant
 
 certaines formes de dysgraphies (trouble de l'écriture)
 
-les déficits de l’attention avec ou sans hyperactivité (TDAH ou TDA)
+•les déficits de l’attention avec ou sans hyperactivité (TDAH ou TDA)
 
 Selon les sources internationales, 8 à 10 % des personnes seraient porteurs de troubles cognitifs spécifiques dont 1 % sont des formes sévères. Ces troubles peuvent être associés à des comorbidités qui sont fréquentes (plusieurs troubles).
 
@@ -4555,37 +4555,37 @@ Cette nomenclature (de la Classification Internationale des Handicaps (CIH) - 19
 
 Elle pose de manière générale des problèmes de cohérence. Quelques exemples :
 
-Le VII.9.1.1 Retard mental inclut le VII.9.1.1.les troubles cognitifs sans
+•Le VII.9.1.1 Retard mental inclut le VII.9.1.1.les troubles cognitifs sans
 
 retard mental.
 
-Le VII.9.1.4 évoque les autres déficiences de la mémoire sans que des
+•Le VII.9.1.4 évoque les autres déficiences de la mémoire sans que des
 
 déficiences de la mémoire ne soient codées par ailleurs.
 
-Les VII.9.2.1.a (coma), VII.9.2.4 (fonctions psychomotrices), VII.9.2.5
+•Les VII.9.2.1.a (coma), VII.9.2.4 (fonctions psychomotrices), VII.9.2.5
 
 (perception ou attention) … sont codées dans Déficiences du psychisme mais n’ont strictement aucun rapport avec des déficiences du psychisme...
 
-Déficiences du langage et de la parole mises à part des déficiences
+•Déficiences du langage et de la parole mises à part des déficiences
 
 cognitives.
 
-Catégories « non codées ailleurs » et « non précisées » trop imprécis et
+•Catégories « non codées ailleurs » et « non précisées » trop imprécis et
 
 probablement vides.
 
 Elle n’est pas adaptée en particulier pour les troubles dys :
 
-La plupart des déficiences présentes dans les troubles dys peuvent être
+•La plupart des déficiences présentes dans les troubles dys peuvent être
 
 codées à la fois comme VII.9.1.1.e et comme une catégorie plus spécifique, notamment VII.9.2.4, VII.9.2.5, VII.9.3.1, VII.9.3.2.
 
-Les déficiences des fonctions visuo-spatiales présentes dans la majorité
+•Les déficiences des fonctions visuo-spatiales présentes dans la majorité
 
 des dyspraxies n’apparaissent nulle part (et ne sont nullement couvertes par les déficiences visuelles codées en VII.9.5).
 
-Les déficiences présentes dans le TDAH peuvent être codées VII.9.2.5
+•Les déficiences présentes dans le TDAH peuvent être codées VII.9.2.5
 
 ou VII.9.2.6 sans qu’aucune de ces catégories ne soit satisfaisante au regard des véritables déficiences observées dans le TDAH.
 
@@ -4614,11 +4614,11 @@ Abandonner la CIH, adopter la CIF, et utiliser le premier niveau hiérarchique d
 
 De manière générale et d’un point de vue scientifique, cette nomenclature est inexacte :
 
-Anomalies chromosomiques incluses dans les pathologies liées à la
+•Anomalies chromosomiques incluses dans les pathologies liées à la
 
 naissance, et séparées des maladies d’origine génétique.
 
-Notion de maladie totalement sous spécifiée (professionnelle, génétique
+•Notion de maladie totalement sous spécifiée (professionnelle, génétique
 
 ou autre).
 
@@ -4626,11 +4626,11 @@ Pour un usage visant à acquérir des connaissances sur les différentes causes 
 
 Du point de vue particulier des troubles « dys » :
 
-Les hypothèses de causes connues des troubles « dys » incluent
+•Les hypothèses de causes connues des troubles « dys » incluent
 
 principalement des causes périnatales et/ou génétiques. Dans la plupart des cas les mécanismes cérébraux (neuro-développementaux) sous-jacents ne sont pas accessibles à nos moyens diagnostiques actuels.
 
-Ces causes sont peu connues de manière générale. Au niveau individuel,
+•Ces causes sont peu connues de manière générale. Au niveau individuel,
 
 il est généralement impossible d’établir la ou les cause(s) d’un trouble dys chez un individu particulier.
 
@@ -4896,7 +4896,7 @@ RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 229
 
 Nos observations seront, dans un premier temps, d'ordre général sur le contenu du rapport et, dans un second temps, relatives aux recommandations en tant que telles.
 
-Certains constats dressés dans ce document ont particulièrement retenu
+•Certains constats dressés dans ce document ont particulièrement retenu
 
 notre attention parmi lesquels : l'ambiguïté de la nature et des objectifs de l'AAH ; l’évolution de la notion de handicap qui s'est progressivement démédicalisée ; l'augmentation du nombre d'allocataires de l'AAH-2 susceptible de s'expliquer en partie par un basculement du RSA vers l'AAH ; la prise en charge par l'AAH-2 des conséquences médico-sociales de la précarité et du chômage ; la cogestion contraignante des MDPH et des politiques publiques avec les associations.
 
@@ -4975,7 +4975,7 @@ En CDAPH, les associations représentatives des personnes handicapées sont pré
 
 De manière générale, les associations contribuent, par leurs avis consultatifs, à l'élaboration des politiques publiques dans une logique de co-construction (et non de codécision comme semble le pointer le rapport) avec les pouvoirs publics pour rendre le droit plus pertinent et effectif. À ce titre, les associations ont tout autant intérêt que les pouvoirs publics à ce que soit garantie l'efficience de la politique et des dépenses publiques.
 
-Concernant les recommandations formulées au sein du rapport, celles-
+•Concernant les recommandations formulées au sein du rapport, celles-
 
 ci appellent de notre part les observations suivantes.
 

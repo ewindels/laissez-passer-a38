@@ -12659,7 +12659,7 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 
 # (Dans l’ordre chronologique)
 
-#  Table ronde des organisations syndicales :
+# ➢ Table ronde des organisations syndicales :
 
 # – Confédération française démocratique du travail (CFDT) – M. Olivier Guivarch, secrétaire national en charge de la politique de l’emploi et de la sécurisation des parcours, Mme Lydie Nicol, secrétaire nationale en charge de la politique d’insertion et de lutte contre la pauvreté, et Mme Chantal Richard, secrétaire confédérale chargée de l’insertion et de la lutte contre la pauvreté
 
@@ -12671,55 +12671,55 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 
 # – Fédération des entreprises d’insertion * – M. Luc de Gardelle, président, Mme Nadia Landry, cheffe d’entreprise d’insertion et membre du bureau fédéral, et Mme Emmanuelle Daviau, déléguée régionale de la fédération des entreprises d’insertion
 
- Collectif Handicap * – Mme Sophie Crabette, directrice générale de la FNATH, Mme Axelle Rousseau, chargée de plaidoyer, et M. Thibaut de Martimprey, animateur de la commission éducation, emploi et formation de la CFPSAA
+➢ Collectif Handicap * – Mme Sophie Crabette, directrice générale de la FNATH, Mme Axelle Rousseau, chargée de plaidoyer, et M. Thibaut de Martimprey, animateur de la commission éducation, emploi et formation de la CFPSAA
 
-#  Caisse nationale des allocations familiales (CNAF) – M. Nicolas Grivel, directeur général
+# ➢ Caisse nationale des allocations familiales (CNAF) – M. Nicolas Grivel, directeur général
 
- Conseil national handicap & emploi des organismes de placement spécialisés (Cheops) – M. Jean-Pierre Benazet, président, M. Jean-Jacques Favre, administrateur, et Mme Marlène Cappelle, déléguée générale
+➢ Conseil national handicap & emploi des organismes de placement spécialisés (Cheops) – M. Jean-Pierre Benazet, président, M. Jean-Jacques Favre, administrateur, et Mme Marlène Cappelle, déléguée générale
 
- Intercommunalités de France – M. Laurent Trogrlic, secrétaire national, président de la commission développement économique et enseignement supérieur, M. Romain Briot, directeur général adjoint en charge du pôle cohésion, Mme Charlotte Sorrin-Descamps, directrice générale adjointe en charge du pôle développement économique, et Mme Marie Morvan, conseillère cohésion sociale
+➢ Intercommunalités de France – M. Laurent Trogrlic, secrétaire national, président de la commission développement économique et enseignement supérieur, M. Romain Briot, directeur général adjoint en charge du pôle cohésion, Mme Charlotte Sorrin-Descamps, directrice générale adjointe en charge du pôle développement économique, et Mme Marie Morvan, conseillère cohésion sociale
 
 <!-- p. 534 -->
 <!-- entete-page: — 534 — -->
 
-#  Audition commune :
+# ➢ Audition commune :
 
 # – Union nationale des entreprises adaptées (UNEA) * – Mme Pamela Bryant, présidente, Mme Hortense de Cacqueray, conseil politique, et M. Sébastien Citerne, délégué général
 
 # – Réseau GESAT (Groupement d’établissements et services d’aide par le travail et d’entreprises adaptées) – M. Daniel Hauger, président, M. Mehdi Nabti, vice-président, et M. Denis Charrier, directeur général
 
- Régions de France – Mme Valérie Debord, première vice-présidente de la région Grand Est, M. Jean-Patrick Gille, vice-président de la région Centre-Val de Loire, M. Emmanuel Georges-Picot, conseiller formation, éducation et emploi, et M. Frédéric Eon, conseiller parlementaire
+➢ Régions de France – Mme Valérie Debord, première vice-présidente de la région Grand Est, M. Jean-Patrick Gille, vice-président de la région Centre-Val de Loire, M. Emmanuel Georges-Picot, conseiller formation, éducation et emploi, et M. Frédéric Eon, conseiller parlementaire
 
- Association des maires de France (AMF) – Mme Marie Etevenard, adjointe au maire de Besançon, membre du groupe de travail petite enfance, Mme Nelly Jacquemot, responsable du département action sociale, éducation, culture, sport et emploi, et Mme Charlotte de Fontaines, chargée des relations avec le Parlement
+➢ Association des maires de France (AMF) – Mme Marie Etevenard, adjointe au maire de Besançon, membre du groupe de travail petite enfance, Mme Nelly Jacquemot, responsable du département action sociale, éducation, culture, sport et emploi, et Mme Charlotte de Fontaines, chargée des relations avec le Parlement
 
- Pôle emploi – M. Jean Bassères, directeur général, et Mme Charline Nicolas, directrice générale adjointe en charge de la stratégie et des affaires institutionnelles
+➢ Pôle emploi – M. Jean Bassères, directeur général, et Mme Charline Nicolas, directrice générale adjointe en charge de la stratégie et des affaires institutionnelles
 
- Union nationale des associations familiales (UNAF) – Mme Marie-Andrée Blanc, présidente, Mme Guillemette Leneveu, directrice générale, et Mme Claire Ménard, chargée des relations parlementaires
+➢ Union nationale des associations familiales (UNAF) – Mme Marie-Andrée Blanc, présidente, Mme Guillemette Leneveu, directrice générale, et Mme Claire Ménard, chargée des relations parlementaires
 
- Caisse centrale de la Mutualité sociale agricole (CCMSA) – M. Pascal Cormery, président, M. Rodolphe Dumoulin, directeur du développement sanitaire et social, et M. Christophe Simon, chargé des relations parlementaires
+➢ Caisse centrale de la Mutualité sociale agricole (CCMSA) – M. Pascal Cormery, président, M. Rodolphe Dumoulin, directeur du développement sanitaire et social, et M. Christophe Simon, chargé des relations parlementaires
 
- Unédic – Mme Patricia Ferrand, présidente, M. Jean-Eudes Tesson, vice-président, M. Christophe Valentie, directeur général, et Mme Clémence Taillan, directrice de cabinet
+➢ Unédic – Mme Patricia Ferrand, présidente, M. Jean-Eudes Tesson, vice-président, M. Christophe Valentie, directeur général, et Mme Clémence Taillan, directrice de cabinet
 
- Départements de France (DF) – M. Frédéric Bierry, vice-président et président de la commission solidarité, santé, travail, président de la collectivité européenne d’Alsace, et M. Éric Bellamy, directeur solidarité, santé, travail
+➢ Départements de France (DF) – M. Frédéric Bierry, vice-président et président de la commission solidarité, santé, travail, président de la collectivité européenne d’Alsace, et M. Éric Bellamy, directeur solidarité, santé, travail
 
- M. Thibaut Guilluy, Haut-commissaire à l’inclusion dans l’emploi et à l’engagement des entreprises, M. Thibault Romatet, directeur de cabinet, et Mme Charlotte Bertin, cheffe de cabinet
+➢ M. Thibaut Guilluy, Haut-commissaire à l’inclusion dans l’emploi et à l’engagement des entreprises, M. Thibault Romatet, directeur de cabinet, et Mme Charlotte Bertin, cheffe de cabinet
 
- Collectif alerte – M. Noam Leandri, président, Mme Carole Saleres, conseillère nationale emploi, travail, formation et ressources à l’APF France handicap, M. Daniel Verger, responsable accès au travail et protection sociale au Secours catholique-Caritas France, M. Henri Simore, chargé des questions d’insertion, d’emploi, de logements à ATD Quart Monde, M. Tarek
+➢ Collectif alerte – M. Noam Leandri, président, Mme Carole Saleres, conseillère nationale emploi, travail, formation et ressources à l’APF France handicap, M. Daniel Verger, responsable accès au travail et protection sociale au Secours catholique-Caritas France, M. Henri Simore, chargé des questions d’insertion, d’emploi, de logements à ATD Quart Monde, M. Tarek
 
 <!-- p. 535 -->
 <!-- entete-page: — 535 — -->
 
 # Daher, directeur général d’Emmaüs France, et Mme Charlotte Penot, conseillère technique lutte contre l’exclusion
 
- Fédération des acteurs de la solidarité * – M. Pascal Brice, président, et Mme Coline Derrey-Favre, chargée de mission emploi-insertion par l’activité économique
+➢ Fédération des acteurs de la solidarité * – M. Pascal Brice, président, et Mme Coline Derrey-Favre, chargée de mission emploi-insertion par l’activité économique
 
- Ministère du travail, du plein emploi et de l’insertion – Délégation générale à l’emploi et à la formation professionnelle (DGEFP) – M. Bruno Lucas, délégué général
+➢ Ministère du travail, du plein emploi et de l’insertion – Délégation générale à l’emploi et à la formation professionnelle (DGEFP) – M. Bruno Lucas, délégué général
 
- Union nationale des employeurs de l’économie sociale et solidaire (Udes) * – M. Sébastien Darrigrand, directeur général, M. Patrick Julien, responsable des relations sociales, et Mme Sabina Lindstedt, directrice associée du cabinet Anthenor Public Affairs, conseil de l’Udes
+➢ Union nationale des employeurs de l’économie sociale et solidaire (Udes) * – M. Sébastien Darrigrand, directeur général, M. Patrick Julien, responsable des relations sociales, et Mme Sabina Lindstedt, directrice associée du cabinet Anthenor Public Affairs, conseil de l’Udes
 
- Direction générale de la cohésion sociale (DGCS) – M. Jean--Benoît Dujol, directeur général, et M. Benjamin Voisin, chef du service des politiques sociales et médico-sociales
+➢ Direction générale de la cohésion sociale (DGCS) – M. Jean--Benoît Dujol, directeur général, et M. Benjamin Voisin, chef du service des politiques sociales et médico-sociales
 
-#  Table ronde des organisations patronales :
+# ➢ Table ronde des organisations patronales :
 
 # – Mouvement des entreprises de France (Medef) * – Mme France Henry-Labordère, responsable du pôle social, Mme Élizabeth Vital-Durand, responsable du pôle affaires publiques, M. Pierre-Matthieu Jourdan, directeur des relations sociales et de la politique de l’emploi, et M. Adrien Chouguiat, directeur de mission affaires publiques
 
@@ -12727,7 +12727,7 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 
 # – Union des entreprises de proximité (U2P) * – M. Pierre Burban, secrétaire général, et Mme Thérèse Note, relations parlementaires
 
- Union nationale des missions locales (UNML) – M. Stéphane Valli, président, M. Ahmed El-Khadiri, délégué général, et M. Jean-Marc Delahaye, responsable des relations institutionnelles
+➢ Union nationale des missions locales (UNML) – M. Stéphane Valli, président, M. Ahmed El-Khadiri, délégué général, et M. Jean-Marc Delahaye, responsable des relations institutionnelles
 
 ## * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire de la Haute Autorité pour la transparence de la vie publique s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.
 

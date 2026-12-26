@@ -298,7 +298,7 @@ Les crédits alloués au programme 224, portés en projet de loi de finances pou
 
 Les débats parlementaires se sont traduits par :
 
- Une réduction de 5,96 M€ de crédits d’intervention transversaux d’éducation artistique et culturelle en AE=CP sur le programme 224 HT2.  Une majoration de crédits de 8 M€ en AE et en CP sur le programme P 131 afin de financer un plan théâtre au bénéfice des territoires (crédits de fonctionnement des structures du spectacle vivant).
+• Une réduction de 5,96 M€ de crédits d’intervention transversaux d’éducation artistique et culturelle en AE=CP sur le programme 224 HT2. • Une majoration de crédits de 8 M€ en AE et en CP sur le programme P 131 afin de financer un plan théâtre au bénéfice des territoires (crédits de fonctionnement des structures du spectacle vivant).
 
 #### 1.1.2 Les transferts entre programmes ou changement d’imputation intervenus en gestion
 
@@ -515,7 +515,7 @@ S’agissant des crédits de titre 2 (dépenses de personnel), 6 719 876 € en 
 
 Au-delà des dispositifs nationaux transversaux d’aides d’urgence à l’activité économique, l’État a mis en place des dispositifs complémentaires propres au secteur culturel financés par des crédits budgétaires supplémentaires.
 
- Les LFR
+• Les LFR
 
 Sur le programme 131 Création, 50 M€ de mesures nouvelles ont été décidées en juillet 2020 :
 
@@ -540,7 +540,7 @@ De plus, un fonds a été créé afin de soutenir sous forme de prêts ou garant
 
 Enfin, le gouvernement a lancé à l’été le dispositif de « vacances apprenantes et culturelles » destiné aux enfants scolarisés en période non scolaire dont le volet culturel a été financé sur le programme 224 à hauteur de 20 M€ dont 10 M€ de crédits ouverts en LFR3 et le reste par redéploiement de crédits ouverts en report. Le ministère a également exécuté en novembre sur le P224 une mesure d’aide ponctuelle destinée aux étudiants boursiers pour un montant global de 2 M€.
 
- Les deux décrets d’ouverture de crédits par transfert (DDAI P 552)
+• Les deux décrets d’ouverture de crédits par transfert (DDAI P 552)
 
 Un dispositif de compensation des pertes de billetterie des théâtres privés induites par les mesures de fermeture administrative puis d’imposition de jauges a été acté par le Premier ministre à la fin de l’été puis en décembre : 21 M€ de crédits ont été transférés depuis une Dotation pour Dépenses Accidentelles et Imprévisibles du P 552 sur le P131 (13 M€ le 14 octobre et 8 M€ le 23 décembre dont 16 M€ consacrés à l’ASTP, 5   M€ étant apportés en complément aux artistes-auteurs).
 
@@ -1387,16 +1387,16 @@ L’arrêté de report sur les AENE (autorisations d’engagement affectées mai
 
 ###### Programme 131 Création
 
- 1 280 869 € en AE au titre des reports d’AENE. Il s’agit d’AE pour la restauration d’un orgue et de la façade d’un bâtiment appartenant au Mobilier national.  Aucun report de crédit n’a été enregistré au titre des fonds de concours.  9 614 727 en AE et 2 814 727 € en CP au titre des reports de droit commun.
+• 1 280 869 € en AE au titre des reports d’AENE. Il s’agit d’AE pour la restauration d’un orgue et de la façade d’un bâtiment appartenant au Mobilier national. • Aucun report de crédit n’a été enregistré au titre des fonds de concours. • 9 614 727 en AE et 2 814 727 € en CP au titre des reports de droit commun.
 
 ###### Programme 175 Patrimoines
 
- 56 354 595 € en AE au titre des reports d’AENE. Il s’agit pour la plupart d’AE finançant des opérations de restauration de monuments historiques, comme par exemple des travaux de restauration de cathédrales ou de mise en sécurité de bâtiments.  42 071 323 € en AE et 46 319 423 € en CP au titre des reports sur fonds de concours. Il s’agit majoritairement de crédits dédiés à la restauration de Notre-Dame de Paris ou encore de participations financières de collectivités publiques au financement de plan de sauvegarde et de mise en valeur.  14 142 769 € en AE et 50 539 € en CP au titre des reports de droit commun ce qui soulève un point d’attention au regard de la différence entre autorisations d’engagement et crédits de paiement. Programme 361 Transmission des savoirs et démocratisation de la culture.  2 586 990 € en AE et 7 224 142 € en CP au titre des reports de fonds de concours. Il s’agit de financements pour l’opération à l’IMVT ENSA Marseille, ou encore pour un second bateau du DRASSM  14 747 436 € en AE et 13 802 000 € en CP au titre des reports de droit commun dont le Pass Culture
+• 56 354 595 € en AE au titre des reports d’AENE. Il s’agit pour la plupart d’AE finançant des opérations de restauration de monuments historiques, comme par exemple des travaux de restauration de cathédrales ou de mise en sécurité de bâtiments. • 42 071 323 € en AE et 46 319 423 € en CP au titre des reports sur fonds de concours. Il s’agit majoritairement de crédits dédiés à la restauration de Notre-Dame de Paris ou encore de participations financières de collectivités publiques au financement de plan de sauvegarde et de mise en valeur. • 14 142 769 € en AE et 50 539 € en CP au titre des reports de droit commun ce qui soulève un point d’attention au regard de la différence entre autorisations d’engagement et crédits de paiement. Programme 361 Transmission des savoirs et démocratisation de la culture. • 2 586 990 € en AE et 7 224 142 € en CP au titre des reports de fonds de concours. Il s’agit de financements pour l’opération à l’IMVT ENSA Marseille, ou encore pour un second bateau du DRASSM • 14 747 436 € en AE et 13 802 000 € en CP au titre des reports de droit commun dont le Pass Culture
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-Programme 224 Soutien aux politiques du ministère de la Culture  52 436 € au titre des reports d’AENE.  1 028 800 € en AE et en CP au titre des reports de fonds de concours pour la participation des collectivités à la construction de l’orgue de Basse-Terre et de mécénats tardifs.  195 746 € en AE=CP au titre des reports de droit commun.
+Programme 224 Soutien aux politiques du ministère de la Culture • 52 436 € au titre des reports d’AENE. • 1 028 800 € en AE et en CP au titre des reports de fonds de concours pour la participation des collectivités à la construction de l’orgue de Basse-Terre et de mécénats tardifs. • 195 746 € en AE=CP au titre des reports de droit commun.
 
 #### 1.4.2 La trajectoire pluriannuelle
 
@@ -2299,7 +2299,7 @@ Le Grand Palais, bâti pour l’Exposition universelle de 1900, est un site embl
 
 Le schéma directeur de restauration et d’aménagement du Grand Palais (SDRA-GP), validé par le conseil d’administration de la RMN-GP en 2011 et par la Commission nationale des monuments historiques en 2012, a pour objectifs de :
 
- redonner au Grand Palais sa cohérence et son unité d’origine ;  remettre le monument aux niveaux des normes techniques et de sécurité en vigueur ;  ouvrir de nouveaux espaces d’exposition et d’accueil en vue d’accueillir des événements de rang international. Le monument fait partie des sites patrimoniaux retenus pour accueillir les épreuves des jeux olympiques et paralympiques de 2024 (escrime et taekwondo).
+• redonner au Grand Palais sa cohérence et son unité d’origine ; • remettre le monument aux niveaux des normes techniques et de sécurité en vigueur ; • ouvrir de nouveaux espaces d’exposition et d’accueil en vue d’accueillir des événements de rang international. Le monument fait partie des sites patrimoniaux retenus pour accueillir les épreuves des jeux olympiques et paralympiques de 2024 (escrime et taekwondo).
 
 ##### a- Bilan chiffré, détaillé et commenté
 
@@ -2355,7 +2355,7 @@ La CMPI du 5 juillet 2016 a retenu le scénario « privilégié CM Etudes » sur
 
 Le scénario privilégié a donné lieu à la signature entre le CNAC-GP et l’OPPIC d’une convention de mandat d’études de conception du schéma directeur le 21 février 2017, pour un montant de 12,7 M€ TTC TDC, afin d’engager le dialogue compétitif en 2017. Le CNAC-GP a donc établi, courant 2020, deux scénarios de réalisation de l’opération :
 
- un scénario « site ouvert » permettant la continuité d’exploitation et d’ouverture au public de 50% des espaces (y compris espaces BPI) pendant toute la durée des travaux, conformément aux principes présentés lors de la CMPI de 2016. Ce scénario est estimé à un coût total de 226 M€ TTC TDC  un scénario « site fermé » impliquant une fermeture totale du bâtiment principal pendant 4 ans et une fermeture partielle de l’IRCAM. Ce scénario est estimé à un coût total de 210 M€ TTC TDC.
+• un scénario « site ouvert » permettant la continuité d’exploitation et d’ouverture au public de 50% des espaces (y compris espaces BPI) pendant toute la durée des travaux, conformément aux principes présentés lors de la CMPI de 2016. Ce scénario est estimé à un coût total de 226 M€ TTC TDC • un scénario « site fermé » impliquant une fermeture totale du bâtiment principal pendant 4 ans et une fermeture partielle de l’IRCAM. Ce scénario est estimé à un coût total de 210 M€ TTC TDC.
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
@@ -2420,7 +2420,7 @@ La Cité du Théâtre est un projet qui doit créer un nouvel élan artistique a
 
 La Cité du Théâtre abritera :
 
- les nouveaux locaux du Conservatoire National Supérieur d’Art Dramatique ;  les salles de spectacle, de répétition et les espaces techniques de l’Odéon-Théâtre de l’Europe ;  deux salles pour la Comédie-Française lui permettant de présenter l’ensemble des répertoires et des formes contemporaines.
+• les nouveaux locaux du Conservatoire National Supérieur d’Art Dramatique ; • les salles de spectacle, de répétition et les espaces techniques de l’Odéon-Théâtre de l’Europe ; • deux salles pour la Comédie-Française lui permettant de présenter l’ensemble des répertoires et des formes contemporaines.
 
 Avec des espaces communs tournés vers le public, le partage des bibliothèques et des centres de ressources, des lieux de travail et de vie, la
 
@@ -2508,7 +2508,7 @@ Ce projet a fait l’objet d’une ESE présentée en CMPI le 7 mars 2018.
 
 Afin de donner au Château de Fontainebleau les moyens de poursuivre son développement culturel, touristique et économique, le schéma directeur vise à :
 
- assurer la sécurité des personnes et des biens, tout en veillant au respect et à l’intégrité du monument ;  engager les chantiers de conservation, restauration et restructuration indispensables pour les années à venir ;  améliorer l'accueil et les services offerts aux public ;  améliorer les conditions de travail des personnels.
+• assurer la sécurité des personnes et des biens, tout en veillant au respect et à l’intégrité du monument ; • engager les chantiers de conservation, restauration et restructuration indispensables pour les années à venir ; • améliorer l'accueil et les services offerts aux public ; • améliorer les conditions de travail des personnels.
 
 Le schéma directeur s’étend à l’ensemble du Domaine national et traite de sujets divers et complexes, tels que la sécurité incendie, la remise à niveau de la sûreté et des installations techniques, l’amélioration de l’accessibilité aux personnes en situation de handicap et la restructuration de l’accueil et des services aux publics, ainsi que la restauration et la remise en valeur des ouvrages patrimoniaux, des jardins, du parc et des ouvrages hydrauliques.
 
@@ -2590,7 +2590,7 @@ Cette réhabilitation vise notamment à rénover le bâtiment et ses équipement
 
 ##### b- Soutenabilité du projet
 
- Plan de financement
+➢ Plan de financement
 
 Le coût total actualisé du projet est à ce jour estimé à 247,64 M€ TDC TTC, dont 125,14 M€ en phase 1 et 122,5 M€ en phase 2 (hors coût de déménagement et de premier équipement).
 
@@ -2751,26 +2751,26 @@ Note explicative transmise par le ministère de la Culture.
 
 ###### Déficit structurel du secteur non concurrentiel
 
- Depuis plusieurs années, les activités de l’Inrap relevant du secteurs non concurrentiel (diagnostics, exploitation et diffusion scientifique des données, valorisation et développement culturel) apparaissent insuffisamment financées : l’inadéquation entre le montant de la subvention qui depuis 2016 finance les activités de ce secteur (en plus de la redevance d’archéologie préventive ou RAP, dont la perception et la redistribution ont toujours été problématiques, le rendement de la RAP étant considéré comme globalement insuffisant pour assurer le financement de l’Inrap) et leur coût de revient (supposé supérieur) génère ainsi des déficits récurrents que seul l’excédent du secteur concurrentiel (fouilles) permet, à l’échelle de l’établissement dans son ensemble, de compenser.
+• Depuis plusieurs années, les activités de l’Inrap relevant du secteurs non concurrentiel (diagnostics, exploitation et diffusion scientifique des données, valorisation et développement culturel) apparaissent insuffisamment financées : l’inadéquation entre le montant de la subvention qui depuis 2016 finance les activités de ce secteur (en plus de la redevance d’archéologie préventive ou RAP, dont la perception et la redistribution ont toujours été problématiques, le rendement de la RAP étant considéré comme globalement insuffisant pour assurer le financement de l’Inrap) et leur coût de revient (supposé supérieur) génère ainsi des déficits récurrents que seul l’excédent du secteur concurrentiel (fouilles) permet, à l’échelle de l’établissement dans son ensemble, de compenser.
 
- Cette situation est rendue d’autant plus délicate par le manque de dynamisme de l’activité de fouilles, qui avant la crise Covid tendait à se stabiliser à un niveau relativement faible et demeure, début 2021, sujette à de nombreuses incertitudes quant aux perspectives du secteur du bâtiment et de la construction dans un contexte marqué non seulement par la crise économique mais aussi par le moratoire sur l’artificialisation des sols et les ambitions du projet de loi Climat en la matière. L’établissement a ainsi formulé une demande de rebasage de sa subvention destinée au financement du secteur non concurrentiel de +4,9 M€, satisfaite en PLF 2021.
+• Cette situation est rendue d’autant plus délicate par le manque de dynamisme de l’activité de fouilles, qui avant la crise Covid tendait à se stabiliser à un niveau relativement faible et demeure, début 2021, sujette à de nombreuses incertitudes quant aux perspectives du secteur du bâtiment et de la construction dans un contexte marqué non seulement par la crise économique mais aussi par le moratoire sur l’artificialisation des sols et les ambitions du projet de loi Climat en la matière. L’établissement a ainsi formulé une demande de rebasage de sa subvention destinée au financement du secteur non concurrentiel de +4,9 M€, satisfaite en PLF 2021.
 
 ###### Commission européenne et aides d’Etat
 
- La question du financement des activités non-concurrentielles de l’Inrap s’avère délicate dès lors qu’elle fait écho aux enjeux de croisement de subventions et de financements (et, partant, d’aides d’Etat) qui se sont posés lorsque la Commission européenne s’est récemment intéressée au financement de l’Inrap. La subvention citée plus haut ne résulterait que de la nécessité de compenser les faibles montants de RAP effectivement encaissés par l’établissement, qui n’ont pas permis d’assurer le financement et le bon fonctionnement du service public de l’archéologie préventive non concurrentiel dans un contexte de retournement du marché des fouilles autour de 2011-2014.
+• La question du financement des activités non-concurrentielles de l’Inrap s’avère délicate dès lors qu’elle fait écho aux enjeux de croisement de subventions et de financements (et, partant, d’aides d’Etat) qui se sont posés lorsque la Commission européenne s’est récemment intéressée au financement de l’Inrap. La subvention citée plus haut ne résulterait que de la nécessité de compenser les faibles montants de RAP effectivement encaissés par l’établissement, qui n’ont pas permis d’assurer le financement et le bon fonctionnement du service public de l’archéologie préventive non concurrentiel dans un contexte de retournement du marché des fouilles autour de 2011-2014.
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
 
- Si l’Inrap est parvenu à démontrer l’absence de subventions croisées pour la période 2008-2017 (le secteur concurrentiel n’ayant de toute façon pas besoin des ressources du secteur non-concurrentiel pour être viable), il a également perçu des subventions susceptibles pour certaines d’être qualifiées d’aides d’Etat car visant à compenser les charges particulières liées à certaines particularités de fonctionnement que l’Etat impose à l’Inrap (ex : disposer d’une compétence sur l’ensemble des périodes chronologiques et des contextes géomorphologiques) mais qui sont présentes tant dans son activité concurrentielle que non-concurrentielle.
+• Si l’Inrap est parvenu à démontrer l’absence de subventions croisées pour la période 2008-2017 (le secteur concurrentiel n’ayant de toute façon pas besoin des ressources du secteur non-concurrentiel pour être viable), il a également perçu des subventions susceptibles pour certaines d’être qualifiées d’aides d’Etat car visant à compenser les charges particulières liées à certaines particularités de fonctionnement que l’Etat impose à l’Inrap (ex : disposer d’une compétence sur l’ensemble des périodes chronologiques et des contextes géomorphologiques) mais qui sont présentes tant dans son activité concurrentielle que non-concurrentielle.
 
 #### Difficultés conjoncturelles
 
-######  Conjoncture pré-crise Covid (2017-2019)
+###### • Conjoncture pré-crise Covid (2017-2019)
 
 La stabilisation du volume de fouilles au cours des années 2018 et 2019 témoignait d’une reprise limitée du marché des fouilles (après une période de crise entre 2012 et 2017 consécutive à la fin des grands chantiers initiés dans le cadre du plan de relance de 2008-2009 et à la dégradation de la conjoncture économique au début de la décennie) ; l’Inrap n’en a pas moins augmenté son chiffre d’affaires de 25 % entre 2017 et 2019, premier exercice depuis 2012 pour lequel l’établissement a atteint ses objectifs. Parallèlement, l’activité de diagnostics connaissait une progression particulièrement marquée, de même que les nouvelles activités récemment développées par l’établissement (gestion des vestiges, documentation scientifique, archéologie sous-marine). Ce dynamisme, combiné à une politique volontariste de maîtrise des charges, permettait ainsi d’améliorer le résultat comptable (en hausse de 1,67 M€ en 2019 par rapport à 2018) ; mais l’équilibre structurel à moyen terme de l’Inrap n’en demeurait pas moins fragile du fait d’un déficit significatif et persistant du secteur non concurrentiel.
 
-######  Conjoncture en 2020
+###### • Conjoncture en 2020
 
 Bien que l’épidémie de Covid-19 ait lourdement impacté l’activité de l’établissement (l’impact du premier confinement étant évalué à 30 M€ tant en surcoûts d’immobilisation du personnel en
 

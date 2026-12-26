@@ -1442,9 +1442,9 @@ Recommandation n° 9 : produire un plan de financement des 40 000 logements à c
 
 -Report à l’ouverture de l’exercice de 62,2 M € en AE=CP au titre des bourses sur critères sociaux et les aides au mérite, correspondant :
 
- à des charges à payer sur les dossiers traités avant la fin de l’exercice 2014 ;
+• à des charges à payer sur les dossiers traités avant la fin de l’exercice 2014 ;
 
- à des dossiers de l’année universitaire 2014-2015 validés après le 31 décembre 2014.
+• à des dossiers de l’année universitaire 2014-2015 validés après le 31 décembre 2014.
 
 -Report de 3,5 M€ en AE et 16,2 M€ en CP au titre de divers reports anticipés ;
 
@@ -1488,9 +1488,9 @@ Recommandation n° 9 : produire un plan de financement des 40 000 logements à c
 
 -Transfert entrant de 63 M€ en AE et 50 M€ en CP en provenance du programme 144 du ministère de la défense (décret n° 2015-1258 du 9 octobre 2015) se décomposant comme suit :
 
- 50 M€ en AE et 37 M€ en CP, afin de permettre le financement de projets dans le cadre du régime d’appui pour la recherche duale destinée aux PME (programme RAPID) ;
+▪ 50 M€ en AE et 37 M€ en CP, afin de permettre le financement de projets dans le cadre du régime d’appui pour la recherche duale destinée aux PME (programme RAPID) ;
 
- 13 M€ en AE=CP au titre de la contribution annuelle du ministère de la défense au fonds unique interministériel dans le cadre du soutien aux projets de recherche et de développement des pôles de compétitivité.
+▪ 13 M€ en AE=CP au titre de la contribution annuelle du ministère de la défense au fonds unique interministériel dans le cadre du soutien aux projets de recherche et de développement des pôles de compétitivité.
 
 - Transfert entrant de 1,44 M€ en AE et CP du programme 129 au titre du Fond unique interministériel (FUI) (décret n° 2015-1414 du 4 novembre 2015) ;
 
@@ -1513,15 +1513,15 @@ Recommandation n° 9 : produire un plan de financement des 40 000 logements à c
 
 o Titre 2 :
 
- 0,19 M€ par décret d’avance n° 2015-1545 du 27 novembre 2015 ;
+▪ 0,19 M€ par décret d’avance n° 2015-1545 du 27 novembre 2015 ;
 
- 0,5 M€ par loi de finances rectificative (LFR) n° 2015-1786 du 29 décembre 2015.
+▪ 0,5 M€ par loi de finances rectificative (LFR) n° 2015-1786 du 29 décembre 2015.
 
 o Hors titre 2, en AE et CP :
 
- 6 M€ par décret d’annulation n° 2015-639 du 9 juin 2015 ;
+▪ 6 M€ par décret d’annulation n° 2015-639 du 9 juin 2015 ;
 
- 1,05 M€ par décret d’avance n° 2015-1545 du 27 novembre 2015 ;
+▪ 1,05 M€ par décret d’avance n° 2015-1545 du 27 novembre 2015 ;
 
 -Transfert de 0,60 M€ de titre 2, par décret de transfert n° 2015-1544 du 26 novembre 2015 depuis le programme 150, correspondant à la création de 11 ETPT, part affectée aux établissements agricoles sur les 1 000 créations dans l’enseignement supérieur.
 
@@ -2296,21 +2296,21 @@ Créé en 1983, le crédit d’impôt en faveur de la recherche a connu une réf
 
 La LFI pour 2013 a introduit deux modifications du dispositif :
 
- la suppression des taux majorés de 40 % la première année et 35 % la
+• la suppression des taux majorés de 40 % la première année et 35 % la
 
 deuxième année. L’évaluation de la réduction de créance attendue est de 60 millions d’euros ;
 
- la création du « crédit d’impôt en faveur de l’innovation », extension
+• la création du « crédit d’impôt en faveur de l’innovation », extension
 
 du dispositif du CIR, qui permet aux PME de prendre en compte dans l’assiette de leur CIR certaines dépenses d’innovation dans la limite de 400 000 € par an et le taux applicable est de 20 %. La dépense fiscale y afférente est rattachée à titre principal au programme 192. Estimée à 300 M€ lors de la présentation du projet de loi de finances pour 2013, son coût en exécution 2013 devrait être inférieur compte tenu du retard de sa mise en œuvre effective. Le PAP 2014 estime la dépense à 160 M€ en 2014.
 
 La LFI pour 2014 a introduit deux modifications du dispositif du CIR, concernant les règles d’assiette des dépenses relatives aux « jeunes docteurs » et les règles de territorialité des frais afférents aux droits de propriété intellectuelle.
 
- Ainsi, pour bénéficier de l’avantage « jeunes docteurs », l’appréciation
+• Ainsi, pour bénéficier de l’avantage « jeunes docteurs », l’appréciation
 
 de la stabilité de l’effectif salarié ne s’effectue plus au niveau de l’entreprise dans son ensemble mais au niveau des seuls personnels de recherche.
 
- D’autre part, certains frais liés à la propriété intellectuelle (frais de
+• D’autre part, certains frais liés à la propriété intellectuelle (frais de
 
 prise et de maintenance de brevets et de certificats d’obtention végétale, frais de dessins et modèles exposés dans le cadre du crédit d’impôt innovation exposés hors de l’espace économique européen) deviennent éligibles. Ces deux assouplissements, dont il était indiqué, lors du dépôt du projet de loi de finances, qu’ils n’avaient pas, compte tenu des données disponibles, fait l’objet d’une évaluation chiffrée de leur coût, sont susceptibles d’augmenter le coût du CIR pour le budget de l’.
 

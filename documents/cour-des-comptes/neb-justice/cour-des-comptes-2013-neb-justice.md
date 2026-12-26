@@ -134,13 +134,13 @@ Enfin, il serait souhaitable que l’indicateur retenu pour qualifier le program
 
 La Cour formule quatre principales recommandations au titre de l’exercice 2013 :
 
- Recommandation n° 1 : Conformément à l’article 8 de la LOLF, prévoir que les autorisations d’engagement correspondant aux opérations immobilières financées en partenariat public-privé (PPP) couvrent l’intégralité de l’engagement de l’État, investissements et loyers, dès l’année où le contrat est conclu.
+− Recommandation n° 1 : Conformément à l’article 8 de la LOLF, prévoir que les autorisations d’engagement correspondant aux opérations immobilières financées en partenariat public-privé (PPP) couvrent l’intégralité de l’engagement de l’État, investissements et loyers, dès l’année où le contrat est conclu.
 
- Recommandation n° 2 : Corriger la sous-budgétisation chronique des dépenses relatives à la santé des détenus.
+− Recommandation n° 2 : Corriger la sous-budgétisation chronique des dépenses relatives à la santé des détenus.
 
- Recommandation n° 3 : Définir, dans le programme 107 – Administration pénitentiaire, un indicateur pertinent reflétant l’action du service pénitentiaire dans le domaine de la prévention de la récidive et de l’accompagnement des personnes placées sous main de justice.
+− Recommandation n° 3 : Définir, dans le programme 107 – Administration pénitentiaire, un indicateur pertinent reflétant l’action du service pénitentiaire dans le domaine de la prévention de la récidive et de l’accompagnement des personnes placées sous main de justice.
 
- Recommandation n° 4 : Sans préjudice des actions de fond à conduire pour mieux maîtriser la dépense, corriger la persistance de la sous-budgétisation des frais de justice.
+− Recommandation n° 4 : Sans préjudice des actions de fond à conduire pour mieux maîtriser la dépense, corriger la persistance de la sous-budgétisation des frais de justice.
 
 <!-- p. 8 -->
 
@@ -265,13 +265,13 @@ Cette évolution du niveau de programmation est liée aux orientations affichée
 
 -mise en œuvre d’un programme immobilier pénitentiaire repensé et développement des aménagements de peine, au service des objectifs de réinsertion comme de sécurité et d’humanité de la détention. Une partie des dépenses prévues par la loi de programmation pénitentiaire, axées sur le développement du nombre de places de prison, est abandonnée, en cohérence avec la volonté de développer l’accompagnement en « milieu ouvert ».
 
- Les crédits du titre 2
+− Les crédits du titre 2
 
 La LFI 2013 prévoyait 87 transferts d’emploi entre différents programmes de la mission Justice au profit du programme 310 – Conduite et pilotage de la politique de la justice afin de mettre en œuvre le projet de plateformes inter-directionnelles à Lille et à Nancy. Ce transfert interne n’a eu aucun impact sur les crédits du titre 2 de la mission.
 
 Dans la continuité des années précédentes, les missions du ministère de la justice ont été jugées prioritaires en 2013. En conséquence, non seulement ses effectifs n’étaient pas concernés par la règle du non remplacement d’un départ en retraite sur deux, mais le schéma d’emplois de la mission Justice prévoyait des créations nettes d’emplois pour 2013.
 
- Hors titre 2
+− Hors titre 2
 
 Pour la première fois depuis le passage à la LOLF, les dépenses de santé des détenus avaient fait l’objet d’un rebasage en PLF 2013 afin de tenir compte de la forte croissance de la population carcérale, ce qui répond à une demande de la Cour. L’enveloppe est ainsi passée de 90,6 M€ à 123,3 M€, soit une augmentation de 36,1 %.
 
@@ -407,7 +407,7 @@ En outre, comme chaque année, les factures du mois de décembre n’ont pu êtr
 
 #### 5 - Les comptes de commerce
 
- Le compte de commerce n° 909 – Régie industrielle des
+− Le compte de commerce n° 909 – Régie industrielle des
 
 établissements pénitentiaires
 
@@ -454,7 +454,7 @@ La baisse de la trésorerie constatée en novembre est due au remboursement, au 
 
 Le passage de ce compte sous CHORUS n’est toujours pas achevé, en raison de la nécessité d’apurer certaines anomalies créées par les écritures de l’exercice 2012.
 
- Le compte de commerce n° 912 – Cantine et travail des détenus
+− Le compte de commerce n° 912 – Cantine et travail des détenus
 
 dans le cadre pénitentiaire
 
@@ -552,11 +552,11 @@ Les crédits de titre 2 constituent la majeure partie du budget de la mission Ju
 
 Plusieurs mouvements budgétaires sont intervenus au cours de l’exercice 2013 dans la gestion des crédits du titre 2 :
 
- Le décret de transfert n° 2013-989 du 5 novembre 2013 concernant les délégués du préfet a abondé les programmes 107 et 182 en emplois (respectivement de 9 et 29 emplois) et en crédits (+ 1,98 M€).
+− Le décret de transfert n° 2013-989 du 5 novembre 2013 concernant les délégués du préfet a abondé les programmes 107 et 182 en emplois (respectivement de 9 et 29 emplois) et en crédits (+ 1,98 M€).
 
- Le décret d’avance n° 2013-1072 du 28 novembre 2013 a annulé sur le programme 166 – Justice judiciaire, en AE et en CP, 10,2 M€ de crédits du titre 2 devenus sans objet en raison des difficultés de recrutement de magistrats de l’ordre judiciaire.
+− Le décret d’avance n° 2013-1072 du 28 novembre 2013 a annulé sur le programme 166 – Justice judiciaire, en AE et en CP, 10,2 M€ de crédits du titre 2 devenus sans objet en raison des difficultés de recrutement de magistrats de l’ordre judiciaire.
 
- Le décret n° 2013-1064 du 25 novembre 2013 a abaissé de 30 points le taux de cotisation employeur au CAS pensions des personnels civils des ministères, ce qui a permis de dégager près de 59 M€ pour la mission Justice, dont 48,3 M€ ont été annulés par décret d’avance et par la LFR. La diminution des crédits a été portée sur la masse salariale du seul mois de décembre 2013, ce qui crée un profil atypique de l’exécution de la dépense du titre 2.
+− Le décret n° 2013-1064 du 25 novembre 2013 a abaissé de 30 points le taux de cotisation employeur au CAS pensions des personnels civils des ministères, ce qui a permis de dégager près de 59 M€ pour la mission Justice, dont 48,3 M€ ont été annulés par décret d’avance et par la LFR. La diminution des crédits a été portée sur la masse salariale du seul mois de décembre 2013, ce qui crée un profil atypique de l’exécution de la dépense du titre 2.
 
 Il est à noter également que le ministère de la justice a récupéré des indus sur paye et procédé à des rétablissements de crédits. Au total,
 
@@ -1032,14 +1032,14 @@ Deux de ces recommandations peuvent être levées :
 
 Trois recommandations, non suivies d’effet, sont, en revanche, maintenues :
 
- la direction de l’administration pénitentiaire continue à utiliser le taux d’aménagement de peine en tant qu’indicateur de de performance de la prévention de la récidive et de l’accompagnement des personnes placées sous main de justice alors que cet indicateur du programme 107 – Administration pénitentiaire ne semble pas le plus probant en la matière ; la recommandation n° 3 est en conséquence maintenue.
+− la direction de l’administration pénitentiaire continue à utiliser le taux d’aménagement de peine en tant qu’indicateur de de performance de la prévention de la récidive et de l’accompagnement des personnes placées sous main de justice alors que cet indicateur du programme 107 – Administration pénitentiaire ne semble pas le plus probant en la matière ; la recommandation n° 3 est en conséquence maintenue.
 
- les dépenses de santé des détenus ont certes fait l’objet d’un rebasage et l’enveloppe a été augmentée mais ce rebasage n’a pas permis de payer l'intégralité des sommes dues à la sécurité sociale, comme les récents travaux de la Cour relatifs à la santé des personnes détenues l’ont d’ailleurs mis en lumière ; la recommandation n° 4 est également maintenue et sa rédaction insiste désormais sur la sous-budgétisation persistante de ces dépenses.
+− les dépenses de santé des détenus ont certes fait l’objet d’un rebasage et l’enveloppe a été augmentée mais ce rebasage n’a pas permis de payer l'intégralité des sommes dues à la sécurité sociale, comme les récents travaux de la Cour relatifs à la santé des personnes détenues l’ont d’ailleurs mis en lumière ; la recommandation n° 4 est également maintenue et sa rédaction insiste désormais sur la sous-budgétisation persistante de ces dépenses.
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES ET CANTINE ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE 43 -->
 
- les enveloppes d’AE ouvertes sur le titre 3 ne permettent toujours pas de couvrir les loyers correspondant aux opérations immobilières financées en PPP sur toute la durée de l’engagement ; la recommandation n° 5 est donc maintenue.
+− les enveloppes d’AE ouvertes sur le titre 3 ne permettent toujours pas de couvrir les loyers correspondant aux opérations immobilières financées en PPP sur toute la durée de l’engagement ; la recommandation n° 5 est donc maintenue.
 
 Enfin, une recommandation nouvelle est introduite, consistant à maîtriser les dépenses de frais de justice et à corriger la sous-budgétisation chronique de ces crédits.
 

@@ -2739,13 +2739,13 @@ Sources des données : La masse totale des prestations de retraite est détermin
 
 Le fonds de solidarité vieillesse (FSV), créé par la loi du 22 juillet 1993 et en place depuis janvier 1994, a pour mission de financer, au moyen de recettes qui lui sont affectées, divers avantages vieillesse à caractère non contributif relevant de la solidarité nationale servis par les régimes de vieillesse de sécurité sociale. Cette prise en charge financière concerne essentiellement :
 
- les allocations du minimum vieillesse pour tous les régimes de retraite ;
+• les allocations du minimum vieillesse pour tous les régimes de retraite ;
 
- les majorations pour conjoint à charge servies par le régime général (Cnav, y compris indépendants) et le régime aligné des salariés agricoles ;
+• les majorations pour conjoint à charge servies par le régime général (Cnav, y compris indépendants) et le régime aligné des salariés agricoles ;
 
- une partie du coût du minimum contributif ;
+• une partie du coût du minimum contributif ;
 
- la prise en charge forfaitaire des cotisations de retraite, au titre de la validation gratuite des périodes non travaillées, en cas de chômage ou d’arrêts de travail, pour le régime général et pour les salariés agricoles.
+• la prise en charge forfaitaire des cotisations de retraite, au titre de la validation gratuite des périodes non travaillées, en cas de chômage ou d’arrêts de travail, pour le régime général et pour les salariés agricoles.
 
 Les dépenses du FSV varient en fonction des évolutions législatives et du contexte économique
 
@@ -2817,13 +2817,13 @@ Les produits et charges de compensation permettent de faire converger les régim
 
 Les produits et charges du niveau 3 compris dans ce 3ème ratio correspondent à la somme des montants du niveau 2 et des éléments ci-dessous :
 
- les impôts et taxes affectées (hors ceux compensant des exonérations qui sont déjà intégrés) ;
+− les impôts et taxes affectées (hors ceux compensant des exonérations qui sont déjà intégrés) ;
 
- les prises en charge de prestations, notamment
+− les prises en charge de prestations, notamment
 
 celles du FSV au titre du minimum vieillesse, du minimum contributif  et des majorations de pensions pour conjoint à charge qui s’élèvent au total à 5,6 Md€ en 2017 ;
 
- les autres transferts, en particulier les transferts
+− les autres transferts, en particulier les transferts
 
 entre la CNIEG, la Cnav et l’AGIRC et l’ARRCO dans le cadre de l’adossement de la CNIEG aux régimes de droit commun et les diverses charges et produits techniques.
 

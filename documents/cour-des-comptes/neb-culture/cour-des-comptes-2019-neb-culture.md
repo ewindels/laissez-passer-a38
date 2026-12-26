@@ -251,14 +251,14 @@ Au total, le budget du programme 131 s’établit au PLF 2019 à 783,90 M€ en 
 
 Les crédits dédiés au soutien à la création, la production et la diffusion du spectacle vivant (action n°1) représentent 90,1% des crédits (CP) du programme au PLF tandis que l’action n°2 de soutien à la création, la production et la diffusion des arts visuels représente un peu moins de 10% des prévisions de crédits du programme.
 
- En 2019, le périmètre du programme 131 reste inchangé.  L’action 02 a cependant été renommée comme suit : « Soutien à la création, à la production et à la diffusion des arts visuels » (précédemment arts plastiques).  Les sous-actions de l’action 02 ont été renommées à la suite de ce changement d’intitulé :
+• En 2019, le périmètre du programme 131 reste inchangé. • L’action 02 a cependant été renommée comme suit : « Soutien à la création, à la production et à la diffusion des arts visuels » (précédemment arts plastiques).  Les sous-actions de l’action 02 ont été renommées à la suite de ce changement d’intitulé :
 
 -Sous-action 01 : « Arts visuels (CPER) » ; - Sous-action 02 : « Acquisitions et commandes publiques dans le secteur des arts visuels » ; - Sous-action 04 : « Structuration des professions et de l’économie du secteur des arts visuels » ; - Sous-action 06 : « Aide à la création et la diffusion en matière d’arts visuels » ; - Sous-action 08 : « Institutions et lieux de création et de diffusion en matière d’arts visuels ».
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
- Le P-131 fait l’objet de 2,1M€ de transferts internes en AE=CP provenant des deux autres programmes qui relèvent d’ajustements techniques.
+• Le P-131 fait l’objet de 2,1M€ de transferts internes en AE=CP provenant des deux autres programmes qui relèvent d’ajustements techniques.
 
 ###### Programme 175 Patrimoines :
 
@@ -266,7 +266,7 @@ Le projet de loi de finances affichait pour 2019 une augmentation sensible des a
 
 Les crédits consacrés aux monuments historiques et au patrimoine monumental (action n°1) représentent respectivement 45,9% des AE et 38,7% des CP du programme. Les crédits consacrés au patrimoine des musées de France (action n°3) représentent respectivement 33,9% des AE et 37,9% des CP. Les autres actions représentent des crédits plus faibles : 3,6% des crédits du programme sont consacrés à l’architecture et aux espaces protégés (action n°2), 3,4% au patrimoine archivistique et aux célébrations nationales (action n°4), 15,3% au patrimoine archéologique (action n°9).
 
- En 2019, l’action 07 « Patrimoine linguistique » a été supprimée, afin de tenir compte du transfert des crédits de la Délégation Générale à la langue française et aux langues de France (DGLFLF) du P 175 vers le P 224. Toutes les sous-actions correspondantes ont de facto été supprimées.  Transferts internes à la mission : - Le P.175 fait l’objet de 0,45 M€ de transferts entrants en AE=CP venant du P. 224 au titre du plan de rattrapage indemnitaire pour les agents titulaires en établissements publics - -3,2 M€ en AE=CP de transferts sortants correspond au transfert de l’action 07 vers le P224 - - 0,39 M€ vers les P224 ou le P131 correspondent à des titularisations (au titre notamment du dispositif Sauvadet) ou à des mutations.  Transferts externes à la mission : - - 2,4 M€ en AE=CP correspond à un transfert vers le P.167 « Lien entre la Nation et son armée » pour l’organisation des célébrations de la fête nationale du 14 juillet.
+• En 2019, l’action 07 « Patrimoine linguistique » a été supprimée, afin de tenir compte du transfert des crédits de la Délégation Générale à la langue française et aux langues de France (DGLFLF) du P 175 vers le P 224. Toutes les sous-actions correspondantes ont de facto été supprimées. • Transferts internes à la mission : - Le P.175 fait l’objet de 0,45 M€ de transferts entrants en AE=CP venant du P. 224 au titre du plan de rattrapage indemnitaire pour les agents titulaires en établissements publics - -3,2 M€ en AE=CP de transferts sortants correspond au transfert de l’action 07 vers le P224 - - 0,39 M€ vers les P224 ou le P131 correspondent à des titularisations (au titre notamment du dispositif Sauvadet) ou à des mutations. • Transferts externes à la mission : - - 2,4 M€ en AE=CP correspond à un transfert vers le P.167 « Lien entre la Nation et son armée » pour l’organisation des célébrations de la fête nationale du 14 juillet.
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION CULTURE 19 -->
@@ -279,7 +279,7 @@ Le PLF proposait pour le P224 hors dépenses de personnel, un montant d’AE de 
 
 Les fonctions de soutien au ministère représentaient 60,4 % des 61,5% des CP. Le soutien aux établissements d’enseignement supérieur et l’insertion professionnelle représentaient 20,25% des AE et 19,8% des CP du programme. Les autres actions représentaient des crédits plus faibles (en AE=CP) soit 15,6% pour le soutien à la démocratisation et à l’éducation artistique et culturelle, 2,36% pour le soutien à l’emploi dans le secteur culturel, 0,58% pour l’action culturelle internationale et 0,25% pour la langue française et les langues de France.
 
- En 2019, quatre modifications ont été apportées au périmètre du programme 224 :
+• En 2019, quatre modifications ont été apportées au périmètre du programme 224 :
 
 La suppression du dispositif des loyers budgétaires conduisant à un « débasage » de 20,4 M€: « L’information sur la valeur économique des biens immobiliers de l’État occupés sera désormais traitée dans le cadre d’instruments non budgétaires, leur facturation est supprimée et les crédits ne sont plus comptabilisés au titre des dépenses de fonctionnement » précise le ministère, conformément à une décision interministérielle (PLF 2019) ;
 
@@ -292,13 +292,13 @@ La suppression du dispositif des loyers budgétaires conduisant à un « débasa
 
 -Création d’une action 09 « Langue française et langues de France » afin de tenir compte du transfert des crédits relatifs au patrimoine linguistique du programme 175 vers le programme 224. Une sous-action 01 « Politique linguistique » a été créée.
 
- Transferts internes à la mission :
+• Transferts internes à la mission :
 
 -Consolidation des mouvements de transferts liés à la titularisation d’agents dans le cadre du dispositif Sauvadet conduisant à un solde de 281 525€ pour le T2 du P.224 provenant du P.175
 
 -Divers mouvements de crédits entrants et sortants internes à la mission en T2 et Hors T2 au solde positif de 833 062€ correspondant à la reprise de l’action 07 du P.175 (voir supra), et à des transferts vers des établissements publics, de crédits de fonctionnement et de personnels.
 
- Deux transferts externes d’un montant total de – 640 000€ en AE=CP : l’un vers le programme 334 correspondant des éléments de rémunération catégoriels pour la BNF et l’autre vers le programme 186 (Universcience).
+• Deux transferts externes d’un montant total de – 640 000€ en AE=CP : l’un vers le programme 334 correspondant des éléments de rémunération catégoriels pour la BNF et l’autre vers le programme 186 (Universcience).
 
 Soit un solde positif de transferts de + 0,48 M€ en AE=CP.
 
@@ -306,18 +306,18 @@ Soit un solde positif de transferts de + 0,48 M€ en AE=CP.
 
 Les débats parlementaires se sont traduits par :
 
- Un rabot sur la mission Culture d’un montant de 7,8 M€ imputés sur les programme 224 HT2 (-5,23 M€ portant sur le Pass Culture) et le programme 131 (-1,4 M€) et 175 (-1,4 M€) ;
+• Un rabot sur la mission Culture d’un montant de 7,8 M€ imputés sur les programme 224 HT2 (-5,23 M€ portant sur le Pass Culture) et le programme 131 (-1,4 M€) et 175 (-1,4 M€) ;
 
- Une majoration de 0,21 M€ sur le programme 224 HT2 au titre du rendez-vous salarial ;
+• Une majoration de 0,21 M€ sur le programme 224 HT2 au titre du rendez-vous salarial ;
 
- Une minoration de 17,4 M€ des crédits de titre 2 du programme 224 ainsi qu’une majoration du même montant des crédits du programme 175 dans le cadre de la mise en œuvre de la délégation de gestion des emplois et de la masse salariale au sein de l’établissement public du
+• Une minoration de 17,4 M€ des crédits de titre 2 du programme 224 ainsi qu’une majoration du même montant des crédits du programme 175 dans le cadre de la mise en œuvre de la délégation de gestion des emplois et de la masse salariale au sein de l’établissement public du
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION CULTURE 21 -->
 
 Centre des monuments nationaux (CMN) : ce transfert prévu de longue date a été porté par un amendement parlementaire13. L’amendement précisait que « s’agissant du CMN, la délégation de gestion sera effective au 1er avril 2019 entraînant un relèvement du plafond d’autorisations d’emplois de 350 ETPT et un abondement de la subvention pour charges de service public à hauteur de 17,4 M€, incluant les moyens correspondant à la gestion de ces effectifs ».
 
- une majoration en AE uniquement de 1,6 M€ des crédits du programme 175 au titre de l’opération des abords du Grand Palais.
+• une majoration en AE uniquement de 1,6 M€ des crédits du programme 175 au titre de l’opération des abords du Grand Palais.
 
 ###### 1.1.1.4 Les conséquences des mesures de transfert sur l’imputation des dépenses par titre ou par catégorie
 
@@ -663,11 +663,11 @@ Les évolutions du contrôle budgétaire
 
 Le contrôle budgétaire connaît une évolution en fin d’année 2019 sous le triple effet de :
 
- La suspension partielle expérimentale du contrôle budgétaire a priori, suite à l’arrêté du ministère de l’action et des comptes publics du 28 décembre 201824. Tout au long de l’année 2019, le CBCM en collaboration avec les services du ministère s’est attaché à préciser à partir de l’arrêté susmentionné et de la liste des actes, le choix des actes contrôlés a priori et leur modulation selon des seuils et les risques identifiés. Il s’est employé également à faire progresser la réflexion sur l’importance de la programmation et sur la nécessité d’en améliorer la qualité, par une incitation à davantage de précisions, afin de prévenir les risques de soutenabilité et de non-respect des plafonds d’emplois. Le CBCM souhaite également amener les responsables de programme à être en capacité de s’adapter aux aléas de la gestion, à d’éventuels décrets d’annulation et à pouvoir réviser leurs priorités en cours d’année, grâce à des mécanismes auto-assurantiels.
+• La suspension partielle expérimentale du contrôle budgétaire a priori, suite à l’arrêté du ministère de l’action et des comptes publics du 28 décembre 201824. Tout au long de l’année 2019, le CBCM en collaboration avec les services du ministère s’est attaché à préciser à partir de l’arrêté susmentionné et de la liste des actes, le choix des actes contrôlés a priori et leur modulation selon des seuils et les risques identifiés. Il s’est employé également à faire progresser la réflexion sur l’importance de la programmation et sur la nécessité d’en améliorer la qualité, par une incitation à davantage de précisions, afin de prévenir les risques de soutenabilité et de non-respect des plafonds d’emplois. Le CBCM souhaite également amener les responsables de programme à être en capacité de s’adapter aux aléas de la gestion, à d’éventuels décrets d’annulation et à pouvoir réviser leurs priorités en cours d’année, grâce à des mécanismes auto-assurantiels.
 
- Le développement en contrepartie des contrôles a posteriori. L’expérimentation de l’allègement des contrôles a priori pour une durée de deux ans n’a pu débuter concrètement qu’en toute fin d’année 2019 et il est encore trop tôt pour en mesurer les effets. Le CBCM note qu’à ce jour (février 2020) « il n’y a pas eu d’action de contrôle a posteriori partenarial engagée ».
+• Le développement en contrepartie des contrôles a posteriori. L’expérimentation de l’allègement des contrôles a priori pour une durée de deux ans n’a pu débuter concrètement qu’en toute fin d’année 2019 et il est encore trop tôt pour en mesurer les effets. Le CBCM note qu’à ce jour (février 2020) « il n’y a pas eu d’action de contrôle a posteriori partenarial engagée ».
 
- Le lancement et le renforcement des dispositifs et de la gouvernance ministérielle du contrôle interne mené en dialogue avec le CBCM.
+• Le lancement et le renforcement des dispositifs et de la gouvernance ministérielle du contrôle interne mené en dialogue avec le CBCM.
 
 [^24]: 24 L’article 106 du décret GBCP modifié prévoit en effet la possibilité d’expérimenter, pour une durée déterminée, une modulation du contrôle budgétaire effectué en application de l’article 105, selon des modalités définies par arrêté du ministre chargé du budget.
 
@@ -1425,11 +1425,11 @@ Le rythme de consommation réelle des CP est pourtant beaucoup plus lent puisque
 
 La projection de consommation de CP sur AE antérieures à 2020 porte sur des objets très semblables à ceux de 2019 :
 
- Les opérations menées en DRAC au bénéfice des monuments historiques, des musées territoriaux ou du patrimoine archivistique et archéologique (151,93 M€ soit 68% des 224,7 M€)
+• Les opérations menées en DRAC au bénéfice des monuments historiques, des musées territoriaux ou du patrimoine archivistique et archéologique (151,93 M€ soit 68% des 224,7 M€)
 
- Des crédits centraux alloués à la restauration des monuments historiques, à des grands projets (site Richelieu, site des Archives nationales de Paris) et au bail pour le gardiennage des biens culturels (50,21 M€ soit 22%)
+• Des crédits centraux alloués à la restauration des monuments historiques, à des grands projets (site Richelieu, site des Archives nationales de Paris) et au bail pour le gardiennage des biens culturels (50,21 M€ soit 22%)
 
- Des contributions aux schémas directeurs de Versailles, du Grand-Palais, de Fontainebleau et aux investissements pour la rénovation de la chenille du Centre National d’Art et de Culture-Georges Pompidou (22,52 M€ soit 10%)
+• Des contributions aux schémas directeurs de Versailles, du Grand-Palais, de Fontainebleau et aux investissements pour la rénovation de la chenille du Centre National d’Art et de Culture-Georges Pompidou (22,52 M€ soit 10%)
 
 Dans sa réponse, « le ministère de la Culture souscrit à la recommandation de la Cour mais souhaite néanmoins valoriser les efforts déjà engagés en vue d’améliorer le suivi des autorisations d’engagement des années antérieures et des prévisions de consommation de crédits de paiement ». Il présente à la suite les efforts réalisés :
 
@@ -1482,12 +1482,12 @@ Le montant des reports de la gestion 2018 vers la gestion 2019 pour le programme
 
 Les reports de 2019 vers 2020 s’élèvent à 7 717 938 € en AE et 6 268 743 € en CP et se décomposent de la manière suivante :
 
- 6 268 743 € en AE=CP au titre de reports frictionnels ; o 6 150 000 € en AE et en CP correspondant aux crédits destiné au GIP Berthier et qui n’ont pu être versés en 2019 en raison du retard pris dans la notification du marché de maîtrise d’œuvre ; o 118 743 € en AE et en CP correspondant aux attributions de produits du Mobilier National.
+• 6 268 743 € en AE=CP au titre de reports frictionnels ; o 6 150 000 € en AE et en CP correspondant aux crédits destiné au GIP Berthier et qui n’ont pu être versés en 2019 en raison du retard pris dans la notification du marché de maîtrise d’œuvre ; o 118 743 € en AE et en CP correspondant aux attributions de produits du Mobilier National.
 
 <!-- p. 71 -->
 <!-- entete-page: MISSION CULTURE 71 -->
 
- Aucun report de crédit n’est prévu au titre des fonds de concours ;  1 449 195 € en AE au titre des reports d’AENE.
+• Aucun report de crédit n’est prévu au titre des fonds de concours ; • 1 449 195 € en AE au titre des reports d’AENE.
 
 ###### Programme 175 « Patrimoines »
 
@@ -1495,7 +1495,7 @@ Le montant des reports de la gestion 2018 vers la gestion 2019 pour le programme
 
 Les reports 2019 vers 2020 s’élèvent à 119 839 392 € en AE et 61 465 907 € en CP et se décomposent comme suit :
 
- 70 808 926 € en AE et 61 465 907 € en CP au titre des reports sur fonds de concours.  Aucun crédit en AE et CP au titre des reports de droit commun.  49 024 529 € en AE au titre des reports d’AENE.
+• 70 808 926 € en AE et 61 465 907 € en CP au titre des reports sur fonds de concours. • Aucun crédit en AE et CP au titre des reports de droit commun. • 49 024 529 € en AE au titre des reports d’AENE.
 
 ###### Programme 224 « Transmission des savoirs et démocratisation de la culture »
 
@@ -1503,7 +1503,7 @@ Le montant des reports de la gestion 2018 vers la gestion 2019 pour le programme
 
 Les reports 2019 vers 2020 s’élèveraient à 12 313 116 € en AE et 17 269 056 € en CP et se décomposent comme suit :
 
- Les demandes de reports de crédits de droit commun s’élèvent à 10 196 002 € en AE et 11 328 674 € en CP dont 164 574 € en AE et en CP d’attributions de produits et 10 000 000 € de reports arbitrés en lettre plafond au titre du Pass Culture.  Les reports demandés au titre des fonds de concours s’élèvent à 1 771 886 € en AE et 5 940 381 € en CP.  Les demandes de reports d’AENE s’élèvent à 345 228 € en AE.
+• Les demandes de reports de crédits de droit commun s’élèvent à 10 196 002 € en AE et 11 328 674 € en CP dont 164 574 € en AE et en CP d’attributions de produits et 10 000 000 € de reports arbitrés en lettre plafond au titre du Pass Culture. • Les reports demandés au titre des fonds de concours s’élèvent à 1 771 886 € en AE et 5 940 381 € en CP. • Les demandes de reports d’AENE s’élèvent à 345 228 € en AE.
 
 #### 1.4.2 Comment s’inscrit l’exécution 2019 au regard de la LPFP 2018-2022 ?
 
@@ -1572,16 +1572,16 @@ Comme en 2018 la réserve de précaution du programme 175 d’un montant de 25,4
 
 Ce dégel traduit une tension budgétaire née de la concomitance de :
 
- La mise en œuvre à partir de 2018 du Loto du Patrimoine, créé en LFR 2017, qui a donné lieu à une polémique entre le ministère de l’action et des comptes publics et le Président de la mission Patrimoine en péril autour des recettes fiscales attachées au Loto. Celles-ci ont été neutralisées en budgétisation à hauteur de 14 M€ en 2018 et en 2019. La question s’est résolue en 2019 par le vote en LFR du dégel des crédits du programme et par l’engagement du ministre de la Culture d’abonder les sommes reversées à la Fondation du Patrimoine43 à due concurrence des taxes induites. Le succès du Loto représente également une pression sur les crédits territorialisés des DRAC, car 57% des immeubles retenus sont classés ou inscrits.
+• La mise en œuvre à partir de 2018 du Loto du Patrimoine, créé en LFR 2017, qui a donné lieu à une polémique entre le ministère de l’action et des comptes publics et le Président de la mission Patrimoine en péril autour des recettes fiscales attachées au Loto. Celles-ci ont été neutralisées en budgétisation à hauteur de 14 M€ en 2018 et en 2019. La question s’est résolue en 2019 par le vote en LFR du dégel des crédits du programme et par l’engagement du ministre de la Culture d’abonder les sommes reversées à la Fondation du Patrimoine43 à due concurrence des taxes induites. Le succès du Loto représente également une pression sur les crédits territorialisés des DRAC, car 57% des immeubles retenus sont classés ou inscrits.
 
- Un niveau particulièrement élevé d’exécution des crédits dédiés aux monuments historiques44 et patrimoine monumental : le PLF 2020 propose une augmentation de +66,8 M€ des CP ( 412,6 M€ proposés en 2020 au lieu de 345 M€ en 2019) pour répondre à cette tendance. Le nouveau fonds incitatif partenarial (FIP) créé en 2018 participe de cette progression. Le FIP permet d’abonder les aides habituellement accordées par les DRAC pour la sauvegarde du patrimoine protégé privé et public des petites communes (patrimoine religieux pour l’essentiel), dans la limite de 80% de la dépense. Le besoin de décaissement correspondant est évalué à 13,5M €de CP en 2020.
+• Un niveau particulièrement élevé d’exécution des crédits dédiés aux monuments historiques44 et patrimoine monumental : le PLF 2020 propose une augmentation de +66,8 M€ des CP ( 412,6 M€ proposés en 2020 au lieu de 345 M€ en 2019) pour répondre à cette tendance. Le nouveau fonds incitatif partenarial (FIP) créé en 2018 participe de cette progression. Le FIP permet d’abonder les aides habituellement accordées par les DRAC pour la sauvegarde du patrimoine protégé privé et public des petites communes (patrimoine religieux pour l’essentiel), dans la limite de 80% de la dépense. Le besoin de décaissement correspondant est évalué à 13,5M €de CP en 2020.
 
 [^43]: 43 Le Loto représentait 21,5 M€ de recettes en 2018 pour la Fondation du patrimoine 44 En 2018, 44 198 immeubles et 290 000 objets mobiliers étaient classés ou inscrits au titre des monuments historiques
 
 <!-- p. 75 -->
 <!-- entete-page: MISSION CULTURE 75 -->
 
- La situation toujours préoccupante de l’INRAP, seconde subvention pour charge de service public versée aux opérateurs du programme P175 (81,1 M€ en AE=CP en LFI 2019 et PLF 2020) derrière Le Louvre (85,6 M€). L’équilibre financier de l’Établissement est rendu possible grâce à la budgétisation du soutien apporté au Fonds National d’Archéologie Préventive géré par l’INRAP, après la reprise par l’État en 2016 de l’administration de la redevance et grâce à la perception du crédit d’impôt recherche sur les activités marchandes (11,7 M€ en 2017 et 11,8 M€ en 2018). Cf. annexe n°11.
+• La situation toujours préoccupante de l’INRAP, seconde subvention pour charge de service public versée aux opérateurs du programme P175 (81,1 M€ en AE=CP en LFI 2019 et PLF 2020) derrière Le Louvre (85,6 M€). L’équilibre financier de l’Établissement est rendu possible grâce à la budgétisation du soutien apporté au Fonds National d’Archéologie Préventive géré par l’INRAP, après la reprise par l’État en 2016 de l’administration de la redevance et grâce à la perception du crédit d’impôt recherche sur les activités marchandes (11,7 M€ en 2017 et 11,8 M€ en 2018). Cf. annexe n°11.
 
 Des incertitudes relatives à plusieurs grands travaux affectent également la soutenabilité de moyen terme : sécurisation et de reconstruction de Notre-Dame-de-Paris, musée de la francophonie de Villers-Cotterêts, etc.
 
@@ -1699,7 +1699,7 @@ L’indicateur 1.1. de mesure de l’innovation et de diversité de la création
 
 Les travaux financés par le ministère sur titre 5 et sur 7 dans les établissements d’enseignement artistiques (Écoles d’architecture, écoles nationales supérieures d’art, écoles du spectacle vivant) font émerger une double préoccupation47 :
 
- Il est aisé de constater que le pilotage en est très erratique (voir tableau 21 et graphiques 11 et 12). Il n’y a pas de correspondance entre le vote en LFI et la réalisation des AE et des CP. Les données des RAP confirment une tendance à sous-budgéter les dépenses de titre 7 (voir supra 1.3.2.5). Quant aux dépenses du titre 5, il est difficile d’en retrouver la logique ; les différents RAP 2015 à 2017 mentionnant de plus à trois reprises des erreurs d’imputation entre les différents titres.
+• Il est aisé de constater que le pilotage en est très erratique (voir tableau 21 et graphiques 11 et 12). Il n’y a pas de correspondance entre le vote en LFI et la réalisation des AE et des CP. Les données des RAP confirment une tendance à sous-budgéter les dépenses de titre 7 (voir supra 1.3.2.5). Quant aux dépenses du titre 5, il est difficile d’en retrouver la logique ; les différents RAP 2015 à 2017 mentionnant de plus à trois reprises des erreurs d’imputation entre les différents titres.
 
 ###### Tableau n° 21 : Suivi des dépenses d’investissement et de dotations pour travaux destinées aux établissements d’enseignement supérieur (en M€)
 
@@ -1792,7 +1792,7 @@ Source : RAP 2015 à 2018 - retraitement Cour des comptes
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
- Le défaut de pilotage peut également être constaté par le lancement en fin d’année 2019, de l’opération de relocalisation de l’École nationale supérieure d’art de Cergy budgété à hauteur de 0,5M€ d’AE=CP en LFI 2019 et finalement exécuté à hauteur de 12M€ en AE et de 1,25 M€ en CP.  Plusieurs écoles nécessitent des travaux sans délai en raison de leur état de vétusté (ENSA de Bourges notamment), de la présence d’amiante ou de plomb et du non-respect des normes, engageant la sécurité des étudiants. L’accessibilité est également un enjeu. Le ministère estime ainsi dans une note consacrée aux seuls écoles d’Art (hors les écoles d’architecture et du spectacle vivant) les besoins de court terme et moyen terme :
+• Le défaut de pilotage peut également être constaté par le lancement en fin d’année 2019, de l’opération de relocalisation de l’École nationale supérieure d’art de Cergy budgété à hauteur de 0,5M€ d’AE=CP en LFI 2019 et finalement exécuté à hauteur de 12M€ en AE et de 1,25 M€ en CP. • Plusieurs écoles nécessitent des travaux sans délai en raison de leur état de vétusté (ENSA de Bourges notamment), de la présence d’amiante ou de plomb et du non-respect des normes, engageant la sécurité des étudiants. L’accessibilité est également un enjeu. Le ministère estime ainsi dans une note consacrée aux seuls écoles d’Art (hors les écoles d’architecture et du spectacle vivant) les besoins de court terme et moyen terme :
 
 <!-- tableau id=p084-t348 pages=84 -->
 | Établissement › ENSBA (Beaux-Arts de Paris) › ENSA Décoratifs › ENSCI › ENSP Arles | Besoins ponctuels › 3,82 AE en LFI 2020 › 1,72 AE en LFI 2020 6 M€ de travaux urgents › 0,4M€ (surcoûts) Inauguration juillet 2019 | SDRA/besoin pérenne › SDRA entre 50 et 90M€ 2,5M€/an remise à niveau › Extension nécessaire, pas de programmation à ce jour › SD immobilier : 19 M€ › Extension achevée 21,75M€ dont 16 M€ pour le MCC |
@@ -2393,13 +2393,13 @@ Au-delà de la participation du CBCM à l’identification des risques et des pr
 
 ###### Parmi les actions communes marquantes 2019, qui témoignent du bon niveau de collaboration opérationnelle en la matière, on citera à titre d’exemples :
 
- Au titre des chantiers structurants du contrôle interne ministériel :
+• Au titre des chantiers structurants du contrôle interne ministériel :
 
 -la contribution du CBCM à l’élaboration de la charte ministérielle du contrôle interne : cette charte constitue désormais le cadre de référence ministériel commun aux CI métier et financier ;
 
 -les travaux de refonte de la cartographie des risques et du plan d’action ministériel (PAM) de CI financier : initiés en 2018, ces travaux ont porté tant sur le format de l’outil que sur ses éléments de fond72. L’objectif de cette refonte consistait non seulement, à améliorer l'analyse et le suivi des risques ministériels et à faciliter l’évaluation des dispositifs de CI financier, mais aussi, à poursuivre en cible le travail d’harmonisation des cartographies/PAM associés de CI financier et de CI métier. Ce chantier a permis d’aboutir en 2019 à un format d’outil plus lisible, opérationnel et resserré autour des principales priorités ministérielles et des différents réseaux (AC, DRAC, SCN, organismes).
 
- Concernant plus particulièrement le CI budgétaire, plusieurs actions ont été mises en œuvre en partenariat avec le CBCM, à titre d’exemples :
+• Concernant plus particulièrement le CI budgétaire, plusieurs actions ont été mises en œuvre en partenariat avec le CBCM, à titre d’exemples :
 
 -l’expérimentation de l’évaluation du dispositif de CI budgétaire sur le périmètre des organismes sous tutelle ministérielle : cette expérimentation a été engagée en 2018 par le CBCM, en lien avec la direction du Budget, auprès de deux organismes Culture, l’Institut national du patrimoine (INP) et le Centre des monuments nationaux (CMN)73. L’objectif était d’aboutir à l’élaboration d’un support/guide méthodologique de l’évaluation du CI budgétaire utile pour les contrôleurs ; les deux organismes Culture choisis ont été directement associés aux travaux de formalisation de la méthode d’évaluation d’un dispositif de CI budgétaire. Cette expérimentation a été étendue à six nouveaux organismes Culture en 2019 : le Théâtre national de La Colline, l’École nationale supérieure de création industrielle (ENSCI), l’Institut national de recherches archéologiques préventives (INRAP), le Centre national du livre (CNL), l’Opérateur du patrimoine et des projets immobiliers de la Culture (OPPIC) et l’Établissement public de Versailles (EPV) ;
 
@@ -2605,7 +2605,7 @@ Le Grand Palais, bâti pour l’Exposition universelle de 1900, est un site embl
 
 Le schéma directeur de restauration et d’aménagement du Grand Palais (SDRA-GP), validé par le conseil d’administration de la RMN-GP en 2011 et par la Commission nationale des monuments historiques en 2012, permettra de remplir plusieurs objectifs :
 
- redonner au Grand Palais sa cohérence et son unité d’origine ;  remettre le monument aux niveaux des normes techniques et de sécurité en vigueur ;  ouvrir de nouveaux espaces d’exposition et d’accueil en vue d’accueillir des événements de rang international. Le monument fait partie des sites patrimoniaux retenus pour accueillir les épreuves des jeux olympiques et paralympiques de 2024 (escrime et taekwondo).
+• redonner au Grand Palais sa cohérence et son unité d’origine ; • remettre le monument aux niveaux des normes techniques et de sécurité en vigueur ; • ouvrir de nouveaux espaces d’exposition et d’accueil en vue d’accueillir des événements de rang international. Le monument fait partie des sites patrimoniaux retenus pour accueillir les épreuves des jeux olympiques et paralympiques de 2024 (escrime et taekwondo).
 
 ###### Bilan chiffré, détaillé et commenté
 
@@ -2727,7 +2727,7 @@ La Cité du Théâtre est un projet qui devra impulser un nouvel élan artistiqu
 
 La Cité du Théâtre abritera :
 
- les nouveaux locaux du Conservatoire National Supérieur d’Art Dramatique ;  les salles de spectacle, de répétition et les espaces techniques de l’Odéon-Théâtre de l’Europe ;  deux salles pour la Comédie-Française lui permettant de présenter l’ensemble des répertoires et des formes contemporaines.
+• les nouveaux locaux du Conservatoire National Supérieur d’Art Dramatique ; • les salles de spectacle, de répétition et les espaces techniques de l’Odéon-Théâtre de l’Europe ; • deux salles pour la Comédie-Française lui permettant de présenter l’ensemble des répertoires et des formes contemporaines.
 
 Avec des espaces communs tournés vers le public, le partage des bibliothèques et des centres de ressources, des lieux de travail et de vie, la Cité du Théâtre a vocation à devenir un site culturel majeur favorisant la diversité sociale et générationnelle du nouveau quartier et s’inscrivant au cœur du Grand Paris.
 
@@ -2758,7 +2758,7 @@ Le « projet Bastille » traduit les perspectives de développement de l’Opér
 
 Le projet Bastille comportera ainsi deux volets :
 
- La construction d’ateliers sur le site de l’Opéra Bastille : cette opération consiste à rapatrier dans les espaces disponibles au sein de l’Opéra Bastille les fonctionnalités aujourd’hui assurées par les Ateliers Berthier, qui pourront être libérés ensuite pour la Cité du théâtre (une salle de répétition, une salle de peinture à l’italienne, des stockages de costumes et d’accessoires, une zone logistique de vérification et de réparation de décors) ;  L’aménagement de la salle modulable : cette salle, d’abord destinée aux répétitions, pourra aussi accueillir environ 800 spectateurs dans une très grande modularité. Les artistes vont répéter dans de meilleures conditions qu’à Berthier et libérer le plateau du Palais Garnier pour permettre d’y donner davantage de spectacles. L’Académie de l’Opéra National de Paris (jeune public ; jeunes artistes) pourra également y proposer ses spectacles. Par ailleurs, cette salle permettra de présenter une nouvelle offre culturelle à des prix accessibles au public : musique contemporaine ou baroque; danse contemporaine ; concerts de musique de chambre, etc. Enfin, cet espace permettra à l’Opéra de développer ses ressources propres, enjeu majeur pour l’établissement (location d’espaces, bar, billetterie, restaurant, etc.).
+• La construction d’ateliers sur le site de l’Opéra Bastille : cette opération consiste à rapatrier dans les espaces disponibles au sein de l’Opéra Bastille les fonctionnalités aujourd’hui assurées par les Ateliers Berthier, qui pourront être libérés ensuite pour la Cité du théâtre (une salle de répétition, une salle de peinture à l’italienne, des stockages de costumes et d’accessoires, une zone logistique de vérification et de réparation de décors) ; • L’aménagement de la salle modulable : cette salle, d’abord destinée aux répétitions, pourra aussi accueillir environ 800 spectateurs dans une très grande modularité. Les artistes vont répéter dans de meilleures conditions qu’à Berthier et libérer le plateau du Palais Garnier pour permettre d’y donner davantage de spectacles. L’Académie de l’Opéra National de Paris (jeune public ; jeunes artistes) pourra également y proposer ses spectacles. Par ailleurs, cette salle permettra de présenter une nouvelle offre culturelle à des prix accessibles au public : musique contemporaine ou baroque; danse contemporaine ; concerts de musique de chambre, etc. Enfin, cet espace permettra à l’Opéra de développer ses ressources propres, enjeu majeur pour l’établissement (location d’espaces, bar, billetterie, restaurant, etc.).
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
@@ -2892,7 +2892,7 @@ Cette réhabilitation vise notamment à rénover le bâtiment et ses équipement
 
 Soutenabilité du projet
 
- Plan de financement Le coût total actualisé du projet est estimé à 244,904 M€ TDC TTC, dont 125,14 M€ en phase 1 et 119,764 M€ en phase 2 (hors coût de déménagement et de premier équipement).
+➢ Plan de financement Le coût total actualisé du projet est estimé à 244,904 M€ TDC TTC, dont 125,14 M€ en phase 1 et 119,764 M€ en phase 2 (hors coût de déménagement et de premier équipement).
 
 Son financement est réparti de la façon suivante :
 
@@ -2960,11 +2960,11 @@ Une évaluation qualitative des impacts sociaux, économiques et environnementau
 
 Note transmise par le Ministère de la Culture
 
- Conditions de financement de l’Inrap
+➢ Conditions de financement de l’Inrap
 
 La nature de recettes « Subvention pour charges de service public » de l’INRAP est restée stable en 2019 par rapport à 2018. Elle s’établit à 79,75 M€ et intègre dans le dernier budget (BR1 voté en juillet 2019) :
 
- 7,24 M€ de subvention pour charge de service public.  73,83 M€ de subvention de fonctionnement.  0,48 M€ de subvention de fonctionnement recherche.
+• 7,24 M€ de subvention pour charge de service public. • 73,83 M€ de subvention de fonctionnement. • 0,48 M€ de subvention de fonctionnement recherche.
 
 En fin d’année 2019, l’établissement a reçu un complément de subvention de fonctionnement à hauteur de 2,5M€ dont 1,3 M€ correspondent au financement du diagnostic sous-marin du projet de ferme éolienne au large de Belle-Ile et de l’île de Groix ; 0,5M€ pour la poursuite des expérimentations de la gestion des vestiges et de la documentation archéologique ainsi que 0,7M€ au titre des surcoûts induits par la mise en œuvre des opérations de diagnostics. Ces compléments seront retranscrits au compte financier 2019.
 
@@ -2981,7 +2981,7 @@ La nature de recette « Recettes propres » de 66,88 M€ en 2019 est quasiment 
 
 L’INRAP a également bénéficié d’un transfert annuel de 22,6 M€ au titre du financement du Fonds national d’archéologie préventive, dont il assure la gestion pour le compte de l’État. Ce montant est en baisse par rapport aux 29,72 M€ anticipés aux BI 2019 et BR1 2019.
 
- Réformes structurelles
+➢ Réformes structurelles
 
 En 2019, l’établissement a mis en œuvre son contrat d’objectifs et de performance (COP) couvrant la période 2019-2022. Il s’est par ailleurs doté d’un schéma pluriannuel de stratégie immobilière (SPSI) pour la période 2019-2023. Approuvé au conseil d’administration du 15 mars 2019, ce SPSI doit permettre la poursuite de la réflexion engagée par l’INRAP sur le maillage territorial de ses implantations. Des projets de regroupement des sites de l’établissement en région parisienne ou de relocalisation à Châlons-en-Champagne (51) ou encore Rennes (35) sont en cours d’élaboration, en coordination avec la direction de l’immobilier de l’État (DIE), les représentants locaux de la politique immobilière de l’État ainsi que les ministères de tutelle.
 

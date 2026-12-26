@@ -107,7 +107,7 @@ AE CP
 
 ###### Principaux opérateurs :
 
-######  Agence nationale pour la rénovation urbaine  Agence nationale pour la cohésion sociale et l’égalité des chances  Business France
+###### • Agence nationale pour la rénovation urbaine • Agence nationale pour la cohésion sociale et l’égalité des chances • Business France
 
 ###### Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 

@@ -251,7 +251,7 @@ Au 31 décembre 2019, les AE affectées et non engagées (AENE) s’élevaient �
 
 Les AENE reportées concernent uniquement les opérations suivantes du programme 214 - Soutien de la politique de l’éducation nationale :
 
- des constructions scolaires à Mayotte (74 M€) ;  le regroupement des services académiques de Créteil et du CROUS sur le site Echat (24,5 M€) ;  le regroupement des services académiques de Nancy sur le site de l’ancienne École des Mines de Nancy (4,5 M€) ;  des restructurations ou réhabilitations de bâtiments des services déconcentrés (10,1 M€).
+• des constructions scolaires à Mayotte (74 M€) ; • le regroupement des services académiques de Créteil et du CROUS sur le site Echat (24,5 M€) ; • le regroupement des services académiques de Nancy sur le site de l’ancienne École des Mines de Nancy (4,5 M€) ; • des restructurations ou réhabilitations de bâtiments des services déconcentrés (10,1 M€).
 
 Après avoir diminué en 2019 (- 14 %), le montant des AENE au 31 décembre 2020 a bondi de 60 % pour atteindre 212,5 M€12, soit le niveau le plus élevé depuis 2010. Ces reports s’expliquent par le retard pris dans plusieurs opérations immobilières pour des raisons liées à la crise sanitaire (internat Jean Zay) ou à des procédures administratives (permis de construire du rectorat de Créteil en cours d’instruction ou suspension des travaux de construction du lycée de Mamoudzou à la demande de la commune dans l’attente d’un schéma global d’aménagement et de désenclavement de la zone de construction).
 
@@ -899,11 +899,11 @@ Tableau n° 21 : les crédits de formation des personnels enseignants (programme
 
 Les incidences de la crise sanitaire sur la consommation des crédits consacrés à la formation des enseignants varient selon les programmes.
 
-######  Programme 139 :
+###### • Programme 139 :
 
 Les crédits en LFI 2020, au titre des subventions aux centres de formation, ont été respectés. La dotation initiale, diminuée de 2,6 M€ pour prendre en compte une moindre dépense liée à l'impact de la Covid-19 sur l'activité des organismes de formation continue, a été établie par parité entre l’enseignement public et l’enseignement privé, conformément à la loi.
 
-######  Programme 140 :
+###### • Programme 140 :
 
 Globalement, les crédits consommés en 2020 au titre de la formation des personnels enseignants du premier degré (9,23 M€) sont en diminution de 4,02 M€ (- 30 %) par rapport à 2019 (13,26 M€) dont -0,18 M€ pour la formation initiale et -3,84 M€ pour la formation continue. Cette diminution s’explique, en premier lieu, par la baisse de 4 M€ des crédits HT2 inscrits au PLF 2020, mais également par l’impact de la crise sanitaire au cours de l’année.
 
@@ -914,7 +914,7 @@ Au cours de la période mars-juillet 2020, 3,20 M€ ont été consommés contre
 
 2,48 M€ (- 44 %). Cette situation est justifiée par l’annulation de nombreuses formations, le report de certains stages sur le dernier trimestre 2020 ou sur l’année 2021 et par la mise en place de formations à distance ne nécessitant pas de frais de déplacement.
 
-######  Programme 141 :
+###### • Programme 141 :
 
 15,4 M€ ont été consommés (en CP) au titre de la formation des enseignants du 2nd degré public (24,2 M€ en 2019).
 
@@ -943,7 +943,7 @@ Dès le 12 mai, une première estimation des économies a été réalisée et in
 
 Cette estimation des économies prenait en compte :
 
- L’annulation des examens au profit du contrôle continu ;  Les surcoûts relatifs à la réservation de salles et à la surveillance des concours reportés.
+− L’annulation des examens au profit du contrôle continu ; − Les surcoûts relatifs à la réservation de salles et à la surveillance des concours reportés.
 
 Les coûts des locaux et de surveillance sont majorés pour prendre en compte le report et les impératifs sanitaires des salles.
 
@@ -1218,7 +1218,7 @@ Un montant de 9,15 M€ (en AE et CP) a été rattaché, en gestion 2020, sur le
 
 Les principales opérations réalisées avec des fonds de concours pour l’année 2020 portent sur :
 
- L’aménagement de postes de travail pour les personnels en situation de handicap, via le fonds d’insertion des personnes handicapées dans la fonction publique (FIPHFP) pour 4,4 M€ en AE (P214 – FDC n°1-2-00038) ;  Le financement de l’innovation numérique pour l’excellence éducative : 17,12 M€ en AE et 26,37 M€ en CP (P214 - FDC n°1-2-00442) qui permet l’équipement d’établissements en produits numériques (matériels et prestations intellectuelles).
+• L’aménagement de postes de travail pour les personnels en situation de handicap, via le fonds d’insertion des personnes handicapées dans la fonction publique (FIPHFP) pour 4,4 M€ en AE (P214 – FDC n°1-2-00038) ; • Le financement de l’innovation numérique pour l’excellence éducative : 17,12 M€ en AE et 26,37 M€ en CP (P214 - FDC n°1-2-00442) qui permet l’équipement d’établissements en produits numériques (matériels et prestations intellectuelles).
 
 Le fonds de concours 1-3-00555 « participations diverses de tiers étrangers à des dépenses dans le domaine de l’éducation » (P230 HT2) a été supprimé en gestion 2020. Créé en 2019 pour recouvrer l’inscription des États aux Olympiades de la chimie 2019, il était devenu sans objet.
 
@@ -1367,7 +1367,7 @@ On constate cependant la complexité de ces procédures. Aussi, bien que la mobi
 
 Si la mission MIES ne bénéficie pas directement des crédits du PIA 3, qui d’ailleurs relèvent d’une mission dédiée, plusieurs projets ayant trait, indirectement, aux questions de l’éducation relèvent du ministère chargé de l’enseignement supérieur :
 
- Orientation : développement, en lien avec la réforme de l’accès au premier cycle des études supérieures portée par le gouvernement, d’outils et d’actions destinés à améliorer la transition vers les études supérieures, à aider les étudiants à s’orienter vers les filières les plus adaptées à leur projet et à leur profil et à augmenter ainsi leurs chances de réussite ;  Campus des métiers : renforcement des campus des métiers et des qualifications les plus innovants, afin de leur permettre de conforter leur rôle d'accélérateur des initiatives engagées pour répondre aux besoins de compétences des territoires et des entreprises, en articulant étroitement formation initiale et continue, emploi, innovation et recherche.
+• Orientation : développement, en lien avec la réforme de l’accès au premier cycle des études supérieures portée par le gouvernement, d’outils et d’actions destinés à améliorer la transition vers les études supérieures, à aider les étudiants à s’orienter vers les filières les plus adaptées à leur projet et à leur profil et à augmenter ainsi leurs chances de réussite ; • Campus des métiers : renforcement des campus des métiers et des qualifications les plus innovants, afin de leur permettre de conforter leur rôle d'accélérateur des initiatives engagées pour répondre aux besoins de compétences des territoires et des entreprises, en articulant étroitement formation initiale et continue, emploi, innovation et recherche.
 
 S’agissant en particulier du développement du numérique pour l’éducation70, le PIA 3 accompagne la création d’un « e-INSPE »71 (10 M€) et le déploiement, depuis la rentrée 2020, de deux « démonstrateurs » dans l’Aisne et le Val d’Oise (27,3 M€)72. Par ailleurs, ont été redéployés 15 M€ de crédits en subventions depuis l’action
 

@@ -266,7 +266,7 @@ Fin  septembre  2022,  le  ministre  de  l’éducation  nationale  et 
 
 Une mission constituée de six inspecteurs généraux a été chargée de produire ce rapport. Celui‐ci s’appuie sur  des  entretiens  menés  entre  novembre  2022  et  janvier  2023  dans  22  départements  situés dans 13 académies7. Dans chaque académie visitée, la mission s’est entretenue, à chaque fois que cela a été possible, avec le recteur et éventuellement avec certains de ses conseillers concernés par le sujet de la
 
- les REP+, réseaux d’éducation prioritaire renforcés, comprenant 2 458 écoles accueillant 452 799 élèves, soit 7 % des élèves scolarisés dans le premier degré ;  les REP, réseaux d’éducation prioritaire, comprenant 4 175 écoles accueillant 691 212 élèves, soit 10,7 % des élèves scolarisés
+− les REP+, réseaux d’éducation prioritaire renforcés, comprenant 2 458 écoles accueillant 452 799 élèves, soit 7 % des élèves scolarisés dans le premier degré ; − les REP, réseaux d’éducation prioritaire, comprenant 4 175 écoles accueillant 691 212 élèves, soit 10,7 % des élèves scolarisés
 
 dans le premier degré. La répartition par académie est disponible en annexe 3 de ce rapport. 6 La saisine du ministre est en annexe 2 de ce rapport. 7 Les 13 académies visitées sont Amiens, Bordeaux, Créteil, Grenoble, Lille, Lyon, Martinique, Mayotte, Montpellier, Nancy‐Metz, Normandie, Paris et Versailles.
 

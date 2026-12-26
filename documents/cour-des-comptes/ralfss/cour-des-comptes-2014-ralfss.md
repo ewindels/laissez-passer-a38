@@ -6961,13 +6961,13 @@ LES DISPOSITIFS MÉDICAUX : UNE DÉPENSE NON MAÎTRISÉE
 
 ###### Schéma n° 1 : demande d’inscription par le fabricant en « nom de marque »
 
- Dépôt du dossier de demande d’inscription, par le fabricant ou le distributeur, auprès du CEPS et de la CNEDiMTS  Produits concernés : produits présentant un caractère innovant et/ou dont l’impact sur les dépenses d’assurance maladie, les impératifs de santé publique, ou le contrôle des spécificités techniques nécessitent un suivi particulier  Durée d’inscription : cinq ans renouvelables
+• Dépôt du dossier de demande d’inscription, par le fabricant ou le distributeur, auprès du CEPS et de la CNEDiMTS • Produits concernés : produits présentant un caractère innovant et/ou dont l’impact sur les dépenses d’assurance maladie, les impératifs de santé publique, ou le contrôle des spécificités techniques nécessitent un suivi particulier • Durée d’inscription : cinq ans renouvelables
 
 Dossier du fabricant ou du distributeur transmis :
 
 À la Haute Autorité de santé (HAS) :
 
- Analyse dossier fabricant  Analyse de la littérature scientifique  Recours à une expertise externe (le cas échéant)
+• Analyse dossier fabricant • Analyse de la littérature scientifique • Recours à une expertise externe (le cas échéant)
 
 CNEDiMTS Évaluation du service attendu (SA) et de l’amélioration du service attendu (ASA)
 
@@ -6975,9 +6975,9 @@ Vote après délibération de la CNEDiMTS dans chaque
 
 indication
 
-SA insuffisant :  Avis défavorable à la prise en charge par l’assurance maladie
+SA insuffisant : • Avis défavorable à la prise en charge par l’assurance maladie
 
-SA suffisant : la CNEDiMTS détermine :  La place du produit dans la stratégie thérapeutique, ses modalités de prescription et d’utilisation  La population cible  L’ASA par rapport à un produit un acte ou une prestation comparable (comparateur)
+SA suffisant : la CNEDiMTS détermine : • La place du produit dans la stratégie thérapeutique, ses modalités de prescription et d’utilisation • La population cible • L’ASA par rapport à un produit un acte ou une prestation comparable (comparateur)
 
 <!-- tableau id=p315-t492 pages=315 -->
 |  |
@@ -6998,7 +6998,7 @@ Au Comité économique des produits de
 
 santé (CEPS) :
 
- Examen du dossier par le Comité  Négociation avec l’entreprise  Accord avec l’entreprise sur le tarif
+• Examen du dossier par le Comité • Négociation avec l’entreprise • Accord avec l’entreprise sur le tarif
 
 Convention entre le CEPS et le fabricant
 
@@ -10677,7 +10677,7 @@ Le déficit technique des régimes d’assurance-vieillesse de base des artisans
 
 - l’évolution peu dynamique des effectifs de cotisants.
 
-Selon les projections du RSI  effectuées avant la réforme de 2014  la progression du déficit devait être contenue entre 2011 (2,8 Md€, soit environ cinq mois de prestations) et 2030 (4 Md€, soit environ 5,8 mois de prestations), mais s’amplifier à compter de 2030, au gré de l’accélération de la croissance des prestations de droit direct. Le déficit devait ainsi atteindre près de 7,6 Md€ à l’horizon 2060, soit 7,4 mois de prestations.
+Selon les projections du RSI − effectuées avant la réforme de 2014 − la progression du déficit devait être contenue entre 2011 (2,8 Md€, soit environ cinq mois de prestations) et 2030 (4 Md€, soit environ 5,8 mois de prestations), mais s’amplifier à compter de 2030, au gré de l’accélération de la croissance des prestations de droit direct. Le déficit devait ainsi atteindre près de 7,6 Md€ à l’horizon 2060, soit 7,4 mois de prestations.
 
 \612. Les reculs de l'âge légal du départ et de l'âge du taux plein mis en œuvre par les réformes récentes conduisent à deux types d’effets contradictoires sur le besoin de financement via le montant des prestations de droit direct : la diminution des effectifs de retraités, qui influe à la baisse sur la masse des prestations et l'augmentation de la pension moyenne résultant de l'allongement de la durée d'assurance, qui influe à la hausse sur la masse des prestations.
 

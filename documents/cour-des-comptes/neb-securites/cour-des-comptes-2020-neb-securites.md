@@ -812,7 +812,7 @@ Par ailleurs, certaines économies indirectes sont partiellement induites par le
 
 En second lieu, la sous-exécution par rapport à la programmation initiale s’explique par le report en 2021 de l’entrée en vigueur de mesures catégorielles du protocole de 2016, retardée pour améliorer les dispositifs envisagés, à hauteur de 22 M€ dont :
 
- 10,82 M€ pour le report de la mesure d'avancement semi-automatique dès 25 ans d'ancienneté sur 2021, au sein de la réforme des voies d’avancement du CE,  2,2 M€ pour le report de la mise en œuvre de la revalorisation de la prime des officiers de police judiciaire,  1,96 M€ pour le report de la mise en œuvre des reclassements au sein de la police technique et scientifique.
+• 10,82 M€ pour le report de la mesure d'avancement semi-automatique dès 25 ans d'ancienneté sur 2021, au sein de la réforme des voies d’avancement du CE, • 2,2 M€ pour le report de la mise en œuvre de la revalorisation de la prime des officiers de police judiciaire, • 1,96 M€ pour le report de la mise en œuvre des reclassements au sein de la police technique et scientifique.
 
 Le décalage de l’entrée en vigueur de ces mesures aura un effet sur la soutenabilité des crédits de dépense de personnel en 2021.
 
@@ -945,23 +945,23 @@ Tableau n° 14 :  évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2019 | Montant 2020 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-| P 152 | Transport et déplacements | 24,5 | 21,8 | -11,02% |  |
-| › | Immobilier* | 652,9 | 698,8 | 7,03% |  |
-| › | dont entretien, maintenance | 57 | 72,6 | 27,37% |  |
-| › | Achat petit matériel | 21,3 | 50,3 | 136% |  |
-| › | Alimentation Gend. Mobile | 33,5 | 32 | -4,48% |  |
-| › | Transport et déplacements Gend. Mobile | 38,8 | 37 | -4,64% |  |
-|  | Réservations hôtels | 28 | 39 | 39,29% |  |
-|  | Alimentation CRS | 13,1 | 12 | -8,40% |  |
-|  | Carburant | 55,7 | 50 | -10,23% |  |
+| P 152 | Transport et déplacements | 24,5 | 21,8 | -11,02% | ↘  |
+| › | Immobilier* | 652,9 | 698,8 | 7,03% | ↗  |
+| › | dont entretien, maintenance | 57 | 72,6 | 27,37% | ↗  |
+| › | Achat petit matériel | 21,3 | 50,3 | 136% | ↗  |
+| › | Alimentation Gend. Mobile | 33,5 | 32 | -4,48% | ↘  |
+| › | Transport et déplacements Gend. Mobile | 38,8 | 37 | -4,64% | ↘  |
+|  | Réservations hôtels | 28 | 39 | 39,29% | ↗  |
+|  | Alimentation CRS | 13,1 | 12 | -8,40% | ↘  |
+|  | Carburant | 55,7 | 50 | -10,23% | ↘  |
 | P 176 |  |  |  |  |  |
-| › | Immobilier* | 220,5 | 239,4 | 8,57% |  |
-| › | dont entretien, maintenance | 25,9 | 33,7 | 30,12% |  |
-| › | Moyens de protection | 20,8 | 45,2 | 117,31% |  |
-| ›› P 161 | MCO Avions | 41,8 | 39,1 | -6,46% |  |
-| ›› | Retardant | 5 | 2,6 | -48,00% |  |
-| ›› | MCO Hélicoptères | 19 | 22,4 | 17,89% |  |
-| ›› | Carburant aéronefs | 11,9 | 6,6 | -44,54% |  |
+| › | Immobilier* | 220,5 | 239,4 | 8,57% | ↗  |
+| › | dont entretien, maintenance | 25,9 | 33,7 | 30,12% | ↗  |
+| › | Moyens de protection | 20,8 | 45,2 | 117,31% | ↗  |
+| ›› P 161 | MCO Avions | 41,8 | 39,1 | -6,46% | ↘  |
+| ›› | Retardant | 5 | 2,6 | -48,00% | ↘  |
+| ›› | MCO Hélicoptères | 19 | 22,4 | 17,89% | ↗  |
+| ›› | Carburant aéronefs | 11,9 | 6,6 | -44,54% | ↘  |
 <!-- /tableau -->
 
 Source : CHORUS
@@ -1282,7 +1282,7 @@ Pour la sécurité civile, l’augmentation des restes à payer reflète le poid
 
 #### 2.1.1 Le poids conjugué des revalorisations salariales et du dynamisme des recrutements
 
-Le principal risque pesant sur la soutenabilité des dépenses de la mission Sécurités réside dans le poids des mesures de revalorisation salariale accordées en 2016 puis en 201869. En 2020, l’augmentation des mesures nouvelles de dépenses de personnel en loi de finances initiale visait à financer ces mesures catégorielles pour un montant de 91,22 M€ pour la gendarmerie et de 276,26 M€ pour la police, dont 192,36M€ au titre de 2020 et 83,9 M€ pour l’application, en 2019, du protocole de 201870.
+Le principal risque pesant sur la soutenabilité des dépenses de la mission Sécurités réside dans le poids des mesures de revalorisation salariale accordées en 2016 puis en 201869. En 2020, l’augmentation des mesures nouvelles de dépenses de personnel en loi de finances initiale visait à financer ces mesures catégorielles pour un montant de 91,22 M€ pour la gendarmerie et de 276,26 M€ pour la police, dont 192,36▪M€ au titre de 2020 et 83,9 M€ pour l’application, en 2019, du protocole de 201870.
 
 Selon les protocoles conclus en 2016, les policiers et les gendarmes bénéficient de mesures indiciaires, indemnitaires et de carrière, complémentaires à celles nécessaires à la transposition aux différents corps de la police et de la gendarmerie du protocole de modernisation des parcours professionnels, des carrières et des rémunérations de 2015 (PPCR). L’ensemble de ces mesures catégorielles ont un coût supplémentaire annuel cumulé estimé à 475,3 M€ en 2022 pour la mission, hors contribution au CAS - Pensions71. Par ailleurs, toutes ces mesures, indemnitaires et statutaires, ont des effets de repyramidage des corps, augmentant mécaniquement la part des gradés les plus élevés et les dépenses de personnel associées.
 
@@ -1309,7 +1309,7 @@ Tableau n° 25 :  coûts annuels supplémentaires liés aux protocoles de 2016 (
 
 Source : Cour des comptes d’après responsables de programme
 
-En 2020, le coût supplémentaire des protocoles de 2016 est de 54,9 M€ pour la gendarmerie et de 79,9 M€ pour la police. Ce surcoût a baissé de 17,2 M€ par rapport à l'estimation fournie l'an dernier par la police nationale, en raison du décalage de l’entrée en vigueur de certaines mesures à 2021, dont l’avancement semi-automatique des sous-officiers au grade de brigadier après 25 ans de service, la prime des officiers de police judiciaire et les reclassements au sein de la police technique et scientifique (PTS). Ce report, induisant une charge supplémentaire estimée à 13M€ au titre de 2021, se justifie par une réforme plus globale visant à la simplification des voies d'avancement du corps d’encadrement et d’application (CEA) et à la revalorisation de la filière d'investigation.
+En 2020, le coût supplémentaire des protocoles de 2016 est de 54,9 M€ pour la gendarmerie et de 79,9 M€ pour la police. Ce surcoût a baissé de 17,2 M€ par rapport à l'estimation fournie l'an dernier par la police nationale, en raison du décalage de l’entrée en vigueur de certaines mesures à 2021, dont l’avancement semi-automatique des sous-officiers au grade de brigadier après 25 ans de service, la prime des officiers de police judiciaire et les reclassements au sein de la police technique et scientifique (PTS). Ce report, induisant une charge supplémentaire estimée à 13▪M€ au titre de 2021, se justifie par une réforme plus globale visant à la simplification des voies d'avancement du corps d’encadrement et d’application (CEA) et à la revalorisation de la filière d'investigation.
 
 En outre, de nouvelles mesures de revalorisation indemnitaire72 en faveur de la police et, par extension, de la gendarmerie nationale, ont été adoptées à la suite du protocole signé en décembre 2018, entre le ministre de l’intérieur et les organisations syndicales représentatives du corps d’encadrement et d’application, pour répondre aux attentes exprimées dans le contexte de la forte activité générée par le mouvement des « gilets jaunes ». L’entrée en vigueur des mesures s’effectue en trois temps :
 
@@ -1322,7 +1322,7 @@ En outre, de nouvelles mesures de revalorisation indemnitaire72 en faveur de la 
 
 -Pour l’année 2020, avec une seconde revalorisation au 1er janvier de l’allocation de maîtrise (30 €).
 
-En 2020, le coût du protocole de 2018 atteint 60,7 M€ pour la police et 37M€ pour la gendarmerie. Au total, le coût du protocole de 2018 atteindra alors, pour les deux programmes, un coût annuel cumulé de 238,5M€ en 2021, hors contribution au CAS - Pensions.
+En 2020, le coût du protocole de 2018 atteint 60,7 M€ pour la police et 37▪M€ pour la gendarmerie. Au total, le coût du protocole de 2018 atteindra alors, pour les deux programmes, un coût annuel cumulé de 238,5▪M€ en 2021, hors contribution au CAS - Pensions.
 
 ##### Tableau n° 26 : coûts annuels supplémentaires liés aux protocoles de 2018 (hors contributions au CAS- Pensions)
 
@@ -1342,9 +1342,9 @@ Tableau n° 26 :  coûts annuels supplémentaires liés aux protocoles de 2018 (
 
 Source : Cour des comptes d’après les responsables de programmes
 
-Ainsi, en exécution 2020, l’impact financier de ces deux protocoles est de 170,4M€ pour le programme 176- Police Nationale, soit 22M€ de moins que le prévisionnel initial, du fait du report de certaines mesures, et de 92,6 M€ pour le programme 152- Gendarmerie Nationale.
+Ainsi, en exécution 2020, l’impact financier de ces deux protocoles est de 170,4▪M€ pour le programme 176- Police Nationale, soit 22▪M€ de moins que le prévisionnel initial, du fait du report de certaines mesures, et de 92,6 M€ pour le programme 152- Gendarmerie Nationale.
 
-Le coût supplémentaire total des mesures catégorielles en exécution 2020 est de 263 M€. En 2021, le coût supplémentaire estimé est de 47,7M€74. Enfin, le coût supplémentaire cumulé de la mise en œuvre de ces protocoles atteindra un montant 713,8 M€ en 2022 et, sans compter d’éventuelles mesures catégorielles supplémentaires, continuera à peser après cette échéance sur le dynamisme de la masse salariale de la mission.
+Le coût supplémentaire total des mesures catégorielles en exécution 2020 est de 263 M€. En 2021, le coût supplémentaire estimé est de 47,7▪M€74. Enfin, le coût supplémentaire cumulé de la mise en œuvre de ces protocoles atteindra un montant 713,8 M€ en 2022 et, sans compter d’éventuelles mesures catégorielles supplémentaires, continuera à peser après cette échéance sur le dynamisme de la masse salariale de la mission.
 
 La mise en œuvre des protocoles se superpose au renforcement des effectifs. En effet, la création de 10 000 emplois supplémentaires au cours de la période 2018-2022 est prévue, soit 7 500  dans la police et 2 500 dans la gendarmerie75. Pour financer ces emplois et leurs coûts associés, les crédits exécutés de titre 2 de la mission ont progressé de 517,1 M€ par rapport à 2019 (de 17 274,2 M€ à 17 791,3 M€76).
 
@@ -1353,7 +1353,7 @@ La mise en œuvre des protocoles se superpose au renforcement des effectifs. En 
 <!-- p. 67 -->
 <!-- entete-page: 67 MISSION SECURITES -->
 
-Ainsi, à coûts identiques, l’augmentation des emplois de la mission Sécurités pour 2021 nécessite un financement supplémentaire de près de 397,1M€ (CAS - Pensions compris) par rapport à 202077. Or, la norme de dépenses pilotables pour 2021 est, à périmètre courant, de 13,9 Md€ en 2020, hors CAS - Pensions, soit une progression de 0,15 Md€ par rapport à la loi de finances pour 202078.
+Ainsi, à coûts identiques, l’augmentation des emplois de la mission Sécurités pour 2021 nécessite un financement supplémentaire de près de 397,1▪M€ (CAS - Pensions compris) par rapport à 202077. Or, la norme de dépenses pilotables pour 2021 est, à périmètre courant, de 13,9 Md€ en 2020, hors CAS - Pensions, soit une progression de 0,15 Md€ par rapport à la loi de finances pour 202078.
 
 Ainsi, la conjugaison du plan de renforcement des effectifs et des mesures résultant des protocoles de 2016 et 2018 constitue un effort budgétaire considérable pour la mission Sécurités et participe à la dégradation de la soutenabilité de la dépense publique.
 
@@ -1401,7 +1401,7 @@ Organisée dans l’urgence, la campagne d’indemnisation de 2019 ne s’est pa
 
 La loi de finances initiale 2020 a prévu une dotation exceptionnelle de 26,5 M€ au titre de l’indemnisation du flux des heures supplémentaires. Deux campagnes d’indemnisation ont eu lieu :
 
- La première, régulant le flux, a reposé sur le volontariat. Elle a ainsi concerné 16 287 agents pour un total de 858 650 heures effectuées, indemnisées au taux brut de 12,47 €, et un coût de 10,7 M€ ;  La seconde, apurant le stock, a été conduite fin 2020, avec un volet obligatoire, permettant d’indemniser automatiquement les agents présentant un stock d’heures sur les comptes actifs et historiques égal ou supérieur à 500 heures au 30 septembre 2020, dans la limite des heures imposées et des plafonds d’exonération d’impôts sur le revenu. Au total, 16 117 agents ont été indemnisés pour plus de 1,3 million d’heures, au taux brut de 12,47 €, et un coût 16,4 M€.
+− La première, régulant le flux, a reposé sur le volontariat. Elle a ainsi concerné 16 287 agents pour un total de 858 650 heures effectuées, indemnisées au taux brut de 12,47 €, et un coût de 10,7 M€ ; − La seconde, apurant le stock, a été conduite fin 2020, avec un volet obligatoire, permettant d’indemniser automatiquement les agents présentant un stock d’heures sur les comptes actifs et historiques égal ou supérieur à 500 heures au 30 septembre 2020, dans la limite des heures imposées et des plafonds d’exonération d’impôts sur le revenu. Au total, 16 117 agents ont été indemnisés pour plus de 1,3 million d’heures, au taux brut de 12,47 €, et un coût 16,4 M€.
 
 En 2020, ce sont ainsi plus de 2,2 millions d’heures qui ont été indemnisées pour un montant total de 27,1 M€, sans qu’une ouverture de crédits supplémentaires soit nécessaire du fait des possibilités ouvertes par la baisse des besoins du titre 2 en fin de gestion. L’effort de réduction du stock a été supérieur de + 0,6 M€ par rapport aux prévisions de la loi de finances initiale pour un nombre plus important d’heures car l’indemnisation a été réalisée au coût horaire de 12,47 € brut81.
 
@@ -1409,12 +1409,12 @@ Toutefois, eu égard aux marges disponibles sur les dépenses de personnel cette
 
 Pour la campagne de 2021, outre la nécessaire régularisation réglementaire qu’elle effectue, la révision du décret du 3 mars 2000 par le décret n°2020-1398 du 17 novembre 2020 permet, conformément aux
 
-811820e du traitement annuel brut soumis pour pension afférent à l’indice brut 342, multiplié par 1,25. 82 « La prévision de dépenses actualisées de la masse salariale de la police nationale, dans le cadre du CRG 2, met en évidence une diminution des dépenses qui s’élèvent à 6 659,7 M€ HCAS. Ce montant inclut une dépense de 33 M€ au titre de l’indemnisation du flux des heures supplémentaires de façon à en réduire le stock, contre 26,5 M€ en budgétisation initiale, répartie entre une campagne d’indemnisation à mi-année (10,7M€) et une campagne de fin d’année (22,3 M€) », synthèse du compte rendu de gestion n°2 pour le programme 176- Police Nationale recommandations de la Cour dans le sens d’une rééquilibrage entre récupération et indemnisation83, de revaloriser, même faiblement, le taux horaire de l'indemnisation de 12,47 €/h à 13,25 €/h84 pour rendre l’indemnisation financièrement attractive et d'intégrer dans l'assiette des services supplémentaires indemnisables les majorations en temps, favorisant la réduction du stock grâce au paiement des heures majorées.
+811820e du traitement annuel brut soumis pour pension afférent à l’indice brut 342, multiplié par 1,25. 82 « La prévision de dépenses actualisées de la masse salariale de la police nationale, dans le cadre du CRG 2, met en évidence une diminution des dépenses qui s’élèvent à 6 659,7 M€ HCAS. Ce montant inclut une dépense de 33 M€ au titre de l’indemnisation du flux des heures supplémentaires de façon à en réduire le stock, contre 26,5 M€ en budgétisation initiale, répartie entre une campagne d’indemnisation à mi-année (10,7▪M€) et une campagne de fin d’année (22,3 M€) », synthèse du compte rendu de gestion n°2 pour le programme 176- Police Nationale recommandations de la Cour dans le sens d’une rééquilibrage entre récupération et indemnisation83, de revaloriser, même faiblement, le taux horaire de l'indemnisation de 12,47 €/h à 13,25 €/h84 pour rendre l’indemnisation financièrement attractive et d'intégrer dans l'assiette des services supplémentaires indemnisables les majorations en temps, favorisant la réduction du stock grâce au paiement des heures majorées.
 
 <!-- p. 70 -->
 <!-- entete-page: COUR DES COMPTES 70 -->
 
-Si les estimations du stock d’heures supplémentaires au 31 décembre 2020 ne sont pas encore disponibles, la campagne de 2020 a principalement indemnisé le flux. À titre indicatif, au taux horaire de 13,25 €/h, le stock des heures supplémentaires au 31 décembre 2019 de 20,9 millions d’heures représente une charge de 276,9M€. Cette charge est sous-évaluée du fait des conditions de liquidation des heures supplémentaires dans la police nationale sous la forme de repos compensateurs, de congés de longue durée ou de départs anticipés. En l’absence d’indemnisation des heures supplémentaires, leur coût pour l’État équivaut en pratique à celui des heures travaillées. Ainsi, en heures travaillées, le stock d’heures supplémentaires fin 2019 est de 825,5 M€, dont 535 M€ hors CAS85.
+Si les estimations du stock d’heures supplémentaires au 31 décembre 2020 ne sont pas encore disponibles, la campagne de 2020 a principalement indemnisé le flux. À titre indicatif, au taux horaire de 13,25 €/h, le stock des heures supplémentaires au 31 décembre 2019 de 20,9 millions d’heures représente une charge de 276,9▪M€. Cette charge est sous-évaluée du fait des conditions de liquidation des heures supplémentaires dans la police nationale sous la forme de repos compensateurs, de congés de longue durée ou de départs anticipés. En l’absence d’indemnisation des heures supplémentaires, leur coût pour l’État équivaut en pratique à celui des heures travaillées. Ainsi, en heures travaillées, le stock d’heures supplémentaires fin 2019 est de 825,5 M€, dont 535 M€ hors CAS85.
 
 En dépit de ce rééquilibre favorable entre récupération et indemnisation des heures supplémentaires en 2020, la charge financière du stock reste porteuse de risques pour l’État. En premier lieu, la question de la pérennisation de l’indemnisation du flux dans le budget du programme 176- Police Nationale se pose86. En second lieu, seul un changement de l’organisation du temps de travail permettrait de freiner à moyen terme la constitution d’un stock aussi conséquent.
 
@@ -1696,7 +1696,7 @@ La note d’exécution budgétaire pour 2019 recommandait à la police et à la 
 
 Consciente des limites de l’indicateur, la police nationale indique qu’une réflexion est en cours sur son remplacement, en tenant compte des systèmes d’information existants et des priorités opérationnelles. Cette réflexion s’articule autour de deux axes :
 
- Un indicateur portant sur trois critères non cumulatifs : les missions conduites hors des locaux, au contact de la population, dans le but d’assurer la sécurité des personnes et des biens ou le traitement judiciaire des infractions. Cet indicateur couvrirait les activités de sécurité publique, de la préfecture de police, de la police aux frontières et des compagnies républicaines de sécurité. La mesure porterait sur l’évolution des heures réalisées en N par rapport à N-1.  Un indicateur recentré sur les patrouilles sur la voie publique, mesurant l’évolution des heures effectuées par les effectifs de la sécurité publique, de la préfecture de police et des CRS.
+• Un indicateur portant sur trois critères non cumulatifs : les missions conduites hors des locaux, au contact de la population, dans le but d’assurer la sécurité des personnes et des biens ou le traitement judiciaire des infractions. Cet indicateur couvrirait les activités de sécurité publique, de la préfecture de police, de la police aux frontières et des compagnies républicaines de sécurité. La mesure porterait sur l’évolution des heures réalisées en N par rapport à N-1. • Un indicateur recentré sur les patrouilles sur la voie publique, mesurant l’évolution des heures effectuées par les effectifs de la sécurité publique, de la préfecture de police et des CRS.
 
 La direction générale de la police nationale (DGPN) souhaite faire aboutir ces travaux d’ici la prochaine conférence de performance, en lien avec la direction générale de la gendarmerie nationale et le responsable de la fonction financière ministérielle, afin de présenter un indicateur commun aux deux forces de sécurité intérieure.
 

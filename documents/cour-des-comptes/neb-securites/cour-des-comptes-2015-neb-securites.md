@@ -90,7 +90,7 @@ Nombre de dépenses fiscales :
 
 ###### Principaux opérateurs :
 
- École nationale supérieure de police (ENSP)  Institut national de police scientifique (INPS)
+• École nationale supérieure de police (ENSP) • Institut national de police scientifique (INPS)
 
 Plafonds d'emplois et exécution en ETPT pour l’État et ses opérateurs :
 

@@ -29,7 +29,7 @@ errata: []
 
 Avril 2021
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -82,7 +82,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -108,7 +108,7 @@ Des déplacements et rencontres ont eu lieu en septembre et octobre à Lille, St
 
 Les données relatives aux aides versées par entreprise et aux investissements en fonds propres ont été obtenues auprès de Bpifrance pour la période 2016 à 2019 afin d’analyser les caractéristiques du soutien de Bpifrance. Elles ont été croisées avec trois autres types d’aides et sources de données par entreprise sur la même période : les aides versées par l’Ademe, les dispositifs de soutien fiscal et d’exonération de cotisations sociales (données des crédit d’impôt recherche et crédit d’impôt innovation obtenues auprès de la direction générale des finances publiques et du dispositif jeunes entreprises innovantes obtenues auprès de l’agence centrale des organismes de sécurité sociale) et les aides versées par les régions.
 
-
+⁂
 
 Le projet de rapport a été délibéré, le 8 avril 2021, par la première chambre, présidée par M. Charpy, et composée de MM. Soubeyran, Tersen, Mme Mercereau, MM. Courson, Turenne, conseillers-maîtres, ainsi que, en tant que rapporteurs, M. Angermann, Mme Lignot-Leloup, conseillers maître, et M. Sapène, rapporteur extérieur, et en tant que contre-rapporteure, Mme Bouygard, conseillère maître.
 
@@ -843,10 +843,10 @@ En 2019, Bpifrance a versé 78 M€ à des consortiums dans le cadre de projets 
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 47 -->
 <!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-###### Tableau n° 4 : aides aux projets structurants pour la compétitivité (20162019)
+###### Tableau n° 4 : aides aux projets structurants pour la compétitivité (2016−2019)
 
 <!-- tableau id=p047-t138 pages=47 -->
-Tableau n° 4 : aides aux projets structurants pour la compétitivité (20162019)
+Tableau n° 4 : aides aux projets structurants pour la compétitivité (2016−2019)
 
 | En M€ | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -924,7 +924,7 @@ Afin de ne pas fragiliser le bilan de start-ups qui doivent réaliser des invest
 
 Source : Bpifrance
 
-Un concours d’innovation particulier s’adresse aux jeunes docteurs, le concours iPhD93, qui sélectionne des projets de création d’entreprise deep tech accompagnés par un laboratoire public de recherche dans le cadre d’une structure de transfert de technologie. Les lauréats du concours bénéficient d’un accompagnement durant un an, dispensé par des entrepreneurs, des investisseurs et des professionnels de la deep tech.
+Un concours d’innovation particulier s’adresse aux jeunes docteurs, le concours i−PhD93, qui sélectionne des projets de création d’entreprise deep tech accompagnés par un laboratoire public de recherche dans le cadre d’une structure de transfert de technologie. Les lauréats du concours bénéficient d’un accompagnement durant un an, dispensé par des entrepreneurs, des investisseurs et des professionnels de la deep tech.
 
 #### C - Des aides souvent cumulées avec d’autres soutiens publics
 
@@ -1154,7 +1154,7 @@ La répartition en nombre de bénéficiaires est proche de celle en montants : a
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 59 -->
 <!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-###### Carte n° 2 : répartition des bénéficiaires des aides à l’innovation de Bpifrance (20162019)
+###### Carte n° 2 : répartition des bénéficiaires des aides à l’innovation de Bpifrance (2016−2019)
 
 Source : Cour des comptes, d’après données Bpifrance
 
@@ -1820,7 +1820,7 @@ Ces aides non financières mais nécessitant des moyens humains dédiés, sont c
 
 Développer l’achat de solutions innovantes au sein d’une commande publique estimée à 70 Md€151 est à la fois un facteur de modernisation et d’efficacité du service public et un levier très efficace de soutien à l’innovation des entreprises en leur ouvrant des marchés et des clients de référence. Des actions ont été mises en œuvre depuis 2016 pour renforcer la part des achats innovants dans la commande publique notamment pour adapter le cadre juridique :
 
-- le partenariat d'innovation, introduit par le décret n° 2014-1097 du 26 septembre 2014 et défini à l’article L. 2172-3 du code de la commande publique par l’ordonnance n° 20181074 du 26 novembre 2018, a pour objectif de faciliter la passation de marchés publics à visée innovante en palliant les difficultés structurelles des marchés de R&D qui imposaient une remise en concurrence à l’issue de la phase de R&D pour pouvoir acquérir les produits, services ou travaux innovants qui en sont le résultat ;
+- le partenariat d'innovation, introduit par le décret n° 2014-1097 du 26 septembre 2014 et défini à l’article L. 2172-3 du code de la commande publique par l’ordonnance n° 2018−1074 du 26 novembre 2018, a pour objectif de faciliter la passation de marchés publics à visée innovante en palliant les difficultés structurelles des marchés de R&D qui imposaient une remise en concurrence à l’issue de la phase de R&D pour pouvoir acquérir les produits, services ou travaux innovants qui en sont le résultat ;
 
 - le décret n° 2018-1225 du 24 décembre 2018 permet d’expérimenter, pour une période de trois ans jusque fin 2021, le recours à un marché public négocié sans formalités préalables pour des travaux, des achats de fournitures ou services innovants de moins de 100 000€.
 

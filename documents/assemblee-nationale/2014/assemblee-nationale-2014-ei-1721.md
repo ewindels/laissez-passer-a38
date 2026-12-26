@@ -3302,7 +3302,7 @@ Dans la plupart des cas, ils financent aussi directement ou indirectement les or
 
 Les organisations syndicales et professionnelles de salariés et d’employeurs assurant la gestion des organismes paritaires collecteurs agréés (OPCA), elles bénéficient de deux types de ressources à ce titre.
 
- Depuis 1996, un fonds national de gestion paritaire de la formation professionnelle
+➢ Depuis 1996, un fonds national de gestion paritaire de la formation professionnelle
 
 continue (FONGEFOR) finance les organisations interprofessionnelles représentatives au niveau national pour leur participation au développement de la formation professionnelle. Il est plus précisément justifié par leur participation à 6 types d’actions : « 1° l'élaboration et la mise en place du dispositif interprofessionnel concernant l'emploi et la formation professionnelle ; 2° les initiatives nécessaires à la mise en œuvre des accords ; 3° [l’évaluation des] conséquences des actions interprofessionnelles sur l'insertion, l'adaptation et la promotion des salariés ; 4° [l’harmonisation de] ces actions et la cohérence du dispositif paritaire de gestion et de promotion de la formation continue ; 5° la concertation entre les branches professionnelles et l'État ; 6° [la participation] aux instances interprofessionnelles de coordination. »
 
@@ -3312,7 +3312,7 @@ Le produit du FONGEFOR est réparti à parité entre organisations de salariés 
 
 Le produit du FONGEFOR représente environ 30 M€ par an.
 
- Les organisations signataires de l’accord constitutif d’un OPCA perçoivent en outre des
+➢ Les organisations signataires de l’accord constitutif d’un OPCA perçoivent en outre des
 
 versements destinés spécifiquement à leur permettre d’assurer la gestion de l’OPCA, versements communément appelés les « préciputs ». L’article R. 6332-43 du code du travail prévoit en effet que « les organismes collecteurs paritaires agréés peuvent rémunérer les missions et services qui sont effectivement accomplis, en vue d'assurer la gestion paritaire des fonds de la formation professionnelle continue, par les organisations signataires des accords portant constitution de ces organismes. Les sommes consacrées à cette rémunération ne peuvent excéder 0,75 % du montant des sommes collectées par ces organismes au titre des agréments qui leur ont été accordés. » La répartition des préciputs est décidée par chaque OPCA.
 
@@ -4426,9 +4426,9 @@ b) L’échelon régional de la DIRECCTE Le niveau régional sera  pourvu obliga
 
 il sera créé dans chaque DIRECCTE une unité d’appui et de contrôle spécialisée et dédiée à la lutte contre le travail illégal et intervenant en sus des actions menées au niveau territorial. Le développement des fraudes à la loi, notamment le détournement des règles du détachement dans le cadre des prestations de service internationales (17.000 salariés détachés en 2007, 60.000 en 2012) justifie la mobilisation au niveau régional d'une équipe plus particulièrement en charge de ces procédures complexes. Ainsi, le nombre d’agents consacrés spécifiquement à la lutte contre le travail illégal sera doublé. Cela permettra à la fois un renforcement de l’appui aux agents de contrôle dans ce domaine et la prise en charge directe de situations qui dépassent le cadre d’action habituel, nécessitant une coordination et/ou l’intervention de renfort dans les situations de fraude organisée. Le réseau régional sur des risques particuliers, ou l’unité régionale de contrôle des risques particuliers. Deux modes d’organisation ont pour vocation d'apporter aux agents des sections territoriales, dans des situations de contrôle complexes en matière de santé et sécurité, un appui technique et juridique d’expert qu'il n'était pas possible de mobiliser auparavant.
 
- Créé à l'initiative du DIRECCTE, le réseau régional a pour but de fédérer les ressources des agents de contrôle ayant un savoir-faire reconnu dans l’appréhension de certains risques comme l'amiante ou les produits cancérogènes, afin de faire face à la complexité des contrôles par mutualisation et diffusion des compétences. Les membres de ce réseau restent attachés à leur section d’origine mais consacrent une part de leur temps au réseau. Ils sont placés sous l’autorité du chef de pôle T pour leurs activités au titre du réseau.
+• Créé à l'initiative du DIRECCTE, le réseau régional a pour but de fédérer les ressources des agents de contrôle ayant un savoir-faire reconnu dans l’appréhension de certains risques comme l'amiante ou les produits cancérogènes, afin de faire face à la complexité des contrôles par mutualisation et diffusion des compétences. Les membres de ce réseau restent attachés à leur section d’origine mais consacrent une part de leur temps au réseau. Ils sont placés sous l’autorité du chef de pôle T pour leurs activités au titre du réseau.
 
- S’il est nécessaire de structurer plus vigoureusement l’action sur tel ou tel risque particulier, le DIRECCTE peut proposer au ministre chargé du travail la création d’une unité régionale de contrôle, pourvue d’agents de contrôle affectés à temps plein ou à temps partiel dans cette unité territoriale. Elle est placée sous l’autorité du chef de pôle T.
+• S’il est nécessaire de structurer plus vigoureusement l’action sur tel ou tel risque particulier, le DIRECCTE peut proposer au ministre chargé du travail la création d’une unité régionale de contrôle, pourvue d’agents de contrôle affectés à temps plein ou à temps partiel dans cette unité territoriale. Elle est placée sous l’autorité du chef de pôle T.
 
 c) L’échelon central Un groupe national de contrôle, d'appui et de veille, rattaché à la Direction générale du Travail, est créé pour prendre en charge la coordination des actions qui nécessitent un pilotage national. Ce groupe intervient de sa propre initiative ou en appui des unités de proximité ou régionales. Les thèmes d'intervention sont principalement le travail illégal et les actions concernant les entreprises à établissements multiples.
 
@@ -4969,27 +4969,27 @@ Enfin, dès la publication du décret relatif à l'organisation, les DIRECCTE po
 
 #### 6.2. Application dans l’espace (outre-mer)
 
-####  Départements d’outre-mer, Saint-Pierre-et-Miquelon, Saint-Martin et Saint- Barthélemy
+#### ▪ Départements d’outre-mer, Saint-Pierre-et-Miquelon, Saint-Martin et Saint- Barthélemy
 
 Les dispositions du projet d’article de loi s’appliquent de plein droit selon le principe de l’assimilation législative.
 
-####  Mayotte
+#### ▪ Mayotte
 
 La collectivité départementale de Mayotte est régie par un code du travail particulier issu de l’ordonnance n° 91-246 du 25 février 1991. A la suite de la loi n° 2010-1487 du 7 décembre 2010 relative au Département de Mayotte, un processus d’alignement sur le code du travail métropolitain a été progressivement engagé. Les dernières évolutions prévues dans le présent projet d’article de loi ne peuvent pas être intégrées en l’état dans le code du travail applicable à Mayotte car elles nécessitent au préalable l’alignement sur le code du travail de l’hexagone des titres III et VI du livre II relatif à la réglementation du travail (Hygiène, sécurité et conditions de travail et pénalités) et du livre VI relatif au contrôle de l’application de la législation et de la réglementation du travail.
 
 Il est par conséquent prévu de recourir à une ordonnance (V de l’article 20 du projet de loi) pour permettre l’extension et l’adaptation du projet d’article de loi à Mayotte après une étude approfondie et une consultation de la collectivité et des partenaires sociaux locaux.
 
-####  Wallis et Futuna et les Terres australes et antarctiques françaises (TAAF)
+#### ▪ Wallis et Futuna et les Terres australes et antarctiques françaises (TAAF)
 
 Ces territoires sont régis par un code du travail spécifique issu de la loi modifiée n° 52-1322 du 15 décembre 1952 instituant un code du travail dans les territoires associés relevant du ministère de l’outre-mer. L’application du présent projet d’article de loi n’y est pas en l’état possible.
 
 En effet, ce code du travail comporte des dispositions trop différentes de celle du code du travail de l’hexagone pour qu’il puisse être envisagé d’y intégrer les évolutions du présent projet de loi concernant l’organisation de l’inspection du travail, ses pouvoirs d’intervention et le régime des sanctions. L’impact d’un alignement sur le droit métropolitain serait en tout état de cause limité, compte tenu de la structure économique de ces collectivités qui se caractérise par un nombre d’entreprises extrêmement réduit.
 
-####  Nouvelle-Calédonie
+#### ▪ Nouvelle-Calédonie
 
 Le droit du travail en Nouvelle-Calédonie relève de la compétence des autorités locales, l’État n’a donc pas vocation à intervenir en la matière. En effet, l’article 22 de la loi organique n° 99-209 du 19 mars 1999 relative à la Nouvelle-Calédonie dispose qu’elle est compétente en matière de « droit du travail et droit syndical ; formation professionnelle, sans préjudice des actions des provinces dans ce domaine, et attribution de diplômes à ce titre; inspection du travail ».
 
-####  Polynésie française
+#### ▪ Polynésie française
 
 <!-- p. 200 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->

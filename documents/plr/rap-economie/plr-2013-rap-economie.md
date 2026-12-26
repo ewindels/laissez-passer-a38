@@ -490,7 +490,7 @@ Mode de calcul :
 
 La méthodologie de calcul est fondée sur la création d’une population de comparaison constituée d’entreprises similaires aux entreprises aidées selon l’âge, l’effectif et le secteur. Compte tenu du délai de remontée des bilans dans les bases, l’évolution de la VA est calculée entre N-3 et N-1 sur une génération d’entreprises aidées en N-3.
 
-     
+− − − − − =
 
 VA VA Indicateur
 
@@ -498,9 +498,9 @@ VA VA Indicateur
 
 VA VA p VA
 
-      
+{ } { } { } ∑
 
- 
+− −
 
 Bpifrance N Bpifrance N
 
@@ -510,11 +510,11 @@ comp ijk N comp ijk N k j i Bpifrance N
 
 VA
 
-
+−
 
 âges k Tailles j Secteurs i comp ijk N
 
-   
+∈ ∈ ∈ −
 
 , , , ,3
 

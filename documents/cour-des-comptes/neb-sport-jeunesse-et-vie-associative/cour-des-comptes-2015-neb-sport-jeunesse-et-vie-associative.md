@@ -144,7 +144,7 @@ fiscales :
 
 ###### Principaux opérateurs :
 
- Institut national du sport, de l’expertise et de la performance (INSEP)  17 centres de ressource, d’expertise et de performance sportive (CREPS)  Centre national pour le développement du sport (CNDS)  École nationale des sports de montagne (ENSM)  École nationale de voile et des sports nautiques (EVSN)  Musée nationale du sport (MNS)
+• Institut national du sport, de l’expertise et de la performance (INSEP) • 17 centres de ressource, d’expertise et de performance sportive (CREPS) • Centre national pour le développement du sport (CNDS) • École nationale des sports de montagne (ENSM) • École nationale de voile et des sports nautiques (EVSN) • Musée nationale du sport (MNS)
 
 1 664
 

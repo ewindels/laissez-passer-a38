@@ -4349,11 +4349,11 @@ Le principe de la désaisonnalisation a été introduit dans la partie 3.2.5 - D
 
 Grâce à la désaisonnalisation, il est possible :
 
- d’analyser, de décrire et d’expliquer la chronologie des événements survenus dans le passé
+• d’analyser, de décrire et d’expliquer la chronologie des événements survenus dans le passé
 
- de situer dans cette perspective les nouvelles données qui surviennent
+• de situer dans cette perspective les nouvelles données qui surviennent
 
- d’en tirer des stratégies pour le futur, voire de proposer des prédictions avec leur seuil de fiabilité (estimation des erreurs de prédiction).
+• d’en tirer des stratégies pour le futur, voire de proposer des prédictions avec leur seuil de fiabilité (estimation des erreurs de prédiction).
 
 La méthode proposée, bien adaptée au cas de l’étude de valeurs mensuelles, procède en quatre étapes.
 
@@ -4365,13 +4365,13 @@ L’inconvénient majeur ici de telles méthodes est qu’elles ne garantissent 
 
 Ainsi donc, la valeur de la tendance mensuelle de la variable Xa,m   au mois m de l’année a sera donnée par :
 
-     m a m
+− ∑ + + = m a m
 
 ) 2 2 ( 12 1 6 , 5
 
 ##### X X X
 
- 
++ +
 
 ##### ZX
 
@@ -4381,7 +4381,7 @@ i a m a m a
 
 m i
 
- 
+− =
 
 Par exemple, la valeur de la tendance au mois de juillet 2015 sera prise comme la moyenne des dix mois de février 2015 à décembre 2015, plus la moitié de janvier 2015 plus la moitié de janvier 2016.
 
@@ -4606,7 +4606,7 @@ Par ailleurs, les variables traitées sont par essence discrètes, c’est-à-di
 
 Le phénomène d’accident pourrait s’assimiler à phénomène aléatoire appliqué à un nombre N d’automobilistes ayant chacun une probabilité p d’avoir un accident, ou d’être tué ou blessé,  et donc 1-p de ne pas en avoir. En tenant compte de tous les cas possibles parmi les N épreuves, chaque variable X « Acc, Tués, BG, BL » pourrait donc obéir à une classique loi binomiale de paramètre N qui pourrait prendre toutes les valeurs de 0 à N avec une probabilité :
 
-k N k k N p p C k X P     ) 1( ) (
+k N k k N p p C k X P − − = = ) 1( ) (
 
 L’espérance serait Np et la variance Np(1-p).
 
@@ -4625,17 +4625,17 @@ On rappelle qu’un processus poissonien (ou processus de Poisson31) est un mod�
 
 Cette loi est définie par la probabilité de voir survenir k événements :
 
-k     
+k λ λ − = =
 
 ! ) ( k e k X P
 
-Cette loi se caractérise par une espérance et une variance toutes les deux égales à =Np. Son écart type est donc .
+Cette loi se caractérise par une espérance et une variance toutes les deux égales à λ=Np. Son écart type est donc λ.
 
 On montre aisément que lorsque N est grand, la loi binomiale converge pour toute valeur de k vers une loi de Poisson.
 
 Ainsi donc les variables aléatoires liées à l’accidentalité routière sont désormais considérées comme obéissant à un processus poissonnien.
 
-La constance de =Np, contrainte posée pour l'approximation, peut s'interpréter ainsi : la moyenne restant la même, plus N est grand, plus la probabilité d'apparition du phénomène est faible. Dans le contexte de la loi de Poisson, elle s'explique par l'hypothèse de proportionnalité de la probabilité d'apparition du phénomène au laps de temps considéré.
+La constance de λ=Np, contrainte posée pour l'approximation, peut s'interpréter ainsi : la moyenne restant la même, plus N est grand, plus la probabilité d'apparition du phénomène est faible. Dans le contexte de la loi de Poisson, elle s'explique par l'hypothèse de proportionnalité de la probabilité d'apparition du phénomène au laps de temps considéré.
 
 ### A 6.3 - Intervalles de confiance
 
@@ -4645,11 +4645,11 @@ Il résulte de ce qui précède que, lorsque est donnée la valeur d’un estima
 
 L'intervalle de confiance (IC) est un intervalle de valeurs qui a une certaine probabilité de contenir la vraie valeur du paramètre estimé. Avec moins de rigueur, il est possible de dire que l'IC représente la fourchette de valeurs à l'intérieur de laquelle il y a certitude, à une certaine probabilité fixée, de trouver la vraie valeur. En général, la probabilité est fixée à 95%, mais il est tout aussi légitime de s’imposer 99% ou d’accepter 90%.
 
-On note  IC l’intervalle de confiance à 
+On note α IC l’intervalle de confiance à α%:
 
-IC=[ICmin ; ICmax]
+ICα=[ICminα ; ICmaxα]
 
-ICmin et ICmax sont appelés limites de confiance associées à .
+ICminα et ICmaxα sont appelés limites de confiance associées à α.
 
 [^31]: 31 de Siméon Denis Poisson (21 juin 1781 à Pithiviers - 25 avril 1840 à Sceaux), mathématicien, géomètre et physicien français.
 
@@ -4662,13 +4662,13 @@ Le calcul de l’intervalle de confiance et de la précision relative lorsque l�
 
 Or, les variables d’accidentalité X (« Acc, Tués, BG, BL)  étant poissonniennes, il ne faut pas leur appliquer, pour le calcul des intervalles de confiance, des règles valables pour des  variables normales, sauf en approximation dans des cas particuliers. En effet, ce ne sont que pour de grands échantillons que le théorème central limite indique que la moyenne suit une loi normale, et qu’un certain nombre de lois peuvent être approchées par une loi normale. Considérons par exemple la formule habituelle fixant l’intervalle de confiance de la moyenne d’une variable X selon :
 
-2 1 n t X n t X IC  
+2 1 n t X n t X IC σ σ
 
 *
 
 *
 
-       
+α α α − − + − =
 
 ###### ] ; [
 
@@ -4676,50 +4676,50 @@ Or, les variables d’accidentalité X (« Acc, Tués, BG, BL)  étant poissonni
 
 où :
 
- X est la moyenne mesurée,
+• X est la moyenne mesurée,
 
-2 1   t est la valeur de la loi de Student à n-1 degrés de liberté de loi de probabilité 1  n T telle que
+2 1 α − t est la valeur de la loi de Student à n-1 degrés de liberté de loi de probabilité 1 − n T telle que
 
-
+•
 
-2 1 1     
+2 1 1 α α − = ≤
 
-  t t Tn
+− − t t Tn
 
 2 1 ) (
 
- * est la variance de la population
+• * σest la variance de la population
 
- n est la taille de l’échantillon
+• n est la taille de l’échantillon
 
 Cette formule n’est valable que si X suit une loi normale, ou lorsque n est assez grand pour que l’on puisse faire une approximation (cas de grands nombres où le théorème central limite s’applique). Elle n’est donc pas applicable en général pour les études d’accidentologie, et tout particulièrement pour la présente évaluation, puisque l’estimation de l’espérance mathématique annuelle est faite à partir de la moyenne de cinq années de données (n=5).
 
-On démontre que l’intervalle de confiance du paramètre  d’une variable aléatoire suivant une loi de Poisson, qui est comme on l’a vu aussi bien son espérance que sa variance, au niveau de confiance (1  )% est l’intervalle :
+On démontre que l’intervalle de confiance du paramètre λ d’une variable aléatoire suivant une loi de Poisson, qui est comme on l’a vu aussi bien son espérance que sa variance, au niveau de confiance (1 − α)% est l’intervalle :
 
-2 ) 1 ( 2 2 2 1 n n IC S S     
+2 ) 1 ( 2 2 2 1 n n IC S S α χ α χ α
 
-   
+− = + −
 
 ] 2 ) 1( ; 2 ) ( [
 
 où :
 
- n désigne le nombre d’observations et S leur somme,
+• n désigne le nombre d’observations et S leur somme,
 
- ) ( 2 2  S est le quantile d’ordre de la loi du  à 2S degrés de libertés, c’est à dire que
+• ) ( 2 2 α χS est le quantile d’ordre α de la loi du χ2 à 2S degrés de libertés, c’est à dire que
 
-2 / ) ( 2 2     S X P ,
+2 / ) ( 2 2 α χ = < S X P ,
 
- ) 1 ( 2 ) 1 ( 2     S est le quantile d’ordre 1-de la loi du à 2(S+1)  degrés de libertés, c’est à dire
+• ) 1 ( 2 ) 1 ( 2 α χ − + S est le quantile d’ordre 1-α de la loi du  χ2 à 2(S+1)  degrés de libertés, c’est à dire
 
-que 2 / ) ( 2 ) 1 ( 2      S X P ,  X suivant une loi du  à 2(S+1) degrés de libertés
+que 2 / ) ( 2 ) 1 ( 2 α χ = > + S X P ,  X suivant une loi du χ2 à 2(S+1) degrés de libertés
 
 <!-- p. 118 -->
 <!-- pied-page: Évaluation mesure 80 km/h – 116 – juillet 2020 -->
 
-Pour de grandes valeurs de S, on démontre qu’il est possible d’approcher la loi du  à 2S degrés de liberté (resp. 2(S+1)) par une loi normale d’espérance 2S (resp.2(S+1)) et de variance 4S (resp. 4(S+1)) :
+Pour de grandes valeurs de S, on démontre qu’il est possible d’approcher la loi du χ2  à 2S degrés de liberté (resp. 2(S+1)) par une loi normale d’espérance 2S (resp.2(S+1)) et de variance 4S (resp. 4(S+1)) :
 
-) 4 ; 2 ( 2 2 S S N S   et )) 1 ( 4 ); 1 ( 2 ( 2 ) 1 ( 2     S S N S 
+) 4 ; 2 ( 2 2 S S N S ≈ χ et )) 1 ( 4 ); 1 ( 2 ( 2 ) 1 ( 2 + + ≈ + S S N S χ
 
 #### A 6.3.3 - Application : calcul de l’intervalle de confiance pour les moyennes des données brutes sur la période de référence 2013-2017
 

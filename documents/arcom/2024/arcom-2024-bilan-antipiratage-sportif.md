@@ -98,25 +98,25 @@ Ont souscrit au moins un abonnement payant
 
 56% 62% 65% 63% 66% 69%
 
-
+↗
 
-
+↗
 
-
+↗
 
-
+↗
 
-
+↗
 
 46% 49% 51% 53% 54%
 
 Une offre de vidéo à la demande
 
-
+↗
 
-
+↗
 
-
+↗
 
 36%
 
@@ -126,9 +126,9 @@ Une offre de vidéo à la demande
 
 Une offre de musique
 
-
+↗
 
-
+↗
 
 23% 23% 22%
 
@@ -142,27 +142,27 @@ Une offre de chaîne TV payante
 
 15% 19% 21%
 
-
+↗
 
-
+↗
 
 22%
 
-
+↗
 
 14% 17% 11%
 
-
+↗
 
 Autre abonnement
 
 14%
 
-
+↗
 
 2% 4% 3% 4%
 
-
+↗
 
 2018 2019 2020 2021
 
@@ -170,7 +170,7 @@ Autre abonnement
 
 2023 2024
 
-/Evolutions significatives à 95% avec la vague précédente
+↗/↘Evolutions significatives à 95% avec la vague précédente
 
 Changement de méthodologie en 2022 En 2022, mesure dans une même question des pratiques suivantes
 
@@ -220,7 +220,7 @@ espagnol
 
 Paris 2024
 
-Une collaboration très efficace avec les titulaires de droits Des blocages mis en œuvre toute l’année
+➔Une collaboration très efficace avec les titulaires de droits ➔Des blocages mis en œuvre toute l’année
 
 <!-- p. 9 -->
 <!-- entete-page: LUTTE CONTRE LE PIRATAGE SPORTIF -->
@@ -242,7 +242,7 @@ Jan. -25 nov. 2024
 
 + 6 % + 100 %
 
-6 jours ouvrés : temps de traitement moyen des demandes
+➔6 jours ouvrés : temps de traitement moyen des demandes
 
 par l’Arcom
 
@@ -1032,7 +1032,7 @@ Des offres commerciales diverses et furtives
 
 - Une multiplicité des points de vente :
 
-Site internet dédié Plateformes de commerce électronique Réseaux sociaux et messageries instantanées Revendeur de quartier
+➢Site internet dédié ➢Plateformes de commerce électronique ➢Réseaux sociaux et messageries instantanées ➢Revendeur de quartier
 
 - Une offre qui s’adapte aux contremesures
 
@@ -1426,13 +1426,13 @@ July 2023 - Agcom approved the amendments to the Regulation (Resolution No. 189/
 
 ###### Regulation
 
-Cheap and quick alternative to time consuming and
+▪Cheap and quick alternative to time consuming and
 
 expensive judiciary procedures
 
-The whole process is digital
+▪The whole process is digital
 
-Collecting societies and antipiracy federations as an hub for the
+▪Collecting societies and antipiracy federations as an hub for the
 
 monitoring of website
 
@@ -1442,11 +1442,11 @@ monitoring of website
 
 ###### the judicial procedure
 
-AGCOM’s procedure does not replace the judicial
+▪AGCOM’s procedure does not replace the judicial
 
 process but is alternative and freezes in the event of an appeal of either party to the Court.
 
-Like all AGCOM decisions, the orders regarding
+▪Like all AGCOM decisions, the orders regarding
 
 copyright can be opposed presenting complaints to the TAR (the Administrative Court) of Latium.
 
@@ -1491,9 +1491,9 @@ to remove the illegal content
 
 The regulation does not refer to end-users of digital works
 
-if the server is located
+➢if the server is located
 
-if the server is located outside of
+➢if the server is located outside of
 
 in Italy
 
@@ -1503,7 +1503,7 @@ Agcom may order the hosting provider under the Italian jurisdiction to remove th
 
 Agcom may intervene only towards mere conduit providers under the Italian jurisdiction who may be ordered to disable the access to the website (domain names or IP addresses)
 
-In case of incompliance with the order, Agcom can impose fines up
+➢In case of incompliance with the order, Agcom can impose fines up
 
 to 2% of revenue
 
@@ -1573,7 +1573,7 @@ Updated to 31 October 2024
 
 ##### PIRACY SHIELD
 
- December 2022 - Agcom launched a public consultation on the amendments to the Regulation aimed at offering a toolbox to combat the illegal streaming of live events, in particular sports events
+▪ December 2022 - Agcom launched a public consultation on the amendments to the Regulation aimed at offering a toolbox to combat the illegal streaming of live events, in particular sports events
 
 ###### § July 2023 - Agcom approved the amendments to the Regulation (Resolution No. 189/23/CONS)
 
@@ -1607,15 +1607,15 @@ Fonte: indagine Ipsos per FAPAV 2023
 
 ###### Online piracy of live content
 
-Agcom's competencies have been further developed pursuant to the law n. 93/2023
+▪Agcom's competencies have been further developed pursuant to the law n. 93/2023
 
 (entered into force on 8 August 2023), concerning online piracy of live content
 
-The law confirms and consolidates Agcom's prominent role in the fight against online
+▪The law confirms and consolidates Agcom's prominent role in the fight against online
 
 piracy by extending its sphere of intervention in both subjective and objective terms, introducing new competencies to take action through the adoption of so-called “dynamic injunctions”
 
-Dynamic order: an early measure that constitutes a valid tool to block all
+▪Dynamic order: an early measure that constitutes a valid tool to block all
 
 subsequent violations of the same kind. This new provision, in the future, after another public consultation, would be applicable not only to sports events, but to all events broadcast live or otherwise live
 
@@ -1631,11 +1631,11 @@ subsequent violations of the same kind. This new provision, in the future, after
 
 ##### legislation
 
-The law requires the providers to execute the blocking order within 30 minutes
+▪The law requires the providers to execute the blocking order within 30 minutes
 
-###### According to law n. 93/2023, the orders are addressed to the information society service providers involved in any capacity in the accessibility of the website or illegal services and also to the search engines
+###### ▪According to law n. 93/2023, the orders are addressed to the information society service providers involved in any capacity in the accessibility of the website or illegal services and also to the search engines
 
- The law also requires to implement a machine-to-machine platform in order to submit complaints and allow the ISP to comply the order
+▪ The law also requires to implement a machine-to-machine platform in order to submit complaints and allow the ISP to comply the order
 
 <!-- p. 67 -->
 
@@ -1645,21 +1645,21 @@ subsequent violations of the same kind. This new provision, in the future, after
 
 ##### proceeding
 
-Precautionary proceeding can be initiated pursuant to a complaint of the
+▪Precautionary proceeding can be initiated pursuant to a complaint of the
 
 rightsholders at a very early stage of the transmission of the live event, (when the event is advertised, or while it is being broadcast)
 
-Once the precautionary measure is adopted, rightsholders can directly notify the
+▪Once the precautionary measure is adopted, rightsholders can directly notify the
 
 ISPs further complaints related to other infringements of live events of the same nature through a machine-to-machine platform (Piracy Shield).
 
-###### The rightholder must upload a forensic proof
+###### ▪The rightholder must upload a forensic proof
 
-The Regulation (art. 9-bis) provides that the block affects the telematic
+▪The Regulation (art. 9-bis) provides that the block affects the telematic
 
 addresses unequivocally intended for the broadcasting of unlawful contents
 
-###### The ISPs have 30 minutes to comply
+###### ▪The ISPs have 30 minutes to comply
 
 <!-- p. 68 -->
 
@@ -1683,11 +1683,11 @@ addresses unequivocally intended for the broadcasting of unlawful contents
 
 ##### Shield"
 
- On 7 September 2023 Agcom established a Technical Table - in collaboration with the National Cybersecurity Agency - to discuss the technical implementation with the ISPs and the rightsholders in order to share the best rules for a coordinated and efficient application of the live blocking
+▪ On 7 September 2023 Agcom established a Technical Table - in collaboration with the National Cybersecurity Agency - to discuss the technical implementation with the ISPs and the rightsholders in order to share the best rules for a coordinated and efficient application of the live blocking
 
- Following the work of the Technical Table, with Resolution No. 321/23/CONS, AGCOM defined the technical and operational requirements for the unique automated platform
+▪ Following the work of the Technical Table, with Resolution No. 321/23/CONS, AGCOM defined the technical and operational requirements for the unique automated platform
 
- The machine-to-machine platform "Piracy Shield" is in charge of Agcom and it was put online on 1st February 2024.
+▪ The machine-to-machine platform "Piracy Shield" is in charge of Agcom and it was put online on 1st February 2024.
 
 <!-- p. 70 -->
 
@@ -1697,7 +1697,7 @@ addresses unequivocally intended for the broadcasting of unlawful contents
 
 ##### portal
 
- Agcom provided an accreditation portal  All the companies involved must be accredited by indicating all the data of the company and of a technical contact person  After the accreditation phase, each company receive the personal credentials to access the platform “Piracy Shield”
+▪ Agcom provided an accreditation portal ▪ All the companies involved must be accredited by indicating all the data of the company and of a technical contact person ▪ After the accreditation phase, each company receive the personal credentials to access the platform “Piracy Shield”
 
 <!-- p. 71 -->
 
@@ -1747,13 +1747,13 @@ In October 2024 the anti-piracy law has been amended pursuant to the so-called O
 
 ##### of activities
 
- Portal accreditation 5 rightsholders 325 ISPs
+▪ Portal accreditation 5 rightsholders 325 ISPs
 
-Precautionary proceeding
+▪Precautionary proceeding
 
 Agcom adopted 21 precautionary measures
 
- FQDN/IP blocked through Piracy Shield FQDN: more than 26.000
+▪ FQDN/IP blocked through Piracy Shield FQDN: more than 26.000
 
 IP: more than 7.000
 

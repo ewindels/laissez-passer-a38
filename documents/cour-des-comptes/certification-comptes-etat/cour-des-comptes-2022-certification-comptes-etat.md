@@ -73,7 +73,7 @@ Le projet de rapport a été examiné et approuvé, le 28 mars 2023, par le comi
 
 Le rapport de certification a ensuite été délibéré par la chambre du conseil.
 
-
+⁂
 
 L’acte de certification des comptes de l’État est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : https://www.ccomptes.fr.
 

@@ -29,7 +29,7 @@ errata: []
 
 ## Tome II Le suivi des recommandations
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
@@ -76,7 +76,7 @@ errata: []
 - Chapitre V Le suivi des recommandations des chambres régionales et territoriales des comptes — p. 411
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
@@ -191,7 +191,7 @@ Le suivi statistique des recommandations formulées par la Cour (entre 2015 et 2
 
 La Cour comme les chambres régionales et territoriales disposent d’un indicateur de suivi global des recommandations, qui repose sur un mécanisme de cotation destiné à porter une appréciation sur le degré de mise en œuvre de celles-ci1. Pour la Cour, cet indicateur connaît une légère baisse : 72,4 % des recommandations sont totalement ou partiellement mises en œuvre, contre 72,7 % en 2017. Pour les chambres régionales et territoriales, l’indicateur est stable avec 78,9 % des recommandations totalement ou partiellement mises en œuvre.
 
-
+•
 
 [^1]: 1 Six cotations, détaillées dans les chapitres concernés, permettent de rendre compte de l’évaluation des suites données par les administrations aux recommandations des juridictions financières : totalement mise en œuvre ; mise en œuvre en cours ; mise en œuvre incomplète ; non mise en œuvre ; devenue sans objet ; refus de mise en œuvre.
 
@@ -368,7 +368,7 @@ Tableau n° 2 : exemples de restitutions effectuées par la Caisse des dépôts 
 
 Source : Caisse des dépôts et consignations
 
-
+⁂
 
 <!-- p. 21 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
@@ -459,7 +459,7 @@ Au 30 avril 2018, La Banque Postale a identifié 2,5 millions de comptes inactif
 
 À l’inverse, les transferts à l’État au titre de la prescription trentenaire seront modestes jusqu’en 2031 et les montants restitués aux épargnants devraient rester limités en raison d’une présomption de déshérence forte. La stabilité probable à moyen terme des encours à la Caisse des dépôts, liée notamment à la longueur des délais légaux de conservation des sommes24, est à prendre en compte dans sa gestion financière.
 
-
+⁂
 
 Le bilan quantitatif à fin 2018 est nuancé. Il tend à montrer que les stocks détenus par les banques et les assureurs vont se résorber lentement. Le volume des contrats d’assurance-vie non réglés devrait se maintenir à un niveau élevé dans les prochaines années, en dépit des premiers résultats obtenus pour le versement des sommes identifiées. L’évolution des stocks de comptes bancaires inactifs semble indiquer un recensement encore en cours et surtout une incertitude quant aux possibilités de réactiver ces comptes, voire de contacter leur titulaire ou ayant droit. Ces tendances paraissent corroborées par les volumes qui sont transférés à la Caisse des dépôts. Une stabilité des encours recueillis par celle-ci constitue une hypothèse vraisemblable pour l’avenir.
 
@@ -2669,7 +2669,7 @@ En conséquence, la Cour formule ou réitère les recommandations suivantes :
 <!-- p. 141 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
-
+•
 
 ## Réponses
 
@@ -2970,11 +2970,11 @@ Ce système de grille salariale se caractérise par une importante rigidité dan
 
 - la négociation salariale est morcelée entre le niveau de branche et le niveau d’entreprise :
 
- la modification de la grille salariale, l’évolution du salaire national
+• la modification de la grille salariale, l’évolution du salaire national
 
 de base et la progression minimale des mesures individuelles (promotions et avancements) relèvent d’une négociation annuelle au niveau de la branche des IEG ;
 
- les mesures individuelles relèvent de l’entreprise dans le cadre du
+• les mesures individuelles relèvent de l’entreprise dans le cadre du
 
 taux de progression minimal fixé par la branche. Elles se traduisent par une augmentation minimum de la rémunération de 2,3 %, sans que l’employeur puisse moduler ce taux.
 
@@ -3905,15 +3905,15 @@ La Ceinture Sud desservira en direct les zones économiques de Basso Cambo, Onco
 
 Elle a fait l’objet de recommandations de la part de la commission d’enquête publique, auxquelles Tisséo Collectivités a répondu. Ainsi :
 
- le projet de Téléphérique Urbain Sud est inscrit à l’horizon 2020 et la
+• le projet de Téléphérique Urbain Sud est inscrit à l’horizon 2020 et la
 
 procédure d’enquête publique est en cours d’organisation ;
 
- un périmètre d’études préservant un corridor d’implantation d’un
+• un périmètre d’études préservant un corridor d’implantation d’un
 
 prolongement du téléphérique vers Basso Cambo et Montaudran a été mis en place ;
 
- les études de création d’une desserte bus performante côté Ouest et côté
+• les études de création d’une desserte bus performante côté Ouest et côté
 
 Est sont en cours. L’horizon cible est 2020. Elle assurera un maillage global entre les Linéo 2, 3, 4, 5, entre la ligne A et la ligne B, entre les territoires économiques du Sud-Est et ceux du Nord-Ouest.
 
@@ -3929,11 +3929,11 @@ Tisséo Collectivités rappelle sur ce point les remarques de la commission d’
 
 Tisséo Collectivités y avait répondu en développant les points suivants :
 
- Le principe Linéo consiste à proposer dans un premier temps une offre
+• Le principe Linéo consiste à proposer dans un premier temps une offre
 
 de service optimisée en prenant en compte les spécificités des territoires dans une vision pragmatique. La priorisation de la circulation des lignes s’effectuera en continu selon les opportunités et les nouveaux besoins. L’enjeu est de proposer un service optimisé, avec des aménagements adaptés qui, au fil du temps et de leur réalisation, permettent de gagner en temps de parcours et en attractivité.
 
- L’atout du Projet Mobilités par rapport au PDU 2012 est de définir une
+• L’atout du Projet Mobilités par rapport au PDU 2012 est de définir une
 
 offre de service performante et structurante articulée sur 10 lignes de bus en 2020 et 8 lignes identifiées pour 2025 (y compris les Lignes Express), pour lesquelles les coûts d’investissements et les coûts d’exploitation sont intégrés dans la prospective financière de Tisséo Collectivités, ce qui n’était pas le cas pour l’ancien PDU.
 
@@ -4082,11 +4082,11 @@ Mener à bien l’ensemble des études techniques préalables, en vue de stabili
 
 Comme évoqué précédemment, Tisséo Collectivités confirme effectivement :
 
- d’une part, que les études visant à affiner les coûts du projet Toulouse
+• d’une part, que les études visant à affiner les coûts du projet Toulouse
 
 Aerospace Express sont en cours selon un processus classique de gestion de projet ;
 
- d’autre part, que la soutenabilité financière a fait l’objet d’une
+• d’autre part, que la soutenabilité financière a fait l’objet d’une
 
 consolidation par un cabinet externe qui sera soumise au secrétariat Général pour l’investissement et remise avec le dossier d’enquête publique du projet TAE.
 
@@ -4580,11 +4580,11 @@ Enfin, dans le cadre de la réforme des autorisations des activités de soins, l
 
 ###### 2. Sur les recommandations de la Cour :
 
- Concernant les recommandations 1 et 2, il me paraît effectivement
+• Concernant les recommandations 1 et 2, il me paraît effectivement
 
 pertinent d’inciter les ARS à réfléchir à la (ré)organisation des soins et services de santé en incluant l'ensemble des offreurs pour mieux répondre à la demande croissante de soins non programmés ne relevant pas de l'urgence vitale. Il me semble opportun, comme le préconise la Cour, de profiter de la révision à mi-parcours du SRS, prévue en 2020, pour inciter les régions à prendre en compte les projets de santé des CCPTS qui se seront mis en place afin de mieux restructurer et éventuellement réorganiser leur offre de soins (urgents et non programmés), dans une logique de gradation des prises en charge sur le territoire. Il s’agirait dans chaque région de tenir compte de l’organisation mise en place par les CPTS pour garantir l’accès aux soins non programmés, en articulation avec la permanence des soins ambulatoire et l’offre hospitalière publique et privée.
 
- Concernant la 3ème recommandation, bien que déjà mise en œuvre dans
+• Concernant la 3ème recommandation, bien que déjà mise en œuvre dans
 
 plusieurs organisations sur le territoire, cette recommandation nouvelle de la Cour, que je partage, a vocation à prendre encore plus d’ampleur. La prévention des hospitalisations évitables, et du passage par le service des urgences des personnes âgées fait partie des objectifs de la STSS et de la feuille de route Grand âge et autonomie de mai 2018. À cet effet, le développement des interventions des équipes mobiles de gériatrie sur les lieux de vie des personnes âgées (à domicile ou en établissement d’hébergement médico-social), qui bénéficie d’un financement de 16 M€ sur 4 ans, contribuera à prévenir ces hospitalisations en apportant à domicile ou en EHPAD, à la demande du médecin traitant ou du médecin coordonnateur de l’établissement, leur expertise gériatrique, en mettant en œuvre leur rôle d’interface avec les établissements de la filière gériatrique afin d’éviter un passage par le service des urgences. En effet, lorsqu'une hospitalisation s’avère nécessaire, l’accès direct en service de spécialité (qu’il soit gériatrique pour les personnes âgées polypathologiques ou autre service de médecine ou chirurgie pour des prises en charge spécifiques) dans le cadre d'une filière organisée doit en effet être privilégié. La recommandation de la Cour rejoint les travaux de l’atelier « Hôpital et personnes âgées » de la mission Grand âge et autonomie confiée à Monsieur Dominique Libault par le premier Ministre afin de transformer la prise en charge du risque de perte d’autonomie des personnes âgées, qui rendra son rapport début 2019. L’enjeu est la mise en place d’une organisation adéquate et valorisée anticipant la venue d’une personne âgée et donnant accès au plateau technique dans les mêmes conditions que le service d’urgences afin de ne pas alourdir le séjour.
 
@@ -4596,7 +4596,7 @@ Le développement de filières d’admission directe pour des personnes âgées 
 
 La contribution des SSR aux filières de prise en charge en aval des urgences nécessitera de préciser les situations cliniques non programmées « admissibles » dans chaque établissement SSR et les conditions d’organisation de ces accueils, pour chaque territoire.
 
- Au sujet de la 4ème recommandation, comme décrit ci-dessus, le groupe
+• Au sujet de la 4ème recommandation, comme décrit ci-dessus, le groupe
 
 de travail relatif à la médecine d'urgence organisé par la DGOS dans le cadre de la réforme des autorisations d’activités de soins a été lancé le 3 octobre. Ces travaux sont notamment l’occasion, sur la base du constat partagé avec les acteurs de difficulté de plus en plus grande de faire fonctionner l’organisation actuelle, d’interroger l’opportunité d’organiser une gradation de l’offre de soins urgents ou une offre de
 
@@ -4609,11 +4609,11 @@ LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
 soins différenciée et complémentaire, selon l'orientation donnée par la STSS.
 
- Quant à l’évolution du financement de ces structures évoquées à la
+• Quant à l’évolution du financement de ces structures évoquées à la
 
 recommandation 5, je vous informe que les travaux et réflexions menés par la Task Force Financement menée par Monsieur Jean-Marc Aubert aborderont l'évolution du financement des structures des urgences. Est ainsi travaillé le rééquilibrage du financement entre cas légers et cas lourds, dans le respect de l'équilibre financier global de l'activité des structures des urgences.
 
- Enfin vous préconisez dans la sixième et dernière recommandation
+• Enfin vous préconisez dans la sixième et dernière recommandation
 
 d’établir une liste de délégations d’actes en faveur des IDE dans les services d’urgence et de définir ses modalités de mise en œuvre avec les sociétés savantes concernées. Il s’agirait d’élargir et de modifier le décret des actes des infirmiers en soins généraux et éventuellement, d’enrichir l'article R. 4311-14 du code de la santé publique. Une telle modification permettrait alors d’intégrer les actes spécifiques à l’urgence soit dans le rôle autonome propre à l’infirmier, soit dans le rôle prescrit de l'infirmier. Cette question pourra être abordée dans le cadre du chantier de la réforme du droit des autorisations de médecine d’urgence en concertation avec les acteurs et à l’écoute de leurs besoins et propositions, ainsi que dans l’orientation plus globale de la STSS sur l’évolution des compétences.
 
@@ -5723,11 +5723,11 @@ LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE 
 
 sang a été institué. Ce comité est présidé par le Directeur général de la santé et a pour objectif d’évoquer au cours de réunions, qui se tiennent environ tous les deux mois, les grands enjeux de la filière et de son évolution. Il réunit l’ensemble des parties prenantes de la filière :
 
- Ministères, agences sanitaires et opérateurs publics concernés ;
+• Ministères, agences sanitaires et opérateurs publics concernés ;
 
- Représentants des donneurs et associations de malades/patients ;
+• Représentants des donneurs et associations de malades/patients ;
 
- Sociétés savantes, professionnels de santé.
+• Sociétés savantes, professionnels de santé.
 
 ###### 2. Le modèle éthique du don est le socle du système transfusionnel français et doit être conservé.
 
@@ -5753,15 +5753,15 @@ Il a été décidé que l’État compensera l’EFS à hauteur de 40 M€ pour 
 
 En parallèle, l’EFS doit définir sa stratégie d’évolution pour les années à venir, en s’interrogeant en particulier sur le devenir de :
 
- la collecte de plasma pour fractionnement (partenariat avec
+• la collecte de plasma pour fractionnement (partenariat avec
 
 d’autres acteurs que le LFB...);
 
- les activités d’immunohématologie et de délivrance (optimisation
+• les activités d’immunohématologie et de délivrance (optimisation
 
 des dépenses de santé, rentabilité de cette activité...) ;
 
- les activités hors monopole (bioproduction, tissus, centres de
+• les activités hors monopole (bioproduction, tissus, centres de
 
 santé, sang placentaire...).
 
@@ -5802,15 +5802,15 @@ L’ouverture du capital doit aussi s’accompagner de la définition d’une st
 
 Les orientations de ce plan de transformation, qui a été arbitré par le Premier Ministre en RIM du 27 décembre 2017, sont les suivantes :
 
- Demande au ministère des solidarités et de la santé, en lien avec le
+• Demande au ministère des solidarités et de la santé, en lien avec le
 
 ministère de l’action et des comptes publics et le ministère de l’enseignement supérieur, de la recherche et de l’innovation, de le saisir dans les meilleurs délais et au plus tard d’ici la fin du premier trimestre 2018, d’une proposition opérationnelle de plan de transformation de l’INTS, permettant de sécuriser au sein d’autres organismes les missions qui lui sont actuellement confiées et précisant le calendrier de sa mise en œuvre qui ne pourra excéder dix-huit mois ;
 
- Demande au ministère des solidarités et de la santé, en lien avec les
+• Demande au ministère des solidarités et de la santé, en lien avec les
 
 ministères concernés, que soit lancée très rapidement une mission confiée à l’IGAS et à l’IGAENR sur le devenir des activités de recherche exercées par l’INTS (mission lancée par l’IGAENR) ;
 
- Engagement sans délai du transfert de la gestion de la filière de sang
+• Engagement sans délai du transfert de la gestion de la filière de sang
 
 rare au sein de l’EFS.
 
@@ -6524,23 +6524,23 @@ Pour répondre à ces enjeux, l’AFPA doit se réinventer dans un contexte de p
 <!-- entete-page: 330 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
- S’appuyer sur sa mission d’utilité sociale pour accompagner les
+• S’appuyer sur sa mission d’utilité sociale pour accompagner les
 
 politiques publiques d’inclusion sociale et d’émancipation par le travail : ainsi que le recommande la Cour, l’AFPA se recentre sur sa mission de formation et d’accompagnement des actifs fragiles vulnérabilisés par l’absence de compétences qualifiées, qu’ils soient demandeurs d’emploi ou salariés faiblement qualifiés.
 
- Passer d’une offre de catalogue à la proposition de solutions adaptées
+• Passer d’une offre de catalogue à la proposition de solutions adaptées
 
 et innovantes aux nouveaux besoins du marché et des territoires, aux nouveaux enjeux des ressources humaines des entreprises et aux nouveaux usages de la formation par les personnes. L’AFPA doit se mettre en capacité de proposer des solutions envisageant la globalité des besoins depuis l’accompagnement jusqu’au retour à l’emploi.
 
- Ouvrir ses centres à l’écosystème « accompagnement-formation-
+• Ouvrir ses centres à l’écosystème « accompagnement-formation-
 
 emploi » par une démarche d’innovation sociale nommée « Le Village de l’AFPA ». Cette démarche consiste à proposer aux opérateurs de cet écosystème d’utiliser le foncier disponible de l’agence pour créer des tiers-lieux de l’insertion professionnelle et ainsi devenir un lieu et un acteur de la cohésion sociale et territoriale et faire de ses centres des lieux d’émancipation, d’encouragement et d’entrainement à l’entreprenariat, à l’initiative citoyenne, et des plateformes d’incubation et d’accélération de projets d’utilité sociale.
 
- Renouveler le contrat social pour redonner un sens individuel et collectif
+• Renouveler le contrat social pour redonner un sens individuel et collectif
 
 aux missions de l’AFPA en proposant un nouveau modèle, adapté aux enjeux de la formation professionnelle d’aujourd’hui et de demain. Ce nouveau contrat social doit notamment permettre d’investir dans le nécessaire maintien et le développement des compétences de nos équipes et de proposer de nouvelles organisations du travail plus en adéquation avec les attentes du marché et de nos salariés.
 
- Viser la performance organisationnelle en optimisant les structures du
+• Viser la performance organisationnelle en optimisant les structures du
 
 siège et des régions et en replaçant le centre de formation au cœur de sa politique de développement. Ces nouveaux principes dessinent les contours d’une organisation déconcentrée accompagnée de responsabilités clarifiées avec des centres organisés autour de l’accueil, du conseil, de l’accompagnement et de la formation-qualification ; des directions régionales renforcées dans leur rôle de développement et d’initiatives territoriales ; un siège au service et en appui des centres et des régions, assurant, dans le cadre d’un dialogue de gestion renouvelé, un contrôle renforcé sur le pilotage économique et financier.
 
@@ -8124,7 +8124,7 @@ g) Le regroupement immobilier des services centraux des ministères chargés de 
 
 Dans son insertion au rapport public annuel de 2018364, relative au regroupement immobilier des services centraux des ministères chargés de l’équipement, de l’environnement et du logement, la Cour recommandait de libérer, pour y loger d’autres services ou opérateurs de l’État, les surfaces correspondant aux postes physiques de travail vacants dans la tour Séquoia et la paroi sud de la Grande Arche de la Défense, ou, à défaut, de les proposer sur le marché locatif. Le ministère a répondu que le déménagement de l'Agence nationale de contrôle du logement social (ANCOLS) de la tour Linéa vers la Grande Arche a permis une économie de loyer de 225 000 euros annuels.
 
-
+⁂
 
 72,4 % des recommandations formulées par la Cour des comptes, dans les rapports publiés au cours des trois dernières années, sont partiellement ou totalement mises en œuvre, ce qui démontre que, globalement, les interventions de la Cour portent leurs fruits.
 
@@ -8664,7 +8664,7 @@ LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPT
 
 secteur « événementiel » en faisant valoir que la gratuité était de mise pour les manifestations de rue et que, concernant les événements payants, l’exonération tarifaire relevait d’une « politique sociale » et était destinée à favoriser « les partenariats ».
 
-
+⁂
 
 ##### Conclusion générale
 

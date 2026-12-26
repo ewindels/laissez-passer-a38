@@ -2129,25 +2129,25 @@ Au sein de budget de l’État, 17 missions ne font pas l’objet d’une « fic
 
 mesure où l’impact environnemental des dépenses qui y sont rattachées est totalement neutre, en application de la méthodologie présentée ci-dessous. Les missions dont l’impact sur l’environnemental est neutre sont les suivantes :
 
- Administration générale et territoriale de l'État ;
+− Administration générale et territoriale de l'État ;
 
- Anciens combattants, mémoire et liens avec la nation ;
+− Anciens combattants, mémoire et liens avec la nation ;
 
- Conseil et contrôle de l'État ;
+− Conseil et contrôle de l'État ;
 
- Crédits non répartis ;
+− Crédits non répartis ;
 
- Défense ;
+− Défense ;
 
 <!-- p. 75 -->
 <!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 <!-- pied-page: 75 -->
 
- Direction de l'action du Gouvernement ;
+− Direction de l'action du Gouvernement ;
 
- Enseignement scolaire ;
+− Enseignement scolaire ;
 
- Gestion du patrimoine immobilier de l'État ;
+− Gestion du patrimoine immobilier de l'État ;
 
 ###### Encadré n°5 - Les dépenses du CAS « Gestion du patrimoine immobilier de l'État »
 
@@ -2181,19 +2181,19 @@ En outre, le CAS « immobilier » finance permet de financer un programme de tra
 <!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 <!-- pied-page: 77 -->
 
- Immigration, asile et intégration ;
+− Immigration, asile et intégration ;
 
- Justice ;
+− Justice ;
 
- Pensions (programmes 741 et 742) ;
+− Pensions (programmes 741 et 742) ;
 
- Plan d'urgence face à la crise sanitaire ;
+− Plan d'urgence face à la crise sanitaire ;
 
- Pouvoirs publics ;
+− Pouvoirs publics ;
 
- Régimes sociaux et de retraite ;
+− Régimes sociaux et de retraite ;
 
- Relations avec les collectivités territoriales ;
+− Relations avec les collectivités territoriales ;
 
 ##### Encadré n°7 - La mission « Relations avec les collectivités territoriales »
 
@@ -2211,9 +2211,9 @@ Les crédits de la dotation d’équipement des territoires ruraux (DETR) sont �
 
 En outre, dans le cadre du plan de relance, 1 Md€ d’autorisations d’engagement ont été votés en LFR 3 au titre d’une dotation exceptionnelle d’investissement pour le bloc communal. Ces crédits seront fléchés sur la résilience sanitaire des collectivités territoriales, la rénovation du patrimoine public et la transition écologique. Dès le PLF 2021, 100 M€ de crédits de paiement seront ouverts au titre de cette « DSIL exceptionnelle ». Liés directement à la mise en œuvre du plan de relance, aucune fiche mission n’a été réalisée pour la mission « relations avec les collectivités territoriales », les autres dépenses financées ayant un impact neutre sur l’environnement.
 
- Solidarité, insertion et égalité des chances ;
+− Solidarité, insertion et égalité des chances ;
 
- Sport, jeunesse et vie associative.
+− Sport, jeunesse et vie associative.
 
 A ces missions, il faut ajouter les prélèvements sur recettes (PSR) au profit de l’Union européenne et des collectivités territoriales qui ont été cotés comme neutres pour ce premier exercice.
 
@@ -2357,19 +2357,19 @@ réseaux
 
 2017 2018
 
- Le secteur du bâtiment représente le principal poste d’investissement. En 2018, les investissements atteignent 20,7 Md€. Ils sont principalement consacrés à la rénovation des logements et des bâtiments tertiaire (76 %), le reste allant la performance énergétique de la construction. En 2019, ces investissements dans la performance énergétique des bâtiments neufs devraient stagner, la hausse des surfaces autorisées dans le tertiaire (par des permis de construire validés) étant compensée par une baisse du nombre de permis de construire attribués dans le résidentiel. De même, les dépenses dans la rénovation énergétique en 2019 seraient similaires à celles observées en 2018, sans connaitre a priori le degré de performance énergétique des travaux entrepris.
+− Le secteur du bâtiment représente le principal poste d’investissement. En 2018, les investissements atteignent 20,7 Md€. Ils sont principalement consacrés à la rénovation des logements et des bâtiments tertiaire (76 %), le reste allant la performance énergétique de la construction. En 2019, ces investissements dans la performance énergétique des bâtiments neufs devraient stagner, la hausse des surfaces autorisées dans le tertiaire (par des permis de construire validés) étant compensée par une baisse du nombre de permis de construire attribués dans le résidentiel. De même, les dépenses dans la rénovation énergétique en 2019 seraient similaires à celles observées en 2018, sans connaitre a priori le degré de performance énergétique des travaux entrepris.
 
- Dans le secteur des transports, les investissements bas-carbone atteignent 13,8 Md€ en 2018. La majorité (80 %) de ces investissements est dirigée vers le développement des infrastructures, le reste vers les véhicules bas-carbone et les modes de déplacements doux. En 2019, les gestionnaires d’infrastructures (SNCF Réseau, RATP, Société du Grand Paris) et les collectivités ont davantage investi dans les infrastructures de transports en commun, en particulier dans le Grand Paris Express et le réseau ferroviaire existant. Les ventes de véhicules à faibles émissions ont nettement augmenté, aussi bien sur le segment des véhicules particuliers que sur celui des poids-lourds.
+− Dans le secteur des transports, les investissements bas-carbone atteignent 13,8 Md€ en 2018. La majorité (80 %) de ces investissements est dirigée vers le développement des infrastructures, le reste vers les véhicules bas-carbone et les modes de déplacements doux. En 2019, les gestionnaires d’infrastructures (SNCF Réseau, RATP, Société du Grand Paris) et les collectivités ont davantage investi dans les infrastructures de transports en commun, en particulier dans le Grand Paris Express et le réseau ferroviaire existant. Les ventes de véhicules à faibles émissions ont nettement augmenté, aussi bien sur le segment des véhicules particuliers que sur celui des poids-lourds.
 
 <!-- p. 84 -->
 <!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 <!-- pied-page: 84 -->
 
- Le secteur de l’industrie connaît une baisse des investissements depuis 2016 (-11 %), pour atteindre 1,2 Md€ en 2018, due à la variabilité des dépenses consacrées aux économies d’énergies, qui représentent 63 % du total des investissements du secteur.
+− Le secteur de l’industrie connaît une baisse des investissements depuis 2016 (-11 %), pour atteindre 1,2 Md€ en 2018, due à la variabilité des dépenses consacrées aux économies d’énergies, qui représentent 63 % du total des investissements du secteur.
 
- Dans le secteur agricole, qui représente 0,5 Md€ d’investissements en 2018 avec une augmentation de 11 % par rapport à 2016, près de la moitié des investissements est orientée vers la forêt (46 %), le reste vers la construction de bâtiments agricoles en bois, les énergies renouvelables, le photovoltaïque dans l’agriculture et l’efficacité énergétique.
+− Dans le secteur agricole, qui représente 0,5 Md€ d’investissements en 2018 avec une augmentation de 11 % par rapport à 2016, près de la moitié des investissements est orientée vers la forêt (46 %), le reste vers la construction de bâtiments agricoles en bois, les énergies renouvelables, le photovoltaïque dans l’agriculture et l’efficacité énergétique.
 
- Les investissements dans le secteur de la production d’énergie connaissent une petite hausse (+7 % depuis les trois dernières années). 53 % de ces investissements se situent dans le domaine du nucléaire, 44 % dans la production d’énergies renouvelables et un peu moins de 3% dans les réseaux. En 2019, le raccordement des capacités de production d’électricité renouvelable est en légère baisse, tandis que les capacités d’injection de biométhane ont connu une hausse de près de +80 %. La hausse du budget du Fonds Chaleur en 2019 devrait permettre d’accélérer les investissements dans les capacités de production de chaleur renouvelable et dans les réseaux de chaleur. Concernant l’énergie nucléaire, EDF a sensiblement augmenté ses investissements dans le « grand carénage » du parc existant, et maintenu à hauteur de 0,8 Md€ ceux dans le projet d’EPR à Flamanville.
+− Les investissements dans le secteur de la production d’énergie connaissent une petite hausse (+7 % depuis les trois dernières années). 53 % de ces investissements se situent dans le domaine du nucléaire, 44 % dans la production d’énergies renouvelables et un peu moins de 3% dans les réseaux. En 2019, le raccordement des capacités de production d’électricité renouvelable est en légère baisse, tandis que les capacités d’injection de biométhane ont connu une hausse de près de +80 %. La hausse du budget du Fonds Chaleur en 2019 devrait permettre d’accélérer les investissements dans les capacités de production de chaleur renouvelable et dans les réseaux de chaleur. Concernant l’énergie nucléaire, EDF a sensiblement augmenté ses investissements dans le « grand carénage » du parc existant, et maintenu à hauteur de 0,8 Md€ ceux dans le projet d’EPR à Flamanville.
 
 #### 2. Adéquation avec les volumes financiers nécessaires
 
@@ -2400,13 +2400,13 @@ Les efforts les plus importants seront notamment nécessaires dans les secteurs 
 
 Le soutien financier au déploiement des énergies renouvelables figure parmi les dispositifs recensés dans l’analyse ci-dessus. Le gouvernement dispose principalement de quatre types de dispositifs de soutien :
 
- Les guichets ouverts qui ouvrent pour toute installation éligible un droit à bénéficier d’un soutien. Les guichets ouverts ne sont mobilisés que pour soutenir les petits projets de production d'énergie renouvelable ;
+− Les guichets ouverts qui ouvrent pour toute installation éligible un droit à bénéficier d’un soutien. Les guichets ouverts ne sont mobilisés que pour soutenir les petits projets de production d'énergie renouvelable ;
 
- Les appels d’offres : l’article L.311-10 du code de l’énergie prévoit que le ministre de l’énergie peut lancer des appels d’offres afin d’atteindre les objectifs définis dans la Programmation Pluriannuelle de l’Energie (PPE). Le soutien attribué aux lauréats peut prendre la forme soit d’un tarif d’achat, soit d’un complément de rémunération ;
+− Les appels d’offres : l’article L.311-10 du code de l’énergie prévoit que le ministre de l’énergie peut lancer des appels d’offres afin d’atteindre les objectifs définis dans la Programmation Pluriannuelle de l’Energie (PPE). Le soutien attribué aux lauréats peut prendre la forme soit d’un tarif d’achat, soit d’un complément de rémunération ;
 
- Ces soutiens peuvent être effectués via un contrat d’obligation d’achat (art L.314-1 du code de l’énergie) ou un contrat de complément de rémunération (art L314-18 du code de l’énergie ; il consiste en une prime versée à un producteur d’électricité à partir d’énergies renouvelables en complément de la vente sur le marché de l’électricité qu’il a produite ;
+− Ces soutiens peuvent être effectués via un contrat d’obligation d’achat (art L.314-1 du code de l’énergie) ou un contrat de complément de rémunération (art L314-18 du code de l’énergie ; il consiste en une prime versée à un producteur d’électricité à partir d’énergies renouvelables en complément de la vente sur le marché de l’électricité qu’il a produite ;
 
- Le fonds chaleur, géré par l’ADEME depuis 2009, qui apporte un soutien financier, dans les secteurs de l’habitat collectif, du tertiaire, de l’agriculture et l’industrie, au développement de l’utilisation de la biomasse (sylvicole, agricole, biogaz…), de la géothermie (en utilisation directe ou par le biais de pompes à chaleur), du solaire thermique, des énergies de récupération, ainsi que le développement des réseaux de chaleur utilisant ces énergies. Sur la période 2009-2019, l’ADEME a engagé 2,44 Md€ pour soutenir près de 5355 opérations qui ont généré un montant d’investissement de 7,95 Md€ et une production de 2,7 millions de tep/an (environ 31,3 TWh/an)
+− Le fonds chaleur, géré par l’ADEME depuis 2009, qui apporte un soutien financier, dans les secteurs de l’habitat collectif, du tertiaire, de l’agriculture et l’industrie, au développement de l’utilisation de la biomasse (sylvicole, agricole, biogaz…), de la géothermie (en utilisation directe ou par le biais de pompes à chaleur), du solaire thermique, des énergies de récupération, ainsi que le développement des réseaux de chaleur utilisant ces énergies. Sur la période 2009-2019, l’ADEME a engagé 2,44 Md€ pour soutenir près de 5355 opérations qui ont généré un montant d’investissement de 7,95 Md€ et une production de 2,7 millions de tep/an (environ 31,3 TWh/an)
 
 <!-- p. 86 -->
 <!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
@@ -2418,11 +2418,11 @@ La part des énergies renouvelables dans la consommation finale brute d’énerg
 
 La consommation finale brute d’énergies renouvelables en 2019 s’élève à 26,5 Mtep, dont :
 
- 13,6 Mtep (51 %) sous forme de chauffage, en hausse de 3,1% par rapport à 2018 essentiellement du fait du développement des pompes à chaleur, mais également de la production de chaleur à partir de biomasse solide et déchets urbains renouvelables;
+− 13,6 Mtep (51 %) sous forme de chauffage, en hausse de 3,1% par rapport à 2018 essentiellement du fait du développement des pompes à chaleur, mais également de la production de chaleur à partir de biomasse solide et déchets urbains renouvelables;
 
- 9,7 Mtep (37 %) sous forme d’électricité, en hausse de 4,1% par rapport à 2018 essentiellement grâce au développement de l’éolien terrestre et du solaire photovoltaïque ;
+− 9,7 Mtep (37 %) sous forme d’électricité, en hausse de 4,1% par rapport à 2018 essentiellement grâce au développement de l’éolien terrestre et du solaire photovoltaïque ;
 
- 3,2 Mtep (12 %) sous forme de carburants, en hausse de 1,8% par rapport à 2018 du fait de la progression de consommation de bioéthanol (celle de biodiesel étant très légèrement en baisse).
+− 3,2 Mtep (12 %) sous forme de carburants, en hausse de 1,8% par rapport à 2018 du fait de la progression de consommation de bioéthanol (celle de biodiesel étant très légèrement en baisse).
 
 [^6]: 6 Chiffres clés des énergies renouvelables, Edition 2020, SDES.
 
@@ -2446,21 +2446,21 @@ Le financement de l’ensemble des charges de service public de l’énergie est
 
 Plus spécifiquement :
 
- De 2016 à 2020 : le financement des charges de soutien au développement des énergies renouvelables électriques, au biométhane injecté et à l’effacement est assuré par l’État depuis le compte d’affectation spéciale « Transition énergétique » (CAS TE), qui est alimenté par des taxes sur les produits énergétiques les plus émetteurs de gaz à effet de serre : taxe intérieure de consommation sur les produits énergétiques (qui s’applique notamment aux carburants fossiles essence et diesel) et taxe intérieure de consommation sur le charbon. Le financement des charges de service public de l’énergie liées à la péréquation tarifaire avec les zones non interconnectées, à certains dispositifs sociaux, et au soutien public à la cogénération au gaz naturel, est assuré directement depuis le budget général de l’État (programme 345 « Service public de l’énergie »).
+− De 2016 à 2020 : le financement des charges de soutien au développement des énergies renouvelables électriques, au biométhane injecté et à l’effacement est assuré par l’État depuis le compte d’affectation spéciale « Transition énergétique » (CAS TE), qui est alimenté par des taxes sur les produits énergétiques les plus émetteurs de gaz à effet de serre : taxe intérieure de consommation sur les produits énergétiques (qui s’applique notamment aux carburants fossiles essence et diesel) et taxe intérieure de consommation sur le charbon. Le financement des charges de service public de l’énergie liées à la péréquation tarifaire avec les zones non interconnectées, à certains dispositifs sociaux, et au soutien public à la cogénération au gaz naturel, est assuré directement depuis le budget général de l’État (programme 345 « Service public de l’énergie »).
 
 <!-- p. 88 -->
 <!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 <!-- pied-page: 88 -->
 
- A partir de 2021 : l’article 89 de la loi de finances pour 2020 supprime le compte d’affectation spéciale transition énergétique à compter du 1er janvier 2021. Les dépenses jusqu’à présent exécutées sur ce CAS et financées par une fraction de la TICPE et de la TICC sont désormais à la charge du budget général. Toutes les charges de service public de l’énergie évaluées par la CRE sont réunies dans un unique programme composé de ces charges, le programme 345 « Service public de l’énergie » dans son nouveau périmètre.
+− A partir de 2021 : l’article 89 de la loi de finances pour 2020 supprime le compte d’affectation spéciale transition énergétique à compter du 1er janvier 2021. Les dépenses jusqu’à présent exécutées sur ce CAS et financées par une fraction de la TICPE et de la TICC sont désormais à la charge du budget général. Toutes les charges de service public de l’énergie évaluées par la CRE sont réunies dans un unique programme composé de ces charges, le programme 345 « Service public de l’énergie » dans son nouveau périmètre.
 
 Les charges de service public sont évaluées chaque année par la Commission de régulation de l’énergie (CRE) pour l’année suivante avant le 15 juillet. Les charges au titre de 2021 du service public de l’énergie ont été évaluées à 9 135,4 M€ au titre de l’année 2021, soit 12 % de plus que le montant constaté des charges au titre de l’année 2019 (8 151,1 M€)78. Cette hausse de près d’un Md€ résulte principalement :
 
- du développement continu du parc de production d’électricité à partir d’énergies renouvelables soutenu en métropole (+ 9,2 TWh attendus soit + 17 %) conduisant à une hausse des charges de l’ordre de 900 M€ par rapport 2019, cette hausse est tempérée notamment par celle concomitante du prix de marché moyen attendu. La hausse liée à l’action ENR électriques en métropole s’élève à 517,2 M€ ;
+− du développement continu du parc de production d’électricité à partir d’énergies renouvelables soutenu en métropole (+ 9,2 TWh attendus soit + 17 %) conduisant à une hausse des charges de l’ordre de 900 M€ par rapport 2019, cette hausse est tempérée notamment par celle concomitante du prix de marché moyen attendu. La hausse liée à l’action ENR électriques en métropole s’élève à 517,2 M€ ;
 
- du développement du nombre d’installations injectant du biométhane et de la quantité de gaz injecté conduisant à la multiplication par 5 (+ 436,1 M€) des charges liées à l'achat de biométhane ;
+− du développement du nombre d’installations injectant du biométhane et de la quantité de gaz injecté conduisant à la multiplication par 5 (+ 436,1 M€) des charges liées à l'achat de biométhane ;
 
- de la hausse des charges dans les zones non interconnectées (ZNI) (+ 73,2 M€) liée principalement au développement de nouvelles installations renouvelables sur ces territoires.
+− de la hausse des charges dans les zones non interconnectées (ZNI) (+ 73,2 M€) liée principalement au développement de nouvelles installations renouvelables sur ces territoires.
 
 Le Comité de gestion des charges de service public de l’électricité (CGCSPE)9, institué par la loi de transition énergétique du 17 août 2015, a pour vocation d’éclairer les citoyens et parlementaires sur les engagements pluriannuels pris au titre de ces charges. Il a publié un premier rapport annuel, en juin en juin 201910 et un second rapport en aout 202011 . Au terme de ce dernier rapport, le Comité évalue le coût total des engagements pris par l’État entre le début des années 2000 et fin 2019 en matière de dispositifs de soutien aux énergies renouvelables électriques, à la cogénération au gaz naturel en métropole continentale, et financés au titre des charges de service public de l’énergie, entre 140 et 154 Md€ (hors biométhane injecté). Sur ces montants, entre 102 et 116 Md€ restent à payer dans les années à venir selon une chronique qui, eu égard aux dates d’engagements et à la durée des contrats, s’étale jusqu’en 2046 selon le scénario de prix de marché retenu; ce qui est cohérent avec les chiffrages présentés dans la PPE. Le montant déjà payé, environ 38 Md€, représente donc de l’ordre d’un quart du coût global de ces engagements. Le coût des engagements induits par les contrats de soutien à l’injection de biométhane représente environ 8 Md€, soit, aujourd’hui, moins de 6 % du soutien aux énergies renouvelables électriques et à la cogénération au gaz naturel. Par ailleurs, le comité a examiné le volet consacré aux charges de service public de l’énergie de l'étude d'impact du projet de programmation pluriannuelle de l’énergie de métropole continentale et devra également rendre des avis sur les projets de programmations pluriannuelles de l’énergie des zones non interconnectées.
 
@@ -2478,27 +2478,27 @@ Concernant les dépenses en crédits de paiement du CAS « Transition Énergéti
 
 Les principales actions de maîtrise de la demande d’énergie sont :
 
- Le dispositif des Certificats d’Economie d’Energie (CEE), qui repose sur une obligation de réalisation d’économies d’énergie imposée par les pouvoirs publics aux vendeurs d’énergie ; ceux-ci sont incités à promouvoir activement l’efficacité énergétique auprès de leurs clients et des autres consommateurs d’énergie (ménages, collectivités territoriales ou professionnels). Le 1er janvier 2018, le dispositif a entamé sa 4ème période d’obligation. Cette 4ème période initialement prévue de 2018 à 2020 et a été prolongée d’un an jusqu’à fin 2021, en conservant l’effort annuel d’économies d’énergie (533 TWhc). Cela a permis de donner de la souplesse aux acteurs pour réaliser leur obligation tout en en conservant l’ambition initiale. Sur la quatrième période (2018-2021), les actions déclenchées par les CEE mobiliseront de 16 Md€ en 4 ans, et permettront aux consommateurs d’économiser plus de 150 Md€ sur leurs factures énergétiques (10 Md€ chaque année, soit 92 TWh, pendant 15 ans). La moitié des volumes de CEE bénéficient directement aux ménages en situation de précarité énergétique. Ces dépenses, de nature extrabudgétaires, ne sont pas comptabilisées dans le présent document ;
+− Le dispositif des Certificats d’Economie d’Energie (CEE), qui repose sur une obligation de réalisation d’économies d’énergie imposée par les pouvoirs publics aux vendeurs d’énergie ; ceux-ci sont incités à promouvoir activement l’efficacité énergétique auprès de leurs clients et des autres consommateurs d’énergie (ménages, collectivités territoriales ou professionnels). Le 1er janvier 2018, le dispositif a entamé sa 4ème période d’obligation. Cette 4ème période initialement prévue de 2018 à 2020 et a été prolongée d’un an jusqu’à fin 2021, en conservant l’effort annuel d’économies d’énergie (533 TWhc). Cela a permis de donner de la souplesse aux acteurs pour réaliser leur obligation tout en en conservant l’ambition initiale. Sur la quatrième période (2018-2021), les actions déclenchées par les CEE mobiliseront de 16 Md€ en 4 ans, et permettront aux consommateurs d’économiser plus de 150 Md€ sur leurs factures énergétiques (10 Md€ chaque année, soit 92 TWh, pendant 15 ans). La moitié des volumes de CEE bénéficient directement aux ménages en situation de précarité énergétique. Ces dépenses, de nature extrabudgétaires, ne sont pas comptabilisées dans le présent document ;
 
- Les réglementations thermiques pour les bâtiments neufs en métropole (RT 2012 qui établit un niveau de consommation conventionnelle pour les bâtiments neufs de 50 kWh/m2.an et sera remplacé par la RE2020 courant 2021 pour des exigences plus ambitieuses mais encore non définies), pour les bâtiments neufs dans les départements d’outre-mer (réglementation thermique, acoustique et aération applicable – RTAA DOM) et, pour les bâtiments existants en métropole (disposition à respecter en cas de rénovation d’un bâtiment, globale ou éléments par éléments, cf. arrêté du 3 mai 2007 modifié par l’arrêté du 22 mars 2017 relatif aux caractéristiques thermiques et à la performance énergétique dans l’existant et décret n°2017-919 du 9 mai 2017 pour les travaux embarqués qui prévoit que des travaux d’isolation doivent être engagés simultanément lorsque des travaux importants sont réalisés sur un bâtiment) ;
+− Les réglementations thermiques pour les bâtiments neufs en métropole (RT 2012 qui établit un niveau de consommation conventionnelle pour les bâtiments neufs de 50 kWh/m2.an et sera remplacé par la RE2020 courant 2021 pour des exigences plus ambitieuses mais encore non définies), pour les bâtiments neufs dans les départements d’outre-mer (réglementation thermique, acoustique et aération applicable – RTAA DOM) et, pour les bâtiments existants en métropole (disposition à respecter en cas de rénovation d’un bâtiment, globale ou éléments par éléments, cf. arrêté du 3 mai 2007 modifié par l’arrêté du 22 mars 2017 relatif aux caractéristiques thermiques et à la performance énergétique dans l’existant et décret n°2017-919 du 9 mai 2017 pour les travaux embarqués qui prévoit que des travaux d’isolation doivent être engagés simultanément lorsque des travaux importants sont réalisés sur un bâtiment) ;
 
- L’obligation d’économies d’énergie pour les bâtiments tertiaires en 2030, 2040 et 2050 (décret n°2019-771 et arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire) ;
+− L’obligation d’économies d’énergie pour les bâtiments tertiaires en 2030, 2040 et 2050 (décret n°2019-771 et arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire) ;
 
- Le crédit d’impôt transition énergétique (CITE) pour les travaux de rénovation énergétique du parc des bâtiments résidentiels privés (par exemple, l’isolation, la production de chauffage et d’eau chaude sanitaire, la ventilation, l’installation de borne de recharge de véhicule électrique, etc.). À compter du 1er janvier 2020, le CITE est progressivement transformé en une prime contemporaine à la réalisation des travaux, intitulée « Ma Prime Rénov’ ». À titre transitoire, le CITE est maintenu et forfaitisé pour les ménages aux revenus intermédiaires (déciles 5 à 8), afin de l’adapter aux conditions de ressources des ménages, aux économies d’énergie et à la production de chaleur renouvelable générées. Parallèlement, les ménages modestes et très modestes (déciles 1 à 4) bénéficient de « Ma Prime Rénov’ », dont le montant est au moins équivalent à celui du CITE pour une même catégorie de travaux. En 2021, les ménages aux revenus intermédiaires et supérieurs seront eux aussi basculés vers « Ma Prime Rénov’ », en remplacement du CITE ;
+− Le crédit d’impôt transition énergétique (CITE) pour les travaux de rénovation énergétique du parc des bâtiments résidentiels privés (par exemple, l’isolation, la production de chauffage et d’eau chaude sanitaire, la ventilation, l’installation de borne de recharge de véhicule électrique, etc.). À compter du 1er janvier 2020, le CITE est progressivement transformé en une prime contemporaine à la réalisation des travaux, intitulée « Ma Prime Rénov’ ». À titre transitoire, le CITE est maintenu et forfaitisé pour les ménages aux revenus intermédiaires (déciles 5 à 8), afin de l’adapter aux conditions de ressources des ménages, aux économies d’énergie et à la production de chaleur renouvelable générées. Parallèlement, les ménages modestes et très modestes (déciles 1 à 4) bénéficient de « Ma Prime Rénov’ », dont le montant est au moins équivalent à celui du CITE pour une même catégorie de travaux. En 2021, les ménages aux revenus intermédiaires et supérieurs seront eux aussi basculés vers « Ma Prime Rénov’ », en remplacement du CITE ;
 
 <!-- p. 90 -->
 <!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 <!-- pied-page: 90 -->
 
- L’éco-prêt à taux zéro (éco-PTZ) destiné aux particuliers propriétaires occupants ou bailleurs pour le financement de travaux de rénovation (rénovation globale ou monogeste - voir partie fiscalité), dont l’accès a été simplifié en 2019 avec la suppression de la condition de bouquet de travaux ;
+− L’éco-prêt à taux zéro (éco-PTZ) destiné aux particuliers propriétaires occupants ou bailleurs pour le financement de travaux de rénovation (rénovation globale ou monogeste - voir partie fiscalité), dont l’accès a été simplifié en 2019 avec la suppression de la condition de bouquet de travaux ;
 
- Les aides de l’Agence nationale de l’habitat (ANAH), et notamment son programme de lutte contre la précarité énergétique appelé « Habiter mieux » depuis fin 2010 qui permet d’apporter des aides financières et d’accompagner socialement, techniquement et financièrement les ménages en situation de précarité énergétique pour réaliser leurs travaux de rénovation énergétique. Ce programme a permis de rénover 422 000 logements jusqu’à fin 2019, dont 117 000 logements en 2019. Il vise les propriétaires occupants modestes et très modestes, les propriétaires bailleurs passant une convention avec l’ANAH pour encadrer les conditions de location, et les syndicats de copropriétaires de copropriétés fragiles ou en difficulté ;
+− Les aides de l’Agence nationale de l’habitat (ANAH), et notamment son programme de lutte contre la précarité énergétique appelé « Habiter mieux » depuis fin 2010 qui permet d’apporter des aides financières et d’accompagner socialement, techniquement et financièrement les ménages en situation de précarité énergétique pour réaliser leurs travaux de rénovation énergétique. Ce programme a permis de rénover 422 000 logements jusqu’à fin 2019, dont 117 000 logements en 2019. Il vise les propriétaires occupants modestes et très modestes, les propriétaires bailleurs passant une convention avec l’ANAH pour encadrer les conditions de location, et les syndicats de copropriétaires de copropriétés fragiles ou en difficulté ;
 
- Les taux de TVA réduit (5,5 %) pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans (voir partie fiscalité) ;
+− Les taux de TVA réduit (5,5 %) pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans (voir partie fiscalité) ;
 
- Le bonus-malus à l’acquisition de véhicules visant à récompenser via un bonus les acquéreurs de voitures neuves émettant le moins de CO2 et à pénaliser via un malus fiscal ceux qui optent pour les modèles les plus polluants, ainsi que la prime à la conversion, aide complémentaire délivrée lorsque l’achat ou la location s’accompagne du retrait de la circulation à des fins de destruction d’un vieux véhicule polluant. Depuis le 1er janvier 2018, la prime à la conversion a permis le renouvellement de 700 000 véhicules, l'objectif étant de délivrer un million de primes sur le quinquennat. En 2019, le bonus a bénéficié à plus de 50 000 personnes et les ventes de véhicules électriques sont estimées à 100 000 en 2020 ;
+− Le bonus-malus à l’acquisition de véhicules visant à récompenser via un bonus les acquéreurs de voitures neuves émettant le moins de CO2 et à pénaliser via un malus fiscal ceux qui optent pour les modèles les plus polluants, ainsi que la prime à la conversion, aide complémentaire délivrée lorsque l’achat ou la location s’accompagne du retrait de la circulation à des fins de destruction d’un vieux véhicule polluant. Depuis le 1er janvier 2018, la prime à la conversion a permis le renouvellement de 700 000 véhicules, l'objectif étant de délivrer un million de primes sur le quinquennat. En 2019, le bonus a bénéficié à plus de 50 000 personnes et les ventes de véhicules électriques sont estimées à 100 000 en 2020 ;
 
- Le système européen d’échange de quotas carbone dans les secteurs de l’industrie et de la production d’énergie (voir encadré ci-dessous).
+− Le système européen d’échange de quotas carbone dans les secteurs de l’industrie et de la production d’énergie (voir encadré ci-dessous).
 
 ###### Le système d’échange des quotas d’émissions (ETS)
 
@@ -2540,15 +2540,15 @@ Une première estimation des émissions de CO2 dues à la combustion de l’éne
 
 Analyse sectorielle :
 
- Transports : le secteur des transports est le premier émetteur avec près de 43 % des émissions directes dues à la combustion d’énergie. Ces émissions sont restées stables en 2019 par rapport à 2018 (-0,1 %), mais enregistrent une progression de 7,5 % par rapport à 1990.
+− Transports : le secteur des transports est le premier émetteur avec près de 43 % des émissions directes dues à la combustion d’énergie. Ces émissions sont restées stables en 2019 par rapport à 2018 (-0,1 %), mais enregistrent une progression de 7,5 % par rapport à 1990.
 
- Résidentiel-tertiaire : ce secteur représente 22,4 % des émissions dues à la combustion d’énergie en 2019, avec une baisse de 2,6 % par rapport à 2018. Cette baisse, déjà observée entre 2017 et 2018, est en partie due à un hiver plus doux, et pourrait aussi s’expliquer par l’amélioration de l’efficacité énergétique des équipements ainsi que les rénovations des bâtiments.
+− Résidentiel-tertiaire : ce secteur représente 22,4 % des émissions dues à la combustion d’énergie en 2019, avec une baisse de 2,6 % par rapport à 2018. Cette baisse, déjà observée entre 2017 et 2018, est en partie due à un hiver plus doux, et pourrait aussi s’expliquer par l’amélioration de l’efficacité énergétique des équipements ainsi que les rénovations des bâtiments.
 
- Industrie : ce secteur représente plus de 16,3 % des émissions dues à la combustion d’énergie. Si ces émissions sont relativement stables depuis 2016 (-1,9 %), elles ont chuté de 36,3 % par rapport à 1990.
+− Industrie : ce secteur représente plus de 16,3 % des émissions dues à la combustion d’énergie. Si ces émissions sont relativement stables depuis 2016 (-1,9 %), elles ont chuté de 36,3 % par rapport à 1990.
 
- Branche énergie : les émissions de la branche énergie ont faiblement diminué en 2019 (-0,8 %) par rapport à 2018. Cette faible évolution s’explique pour partie par des facteurs conjoncturels, tels qu’une moindre disponibilité du parc nucléaire et des centrales hydroélectriques qui a nécessité un recours plus importants aux centrales au gaz et au fioul pour la production électrique. L’augmentation de la production de la filière éolienne, ainsi que la relative douceur hivernale et une croissance économique moins soutenue ont permis de compenser l’utilisation accrue des énergies fossiles.
+− Branche énergie : les émissions de la branche énergie ont faiblement diminué en 2019 (-0,8 %) par rapport à 2018. Cette faible évolution s’explique pour partie par des facteurs conjoncturels, tels qu’une moindre disponibilité du parc nucléaire et des centrales hydroélectriques qui a nécessité un recours plus importants aux centrales au gaz et au fioul pour la production électrique. L’augmentation de la production de la filière éolienne, ainsi que la relative douceur hivernale et une croissance économique moins soutenue ont permis de compenser l’utilisation accrue des énergies fossiles.
 
- Agriculture : les émissions (issues de la combustion d’énergie) poursuivent leur tendance baissière (-1 %) et représentent désormais 3,8 % des émissions dues à la combustion d’énergie.
+− Agriculture : les émissions (issues de la combustion d’énergie) poursuivent leur tendance baissière (-1 %) et représentent désormais 3,8 % des émissions dues à la combustion d’énergie.
 
 [^14]: 14 https://www.citepa.org/fr/activites/inventaires-des-emissions/secten
 
@@ -3218,13 +3218,13 @@ Les ménages supportent des taxes spécifiques sur leurs consommations d’éner
 
 La fiscalité énergétique supportée par les ménages en 2019 analysée dans cette partie se compose donc :
 
- des taxes intérieures de consommations sur les énergies (TIC) : la TICPE sur les carburants et le fioul et la TICGN sur le gaz de réseau29. On distingue dans les TIC ce qui relève :
+− des taxes intérieures de consommations sur les énergies (TIC) : la TICPE sur les carburants et le fioul et la TICGN sur le gaz de réseau29. On distingue dans les TIC ce qui relève :
 
- des « hausses de la composante carbone » intervenues depuis 2014 (CC30), dont le
+− des « hausses de la composante carbone » intervenues depuis 2014 (CC30), dont le
 
 montant unitaire cumulé est de 44,6 €/tCO2 en 2019 ;
 
- de la part du tarif correspondant à celui appliqué en 2014 et des hausses intervenues
+− de la part du tarif correspondant à celui appliqué en 2014 et des hausses intervenues
 
 depuis en dehors de la méthode de la « hausse de composante carbone » (TIC hors CC).
 
@@ -3234,7 +3234,7 @@ depuis en dehors de la méthode de la « hausse de composante carbone » (TIC ho
 <!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 <!-- pied-page: 119 -->
 
- des autres taxes intérieures de consommation sur des produits énergétiques ou sur l’électricité ici principalement la TICFE et les TLCFE (taxes intérieures de consommation et taxes locales de consommation sur l’électricité).
+− des autres taxes intérieures de consommation sur des produits énergétiques ou sur l’électricité ici principalement la TICFE et les TLCFE (taxes intérieures de consommation et taxes locales de consommation sur l’électricité).
 
 Elle comprend également la TIRIB31 qui n’est pas, à ce stade, intégrée à l’analyse.
 
@@ -3642,19 +3642,19 @@ Parmi l'ensemble des redevances perçues par les Agences de l'Eau, les ménages 
 
 Les entreprises et administrations supportent des taxes spécifiques sur leurs consommations de produits énergétiques à usage carburants ou combustibles38. Ces taxes sont les mêmes que pour les ménages, à savoir :
 
- La TICPE sur les produits énergétiques autres que le gaz naturel et le charbon ;
+− La TICPE sur les produits énergétiques autres que le gaz naturel et le charbon ;
 
- La TIRIB sur les carburants des catégories gazoles et essences ;
+− La TIRIB sur les carburants des catégories gazoles et essences ;
 
- La TICGN sur le gaz naturel ;
+− La TICGN sur le gaz naturel ;
 
- La TICC sur le charbon.
+− La TICC sur le charbon.
 
 Comme pour les ménages, ces taxes intérieures de consommations (TIC) ont supporté, depuis 2014, les « hausses de composante carbone » (dont le tarif cumulé moyen équivaut à 44,6 €/tCO2 en 2019).
 
 Cependant, par rapport aux ménages, il existe deux spécificités dans la tarification des produits énergétiques utilisés par les entreprises :
 
- L’existence de tarifs réduits, d’exonérations, d’exemptions et de remboursements pour les TIC. Ils sont relatifs principalement à l’aviation, au transport maritime, au transport routier, ferroviaire et fluvial de voyageurs et de marchandises, à l’agriculture, aux installations grandes consommatrices d’énergie, à l’usage du gazole non routier (notamment pour l’agriculture), et à certains usages du gaz et du charbon. Ils sont repris dans le tableau des dépenses fiscales ou en modalités de calcul de l’impôt lorsqu’il s’agit d’exonérations obligatoires en application du droit européen dans l’annexe au PLF (Voies et Moyens T2).lorsqu’ils ont cette qualification. À cet égard, il est rappelé que les dépenses fiscales ne traduisent pas de manière exhaustive les facultés de modification de la grille de taxation : à titre d’exemple, les différences de taxation entre le produit le plus taxé (l’essence) et les autres produits (gazole, électricité, GPL, gaz naturel, kérozène) n’entrent pas dans le champ des dépenses fiscales mais constituent des leviers sur lesquels il est juridiquement possible d’agir pour assurer une plus grande cohérence environnementale de l’impôt.
+− L’existence de tarifs réduits, d’exonérations, d’exemptions et de remboursements pour les TIC. Ils sont relatifs principalement à l’aviation, au transport maritime, au transport routier, ferroviaire et fluvial de voyageurs et de marchandises, à l’agriculture, aux installations grandes consommatrices d’énergie, à l’usage du gazole non routier (notamment pour l’agriculture), et à certains usages du gaz et du charbon. Ils sont repris dans le tableau des dépenses fiscales ou en modalités de calcul de l’impôt lorsqu’il s’agit d’exonérations obligatoires en application du droit européen dans l’annexe au PLF (Voies et Moyens T2).lorsqu’ils ont cette qualification. À cet égard, il est rappelé que les dépenses fiscales ne traduisent pas de manière exhaustive les facultés de modification de la grille de taxation : à titre d’exemple, les différences de taxation entre le produit le plus taxé (l’essence) et les autres produits (gazole, électricité, GPL, gaz naturel, kérozène) n’entrent pas dans le champ des dépenses fiscales mais constituent des leviers sur lesquels il est juridiquement possible d’agir pour assurer une plus grande cohérence environnementale de l’impôt.
 
 [^38]: 38 Les autres usages des produits énergétiques, notamment dans les secteurs de la métallurgie, pour les besoins des procédés de réduction chimique ou de la production de produits minéraux non métalliques ne sont pas dans le champ de ces taxes. De même, les produits énergétiques utilisés pour la production de produits énergétiques ou d’énergies ne sont pas taxés pour éviter toute taxation multiple le long de la chaîne de valeur.
 
@@ -3662,7 +3662,7 @@ Cependant, par rapport aux ménages, il existe deux spécificités dans la tarif
 <!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 <!-- pied-page: 137 -->
 
- L’existence du système communautaire d’échange de quotas d’émission (SEQE), destiné à limiter les émissions de CO2 au niveau européen. Les secteurs concernés sont les suivants : électricité et chaleur, raffineries, acier, fer, ciment et chaux, verre, céramique, pâte à papier, aviation, métaux ferreux et non ferreux, aluminium de première fusion et d’affinage, et certaines industries chimiques39. Ces quotas sont attribués aux enchères ou gratuitement. Les allocations gratuites concernent l'aviation et l'industrie, qui bénéficient de ces allocations respectivement à hauteur de 50% et 90% de leurs besoins dans les années récentes.
+− L’existence du système communautaire d’échange de quotas d’émission (SEQE), destiné à limiter les émissions de CO2 au niveau européen. Les secteurs concernés sont les suivants : électricité et chaleur, raffineries, acier, fer, ciment et chaux, verre, céramique, pâte à papier, aviation, métaux ferreux et non ferreux, aluminium de première fusion et d’affinage, et certaines industries chimiques39. Ces quotas sont attribués aux enchères ou gratuitement. Les allocations gratuites concernent l'aviation et l'industrie, qui bénéficient de ces allocations respectivement à hauteur de 50% et 90% de leurs besoins dans les années récentes.
 
 #### La tarification effective du CO2 au sens de l’OCDE
 

@@ -217,7 +217,7 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
 
-
+⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par M. Morin, président de chambre, et composée de MM. Diricq, Viola, Machard, Rabaté, de la Guéronnière, Colcombet, Fulachier, Appia, Mmes Hamayon, Mondoloni, MM. Feltesse, Chastenet de Géry, Seiller, Burckel, Fourrier, conseillers maîtres et M. Guégano, conseiller maître en service extraordinaire.
 
@@ -1720,7 +1720,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV, et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes78).
 
-
+⁂
 
 En application des dispositions de l’article LO. 111-3 du code de la sécurité sociale (2° du VIII), en leur rédaction antérieure à la loi organique n° 2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale, auxquelles renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2021 établis par la direction de la sécurité sociale, qui seront soumis à l’approbation du Parlement à l’article premier du projet de loi de financement de la sécurité sociale pour 2023.
 
@@ -2055,7 +2055,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la Cades et du FRR par leurs auditeurs externes (la Cour, s’agissant des branches et de l’activité de recouvrement du régime général, et les commissaires aux comptes respectifs des autres régimes, du FSV, de la Cades et du FRR).
 
-
+⁂ 
 
 En application des dispositions de l’article LO. 111-3 du code de la sécurité sociale (2° du VIII), en leur rédaction antérieure à la loi organique n° 2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale, auxquelles renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau patrimonial au 31 décembre 2021 établi par la direction de la sécurité sociale, qui figurera à l’annexe A soumise à l’approbation du Parlement à l’article 2 du projet de loi de financement de la sécurité sociale pour 2022, ainsi que sur les éléments d’information qui seront intégrés aux annexes A et 4 du projet de loi de financement de la sécurité sociale pour cette même année.
 
@@ -2490,7 +2490,7 @@ Depuis le PLFSS pour 2019, l’annexe 4 communiquée au Parlement indique de man
 
 Pour autant, les redéploiements de recettes et affectations de dépenses nouvelles n’ont pas empêché la permanence d’excédents au sein des branches famille et AT-MP. Malgré les effets de la crise sanitaire sur les recettes de la sécurité sociale, ces deux branches sont à nouveau excédentaires en 2021 (2,9 Md€ et 1,3 Md€ respectivement). Compte tenu de l’accumulation d’excédents depuis 2013, les fonds propres de la branche AT-MP à fin 2022 couvriraient sept mois de dépenses. Or, malgré une situation de déficit global de la sécurité sociale, la permanence d’excédents de ces deux branches peut favoriser l’engagement de dépenses nouvelles, considérées comme financées, comme l’allongement en 2021 du congé paternité (0,6 Md€ de coût prévisionnel en année pleine 2022).
 
-
+⁂
 
 [^134]: 134 Cour des comptes, « Le pilotage de la trajectoire financière de la sécurité sociale : créer les conditions d’un équilibre durable », Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, op.cit.
 
@@ -4978,7 +4978,7 @@ Des droits spécifiques pour les parents de famille nombreuse et une redistribut
 
 La majoration de pension servie à partir du troisième enfant pourrait être augmentée et, dans un double objectif de redistribution vers les plus faibles pensions et d’économies, le montant total de la majoration de pension, y compris le surcroît de majoration à partir du troisième enfant, versé par tous les régimes d’affiliation de l’assuré, pourrait être plafonné ou calculé en fonction d’un taux décroissant avec le montant total de la pension.
 
-
+⁂
 
 [^375]: 375 En référence au dernier salaire, à l’indemnité éventuellement perçue ou, à défaut, au Smic, selon le degré souhaité de compensation et les dépenses affectées au dispositif. 376 Les salaires portés au compte permettraient de valider des trimestres selon les règles de droit commun. Le cas échéant, des cotisations pourraient être apportées par un tiers (FSV ou Cnaf), calculées en fonction de ces salaires et des taux de cotisation en vigueur.
 
@@ -5899,7 +5899,7 @@ Selon les cas, les anomalies sont détectées ou non par les bénéficiaires de 
 
 En 2019, la Cnaf évaluait le coût ponctuel en personnel de la mise en œuvre de la réforme à venir des aides au logement à 1 723 ETP pour la première année473. En 2022, elle estime que plus de 2 000 ETP ont été mobilisés en 2021 (dont 318 pour rectifier des anomalies).
 
-
+⁂
 
 L’insuffisante fiabilité de l’utilisation d’une partie des données du DRM, l’adaptation trimestrielle du montant des prestations sur la base de données en partie instables et la mauvaise compréhension de leur situation par les bénéficiaires ont donc engendré des difficultés dans la mise en œuvre de la réforme des aides au logement. Celle-ci pourrait d’ailleurs déboucher sur une dégradation du paiement à bon droit des aides au logement par rapport à l’avant-réforme.
 

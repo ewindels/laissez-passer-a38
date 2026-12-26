@@ -19,27 +19,27 @@ errata: []
 
 <!-- p. 1 -->
 
-## N° 290  Septembre 2021
+## N° 290 ● Septembre 2021
 
 # Évaluation de la réforme du Crédit d’Impôt Recherche de 2008
 
 ## Claire LE GALL, William MEIGNAN, Guillaume ROULLEAU
 
- Mis en place en 1983, le crédit d'impôt recherche (CIR) est une mesure fiscale de soutien aux activités de recherche et développement (R&D) des entreprises. Calculé sur la base de leurs dépenses de R&D, le montant du crédit est imputé sur l'impôt sur les sociétés (IS). Le dispositif a connu un tournant en 2008, lorsque le crédit d'impôt a cessé de prendre en compte l'accroissement des dépenses pour n'être désormais calculé que sur leur volume des dépenses, à un taux de 30 % sur le volume de dépense jusqu'à 100 M€ puis de 5 % sur le volume additionnel.
+● Mis en place en 1983, le crédit d'impôt recherche (CIR) est une mesure fiscale de soutien aux activités de recherche et développement (R&D) des entreprises. Calculé sur la base de leurs dépenses de R&D, le montant du crédit est imputé sur l'impôt sur les sociétés (IS). Le dispositif a connu un tournant en 2008, lorsque le crédit d'impôt a cessé de prendre en compte l'accroissement des dépenses pour n'être désormais calculé que sur leur volume des dépenses, à un taux de 30 % sur le volume de dépense jusqu'à 100 M€ puis de 5 % sur le volume additionnel.
 
- La réforme du CIR de 2008 a entraîné une forte augmentation de la dépense publique en faveur de la R&D privée. Suite à cette réforme, les créances associées au CIR sont passées de 1,8 Md€ en 2007 à 6,5 Md€ en 2018, faisant du CIR le principal dispositif de soutien à la R&D des entreprises en France. La réforme du CIR, en stimulant les dépenses en R&D des entreprises, favorise l'innovation et la productivité, facteurs clefs de la croissance et de la compétitivité à long terme.
+● La réforme du CIR de 2008 a entraîné une forte augmentation de la dépense publique en faveur de la R&D privée. Suite à cette réforme, les créances associées au CIR sont passées de 1,8 Md€ en 2007 à 6,5 Md€ en 2018, faisant du CIR le principal dispositif de soutien à la R&D des entreprises en France. La réforme du CIR, en stimulant les dépenses en R&D des entreprises, favorise l'innovation et la productivité, facteurs clefs de la croissance et de la compétitivité à long terme.
 
- Les études existantes mettent en évidence des effets positifs de la réforme du CIR au niveau microéconomique (notamment sur les dépenses en R&D et sur la productivité des entreprises bénéficiaires). La Commission Nationale d'Évaluation des Politiques d'Innovation (CNEPI) a publié de premières évaluations microéconomiques en 2019, qui mettent en avant un effet d'additionnalité du dispositif à partir de sa réforme en 2008, un euro de CIR conduisant à un euro de dépense supplémentaire en R&D privée. La réforme du CIR aurait contribué à augmenter les dépenses en R&D privée de la France. Le dernier rapport de la CNEPI en 2021 montre cependant que les effets de la réforme de 2008 ont été hétérogènes selon la taille des entreprises, significatifs pour les entreprises de moins de 250 salariés, mais non pour les plus grandes entreprises.
+● Les études existantes mettent en évidence des effets positifs de la réforme du CIR au niveau microéconomique (notamment sur les dépenses en R&D et sur la productivité des entreprises bénéficiaires). La Commission Nationale d'Évaluation des Politiques d'Innovation (CNEPI) a publié de premières évaluations microéconomiques en 2019, qui mettent en avant un effet d'additionnalité du dispositif à partir de sa réforme en 2008, un euro de CIR conduisant à un euro de dépense supplémentaire en R&D privée. La réforme du CIR aurait contribué à augmenter les dépenses en R&D privée de la France. Le dernier rapport de la CNEPI en 2021 montre cependant que les effets de la réforme de 2008 ont été hétérogènes selon la taille des entreprises, significatifs pour les entreprises de moins de 250 salariés, mais non pour les plus grandes entreprises.
 
 Effet à long terme de la réforme de 2008 du CIR sur l'activité en
 
 tenant compte du financement (en point de PIB, en écart au compte central)
 
- Évaluée à l'aide du modèle Mésange de la DG Trésor, la réforme du CIR aurait permis d'accroître l'activité de 0,5 point de PIB et de créer 30 000 emplois 15 ans plus tard, les effets mettant du temps à se matérialiser. À long terme, la réforme permettrait de rehausser l'activité de 0,8 pt de PIB et de créer 60 000 emplois. Ces effets prennent en compte le financement de la réforme via une baisse des dépenses publiques hors CIR. Ils demeurent toutefois entourés d'une forte incertitude.
+● Évaluée à l'aide du modèle Mésange de la DG Trésor, la réforme du CIR aurait permis d'accroître l'activité de 0,5 point de PIB et de créer 30 000 emplois 15 ans plus tard, les effets mettant du temps à se matérialiser. À long terme, la réforme permettrait de rehausser l'activité de 0,8 pt de PIB et de créer 60 000 emplois. Ces effets prennent en compte le financement de la réforme via une baisse des dépenses publiques hors CIR. Ils demeurent toutefois entourés d'une forte incertitude.
 
 Source : Calculs DG Trésor.
 
-#TrésorEco  n° 290  Septembre 2021  p.1 Direction générale du Trésor
+#TrésorEco ● n° 290 ● Septembre 2021 ● p.1 Direction générale du Trésor
 
 <!-- p. 2 -->
 <!-- entete-page: 1. L'innovation, facteur clef de la croissance à long terme -->
@@ -62,7 +62,7 @@ La Commission nationale d'évaluation des politiques d'innovation (CNEPI) a publ
 
 (1) Balcone T. et C. Schweitzer (2019), « La recherche et développement des entreprises françaises au sein de l'Union Européenne : spécificités sectorielles et financement public », Insee Référence. (2) Et cela depuis la transformation du Crédit d'Impôt pour la Compétitivité et l'Emploi (CICE) en allègement de cotisations sociales en 2019.
 
-Direction générale du Trésor #TrésorEco  n° 290  Septembre 2021  p.2 n'aurait pas été réalisée en l'absence du dispositif4. En
+Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.2 n'aurait pas été réalisée en l'absence du dispositif4. En
 
 <!-- p. 3 -->
 <!-- entete-page: de ce rapport confirment le constat déjà mis en avant par le passé d'un effet d'additionnalité du CIR sur la dépense de R&D des entreprises : un euro de CIR génère un euro de dépense de R&D additionnelle, qui s'appuyant sur ces résultats issus de travaux microéconomiques, nous proposons une extension macroéconomique de l'évaluation de l'effet de la réforme du CIR de 2008 à l'économie dans son -->
@@ -83,7 +83,7 @@ a. « Évaluation du crédit d'impôt recherche », rapport CNEPI, juin 2021. b.
 
 (3) « L'impact du crédit d'impôt recherche », rapport CNEPI, mars 2019. (4) Rapport CNEPI. Op. Cit. Mulkay B. et J. Mairesse (2018), « Nouveaux résultats sur l'impact du Crédit d'Impôt Recherche », Étude pour le MESRI. Lopez J. et J. Mairesse (2018), « Impacts du CIR sur les principaux indicateurs d'innovation des enquêtes CIS et la productivité des entreprises », Étude pour le MESRI. Bozio A., Cottet S. et L. Py (2019), « Évaluation d'impact de la réforme 2008 du crédit d'impôt recherche », Rapport IPP n° 22.
 
-#TrésorEco  n° 290  Septembre 2021  p.3 Direction générale du Trésor
+#TrésorEco ● n° 290 ● Septembre 2021 ● p.3 Direction générale du Trésor
 
 <!-- p. 4 -->
 <!-- entete-page: 2. Le soutien public à la R&D et à l'innovation -->
@@ -106,7 +106,7 @@ Change: Evidence from the Auto Industry", Journal of Political Economy, vol. 124
 
 volume de R&D « verte » (en augmentant le coût à investir dans la R&D « grise »). Voir notamment Calel R. et Dechezleprêtre (2016), "Environmental Policy and Directed Technological Change: Evidence from the European carbon market", Review of Economics and Statistics 98(1).
 
-Direction générale du Trésor #TrésorEco  n° 290  Septembre 2021  p.4
+Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.4
 
 <!-- p. 5 -->
 <!-- entete-page: innovation (CII)18, dont l'effet macroéconomique n'est -->
@@ -139,7 +139,7 @@ CIR annuelle de l'État diffère donc des créances de l'année correspondante. 
 
 (19) Dufernez A. S. et al. (2017), « Le modèle macroéconométrique Mésange : réestimation et nouveautés », Document de travail DG Trésor n° 2017-04. (20) Ventilées entre capital et travail proportionnellement à leurs parts respectives dans les dépenses de R&D hors dépenses de fonctionnement.
 
-#TrésorEco  n° 290  Septembre 2021  p.5 Direction générale du Trésor composent pour environ 80 % de masse salariale et 20 % de dépenses en capital22. En suivant cette répartition capital/travail des dépenses de R&D des entreprises, la réforme de 2008 peut être modélisée comme une baisse du coût du travail des travailleurs qualifiés de l'ordre de 0,16 pt de PIB23 et d'une baisse du coût du capital de l'ordre de 0,03 pt de PIB24, une fois l'état stationnaire atteint.
+#TrésorEco ● n° 290 ● Septembre 2021 ● p.5 Direction générale du Trésor composent pour environ 80 % de masse salariale et 20 % de dépenses en capital22. En suivant cette répartition capital/travail des dépenses de R&D des entreprises, la réforme de 2008 peut être modélisée comme une baisse du coût du travail des travailleurs qualifiés de l'ordre de 0,16 pt de PIB23 et d'une baisse du coût du capital de l'ordre de 0,03 pt de PIB24, une fois l'état stationnaire atteint.
 
 [^200]: 200 M€/an.
 
@@ -160,7 +160,7 @@ spécificités sectorielles et financement public », Insee Références. (29) S
 
 réforme.
 
-Direction générale du Trésor #TrésorEco  n° 290  Septembre 2021  p.6
+Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.6
 
 <!-- p. 7 -->
 <!-- entete-page: Un effet positif sur l'activité à moyen terme : à -->
@@ -169,13 +169,13 @@ Direction générale du Trésor #TrésorEco  n° 290  Septembre 2021  p
 
 En prenant en compte le financement (cf. Graphique en première page), la réforme du CIR de 2008 aurait eu :
 
-Un léger effet négatif sur l'activité à court terme, de
+●Un léger effet négatif sur l'activité à court terme, de
 
 –0,1 pt de PIB redevenant positif à partir de 5 ans, combinaison d'une lente montée en charge des effets de la R&D sur la productivité et d'un impact négatif à court terme de la baisse des dépenses publiques permettant de financer le CIR.
 
 horizon 2023, soit 15 ans après la mise en place de la réforme, le PIB serait rehaussé de 0,5 pt de PIB, notamment grâce aux effets de l'innovation sur la productivité du travail. L'emploi bénéficierait également de la réforme du CIR puisque, à horizon 2023, près de 30 000 emplois seraient créés.
 
-Un effet positif sur l'activité à long terme, la réforme
+●Un effet positif sur l'activité à long terme, la réforme
 
 du CIR de 2008 permettant de créer 60 000 emplois et de soutenir l'activité à hauteur de 0,8 pt de PIB.
 
@@ -189,7 +189,7 @@ Dans ce cadre, la réforme du CIR en 2008 est modélisée par une hausse permane
 
 a. Roeger W., Varga J. et in't J. Veld (2008), "Structural Reforms in the EU: A simulation-based analysis using the QUEST model with endogenous growth", European Economy Economic Paper, 351. D'Auria F., Pagano A., Ratto M. et J. Varga (2009), "A comparison of structural reform scenarios across the EU member states: Simulation-based analysis using the QUEST model with endogenous growth", European Economy - Econ Paper n° 392. b. Un institut de recherche représentatif fixe le niveau de l'emploi de façon à maximiser le profit étant donné le niveau des salaires, les stocks de connaissances disponibles et les coûts d'ajustement associés à l'embauche de nouveaux travailleurs. c. Ce mécanisme ralentit la montée en charge des effets sur le PIB car, l'offre de travail très qualifié étant contrainte, le secteur produisant les biens finaux se retrouve pénalisé par ce mouvement des travailleurs vers la recherche. d. La règle budgétaire assure la neutralité budgétaire des politiques publiques à long terme car la taxe forfaitaire s'ajuste de sorte que la dette atteigne sa cible de long terme.
 
-#TrésorEco  n° 290  Septembre 2021  p.7 Direction générale du Trésor modèle macroéconomique NEMESIS, dans le cadre du dernier rapport de la CNEPI en 2021 (cf. Encadré 1), serait près de deux fois plus important. Par ailleurs, les résultats obtenus avec le modèle Mésange et calibrés à l'aide de la littérature économique récente, sont conformes à l'estimation ex ante proposée par la DG Trésor en 2009, qui estimait un impact de la réforme non financée compris entre +0,3 et +0,6 pt de PIB à horizon 15 ans33.
+#TrésorEco ● n° 290 ● Septembre 2021 ● p.7 Direction générale du Trésor modèle macroéconomique NEMESIS, dans le cadre du dernier rapport de la CNEPI en 2021 (cf. Encadré 1), serait près de deux fois plus important. Par ailleurs, les résultats obtenus avec le modèle Mésange et calibrés à l'aide de la littérature économique récente, sont conformes à l'estimation ex ante proposée par la DG Trésor en 2009, qui estimait un impact de la réforme non financée compris entre +0,3 et +0,6 pt de PIB à horizon 15 ans33.
 
 <!-- p. 8 -->
 <!-- entete-page: Une modélisation ne prenant pas en compte le financement de la réforme suggère qu'un gain de PIB de l'ordre de 0,6 pt de PIB aurait été généré à horizon 15 ans. À titre de comparaison, l'effet estimé par le Mésange repose largement sur le calibrage du choc d'efficience, réalisé à partir d'une seule évaluation microéconomique, dont le recul temporel est limité34. -->
@@ -208,4 +208,4 @@ En outre, l'évaluation se restreint à l'impact de la réforme du CIR entendue 
 | › ISSN 1777-8050 eISSN 2417-9620 | Ce document a été élaboré sous la responsabilité de la direction générale du Trésor et ne reflète pas nécessairement la position du ministère de l’Économie,des Finances et de la Relance. |
 <!-- /tableau -->
 
-Direction générale du Trésor #TrésorEco  n° 290  Septembre 2021  p.8
+Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.8

@@ -78,9 +78,9 @@ Source : Calculs CAE à partir des données Challenges.
 
 À partir des données administratives, nous avons tenté d’estimer le haut de la distribution des héritages et des montants de patrimoines au décès. Pour ce faire, nous avons utilisé :
 
- l’ensemble des décès déclarés à l’administration fiscale (données POTE) ;
+− l’ensemble des décès déclarés à l’administration fiscale (données POTE) ;
 
- les patrimoines déclarés à l’ISF (panel ISF).
+− les patrimoines déclarés à l’ISF (panel ISF).
 
 La définition du patrimoine tel que déclaré à l’ISF est assez proche de celle du patrimoine successoral(2). Cet exercice est limité par le fait que nous identifions bien les décès dans les fichiers POTE à partir de 2014 seulement, et que nous n’avons plus de données d’ISF après sa suppression. La fenêtre temporelle de notre étude (2014‐2017) est donc courte. Nous devons également faire quelques hypothèses sur la transmission(3).
 
@@ -470,12 +470,12 @@ Tableau 9. Taux d’imposition estimé sur les actifs Dutreil transmis�
 |  |  | Abattement 75 % Dutreil (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Sans | Avec | Écart | Sans |  | Avec | Écart | Sans | Avec | Écart |  | Sans | Avec | Écart |
 | Héritage | 37 5 37 5 32 40 24 3 21 30 4 26 45 11 45 11 34 45 42 8 34 45 9 36 45 11 45 11 34 45 45 11 34 45 11 34 21 1 21 1 19 33 29 2 27 27 2 25 21 3 21 3 18 33 29 4 25 27 3 23 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›  Actif Dutreil uniquement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›  Actif Dutreil + actif non‐Dutreil du même montant |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›  Actif Dutreil + actif non‐Dutreil du double du montant Dutreil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › • Actif Dutreil uniquement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › • Actif Dutreil + actif non‐Dutreil du même montant |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › • Actif Dutreil + actif non‐Dutreil du double du montant Dutreil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Donation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›  Pleine‐propriété avant 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  Pleine‐propriété après 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › • Pleine‐propriété avant 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| • Pleine‐propriété après 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : Calculs CAE à partir des données DGFiP (GF‐3).
@@ -577,9 +577,9 @@ Le montant d'actif net revenant à l'héritier est globalement bien re
 
 Le montant des droits nets pour les héritiers est également bien renseigné. Cependant, il est parfois nul pour tous les héritiers d’une même succession, alors que les droits nets payés sur l’ensemble de la succession ne le sont pas. Dans ce cas, nous avons réalisé deux types d’imputations afin de corriger cette contradiction :
 
- les  variables  décrivant  les  droits  nets  et  bruts  étant  très  fortement  corrélées  (coeff  =  0,999 ; constante = 1 010,79), nous supposons que les droits nets pour l’héritier sont égaux à ses droits bruts ;
+− les  variables  décrivant  les  droits  nets  et  bruts  étant  très  fortement  corrélées  (coeff  =  0,999 ; constante = 1 010,79), nous supposons que les droits nets pour l’héritier sont égaux à ses droits bruts ;
 
- si la contradiction persiste, nous divisons le montant des droits payés sur l’ensemble de la succession
+− si la contradiction persiste, nous divisons le montant des droits payés sur l’ensemble de la succession
 
 par le nombre d’héritiers.
 
@@ -600,9 +600,9 @@ Afin d’attribuer un montant aux successions non déclarées que nous�
 
 L’ajout des successions non déclarées se fait en deux temps :
 
- pour 20 % d’entre elles, l’actif net transmis est nul ;
+− pour 20 % d’entre elles, l’actif net transmis est nul ;
 
- pour les 80 % restant, l’actif net transmis est distribué selon une loi bêta.
+− pour les 80 % restant, l’actif net transmis est distribué selon une loi bêta.
 
 Ce  processus  est  construit  de  sorte  que  l‘actif  net  transmis  des  héritages  non  déclarés  n’excède  pas 50 000 euros, et que la moyenne soit égale à 15 % de l’actif net moyen des héritages déclarés.
 
@@ -620,9 +620,9 @@ Nos deux bases de données (héritages en lignes directe et indirecte)
 
 Pour ce faire, on classe les héritages en lignes directe et indirecte par montant. Ainsi, on attribue à chaque individu un rang dans la distribution des actifs nets reçus, en lignes directe et indirecte. Nous supposons que le rang qu’occupe un individu dans la distribution des héritages en ligne directe n‘est pas parfaitement égal au  rang  qu’il  occupe  dans  la  distribution  des  héritages  en  ligne  indirecte.  Autrement  dit,  nous  faisons l’hypothèse que la corrélation entre le rang d‘un individu dans les héritages en ligne directe et son rang dans les héritages en ligne indirecte n’est pas égale à 1. Pour procéder à cet appariement, nous modifions tout d’abord le classement des héritages en ligne indirecte en utilisant la fonction suivante :
 
-r2 = 0,3 r1 + 0,3 N + N * 
+r2 = 0,3 r1 + 0,3 N + N * ε
 
-avec r1 le rang initial, r2 le nouveau rang, N le nombre d’observations, et un bruit  ߳ ↪ߋሺ0; 0,1ሻ.
+avec r1 le rang initial, r2 le nouveau rang, N le nombre d’observations, et un bruit ε  ߳ ↪ߋሺ0; 0,1ሻ.
 
 La corrélation de Spearman entre r1 et r2 est 0,66. Le calcul de r2 fournit un nouveau classement des héritages en ligne indirecte.
 
@@ -660,13 +660,13 @@ Pour calculer la somme totale des patrimoines économiques hérités, n
 
 Pour ce faire, nous reprenons peu ou prou les taux d’exemptions moyens estimés par Piketty (2010), op. cit., c’est‐à‐dire :
 
- un taux moyen d’exemption des assurances‐vie à hauteur de 90 % de leur valeur ;
+− un taux moyen d’exemption des assurances‐vie à hauteur de 90 % de leur valeur ;
 
- un taux moyen d’exemption des patrimoines fonciers à hauteur de 20 % de leur valeur ;
+− un taux moyen d’exemption des patrimoines fonciers à hauteur de 20 % de leur valeur ;
 
- un taux moyen d’exemption des dépôts et obligations à hauteur de 10 % de leur valeur ;
+− un taux moyen d’exemption des dépôts et obligations à hauteur de 10 % de leur valeur ;
 
- un taux moyen d’exemption des actions et titres à hauteur 40 % de leur valeur.
+− un taux moyen d’exemption des actions et titres à hauteur 40 % de leur valeur.
 
 Pour les transmissions de patrimoine professionnel, nous estimons le taux moyen d’exemption de droits à environ 50 % de la valeur du bien, sauf pour le plus haut centile de la distribution des successions, où nous faisons l’hypothèse que la majorité des patrimoines professionnels est transmise dans le cadre de pactes Dutreil et bénéficie par conséquent d’un taux d’exemption proche de 80 % en moyenne (du fait notamment que les pactes Dutreil permettent un abattement de 75 %, auquel s’ajoute une réduction des droits de moitié si c’est une donation en pleine propriété et que le donateur a moins de 70 ans).
 
@@ -682,7 +682,7 @@ En faisant l’hypothèse que la distribution du patrimoine dans la po
 
 Nous  calculons,  pour  chaque  fractile,  deux  types  de  taux  effectifs  moyens  d’imposition  du  patrimoine transmis :
 
- le taux effectif sur le patrimoine fiscal déclaré : ce taux correspond aux droits de succession en ligne
+− le taux effectif sur le patrimoine fiscal déclaré : ce taux correspond aux droits de succession en ligne
 
 directe et indirecte payés au cours de la vie d’un individu, divisés par la somme de son héritage fiscal déclaré ;
 
@@ -691,7 +691,7 @@ directe et indirecte payés au cours de la vie d’un individu, divis
 <!-- p. 26 -->
 <!-- pied-page: 26 analyses supplémentaires Repenser l’héritage : -->
 
- le taux effectif sur le patrimoine économique total : ce taux correspond aux droits de succession et
+− le taux effectif sur le patrimoine économique total : ce taux correspond aux droits de succession et
 
 donation en ligne directe et indirecte payés au cours de la vie d’un individu, divisés par la somme de son patrimoine économique total hérité.
 

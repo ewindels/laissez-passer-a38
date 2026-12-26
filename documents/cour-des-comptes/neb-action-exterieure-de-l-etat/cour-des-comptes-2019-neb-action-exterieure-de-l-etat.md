@@ -503,7 +503,7 @@ En exécution, le total des dépenses du titre 2 de la mission, CAS pensions inc
 
 Le document prévisionnel de gestion (contrairement à l’article 68 du décret GBCP), comme les éléments de réponse sur le titre 2, sont transmis dans un format unique ministériel pour les deux missions du MEAE (Action extérieure de l’État et Aide publique au développement), le pilotage de la masse salariale étant effectué globalement au niveau du ministère et, de fait, déconnecté de la nomenclature par programme.
 
-Une sur-exécution de la masse salariale
+•Une sur-exécution de la masse salariale
 
 Avec un taux d’exécution de 100,15 % des crédits ouverts en LFI, l’exécution de la masse salariale a connu une moindre surconsommation que les années précédentes (103,0 % en 2018, 104,0 % en 2016 et 101,0 % en 2017). La direction du Budget estime que ces données s’expliquent par une attitude prudentielle en matière d’ouverture des crédits et des difficultés récurrentes de pilotage de sa masse salariale par le ministère de l’Europe et des affaires étrangères. La Cour considère que cette situation s’explique en partie par une légère sous-budgétisation, principalement liée à l’effet-change, rendant nécessaire l’ouverture de crédits en fin d’exercice. Alors que la couverture de l’effet-prix a fait l’objet d’une réforme en 2019 permettant d’améliorer sa budgétisation, l’effet-change continue à engendrer parfois un surcroît de dépenses au regard de la LFI.
 
@@ -512,7 +512,7 @@ Avec un taux d’exécution de 100,15 % des crédits ouverts en LFI, l’exécut
 
 La consommation, supérieure à celle de 2018 (954,4 M€), s’élève à 974,94 M€, y compris le CAS pensions et sur les seuls programmes de la mission Action extérieure de l’État (programmes 105, 151 et 185, sans inclure le programme 209). Le titre 2, au niveau de l’ensemble du périmètre ministériel, comprend des contributions au CAS Pensions de 167 M€ en exécution pour une dotation initiale de 164 M€.
 
-Un schéma d’emploi atteint à périmètre constant
+•Un schéma d’emploi atteint à périmètre constant
 
 ###### Graphique n° 7 : plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -570,7 +570,7 @@ La réforme des réseaux de l’État à l’étranger, s’appuyant davantage s
 
 ###### 1.3.4.2 Les dépenses de fonctionnement
 
-Une exécution du titre 3 en baisse
+•Une exécution du titre 3 en baisse
 
 Les crédits inscrits en LFI 2019 au titre des dépenses de fonctionnement (839 M€) sont en baisse par rapport à ceux figurant en LFI 2018 (942,5M€), soit une diminution de - 11 % (+ 5 % en 2018), à relativiser compte tenu de la suppression des loyers budgétaires (91,2 M€ en 2018). Cette diminution de la dotation se traduit cependant par une baisse en exécution de 8 % (818,3 M€ contre 888,4 M€ en 2018 à périmètre courant).
 
@@ -626,7 +626,7 @@ Comme lors des exercices précédents, l’absence de perspective générale sur
 
 ###### 1.3.4.3 Les dépenses d’intervention
 
-Une exécution des dépenses d’intervention variable selon les
+•Une exécution des dépenses d’intervention variable selon les
 
 programmes
 
@@ -643,7 +643,7 @@ Pour les programmes 151 et 185, le MEAE considère que les dépenses d’interve
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-La difficile maîtrise de l’évolution des dépenses d’intervention
+•La difficile maîtrise de l’évolution des dépenses d’intervention
 
 Pour l’ensemble des programmes, le périmètre des dépenses est stable depuis 2012. La consommation au niveau de la mission a diminué de 6 % en 2019, pour des raisons qui varient selon les programmes.
 
@@ -653,7 +653,7 @@ Pour l’ensemble des programmes, le périmètre des dépenses est stable depuis
 
 - Globalement, les crédits d’intervention du programme 185 diminuent de 9 % en 2019 (+ 1,6 % en 2018, - 2 en 2017, + 4 % en 2016). Cette baisse s’explique notamment par des mesures nouvelles et économies de constatations (cf. supra).
 
-   Enfin, s’agissant du programme 347, les crédits d’intervention d’un montant de 171 000€ ont concerné des contributions versées pour des séminaires préparatoires au sommet du G7.
+•   Enfin, s’agissant du programme 347, les crédits d’intervention d’un montant de 171 000€ ont concerné des contributions versées pour des séminaires préparatoires au sommet du G7.
 
 ###### 1.3.4.4 Les dépenses d’investissement
 

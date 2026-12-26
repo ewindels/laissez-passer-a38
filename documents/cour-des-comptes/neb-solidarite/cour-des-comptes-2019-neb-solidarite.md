@@ -246,25 +246,25 @@ En 2019, la mesure de périmètre la plus significative concerne le programme 30
 <!-- p. 13 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 13 -->
 
-Une mesure de périmètre avec la reprise des recettes affectées aux
+•Une mesure de périmètre avec la reprise des recettes affectées aux
 
 collectivités territoriales pour un montant de 124,6 M€ ;
 
-Et une mesure de transfert entrant, depuis le programme 123 Conditions
+•Et une mesure de transfert entrant, depuis le programme 123 Conditions
 
 de vie outre-mer de la mission Outre-mer pour un montant de 50 M€ HT2 permettant de couvrir le reste à charge du département de Mayotte et de la collectivité territoriale de Guyane.
 
 Trois autres mesures de périmètre concernent le programme support de la mission pour un montant de – 19,7 M€ :
 
-la suppression de la facturation des loyers budgétaires suite à la mise en
+•la suppression de la facturation des loyers budgétaires suite à la mise en
 
 œuvre de la nouvelle politique immobilière de l’État, (- 24,5 M€ en AE/CP) ;
 
-la prise en charge par les ARS sur leur subvention pour charges de
+•la prise en charge par les ARS sur leur subvention pour charges de
 
 service public du dispositif de médiation relatif à la qualité de vie au travail en milieu hospitalier, auparavant financé par l’assurance-maladie, (+ 2,37 M€ HT2 en AE/CP) ;
 
-le versement d’une subvention à l’Agence des systèmes d’information
+•le versement d’une subvention à l’Agence des systèmes d’information
 
 partagés (ASIP) afin de couvrir une partie des dépenses du Service public d’information en santé (SPIS), auparavant financées par l’assurance-maladie, pour un montant de 2,3 M€ en AE/CP.
 
@@ -279,11 +279,11 @@ En 2020, des mesures de périmètre et de transfert importantes devraient impact
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-La recentralisation du RSA pour la collectivité territoriale de la Réunion
+•La recentralisation du RSA pour la collectivité territoriale de la Réunion
 
 à compter du 1er janvier 2020, financée par une mesure de périmètre au titre de la reprise des recettes précédemment affectées au département de la Réunion pour un montant de 607,4 M€.
 
-La réforme de l’organisation centrale et territoriale de l’État, et
+•La réforme de l’organisation centrale et territoriale de l’État, et
 
 notamment :
 
@@ -297,11 +297,11 @@ Les principales dépenses de guichet de la mission Solidarité sont marquées pa
 
 Sur le programme 304 :
 
-Les sous-jacents de la prime d’activité ont été revus en fin d’année
+•Les sous-jacents de la prime d’activité ont été revus en fin d’année
 
 2018 pour intégrer d’une part, sa revalorisation pour les bénéficiaires actuels de la prestation et d’autre part, l’élargissement des droits à de nouveaux bénéficiaires. L’estimation des dépenses a été faite sur la base d’un taux de recours de 85 %. Ces éléments ont conduit à une augmentation des crédits, par amendement, de 2,79 Md€, augmentation qui s’ajoutait à la dépense « dite tendancielle » 8, estimée à 6 Md€.
 
-S’agissant de la seule mesure nouvelle de la mission, la
+•S’agissant de la seule mesure nouvelle de la mission, la
 
 recentralisation du revenu de solidarité active (RSA) pour la collectivité territoriale de Guyane et le département de Mayotte, il a été fait droit au principe de compensation intégrale au bénéfice de l’État. La prévision de dépenses s’établissait à 172,1 M€ et comprenait la moyenne des dépenses annuelles enregistrées entre
 
@@ -314,15 +314,15 @@ recentralisation du revenu de solidarité active (RSA) pour la collectivité ter
 
 Sur le programme 157 :
 
-Pour l’AAH (y compris les compléments9), le tendanciel de
+•Pour l’AAH (y compris les compléments9), le tendanciel de
 
 dépenses retenu pour 2019 était de 10 285 M€, légèrement inférieur (- 54 M€) aux prévisions formulées par la CNAF dans sa première note annuelle de mai 201810 (10 339 M€). Il comprenait un effet-volume de + 1,7 % correspondant à la tendance relevée de 2015 à 2017 auxquels s’ajoutaient le coût de la revalorisation exceptionnelle de l’AAH portée de 860 € à 900 € au 1er novembre 2019 (512 M€) et des mesures d’économies chiffrées à 223,5 M€. La seconde note annuelle des prévisions de dépenses de l’AAH, publiée en octobre 2018 par la CNAF, après le dépôt du PLF, faisait état d’une prévision de dépenses en léger retrait (10 225 Md€) inférieure au montant prévu dans le PLF (- 60 M€) qui a été voté sans modification.
 
-Pour la garantie de rémunération des travailleurs handicapés
+•Pour la garantie de rémunération des travailleurs handicapés
 
 (GRTH), le tendanciel de la DGCS a été repris par la direction du budget. Il comprenait un effet-prix de + 1,52 % correspondant à l’évolution du SMIC pour 2019 et un effet-volume nul, aucune place supplémentaire en établissement et service d'aide par le travail (ESAT) n’étant créée.
 
-Pour l’allocation supplémentaire d’activité (ASI), le tendanciel,
+•Pour l’allocation supplémentaire d’activité (ASI), le tendanciel,
 
 estimé par la direction de la sécurité sociale et partagé par la DGCS et la direction du budget, reposait sur un effet-prix (+ 1,6 % avec un impact glissant en moyenne annuelle de 1,45 %) et un effet-volume nul.
 
@@ -389,11 +389,11 @@ Sources : Notes de la CNAF, PLF, LFI, LFR et Chorus
 
 Globalement, entre la LFI 2018 et la LFI 2019, la hausse de 22 % des crédits de la mission (soit + 4,27 Md€) s’explique pour :
 
-3,44 Md€ par de nouvelles dépenses pérennes dont 2,79 Md€ sur le
+•3,44 Md€ par de nouvelles dépenses pérennes dont 2,79 Md€ sur le
 
 programme 304 (qui porte la prime d’activité) et 0,65 Md€ sur le programme 157 (impact de deux revalorisations exceptionnelles de l’allocation aux adultes handicapés) ;
 
-829 M€ par l’augmentation tendancielle des dépenses, dont 740 M€
+•829 M€ par l’augmentation tendancielle des dépenses, dont 740 M€
 
 pour la seule prime d’activité.
 
@@ -420,15 +420,15 @@ Les crédits consommés en 2019 s’élèvent à 24 699,24 M€ en AE et 24 710,
 
 L’écart entre les crédits initiaux et les crédits consommés en CP s’explique par les facteurs suivants :
 
-des ouvertures nettes de 818,77 M€, pour couvrir essentiellement les
+•des ouvertures nettes de 818,77 M€, pour couvrir essentiellement les
 
 dépenses de la prime d’activité ;
 
-des crédits non consommés en fin de gestion à hauteur de 32,9 M€
+•des crédits non consommés en fin de gestion à hauteur de 32,9 M€
 
 (0,1 % des crédits disponibles) ;
 
-des mouvements en gestion limités à 25,28 M€.
+•des mouvements en gestion limités à 25,28 M€.
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 19 -->

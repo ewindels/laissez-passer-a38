@@ -29,7 +29,7 @@ errata: []
 
 ##### Octobre 2019
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
@@ -193,7 +193,7 @@ errata: []
 - Réponses des administrations et des organismes concernés — p. 433
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
@@ -543,7 +543,7 @@ Néanmoins, de nombreuses démarches ne peuvent encore être effectuées en lign
 
 Ainsi, il convient de poursuivre la dématérialisation des démarches des assurés. En outre, les données relatives aux assurés acquises par les administrations devraient être plus largement mutualisées entre elles - en particulier par l’exploitation de celles relatives aux ressources, rassemblées dans la base des ressources mensuelles - afin de réduire les obligations déclaratives des assurés, le non-recours aux droits et les erreurs dans l’attribution et le calcul des prestations. Par ailleurs, les caisses de sécurité sociale devraient renforcer l’accompagnement des assurés dans l’utilisation des outils numériques qu’elles mettent à leur disposition. Enfin, les modes traditionnels de contact devraient être rendus plus efficients, en spécialisant davantage les accueils physiques en fonction des besoins des assurés, en développant les rendez-vous à distance (téléphone, web-rendez-vous) et en améliorant la qualité de la réponse téléphonique.
 
-
+⁂
 
 Alors que la sécurité sociale était sur le point de revenir à l’équilibre financier, pour la première fois depuis 2001, cette perspective s’est éloignée. Ce retour n’interviendrait pas avant 2023.
 
@@ -1661,7 +1661,7 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV, et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes74).
 
-
+⁂
 
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2018 établis par la direction de la sécurité sociale, qui seront soumis à l’approbation du Parlement à l’article premier du projet de loi de financement de la sécurité sociale pour 2020.
 
@@ -1888,7 +1888,7 @@ Les rapports d’audit émis par les commissaires aux comptes de la caisse natio
 
 L’ensemble des éléments communiqués à la Cour par les commissaires aux comptes de la CNDSSTI fournissent une assurance raisonnable quant à la correcte ventilation des actifs et passifs de la CNDSSTI entre les régimes de base intégrés au tableau patrimonial et ceux des régimes complémentaires qui n’en relèvent pas.
 
-
+⁂
 
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau patrimonial au 31 décembre 2018 établi par la direction de la sécurité sociale, qui figurera à l’annexe A soumise à l’approbation du Parlement à l’article 2 du projet de loi de financement de la sécurité sociale pour 2020, ainsi que sur les éléments d’information qui seront intégrés aux annexes A et 4 du projet de loi de financement de la sécurité sociale pour cette même année.
 
@@ -8874,19 +8874,19 @@ RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 455
 
 La recommandation 34 concernant la définition de seuils minimums d’activité par site géographique se discute en termes d’impact du volume d’activité sur les résultats et en termes d’efficience médico-économique.
 
-La définition de seuil d’activité minimum est d’une pertinence très
+•La définition de seuil d’activité minimum est d’une pertinence très
 
 différente selon le type d’organe transplanté et le maillage territorial requis.
 
-L’activité des centres français varie de façon non négligeable dans le
+•L’activité des centres français varie de façon non négligeable dans le
 
 temps.
 
-La qualité et la sécurité de la prise en charge que nous suivons selon des
+•La qualité et la sécurité de la prise en charge que nous suivons selon des
 
 indicateurs précis sont nos objectifs prioritaires ; les alertes que nous enregistrons conduisent à des propositions correctives, si nécessaire en temps réel, ce quel que soit le volume d’activité du centre ; nous avons mené ce type d’action à plusieurs reprises auprès d’équipes à haut niveau d’activité.
 
-La notion de seuil minimum peut engendrer des effets d’incitation à
+•La notion de seuil minimum peut engendrer des effets d’incitation à
 
 l’activité ; il peut être pertinent d’y associer celle de seuil maximum en fonction des moyens alloués ou de l’organisation mise en place, observées au cours d’un audit de fonctionnement sur place, en particulier pour les équipes à faible activité.
 

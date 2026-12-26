@@ -152,7 +152,7 @@ Sont présentés ci-après les métiers de Bpifrance et de ses filiales :
 
 Bpifrance a un rôle de banque de place : en partenariat avec les établissements bancaires et financiers et des Conseils Régionaux, Bpifrance intervient en soutien des investissements des petites et moyennes entreprises (PME) :
 
- Corporels et incorporels par des interventions réalisées sous forme de crédits à moyen ou long terme et d’opérations de crédit-bail, immobilier, matériel ou de location financière, notamment dans l’Énergie-Environnement ;  Immatériels, de même qu’au financement du besoin en fonds de roulement, sous forme de Prêts Sans Garantie (Croissance, Transition écologique, Industrie, Tourisme, International, Transmission, Innovation), longs et patients, sans garantie ni sûreté prises sur l’entreprise ou ses dirigeants. Des financements spécifiques en partenariat avec les Régions, la Banque des Territoires ou encore la Banque Européenne d’investissement BEI ont également été développés pour encourager l’investissement dans certaines catégories d’entreprises ou des secteurs spécifiques : l’industrie, tourisme, industrie culturelles et créatives, ou encore les TPE.
+• Corporels et incorporels par des interventions réalisées sous forme de crédits à moyen ou long terme et d’opérations de crédit-bail, immobilier, matériel ou de location financière, notamment dans l’Énergie-Environnement ; • Immatériels, de même qu’au financement du besoin en fonds de roulement, sous forme de Prêts Sans Garantie (Croissance, Transition écologique, Industrie, Tourisme, International, Transmission, Innovation), longs et patients, sans garantie ni sûreté prises sur l’entreprise ou ses dirigeants. Des financements spécifiques en partenariat avec les Régions, la Banque des Territoires ou encore la Banque Européenne d’investissement BEI ont également été développés pour encourager l’investissement dans certaines catégories d’entreprises ou des secteurs spécifiques : l’industrie, tourisme, industrie culturelles et créatives, ou encore les TPE.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
@@ -197,7 +197,7 @@ L’activité de crédits d’investissement affiche une reprise progressive ave
 
 Les prêts sans garantie (hors mesure de crise) sont en croissance de +93 % par rapport à 2020, portés par le plan de relance, après une année 2020 marquée par la mobilisation du PGE en substitution des prêts « classiques » :
 
- 1 Md€ de Prêts Verts accordés pour permettre à près de 900 entreprises françaises d’accélérer leur transition écologique et énergétique ;  450 M€ pour accompagner 1 000 entreprises du secteur du Tourisme ;  Plus de 430 M€ de Prêt Croissance Relance permettant notamment d’accompagner l’investissement industriel et la consolidation des filières.
+• 1 Md€ de Prêts Verts accordés pour permettre à près de 900 entreprises françaises d’accélérer leur transition écologique et énergétique ; • 450 M€ pour accompagner 1 000 entreprises du secteur du Tourisme ; • Plus de 430 M€ de Prêt Croissance Relance permettant notamment d’accompagner l’investissement industriel et la consolidation des filières.
 
 Les mesures d’urgence économique (prêts Rebond, prêts Atout, PGE Bpifrance) comptent encore pour 700 M€ en 2021 avec 4 500 entreprises financées.
 
@@ -262,7 +262,7 @@ Bpifrance apporte pour cela une solution de financement adaptée à l’entrepri
 
 Les activités de financement des entreprises en innovation se divisent en deux grandes catégories :
 
- Les aides individuelles (sous forme de subventions, avances récupérables, prêts innovation R&D ou à taux zéro) et les prêts sans garantie (Prêts d’Amorçage, Prêts d’Amorçage Innovation, Prêts Innovation), financées par le budget de l’État (PIA, Fonds pour l’innovation et l’industrie-FII), Régions et Partenaires, et opérés par le Réseau Bpifrance dans toutes les Régions ;  Les aides individuelles ou pour des projets collaboratifs financés par le budget de l’État (PIA, FII, France Relance), apportées dans le cadre de Concours (i-Lab et i-Nov) ou d’Appels à Projets (pour le volet structurel du PIA4 : PSPC, remplacé par i-Demo en 2021 ; pour le volet dirigé du PIA4 lancé en 2021 : les AAP sectoriels des stratégies d’accélération et pour France Relance les AAP modernisation de l’industrie), sous forme de subventions et avances récupérables, opérées par la Direction de l’Expertise de Bpifrance.
+• Les aides individuelles (sous forme de subventions, avances récupérables, prêts innovation R&D ou à taux zéro) et les prêts sans garantie (Prêts d’Amorçage, Prêts d’Amorçage Innovation, Prêts Innovation), financées par le budget de l’État (PIA, Fonds pour l’innovation et l’industrie-FII), Régions et Partenaires, et opérés par le Réseau Bpifrance dans toutes les Régions ; • Les aides individuelles ou pour des projets collaboratifs financés par le budget de l’État (PIA, FII, France Relance), apportées dans le cadre de Concours (i-Lab et i-Nov) ou d’Appels à Projets (pour le volet structurel du PIA4 : PSPC, remplacé par i-Demo en 2021 ; pour le volet dirigé du PIA4 lancé en 2021 : les AAP sectoriels des stratégies d’accélération et pour France Relance les AAP modernisation de l’industrie), sous forme de subventions et avances récupérables, opérées par la Direction de l’Expertise de Bpifrance.
 
 Bpifrance a également développé une offre d’accompagnement sur toutes les phases de croissance des entreprises (principalement start-up et PME) avec notamment du conseil, des formations, des mises en contact, des missions d’immersion à l’international et d’aide au montage de projets collaboratifs internationaux.
 
@@ -288,7 +288,7 @@ Bpifrance a également développé une offre d’accompagnement sur toutes les p
 
 En 2021, Bpifrance a vu son action de financement de l’innovation très largement renforcée avec (1) la montée en puissance de France Relance, (2) le déploiement de l’AMI Capacity Building pour renforcer les capacités de production françaises dans la lutte contre la COVID-19 et (3) le lancement de nouveaux volets d’intervention du PIA4. L’activité de financement de l’innovation a atteint un niveau exceptionnel en 2021 : avec 4,4 Md€ accordés à 7 654 entreprises en 2021, l’augmentation de l’activité en valeur est de +45 % par rapport à 2020 et a plus que triplé par rapport à 2019.
 
- Les aides à l’innovation sont en progression de 42 %, sous l’effet de l’augmentation des dotations liées au lancement du PIA4 et à la montée en puissance du plan Deeptech pour développer l’innovation de rupture issue du transfert de technologie ;  Les prêts aux entreprises innovantes restent relativement stables à 500 M€, en raison de l’augmentation de l’activité globale du soutien à l’innovation ;  Les appels à projets de France Relance visant à soutenir l’investissement industriel dans des entreprises de secteurs stratégiques (aéronautique, automobile, nucléaire, agro-alimentaire, santé, électronique, intrants essentiels à l’industrie - chimie, matériaux, métaux - et télécommunications 5G) ainsi que sur les territoires (Territoires d’Industrie) opérés par Bpifrance ont représenté environ 1,4 Md€ d’accords en faveur de 1940 entreprises en 2021 ;  Le volet dirigé sectoriel du PIA a représenté 1,1 Md€ accordés à 308 entreprises en 2021 à travers deux dispositifs : l’AMI Capacity Building pour renforcer les capacités de production françaises dans la lutte contre la COVID-19 (674 M€ déployés en 2021) et la montée en puissance des Stratégies d’accélérations opérées par Bpifrance (Cloud, Télécom-5G, Bioproduction, Santé Numérique, Maladies Infectieuses et Émergentes, Cyber etc…).
+• Les aides à l’innovation sont en progression de 42 %, sous l’effet de l’augmentation des dotations liées au lancement du PIA4 et à la montée en puissance du plan Deeptech pour développer l’innovation de rupture issue du transfert de technologie ; • Les prêts aux entreprises innovantes restent relativement stables à 500 M€, en raison de l’augmentation de l’activité globale du soutien à l’innovation ; • Les appels à projets de France Relance visant à soutenir l’investissement industriel dans des entreprises de secteurs stratégiques (aéronautique, automobile, nucléaire, agro-alimentaire, santé, électronique, intrants essentiels à l’industrie - chimie, matériaux, métaux - et télécommunications 5G) ainsi que sur les territoires (Territoires d’Industrie) opérés par Bpifrance ont représenté environ 1,4 Md€ d’accords en faveur de 1940 entreprises en 2021 ; • Le volet dirigé sectoriel du PIA a représenté 1,1 Md€ accordés à 308 entreprises en 2021 à travers deux dispositifs : l’AMI Capacity Building pour renforcer les capacités de production françaises dans la lutte contre la COVID-19 (674 M€ déployés en 2021) et la montée en puissance des Stratégies d’accélérations opérées par Bpifrance (Cloud, Télécom-5G, Bioproduction, Santé Numérique, Maladies Infectieuses et Émergentes, Cyber etc…).
 
 ## 1.5 Investissement
 
@@ -306,7 +306,7 @@ Les investissements de Bpifrance, dans les fonds comme dans les entreprises, s�
 
 Dans ce cadre, les opérations dans lesquelles est amené à intervenir Bpifrance sont guidées par les principes directeurs suivants :
 
- Bpifrance intervient en vue de créer, via des prises de participation minoritaires, un effet d’entraînement de l’investissement privé par l’investissement public ;  Bpifrance est un investisseur avisé opérant aux conditions de marché. Lorsqu’elle co-investit, Bpifrance intervient selon les mêmes dispositions financières et juridiques que les co-investisseurs (pari passu). Dans la mesure du possible, elle siège aux conseils d’administration des sociétés dans lesquelles elle a investi et aux comités consultatifs et stratégiques des fonds partenaires ;  Bpifrance est un investisseur patient. Elle adapte son horizon d’investissement, notamment au contexte technologique de l’entreprise et peut accepter que la rentabilité de ses investissements se matérialise sur un horizon de temps plus long que la plupart des investisseurs privés ;  Bpifrance intègre dans ses décisions d’investissement, en sus de la nécessaire appréciation de la performance financière des entreprises, l’impact des projets sur la compétitivité de l’économie française.
+• Bpifrance intervient en vue de créer, via des prises de participation minoritaires, un effet d’entraînement de l’investissement privé par l’investissement public ; • Bpifrance est un investisseur avisé opérant aux conditions de marché. Lorsqu’elle co-investit, Bpifrance intervient selon les mêmes dispositions financières et juridiques que les co-investisseurs (pari passu). Dans la mesure du possible, elle siège aux conseils d’administration des sociétés dans lesquelles elle a investi et aux comités consultatifs et stratégiques des fonds partenaires ; • Bpifrance est un investisseur patient. Elle adapte son horizon d’investissement, notamment au contexte technologique de l’entreprise et peut accepter que la rentabilité de ses investissements se matérialise sur un horizon de temps plus long que la plupart des investisseurs privés ; • Bpifrance intègre dans ses décisions d’investissement, en sus de la nécessaire appréciation de la performance financière des entreprises, l’impact des projets sur la compétitivité de l’économie française.
 
 Dans toutes ses décisions d’investissement, Bpifrance accorde une place significative à la démarche d’investisseur socialement responsable et la promeut auprès de ses fonds partenaires et des entreprises financées.
 
@@ -332,17 +332,17 @@ b) Le métier du Fonds de fonds souscrit, aux côtés d’autres investisseurs p
 
 2,2 Md€ dans plus de 180 sociétés ont été investis en 2021 (contre 1,8 Md€ en 2020) avec notamment :
 
- L’activité du pôle Large Cap a atteint 1,59 Md€ en 2021. Ce niveau record a notamment été permis par un niveau exceptionnellement élevé d’investissements dans les ETI (plus de 500 M€) et la poursuite du déploiement du fonds Lac I, ainsi qu’une activité soutenue sur les ETI (573 M€) ;
+• L’activité du pôle Large Cap a atteint 1,59 Md€ en 2021. Ce niveau record a notamment été permis par un niveau exceptionnellement élevé d’investissements dans les ETI (plus de 500 M€) et la poursuite du déploiement du fonds Lac I, ainsi qu’une activité soutenue sur les ETI (573 M€) ;
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 16 -->
 
- L’activité des fonds Mid Cap reste bien orientée avec une réalisation de 219 M€, dont 193 M€ investis dans 24 nouvelles opérations. 110 M€ ont été déployés en dette privée et mezzanine (par exemple, BCF Life Sciences, Rafaut et MVG), 6 M€ en obligations relance et 103 M€ en fonds propres (dont Herbarom, BTP Consultants, Labelys ou Lacroix/Firstronic aux États-Unis) ;  L’activité Small Cap généraliste a investi 158 M€ (+60 %) dans 77 entreprises dont 65 nouveaux investissements pour 138 M€ ;  Les fonds Tourisme ont été particulièrement actifs avec 99 M€ investis (20 nouvelles opérations et 13 réinvestissements ; Enfin, les fonds Filières ont déployé 31 M€ dans 12 opérations dans les secteurs verts.
+• L’activité des fonds Mid Cap reste bien orientée avec une réalisation de 219 M€, dont 193 M€ investis dans 24 nouvelles opérations. 110 M€ ont été déployés en dette privée et mezzanine (par exemple, BCF Life Sciences, Rafaut et MVG), 6 M€ en obligations relance et 103 M€ en fonds propres (dont Herbarom, BTP Consultants, Labelys ou Lacroix/Firstronic aux États-Unis) ; • L’activité Small Cap généraliste a investi 158 M€ (+60 %) dans 77 entreprises dont 65 nouveaux investissements pour 138 M€ ; • Les fonds Tourisme ont été particulièrement actifs avec 99 M€ investis (20 nouvelles opérations et 13 réinvestissements ; Enfin, les fonds Filières ont déployé 31 M€ dans 12 opérations dans les secteurs verts.
 
 La dynamique de rotation des portefeuilles s’est maintenue au niveau de 2020 avec des cessions totales qui s’élèvent à 0,9 Md€ et un niveau de multiple1 moyen supérieur à 1,7x2 l’investissement initial.
 
- L’activité de l’équipe Large Cap et Partenariats Fonds Souverains a été marquée par des cessions totales ou partielles dans l’éducation aux multiples élevés (AD Education, Grandir notamment), dans la santé (Bastide, DomusVi) et des cessions partielles de grandes entreprises cotées ou non (CMA CGM) ;  Pour Mid Cap, 91 M€ ont été générés à travers 6 cessions totales et 9 cessions partielles ;  L’activité Small Cap généraliste a cédé 104 participations pour un montant total de près de 200 M€.
+• L’activité de l’équipe Large Cap et Partenariats Fonds Souverains a été marquée par des cessions totales ou partielles dans l’éducation aux multiples élevés (AD Education, Grandir notamment), dans la santé (Bastide, DomusVi) et des cessions partielles de grandes entreprises cotées ou non (CMA CGM) ; • Pour Mid Cap, 91 M€ ont été générés à travers 6 cessions totales et 9 cessions partielles ; • L’activité Small Cap généraliste a cédé 104 participations pour un montant total de près de 200 M€.
 
 #### b) Métier Fonds de fonds
 
@@ -376,13 +376,13 @@ En 2021, dans un contexte de marché dynamique (les levées de fonds de start-up
 
 La Direction Export de Bpifrance est structurée autour de trois métiers :
 
- Le métier de l’Assurance Export : depuis le 1er janvier 2017, Bpifrance assure au travers de Bpifrance Assurance Export la gestion, jusque-là assurée par la direction des garanties publiques de COFACE, des garanties publiques à l’exportation au nom, pour le compte et sous le contrôle de l’État. La garantie est accordée directement par l’État aux exportateurs. Ces garanties sont destinées à encourager, soutenir et sécuriser les exportations françaises financées à moyen et long terme ainsi que les investissements français à l’étranger. Plus précisément, l’offre de Bpifrance Assurance Export est composée d’un panel de solutions qui vise à soutenir la prospection des marchés étrangers, à faciliter l’émission de cautions et l’octroi de préfinancements par les banques, à sécuriser les exportations et les investissements à l’étranger, à rendre compétitifs les financements offerts aux clients étrangers et à protéger des fluctuations des devises. Bpifrance Assurance Export assure la gestion des garanties publiques en stricte conformité avec les règles internationales de l’OMC, de l’Union Européenne et de l’OCDE.
+• Le métier de l’Assurance Export : depuis le 1er janvier 2017, Bpifrance assure au travers de Bpifrance Assurance Export la gestion, jusque-là assurée par la direction des garanties publiques de COFACE, des garanties publiques à l’exportation au nom, pour le compte et sous le contrôle de l’État. La garantie est accordée directement par l’État aux exportateurs. Ces garanties sont destinées à encourager, soutenir et sécuriser les exportations françaises financées à moyen et long terme ainsi que les investissements français à l’étranger. Plus précisément, l’offre de Bpifrance Assurance Export est composée d’un panel de solutions qui vise à soutenir la prospection des marchés étrangers, à faciliter l’émission de cautions et l’octroi de préfinancements par les banques, à sécuriser les exportations et les investissements à l’étranger, à rendre compétitifs les financements offerts aux clients étrangers et à protéger des fluctuations des devises. Bpifrance Assurance Export assure la gestion des garanties publiques en stricte conformité avec les règles internationales de l’OMC, de l’Union Européenne et de l’OCDE.
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 18 -->
 
-###  Le métier du Financement de l’Export : Dans un environnement international
+### • Le métier du Financement de l’Export : Dans un environnement international
 
 toujours plus concurrentiel, les entreprises françaises se doivent d’accompagner leur offre technique et commerciale de propositions de financement afin de remporter des marchés qui seront les relais de leur croissance future. Depuis 2015, Bpifrance propose, pour le compte de l’État, aux entreprises exportatrices domiciliées en France des solutions de financement moyen long terme destinées à leurs acheteurs étrangers, qu’ils soient étatiques, publics, privés ou sociétés de projet. Quel que soit le secteur d’activité (transport, énergie, eau, défense, équipements industriels…) et le continent de destination, la Direction des Financements Export de Bpifrance propose des crédits exports, avec la couverture de Bpifrance Assurance Export, sous forme de
 
@@ -416,11 +416,11 @@ Lancée en 2015, l’activité d’Accompagnement a poursuivi sa trajectoire de 
 
 Depuis 2019, Bpifrance a pour mission de renforcer et coordonner l’action nationale et locale en faveur de la création d’entreprise et l’entrepreneuriat sur l’ensemble du territoire, y compris dans les QPV (Quartiers prioritaires de la Politique de la Ville), avec pour objectifs de renforcer :
 
- La couverture territoriale et la lisibilité de l’offre ;  L’accompagnement des porteurs de projets et des entrepreneurs ;  Les actions de sensibilisation et de promotion de l’entrepreneuriat menées auprès des différents publics, en particulier auprès des jeunes et des femmes.
+• La couverture territoriale et la lisibilité de l’offre ; • L’accompagnement des porteurs de projets et des entrepreneurs ; • Les actions de sensibilisation et de promotion de l’entrepreneuriat menées auprès des différents publics, en particulier auprès des jeunes et des femmes.
 
 Pour assurer ces missions, Bpifrance intervient notamment en appui des réseaux associatifs (France Active, Initiative France, Adie, Réseau Entreprendre, etc.) de l’accompagnement à la création afin de mieux :
 
- Sensibiliser, préparer et orienter les porteurs de projets ;  Accompagner et financer ces projets ;  Agir pour tous sur l’ensemble du territoire ;  Observer l’évolution de la création d’entreprise et professionnaliser les réseaux d’accompagnement pour mieux répondre aux besoins des créateurs.
+• Sensibiliser, préparer et orienter les porteurs de projets ; • Accompagner et financer ces projets ; • Agir pour tous sur l’ensemble du territoire ; • Observer l’évolution de la création d’entreprise et professionnaliser les réseaux d’accompagnement pour mieux répondre aux besoins des créateurs.
 
 ### 1.8.2 Activité 2021 du métier création
 
@@ -504,7 +504,7 @@ L’année 2021 a été une année de transition marquée par le transfert du fi
 
 Cette modification a fait l’objet des conventionnements suivants :
 
- Convention du 8 avril 2021 entre l’État, l’EPIC Bpifrance et Bpifrance relative au programme d’investissements d’avenir, action « Aides à l’innovation bottom-up », volet « Aides guichet » ;  Convention du 8 avril 2021 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance encadrant les dispositions communes aux conventions relatives à la mise en œuvre du quatrième programme d’investissements d’avenir ;  Convention du 14 avril 2021 cadre entre l’État, l’Epic Bpifrance et Bpifrance fixant les dispositions générales relatives aux Aides à l’Innovation Bpifrance  Convention entre l’Epic Bpifrance et Bpifrance relative aux Aides à l’Innovation Bpifrance et Concours d’Innovation.
+• Convention du 8 avril 2021 entre l’État, l’EPIC Bpifrance et Bpifrance relative au programme d’investissements d’avenir, action « Aides à l’innovation bottom-up », volet « Aides guichet » ; • Convention du 8 avril 2021 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance encadrant les dispositions communes aux conventions relatives à la mise en œuvre du quatrième programme d’investissements d’avenir ; • Convention du 14 avril 2021 cadre entre l’État, l’Epic Bpifrance et Bpifrance fixant les dispositions générales relatives aux Aides à l’Innovation Bpifrance • Convention entre l’Epic Bpifrance et Bpifrance relative aux Aides à l’Innovation Bpifrance et Concours d’Innovation.
 
 Dans l’intervalle de la signature de ces conventions, l’activité des « Aides Guichet » de Bpifrance en 2021 a démarré sur le début de l’année sur le programme 192 et les reliquats disponibles des programmes PMII et ISI, afin d’éviter toute rupture de l’activité de financement des entreprises innovantes.
 
@@ -516,7 +516,7 @@ Dans ce contexte, pour l’année 2021, les dotations affectées4 aux « Aides G
 
 Bpifrance ont été les suivantes :
 
- 38.5 M€ de dotations issues du P1925 (10.3 M€) et de reliquats disponibles du PMII et ISI (28.2 M€)  119.3 M€ de dotations PIA4 2021  86.3 M€ de dotations FII 2021 et 16.9 M€ de reliquats FII 2020  Soit un total de 261 M€.
+• 38.5 M€ de dotations issues du P1925 (10.3 M€) et de reliquats disponibles du PMII et ISI (28.2 M€) • 119.3 M€ de dotations PIA4 2021 • 86.3 M€ de dotations FII 2021 et 16.9 M€ de reliquats FII 2020 • Soit un total de 261 M€.
 
 Pour chacun des dispositifs de financement des « Aides Guichet », ces dotations ont été consommées en 2021 comme suit :
 
@@ -611,25 +611,25 @@ Les financements sont attribués sous forme de subventions, d'avances remboursab
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Nucléaire (SA nucléaire + poursuite du SMR et réacteurs nucléaires innovants)  ENR (SA « Technologies avancées pour les systèmes énergétiques » - TASE + industrialisation des ENR)  Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€
+• Nucléaire (SA nucléaire + poursuite du SMR et réacteurs nucléaires innovants) • ENR (SA « Technologies avancées pour les systèmes énergétiques » - TASE + industrialisation des ENR) • Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€
 
 #### Déploiement au 31/12/2021 pour le nucléaire :
 
- AAP « solutions innovantes pour la gestion des matières et déchets radioactifs et la recherche d’alternatives au stockage géologique profond » :
+• AAP « solutions innovantes pour la gestion des matières et déchets radioactifs et la recherche d’alternatives au stockage géologique profond » :
 
 Cet appel à projets vise les travaux de recherche menés autour des déchets radioactifs afin d’améliorer et d’optimiser leurs solutions de gestion. Il s’adresse à des projets de R&D à visée industrielle ainsi qu’à des projets plus fondamentaux, proposant des solutions très innovantes, en rupture avec les voies traditionnellement explorées.
 
- Date de lancement de l’AAP : 07/2021  Date de relève de l’AAP : 11/2021  Nombre de projets décidés : 0  Montant d’aides décidées : 0.
+• Date de lancement de l’AAP : 07/2021 • Date de relève de l’AAP : 11/2021 • Nombre de projets décidés : 0 • Montant d’aides décidées : 0.
 
 ### 3.2.2 Décarbonation et hydrogène
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- PIEEC H2  Stratégie « Décarbonation de l’industrie »  Partie Hydrogène de la ligne « stockage et production d’énergie »  Acier, chimie, ciments verts  Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€
+• PIEEC H2 • Stratégie « Décarbonation de l’industrie » • Partie Hydrogène de la ligne « stockage et production d’énergie » • Acier, chimie, ciments verts • Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€
 
 #### Déploiement au 31/12/2021
 
- PIEEC H2  En septembre 2021, l’État français a pré-notifié 15 premiers projets PIIEC H2 à la Commission européenne.  Ces projets industriels structurants répondent à trois objectifs prioritaires : la production d’électrolyseurs, le développement d’équipements clés pour la mobilité à hydrogène et la production d’hydrogène pour la décarbonation de sites industriels.  Aucun projet n’a été contractualisé au 31 décembre 2021.
+❖ PIEEC H2 • En septembre 2021, l’État français a pré-notifié 15 premiers projets PIIEC H2 à la Commission européenne. • Ces projets industriels structurants répondent à trois objectifs prioritaires : la production d’électrolyseurs, le développement d’équipements clés pour la mobilité à hydrogène et la production d’hydrogène pour la décarbonation de sites industriels. • Aucun projet n’a été contractualisé au 31 décembre 2021.
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
@@ -639,45 +639,45 @@ Cet appel à projets vise les travaux de recherche menés autour des déchets ra
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Stratégie « Digitalisation et décarbonation des mobilités »  Stratégie « Batteries V2 »  Véhicules connectés zéro émission  Avion bas carbone  Partie carburant durable de la stratégie  « Produits biosourcés et biotechnologies, carburants durables »  Montant global décidé - Bpifrance - au 31/12/2021 : 24,2 M€.
+• Stratégie « Digitalisation et décarbonation des mobilités » • Stratégie « Batteries V2 » • Véhicules connectés zéro émission • Avion bas carbone • Partie carburant durable de la stratégie • « Produits biosourcés et biotechnologies, carburants durables » • Montant global décidé - Bpifrance - au 31/12/2021 : 24,2 M€.
 
 #### Déploiement au 31/12/2021 par stratégie d’accélération
 
- Stratégie d’accélération « Digitalisation et décarbonation des mobilités »  AAP « mobilités routières automatisées, infrastructures de services connectées et bas carbone » :
+❖ Stratégie d’accélération « Digitalisation et décarbonation des mobilités » • AAP « mobilités routières automatisées, infrastructures de services connectées et bas carbone » :
 
 Cet appel à projets vise à soutenir le développement d’une offre souveraine de systèmes, composants et services dans la mobilité routière automatisée, connectée et bas carbone.
 
- Date lancement de l’AAP : 10/2021  Date de relève de l’AAP : aucune en 2021  Nombre de projets décidés : 1 projet issu des AAP Plan de Relance  Montant d’aides décidées : 5 497 k€.  Stratégie d’accélération « Batteries V2 »  AAP « Solutions et technologies innovantes pour les batteries »
+• Date lancement de l’AAP : 10/2021 • Date de relève de l’AAP : aucune en 2021 • Nombre de projets décidés : 1 projet issu des AAP Plan de Relance • Montant d’aides décidées : 5 497 k€. ❖ Stratégie d’accélération « Batteries V2 » • AAP « Solutions et technologies innovantes pour les batteries »
 
 Cet appel à projets vise à développer une offre nationale innovante pour les batteries de l’extraction des matériaux stratégiques au recyclage en soutenant la recherche, l’innovation et le premier déploiement industriel de projets pertinents.
 
- Date lancement de l’AAP : 10/2021  Date de relève de l’AAP : 11/2021  Nombre de projets décidés : 4 projets issus des AAP Plan de Relance  Montant d’aides décidées : 18 737 k€.  Véhicules connectés zéro émission  AAP « Soutien aux projets de diversification des sous-traitants de filière automobile » :
+• Date lancement de l’AAP : 10/2021 • Date de relève de l’AAP : 11/2021 • Nombre de projets décidés : 4 projets issus des AAP Plan de Relance • Montant d’aides décidées : 18 737 k€. ❖ Véhicules connectés zéro émission • AAP « Soutien aux projets de diversification des sous-traitants de filière automobile » :
 
 L’appel à projets vise à soutenir les projets de diversification et d’investissement, portés par des sous-traitants de la filière automobile.
 
- Date de lancement de l’AAP : 12/2021  Date de relève de l’AAP : aucune en 2021
+• Date de lancement de l’AAP : 12/2021 • Date de relève de l’AAP : aucune en 2021
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 29 -->
 
- Nombre de projets décidés : 0  Montant d’aides décidées : 0.
+• Nombre de projets décidés : 0 • Montant d’aides décidées : 0.
 
 ### 3.2.4 Agriculture, agroalimentaire et forêt
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Stratégie « Alimentation durable et favorable à la santé »  Stratégie « Systèmes agricoles durables et équipements pour la TE »  Fermes du futur, entrepreneurs du vivant  Bois de construction  Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€.
+• Stratégie « Alimentation durable et favorable à la santé » • Stratégie « Systèmes agricoles durables et équipements pour la TE » • Fermes du futur, entrepreneurs du vivant • Bois de construction • Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€.
 
 #### Déploiement au 31/12/2021 par stratégie d’accélération :
 
-####  Stratégie d’accélération « Alimentation durable et favorable à la santé »
+#### ❖ Stratégie d’accélération « Alimentation durable et favorable à la santé »
 
 #### AAP « Besoins alimentaires de demain » :
 
 Cet appel à projets vise en priorité les projets d’industrialisation (thématiques 1 à 3) et de structuration des filières (thématique 4) dans les 4 thématiques suivantes :
 
- la relocalisation des maillons industriels stratégiques ;  l’industrialisation pour répondre aux besoins alimentaires de demain ;  l’industrialisation pour réussir la transition agroécologique ;  des démarches collectives de transition et de résilience des filières agricoles et agroalimentaires.
+• la relocalisation des maillons industriels stratégiques ; • l’industrialisation pour répondre aux besoins alimentaires de demain ; • l’industrialisation pour réussir la transition agroécologique ; • des démarches collectives de transition et de résilience des filières agricoles et agroalimentaires.
 
 o Date de lancement de l’AAP : 11/2021 o Date de relève de l’AAP : 12/2021 o Nombre de projets décidés : 0 o Montant d’aides décidées : 0.
 
@@ -685,75 +685,75 @@ o Date de lancement de l’AAP : 11/2021 o Date de relève de l’AAP : 12/2021 
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Stratégie « Santé numérique »  Stratégie « Biothérapies et bioproduction de thérapies innovantes »  Stratégie « Maladies infectieuses (ré)émergentes et menaces NRBC »  20 biomédicaments  DM numériques innovants  AMI Capacity Building  Montant global décidé - Bpifrance - au 31/12/2021 : 609,9 M€.
+• Stratégie « Santé numérique » • Stratégie « Biothérapies et bioproduction de thérapies innovantes » • Stratégie « Maladies infectieuses (ré)émergentes et menaces NRBC » • 20 biomédicaments • DM numériques innovants • AMI Capacity Building • Montant global décidé - Bpifrance - au 31/12/2021 : 609,9 M€.
 
 #### Déploiement au 31/12/2021 par stratégie d’accélération :
 
-####  Stratégie d’accélération « Santé numérique »
+#### ❖ Stratégie d’accélération « Santé numérique »
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 30 -->
 
- AMI « Santé Numérique » :
+• AMI « Santé Numérique » :
 
 Cet appel à manifestation d’intérêts vise à identifier des projets prioritaires notamment sur les dispositifs médicaux numériques ou la collecte ou structuration de données de sante.
 
- Date de lancement de l’AMI : 03/2021  Date de relève de l’AMI : 06/2021  Nombre de projets décidés : 3  Montant d’aides décidées : 3 478 k€.  AAP « Évaluation du bénéfice médical et / ou économique des dispositifs médicaux numériques ou à base d’intelligence artificielle » :
+• Date de lancement de l’AMI : 03/2021 • Date de relève de l’AMI : 06/2021 • Nombre de projets décidés : 3 • Montant d’aides décidées : 3 478 k€. • AAP « Évaluation du bénéfice médical et / ou économique des dispositifs médicaux numériques ou à base d’intelligence artificielle » :
 
 L’objectif de cet appel à projets est de soutenir les projets d’évaluation visant à évaluer le bénéfice des dispositifs médicaux numériques ou à base d’intelligence artificielle.
 
- Date de lancement de l’AAP : 09/2021  Date de relève de l’APP : pas de relève en 2021  Nombre de projets décidés : 0  Montant d’aides décidées : 0.  Stratégie d’accélération « Maladies infectieuses (ré)émergentes et menaces
+• Date de lancement de l’AAP : 09/2021 • Date de relève de l’APP : pas de relève en 2021 • Nombre de projets décidés : 0 • Montant d’aides décidées : 0. ❖ Stratégie d’accélération « Maladies infectieuses (ré)émergentes et menaces
 
-NRBC »  AMI « AMI Maladies Infectieuses Émergentes et Menaces NRBC » :
+NRBC » • AMI « AMI Maladies Infectieuses Émergentes et Menaces NRBC » :
 
 L’AMI vise à soutenir des projets innovants portant sur l’un des axes suivants : diagnostic, dépistage et détection de maladies infectieuses émergentes ou ré émergentes et de menaces biologiques ; services et technologies transverses permettant une forte réduction des délais et des coûts de RDI ; capacités de production ; autres projets entrant dans le périmètre de la stratégie.
 
- Date de lancement de l’AMI : 08/2021  Date de relève de l’AMI : 06/2021  Nombre de projets décidés : 4  Montant d’aides décidées : 11 514 k€.
+• Date de lancement de l’AMI : 08/2021 • Date de relève de l’AMI : 06/2021 • Nombre de projets décidés : 4 • Montant d’aides décidées : 11 514 k€.
 
-####  Stratégie d’accélération « Biothérapies et bioproduction de thérapies
+#### ❖ Stratégie d’accélération « Biothérapies et bioproduction de thérapies
 
-innovantes »  AMI « Nouvelles biothérapies et outils de production » :
+innovantes » • AMI « Nouvelles biothérapies et outils de production » :
 
 L’AMI vise les innovations pour assurer à terme le développement et la mise en œuvre à l’échelle industrielle de produits, procédés technologiques ou services innovants dans le domaine des biothérapies.
 
- Date de lancement de l’AMI : 02/2021
+• Date de lancement de l’AMI : 02/2021
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 31 -->
 
- Date de relève de l’AMI : 04/2021
+• Date de relève de l’AMI : 04/2021
 
- Nombre de projets décidés : 16  Montant d’aides décidées : 38 551 k€.  AMI « Capaity Building »  AMI « Capacity Building 2 » :
+• Nombre de projets décidés : 16 • Montant d’aides décidées : 38 551 k€. ❖ AMI « Capaity Building » • AMI « Capacity Building 2 » :
 
 Cet Appel à Manifestation d’Intérêt permet d’identifier les projets d’investissements et éventuellement de recherche et développement de nature à renforcer les capacités nationales et européenne de lutte contre la COVID-19.
 
- Date de lancement de l’AMI : 02/2021  Date de relève de l’AMI : 06/2021  Nombre de projets décidés : 46  Montant d’aides décidées : 556 300 k€.
+• Date de lancement de l’AMI : 02/2021 • Date de relève de l’AMI : 06/2021 • Nombre de projets décidés : 46 • Montant d’aides décidées : 556 300 k€.
 
 ### 3.2.6 Spatial
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Lanceurs réutilisables et nano-satellites  Financement global Bpifrance : 0 M€.
+• Lanceurs réutilisables et nano-satellites • Financement global Bpifrance : 0 M€.
 
 Déploiement au 31/12/2021
 
- AAP « Spatial : développement de mini et micro-lanceurs » :
+• AAP « Spatial : développement de mini et micro-lanceurs » :
 
 L’objectif de cet appel à projets est de soutenir les projets visant la réalisation d’activités démonstratives, permettant la montée en maturité du système de lancement ou de ses composants, et d’éprouver les modèles économiques et les conditions d’industrialisation et solutions de mise en orbite.
 
- Date de lancement de l’AAP : 12/2021  Date de relève de l’AAP : aucune en 2021  Nombre de projets décidés : 0  Montant d’aides décidées : 0.
+• Date de lancement de l’AAP : 12/2021 • Date de relève de l’AAP : aucune en 2021 • Nombre de projets décidés : 0 • Montant d’aides décidées : 0.
 
 ### 3.2.7 Fonds marins
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Grands fonds marins  Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€.
+• Grands fonds marins • Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€.
 
 #### Déploiement en date du 31/12/2021
 
- Pas d’AAP ou d’engagement au 31/12/2021.
+• Pas d’AAP ou d’engagement au 31/12/2021.
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
@@ -763,15 +763,15 @@ L’objectif de cet appel à projets est de soutenir les projets visant la réal
 
 #### Objets de France 2030 et stratégies PIA concernées
 
- Stratégie d’accélération « Électronique »  Puces électroniques  Robots industriels  Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€.
+• Stratégie d’accélération « Électronique » • Puces électroniques • Robots industriels • Montant global décidé - Bpifrance - au 31/12/2021 : 0 M€.
 
 #### Déploiement au 31/12/2021
 
-####  Plateformes numériques et mutualisation de Stratégie d’accélération « Électronique & puces électroniques » (France 2030)
+#### ❖ Plateformes numériques et mutualisation de Stratégie d’accélération « Électronique & puces électroniques » (France 2030)
 
 Pas d’appel à projet.
 
-####  Robots industriels
+#### ❖ Robots industriels
 
 Pas d’appel à projet.
 
@@ -779,41 +779,41 @@ Pas d’appel à projet.
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Stratégie « Quantique »  Stratégie « Cybersécurité »  Stratégie « 5G »  Stratégie « Cloud »  Stratégie « Intelligence artificielle »  Plateformes numériques et mutualisation de données pour les filières  Montant global décidé - Bpifrance - au 31/12/2021 : 86,4 M€.
+• Stratégie « Quantique » • Stratégie « Cybersécurité » • Stratégie « 5G » • Stratégie « Cloud » • Stratégie « Intelligence artificielle » • Plateformes numériques et mutualisation de données pour les filières • Montant global décidé - Bpifrance - au 31/12/2021 : 86,4 M€.
 
 #### Déploiement au 31/12/2021 par stratégie d’accélération :
 
-####  Stratégie d’accélération « Quantique »
+#### ❖ Stratégie d’accélération « Quantique »
 
 Pas d’appel à projet.
 
- Stratégie d’accélération « Cybersécurité »  AMI « Startup Studio cyber » :
+❖ Stratégie d’accélération « Cybersécurité » • AMI « Startup Studio cyber » :
 
 Cet AMI a pour objectif d’identifier et sélectionner des acteurs portant un projet de startup studio spécialisé en cybersécurité.
 
- Date de lancement de l’AMI : 01/2021  Date de relève de l’AMI : 03/2021  Nombre de projets décidés : 1  Montant d’aides décidées : 3 281 k€.
+• Date de lancement de l’AMI : 01/2021 • Date de relève de l’AMI : 03/2021 • Nombre de projets décidés : 1 • Montant d’aides décidées : 3 281 k€.
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 33 -->
 
- AAP « Développement de technologies cyber innovantes critiques 1 » :
+• AAP « Développement de technologies cyber innovantes critiques 1 » :
 
 Cet appel à projets vise à cofinancer des projets de recherche et développement portant sur des briques technologiques innovantes et critiques en cybersécurité.
 
- Date de lancement de l’AAP : 07/2021  Date de relève de l’AAP : 10/2021  Nombre de projets décidés : 0  Montant d’aides décidées : 0.  AAP « Développement de technologies cyber innovantes critiques 2 » :  Date de lancement de l’AAP : 12/2021  Date de relève de l’AAP : aucune en 2021  Nombre de projets décidés : 0  Montant d’aides décidées : 0.  Juillet 2021 : Validation du PEPR Cyber.  AAP « Projets innovants sur le Campus cyber 1 » :
+• Date de lancement de l’AAP : 07/2021 • Date de relève de l’AAP : 10/2021 • Nombre de projets décidés : 0 • Montant d’aides décidées : 0. • AAP « Développement de technologies cyber innovantes critiques 2 » : • Date de lancement de l’AAP : 12/2021 • Date de relève de l’AAP : aucune en 2021 • Nombre de projets décidés : 0 • Montant d’aides décidées : 0. • Juillet 2021 : Validation du PEPR Cyber. • AAP « Projets innovants sur le Campus cyber 1 » :
 
 Cet appel à projets s’adresse à des projets de recherche et développement à des fins d’innovation technologique et d’usage réalisés en France sur le campus cyber de la Défense.
 
- Date de lancement de l’AAP : 09/2021.  Date de relève de l’AAP : 11/2021
+• Date de lancement de l’AAP : 09/2021. • Date de relève de l’AAP : 11/2021
 
- Nombre de projets décidés : 0  Montant d’aides décidées : 0.  AAP « Mutualisation et valorisation des données d’intérêt cyber – CTI » :
+• Nombre de projets décidés : 0 • Montant d’aides décidées : 0. • AAP « Mutualisation et valorisation des données d’intérêt cyber – CTI » :
 
 L’AAP vise des projets de « cyber threat intelligence » permettant d’amorcer la création d’un « socle commun ».
 
- Date de lancement de l’AAP : 07/2021.  Date de relève de l’AAP : 11/2021
+• Date de lancement de l’AAP : 07/2021. • Date de relève de l’AAP : 11/2021
 
- Nombre de projets décidés : 1  Montant d’aides décidées : 4 300 k€.  Stratégie d’accélération « 5G »  AAP « Solutions souveraines pour les réseaux de télécommunication » :
+• Nombre de projets décidés : 1 • Montant d’aides décidées : 4 300 k€. ❖ Stratégie d’accélération « 5G » • AAP « Solutions souveraines pour les réseaux de télécommunication » :
 
 Cet appel à projets soutient les projets de développement de solutions souveraines pour les réseaux télécoms garantissant un haut niveau de sécurité et de fiabilité ; ou de lancement de travaux de R&D amont afin d’anticiper les évolutions de la 5G et l’arrivée de la 6G.
 
@@ -821,17 +821,17 @@ Cet appel à projets soutient les projets de développement de solutions souvera
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 34 -->
 
- Date de lancement de l’AAP : 10/2021.
+• Date de lancement de l’AAP : 10/2021.
 
- Date de relève de l’AAP : 12/2021  Nombre de projets décidés au 31 mai 2021 : 2 projets issus des AAP Plan de Relance  Montant d’aides décidées : 4 154 k€.  Volet connectivité de l’IPCEI électronique et connectivité : 3 dossiers pré-notifiés.  Stratégie d’accélération « Cloud »  AMI « développement et renforcement de la filière française et européenne du cloud » :
+• Date de relève de l’AAP : 12/2021 • Nombre de projets décidés au 31 mai 2021 : 2 projets issus des AAP Plan de Relance • Montant d’aides décidées : 4 154 k€. • Volet connectivité de l’IPCEI électronique et connectivité : 3 dossiers pré-notifiés. ❖ Stratégie d’accélération « Cloud » • AMI « développement et renforcement de la filière française et européenne du cloud » :
 
 Les projets déposés à l’AMI contribuent à affiner l’état des lieux industriel et technologique sur le marché du cloud visé par la stratégie d’accélération, pour adapter les objectifs de la stratégie et les appels à projets (AAP) qui seront proposés. Les projets plus stratégiques peuvent être soutenus financièrement dans le cadre des investissements d’avenir.
 
- Date de lancement de l’AMI : 02/2021.  Date de relève de l’AMI : 05/2021  Nombre de projets décidés au 31 mai 2021 : 4  Montant d’aides décidées : 46 992 k€.  Stratégie d’accélération « Intelligence Artificielle »  AAP « Maturation technologique et démonstration de solutions d’intelligence artificielle embarquée » :
+• Date de lancement de l’AMI : 02/2021. • Date de relève de l’AMI : 05/2021 • Nombre de projets décidés au 31 mai 2021 : 4 • Montant d’aides décidées : 46 992 k€. ❖ Stratégie d’accélération « Intelligence Artificielle » • AAP « Maturation technologique et démonstration de solutions d’intelligence artificielle embarquée » :
 
 Cet appel à projets vise à soutenir les innovations matérielles et logicielles liées aux applications d’IA embarquée depuis leur conception jusqu’à la démonstration de leur efficacité en situation réelle.
 
- Date de lancement de l’AAP : 11/2021  Date de relève de l’AAP : aucune en 2021  Nombre de projets décidés : 0  Montant d’aides décidées : 0.  Plateformes numériques et mutualisation de données pour les filières  AAP ATF « Plateformes d’accélération vers l’industrie du futur » :
+• Date de lancement de l’AAP : 11/2021 • Date de relève de l’AAP : aucune en 2021 • Nombre de projets décidés : 0 • Montant d’aides décidées : 0. ❖ Plateformes numériques et mutualisation de données pour les filières • AAP ATF « Plateformes d’accélération vers l’industrie du futur » :
 
 Cet appel à projets vise à soutenir financièrement des projets de diffusion des meilleurs savoir-faire et technologies propres à l’Industrie du futur (numérique, robotique, impression 3D, IoT, data, etc.) pour permettre la transformation des entreprises en accélérant leurs investissements dans l’innovation.
 
@@ -839,19 +839,19 @@ Cet appel à projets vise à soutenir financièrement des projets de diffusion d
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 35 -->
 
- Date de lancement de l’AAP : 11/2019
+• Date de lancement de l’AAP : 11/2019
 
- Date de relève de l’AAP : dernière relève le 11 janvier 2021  Nombre de projets décidés : 7 projets  Montant d’aides décidées : 27 686 k€.
+• Date de relève de l’AAP : dernière relève le 11 janvier 2021 • Nombre de projets décidés : 7 projets • Montant d’aides décidées : 27 686 k€.
 
 ### 3.2.10 Culture
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Stratégie d’accélération « Industries culturelles et créatives »  Montant global décidé - Bpifrance - au 31/12/2021 : 0 Md€.
+• Stratégie d’accélération « Industries culturelles et créatives » • Montant global décidé - Bpifrance - au 31/12/2021 : 0 Md€.
 
 #### Déploiement au 31/12/2021
 
-####  Stratégie d’accélération « Industries culturelles et créatives »
+#### ❖ Stratégie d’accélération « Industries culturelles et créatives »
 
 Pas d’appel à projet.
 
@@ -859,67 +859,67 @@ Pas d’appel à projet.
 
 #### Objets de France 2030 et stratégies du PIA concernés
 
- Aides guichet à l’innovation dont deep tech  Concours d’innovation  PSPC  Idemo – démonstrateurs industriels  CORAM  CORIFER  AAP première usine  Montant global décidé - Bpifrance - au 31/12/2021 : 246,8 M€.
+• Aides guichet à l’innovation dont deep tech • Concours d’innovation • PSPC • Idemo – démonstrateurs industriels • CORAM • CORIFER • AAP première usine • Montant global décidé - Bpifrance - au 31/12/2021 : 246,8 M€.
 
 #### Déploiement au 31/12/2021
 
- PSPC  PSPC générique :
+❖ PSPC • PSPC générique :
 
 L’appel à projets PSPC permet de sélectionner des projets collaboratifs de recherche et développement structurants pour la compétitivité ayant des retombées économiques et technologiques directes sous la forme de nouveaux produits, service et technologies, et des retombées indirectes en termes de structuration durable de filières.
 
- Date de lancement de l’AAP : 06/2020.  Date de relève de l’AAP : 6 relèves en 2021 (01/2021, 02/2021, 03/2021, 04/2021, 05/2021 et 06/2021)  Nombre de projets décidés : 10  Montant d’aides décidées : 100 728 k€.
+• Date de lancement de l’AAP : 06/2020. • Date de relève de l’AAP : 6 relèves en 2021 (01/2021, 02/2021, 03/2021, 04/2021, 05/2021 et 06/2021) • Nombre de projets décidés : 10 • Montant d’aides décidées : 100 728 k€.
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 36 -->
 
- AAP « Appel à projets entre la France et l’Allemagne sur les technologies d’intelligence artificielle pour la prévention des risques, la gestion des crises et la résilience » :
+• AAP « Appel à projets entre la France et l’Allemagne sur les technologies d’intelligence artificielle pour la prévention des risques, la gestion des crises et la résilience » :
 
 Ce dispositif soutient des projets conduits par des consortia franco-allemand sur le développement de technologies d’IA permettant des avancées significatives sur la prévention des crises.
 
- Date de lancement de l’AAP : 01/2021.  Date de relève de l’AAP : 04/2021  Nombre de projets décidés : 0  Montant d’aides décidées : 0.
+• Date de lancement de l’AAP : 01/2021. • Date de relève de l’AAP : 04/2021 • Nombre de projets décidés : 0 • Montant d’aides décidées : 0.
 
- I-Demo  AAP « i-Démo – soutien aux projets structurants de R&D » :
+❖ I-Demo • AAP « i-Démo – soutien aux projets structurants de R&D » :
 
 Ce dispositif soutient le développement de produits ou services très innovants et à haute valeur ajoutée, afin de renforcer la base scientifique et technologique française. Il soutient aussi des démonstrateurs à l’échelle industrielle ou préindustrielle d’innovations à un stade de développement avancé (prototype en environnement représentatif, lignes pilotes).
 
- Date de lancement de l’AAP : 05/2021.  Date de relève de l’AAP : 5 relèves en 2021 (2 en 06/2021, 08/2021, 10/2021, 11/2021)  Nombre de projets décidés : 0  Montant d’aides décidées : 0.  AMI « CORAM 2021 » :
+• Date de lancement de l’AAP : 05/2021. • Date de relève de l’AAP : 5 relèves en 2021 (2 en 06/2021, 08/2021, 10/2021, 11/2021) • Nombre de projets décidés : 0 • Montant d’aides décidées : 0. • AMI « CORAM 2021 » :
 
 Cet AMI vise à soutenir des projets de recherche et développement portés par des entreprises de la filière automobile et mobilité routière, petites, moyennes ou grandes, seules ou associées au sein d'un consortium, qui accélèrent la mise sur le marché de technologies, de services et/ou de solutions ambitieuses innovantes et durables en matière de mobilité, depuis les phases de recherche industrielle jusqu'à la démonstration plus aval de l'intérêt d'un système dans son environnement opérationnel.
 
- Date de lancement de l’AMI : 02/2021.  Date de relève de l’AMI : 2 relèves en 2021 (03/2021 et 08/2021)  Nombre de projets décidés : 8  Montant d’aides décidées : 80,1 M€
+• Date de lancement de l’AMI : 02/2021. • Date de relève de l’AMI : 2 relèves en 2021 (03/2021 et 08/2021) • Nombre de projets décidés : 8 • Montant d’aides décidées : 80,1 M€
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 37 -->
 
- AMI « CORIFER  2021 » :
+• AMI « CORIFER  2021 » :
 
 Cet AMI vise à soutenir des projets de recherche et développement portés par des entreprises ou des entités de recherche et innovation de la filière ferroviaire, petites, moyennes ou grandes, seules ou associées au sein d'un consortium, qui accélèrent la mise sur le marché de technologies, de services et/ou de solutions ambitieuses innovantes et durables en matière de mobilité, depuis les phases de recherche industrielle jusqu'à la démonstration plus aval de l'intérêt d'un système dans son environnement opérationnel. Les projets retenus devront s’illustrer par leur volonté de développer des innovations de rupture et, autant que faire se peut, envisager des applications au-delà de la filière ferroviaire, afin de permettre des économies d’échelle et in fine une réduction des coûts du secteur.
 
- Date de lancement de l’AAP : 02/2021.  Date de relève de l’AAP : 1 relève en 2021 (06/2021)  Nombre de projets décidés : 4  Montant d’aides décidées : 14,7 M€  I-Nov
+• Date de lancement de l’AAP : 02/2021. • Date de relève de l’AAP : 1 relève en 2021 (06/2021) • Nombre de projets décidés : 4 • Montant d’aides décidées : 14,7 M€ ❖ I-Nov
 
 Ce concours est dédié aux projets innovants mono-partenaires portés par des startups et PME et conduisant à favoriser l’émergence accélérée d’entreprises leaders dans leur domaine pouvant prétendre notamment à une envergure mondiale.
 
- AAP « i-NOV – 7e vague » :
+• AAP « i-NOV – 7e vague » :
 
 4 thématiques de la vague 7 ont été opérées par Bpifrance (les autres par l’ADEME) :
 
- Numérique Deeptech  Transformer les industriels culturelles et créatives grâce au numérique  Santé – Diagnostic, dépistage et surveillance des pathologies  Protéines et ferment du futur.
+• Numérique Deeptech • Transformer les industriels culturelles et créatives grâce au numérique • Santé – Diagnostic, dépistage et surveillance des pathologies • Protéines et ferment du futur.
 
-o Date de lancement de l’AAP : 03/2021. o Date de relève de l’AAP : 05/2021 o Nombre de projets décidés : 45 o Montant d’aides décidées : 27 187 k€.  AAP « i-NOV – 8e vague » :
+o Date de lancement de l’AAP : 03/2021. o Date de relève de l’AAP : 05/2021 o Nombre de projets décidés : 45 o Montant d’aides décidées : 27 187 k€. • AAP « i-NOV – 8e vague » :
 
 Les 10 thématiques de la vague 8 sont les suivantes :
 
- Numérique Deep tech ;  French Fab – industrie 4.0 ;  Santé - Outils de modélisation/simulation numérique pour le développement de biomédicaments ;  Santé – Dispositifs médicaux innovants ;
+• Numérique Deep tech ; • French Fab – industrie 4.0 ; • Santé - Outils de modélisation/simulation numérique pour le développement de biomédicaments ; • Santé – Dispositifs médicaux innovants ;
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 38 -->
 
- Transformer les industries culturelles et créatives et l’évènementiel par le numérique ;  Réduction de l’empreinte environnementale du numérique ;  Économie circulaire (y compris recyclage des métaux critiques) ;  Performance environnementale et énergétique des bâtiments ;  Adaptation des territoires au changement climatique, atténuation de ses effets, prévention des risques et métrologie des expositions environnementales ;  Adaptation de l’agriculture au changement climatique et gestion des aléas.
+• Transformer les industries culturelles et créatives et l’évènementiel par le numérique ; • Réduction de l’empreinte environnementale du numérique ; • Économie circulaire (y compris recyclage des métaux critiques) ; • Performance environnementale et énergétique des bâtiments ; • Adaptation des territoires au changement climatique, atténuation de ses effets, prévention des risques et métrologie des expositions environnementales ; • Adaptation de l’agriculture au changement climatique et gestion des aléas.
 
-o Date de lancement de l’AAP : 07/2021. o Date de relève de l’AAP : 10/2021 o Nombre de projets décidés : 0 o Montant d’aides décidées : 0.  I-Lab
+o Date de lancement de l’AAP : 07/2021. o Date de relève de l’AAP : 10/2021 o Nombre de projets décidés : 0 o Montant d’aides décidées : 0. ❖ I-Lab
 
 i-Lab est né de la volonté du ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation de renforcer le soutien à la création d’entreprises innovantes, de mieux accompagner le développement des start-ups et d’encourager l’esprit d’entreprendre, en particulier auprès des chercheurs et des jeunes de l’enseignement supérieur.
 
@@ -929,7 +929,7 @@ Initié en 1999 par le ministère en charge de la Recherche dans le cadre de la 
 
 - favoriser le transfert des résultats de la recherche vers le monde socio-économique.
 
- 23ème édition du concours i-LAB (« i-LAB 2021 ») :  Date de lancement de l’AAP : 11/2020  Date de relève de l’AAP : 02/2021  Nombre de projets décidés : 69 (dont 10 Grands prix)  Montant d’aides décidées : 24 050 k€.  Challenges
+• 23ème édition du concours i-LAB (« i-LAB 2021 ») : • Date de lancement de l’AAP : 11/2020 • Date de relève de l’AAP : 02/2021 • Nombre de projets décidés : 69 (dont 10 Grands prix) • Montant d’aides décidées : 24 050 k€. ❖ Challenges
 
 Les Challenges se décomposent en deux phases distinctes :
 
@@ -939,15 +939,15 @@ Les Challenges se décomposent en deux phases distinctes :
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 39 -->
 
-\2. Deuxième phase : regroupé autour d’un cahier des charges commun, chaque challenge retenu à l’issu de l’appel à manifestation d’intérêts fait l’objet d’un règlement spécifique qui décrit ses modalités, notamment opérationnelles. Chaque challenge conduit à sélectionner via un appel à projet une ou plusieurs start-up(s) ou PME (désignée(s) sous le terme « lauréat(s) ») présentant une solution innovante pour répondre à la problématique posée par le challenge dans un délai de 3 à 18 mois et aboutissant à une preuve de concept.  Challenge Éducation
+\2. Deuxième phase : regroupé autour d’un cahier des charges commun, chaque challenge retenu à l’issu de l’appel à manifestation d’intérêts fait l’objet d’un règlement spécifique qui décrit ses modalités, notamment opérationnelles. Chaque challenge conduit à sélectionner via un appel à projet une ou plusieurs start-up(s) ou PME (désignée(s) sous le terme « lauréat(s) ») présentant une solution innovante pour répondre à la problématique posée par le challenge dans un délai de 3 à 18 mois et aboutissant à une preuve de concept. • Challenge Éducation
 
 Le challenge Éducation vise à sélectionner les meilleures propositions de challenges dans les domaines du numérique éducatif identifiés comme prioritaires : « Big data », « IA au service des apprentissages », « Objets intelligents », « Outils collaboratifs » et « Outils d’apprentissage favorisant la simulation et l’immersion ».
 
- AMI Challenges Éducation Sponsor lancé le 25 novembre 2020 et clôturé le 22 janvier 2021.  17 challenges retenus  Appel à projets Challenges Éducation Lauréat lancé le 8 juillet 2021 et clôturé le 06 octobre 2021  À l’issue de la sélection, 11 challenges ont trouvé leur lauréat (aucune aide décidée en 2021)  Challenge IA :
+• AMI Challenges Éducation Sponsor lancé le 25 novembre 2020 et clôturé le 22 janvier 2021. • 17 challenges retenus • Appel à projets Challenges Éducation Lauréat lancé le 8 juillet 2021 et clôturé le 06 octobre 2021 • À l’issue de la sélection, 11 challenges ont trouvé leur lauréat (aucune aide décidée en 2021) • Challenge IA :
 
 Dans le cadre du plan « Intelligence Artificielle (IA) » annoncé par le Président de la République à la suite du rapport élaboré par Cédric Villani, l’État souhaite soutenir le lancement de « Challenges IA » dans les quatre secteurs-clés identifiés comme prioritaires en matière d’intelligence artificielle : santé, transport-mobilité, environnement et défense-sécurité.
 
- AMI Challenges Éducation Sponsor lancé le 2 avril 2021 et clôturé le 2 juin 2021.  4 challenges retenus
+• AMI Challenges Éducation Sponsor lancé le 2 avril 2021 et clôturé le 2 juin 2021. • 4 challenges retenus
 
 ## 3.3 État d’avancement des dispositifs portes par Bpifrance dans le cadre du plan de Relance financés par des crédits budgétaires dans le cadre de la mission Relance (hors PIA 4) au 31/12/2021
 
@@ -963,107 +963,107 @@ Afin de relancer rapidement l’économie et d’obtenir des résultats en mati�
 
 #### Soutien à la filière automobile
 
- Soutien aux investissements de modernisation de la filière automobile  Description : fonds d’accompagnement public à la modernisation, à la diversification et à la transformation environnementale des procédés de la filière automobile  Enveloppe allouée : 423 M€  Indicateurs :
+❖ Soutien aux investissements de modernisation de la filière automobile • Description : fonds d’accompagnement public à la modernisation, à la diversification et à la transformation environnementale des procédés de la filière automobile • Enveloppe allouée : 423 M€ • Indicateurs :
 
 o Projets décidés : 445 pour 366,2 M€ o Projets contractualisés : 404 pour 323,2 M€
 
-####  Fonds Avenir Automobile 2
+#### ❖ Fonds Avenir Automobile 2
 
- Description : Fonds créé par le groupe PSA, le groupe Renault, l’État et Bpifrance
+● Description : Fonds créé par le groupe PSA, le groupe Renault, l’État et Bpifrance
 
 afin d’accompagner les sous-traitants de l’industrie automobiles française.
 
- Enveloppe allouée : 105 M€
+● Enveloppe allouée : 105 M€
 
- Indicateurs :
+● Indicateurs :
 
- Montants souscrits : 35,5M€
+● Montants souscrits : 35,5M€
 
- Nombre d’entreprises investies en direct : 2
+● Nombre d’entreprises investies en direct : 2
 
- Montants directement investis : 20,5 M€
+● Montants directement investis : 20,5 M€
 
- Fonds en portefeuille : 1
+● Fonds en portefeuille : 1
 
- Investissements indirects :
+● Investissements indirects :
 
- Montants souscrits : 15,0M€
+● Montants souscrits : 15,0M€
 
- Entreprises indirectement détenues : 0
+● Entreprises indirectement détenues : 0
 
- Montant investis dans les entreprises en indirect : 0 M€
+● Montant investis dans les entreprises en indirect : 0 M€
 
 #### Soutien à la filière aéronautique
 
-####  Soutien aux investissements de modernisation de la filière aéronautique
+#### ❖ Soutien aux investissements de modernisation de la filière aéronautique
 
- Description : fonds d’accompagnement public à la modernisation, à la
+● Description : fonds d’accompagnement public à la modernisation, à la
 
 diversification et à la transformation environnementale des procédés de la filière aéronautique
 
- Enveloppe allouée : 295 M€
+● Enveloppe allouée : 295 M€
 
- Indicateurs :
+● Indicateurs :
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 41 -->
 
- Projets décidés : 421 pour 285,7 M€
+● Projets décidés : 421 pour 285,7 M€
 
- Projets contractualisés : 392 pour 269,5 M€
+● Projets contractualisés : 392 pour 269,5 M€
 
-####  Fonds Ace Aero Partenaires
+#### ❖ Fonds Ace Aero Partenaires
 
- Description : fonds d’investissement aéronautique notamment co-financé par
+● Description : fonds d’investissement aéronautique notamment co-financé par
 
 l’État, Airbus, Safran, Thales, Dassault Aviation, Bpifrance et par Tikehau Capital.
 
- Enveloppe allouée : 150M€
+● Enveloppe allouée : 150M€
 
- Indicateurs :
+● Indicateurs :
 
- Montant investis : 68,2 M€
+● Montant investis : 68,2 M€
 
- Nombre d’entreprises investies : 5
+● Nombre d’entreprises investies : 5
 
 #### Soutien à la filière nucléaire
 
- Plan de soutien à la modernisation industrielle et au renforcement des
+● Plan de soutien à la modernisation industrielle et au renforcement des
 
 compétences de la filière nucléaire
 
- Description : subvention à la modernisation, diversification, transformation
+● Description : subvention à la modernisation, diversification, transformation
 
 numérique et écologique de l’outil de production, et au renforcement des compétences
 
- Enveloppe allouée : 150 M€
+● Enveloppe allouée : 150 M€
 
- Indicateurs :
+● Indicateurs :
 
- Projets décidés : 149 pour 109,8 M€
+● Projets décidés : 149 pour 109,8 M€
 
- Projets contractualisés : 45 pour 31,4 M€
+● Projets contractualisés : 45 pour 31,4 M€
 
 #### Accompagnement à la filière agro écologie (ou agroéquipement)
 
- Accompagnement pluridimensionnel visant à soutenir les entreprises dans la phase
+● Accompagnement pluridimensionnel visant à soutenir les entreprises dans la phase
 
 de rebond et à accompagner leur développement notamment les exploitations agricoles, les agroéquipements, l’agriculture de précision, le biocontrôle et la bio stimulation.
 
- Enveloppe allouée : 10 M€
+● Enveloppe allouée : 10 M€
 
- Indicateurs :
+● Indicateurs :
 
- Nombre d’accompagnements : 6
+● Nombre d’accompagnements : 6
 
- Coût total des accompagnements : 0,6M€
+● Coût total des accompagnements : 0,6M€
 
- Dont crédits relance : 0,3M€
+● Dont crédits relance : 0,3M€
 
 #### Fonds Bois & Eco-Matériaux
 
- Fonds de capital investissement créé afin d’accompagner le développement des entreprises de la filière Bois et des Matériaux biosourcés.  Enveloppe allouée : 5M€  Indicateurs :
+• Fonds de capital investissement créé afin d’accompagner le développement des entreprises de la filière Bois et des Matériaux biosourcés. • Enveloppe allouée : 5M€ • Indicateurs :
 
 o Montants investis : 12 M€ o Nombre d’entreprises investies : 4
 
@@ -1073,15 +1073,15 @@ o Montants investis : 12 M€ o Nombre d’entreprises investies : 4
 
 #### Volet climat du Plan de relance
 
- Prêt Vert  Description : prêts pour les PME et ETI indépendantes souhaitant financer un programme de transition écologique et énergétique. Ce prêt finance :
+❖ Prêt Vert • Description : prêts pour les PME et ETI indépendantes souhaitant financer un programme de transition écologique et énergétique. Ce prêt finance :
 
 o Les dépenses immatérielles, matériels à faible valeur de gage, besoin en
 
 fonds de roulement visant à :
 
- optimiser les procédés, ou améliorer la performance afin de diminuer les impacts sur l'environnement ;  favoriser la mobilité "zéro carbone" pour salariés, marchandises et produits ;  innover en matière de protection de l'environnement, d'économie circulaire et/ou permettant une réduction de la consommation de ressources, renouvelables ou non ;  favoriser un mix énergétique plus vertueux en intégrant davantage d'ENR. o Les projets d'investissements portés par les entreprises positionnées sur
+▪ optimiser les procédés, ou améliorer la performance afin de diminuer les impacts sur l'environnement ; ▪ favoriser la mobilité "zéro carbone" pour salariés, marchandises et produits ; ▪ innover en matière de protection de l'environnement, d'économie circulaire et/ou permettant une réduction de la consommation de ressources, renouvelables ou non ; ▪ favoriser un mix énergétique plus vertueux en intégrant davantage d'ENR. o Les projets d'investissements portés par les entreprises positionnées sur
 
-la chaîne de valeur énergétique et environnementale ou qui fournissent les innovations de technologies et de procédés permettant de répondre aux objectifs climatiques et environnementaux de taxonomie européenne sont aussi éligibles.  Indicateurs :
+la chaîne de valeur énergétique et environnementale ou qui fournissent les innovations de technologies et de procédés permettant de répondre aux objectifs climatiques et environnementaux de taxonomie européenne sont aussi éligibles. • Indicateurs :
 
 o Entreprises bénéficiant d’un accord : 724 pour 1006,6 M€ o Entreprises bénéficiant d’un engagement : 495 pour 682,8 M€
 
@@ -1089,7 +1089,7 @@ o Entreprises bénéficiant d’un accord : 724 pour 1006,6 M€ o Entreprises b
 
 #### Fonds France Relance État-régions
 
- Description : prises de participations dans les fonds d’investissement mis en place par les Régions, qui permettent de renforcer le capital des PME dans les territoires.  Enveloppe allouée : 250 M€  Indicateurs :
+• Description : prises de participations dans les fonds d’investissement mis en place par les Régions, qui permettent de renforcer le capital des PME dans les territoires. • Enveloppe allouée : 250 M€ • Indicateurs :
 
 o Nombre total de fonds partenaires ayant fait l’objet d’un engagement du fonds : 4 o Montant total engagé par le FFRER dans les fonds partenaires : 66,5 M€ o Nombre total de fonds partenaires souscrits par le FFRER : 3 o Montant total souscrit par le FFRER dans les fonds partenaires : 22 M€
 
@@ -1099,237 +1099,237 @@ o Nombre total de fonds partenaires ayant fait l’objet d’un engagement du fo
 
 #### Programmes subventionnels en soutien de la relocalisation
 
-####  Soutien aux secteurs critiques
+#### ❖ Soutien aux secteurs critiques
 
- Projets d’investissement, de (re)localisation ou renforcement d’unité de production dans les filières et chaînes de valeurs stratégiques
+• Projets d’investissement, de (re)localisation ou renforcement d’unité de production dans les filières et chaînes de valeurs stratégiques
 
- Description : Sécurisation des approvisionnements critiques pour les chaînes de valeur dans les secteurs suivants : produits de santé, intrants critiques pour l’industrie, électronique, agroalimentaire et télécommunications
+• Description : Sécurisation des approvisionnements critiques pour les chaînes de valeur dans les secteurs suivants : produits de santé, intrants critiques pour l’industrie, électronique, agroalimentaire et télécommunications
 
- Enveloppe allouée : 571 M€
+• Enveloppe allouée : 571 M€
 
- Indicateurs :
+• Indicateurs :
 
- Dossiers décidés : 524 pour 509,8 M€
+● Dossiers décidés : 524 pour 509,8 M€
 
- Dossiers contractualisés : 471 pour 457,3 M€
+● Dossiers contractualisés : 471 pour 457,3 M€
 
- Projet partenaires décidés : 376 pour 509,8 M€
+● Projet partenaires décidés : 376 pour 509,8 M€
 
- Projets partenaires contractualisés : 337 pour 457,3 M€
+● Projets partenaires contractualisés : 337 pour 457,3 M€
 
 #### Soutien aux projets industriels dans les territoires
 
- Dispositif visant à soutenir des investissements à dimension industrielle, susceptibles de démarrer rapidement et ayant des retombées socio-économiques fortes pour le territoire
+• Dispositif visant à soutenir des investissements à dimension industrielle, susceptibles de démarrer rapidement et ayant des retombées socio-économiques fortes pour le territoire
 
- Enveloppe allouée : 713 M€
+• Enveloppe allouée : 713 M€
 
- Indicateurs :
+• Indicateurs :
 
- Dossiers décidés : 1198 pour 511,4 M€
+• Dossiers décidés : 1198 pour 511,4 M€
 
- Dossiers contractualisés : 1062 pour 463,4 M€
+• Dossiers contractualisés : 1062 pour 463,4 M€
 
 #### Accompagnement à la transformation numérique des TPE/PME
 
- Description : dispositif de sensibilisation et des accompagnements collectifs de l’ensemble des TPE et des PME dans le cadre de France Num
+• Description : dispositif de sensibilisation et des accompagnements collectifs de l’ensemble des TPE et des PME dans le cadre de France Num
 
- Enveloppe allouée : 33 M€
+• Enveloppe allouée : 33 M€
 
- Indicateurs :
+• Indicateurs :
 
- Nombre d’accompagnements : 1396
+• Nombre d’accompagnements : 1396
 
- Montant des accompagnements : 234 k€
+• Montant des accompagnements : 234 k€
 
- Note de satisfaction globale : 8,9/10
+• Note de satisfaction globale : 8,9/10
 
- Note de recommandation globale : 9,0/10
+• Note de recommandation globale : 9,0/10
 
 #### Garantie de Bpifrance
 
-####  Garantie Développement Relance
+#### ❖ Garantie Développement Relance
 
- Description : hausse de la quotité (à 60 %) et baisse du coût de la garantie pour faciliter l’accès au crédit d’investissement et financer le BFR induit
+• Description : hausse de la quotité (à 60 %) et baisse du coût de la garantie pour faciliter l’accès au crédit d’investissement et financer le BFR induit
 
- Indicateurs :
+• Indicateurs :
 
- Nombre de prêts garantis : 1513
+• Nombre de prêts garantis : 1513
 
- Durée moyenne d’amortissement des crédits : 77 mois
+• Durée moyenne d’amortissement des crédits : 77 mois
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 44 -->
 
- Différé moyen d’amortissement : 2 mois
+• Différé moyen d’amortissement : 2 mois
 
- Montant total des prêts octroyés : 361,6 M€
+• Montant total des prêts octroyés : 361,6 M€
 
- Montant garanti : 146,9 M€
+• Montant garanti : 146,9 M€
 
-####  Garantie Création Relance
+#### ❖ Garantie Création Relance
 
- Description : hausse de la quotité (à 70%) et baisse du coût de la garantie en faveur de la création des entreprises
+• Description : hausse de la quotité (à 70%) et baisse du coût de la garantie en faveur de la création des entreprises
 
- Indicateurs :
+• Indicateurs :
 
- Nombre de prêts garantis : 3623
+• Nombre de prêts garantis : 3623
 
- Durée moyenne d’amortissement des crédits : 72 mois
+• Durée moyenne d’amortissement des crédits : 72 mois
 
- Différé moyen d’amortissement : 2 mois
+• Différé moyen d’amortissement : 2 mois
 
- Montant total des prêts octroyés : 253,3 M€
+• Montant total des prêts octroyés : 253,3 M€
 
- Montant garanti : 174,1 M€
+• Montant garanti : 174,1 M€
 
-####  Garantie Transmission Relance
+#### ❖ Garantie Transmission Relance
 
- Description : hausse de la quotité (à 70%) et baisse du coût de la garantie en faveur de la transmission des entreprises
+• Description : hausse de la quotité (à 70%) et baisse du coût de la garantie en faveur de la transmission des entreprises
 
- Indicateurs :
+• Indicateurs :
 
- Nombre de prêts : 123
+• Nombre de prêts : 123
 
- Durée moyenne d’amortissement des crédits : 83 mois
+• Durée moyenne d’amortissement des crédits : 83 mois
 
- Différé moyen d’amortissement : 1 mois
+• Différé moyen d’amortissement : 1 mois
 
- Montant total des prêts : 18,6 M€
+• Montant total des prêts : 18,6 M€
 
- Montant garanti : 12,2 M€
+• Montant garanti : 12,2 M€
 
-####  Garantie de Fonds Propres Relance
+#### ❖ Garantie de Fonds Propres Relance
 
- Description : garantie d’apports en fonds propres ou quasi-fonds propres réalisés au capital d’entreprises en création ou en développement
+• Description : garantie d’apports en fonds propres ou quasi-fonds propres réalisés au capital d’entreprises en création ou en développement
 
- Indicateurs :
+• Indicateurs :
 
- Nombre d’autorisations notifiées : 77
+• Nombre d’autorisations notifiées : 77
 
- Montant des autorisations notifiées : 24,4 M€
+• Montant des autorisations notifiées : 24,4 M€
 
- Montant d’engagement en risque : 13,2 M€
+• Montant d’engagement en risque : 13,2 M€
 
- Nombre d’entreprises bénéficiaires : 62
+• Nombre d’entreprises bénéficiaires : 62
 
-####  Garantie Verte
+#### ❖ Garantie Verte
 
- Description : garantie pour les prêts des PME souhaitant financer un programme de transition écologique et énergétique
+• Description : garantie pour les prêts des PME souhaitant financer un programme de transition écologique et énergétique
 
- Indicateurs :
+• Indicateurs :
 
- Nombre de prêts : 1
+• Nombre de prêts : 1
 
- Durée moyenne d’amortissement des crédits : 120 mois
+• Durée moyenne d’amortissement des crédits : 120 mois
 
- Différé moyen d’amortissement : 12 mois
+• Différé moyen d’amortissement : 12 mois
 
- Montant total des prêts octroyés : 350 k€
+• Montant total des prêts octroyés : 350 k€
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 45 -->
 
- Montant garanti : 140 k€
+• Montant garanti : 140 k€
 
 #### Prêt Croissance Relance
 
- Description : prêt pour encourager les TPE, PME et ETI à préparer la relance économique en engageant des projets d'investissement visant à :
+• Description : prêt pour encourager les TPE, PME et ETI à préparer la relance économique en engageant des projets d'investissement visant à :
 
- renforcer et étendre la capacité de production ;
+• renforcer et étendre la capacité de production ;
 
- augmenter la performance ;
+• augmenter la performance ;
 
- renforcer l'efficience industrielle ;
+• renforcer l'efficience industrielle ;
 
- réaliser des opérations de croissance externe.
+• réaliser des opérations de croissance externe.
 
- Indicateurs :
+• Indicateurs :
 
- Entreprises bénéficiant d’un accord : 312
+• Entreprises bénéficiant d’un accord : 312
 
- Entreprises bénéficiant d’un engagement : 247
+• Entreprises bénéficiant d’un engagement : 247
 
- Montant des prêts accordés : 556,1 M€
+• Montant des prêts accordés : 556,1 M€
 
- Montant des prêts engagés : 427,5 M€
+• Montant des prêts engagés : 427,5 M€
 
 ### 3.3.3 Axe cohésion (programme 364)
 
 #### Aide VTE Vert
 
- Description : aide financière de 8 000 € versée par Bpifrance pour le compte de l’État pour les 1 000 premiers VTE « verts » afin de permettre le recrutement de jeunes dans des TPE et PME sur des métiers de transformation écologique des modèles économiques
+• Description : aide financière de 8 000 € versée par Bpifrance pour le compte de l’État pour les 1 000 premiers VTE « verts » afin de permettre le recrutement de jeunes dans des TPE et PME sur des métiers de transformation écologique des modèles économiques
 
- Indicateurs :
+• Indicateurs :
 
- Demandes éligibles : 70
+• Demandes éligibles : 70
 
- Aides versées : 9
+• Aides versées : 9
 
- Montant des demandes éligibles : 692 k€
+• Montant des demandes éligibles : 692 k€
 
- Montant des aides versées : 40 k€
+• Montant des aides versées : 40 k€
 
 #### Garantie des prêts étudiants
 
- Description : Garantie sur les prêts octroyés aux étudiants pour financer leur cycle d’études
+• Description : Garantie sur les prêts octroyés aux étudiants pour financer leur cycle d’études
 
- Indicateurs :
+• Indicateurs :
 
- Nombre de prêts : 13 969
+• Nombre de prêts : 13 969
 
- Durée moyenne d’amortissement des crédits : 90 mois
+• Durée moyenne d’amortissement des crédits : 90 mois
 
- Différé moyen d’amortissement : 38 mois
+• Différé moyen d’amortissement : 38 mois
 
- Montant total des prêts : 172,7 M€
+• Montant total des prêts : 172,7 M€
 
- Montant garanti : 120,9 M€
+• Montant garanti : 120,9 M€
 
 #### Prêts d’honneur solidaire
 
- Description : prêt permettant aux créateurs ou repreneurs accompagnés et remplissant certaines conditions d’obtenir un financement pour la constitution de leurs fonds propres
+• Description : prêt permettant aux créateurs ou repreneurs accompagnés et remplissant certaines conditions d’obtenir un financement pour la constitution de leurs fonds propres
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 46 -->
 
- Indicateurs :
+• Indicateurs :
 
- Nombre de prêts accordés : 4924
+• Nombre de prêts accordés : 4924
 
- Montant des prêts accordés : 26,0 M€
+• Montant des prêts accordés : 26,0 M€
 
- Nombre de prêts versés : 4858
+• Nombre de prêts versés : 4858
 
- Montant des prêts versés : 25,7 M€
+• Montant des prêts versés : 25,7 M€
 
- Age moyen des bénéficiaires : 37 ans
+• Age moyen des bénéficiaires : 37 ans
 
 #### Prêt d’honneur création/reprise
 
- Description : prêt permettant au porteur de projet accompagné par un opérateur d’accompagnement, dans le cadre de son projet de création, développement ou reprise d’entreprise, d’obtenir un financement de ses besoins professionnels.
+• Description : prêt permettant au porteur de projet accompagné par un opérateur d’accompagnement, dans le cadre de son projet de création, développement ou reprise d’entreprise, d’obtenir un financement de ses besoins professionnels.
 
- Indicateurs :
+• Indicateurs :
 
- Nombre de prêts versés : 3025
+• Nombre de prêts versés : 3025
 
- Montant des prêts versés : 21,5 M€
+• Montant des prêts versés : 21,5 M€
 
- Age moyen des bénéficiaires : 38 ans
+• Age moyen des bénéficiaires : 38 ans
 
 #### Prêt d’honneur renfort
 
- Description : prêt permettant au représentant légal actionnaire ou à un actionnaire majoritaire d’une entreprise d’en renforcer les fonds propres.
+• Description : prêt permettant au représentant légal actionnaire ou à un actionnaire majoritaire d’une entreprise d’en renforcer les fonds propres.
 
- Indicateurs :
+• Indicateurs :
 
- Nombre de prêts versés : 216
+• Nombre de prêts versés : 216
 
- Montant des prêts versés : 4,4 M€
+• Montant des prêts versés : 4,4 M€
 
- Age moyen des bénéficiaires : 42 ans
+• Age moyen des bénéficiaires : 42 ans
 
 #### Les Prêts garantis par l’État (PGE)
 
@@ -1365,9 +1365,9 @@ Le montant des commissions prélevées pour le compte de l’État en 2021 est d
 
 Les flux financiers intervenus entre l’État et Bpifrance en 2021 peuvent être classés en deux catégories :
 
- Les flux financiers liés aux dotations, servant à financer les activités de Bpifrance : crédits ouverts en loi de finances en autorisations d’engagement et en crédits de paiement, reliquats disponibles constatés sur certains dispositifs, produits financiers issus du placement des dotations reçues de l’État ;
+• Les flux financiers liés aux dotations, servant à financer les activités de Bpifrance : crédits ouverts en loi de finances en autorisations d’engagement et en crédits de paiement, reliquats disponibles constatés sur certains dispositifs, produits financiers issus du placement des dotations reçues de l’État ;
 
- Les flux financiers hors dotation (dividende, commissions de garantie, prêts et remontée à l’État de distribution de fonds d’investissement).
+• Les flux financiers hors dotation (dividende, commissions de garantie, prêts et remontée à l’État de distribution de fonds d’investissement).
 
 ## 4.1 Synthèse des flux financiers liés aux dotations en 2021
 
@@ -1480,9 +1480,9 @@ Bpifrance distingue les fonds de garantie et les fonds de garantie d’intervent
 
 #### Les Fonds de garantie constituent une modalité sui generis de gestion financière, juridique et comptable de la garantie. Ces véhicules ont beaucoup été utilisés au cours des 10 dernières années afin de :
 
- Permettre à Bpifrance de garantir des crédits accordés par les banques de place sur des financements risqués et, partant, de combler des failles de marché (vision activité) ;
+• Permettre à Bpifrance de garantir des crédits accordés par les banques de place sur des financements risqués et, partant, de combler des failles de marché (vision activité) ;
 
- Cantonner le risque potentiel lié à cette activité afin de protéger les fonds propres de la Banque (vision financière et risque).
+• Cantonner le risque potentiel lié à cette activité afin de protéger les fonds propres de la Banque (vision financière et risque).
 
 Parmi les interventions de l’État, la Cour des comptes classe les fonds de garantie parmi la catégorie des fonds sans personnalité juridique.
 
@@ -1500,35 +1500,35 @@ ii) les règles de fonctionnement du Fonds de garantie.
 
 Les règles d’éligibilité précisent les éléments suivants :
 
- La cible du Fonds – c’est-à-dire qui sont les bénéficiaires finaux des financements garantis (en règle générale, ce sont des PME) ;
+• La cible du Fonds – c’est-à-dire qui sont les bénéficiaires finaux des financements garantis (en règle générale, ce sont des PME) ;
 
- Les financements éligibles : prêts court terme/ moyen long terme, crédits-bails, etc. ;
+• Les financements éligibles : prêts court terme/ moyen long terme, crédits-bails, etc. ;
 
- La durée de la garantie : la garantie est accordée pour la durée du financement ;
+• La durée de la garantie : la garantie est accordée pour la durée du financement ;
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 52 -->
 
- La quotité maximum : part du risque supporté par le Fonds de garantie ;
+• La quotité maximum : part du risque supporté par le Fonds de garantie ;
 
- Coût de la garantie : montant acquitté par les organismes financiers bénéficiaires de la garantie.
+• Coût de la garantie : montant acquitté par les organismes financiers bénéficiaires de la garantie.
 
 Les règles de fonctionnement du Fonds de garantie précisent les éléments suivants :
 
- Le montant de dotation - et ses modalités de versement – ainsi que le coefficient multiplicateur : le dotateur verse une somme à laquelle est appliqué un effet de levier pour déterminer la production globale de garantie permise par le Fonds. Le coefficient multiplicateur est calculé par Bpifrance en fonction du risque que représentent les bénéficiaires ciblés et les types de prêts garantis. Cet effet de levier permet de maximiser l’impact des crédits publics dédiés à la Garantie Bpifrance.
+• Le montant de dotation - et ses modalités de versement – ainsi que le coefficient multiplicateur : le dotateur verse une somme à laquelle est appliqué un effet de levier pour déterminer la production globale de garantie permise par le Fonds. Le coefficient multiplicateur est calculé par Bpifrance en fonction du risque que représentent les bénéficiaires ciblés et les types de prêts garantis. Cet effet de levier permet de maximiser l’impact des crédits publics dédiés à la Garantie Bpifrance.
 
- Le schéma comptable du Fonds (débit et crédit) – le fonctionnement comptable des fonds de garantie est exposé ci-après.
+• Le schéma comptable du Fonds (débit et crédit) – le fonctionnement comptable des fonds de garantie est exposé ci-après.
 
- La rémunération de Bpifrance ;
+• La rémunération de Bpifrance ;
 
- Les modalités de mise en jeu de la garantie : ces modalités permettent de définir dans quels cas de figure les banques ont le droit d’être indemnisées ;
+• Les modalités de mise en jeu de la garantie : ces modalités permettent de définir dans quels cas de figure les banques ont le droit d’être indemnisées ;
 
- Les modalités de gestion extinctive du fonds : ce sont les modalités de gestion du fonds quand ce dernier ne produit plus de nouvelles garanties. Elles prévoient notamment le retour à l’État du solde du fonds quand les risques se sont éteints.
+• Les modalités de gestion extinctive du fonds : ce sont les modalités de gestion du fonds quand ce dernier ne produit plus de nouvelles garanties. Elles prévoient notamment le retour à l’État du solde du fonds quand les risques se sont éteints.
 
- Les éléments de reporting (activité, solde comptable du Fonds) dus au dotateur et qui lui permettent de suivre le bon déroulement du dispositif.
+• Les éléments de reporting (activité, solde comptable du Fonds) dus au dotateur et qui lui permettent de suivre le bon déroulement du dispositif.
 
- Les autres dispositions juridiques (confidentialité, protection données personnelles, dénonciation, etc.)
+• Les autres dispositions juridiques (confidentialité, protection données personnelles, dénonciation, etc.)
 
 Les éléments relatifs aux fonds de garantie actifs et bénéficiant de dotations de l’État sont publiés en annexe dans le rapport annuel de Bpifrance et font l’objet d’une revue complète par les commissaires aux comptes.
 
@@ -1537,7 +1537,7 @@ Les éléments relatifs aux fonds de garantie actifs et bénéficiant de dotatio
 <!-- pied-page: 53 -->
 
 <!-- tableau id=p053-t096 pages=53-55 -->
- Annexe 20.1 : Situation comptable des fonds de garantie
+• Annexe 20.1 : Situation comptable des fonds de garantie
 
 | Fonds de garantie 1/3 M€ | Solde des fonds de garantie au 31 décembre 2020 | Dotations 2021 | Remboursements et redéploiements 2021 | Résultats 2021 | Solde des fonds de garantie au 31 décembre 2021 | Contentieux et intérêts à payer | Clients Commissions Perçues d'avance | Actifs comptables des fonds de garantie | Engagements de garantie |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1744,7 +1744,7 @@ Les éléments relatifs aux fonds de garantie actifs et bénéficiant de dotatio
 <!-- pied-page: 59 -->
 
 <!-- tableau id=p059-t096 pages=59 -->
- Annexe 20.2 : Résultats des fonds de garantie
+• Annexe 20.2 : Résultats des fonds de garantie
 
 | Fonds de garantie | Fonds de garantie › Fonds de réserve | Produits financiers et honoraires nets | Participations aux plus-values et récupérations | Commissions | Provisions contentieuses | Charges contentieuses nettes | Provisions Pré-contentieuses | Résultats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,19 +2057,19 @@ Les fonds de garantie peuvent être appréhendés au moyen de deux réalités co
 
 Pour connaître le solde comptable d’un fonds par exemple au 31 décembre de l’année N :
 
- Au solde comptable en N-1, on ajoute :  les dotations reçues au cours de l’année N (montant versé par le dotateur calibré pour distribuer le montant de garantie projeté) ;
+• Au solde comptable en N-1, on ajoute : • les dotations reçues au cours de l’année N (montant versé par le dotateur calibré pour distribuer le montant de garantie projeté) ;
 
- les redéploiements de dotation en provenance d’autres fonds de garantie ;  le résultat du fonds de l’année N – dont on verra la composition ci-après (ce résultat peut être négatif).  on en retranche les remboursements et redéploiements (qui peuvent être des remboursements de dotation au dotateur et des redéploiements de dotation vers d’autres fonds de garantie géré par Bpifrance par exemple).
+• les redéploiements de dotation en provenance d’autres fonds de garantie ; • le résultat du fonds de l’année N – dont on verra la composition ci-après (ce résultat peut être négatif). • on en retranche les remboursements et redéploiements (qui peuvent être des remboursements de dotation au dotateur et des redéploiements de dotation vers d’autres fonds de garantie géré par Bpifrance par exemple).
 
 Les actifs comptables des fonds de garantie correspondent au solde du fonds duquel on retranche :
 
- le montant du contentieux (indemnisations) et des intérêts à payer aux banques (il s’agit des intérêts de trésorerie dus par Bpifrance aux banques pour la période durant laquelle cette dernière procède aux diligences visant le recouvrement de la créance) * ;  le remboursement aux clients des commissions perçues d’avance (par exemple dans le cas d’un remboursement anticipé). Des commissions peuvent également être reversées par les clients, dans ce cas le montant correspondant vient reconstituer l’actif net.
+• le montant du contentieux (indemnisations) et des intérêts à payer aux banques (il s’agit des intérêts de trésorerie dus par Bpifrance aux banques pour la période durant laquelle cette dernière procède aux diligences visant le recouvrement de la créance) * ; • le remboursement aux clients des commissions perçues d’avance (par exemple dans le cas d’un remboursement anticipé). Des commissions peuvent également être reversées par les clients, dans ce cas le montant correspondant vient reconstituer l’actif net.
 
 ### 5.1.3 Résultat du fonds/compte de résultat du fonds
 
 Le résultat annuel du fonds est composé des éléments suivants :
 
- les produits financiers : les dotations reçues pour le fonctionnement du fonds sont placées en majorité sur des comptes gérés à l’Agence France Trésor, une
+• les produits financiers : les dotations reçues pour le fonctionnement du fonds sont placées en majorité sur des comptes gérés à l’Agence France Trésor, une
 
 partie (définie contractuellement avec le dotateur) des produits financiers découlant de ces placements revient au fonds (+) ;
 
@@ -2077,7 +2077,7 @@ partie (définie contractuellement avec le dotateur) des produits financiers dé
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 65 -->
 
- les participations en plus-value (pour les fonds qui garantissent des fonds propres) et récupérations le cas échéant (si la banque a recouvré une partie de la créance après avoir été indemnisée) (+)9 ;  les commissions dues par les banques qui sont le prix acquitté par elles pour bénéficier de la garantie Bpifrance (+) ;  les charges contentieuses et les provisions précontentieuses et contentieuses (-) : la plupart du temps, ces éléments qui correspondent respectivement aux montants payés dans le cadre de l’activité de règlement de la garantie (honoraires d’avocat par exemple) et aux provisions passées quand les créances deviennent douteuses puis quand la garantie est mise en jeu par les banques sont retranchés au résultat du fonds.  Ils peuvent néanmoins s’y ajouter s’il y a une reprise de provisions par exemple.
+• les participations en plus-value (pour les fonds qui garantissent des fonds propres) et récupérations le cas échéant (si la banque a recouvré une partie de la créance après avoir été indemnisée) (+)9 ; • les commissions dues par les banques qui sont le prix acquitté par elles pour bénéficier de la garantie Bpifrance (+) ; • les charges contentieuses et les provisions précontentieuses et contentieuses (-) : la plupart du temps, ces éléments qui correspondent respectivement aux montants payés dans le cadre de l’activité de règlement de la garantie (honoraires d’avocat par exemple) et aux provisions passées quand les créances deviennent douteuses puis quand la garantie est mise en jeu par les banques sont retranchés au résultat du fonds. • Ils peuvent néanmoins s’y ajouter s’il y a une reprise de provisions par exemple.
 
 ## 5.2 Fonds de garantie d’intervention
 
@@ -2099,9 +2099,9 @@ Les FGI sont gérés soit « pour compte de tiers » soit « compte propre ». I
 
 Les éléments relatifs aux fonds de garantie d’intervention actifs et bénéficiant de dotations de l’État sont publiés en annexe dans le rapport annuel de Bpifrance et font l’objet d’une revue complète par les commissaires aux comptes :
 
- Annexe 21.1 : Situation comptable des fonds de garantie d’intervention ;
+• Annexe 21.1 : Situation comptable des fonds de garantie d’intervention ;
 
- Annexe 21.2 : Résultats des fonds de garantie d’intervention ;
+• Annexe 21.2 : Résultats des fonds de garantie d’intervention ;
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
@@ -2111,9 +2111,9 @@ Les ressources nettes des fonds de garantie à l’innovation peuvent être appr
 
 Pour connaître le solde comptable d’un fonds par exemple au 31 décembre de l’année N. Au solde comptable en N-1 :
 
- On ajoute :
+• On ajoute :
 
-o Les dotations reçues au cours de l’année N o Les redéploiements de dotations reçus en provenance d’autres fonds o Le résultat du fonds de l’année N  On retranche :
+o Les dotations reçues au cours de l’année N o Les redéploiements de dotations reçus en provenance d’autres fonds o Le résultat du fonds de l’année N • On retranche :
 
 o Les remboursements et les redéploiements (qui peuvent être des
 
@@ -2121,37 +2121,37 @@ remboursements de dotations au dotateur ou des redéploiements de dotations).
 
 Le tableau en note 21-1 (Situation comptable) reprend ces éléments et constitué en colonne :
 
- le stock des fonds en fin d’exercice précédent  les dotations et des redéploiements de l’année  le résultat de l’année  le stock des fonds en fin d’exercice  les encours des avances récupérables sains  les encours des prêts Innovation sains
+• le stock des fonds en fin d’exercice précédent • les dotations et des redéploiements de l’année • le résultat de l’année • le stock des fonds en fin d’exercice • les encours des avances récupérables sains • les encours des prêts Innovation sains
 
 #### Pour connaitre le résultat d’un fonds de l’année N :
 
- On ajoute :
+• On ajoute :
 
-o Le montant des reprises de provisions o Le montant des remboursements d’indus de subventions o Le montant des remboursements retour meilleures fortunes o Le montant des compléments de redevance o Le montant des pénalités de retard  On retranche :
+o Le montant des reprises de provisions o Le montant des remboursements d’indus de subventions o Le montant des remboursements retour meilleures fortunes o Le montant des compléments de redevance o Le montant des pénalités de retard • On retranche :
 
 o Le montant des subventions o Le montant des dotations aux provisions et des pertes o Le montant des frais, expertises et charges o Le montant des couts financiers (couts de liquidité)
 
 Le tableau en note 21-2 (Résultat) reprend ces éléments et constitué en colonne :
 
- Du montant des subventions  Du montant des provisions et pertes  Du montant des frais et charges diverses
+• Du montant des subventions • Du montant des provisions et pertes • Du montant des frais et charges diverses
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 68 -->
 
- Du montant des charges et produits financiers  Du montant des produits divers
+• Du montant des charges et produits financiers • Du montant des produits divers
 
 Dans les deux tableaux, l’ensemble des dispositifs Innovation gérés dans les comptes de Bpifrance est regroupé en ligne.
 
 #### FGI
 
- Aides à Innovation – ISI (FGI – AI ; FGI-ISI-2009)  PMII – ISI 2008  Transaction Agroécologique  PIA4 AGI (COEF+SUB)  FII AI (COEF+SUB)  DEEP TECH Fonds II (DEEP Tech FII + Bourse French Tech)
+• Aides à Innovation – ISI (FGI – AI ; FGI-ISI-2009) • PMII – ISI 2008 • Transaction Agroécologique • PIA4 AGI (COEF+SUB) • FII AI (COEF+SUB) • DEEP TECH Fonds II (DEEP Tech FII + Bourse French Tech)
 
- OUTRE-MER  FISO (FNI-FISO + FGI – FISO 2)
+• OUTRE-MER • FISO (FNI-FISO + FGI – FISO 2)
 
 #### Fonds Partenaires et Régionaux
 
- FRI2 (conventions régionales)  Aides sur financement partenaires (autres conventions régionales et historiques)
+• FRI2 (conventions régionales) • Aides sur financement partenaires (autres conventions régionales et historiques)
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
@@ -2161,7 +2161,7 @@ Dans les deux tableaux, l’ensemble des dispositifs Innovation gérés dans les
 
 Bpifrance est un établissement de crédit supervisé par la BCE, doté en particulier d’un Comité d’audit10 compétent pour évaluer l’adéquation des revenus avec les coûts supportés par le groupe :
 
- rétrospectivement via les arrêtés de comptes ;  prospectivement, au travers des exercices de budgets et de plans à moyen-terme du groupe.
+• rétrospectivement via les arrêtés de comptes ; • prospectivement, au travers des exercices de budgets et de plans à moyen-terme du groupe.
 
 Le tableau ci-dessous reprend, sur le périmètre des dispositifs confiés par l’État en 2021, la rémunération de Bpifrance au regard de l’ensemble des revenus et des coûts supportés :
 
@@ -2241,27 +2241,27 @@ TOTAL 315 232 -331 -168 -25 -23 -44 -59
 
 Les rémunérations perçues par Bpifrance ont des natures différentes selon les métiers :
 
-#####  Innovation (Financement) :
+##### • Innovation (Financement) :
 
 #### o La rémunération versée par l’État (Aides à l’innovation) est constituée
 
 par des frais de gestion. Les frais de gestion sont facturés par dispositif suivant des modalités prévues dans les conventions signées entre l’État et Bpifrance, à savoir essentiellement en fonction du temps passé par les collaborateurs et des coûts associés pour distribuer et gérer les produits. Les frais de gestion sont prélevés sur les crédits versés par l’État au titre des dispositifs. o Les revenus totaux de Bpifrance pour l’activité d’Innovation (Financement) sont pour l’essentiel constitués de la rémunération versée par l’État (Aides à l’Innovation) ainsi que par les intérêts versés par les entreprises clients dans le cadre de prêts.
 
-#####  Garantie :
+##### • Garantie :
 
 o La rémunération versée par l’État pour l’activité de Garantie est
 
 constituée par :
 
- Prêts garantis par l’État – défraiement par l’État à partir de crédits ouverts en loi de finances 2021 sur le programme 363 « Compétitivité » sur présentation de justificatifs des dépenses engagées ;  Prêts étudiants garantis par l’État – au titre de la gestion du fonds de garantie Prêts étudiants, Bpifrance est rémunéré de la façon suivante :
+▪ Prêts garantis par l’État – défraiement par l’État à partir de crédits ouverts en loi de finances 2021 sur le programme 363 « Compétitivité » sur présentation de justificatifs des dépenses engagées ; ▪ Prêts étudiants garantis par l’État – au titre de la gestion du fonds de garantie Prêts étudiants, Bpifrance est rémunéré de la façon suivante :
 
- à la mise en place, une dotation forfaitaire lors de  la création et à la mise en place du fonds (à partir de crédits au titre de l’enseignement supérieur et de la recherche)  dans le cadre de la gestion récurrente, Bpifrance conserve la moitié des commissions qui sont acquittées et une marge d’intermédiation du fait de la gestion financière de 10% du résultat financier si ce dernier est positif.
+• à la mise en place, une dotation forfaitaire lors de  la création et à la mise en place du fonds (à partir de crédits au titre de l’enseignement supérieur et de la recherche) • dans le cadre de la gestion récurrente, Bpifrance conserve la moitié des commissions qui sont acquittées et une marge d’intermédiation du fait de la gestion financière de 10% du résultat financier si ce dernier est positif.
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 71 -->
 
- Garantie classique - rémunération suivant les modalités prévues
+▪ Garantie classique - rémunération suivant les modalités prévues
 
 dans les conventions avec l’État, à savoir essentiellement par transfert d'une quote-part des commissions perçues par les fonds de garantie. o La différence entre les revenus totaux de Bpifrance et la rémunération
 
@@ -2269,7 +2269,7 @@ versée par l’État provient des commissions de gestion des fonds de garantie 
 
 ##### Accompagnement :
 
- La rémunération versée par l’État consiste en la compensation des coûts non pris en charge par les bénéficiaires pour les programmes d’Accélérateurs. Cette rémunération est versée par l’EPIC Bpifrance chaque année.  L’activité d’Accompagnement, en plus de la rémunération versée par l’État, génère des revenus via la refacturation d’une partie du coût des programmes aux entreprises clientes et aux organisations professionnelles ;
+• La rémunération versée par l’État consiste en la compensation des coûts non pris en charge par les bénéficiaires pour les programmes d’Accélérateurs. Cette rémunération est versée par l’EPIC Bpifrance chaque année. • L’activité d’Accompagnement, en plus de la rémunération versée par l’État, génère des revenus via la refacturation d’une partie du coût des programmes aux entreprises clientes et aux organisations professionnelles ;
 
 Assurance Export : la rémunération est déterminée suivant un plan pluri-annuel validé avec l’État, couvrant les charges supportées et intégrant une marge conditionnée par l’atteinte d’objectifs de déploiement. La rémunération perçue par Bpifrance Assurance Export est financée par le programme 134 « Développement des entreprises et régulations ».
 
@@ -2277,7 +2277,7 @@ Investissement – Gestion de ressources publiques : La rémunération de Bpifra
 
 ##### Création :
 
- Bpifrance n’est que marginalement rémunéré par l’État pour son activité de Création et supporte sur son compte de résultat la quasi-intégralité des coûts.
+• Bpifrance n’est que marginalement rémunéré par l’État pour son activité de Création et supporte sur son compte de résultat la quasi-intégralité des coûts.
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2023 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->

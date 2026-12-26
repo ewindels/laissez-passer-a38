@@ -1936,7 +1936,7 @@ Afin de soutenir les programmes de formation pour les jeunes sortis sans diplôm
 Plus précisément, l’État participe au financement des E2C à hauteur d’un tiers maximum de leur coût de fonctionnement (hors rémunération des stagiaires de la formation professionnelle et investissement). En 2014, comme en 2013, 12 000 places en E2C pourront être cofinancées sur la base d’un coût moyen annuel par place établi à 6 000 €, soit un coût total pour l’État en 2014 de 24 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- tableau id=p060-t692 pages=60 -->
-| Nombre de places cofinancées en E2C en 2014 (1) | Coût unitaire moyen annuel (2) | Coût total (3) = (1) * (2) | Financement État (4) | Crédits prévus en PLF 2014 (3)  (4) |
+| Nombre de places cofinancées en E2C en 2014 (1) | Coût unitaire moyen annuel (2) | Coût total (3) = (1) * (2) | Financement État (4) | Crédits prévus en PLF 2014 (3) × (4) |
 | --- | --- | --- | --- | --- |
 | 12 000 | 6 000€ | 72 M€ | 1/3 du coût total | 24 M€ |
 <!-- /tableau -->
@@ -2003,7 +2003,7 @@ Les PRITH définissent les plans d’actions du service public de l’emploi et 
 Un montant de 6 M€ en autorisations d’engagement et en crédits de paiement.est prévu afin de conforter ces plans et d’en renforcer le pilotage et l’animation territoriale par l’État. La justification est la suivante :
 
 <!-- tableau id=p062-t410 pages=62 -->
-| Coût moyen de fonctionnement (1) | Nombre de PRITH (2) | Crédits prévus au PLF 2014 (1)  (2) |
+| Coût moyen de fonctionnement (1) | Nombre de PRITH (2) | Crédits prévus au PLF 2014 (1) × (2) |
 | --- | --- | --- |
 | 230 770 € | 26 | 7 M€ |
 <!-- /tableau -->
@@ -2047,7 +2047,7 @@ La réforme du secteur, en cours d’élaboration, prévoit d’harmoniser le fi
 Les structures agréées au titre de l’aide sociale bénéficient d’une exonération de la totalité des cotisations patronales de sécurité sociale soit sur une base forfaitaire de 40 % du SMIC, soit sur la rémunération réelle inférieure au SMIC. Les éléments de justification au premier euro des crédits prévus en PLF 2014, en autorisations d’engagement et en crédits de paiement, sont les suivants :
 
 <!-- tableau id=p063-t382 pages=63 -->
-| Équivalent temps plein (ETP) (1) | Coût moyen unitaire (2) | Crédits prévus au PLF 2014 (1)  (2) |
+| Équivalent temps plein (ETP) (1) | Coût moyen unitaire (2) | Crédits prévus au PLF 2014 (1) × (2) |
 | --- | --- | --- |
 | 5 691 | 2 177,59 | 12,39 M€ |
 <!-- /tableau -->
@@ -3586,7 +3586,7 @@ Le salarié contribue au financement du dispositif en renonçant à la différen
 - Coût de la mesure :
 
 <!-- tableau id=p109-t319 pages=109 -->
-| Nombre moyen mensuel de bénéficiaires (1) | Taux moyen journalier * (2) | Coût brut des allocations (3) = (1)  (2) x 365 | Frais de gestion de Pôle emploi (1 %) (4) = (3)  1 % | Coût brut des ASFNE (5) = (3) + (4) |
+| Nombre moyen mensuel de bénéficiaires (1) | Taux moyen journalier * (2) | Coût brut des allocations (3) = (1) × (2) x 365 | Frais de gestion de Pôle emploi (1 %) (4) = (3) × 1 % | Coût brut des ASFNE (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 2 473 | 50€ | 45,1 M€ | 0,45 M€ | 45,55 M€ |
 <!-- /tableau -->
@@ -3613,7 +3613,7 @@ Les CATS ont été mises en place par décret du 9 février 2000. Leurs bénéfi
 <!-- tableau id=p110-t151 pages=110 -->
 La justification des crédits 2014 prévus au titre de ce dispositif, soit 9 M€ en autorisations d’engagement et en crédits de paiement, est la suivante :
 
-| Nombre mensuel moyen de bénéficiaires (1) | Taux moyen journalier * (2) | Coût brut des allocations (3) = (1)  (2) x 365 | Prise en charge des cotisations de retraite complémentaire (4) = 3,05 % x (2) | Crédits prévus en PLF 2014 (5) = (3) + (4) | Dont frais de gestion versé par l’Etat à Pôle emploi (6) = (5) x 1 % |
+| Nombre mensuel moyen de bénéficiaires (1) | Taux moyen journalier * (2) | Coût brut des allocations (3) = (1) × (2) x 365 | Prise en charge des cotisations de retraite complémentaire (4) = 3,05 % x (2) | Crédits prévus en PLF 2014 (5) = (3) + (4) | Dont frais de gestion versé par l’Etat à Pôle emploi (6) = (5) x 1 % |
 | --- | --- | --- | --- | --- | --- |
 | 753 | 31,8€ | 8,74 M€ | 0,27 M€ | 9 M€ | 0,09 M€ |
 <!-- /tableau -->
@@ -3661,7 +3661,7 @@ La dotation globale de restructuration permet de prévenir les conséquences soc
 Les crédits prévus en PLF 2014 pour ces deux mesures s’élèvent à 31,5 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises. L’allocation temporaire dégressive favorise le reclassement extérieur d’un salarié qui accepte un emploi dont la rémunération est inférieure à son salaire antérieur, au moyen d’une compensation différentielle dégressive octroyée sur deux ans.
 
 <!-- tableau id=p111-t537 pages=111 -->
-| Nombre moyen de bénéficiaires (1) | Coût moyen annuel par adhérent (2) | Coût brut des allocations (3) = (1)  (2) | Participation des entreprises (fonds de concours) (4) | Crédits prévus en PLF 2014 (5) = (3) - (4) |
+| Nombre moyen de bénéficiaires (1) | Coût moyen annuel par adhérent (2) | Coût brut des allocations (3) = (1) × (2) | Participation des entreprises (fonds de concours) (4) | Crédits prévus en PLF 2014 (5) = (3) - (4) |
 | --- | --- | --- | --- | --- |
 | 4 018 | 3 000€ | 12,05 M€ | 1,05 M€ | 11 M€ |
 <!-- /tableau -->
@@ -3863,7 +3863,7 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises. ● Le 
 Le PACTE a été créé par l’ordonnance n° 2005-901 du 2 août 2005 relative aux conditions d'âge dans la fonction publique et instituant un nouveau parcours d'accès aux carrières de la fonction publique territoriale, de la fonction publique hospitalière et de la fonction publique de l'État.
 
 <!-- tableau id=p117-t642 pages=117 -->
-| Traitement minimum de la fonction publique (indice majoré 309) (1) | Rémunération ( % du traitement minimum de la fonction publique) (2) | Taux moyen d’exonération (3) | Coût mensuel moyen (4) = (1)  (2)  (3) | Nombre moyen mensuel de bénéficiaires (5) | Crédits prévus au PLF 2014 (4)  (5)  12 |
+| Traitement minimum de la fonction publique (indice majoré 309) (1) | Rémunération ( % du traitement minimum de la fonction publique) (2) | Taux moyen d’exonération (3) | Coût mensuel moyen (4) = (1) × (2) × (3) | Nombre moyen mensuel de bénéficiaires (5) | Crédits prévus au PLF 2014 (4) × (5) × 12 |
 | --- | --- | --- | --- | --- | --- |
 | 1 430.76 | 62,5 % | 28 % | 250,38€ | 31 | 0,09 M€ |
 <!-- /tableau -->

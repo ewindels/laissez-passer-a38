@@ -96,7 +96,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Par une lettre datée du 20 janvier 2025, le Premier ministre a confié à la Cour des comptes une mission sur la situation financière du système de retraites et ses perspectives à court, moyen et long termes. En application des dispositions de l’article L. 132-7 du code des juridictions financières, la Cour a transmis le présent rapport le 20 février 2025 au Premier ministre, qui en a autorisé la publication.
 
@@ -112,13 +112,13 @@ l’ensemble du système de retraites (régimes de base et complémentaires, ré
 
 L’instruction a mobilisé les première, cinquième et sixième chambres de la Cour. L’équipe de contrôle était constituée d’un rapporteur général, M. Fourrier, conseiller maître, appuyé par MM. Guégano et Brouillet, conseillers maîtres, M. Sapène, conseiller référendaire, MM. Chevrier, Dalmais et Le Ru, conseillers référendaires en service extraordinaire et M. Maybon, auditeur, rapporteurs. Mme Lignot-Leloup, conseillère maître, en a assuré le contre-rapport.
 
-
+⁂
 
 Le projet de rapport a été délibéré le 14 février 2025 par une formation interchambres présidée par M. Moscovici, Premier président, et composée de Mmes Camby et Thibault et M. Lejeune, présidentes et président de chambre, MM. Machard, Fulachier, Giannesini et Mmes Soussia, Régis, Lignot-Leloup et de Coincy, conseillères et conseillers maîtres, présidentes et présidents de section.
 
 Il a ensuite été examiné et approuvé le 18 février 2025 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général, M. Charpy, Mme Camby, M. Meddah, Mme Mercereau, M. Lejeune et Mme Thibault, présidentes et présidents de chambre de la Cour, MM. Strassel et Roux, Mmes Mouysset, Daussin-Charpantier et Daam, présidentes et présidents de chambre régionale des comptes, présidents de chambre, et Mme Hamayon, Procureure générale, entendue en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

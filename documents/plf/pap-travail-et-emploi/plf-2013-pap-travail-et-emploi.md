@@ -1348,7 +1348,7 @@ La subvention d’équilibre prévue en PLF 2013 pour le fonds de solidarité s�
 | --- | --- |
 | Effectifs (1) | 379 283 |
 | Taux journalier moyen prévisionnel 2013 (2) | 15,24 € |
-| Montants des allocations (A) = (1)  (2)  365 jours | 2 109,79 M€ |
+| Montants des allocations (A) = (1) × (2) × 365 jours | 2 109,79 M€ |
 <!-- /tableau -->
 
 L’ASS est versée aux allocataires de l'ARE arrivés en fin de droits et sous réserve de certaines conditions (durée d'activité salariée, ressources, etc.). Le montant de l'ASS est revalorisé chaque année en fonction de l’évolution des prix depuis la loi de lutte contre les exclusions de 1998. Le maintien du chômage à un haut niveau pèse sur cette dépense qui demeure évaluée au-dessus de 2 milliards d’euros. Les demandeurs d’emploi indemnisés ne basculent dans un dispositif de solidarité qu’après avoir épuisé leurs droits à l’assurance chômage. L’effectif prévisionnel de bénéficiaires de l’ASS est de l’ordre de 380 000 pour 2013. ● (B) Allocation équivalent retraite (AER)
@@ -1361,7 +1361,7 @@ L’ASS est versée aux allocataires de l'ARE arrivés en fin de droits et sous 
 | --- | --- |
 | Effectifs (1) | 10 754 |
 | Taux moyen journalier prévisionnel 2013 (2) | 32,87 € |
-| Montants des allocations (B) = (1)  (2)  365 jours | 129 M€ |
+| Montants des allocations (B) = (1) × (2) × 365 jours | 129 M€ |
 <!-- /tableau -->
 
 La loi de finances pour 2002 a institué, sous conditions de ressources, l'allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d'emploi qui ne peuvent percevoir leur pension de retraite, faute d'avoir 60 ans, alors qu'ils ont validé 160 trimestres au titre de l'assurance vieillesse. Réactivé pendant le plan de relance de l’économie (2009 et 2010), ce dispositif n’est financé par le Fonds de solidarité que pour les cohortes antérieures au 31 décembre 2008. L’extinction de ces anciennes cohortes entraîne ainsi une réduction des crédits prévus à hauteur de 129 M€ en 2013 par rapport à une dépense attendue pour 2012 autour de 200 M€. ● (C) AFF
@@ -1371,7 +1371,7 @@ La loi de finances pour 2002 a institué, sous conditions de ressources, l'alloc
 | --- | --- |
 | Effectifs (1) | 1 288 |
 | Taux moyen journalier prévisionnel 2013 (2) | 21 € |
-| Montant des allocations (C) = (1)  (2) x 365 jours | 10 M€ |
+| Montant des allocations (C) = (1) × (2) x 365 jours | 10 M€ |
 <!-- /tableau -->
 
 L’allocation de fin de formation, créée en 2001, permet aux demandeurs d’emploi indemnisés par le régime d’assurance chômage qui ont épuisé leurs droits et qui suivent une action de formation prescrite dans le cadre de leur PPAE, de continuer à percevoir une allocation, d’un montant identique à celui de leur allocation d’assurance chômage. Depuis 2006, l’AFF est uniquement attribuée aux demandeurs d’emploi qui entreprennent une action de formation qualifiante permettant d’accéder à un emploi pour lequel sont identifiées des difficultés de recrutement au niveau régional. Là encore, après une réactivation de ce dispositif pendant le plan de relance de l’économie (2009 et 2010) sous forme d’AFDEF, ce dispositif n’est financé par le fonds de solidarité que pour les cohortes antérieures au 31 décembre 2008. L’extinction de ces anciennes cohortes entraîne une réduction des crédits : un montant de 10 M€ est ainsi prévu en 2013, par rapport à une dépense attendue pour 2012 autour de 12 M€. ● (D) ASS – ACCRE
@@ -1381,7 +1381,7 @@ L’allocation de fin de formation, créée en 2001, permet aux demandeurs d’e
 | --- | --- |
 | Taux journalier moyen prévisionnel 2013 (1) | 15,87 € |
 | Effectifs (2) | 7 249 |
-| Montant des allocations (D) = (1)  (2) x 365 | 42 M€ |
+| Montant des allocations (D) = (1) × (2) x 365 | 42 M€ |
 <!-- /tableau -->
 
 L’ASS - ACCRE permet aux bénéficiaires de l'ASS créateurs ou repreneurs d'entreprise bénéficiaires du dispositif ACCRE de continuer à percevoir leur allocation pendant une période de 12 mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois). Environ 7 250 personnes pourraient bénéficier de cette mesure en 2013, pour un coût de 42 M€. ● (E) Intéressement ASS
@@ -1406,11 +1406,11 @@ Les primes forfaitaires mensuelles d’intéressement à la reprise d’activit�
 | dont, allocations de professionnalisation et de solidarité (APS) : |  |
 | › Taux journalier moyen prévisionnel 2013 (1) | 36 € |
 | › Stock moyen mensuel (2) | 77 |
-| › Montant des allocations (3) = (1)  (2) x 365 | 1 M€ |
+| › Montant des allocations (3) = (1) × (2) x 365 | 1 M€ |
 | › dont, allocation de fin de droit (AFD) : |  |
 | › Taux journalier moyen prévisionnel 2013 (4) | 30 € |
 | › Stock moyen mensuel (5) | 548 |
-| Montant des allocations (6) = (4)  (5) x 365 | 6 M€ |
+| Montant des allocations (6) = (4) × (5) x 365 | 6 M€ |
 <!-- /tableau -->
 
 Depuis le 1er avril 2007, en application des dispositions de l’article L. 5424-21 du code du travail, le Fonds de solidarité gère l’allocation de professionnalisation et de solidarité (APS) et l’allocation de fin de droits (AFD) versée depuis le 1er janvier 2009. Ce dispositif d’indemnisation des intermittents du spectacle comprend donc en 2013 :
@@ -1428,7 +1428,7 @@ AFDEF
 | --- | --- |
 | Effectifs (1) | 4 900 |
 | Taux moyen journalier prévisionnel 2013 (2) | 30 € |
-| Montant des allocations (C) = (1)  (2) x 365 jours | 54 M€ |
+| Montant des allocations (C) = (1) × (2) x 365 jours | 54 M€ |
 <!-- /tableau -->
 
 ### AFDEF
@@ -1469,7 +1469,7 @@ Cette dépense constitue un transfert aux ménages.
 | --- | --- |
 | Effectif moyen mensuel (1) | 10 000 |
 | Taux moyen mensuel prévisionnel 2013 (2) | 915 € |
-| Montant des allocations (C) = (1)  (2) x 12 mois | 110 M€ |
+| Montant des allocations (C) = (1) × (2) x 12 mois | 110 M€ |
 <!-- /tableau -->
 
 L’AER a été rétablie (les restes à payer des cohortes antérieures à cette réactivation sont financés par le fonds de solidarité cf. supra) à titre exceptionnel en 2009, puis en 2010, afin de tenir compte des difficultés économiques subies par de nombreux demandeurs d’emploi ayant validé tous leurs trimestres au titre de l'assurance vieillesse mais ne pouvant percevoir leur pension de retraite, faute d'avoir 60 ans. Le besoin de financement permettant de couvrir le coût du stock des entrées réalisées entre 2009 et 2010 (dans le cadre du plan de relance de l’économie) est estimé pour 2013 à 110 M€ en AE = CP. L’ATS a, pour sa part, été mise en place en 2011 pour les demandeurs d’emploi nés entre le 1er juillet 1951 et le 31 décembre 1953 remplissant les conditions suivantes :
@@ -1496,7 +1496,7 @@ L’allocation temporaire d’attente (ATA) permet de procurer un revenu de subs
 | --- | --- |
 | Effectifs (1) | 8 530 |
 | Taux journalier prévisionnel 2013 (2) | 11,3 € |
-| Montants des allocations (3) = (1)  (2)  365 jours | 35,2 M€ |
+| Montants des allocations (3) = (1) × (2) × 365 jours | 35,2 M€ |
 | Frais de gestion (4%) (4) = (3) x 4 % | 1,4 M€ |
 | Coût total ATA (5) = (3) + (4) | 36,6 M€ |
 <!-- /tableau -->
@@ -1590,7 +1590,7 @@ Le montant des crédits prévus s’élève à 30 M€ en AE et en CP. Il concer
 Le marché notifié en 2009 à l’AFPA (titulaire du marché) a pris fin en 2012. Le pouvoir adjudicateur a relancé une nouvelle consultation pour pérenniser la fourniture de prestations de formation au profit des bénéficiaires ciblés (personnes sous main de justice, militaires en reconversion dans le cadre des dispositions du code de la défense, ultramarins, expatriés). Chaque catégorie est allotie. Ce marché, à bons de commandes, assure la sécurisation de parcours de formation professionnelle pré-qualifiante et certifiante. Il comprend des prestations de formation débouchant sur l’obtention d’un titre professionnel et de remise à niveau générale, d’accompagnement psychopédagogique, de suivi personnalisé, de gestion administrative des stagiaires et prévoit des prestations d’hébergement et de restauration. Une dotation de 30 M€ en AE et CP est prévue pour financer le marché public en 2013. Elle représente, pour une année et pour l’ensemble des publics concernés, le coût des parcours y compris les dépenses liées à l’hébergement et à la restauration. La justification est la suivante :
 
 <!-- tableau id=p046-t628 pages=46 -->
-| Coût unitaire moyen d’un bon de commande trimestriel (1) | Coût année pleine (2) = (1) x 4 | Nombre de lots (3) | Crédits prévus en PLF 2013 (2)  (3) |
+| Coût unitaire moyen d’un bon de commande trimestriel (1) | Coût année pleine (2) = (1) x 4 | Nombre de lots (3) | Crédits prévus en PLF 2013 (2) × (3) |
 | --- | --- | --- | --- |
 | 0,94 M€ | 3,76 M€ | 8 | 30 M€ |
 <!-- /tableau -->
@@ -1972,7 +1972,7 @@ Afin de soutenir les programmes de formation pour les jeunes sortis sans diplôm
 Plus précisément, l’État participe au financement des E2C à hauteur d’un tiers maximum de leur coût de fonctionnement (hors rémunération des stagiaires de la formation professionnelle et investissement). En 2013, comme en 2012, 12 000 places en E2C pourront être cofinancées sur la base d’un coût moyen annuel par place établi à 6 000 €, soit un coût total pour l’État en 2013 de 24 M€ en AE et CP.
 
 <!-- tableau id=p056-t573 pages=56 -->
-| Nombre de places cofinancées en E2C en 2013 (1) | Coût unitaire moyen annuel (2) | Coût total (3) = (1) * (2) | Financement État (4) | Crédits prévus en PLF 2013 (3)  (4) |
+| Nombre de places cofinancées en E2C en 2013 (1) | Coût unitaire moyen annuel (2) | Coût total (3) = (1) * (2) | Financement État (4) | Crédits prévus en PLF 2013 (3) × (4) |
 | --- | --- | --- | --- | --- |
 | 12 000 | 6 000 € | 72 M€ | 1/3 du coût total | 24 M€ |
 <!-- /tableau -->
@@ -2028,7 +2028,7 @@ Les PRITH définissent les plans d’actions du service public de l’emploi et 
 <!-- tableau id=p057-t748 pages=57 -->
 Un montant de 6 M€ en AE et en CP est prévu, comme en 2012, afin de conforter ces plans et d’en renforcer le pilotage et l’animation territoriale par l’État. La justification est la suivante :
 
-| Coût moyen de fonctionnement (1) | Nombre de PRITH (2) | Crédits prévus au PLF 2013 (1)  (2) |
+| Coût moyen de fonctionnement (1) | Nombre de PRITH (2) | Crédits prévus au PLF 2013 (1) × (2) |
 | --- | --- | --- |
 | 230 770 € | 26 | 6 M€ |
 <!-- /tableau -->
@@ -2068,7 +2068,7 @@ Les entreprises d’insertion bénéficient d’une aide au poste (article R. 51
 | --- | --- | --- | --- |
 | Nombres de postes subventionnés (1) | 14 500 | 483 | - |
 | Coût unitaire annuel en € (2) | 9 681 | 51 000 | - |
-| Coût brut en M€ (3) = (1)  (2) | 140,4 | 24,6 | 165 |
+| Coût brut en M€ (3) = (1) × (2) | 140,4 | 24,6 | 165 |
 | Cofinancement Fonds social européen et régions (4) | - 25 |  | - 25 |
 | Crédits prévus en PLF 2013 (M€) (3) + (4) en M€ | 115,4 | 24,6 | 140 |
 <!-- /tableau -->
@@ -2105,7 +2105,7 @@ Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide es
 Les structures agréées au titre de l’aide sociale bénéficient d’une exonération de la totalité des cotisations patronales de sécurité sociale soit sur une base forfaitaire de 40 % du SMIC, soit sur la rémunération réelle inférieure au SMIC. Les éléments de justification au premier euro des crédits prévus en PLF 2013, en AE et en CP sont les suivants :
 
 <!-- tableau id=p059-t562 pages=59 -->
-| Équivalent temps plein (ETP) (1) | Coût moyen unitaire (2) | Crédits prévus au PLF 2013 (1)  (2) |
+| Équivalent temps plein (ETP) (1) | Coût moyen unitaire (2) | Crédits prévus au PLF 2013 (1) × (2) |
 | --- | --- | --- |
 | 4 730 | 2 177,59 | 10,30 M€ |
 <!-- /tableau -->
@@ -3376,7 +3376,7 @@ Versée par l’Unedic, l’allocation est perçue par le préretraité tant qu�
 - Coût de la mesure :
 
 <!-- tableau id=p100-t328 pages=100 -->
-| Nombre moyen mensuel de bénéficiaires (1) | Allocation moyenne mensuelle * (2) | Coût brut des allocations (3) = (1)  (2) x 12 | Frais de gestion de Pôle emploi (1%) (4) = (3)  1% | Coût brut des ASFNE (5) = (3) + (4) |
+| Nombre moyen mensuel de bénéficiaires (1) | Allocation moyenne mensuelle * (2) | Coût brut des allocations (3) = (1) × (2) x 12 | Frais de gestion de Pôle emploi (1%) (4) = (3) × 1% | Coût brut des ASFNE (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 3 258 | 1 470 € | 57,48 M€ | 0,57 M€ | 58,05 M€ |
 
@@ -3399,7 +3399,7 @@ Les CATS ont été mises en place par décret du 9 février 2000. Leurs bénéfi
 <!-- entete-page: PLF 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 101 -->
 
 <!-- tableau id=p101-t126 pages=101 -->
-| Nombre mensuel moyen de bénéficiaires (1) | Salaire mensuel moyen de référence (2) | Allocation mensuelle moyenne (3) = 65%  (2) | Participation de l’Etat (4) = 46,8%  (3) | Coût brut des allocations (5) = (1)  (4)  12 | Prise en charge des cotisations de retraite complémentaire (6) = 3,05%  (1) x (2) x 12 | Crédits prévus en PLF 2013 (7) = (5) + (6) |
+| Nombre mensuel moyen de bénéficiaires (1) | Salaire mensuel moyen de référence (2) | Allocation mensuelle moyenne (3) = 65% × (2) | Participation de l’Etat (4) = 46,8% × (3) | Coût brut des allocations (5) = (1) × (4) × 12 | Prise en charge des cotisations de retraite complémentaire (6) = 3,05% × (1) x (2) x 12 | Crédits prévus en PLF 2013 (7) = (5) + (6) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 698 | 2 558,27 € | 1 662,88 € | 778,23 € | 15,86 M€ | 1,59 M€ | 17,45 M€ |
 <!-- /tableau -->
@@ -3445,7 +3445,7 @@ La dotation globale de restructuration permet de prévenir les conséquences soc
 Les crédits prévus en PLF 2013 pour ces deux mesures s’élèvent à 31,5 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux ménages et aux entreprises. L’allocation temporaire dégressive favorise le reclassement extérieur d’un salarié qui accepte un emploi dont la rémunération est inférieure à son salaire antérieur, au moyen d’une compensation différentielle dégressive octroyée sur deux ans.
 
 <!-- tableau id=p102-t636 pages=102 -->
-| Nombre moyen de bénéficiaires (1) | Coût moyen annuel par adhérent (2) | Coût brut des allocations (3) = (1)  (2) | Participation des entreprises (fonds de concours) (4) | Crédits prévus en PLF 2012 (5) = (3) - (4) |
+| Nombre moyen de bénéficiaires (1) | Coût moyen annuel par adhérent (2) | Coût brut des allocations (3) = (1) × (2) | Participation des entreprises (fonds de concours) (4) | Crédits prévus en PLF 2012 (5) = (3) - (4) |
 | --- | --- | --- | --- | --- |
 | 3 850 | 3 000 € | 11,55 M€ | 0,55 M€ | 11 M€ |
 <!-- /tableau -->
@@ -3683,7 +3683,7 @@ A ce titre le PLF 2013, prévoit 1,61 M€ en autorisation d’engagement et en 
 <!-- tableau id=p109-t126 pages=109 -->
 EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 
-| Année d’entrée | Nombre d’entrées * (1) | Nombre d’entrées intégrant un taux de rupture de 35 % (2) = (1)  65 % | Mois pris en charge en 2013 (3) | Nombre moyen mensuel de bénéficiaires (4) = (2)  (3) / 12 |
+| Année d’entrée | Nombre d’entrées * (1) | Nombre d’entrées intégrant un taux de rupture de 35 % (2) = (1) × 65 % | Mois pris en charge en 2013 (3) | Nombre moyen mensuel de bénéficiaires (4) = (2) × (3) / 12 |
 | --- | --- | --- | --- | --- |
 | 2011 | 3 429 | 2 229 | 3,00 | 557 |
 | 2012 | 3 298 | 2 144 | 7,02 | 1 254 |
@@ -3695,7 +3695,7 @@ EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 <!-- tableau id=p109-t237 pages=109 -->
 COÛT
 
-| SMIC horaire pour 2012 (5) | Temps de travail mensuel forfaitaire (6) | Rémunération moyenne (en % du SMIC) (7) | Taux moyen d'exonération (8) | Coût mensuel moyen par bénéficiaire (9) = (5)  (6)  (7)  (8) | Crédits prévus en PLF 2013 (10) = (4)  (9)  12 |
+| SMIC horaire pour 2012 (5) | Temps de travail mensuel forfaitaire (6) | Rémunération moyenne (en % du SMIC) (7) | Taux moyen d'exonération (8) | Coût mensuel moyen par bénéficiaire (9) = (5) × (6) × (7) × (8) | Crédits prévus en PLF 2013 (10) = (4) × (9) × 12 |
 | --- | --- | --- | --- | --- | --- |
 | 9,40 € | 151,67 heures | 100% | 28 % | 399,20 € | 13 M€ |
 <!-- /tableau -->
@@ -3705,7 +3705,7 @@ Au total, les crédits prévus pour les contrats de professionnalisation s’él
 Le PACTE a été créé par l’ordonnance n° 2005-901 du 2 août 2005 relative aux conditions d'âge dans la fonction publique et instituant un nouveau parcours d'accès aux carrières de la fonction publique territoriale, de la fonction publique hospitalière et de la fonction publique de l'État.
 
 <!-- tableau id=p109-t440 pages=109 -->
-| Traitement minimum de la fonction publique (indice majoré 294) (1) | Rémunération (% du traitement minimum de la fonction publique) (2) | Taux moyen d’exonération (3) | Coût mensuel moyen (4) = (1)  (2)  (3) | Nombre moyen mensuel de bénéficiaires (5) | Crédits prévus au PLF 2013 (4)  (5)  12 |
+| Traitement minimum de la fonction publique (indice majoré 294) (1) | Rémunération (% du traitement minimum de la fonction publique) (2) | Taux moyen d’exonération (3) | Coût mensuel moyen (4) = (1) × (2) × (3) | Nombre moyen mensuel de bénéficiaires (5) | Crédits prévus au PLF 2013 (4) × (5) × 12 |
 | --- | --- | --- | --- | --- | --- |
 | 1 426.13 | 62,5 % | 28 % | 249,57 € | 179 | 0,53 M€ |
 <!-- /tableau -->
@@ -3893,7 +3893,7 @@ Cette exonération créée par la loi du 27 janvier 1993 couvre la moitié des c
 Un dispositif « zéro charge » pour l’embauche des jeunes dans les très petites entreprises a été mis en place pour 6 mois en janvier 2012. Les entreprises de moins de 10 salariés qui ont embauché au cours de cette période un jeune pour un CDI ou un CDD de plus d’un mois sont exonérées de charges patronales pendant un an. Les crédits prévus en 2013 s’élèvent à 38,50 M€ en autorisations d’engagement et en crédits de paiement. Une partie de cette enveloppe s’impute sur les crédits de fonctionnement, à hauteur de 0,6 M€, correspondant aux frais de gestion versés à Pôle emploi, opérateur gestionnaire de la mesure. Les dépenses d’intervention s’établissent par conséquent à 37,89 M€ en autorisations d’engagement et en crédits de paiement. La justification est la suivante :
 
 <!-- tableau id=p114-t468 pages=114 -->
-| Coût unitaire (1) | Nombre estimatif d’aides pour 2013 (2) | Crédits prévus en PLF 2013 (1)  (2) |
+| Coût unitaire (1) | Nombre estimatif d’aides pour 2013 (2) | Crédits prévus en PLF 2013 (1) × (2) |
 | --- | --- | --- |
 | 1 434€ | 26 424 | 37,89 M€ |
 <!-- /tableau -->

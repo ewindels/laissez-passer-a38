@@ -994,7 +994,7 @@ Revue en 2018, la maquette de performance du programme 149 n’évolue pas en 20
 
 Les indicateurs mis en place conduisent à un taux de couverture du budget variables selon les programmes :
 
- 29 % pour le programme 149 ;  77 % pour le programme 206 ;  82 % pour le programme 215.
+− 29 % pour le programme 149 ; − 77 % pour le programme 206 ; − 82 % pour le programme 215.
 
 ##### 3.6.1 Évolution des principaux indicateurs de performance du programme 149
 
@@ -1024,15 +1024,15 @@ Enfin, malgré une cible fixée de manière prudentielle à 55 % (contre 49% ré
 
 # ANNEXES
 
- Annexe 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+− Annexe 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
- Annexe 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+− Annexe 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
- Annexe 3 : Taxes affectées relevant des politiques publiques financées par la mission – 2019 et 2020
+− Annexe 3 : Taxes affectées relevant des politiques publiques financées par la mission – 2019 et 2020
 
- Annexe 4 : Actions financées entre 2018 et 2021 par la mission AAFAR dans le cadre du grand plan d’investissement
+− Annexe 4 : Actions financées entre 2018 et 2021 par la mission AAFAR dans le cadre du grand plan d’investissement
 
- Annexe 5 : Volet « Transition agricole » du plan de relance
+− Annexe 5 : Volet « Transition agricole » du plan de relance
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->

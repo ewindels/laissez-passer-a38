@@ -183,15 +183,15 @@ Il est également consulté par le Conseil avant l’adoption de la décision re
 
 En pratique, le Parlement européen est particulièrement attentif à la défense de ses priorités dans l’élaboration du CFP. Ainsi, l’accord sur le CFP 2014-2020 conclu par les présidents du Parlement, du Conseil et de la Commission, a été obtenu à l’issue d’une série intense de négociations qui lui ont notamment permis d’obtenir les éléments suivants:
 
- une flexibilité accrue pour les engagements et les paiements entre les rubriques et les exercices pour permettre de maximiser la mobilisation des plafonds  prévus pour la période 2014-2020 ;
+• une flexibilité accrue pour les engagements et les paiements entre les rubriques et les exercices pour permettre de maximiser la mobilisation des plafonds  prévus pour la période 2014-2020 ;
 
- une clause de révision obligatoire à mi-parcours des besoins budgétaires durant la période du CFP, impliquant le Parlement nouvellement élu, ainsi qu’une entente claire sur des modalités et un calendrier viables pour la mise en place d’un véritable système de ressources propres pour l’Union ;
+• une clause de révision obligatoire à mi-parcours des besoins budgétaires durant la période du CFP, impliquant le Parlement nouvellement élu, ainsi qu’une entente claire sur des modalités et un calendrier viables pour la mise en place d’un véritable système de ressources propres pour l’Union ;
 
- un renforcement des crédits dédiés au chômage des jeunes et à la recherche en début de cadre (2014-2015) afin d’apporter une réponse rapide à la crise (sans toutefois revenir sur l’allocation globale prévue sur 2014-2020 pour ces politiques);
+• un renforcement des crédits dédiés au chômage des jeunes et à la recherche en début de cadre (2014-2015) afin d’apporter une réponse rapide à la crise (sans toutefois revenir sur l’allocation globale prévue sur 2014-2020 pour ces politiques);
 
- une flexibilité accrue afin de pouvoir apporter une aide en cas de catastrophe majeure, par l’intermédiaire du fonds de solidarité ;
+• une flexibilité accrue afin de pouvoir apporter une aide en cas de catastrophe majeure, par l’intermédiaire du fonds de solidarité ;
 
- un cloisonnement des fonds alloués aux grands projets tels qu’ITER, Galileo et Copernicus, afin de protéger les autres programmes en cas de dépassement des coûts.
+• un cloisonnement des fonds alloués aux grands projets tels qu’ITER, Galileo et Copernicus, afin de protéger les autres programmes en cas de dépassement des coûts.
 
 Les priorités défendues par le Parlement européen pour le CFP 2021-2027
 
@@ -202,13 +202,13 @@ https://www.consilium.europa.eu/media/45125/210720-euco-final-conclusions-fr.pdf
 <!-- p. 10 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 8 -->
 
- l’augmentation du budget de certains programmes, notamment pour les programmes en faveur de la recherche, de l’environnement, de la jeunesse (Erasmus +) et de la santé ;
+• l’augmentation du budget de certains programmes, notamment pour les programmes en faveur de la recherche, de l’environnement, de la jeunesse (Erasmus +) et de la santé ;
 
- l’engagement sur une révision du système de ressources propres de l’UE, en vue de l’intégration de nouvelles ressources propres (ETS, mécanisme d’ajustement carbone, taxe numérique, taxe sur les transactions financières…) ;
+• l’engagement sur une révision du système de ressources propres de l’UE, en vue de l’intégration de nouvelles ressources propres (ETS, mécanisme d’ajustement carbone, taxe numérique, taxe sur les transactions financières…) ;
 
- le renforcement, au profit du Parlement, de la gouvernance des recettes affectées externes, notamment dans le cadre de la mise en œuvre du plan de relance Next Generation EU ;
+• le renforcement, au profit du Parlement, de la gouvernance des recettes affectées externes, notamment dans le cadre de la mise en œuvre du plan de relance Next Generation EU ;
 
- l’adoption d’un règlement sur la conditionnalité en matière d’État de droit.
+• l’adoption d’un règlement sur la conditionnalité en matière d’État de droit.
 
 L’accord final adopté par les chefs d’États et de gouvernements le 21 juillet 2020 prévoit en outre un objectif transversal de 30 % des dépenses du CFP 2021-2027 et du plan de relance Next Generation EU dédiés à des actions en faveur du climat. (cf. détails infra) Encadré n° 2 : Focus sur l’impact environnemental du budget de l’UE
 
@@ -1301,14 +1301,14 @@ On constate que les taux de retour de la France au titre du programme Horizon 20
 
 Il convient de souligner que la sous-rubrique est sensible à certains biais méthodologiques inhérents à la comptabilisation des retours :
 
- les dépenses - et donc les retours associés - de la plupart des programmes inclus dans cette sous-rubrique ont une dimension pluriannuelle forte : un même engagement peut donner lieu à plusieurs paiements, répartis sur plusieurs années. Le taux de retour, apprécié annuellement, est ainsi susceptible de varier de façon importante du seul fait des dynamiques individuelles de projets ayant déjà donné lieu à des engagements les années précédentes ;
+▪ les dépenses - et donc les retours associés - de la plupart des programmes inclus dans cette sous-rubrique ont une dimension pluriannuelle forte : un même engagement peut donner lieu à plusieurs paiements, répartis sur plusieurs années. Le taux de retour, apprécié annuellement, est ainsi susceptible de varier de façon importante du seul fait des dynamiques individuelles de projets ayant déjà donné lieu à des engagements les années précédentes ;
 
- certains projets financés au titre d’Horizon 2020 ou d’Euratom ont pour objectif de redistribuer les financements versés par la Commission à des bénéficiaires finaux dans toute l’Europe, toutefois le retour est comptabilisé comme bénéficiant uniquement au pays de résidence de l’entité gestionnaire du projet ;
+▪ certains projets financés au titre d’Horizon 2020 ou d’Euratom ont pour objectif de redistribuer les financements versés par la Commission à des bénéficiaires finaux dans toute l’Europe, toutefois le retour est comptabilisé comme bénéficiant uniquement au pays de résidence de l’entité gestionnaire du projet ;
 
 <!-- p. 48 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 46 -->
 
- les trois programmes relatifs aux grands projets d’infrastructures sont également particulièrement sujets à ce biais de comptabilisation des retours auprès du pays de résidence de l’entité gestionnaire du programme. Ainsi, la France accueille le siège de l’Agence spatiale européenne, qui met en œuvre une part importante des programmes Galileo et Copernicus, ce qui se traduit par des taux de retour très importants pour ces programmes, qui toutefois ne bénéficient in fine pas seulement à la France.
+▪ les trois programmes relatifs aux grands projets d’infrastructures sont également particulièrement sujets à ce biais de comptabilisation des retours auprès du pays de résidence de l’entité gestionnaire du programme. Ainsi, la France accueille le siège de l’Agence spatiale européenne, qui met en œuvre une part importante des programmes Galileo et Copernicus, ce qui se traduit par des taux de retour très importants pour ces programmes, qui toutefois ne bénéficient in fine pas seulement à la France.
 
 #### 2.1.2.2. Les retours français au titre de la politique de cohésion
 
@@ -2458,7 +2458,7 @@ Selon l’accord des Chefs d’États et de gouvernements du 21 juillet 2020, ce
 
 La rubrique 1 est divisée en 4 « pôles » thématiques :
 
- recherche et innovation ;  investissements stratégiques européens ;  marché unique ;  spatial.
+• recherche et innovation ; • investissements stratégiques européens ; • marché unique ; • spatial.
 
 ##### Comparaison de la rubrique 1 pour 2021-2027 (CFP et Next Generation EU)
 
@@ -2541,7 +2541,7 @@ Le programme Horizon Europe, 8ème programme-cadre européen pour la recherche e
 
 Le programme Horizon Europe est structuré en « piliers » :
 
- un premier pilier dédié à l’ « Excellence scientifique » finance des projets de recherche fondamentale à travers le Conseil européen de la recherche ainsi que des échanges et des bourses pour les chercheurs dans le cadre des actions Marie Skłodowska-Curie. Il soutient également la mise en réseau et le développement d’infrastructures de recherche ;  le deuxième pilier « Problématiques mondiales et compétitivité industrielle européenne » a pour objectif de soutenir les travaux de recherche collaborative liés aux questions sociétales telles que la santé, le changement climatique ou encore l'alimentation ;  le troisième pilier « Europe innovante » prévoit notamment la création d'un Conseil européen de l'innovation pour soutenir les entreprises, en particulier les PME, les plus innovantes ;  enfin, un axe transversal doit contribuer à accroitre la participation de l’ensemble des pays européens au programme. Il vise en outre à attirer des talents, à favoriser leur circulation et à prévenir le départ des compétences hors de l'Union européenne.
+• un premier pilier dédié à l’ « Excellence scientifique » finance des projets de recherche fondamentale à travers le Conseil européen de la recherche ainsi que des échanges et des bourses pour les chercheurs dans le cadre des actions Marie Skłodowska-Curie. Il soutient également la mise en réseau et le développement d’infrastructures de recherche ; • le deuxième pilier « Problématiques mondiales et compétitivité industrielle européenne » a pour objectif de soutenir les travaux de recherche collaborative liés aux questions sociétales telles que la santé, le changement climatique ou encore l'alimentation ; • le troisième pilier « Europe innovante » prévoit notamment la création d'un Conseil européen de l'innovation pour soutenir les entreprises, en particulier les PME, les plus innovantes ; • enfin, un axe transversal doit contribuer à accroitre la participation de l’ensemble des pays européens au programme. Il vise en outre à attirer des talents, à favoriser leur circulation et à prévenir le départ des compétences hors de l'Union européenne.
 
 <!-- p. 87 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 85 -->
@@ -2581,7 +2581,7 @@ Si la politique de cohésion a pour principale vocation de renforcer la cohésio
 
 Dans le cadre du CFP 2021-2027, la rubrique 2 « cohésion, résilience et valeurs »  comporte :
 
- une sous-rubrique consacrée à la cohésion économique, sociale et territoriale  une sous-rubrique consacrée à la résilience et aux valeurs.
+• une sous-rubrique consacrée à la cohésion économique, sociale et territoriale • une sous-rubrique consacrée à la résilience et aux valeurs.
 
 Cette rubrique reprend principalement les politiques de la sous-rubrique 1.b du cadre financier 2014-2020, mais en l’élargissant à d’autres programmes, notamment les programmes d’investissement dans le capital humain comme Erasmus+ et la Facilité pour la reprise et la résilience créée en réponse à la crise consécutive à la pandémie de COVID-19.
 
@@ -2659,7 +2659,7 @@ Le FEDER a pour vocation de renforcer la cohésion économique et sociale dans l
 
 En France, le FEDER intervient principalement sur les thématiques suivantes :
 
- Investir dans la recherche, le développement technologique et l'innovation,  Améliorer la compétitivité des PME,  Favoriser le développement des technologies de l’information et de la communication,  Soutenir la transition vers une économie à faibles émissions de carbone.
+▪ Investir dans la recherche, le développement technologique et l'innovation, ▪ Améliorer la compétitivité des PME, ▪ Favoriser le développement des technologies de l’information et de la communication, ▪ Soutenir la transition vers une économie à faibles émissions de carbone.
 
 Le fonds de cohésion est doté d’un budget total de 48 Md€, soit une baisse de -35,6 % par rapport à la période 2014-2020. Cette forte réduction s’explique par le fait que les besoins en matière d’infrastructures et de transports des États membres, qui ont adhéré à l’Union en 2004 et en 2007, ont diminué. L’augmentation des dotations au titre du FEDER et du FSE+ accordées aux régions les moins développées vient toutefois contrebalancer cette réduction du financement au titre du fonds de cohésion.
 
@@ -2851,7 +2851,7 @@ Selon l’accord des Chefs d’États et de gouvernements du 21 juillet 2020, ce
 
 La rubrique 3 est divisée en 2 « pôles » thématiques :
 
- Politique agricole et maritime ;  Environnement et action pour le climat.
+• Politique agricole et maritime ; • Environnement et action pour le climat.
 
 ##### Comparaison de la rubrique 3 pour 2021-2027 (CFP et Next Generation EU)
 
@@ -2937,7 +2937,7 @@ La grande majorité de la PAC (98 %) est répartie en allocations pré-allouées
 <!-- p. 98 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 96 -->
 
-Encadré n° 10 : Période de transition et mise en œuvre de la future PAC Les négociations européennes sur les règles de la prochaine programmation de la PAC sont actuellement encore en cours au niveau européen. Elles portent sur trois règlements proposés par la Commission européenne en juin 2018 :  le règlement relatif aux plans stratégiques nationaux relevant de la PAC ;  le règlement relatif à l'organisation commune de marché unique (OCM unique) ;  le règlement horizontal relatif au financement, à la gestion et au suivi de la PAC.
+Encadré n° 10 : Période de transition et mise en œuvre de la future PAC Les négociations européennes sur les règles de la prochaine programmation de la PAC sont actuellement encore en cours au niveau européen. Elles portent sur trois règlements proposés par la Commission européenne en juin 2018 : • le règlement relatif aux plans stratégiques nationaux relevant de la PAC ; • le règlement relatif à l'organisation commune de marché unique (OCM unique) ; • le règlement horizontal relatif au financement, à la gestion et au suivi de la PAC.
 
 Parmi les nouveautés en cours de négociation figure le renforcement de la composante environnementale de la PAC, avec notamment une conditionnalité environnementale plus importante pour les aides directes et la mise en place au sein du premier pilier d’éco-régimes soutenant les pratiques bénéfiques pour l’environnement et le climat.
 
@@ -2996,7 +2996,7 @@ Le FEADER a été doté pour 2021-2027 de 95,6 Md€, soit une légère augmenta
 
 Selon l’accord du Conseil européen extraordinaire du 21 juillet 2020, l’enveloppe FEADER est répartie entre États-membres comme suit :
 
- la part financée par l’instrument du plan de relance Next Generation EU est répartie selon la même clef que celle de la période 2014-2020 (UE27) ;  la part financée par le CFP est répartie selon une nouvelle clef.
+• la part financée par l’instrument du plan de relance Next Generation EU est répartie selon la même clef que celle de la période 2014-2020 (UE27) ; • la part financée par le CFP est répartie selon une nouvelle clef.
 
 ###### Taux de retour FEADER 2021-2027
 

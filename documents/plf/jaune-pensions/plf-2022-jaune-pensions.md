@@ -725,13 +725,13 @@ Le modèle utilisé pour les évaluations s’appuie sur la maquette réalisée 
 
 Les principales hypothèses retenues sont :
 
- un taux d’actualisation des engagements égal à -1,23 % (avec des variantes à 0,00 %, 1,00 % et 1,50 %) ;
+➢ un taux d’actualisation des engagements égal à -1,23 % (avec des variantes à 0,00 %, 1,00 % et 1,50 %) ;
 
- une mortalité supposée identique à la mortalité générale de la population française telle qu’elle ressort
+➢ une mortalité supposée identique à la mortalité générale de la population française telle qu’elle ressort
 
 des dernières études prospectives de l’Institut national de la statistique et des études économiques (Insee) ;
 
- la fermeture du régime (absence de nouveaux recrutements).
+➢ la fermeture du régime (absence de nouveaux recrutements).
 
 L’application de la méthode des unités de crédits projetées aux cotisants et pensionnés du FSPOEIE présents au 31 décembre 2020 aboutit à une évaluation des engagements de l’ordre de 49 Md€, avec un taux d’actualisation réel de -1,23 %. Sur ce total, près de 68 % concernent les agents déjà à la retraite.
 
@@ -1308,13 +1308,13 @@ C’est pourquoi le régime additionnel de retraite, opérationnel depuis 2005, 
 
 Le RAFP est un régime géré en répartition provisionnée38, en points. Son fonctionnement et celui de l’ERAFP sont régis par le décret du 18 juin 2004 et par l’arrêté du 26 novembre 2004. À l’issue de sa montée en charge, ce régime de retraite additionnel constituera un acteur majeur de l’épargne-retraite des fonctionnaires. Les engagements de retraite de l’ERAFP sont provisionnés à son passif, et sont couverts par des actifs pour un montant équivalent afin de garantir le versement futur des prestations.
 
- L’assiette et les cotisations
+▪ L’assiette et les cotisations
 
 L’assiette de cotisation du RAFP est constituée par les éléments de rémunération de toute nature qui n’entrent pas dans le calcul de la pension principale. Elle est toutefois plafonnée à 20 % du traitement indiciaire brut total perçu par le fonctionnaire au cours d’une année civile39.
 
 Le taux global de cotisation est fixé à 10 % du montant de l’assiette, répartis à parts égales entre l’employeur (5 %) et le fonctionnaire (5 %).
 
- Les prestations
+▪ Les prestations
 
 La retraite additionnelle est servie sous forme de rente. Cependant, pour les bénéficiaires qui ont acquis un faible nombre de points (inférieur à 5 125 points), cette retraite est servie sous la forme d’un capital unique. L’affilié du régime peut demander le bénéfice de sa retraite additionnelle à partir de l’âge légal de départ à la retraite, dès lors qu’il est admis à la retraite dans le cadre de son régime de pension principale. Au-delà de l’âge légal, un coefficient de surcote croissant avec l’âge est appliqué pour le calcul de la rente ou du capital (permettant de préserver l’équité actuarielle en fonction de l’âge de départ).
 
@@ -1329,11 +1329,11 @@ Le régime additionnel est un régime entièrement contributif, qui prévoit le 
 
 ##### 2) Gouvernance et pilotage du régime
 
- L'établissement public gestionnaire du régime
+▪ L'établissement public gestionnaire du régime
 
 L’établissement est doté d’un agent comptable et d’un plan comptable adapté. Il est soumis au cadre budgétaire et comptable fixé par le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP). Il est également soumis au contrôle général économique et financier de l'État.
 
- Activité du conseil d'administration de l’établissement
+▪ Activité du conseil d'administration de l’établissement
 
 Le conseil d'administration est composé de huit représentants titulaires des bénéficiaires cotisants, de huit représentants titulaires des employeurs des trois fonctions publiques et de trois personnalités qualifiées.
 
@@ -1353,7 +1353,7 @@ Le décret modifié du 18 juin 2004 prévoit quatre comités spécialisés au se
 
 Au cours de l’année 2012, une commission de communication a été mise en place par le conseil. Elle a pour mission de suivre et d’évaluer les actions entreprises en matière d’information des employeurs et des bénéficiaires et de communication opérationnelle, pour en faire rapport au conseil d’administration.
 
- La tutelle de l'établissement
+▪ La tutelle de l'établissement
 
 L'établissement est placé sous la tutelle conjointe du ministre chargé de la fonction publique, du ministre chargé du budget, du ministre chargé de l’économie et du ministre chargé de la sécurité sociale. Ces ministres désignent par arrêté conjoint un commissaire du Gouvernement qui représente l'État au conseil d'administration.
 
@@ -1361,7 +1361,7 @@ La tutelle s'exerce après consultation d'un conseil de tutelle qui comprend, ou
 
 Les délibérations du conseil d'administration autres que celles relatives au budget et au compte financier deviennent exécutoires en l'absence d'opposition du commissaire du Gouvernement. Les délibérations relatives au budget et au compte financier ne deviennent en revanche exécutoires qu'après approbation expresse des ministres de tutelle.
 
- La gestion administrative
+▪ La gestion administrative
 
 La gestion administrative du régime est confiée à la Caisse des dépôts et consignations sous l'autorité et le contrôle du conseil d'administration. À compter de 2006, une convention d'objectifs et de gestion (COG), conclue pour une durée minimale de cinq ans, détermine les objectifs pluriannuels de la gestion administrative, les moyens dont le gestionnaire dispose pour les atteindre et les actions mises en œuvre à ces fins par les signataires. La première COG, pour la période 2006-2010, a été signée le 27 juin 2006, la deuxième COG a été adoptée par le conseil d’administration le 29 novembre 2010 afin de couvrir la période 2011-2015. La troisième COG, couvrant la période 2016-2020, a été adoptée par le conseil d’administration le 28 juin 2016. Cette COG a été prorogée d’un an sur l’année 2021 ; elle est en vigueur jusqu’au 31 décembre 2021. La nouvelle COG doit entrer en vigueur le 1er janvier 2022.
 
@@ -1562,7 +1562,7 @@ interne
 
 Source : Rapport annuel de gestion – RAFP
 
- Les règles prudentielles
+▪ Les règles prudentielles
 
 Les engagements du régime, définis comme la valeur actuelle probable des droits acquis par les bénéficiaires, doivent être intégralement couverts par des actifs.
 
@@ -1572,7 +1572,7 @@ La politique de placement de l'établissement est déterminée, par catégorie d
 
 La gestion des actifs autres que les obligations d’État est déléguée à des entreprises d'investissement.
 
- La charte de pilotage des paramètres techniques du régime
+▪ La charte de pilotage des paramètres techniques du régime
 
 En décembre 2013, le conseil d’administration du RAFP a adopté une charte de pilotage des paramètres techniques, qui lui permet de mesurer les conséquences de chacune de ses décisions sur l’équilibre de long terme du régime. Le suivi de la couverture des engagements repose désormais sur deux approches complémentaires, une approche comptable et une approche économique.
 
@@ -1581,17 +1581,17 @@ La charte de pilotage encadre donc la possibilité du régime à revaloriser les
 <!-- p. 46 -->
 <!-- entete-page: 46 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2022 -->
 
- Le taux de couverture des engagements
+• Le taux de couverture des engagements
 
 L’obligation de couverture à tout moment des engagements du régime nécessite un suivi du taux de couverture comptable. La politique de gestion prudente suivie par l’ERAFP lui permet d’atteindre un taux d’environ 114,5 %41 à fin 2020. En complément de cette première approche, l’ERAFP a cherché à mieux définir sa capacité à revaloriser les droits des affiliés dans la perspective de long terme. Au taux de couverture comptable s’ajoute donc un taux de couverture dit « économique », qui tient compte de la valeur latente de son actif, mais aussi des risques, pour lesquels il doit constituer une marge de prudence. Celle-ci est définie comme le « besoin de sur-couverture économique », en-deçà duquel, quel que soit le taux de la couverture comptable, la valeur de service du point ne peut être augmentée. À la fin de l’année 2020, le besoin de sur-couverture économique s’élevait à 31,3 %42 des engagements.
 
- Le taux d’actualisation des provisions
+• Le taux d’actualisation des provisions
 
 De nouvelles tables de mortalité prospectives ont été utilisées pour l’évaluation des engagements au 31 décembre 2019. Construites en 2019 sur la base des données constituées de 2010 à 2017, ces tables d’expérience par sexe et par fonction publique reflètent plus précisément le risque de longévité porté par le régime. Certifiées en 2019 et pour 5 ans par l’actuaire indépendant du régime, elles devront être réexaminées avant fin 2024. L’ERAFP utilisait précédemment les tables de mortalité par génération TGH05 et TGF05.
 
 Le taux net de frais utilisé pour l’évaluation de la provision mathématique au 31 décembre 2020 s’élève à 0,9 %.
 
- Le rendement technique et les valeurs d’acquisition et de service du point
+• Le rendement technique et les valeurs d’acquisition et de service du point
 
 Les valeurs d’acquisition et de service du point définissent les droits acquis par les bénéficiaires du régime ; elles sont fixées chaque année par le conseil d’administration de l’ERAFP. La valeur d’acquisition permet de calculer le nombre de points obtenus pendant l’année. Cette valeur est la même pour tous les cotisants, quel que soit leur âge. Elle exprime ainsi une forme de solidarité intergénérationnelle entre les différentes classes d’âge de bénéficiaires. La valeur de service, identique pour tous les retraités à un instant donné, est appliquée au nombre total de points acquis pour calculer la prestation additionnelle. Le rendement technique se définit comme le ratio entre la valeur de service et la valeur d’acquisition.
 
@@ -1646,7 +1646,7 @@ Le régime fonctionnant selon le principe de la répartition provisionnée, obli
 
 Malgré le contexte difficile lié à l’environnement de taux bas, persistant depuis la crise des dettes souveraines européennes en 2011, la politique de gestion prudente du régime lui a permis de maintenir un niveau de couverture de ses engagements au-dessus de 100 %.
 
- La projection financière du régime sur le long terme
+▪ La projection financière du régime sur le long terme
 
 Dans le cadre de la production des rapports annuels de l’année 2017, le conseil d’orientation des retraites (COR) a actualisé ses précédentes projections détaillées par régime pour l’ensemble des régimes de retraite et en particulier pour le RAFP.
 
@@ -1659,7 +1659,7 @@ Selon les calculs de l’ERAFP, la provision mathématique du RAFP s’accroîtr
 <!-- p. 48 -->
 <!-- entete-page: 48 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2022 -->
 
- La gestion du régime
+▪ La gestion du régime
 
 La masse des cotisations encaissées au titre de l’année 2020 s’élève à 1,92 Md€45, quasi stable par rapport à 2019. Environ 43 000 employeurs ont cotisé en 2020 au titre du RAFP. Le nombre d’affiliés cotisants est d’environ 4,5 millions de fonctionnaires, répartis à peu près également entre la fonction publique d’État d’une part et les affiliés de la CNRACL (fonctions publiques territoriale et hospitalière) d’autre part.
 
@@ -1669,7 +1669,7 @@ En termes d’information aux assurés, les fonctionnaires en activité peuvent 
 
 Enfin, les charges de gestion du régime s’élèvent à 32,4 M€. Elles représentent 0,11 % de l’actif net et 1,68% des cotisations collectées en 2020.
 
- Les placements
+▪ Les placements
 
 La politique de placement de l’ERAFP vise à garantir les droits acquis par les bénéficiaires, en veillant à assurer en permanence la couverture intégrale des engagements du régime et à permettre leur revalorisation dans la durée.
 
@@ -1853,7 +1853,7 @@ I. Données juridiques
 | ›› Durée de référence, décote et surcote | Mêmes règles que dans la fonction publique d’État. |  |
 | ›› Dépenses (2020) | 1,93 Md€ de dépenses totales (dont 53,5 M€ au titre du fonds RATOCEM), dont 1,86 Md€ de prestations | Solde du régime en 2020 : + 2,1 M€ Dépenses du programme 742 Recettes du programme 742 |
 | ›› Recettes (2020) | 1,93 Md€ de recettes (dont 53,4 M€ au titre du fonds RATOCEM), dont 361,7 M€ de cotisations. Assiette de cotisation : - pour les ouvriers rémunérés par un salaire national, par la somme brute correspondant à l’indice de la catégorie à laquelle ils appartiennent ; - pour les ouvriers rémunérés par un salaire indexé sur l’évolution du point d’indice de la fonction publique (décret n° 2016-1995 du 30 décembre 2016), par la somme brute obtenue en multipliant par 1,759 (forfait cotisé annuel) le salaire horaire moyen déterminé d’après le nombre d’heures de travail effectif dans l’année et les gains y afférents constitués par le salaire proprement dit ; - et éventuellement, quel que soit le mode de rémunération des ouvriers, par certaines primes (art 42-I 3°). Taux de cotisation salariale : idem Fonction publique d’État (11,10 % en 2020). Taux de cotisation patronale : 35,01 % depuis 2019. |  |
-| ›› Formule de calcul de la pension |  Pour les ouvriers rémunérés sur la base d’un salaire national : 75 % × (durée de services et bonifications / durée de référence) × traitement indiciaire effectivement détenu au moins pendant 6 mois avant la radiation des contrôles.  Pour les ouvriers rémunérés en fonction des salaires pratiqués dans l’industrie : 75 % × (durée de services et bonifications / durée de référence) × 1,759 × salaire horaire à la date de radiation des contrôles × coefficient de majoration (art. 14 du décret n° 2004-1056). |  |
+| ›› Formule de calcul de la pension | • Pour les ouvriers rémunérés sur la base d’un salaire national : 75 % × (durée de services et bonifications / durée de référence) × traitement indiciaire effectivement détenu au moins pendant 6 mois avant la radiation des contrôles. • Pour les ouvriers rémunérés en fonction des salaires pratiqués dans l’industrie : 75 % × (durée de services et bonifications / durée de référence) × 1,759 × salaire horaire à la date de radiation des contrôles × coefficient de majoration (art. 14 du décret n° 2004-1056). |  |
 | ›› Revalorisation des pensions | Revalorisation différenciée en 2020 : + 1,0 % au 1er janvier pour les pensions de retraite < 2000 € et + 0,3 % pour les pensions retraite > 2000 € ; + 0,3 % au 1er avril pour les pensions d’invalidité.. |  |
 | ›› Pension moyenne mensuelle (2020) | - du stock : 1 914 € - du flux : 2 250 € (Champ : ayants droit, pension principale + accessoires). |  |
 <!-- /tableau -->
@@ -2245,7 +2245,7 @@ Figure 32 : Panorama des réformes conduites jusqu’en 2014
 
 ##### 1) L’ alignement de la durée d’assurance exigible pour le versement d’une retraite à taux plein des régimes de la fonction publique sur le régime général d’assurance vieillesse puis l’allongement de cette durée d’assurance de référence
 
- L’alignement entre 2003 et 2008 de la durée d’assurance de référence sur le régime général et la
+▪ L’alignement entre 2003 et 2008 de la durée d’assurance de référence sur le régime général et la
 
 ##### progression jusqu’en 2017 de la durée de référence transversale en lien avec l’espérance de vie
 
@@ -2279,7 +2279,7 @@ Tableau 33 : Durée d’assurance requise pour atteindre le taux plein, pour les
 
 Pour les assurés qui bénéficient d’un âge d’ouverture des droits dérogatoire77, la durée de référence applicable est celle exigée des fonctionnaires atteignant l’âge de 60 ans l’année de leur ouverture du droit, quelle que soit l’année de liquidation de leur pension.
 
- La poursuite de la progression de la durée de référence
+▪ La poursuite de la progression de la durée de référence
 
 La loi n° 2014-40 du 20 janvier 2014, en son article 2, a écarté à partir de 2017 cette répartition statistique des gains d’espérance de vie, pour inscrire une trajectoire de durée de référence dans le code de la sécurité sociale (article L. 161-17-3). À partir de la génération 1958 et jusqu’à la génération 1973, dans un souci de lisibilité et de prévisibilité pour les assurés et dans une logique de recherche de la viabilité financière du système de retraite français à long terme, la durée d’assurance de référence progresse régulièrement d’un trimestre toutes les trois générations.
 
@@ -2479,7 +2479,7 @@ Cela étant, si les règles juridiques encadrant le cumul emploi retraite des fo
 
 ##### 1) Les mesures de relèvement des bornes d’âge de la retraite se sont appliquées aux fonctionnaires
 
- Le relèvement de deux ans de l’âge d’ouverture des droits
+▪ Le relèvement de deux ans de l’âge d’ouverture des droits
 
 L’âge légal de départ à la retraite, ou âge d’ouverture des droits (AOD), a été progressivement relevé de deux ans pour les assurés nés entre le 1er juillet 1951 et le 31 décembre 1954. Dans le cadre de la loi du 9 novembre 2010, le rythme du relèvement s’effectuait à raison de quatre mois par génération pour les fonctionnaires et les ouvriers de l’État appartenant aux catégories sédentaires. L’article 88 de la loi de financement de la sécurité sociale pour 2012 a accéléré le rythme de relèvement à raison de cinq mois par génération pour les assurés nés entre le 1er janvier 1952 et le 31 décembre 1954.
 
@@ -2525,7 +2525,7 @@ Pour les fonctionnaires appartenant à la catégorie active, c'est-à-dire appar
 | › | en 1965 ou après | 52 ans |
 <!-- /tableau -->
 
- Le relèvement de deux ans de la limite d’âge
+▪ Le relèvement de deux ans de la limite d’âge
 
 Quelle que soit leur catégorie, la limite d’âge des fonctionnaires connaît la même évolution que l’AOD, à savoir un recul progressif de 2 ans dans le cadre de la réforme de 2010 (la limite d’âge est présentée en détail ci-après dans la section III.2.a).
 
@@ -2589,7 +2589,7 @@ La limite d’âge des ingénieurs du contrôle de la navigation aérienne (ICNA
 <!-- p. 74 -->
 <!-- entete-page: 74 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2022 -->
 
- Le relèvement de deux ans de l’âge d’annulation de la décote
+▪ Le relèvement de deux ans de l’âge d’annulation de la décote
 
 Quelle que soit la catégorie de fonctionnaires, l’évolution de l’âge d’annulation de la décote des fonctionnaires dépend de celle de leur AOD et de leur limite d’âge (le principe de l’âge d’annulation de la décote est présenté ci-après dans la section « La décote »). En effet, la réforme de 2003 avait déjà prévu une première phase de relèvement progressif de l’âge d’annulation de la décote des fonctionnaires en fonction de l’année durant laquelle l’AOD était atteint et en fixant un écart dégressif par rapport à la limite d’âge (article 66 de la loi n° 2003-775 du 21 août 2003). Ces derniers paramètres ayant évolué, l’âge d’annulation de la décote en a fait de même.
 
@@ -2658,7 +2658,7 @@ S’agissant des catégories actives, l’âge d’annulation de la décote conn
 
 L’âge d’annulation de la décote des ICNA a évolué différemment dans la mesure où leur limite d’âge a été relevée selon un rythme spécifique de 57 à 59 ans (cf. ci-dessus).
 
- La majoration de deux ans des durées de services effectifs exigées pour la catégorie active
+▪ La majoration de deux ans des durées de services effectifs exigées pour la catégorie active
 
 Par ailleurs, les durées de services actifs effectifs exigées pour le bénéfice du départ anticipé au titre de la catégorie active (10, 15 ou 25 ans) sont majorées dans les mêmes conditions que l’âge d’ouverture des droits suite à la loi de novembre 2010 et à la loi de financement de la sécurité sociale pour 2012 (+4 mois pour les fonctionnaires qui atteignent entre le 1er juillet et le 31 décembre 2011 la durée requise antérieurement, puis +5 mois par génération pour les fonctionnaires qui atteignent cette durée à compter de 2012). Ainsi, depuis le 1er janvier 2015, elles sont de 12 ans lorsqu’elles étaient de 10 ans, de 17 ans lorsqu’elles étaient de 15 ans et de 27 ans lorsqu’elles étaient de 25 ans (cf. section III.2).
 
@@ -2669,7 +2669,7 @@ Par ailleurs, les durées de services actifs effectifs exigées pour le bénéfi
 
 À l’instar du régime général, la loi du 21 août 2003 a instauré un double mécanisme de modulation du montant de la pension en fonction de la durée d’assurance tous régimes, qui a pour finalité d’inciter les fonctionnaires à prolonger leur durée d’activité, tout en assurant une liberté de choix individuel de la date de départ en retraite qui soit neutre financièrement pour le régime : une minoration (décote) et une majoration (surcote).
 
- La décote
+▪ La décote
 
 Prévue à l’article L. 14 (alinéas I et II) du code des pensions civiles et militaires de retraite, la décote est calculée en fonction du nombre de trimestres manquants pour atteindre soit la limite d’âge du grade détenu par le fonctionnaire, soit la durée d’assurance nécessaire permettant d’obtenir le pourcentage maximum de la pension civile ou militaire (167 trimestres pour la génération née en 1958), selon ce qui est le plus avantageux pour le pensionné. Les services effectués à temps partiel sont par ailleurs décomptés comme des services à temps plein pour le calcul de la durée d’assurance (à la différence du calcul de la durée des services et bonifications).
 
@@ -2749,7 +2749,7 @@ Tableau 39 : Âge d’annulation de la décote
 2019 Limite d’âge moins 1 trimestre
 <!-- /tableau -->
 
- La surcote
+▪ La surcote
 
 Un coefficient de majoration, pour les fonctionnaires civils, accroît le montant de la pension pour tout trimestre supplémentaire travaillé après le 1er janvier 2004 au-delà de l’âge d’ouverture des droits à retraite (62 ans pour les assurés nés à compter du 1er janvier 1955) et du nombre de trimestres nécessaires pour obtenir le pourcentage maximum de la pension (les trois conditions sont cumulatives).
 
@@ -2992,7 +2992,7 @@ Ce droit vise à permettre à chaque assuré de disposer d’informations pertin
 
 Le droit à l’information constitue également un enjeu de gestion majeur pour les régimes, dans la mesure où sa mise en œuvre, en diminuant le nombre d’erreurs au cours des vagues d’information successives, devrait faciliter à terme la liquidation des pensions.
 
- Le GIP Union Retraite : structure de coordination du droit à l’information et de pilotage des principaux projets de simplification du système de retraite
+▪ Le GIP Union Retraite : structure de coordination du droit à l’information et de pilotage des principaux projets de simplification du système de retraite
 
 La mise en œuvre du droit à l’information retraite est coordonnée au sein d’un groupement d’intérêt public (GIP), qui regroupe les 37 organismes assurant la gestion des régimes de retraite légalement obligatoires (régimes de base et régimes complémentaires), dont le service des retraites de l’État (SRE) et la Caisse nationale de retraites des agents des collectivités locales (CNRACL), pleinement intégrés à la démarche de simplification du système de retraite.
 
@@ -3047,7 +3047,7 @@ L’estimation du montant de la retraite est établie suivant les hypothèses su
 
 L’EIG est adressée aux personnes âgées de 55 ans, puis tous les 5 ans jusqu’à leur départ en retraite.
 
- Le renforcement du droit à l’information
+▪ Le renforcement du droit à l’information
 
 La loi du 9 novembre 2010 portant réforme des retraites - dans son article 6 - complétée par le décret n° 2011-2073 du 30 décembre 2011, a renforcé le droit à l’information individuelle des assurés sur leur retraite.
 
@@ -3080,7 +3080,7 @@ Les régimes de retraite des fonctionnaires conservent des spécificités, en ra
 
 Les réformes engagées depuis 2003 ont progressivement aligné les conditions d’âge d’ouverture des droits sur celles du régime général (cf. partie III.1). Quelques spécificités demeurent pour certaines catégories de fonctionnaires, qui peuvent bénéficier de départs à la retraite anticipés (cf. partie III.3). En outre, à l’inverse des salariés affiliés au régime général, les fonctionnaires sont soumis à des limites d’âge au-delà desquelles ils sont, hors exception, mis à la retraite d’office.
 
- Âges d’ouverture des droits à pension de retraite
+▪ Âges d’ouverture des droits à pension de retraite
 
 Le bénéfice d’une pension du régime de la fonction publique est subordonné à une condition d’âge, fixée à l’article L. 24 du code des pensions civiles et militaires de retraite (CPCMR).
 
@@ -3092,7 +3092,7 @@ Cette condition d’âge est entendue de manière différenciée suivant les cor
 
 -les militaires ne sont pas soumis à une condition d’âge stricto sensu mais doivent avoir accompli 27 ans de services effectifs pour les officiers ou 17 ans de services effectifs pour les militaires du rang et les sous-officiers (pour les départs à la retraite postérieurs au 1er janvier 2015).
 
- Limite d’âge dans les régimes de la fonction publique
+▪ Limite d’âge dans les régimes de la fonction publique
 
 La limite d’âge des fonctionnaires de l’État est fixée par la loi n° 84-834 du 13 septembre 1984 relative à la limite d’âge dans la fonction publique et le secteur public. Le premier alinéa de l’article 1er de cette loi prévoit que « sous réserve des reculs de limite d’âge pouvant résulter des textes applicables à l’ensemble des agents de l’État, la limite d’âge des fonctionnaires civils de l’État est fixée à soixante-sept ans lorsqu’elle était, avant l’intervention de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites, fixée à soixante-cinq ans ».
 
@@ -3353,13 +3353,13 @@ Les majorations de durée d’assurance sont prévues aux articles L. 12 bis du 
 
 ##### 2) Les effets des bonifications et des majorations de durée d’assurance sur le calcul des pensions
 
-######  Effet des bonifications et des majorations sur le calcul de la durée d’assurance et sur la décote et la surcote
+###### ▪ Effet des bonifications et des majorations sur le calcul de la durée d’assurance et sur la décote et la surcote
 
 La durée d’assurance totalise la durée des services admissibles en liquidation à laquelle s’ajoutent les bonifications de durée de services et les majorations de durée d’assurance. Ainsi, les majorations de durée d’assurance et les bonifications constituent des attributions de périodes de temps non travaillées pour la durée d’assurance.
 
 Les majorations de durée d’assurance et les bonifications réduisent l’éventuel coefficient de minoration de la pension (décote) et peuvent améliorer le coefficient de majoration (surcote). Cependant, l’article 50 de la loi du 9 novembre 2010 et l’article 86 de la loi de financement de la sécurité sociale pour 2012 ont prévu que seules les bonifications de durée de services et majorations de durée d’assurance accordées au titre des enfants ou du handicap seront désormais prises en compte, en sus de la durée effective de services, pour le calcul de la surcote.
 
-######  Effet sur le calcul du taux de liquidation des fonctionnaires
+###### ▪ Effet sur le calcul du taux de liquidation des fonctionnaires
 
 En application de l’article L. 13 du CPCMR et de l’article 16 du décret n° 2003-1306 du 26 décembre 2003, le calcul du taux de liquidation s’effectue en tenant compte de la durée des services et bonifications admissibles en liquidation (durée liquidable).
 
@@ -3382,13 +3382,13 @@ Elles ont pour objectif général d’augmenter les durées des carrières et d�
 
 Dans les deux cas, les nouveaux dispositifs adoptés visent à compenser les préjudices de carrière induits par les interruptions d’activité professionnelle ou les passages à temps partiel consécutifs à l’arrivée des enfants.
 
- Bonification d’une année pour les enfants nés ou adoptés avant le 1er janvier 2004
+▪ Bonification d’une année pour les enfants nés ou adoptés avant le 1er janvier 2004
 
 La bonification d’un an par enfant (articles L. 12 b du CPCMR et 15-2° du décret n°2003-1306 du 26 décembre 2003) est ouverte au titre des enfants nés ou adoptés avant le 1er janvier 2004, et a été étendue aux hommes dans les mêmes conditions qu’aux femmes. Dans la mesure où la bonification vise à compenser les incidences, préjudiciables à la carrière professionnelle des parents, liées à l’arrivée d’un enfant, elle est soumise à une condition d’interruption de l’activité professionnelle (congé de maternité, congé d’adoption, congé parental, congé de présence parentale ou disponibilité pour élever un enfant de moins de huit ans). L’interruption doit être au minimum de deux mois afin de caractériser l’existence d’un véritable préjudice de carrière. Depuis la loi du 9 novembre 2010 portant réforme des retraites (article 52), la bonification d’un an par enfant est étendue aux parents qui réduisent leur activité dans le cadre d’un temps partiel pour raison familiale.
 
 La bonification est accordée à l’agent qui a réduit son activité dans le cadre d’un temps partiel de droit pour élever un enfant (article R. 13 du CPCMR, modifié par le décret n° 2010-1741 du 30 décembre 2010). Dans ce cas, la réduction d'activité est valable pour la bonification si la durée continue de service à temps partiel est d'au moins 4 mois pour une quotité de temps de travail de 50 %, 5 mois pour une quotité de 60 %, 7 mois pour une quotité de 70 %.
 
- Majoration de durée d’assurance d’un semestre et validation gratuite des périodes d’interruption pour les enfants nés à compter du 1er janvier 2004
+▪ Majoration de durée d’assurance d’un semestre et validation gratuite des périodes d’interruption pour les enfants nés à compter du 1er janvier 2004
 
 S’agissant des enfants nés ou adoptés après le 1er janvier 2004, la bonification d’un an par enfant est remplacée :
 
@@ -3398,7 +3398,7 @@ S’agissant des enfants nés ou adoptés après le 1er janvier 2004, la bonific
 
 L’article L. 9 ter du CPCMR prévoit toutefois un mécanisme de coordination entre ces deux dispositifs : la majoration de durée d’assurance ne peut se cumuler avec la durée d’assurance validée à titre gratuit que lorsque cette dernière est supérieure ou égale à six mois.
 
- Majoration de durée d’assurance des parents d’un enfant handicapé
+▪ Majoration de durée d’assurance des parents d’un enfant handicapé
 
 Les parents élevant à leur domicile un enfant handicapé de moins de 20 ans, dont l’invalidité est d’au moins 80 %, bénéficient d’une majoration de durée d’assurance d’un trimestre par période d’éducation de 30 mois, dans la limite de 4 trimestres (article L. 12 ter CPCMR ou l’article 21-II du décret n°2003-1306 du 26 décembre 2003).
 
@@ -3473,7 +3473,7 @@ Il convient de préciser que ce dispositif n’est valable que pour le temps de 
 
 ##### e) Les bonifications et majoration de durée d’assurance attribuées en proportion du temps de service accompli
 
- Bonification du cinquième
+▪ Bonification du cinquième
 
 Une bonification du « cinquième » du temps de service accompli est accordée, dans la limite de 5 années, aux militaires ayant réalisé au moins dix-sept ans de services effectifs ou ayant été rayés des cadres pour invalidité (L.12 i et R. 25-1 du CPCMR).
 
@@ -3488,13 +3488,13 @@ La bonification du cinquième est une compensation en termes de retraite pour de
 <!-- p. 95 -->
 <!-- entete-page: PLF 2022 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 95 -->
 
- Majoration du dixième des personnels hospitaliers de catégorie active
+▪ Majoration du dixième des personnels hospitaliers de catégorie active
 
 En application de l’article 21-III du décret n° 2003-1306 du 26 décembre 2003, une majoration de durée d’assurance est attribuée au fonctionnaire hospitalier employé dont la limite d’âge est de 62 ans et qui remplit les conditions d’âge d’ouverture des droits à pension à compter du 1er janvier 2008.
 
 La majoration est fixée à 4 trimestres par période de 10 années de services effectifs. Le calcul se fait au prorata : la majoration de durée d'assurance est égale à 1/10e des services effectifs. La durée de cette majoration n'est pas limitée à un nombre maximum de trimestres.
 
- Bonification accordée aux agents des réseaux souterrains et aux identificateurs de l’institut médico-légal
+▪ Bonification accordée aux agents des réseaux souterrains et aux identificateurs de l’institut médico-légal
 
 En application de l’article 15 -II 1° du décret du 26 décembre 2003 précité, les agents des réseaux souterrains des égouts et ceux du corps des identificateurs de l'institut médico-légal de la préfecture de police de Paris peuvent bénéficier d’une bonification de 50 % du temps effectivement passé, selon le cas, dans un service des réseaux souterrains ou de l’institut médico-légal.
 
@@ -3783,15 +3783,15 @@ Les règles de cumul varient selon les conditions de départ à la retraite de l
 
 Ainsi, le cumul de la pension de retraite et des revenus d’activité est dit « libéralisé » dès lors que l’assuré a liquidé tous ses droits à pension auprès de tous les régimes légaux obligatoires français ou étranger, dont il est susceptible de bénéficier (article L. 84 du CPCMR) et :
 
- si le pensionné a atteint l’âge d’ouverture de ses droits (62 ans) et a droit à une pension de retraite à taux plein, en ayant validé un nombre de trimestres au moins égal à sa durée d’assurance de référence ;
+• si le pensionné a atteint l’âge d’ouverture de ses droits (62 ans) et a droit à une pension de retraite à taux plein, en ayant validé un nombre de trimestres au moins égal à sa durée d’assurance de référence ;
 
- ou si le pensionné a atteint l’âge d’annulation de la décote (67 ans à partir de 2025 pour les fonctionnaires sédentaires).
+• ou si le pensionné a atteint l’âge d’annulation de la décote (67 ans à partir de 2025 pour les fonctionnaires sédentaires).
 
 En outre, l’assuré peut cumuler intégralement ses revenus d’activité avec sa pension :
 
- s’il exerce certaines activités intellectuelles ou artistiques (article L. 86 du CPCMR) ;
+• s’il exerce certaines activités intellectuelles ou artistiques (article L. 86 du CPCMR) ;
 
- ou s’il est bénéficiaire d’une pension d’invalidité.
+• ou s’il est bénéficiaire d’une pension d’invalidité.
 
 Si aucune des conditions énoncées ci-dessus n’est respectée, le cumul est plafonné, dans les conditions fixées à l’article L. 85 du CPCMR pour les fonctionnaires. Le montant brut des revenus d’activité ne peut, par année civile, dépasser le tiers de la pension civile ou militaire. En cas de dépassement, l’excédent est déduit de la pension après un abattement égal à la moitié du minimum garanti maximal (7 123,57 € au 1er janvier 2021).Cette règle de cumul s’applique, pour la reprise d'une activité dans le secteur privé, aux seuls titulaires de pension civile dont la première liquidation intervient à compter du 1er janvier 2015.
 
@@ -4884,9 +4884,9 @@ L’information s’est appuyée sur un télégramme diplomatique à destination
 
 Pour l’année 2016, le surcoût lié à la décristallisation des pensions a été estimé à :
 
- 24,6 millions d’euros pour les pensions cristallisées en 2010 et décristallisées uniquement du point.  37,2 millions d’euros pour les pensions cristallisées en 2010 et revalorisées de l’indice et du point depuis le 1er janvier 2011 :
+• 24,6 millions d’euros pour les pensions cristallisées en 2010 et décristallisées uniquement du point. • 37,2 millions d’euros pour les pensions cristallisées en 2010 et revalorisées de l’indice et du point depuis le 1er janvier 2011 :
 
- 11,3 millions pour la revalorisation du point,  10,1 millions d’euros pour la revalorisation de l’indice,  15,8 millions d’euros pour les pensions concédées depuis le 1er janvier 2011 (nouveaux droits).
+▪ 11,3 millions pour la revalorisation du point, ▪ 10,1 millions d’euros pour la revalorisation de l’indice, ▪ 15,8 millions d’euros pour les pensions concédées depuis le 1er janvier 2011 (nouveaux droits).
 
 <!-- tableau id=p131-t374 pages=131 -->
 Tableau 90 : Impact de la décristallisation pour 2016
@@ -7101,102 +7101,102 @@ Désormais, toutes les données et indicateurs du SRE intègrent les pensions d�
 
 ##### A/ SÉRIES SUR LE STOCK DE RETRAITÉS EN 2020
 
- Tableau n°A-1 : Effectifs de retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL percevant une pension au 31 décembre 2020
+• Tableau n°A-1 : Effectifs de retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL percevant une pension au 31 décembre 2020
 
- Tableau n°A-2 : Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2020
+• Tableau n°A-2 : Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2020
 
- Tableau n°A-3 : Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre, de 2010 à 2020
+• Tableau n°A-3 : Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre, de 2010 à 2020
 
- Tableau n°A-4 : Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2010 à 2020
+• Tableau n°A-4 : Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2010 à 2020
 
- Tableau n°A-5 : Montant brut mensuel moyen des pensions de droit direct et de droit dérivé en paiement fin 2020 et fin 2019
+• Tableau n°A-5 : Montant brut mensuel moyen des pensions de droit direct et de droit dérivé en paiement fin 2020 et fin 2019
 
- Tableau n°A-6 : Proportion des pensions portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2000 à 2020
+• Tableau n°A-6 : Proportion des pensions portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2000 à 2020
 
- Tableau n°A-7 : Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2020
+• Tableau n°A-7 : Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2020
 
 ##### B/ SÉRIES SUR LE FLUX DE RETRAITÉS EN 2020 : EFFECTIFS, MONTANT DE PENSION, BONIFICATIONS
 
- Tableau n°B-1 : Pensions de droit direct entrées en paiement en 2020 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
+• Tableau n°B-1 : Pensions de droit direct entrées en paiement en 2020 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
 
- Tableau n°B-2 : Pensions de droit direct entrées en paiement en 2020 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
+• Tableau n°B-2 : Pensions de droit direct entrées en paiement en 2020 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
 
- Tableau n°B-3 : Pensions de droit direct entrées en paiement en 2020 dans les régimes des pensions civiles et militaires de l'État : détail par motif de départ
+• Tableau n°B-3 : Pensions de droit direct entrées en paiement en 2020 dans les régimes des pensions civiles et militaires de l'État : détail par motif de départ
 
- Tableau n°B-3bis : Pensions de droit direct entrées en paiement en 2020 dans le régime de la CNRACL : détail par motif de départ
+• Tableau n°B-3bis : Pensions de droit direct entrées en paiement en 2020 dans le régime de la CNRACL : détail par motif de départ
 
- Tableau n°B-4 : Pensions de droit direct entrées en paiement en 2020 dans le régime de retraite de la fonction publique d'État : détail des départs pour ancienneté pour les civils et par armée pour les militaires
+• Tableau n°B-4 : Pensions de droit direct entrées en paiement en 2020 dans le régime de retraite de la fonction publique d'État : détail des départs pour ancienneté pour les civils et par armée pour les militaires
 
- Tableau n°B-5 : Pensions de droit direct entrées en paiement en 2020 dans le régime de la CNRACL : détail des départs pour ancienneté
+• Tableau n°B-5 : Pensions de droit direct entrées en paiement en 2020 dans le régime de la CNRACL : détail des départs pour ancienneté
 
- Tableau n°B-6 : Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2020
+• Tableau n°B-6 : Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2020
 
- Tableau n°B-7 : Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2020
+• Tableau n°B-7 : Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2020
 
- Tableau n°B-8 : Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2020
+• Tableau n°B-8 : Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2020
 
- Tableau n°B-9 : Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2020
+• Tableau n°B-9 : Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2020
 
- Tableau n°B-10 : Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2020
+• Tableau n°B-10 : Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2020
 
- Tableau n°B-11 : Pensions de droit dérivé (réversion) entrées en paiement en 2020 dans les régimes des FP et des ouvriers d'État : principales caractéristiques
+• Tableau n°B-11 : Pensions de droit dérivé (réversion) entrées en paiement en 2020 dans les régimes des FP et des ouvriers d'État : principales caractéristiques
 
- Tableau n°B-12 : Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2010 à 2020
+• Tableau n°B-12 : Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2010 à 2020
 
- Tableau n°B-13 : Décès en 2020 de pensionnés relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
+• Tableau n°B-13 : Décès en 2020 de pensionnés relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
 
- Tableau n°B-14 : Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2010 et 2020
+• Tableau n°B-14 : Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2010 et 2020
 
- Tableau n°B-15 : Montant moyen des pensions mensuelles brutes de droit direct et de droit dérivé entrées en paiement en 2019 et 2020 (flux)
+• Tableau n°B-15 : Montant moyen des pensions mensuelles brutes de droit direct et de droit dérivé entrées en paiement en 2019 et 2020 (flux)
 
 <!-- p. 177 -->
 <!-- entete-page: PLF 2022 Rapport sur les pensions de retraite de la fonction publique ANNEXES 177 -->
 
- Tableau n°B-16 : Montant mensuel moyen des pensions de droit direct entrées en paiement en 2020 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
+• Tableau n°B-16 : Montant mensuel moyen des pensions de droit direct entrées en paiement en 2020 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
 
- Tableau n°B-17 : Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2020 selon la catégorie hiérarchique et le sexe
+• Tableau n°B-17 : Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2020 selon la catégorie hiérarchique et le sexe
 
- Tableau n°B-18 : Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2020 selon le grade et le sexe (hors pensions d'invalidité)
+• Tableau n°B-18 : Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2020 selon le grade et le sexe (hors pensions d'invalidité)
 
- Tableau n°B-19 : Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2020 selon le grade et le sexe
+• Tableau n°B-19 : Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2020 selon le grade et le sexe
 
- Tableau n°B-20 : Répartition par décile des montants mensuels de pension (avantage principal) de droit direct entrées en paiement en 2020 hors pensions d'invalidité
+• Tableau n°B-20 : Répartition par décile des montants mensuels de pension (avantage principal) de droit direct entrées en paiement en 2020 hors pensions d'invalidité
 
- Tableau n°B-21 : Proportion des pensions de droit direct entrées en paiement portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL, de 2010 à 2020
+• Tableau n°B-21 : Proportion des pensions de droit direct entrées en paiement portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL, de 2010 à 2020
 
- Tableau n°B-22 : Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2020
+• Tableau n°B-22 : Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2020
 
 ##### C/ SÉRIES SUR LE FLUX DE DÉPARTS ANTICIPÉS HORS INVALIDITÉ EN 2020
 
- Tableau n°C-1 et n°C-1bis : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2014 et 2020, hors invalidité
+• Tableau n°C-1 et n°C-1bis : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2014 et 2020, hors invalidité
 
- Tableau n°C-2 : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique d’État, entre 2014 et 2020, hors invalidité
+• Tableau n°C-2 : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique d’État, entre 2014 et 2020, hors invalidité
 
- Tableau n°C-3 : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPE, entre 2014 et 2020, hors invalidité
+• Tableau n°C-3 : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPE, entre 2014 et 2020, hors invalidité
 
- Tableau n°C-4 : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique territoriale, entre 2014 et 2020, hors invalidité (1)
+• Tableau n°C-4 : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique territoriale, entre 2014 et 2020, hors invalidité (1)
 
- Tableau n°C-5 : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique territoriale, entre 2014 et 2020, hors invalidité
+• Tableau n°C-5 : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique territoriale, entre 2014 et 2020, hors invalidité
 
- Tableau n°C-6 : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPT, entre 2014 et 2020, hors invalidité
+• Tableau n°C-6 : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPT, entre 2014 et 2020, hors invalidité
 
- Tableau n°C-7 : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique hospitalière, entre 2014 et 2020, hors invalidité (1)
+• Tableau n°C-7 : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique hospitalière, entre 2014 et 2020, hors invalidité (1)
 
- Tableau n°C-8 : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique hospitalière, entre 2014 et 2020, hors invalidité
+• Tableau n°C-8 : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique hospitalière, entre 2014 et 2020, hors invalidité
 
- Tableau n°C-9 : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2014 et 2020, hors invalidité
+• Tableau n°C-9 : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2014 et 2020, hors invalidité
 
 ##### D/ SÉRIES SUR LA SITUATION FINANCIÈRE ET DÉMOGRAPHIQUE DES RÉGIMES DE RETRAITE EN 2020
 
- Tableau n°D-1 : Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
+• Tableau n°D-1 : Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
 
- Tableau n°D-2 : Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
+• Tableau n°D-2 : Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
 
- Tableau n°D-3 : Dépenses et recettes du régime des pensions civiles et militaires de l'État et au titre des allocations temporaires d'invalidité (ATI) (programme 741 du compte d'affectation spéciale Pensions)
+• Tableau n°D-3 : Dépenses et recettes du régime des pensions civiles et militaires de l'État et au titre des allocations temporaires d'invalidité (ATI) (programme 741 du compte d'affectation spéciale Pensions)
 
- Tableau n°D-4 : Compte de résultat simplifié de la CNRACL
+• Tableau n°D-4 : Compte de résultat simplifié de la CNRACL
 
- Tableau n°D-5 : Évolution démographique de la branche des pensions civiles de l'État, de la CNRACL et du FSPOEIE
+• Tableau n°D-5 : Évolution démographique de la branche des pensions civiles de l'État, de la CNRACL et du FSPOEIE
 
 <!-- p. 178 -->
 <!-- entete-page: 178 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2022 -->
@@ -9290,7 +9290,7 @@ Institution de retraite complémentaire des agents non titulaires de l’État e
 
 Vérification des droits acquis et calcul du montant de la retraite d'un assuré, préalable à sa mise en paiement. La liquidation intervient après que l'assuré a formulé sa demande de retraite. La liquidation de la pension intervient, pour les titulaires civils, dans les cas suivants :
 
- en cas de radiation des cadres par atteinte de la limite d'âge (65 ans (67 ans à terme) pour les catégories sédentaires, 60 ans (62 ans) pour un certain nombre de corps classés en catégorie active et 55 ans (57 ans) pour des corps particuliers) ;  en cas d'admission à la retraite à la demande de l'agent sous condition de l’atteinte de l'âge d'ouverture des droits (60 ans pour les sédentaires et 55 ou 50 ans pour les agents ayant accomplis 15 ans de services actifs) ;  en cas de départ anticipé pour carrière longue, avant soixante ans, possible lorsqu'un fonctionnaire justifie, dans ce régime et le cas échéant dans les autres régimes obligatoires, d'une durée cotisée égale à la durée d’assurance exigée pour atteindre le taux plein l’année de ses 60 ans, augmentée de 0 à 8 trimestres selon l'âge de l'agent ;  en cas de départ à la retraite anticipé pour cause d'invalidité, possible lorsque le fonctionnaire n'a pas pu être reclassé dans un emploi compatible avec son état de santé ;  en cas de départ anticipé, possible sous certaines conditions pour les fonctionnaires handicapés atteints d’une incapacité permanente d’au moins 50 % ;  en cas de départ anticipé, possible lorsque le fonctionnaire civil est parent de trois enfants vivants, ou décédés par faits de guerre, ou d'un enfant vivant, âgé de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour chaque enfant, interrompu son activité dans certaines conditions. Ce dispositif est fermé pour les titulaires ne respectant pas ces conditions au 1er janvier 2012. Limite d’âge
+• en cas de radiation des cadres par atteinte de la limite d'âge (65 ans (67 ans à terme) pour les catégories sédentaires, 60 ans (62 ans) pour un certain nombre de corps classés en catégorie active et 55 ans (57 ans) pour des corps particuliers) ; • en cas d'admission à la retraite à la demande de l'agent sous condition de l’atteinte de l'âge d'ouverture des droits (60 ans pour les sédentaires et 55 ou 50 ans pour les agents ayant accomplis 15 ans de services actifs) ; • en cas de départ anticipé pour carrière longue, avant soixante ans, possible lorsqu'un fonctionnaire justifie, dans ce régime et le cas échéant dans les autres régimes obligatoires, d'une durée cotisée égale à la durée d’assurance exigée pour atteindre le taux plein l’année de ses 60 ans, augmentée de 0 à 8 trimestres selon l'âge de l'agent ; • en cas de départ à la retraite anticipé pour cause d'invalidité, possible lorsque le fonctionnaire n'a pas pu être reclassé dans un emploi compatible avec son état de santé ; • en cas de départ anticipé, possible sous certaines conditions pour les fonctionnaires handicapés atteints d’une incapacité permanente d’au moins 50 % ; • en cas de départ anticipé, possible lorsque le fonctionnaire civil est parent de trois enfants vivants, ou décédés par faits de guerre, ou d'un enfant vivant, âgé de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour chaque enfant, interrompu son activité dans certaines conditions. Ce dispositif est fermé pour les titulaires ne respectant pas ces conditions au 1er janvier 2012. Limite d’âge
 
 Dans la fonction publique, la limite d’âge est l’âge auquel le fonctionnaire est admis d’office à la retraite, sans décote. Il peut néanmoins poursuivre son activité dans certains cas. Pour les fonctionnaires de catégorie sédentaire, cet âge coïncide avec l’âge de la retraite à taux plein pour les salariés du privé, soit entre 65 et 67 ans (67 à partir de la génération née en 1955). LOLF
 

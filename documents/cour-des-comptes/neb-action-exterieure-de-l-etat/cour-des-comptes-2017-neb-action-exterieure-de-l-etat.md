@@ -49,7 +49,7 @@ errata: []
 
 Principaux opérateurs :
 
- Agence pour l’enseignement français à l’étranger (AEFE)  Atout France  Campus France  Institut français
+• Agence pour l’enseignement français à l’étranger (AEFE) • Atout France • Campus France • Institut français
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
@@ -1310,9 +1310,9 @@ Deux décrets ont annulé 180,8 M€ en AE et 190 M€ en CP :
 
 o Le décret d’avance du 20 juillet 2017 a annulé 163,3 M€ de crédits en AE et 165,5 M€ en CP :
 
- 91,1 M€ en AE et 95,4 M€ en CP sur le programme 105.  12,1 M€ en AE et 10,3 en CP sur le programme 151.  60 M€ en AE et CP sur le programme 185. o Le décret d’avance du 30 novembre 2017 a annulé 35,8 M€ en AE et 42,9 en CP :
+▪ 91,1 M€ en AE et 95,4 M€ en CP sur le programme 105. ▪ 12,1 M€ en AE et 10,3 en CP sur le programme 151. ▪ 60 M€ en AE et CP sur le programme 185. o Le décret d’avance du 30 novembre 2017 a annulé 35,8 M€ en AE et 42,9 en CP :
 
- 35,8 M€ en AE et 40,4 M€ en CP sur le programme 105.  7 963 € en AE et 2,5 M€ en CP sur le programme 151.
+▪ 35,8 M€ en AE et 40,4 M€ en CP sur le programme 105. ▪ 7 963 € en AE et 2,5 M€ en CP sur le programme 151.
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
@@ -1323,12 +1323,12 @@ La loi de finances rectificatives votée le 28 décembre 2017 ouvre 12 500 € s
 
 Les transferts d’ouverture et d’annulation de crédits pour l’année 2017 s’élèvent pour l’ensemble de la mission (dont titre 2) à 10,07 M€ en AE et en CP. Ils sont répartis de la façon suivante :
 
-o Programme 105 : les ouvertures de crédits se sont élevées à 7,96  M€ en AE=CP et les annulations de crédits se sont élevées à 6,36 M€ en AE=CP.  Une contribution du ministère de la défense au financement des opérations immobilières et charges communes des services à l’étranger (5,5 M€ en AE=CP).  Le financement à 50 % des coûts de formation des apprentis (0,099 M € en AE=CP).  Une participation à la campagne pour la candidature française au poste de DG de l’UNESCO (0,09 M€ en AE=CP).  Une contribution du ministère de la défense au loyer du poste de Mogadiscio (0,52 M€ en AE=CP).  Une participation du ministère de la défense au fonctionnement de la Commission nationale pour l’élimination des mines antipersonnel (CNEMA) (0,035 M€ en AE=CP).  Une annulation concernant la participation du MEAE aux frais relatifs aux actions de formation de soutien des stagiaires militaires étrangers (6,36 M€ en AE=CP).  Trois autres transferts en titre 2 ont eu lieu sur ce programme : le transfert de la masse salariale de cinq ETPT de conseillers sûreté immigration (CSI) du ministère de l’intérieur (0,9 M€ en AE=CP), une contribution du ministère de la défense aux dépenses de personnel en poste à l’étranger (0,74 M € en AE=CP) et le financement à 50 % des coûts de formation des apprentis (0,059 M € en AE=CP). o Programme 151 : les ouvertures de crédits se sont élevées à 0,39 M€ en AE=CP sur du titre 2 et concernent la contribution du ministère de l’intérieur aux dépenses de personnel pour les élections 2017. Il n’y a pas eu d’annulations. o Programme 185 : les ouvertures de crédits se sont élevées à 8 M€ en AE=CP.
+o Programme 105 : les ouvertures de crédits se sont élevées à 7,96  M€ en AE=CP et les annulations de crédits se sont élevées à 6,36 M€ en AE=CP. ▪ Une contribution du ministère de la défense au financement des opérations immobilières et charges communes des services à l’étranger (5,5 M€ en AE=CP). ▪ Le financement à 50 % des coûts de formation des apprentis (0,099 M € en AE=CP). ▪ Une participation à la campagne pour la candidature française au poste de DG de l’UNESCO (0,09 M€ en AE=CP). ▪ Une contribution du ministère de la défense au loyer du poste de Mogadiscio (0,52 M€ en AE=CP). ▪ Une participation du ministère de la défense au fonctionnement de la Commission nationale pour l’élimination des mines antipersonnel (CNEMA) (0,035 M€ en AE=CP). ▪ Une annulation concernant la participation du MEAE aux frais relatifs aux actions de formation de soutien des stagiaires militaires étrangers (6,36 M€ en AE=CP). ▪ Trois autres transferts en titre 2 ont eu lieu sur ce programme : le transfert de la masse salariale de cinq ETPT de conseillers sûreté immigration (CSI) du ministère de l’intérieur (0,9 M€ en AE=CP), une contribution du ministère de la défense aux dépenses de personnel en poste à l’étranger (0,74 M € en AE=CP) et le financement à 50 % des coûts de formation des apprentis (0,059 M € en AE=CP). o Programme 151 : les ouvertures de crédits se sont élevées à 0,39 M€ en AE=CP sur du titre 2 et concernent la contribution du ministère de l’intérieur aux dépenses de personnel pour les élections 2017. Il n’y a pas eu d’annulations. o Programme 185 : les ouvertures de crédits se sont élevées à 8 M€ en AE=CP.
 
 <!-- p. 73 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 73 -->
 
- Contribution du ministère de la culture à la restauration de l’église Sainte-Marie des suffrages de l’Aquila (0,34 M€), endommagée lors du séisme de 2009.  Contribution interministérielle au financement de la part française à l’Alliance internationale pour la protection du patrimoine dans les zones de conflit (ALIPH) (7,76 M€).
+▪ Contribution du ministère de la culture à la restauration de l’église Sainte-Marie des suffrages de l’Aquila (0,34 M€), endommagée lors du séisme de 2009. ▪ Contribution interministérielle au financement de la part française à l’Alliance internationale pour la protection du patrimoine dans les zones de conflit (ALIPH) (7,76 M€).
 
 Quatre virements ont été effectués entre les programmes :
 

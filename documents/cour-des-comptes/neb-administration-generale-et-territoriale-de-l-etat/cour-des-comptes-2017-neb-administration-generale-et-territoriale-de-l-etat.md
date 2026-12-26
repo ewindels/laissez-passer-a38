@@ -56,7 +56,7 @@ errata: []
 
 ###### Principaux opérateurs :
 
- Agence nationale des titres sécurisés (ANTS)  Conseil national des activités privées de sécurité (CNAPS)  Le GIP « Réinsertion et citoyenneté »
+• Agence nationale des titres sécurisés (ANTS) • Conseil national des activités privées de sécurité (CNAPS) • Le GIP « Réinsertion et citoyenneté »
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->

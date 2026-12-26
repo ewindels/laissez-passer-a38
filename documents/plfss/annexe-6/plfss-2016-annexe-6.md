@@ -782,7 +782,7 @@ A ce titre, deux mécanismes permettent d’assurer la neutralité de ces flux f
 
 ### 2.3.1. Une situation initiale dégradée
 
- Les réformes de 2006 et 2007 et l’apurement de la dette entre l’Etat et la sécurité sociale
+• Les réformes de 2006 et 2007 et l’apurement de la dette entre l’Etat et la sécurité sociale
 
 En 2007, la Caisse de la dette publique (CDP), qui détenait 5,1 Md€ de titres émis par l'ACOSS, a abandonné cette créance, en contrepartie de l'abandon de créances du même montant détenues par le régime général de sécurité sociale sur l'État au titre de retards accumulés dans la prise en charge de certains dispositifs (compensation d'exonérations de cotisations sociales, aide médicale d'État, allocation de parent isolé, etc.). Cette opération avait commencé en 2006 : la CDP avait alors reçu une dotation de l'État de 5 Md€ pour acheter des titres émis par l'ACOSS. Pour les administrations publiques dans leur ensemble, comme pour les seules administrations de sécurité sociale, les deux abandons de créance de 2007 se neutralisaient mais contribuaient à un renforcement de la neutralité des flux entre l’Etat et les organismes de sécurité sociale.
 
@@ -794,11 +794,11 @@ Après ces opérations croisées de reprise de dettes, une circulaire du minist�
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 <!-- pied-page: 24 • PLFSS 2016 - Annexe 6 -->
 
- les échéanciers limitent à trois le nombre des versements dans l’année à raison d’un versement par trimestre au cours des 3 premiers trimestres et au plus tard le 15 septembre (cette règle a été révisé notamment en 2015 pour échelonner les versements les plus importants et optimiser la trésorerie de l’ACOSS) ;
+− les échéanciers limitent à trois le nombre des versements dans l’année à raison d’un versement par trimestre au cours des 3 premiers trimestres et au plus tard le 15 septembre (cette règle a été révisé notamment en 2015 pour échelonner les versements les plus importants et optimiser la trésorerie de l’ACOSS) ;
 
- la réserve de précaution ne peut être concentrée, pour un programme, sur les seuls crédits destinés à la sécurité sociale et ne peut, concernant ces derniers excéder le taux de mise en réserve fixé dans l’exposé des motifs du projet de loi de finances initiale ;
+− la réserve de précaution ne peut être concentrée, pour un programme, sur les seuls crédits destinés à la sécurité sociale et ne peut, concernant ces derniers excéder le taux de mise en réserve fixé dans l’exposé des motifs du projet de loi de finances initiale ;
 
- l’engagement comptable de l’intégralité des autorisations d’engagement est effectué dès la signature des échéanciers (à hauteur des montants fixés par ceux-ci).
+− l’engagement comptable de l’intégralité des autorisations d’engagement est effectué dès la signature des échéanciers (à hauteur des montants fixés par ceux-ci).
 
 Les conventions passées entre l’Etat et les organismes pour les exonérations ciblées et les prestations servies par les régimes pour le compte de l’Etat ont été revues afin de respecter, dès 2008, les termes de cette circulaire. Les principales modifications portent sur le mode de calcul des versements (basé sur les dotations en loi de finances initiale minorées au plus du taux de réserve mentionné dans l’exposé des motifs de celle-ci) et sur la périodicité des versements, ramenés de 12 à 3 pour les dispositifs supérieurs à 150 M€, et à un versement unique au 30 juin pour les autres dispositifs.
 

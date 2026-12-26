@@ -3456,19 +3456,19 @@ Les contrats d’objectifs et de performance des six agences de l’eau ont ét�
 
 Les axes stratégiques auxquels doivent répondre les six agences de l’eau sur cette période sont les suivants :
 
- Renforcer les partenariats avec les acteurs locaux et les collectivités territoriales dans une logique de contractualisation et poursuivre les synergies existantes avec les services de
+➢ Renforcer les partenariats avec les acteurs locaux et les collectivités territoriales dans une logique de contractualisation et poursuivre les synergies existantes avec les services de
 
 l’État et les autres opérateurs de l’eau et de la biodiversité, notamment l’Office français de la biodiversité, au service d’une meilleure qualité de l’eau et de la protection des écosystèmes ;
 
- Agir pour améliorer l’état des eaux et le fonctionnement des écosystèmes aquatiques,
+➢ Agir pour améliorer l’état des eaux et le fonctionnement des écosystèmes aquatiques,
 
 humides et marins côtiers dans le cadre des 11ᵉs programmes d’intervention en priorisant et en ciblant les actions les plus efficaces, pour atteindre les objectifs des directives cadre sur l'eau et la stratégie pour le milieu marin et contribuer à l’adaptation des territoires au changement climatique, à la reconquête de la biodiversité et à la prévention des impacts de l’environnement sur la santé ;
 
- Faire vivre les solidarités : territoriale entre zones urbaines et zones rurales, au sein des EPCI, amont-aval à l’échelle du bassin versant et avec les façades littorales, en
+➢ Faire vivre les solidarités : territoriale entre zones urbaines et zones rurales, au sein des EPCI, amont-aval à l’échelle du bassin versant et avec les façades littorales, en
 
 accompagnant les collectivités dans la structuration des compétences eaux potable et assainissement et gestion des milieux aquatiques et prévention des inondations, internationale en aidant des projets en faveur de pays moins favorisés en matière d’accès à la ressource en eau et d'assainissement ;
 
- Optimiser l’organisation et le fonctionnement des agences de l’eau notamment via le
+➢ Optimiser l’organisation et le fonctionnement des agences de l’eau notamment via le
 
 déploiement des chantiers de mutualisations inter-agences, et la simplification et la dématérialisation des procédures tant pour les usagers que pour les équipes.
 

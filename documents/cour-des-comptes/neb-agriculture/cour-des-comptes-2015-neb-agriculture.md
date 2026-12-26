@@ -125,7 +125,7 @@ Dépenses fiscales
 
 ###### Principaux opérateurs :
 
- Office national des forêts (ONF)  Agence de services et de paiement (ASP)  FranceAgriMer (FAM)  Anses
+• Office national des forêts (ONF) • Agence de services et de paiement (ASP) • FranceAgriMer (FAM) • Anses
 
 Plafonds d'emplois et exécution en ETPT pour l’État et ses opérateurs :
 

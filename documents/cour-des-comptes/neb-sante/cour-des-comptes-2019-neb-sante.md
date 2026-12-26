@@ -557,11 +557,11 @@ La hausse de 36 M€ des dépenses d’intervention du programme 183 résulte po
 <!-- p. 25 -->
 <!-- entete-page: MISSION SANTÉ 25 -->
 
-des dépenses d’AME de droit commun engagées par l’Assurance
+•des dépenses d’AME de droit commun engagées par l’Assurance
 
 maladie supérieures de 29 M€ à celles de l’année 2018, soit une hausse de 3 % ;
 
-une budgétisation des dépenses d’AME de droit commun supérieure
+•une budgétisation des dépenses d’AME de droit commun supérieure
 
 à la dépense effective de l’Assurance maladie de 20,8 M€ en 2019, contre un écart de 13,7 M€ en 2018, soit 7 M€ d’écart supplémentaire pour le programme 183 en 2019. Ces écarts par rapport aux prévisions sont difficilement évitables, compte tenu des déterminants des dépenses d’AME.
 

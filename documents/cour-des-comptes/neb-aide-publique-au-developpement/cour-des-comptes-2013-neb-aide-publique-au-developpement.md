@@ -247,9 +247,9 @@ Sur le programme 209, l’écart entre dépenses et crédits en LFI est de 4 % e
 
 a) Les écarts entre la LFI et les crédits ouverts en début d’année
 
-Sur le programme 209, l’écart de 2 à 4% en AE et CP, s’explique par :  la mise en réserve légale de précaution de 6% appliquée à la totalité des crédits votés en LFI, soit146, 21 M€ en AE et 147, 7 M€ en CP ;  le dégel de réserve en fin d’année de 55,4 M€ en AE et 63,3 M€ en
+Sur le programme 209, l’écart de 2 à 4% en AE et CP, s’explique par : ▪ la mise en réserve légale de précaution de 6% appliquée à la totalité des crédits votés en LFI, soit146, 21 M€ en AE et 147, 7 M€ en CP ; ▪ le dégel de réserve en fin d’année de 55,4 M€ en AE et 63,3 M€ en
 
-CP ;  une mise en réserve additionnelle de 42,7M€ en AE=CP ;  les reports de crédits à hauteur de 54,5 M€ en AE et 0,905 M€ en CP ;  un surgel de 42,83 M€ en AE=CP.
+CP ; ▪ une mise en réserve additionnelle de 42,7M€ en AE=CP ; ▪ les reports de crédits à hauteur de 54,5 M€ en AE et 0,905 M€ en CP ; ▪ un surgel de 42,83 M€ en AE=CP.
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 13 -->

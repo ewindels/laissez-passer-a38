@@ -107,7 +107,7 @@ Prévu par le 4° de l’article 58 de la loi organique relative aux lois de fin
 
 - le (ou les) rapport(s) sur les ouvertures de crédits par décret d’avance en cours d’exercice (6° de l’article 58 de la LOLF), qui accompagne(nt) le projet de loi de finances comportant la demande de leur ratification.
 
-
+⁂
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
@@ -127,7 +127,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 <!-- p. 7 -->
 <!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -144,7 +144,7 @@ Le rapporteur général était M. Vareille, conseiller maître, assisté de Mme 
 
 Le contre-rapporteur était M. Giannesini, conseiller maître.
 
-
+⁂
 
 Le projet de rapport a été examiné le 1er avril 2025 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Hayez, rapporteur général, M. Charpy, Mme Camby, M. Meddah, Mme Mercereau, M. Lejeune et Mme Thibault, présidentes et présidents de chambre de la Cour, M. Albertini, M. Strassel, M. Roux, Mme Daussin-Charpantier, Mme Mouysset et Mme Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
 
@@ -152,7 +152,7 @@ Le présent rapport repose notamment sur 61 notes d’exécution budgétaire (NE
 
 Ces documents contiennent une analyse approfondie de l’exécution budgétaire par grande politique publique. Ils sont assortis de recommandations et complètent le diagnostic global.
 
-
+⁂
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->

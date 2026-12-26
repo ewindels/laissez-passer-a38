@@ -203,15 +203,15 @@ La mission Engagements financiers de l’État finance diverses dépenses liées
 
 Pour l’exercice 2013, l’État a honoré diverses catégories d’engagements financiers :
 
- en tant qu’émetteur de titres de dette, l’Etat s’est acquitté du paiement des intérêts sur ses emprunts dans le cadre du programme 117-Charge de la dette et trésorerie de l’Etat ;
+− en tant qu’émetteur de titres de dette, l’Etat s’est acquitté du paiement des intérêts sur ses emprunts dans le cadre du programme 117-Charge de la dette et trésorerie de l’Etat ;
 
- en tant que souscripteur d’engagements pris dans le cadre d’accords bien définis, l’Etat a apporté un concours financier à certains acteurs économiques bénéficiant de sa garantie dans le cadre du programme 114-Appels en garantie de l’Etat ;
+− en tant que souscripteur d’engagements pris dans le cadre d’accords bien définis, l’Etat a apporté un concours financier à certains acteurs économiques bénéficiant de sa garantie dans le cadre du programme 114-Appels en garantie de l’Etat ;
 
- dans le cadre de la politique de l’épargne, l’Etat finance, directement ou par l’intermédiaire d’institutions publiques ou privées, des aides accordées aux épargnants dans le cadre du programme 145 - Epargne ou aux bénéficiaires de rentes contractées avant 1987 dans le cadre du programme 168-Majoration de rentes ;
+− dans le cadre de la politique de l’épargne, l’Etat finance, directement ou par l’intermédiaire d’institutions publiques ou privées, des aides accordées aux épargnants dans le cadre du programme 145 - Epargne ou aux bénéficiaires de rentes contractées avant 1987 dans le cadre du programme 168-Majoration de rentes ;
 
- en tant qu’Etat membre de la zone euro, la France a acquis une participation au capital du mécanisme européen de stabilité (MES) dont le coût est financé par les crédits du programme 336 – Dotation en capital du MES.
+− en tant qu’Etat membre de la zone euro, la France a acquis une participation au capital du mécanisme européen de stabilité (MES) dont le coût est financé par les crédits du programme 336 – Dotation en capital du MES.
 
- À l’occasion de l’adoption du Pacte européen pour la croissance et l’emploi, la France s’est engagée à soutenir la politique d’investissement de l’Union européenne via un apport au capital de la Banque européenne d’investissement (BEI) financé par le programme 338 – Augmentation de capital de la BEI. La charge de la dette ainsi que les appels en garantie de l’Etat constituent deux des trois catégories de dépenses auxquelles l’article 10 de la loi organique relative aux lois de finances (LOLF) confère un caractère évaluatif. Les programmes Epargne, Majoration de rentes, Dotation en capital du MES et Augmentation de capital de la BEI abritent, quant à eux, des crédits limitatifs.
+− À l’occasion de l’adoption du Pacte européen pour la croissance et l’emploi, la France s’est engagée à soutenir la politique d’investissement de l’Union européenne via un apport au capital de la Banque européenne d’investissement (BEI) financé par le programme 338 – Augmentation de capital de la BEI. La charge de la dette ainsi que les appels en garantie de l’Etat constituent deux des trois catégories de dépenses auxquelles l’article 10 de la loi organique relative aux lois de finances (LOLF) confère un caractère évaluatif. Les programmes Epargne, Majoration de rentes, Dotation en capital du MES et Augmentation de capital de la BEI abritent, quant à eux, des crédits limitatifs.
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
@@ -462,9 +462,9 @@ Le programme 117 - Charge de la dette et trésorerie de l’Etat vient équilibr
 
 En 2013, la charge de la dette de l’Etat s’est élevée à 44,886 Md€, soit 2,0 Md€ en deçà des prévisions de la loi de finances initiale. Ce résultat tient à l’évolution favorable en cours d’année des taux d’intérêt et de l’inflation.
 
- le maintien des taux à court terme à un niveau très faible (+0,06 % en moyenne), grâce notamment à la baisse des taux directeurs de la Banque centrale européenne au mois de mai et à nouveau au mois novembre, a permis de limiter la charge des BTF à 158 M€, soit 698 M€ de moins que prévu en LFI ;
+− le maintien des taux à court terme à un niveau très faible (+0,06 % en moyenne), grâce notamment à la baisse des taux directeurs de la Banque centrale européenne au mois de mai et à nouveau au mois novembre, a permis de limiter la charge des BTF à 158 M€, soit 698 M€ de moins que prévu en LFI ;
 
- l’inflation française et européenne a marqué un ralentissement inattendu6 et contribué à réduire la charge des emprunts indexés de 1,3 Md€ par rapport aux prévisions. Le solde des opérations de trésorerie n’a été en revanche que légèrement inférieur aux prévisions de la LFI (-909 M€ contre -956 M€), la moindre rémunération des dépôts des correspondants (253 M€) ayant plus que compensé l’impact mécanique de la baisse des taux courts sur les recettes de placements (11 M€). Par ailleurs, la rémunération des fonds non consommables du premier programme d’investissements d’avenir qui a atteint en 2013 son régime de croisière, s’est élevée à 667 M€.
+− l’inflation française et européenne a marqué un ralentissement inattendu6 et contribué à réduire la charge des emprunts indexés de 1,3 Md€ par rapport aux prévisions. Le solde des opérations de trésorerie n’a été en revanche que légèrement inférieur aux prévisions de la LFI (-909 M€ contre -956 M€), la moindre rémunération des dépôts des correspondants (253 M€) ayant plus que compensé l’impact mécanique de la baisse des taux courts sur les recettes de placements (11 M€). Par ailleurs, la rémunération des fonds non consommables du premier programme d’investissements d’avenir qui a atteint en 2013 son régime de croisière, s’est élevée à 667 M€.
 
 [^6]: 6 La référence d’inflation du 25 juillet s’est établie à 0,65 % pour la France et à 1,3 % pour la zone euro contre une prévision de 1,75 %.
 
@@ -1523,7 +1523,7 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 63
 | Améliorer l'information préalable par les correspondants du Trésor de leurs opérations financières affectant le | 6.1 | Taux d'annonce des collectivités territoriales | 95 | 95 | 95 | 95 | 98 | 98 |
 | › |  | Taux d'annonce des établissements publics | 95 | 95 | 95 | 98 | 97 | 99 |
 | › compte du Trésor | 6.2 |  |  |  |  |  |  |  |
-| › Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d'incidents | 7.1 |  Qualité du système de contrôle: infraction au cahier interne de procédures | 0 | 0 | 0 | 0 | 2 | 0 |
+| › Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d'incidents | 7.1 | − Qualité du système de contrôle: infraction au cahier interne de procédures | 0 | 0 | 0 | 0 | 2 | 0 |
 | ›› |  | Qualité du système de contrôle: notation externe du contrôle interne | indicateur composite |  |  |  |  |  |
 | › | 7.2 | Nombre d'incidents d'exécution des opérations de dette et de trésorerie dégradant le niveau du compte BdF | 0 | 0 | 0 | 5 | 1 | 4 |
 | ›› |  | Nombre d'incidents d'exécution des opérations de dette et de trésorerie ne dégradant pas le niveau du compte BdF | 0 | 0 | 0 | 20 | 22 | 25 |

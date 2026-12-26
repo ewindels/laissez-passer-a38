@@ -496,7 +496,7 @@ Le MEAE indique que ses agents changent régulièrement d’imputation budgétai
 
 Toutefois, le MEAE indique qu’il réalise également un suivi de gestion des crédits de titre 2 ouverts par programme via ses outils de pilotage interne, dont on retrouve la traduction dans les rapports annuels de performance.
 
- Une sur-exécution de la masse salariale
+• Une sur-exécution de la masse salariale
 
 Avec un taux d’exécution de 103,0 % des crédits ouverts en LFI, l’exécution de la masse salariale a, à nouveau, connu une surconsommation (104,0 % en 2016 et 101,0 % en 2017), due en partie à une sous budgétisation rendant nécessaire l’ouverture de crédits en fin d’exercice. D’autres mouvements et des mesures d’économies sont aussi intervenus en gestion pour montant de + 18,2 M€ (cf. infra - § 2.4).
 
@@ -507,7 +507,7 @@ Avec un taux d’exécution de 103,0 % des crédits ouverts en LFI, l’exécuti
 | --- |
 | 954,4 M€. Le titre 2, au niveau de l’ensemble du périmètre ministériel, |
 | comprend des contributions au CAS Pensions de 165,7 M€ en exécution |
-| pour une dotation initiale de 158,6 M€.  Une mise en œuvre respectée du schéma d’emplois Le plafond d’emplois de la mission s’établit à 11 905 ETPT en 2018 contre 12 040 en 2017, soit une baisse de 135 ETPT. Cette évolution résulte : - de l’effet d’extension en année pleine du schéma d’emplois 2017 soit -104 ETPT, et d’une correction technique du plafond de - 14 ETPT ; - des mesures de transfert et de périmètre - 17 ETPT. L’exécution, avec 11 851 ETPT, montre une baisse de 54 ETPT (11 920 ETPT en 2017), mais reste en-deçà du seuil fixé en 2018. En gestion 2018, si des différences peuvent être constatées par catégories prises individuellement, la mise en œuvre du schéma d’emplois a été respectée toutes catégories d’emplois confondues, voire même dépassée (- 109 ETP au lieu des - 100 ETP prévus initialement par le schéma d’emplois 2018). Les conditions d’exécution du schéma d’emplois sont présentées par le MEAE au niveau de l’ensemble du périmètre ministériel y compris le T2 du programme 209. Au global, le MEAE estime que l’exécution de la programmation des effectifs de 2018 est à nouveau parvenue à atteindre les exigences de rationalisation. Les économies résultant de la mise en œuvre du schéma d’emplois ont pu être présentées mais leurs sous-jacents et la stratégie conduite demeurent insuffisamment documentés (cf. supra). Les économies en masse salariale s’élèvent, en 2018, à - 10,33 M€ hors CAS en année pleine. Compte-tenu des catégories d’emplois |
+| pour une dotation initiale de 158,6 M€. • Une mise en œuvre respectée du schéma d’emplois Le plafond d’emplois de la mission s’établit à 11 905 ETPT en 2018 contre 12 040 en 2017, soit une baisse de 135 ETPT. Cette évolution résulte : - de l’effet d’extension en année pleine du schéma d’emplois 2017 soit -104 ETPT, et d’une correction technique du plafond de - 14 ETPT ; - des mesures de transfert et de périmètre - 17 ETPT. L’exécution, avec 11 851 ETPT, montre une baisse de 54 ETPT (11 920 ETPT en 2017), mais reste en-deçà du seuil fixé en 2018. En gestion 2018, si des différences peuvent être constatées par catégories prises individuellement, la mise en œuvre du schéma d’emplois a été respectée toutes catégories d’emplois confondues, voire même dépassée (- 109 ETP au lieu des - 100 ETP prévus initialement par le schéma d’emplois 2018). Les conditions d’exécution du schéma d’emplois sont présentées par le MEAE au niveau de l’ensemble du périmètre ministériel y compris le T2 du programme 209. Au global, le MEAE estime que l’exécution de la programmation des effectifs de 2018 est à nouveau parvenue à atteindre les exigences de rationalisation. Les économies résultant de la mise en œuvre du schéma d’emplois ont pu être présentées mais leurs sous-jacents et la stratégie conduite demeurent insuffisamment documentés (cf. supra). Les économies en masse salariale s’élèvent, en 2018, à - 10,33 M€ hors CAS en année pleine. Compte-tenu des catégories d’emplois |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -521,7 +521,7 @@ Le MEAE indique que l’exécution du schéma d’emplois 2018 s’est inscrite 
 
 ###### 1.3.4.2 Les dépenses de fonctionnement
 
- Une exécution du titre 3 en hausse
+• Une exécution du titre 3 en hausse
 
 Les crédits inscrits en LFI 2018 au titre des dépenses de fonctionnement (942,5 M€) sont en augmentation par rapport à ceux figurant en LFI 2017 (901,8M€), soit une hausse de + 5 % (+ 1,4 % en 2017).
 
@@ -563,7 +563,7 @@ Source : MEAE.
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
- De fortes contraintes pesant sur les dépenses de fonctionnement
+• De fortes contraintes pesant sur les dépenses de fonctionnement
 
 Les dépenses du titre 3 sont fortement contraintes, essentiellement en ce qui concerne le programme 185, composé à près de 74 % de SCSP (HT2), et le programme 105 qui comporte les dépenses de loyers et de fonctionnement du réseau diplomatique21.
 
@@ -577,7 +577,7 @@ Même si cette recommandation est en cours de mise en œuvre22, elle est réité
 
 ###### 1.3.4.3 Les dépenses d’intervention
 
- Une exécution des dépenses d’intervention variable selon les
+• Une exécution des dépenses d’intervention variable selon les
 
 programmes
 
@@ -594,7 +594,7 @@ Sur le programme 105, les principaux postes budgétaires sont constitués des do
 
 Pour les programmes 151 et 185, le MEAE considère les dépenses d’intervention comme discrétionnaires. Pour le programme 151, les postes les plus importants sont l’aide à la scolarité (102,3 M€) et les aides sociales (13 M€). Pour le programme 185, les dépenses ont augmenté de 2,2 M€ par rapport à 2017 du fait de l’attribution de produits à Atout France (4,06 M€), de l’octroi d’une subvention exceptionnelle à la Fondation Alliance française (1 M€), des dépenses exceptionnelles telles que le financement du Forum sur la Gouvernance de l'Internet (0,7 M€), la contribution 2018 à l’exposition universelle 2020 (0,9 M€) ou la hausse ponctuelle de la subvention à l’Université franco-allemande (0,5 M€).
 
- La difficile maîtrise de l’évolution des dépenses d’intervention
+• La difficile maîtrise de l’évolution des dépenses d’intervention
 
 Pour l’ensemble des programmes, le périmètre des dépenses est stable depuis 2012. La consommation au niveau de la mission a augmenté de 7 % en 2018, pour des raisons qui varient selon les programmes.
 
@@ -854,9 +854,9 @@ Différents mouvements en gestion sont intervenus pour un montant de 18,2 M€.
 
 En fin de gestion, plusieurs mouvements de crédits sont intervenus pour abonder le titre 2 des programmes 151 et 105 , en sus d’un dégel total de la réserve de précaution39 (5,45 CAS compris) :
 
- Une ouverture de crédits de 27,2 M€40 (dont 20,1 M€ HCAS) en loi de finances rectificative (LFR) du 28 novembre 2018, pour couvrir ce que le MEAE estime être « une sous-budgétisation du PLF 2018 » ;
+• Une ouverture de crédits de 27,2 M€40 (dont 20,1 M€ HCAS) en loi de finances rectificative (LFR) du 28 novembre 2018, pour couvrir ce que le MEAE estime être « une sous-budgétisation du PLF 2018 » ;
 
- Des décrets de virements41 de crédits  :  annulation de 3,3 M€ sur le T2 du programme 209 de la mission  « Aide publique au développement » et annulation de 1,46 M€ sur le T2 du programme 185. Ce montant total annulé de 4,76 M€ a ensuite été intégralement viré sur le T2 du programme 151 (2,8 M€); et sur le T2 du programme 105 (1,96 M€)
+• Des décrets de virements41 de crédits  :  annulation de 3,3 M€ sur le T2 du programme 209 de la mission  « Aide publique au développement » et annulation de 1,46 M€ sur le T2 du programme 185. Ce montant total annulé de 4,76 M€ a ensuite été intégralement viré sur le T2 du programme 151 (2,8 M€); et sur le T2 du programme 105 (1,96 M€)
 
 ### 2.5 Le recours à un DDAI en toute fin de gestion
 

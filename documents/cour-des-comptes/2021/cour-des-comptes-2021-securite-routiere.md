@@ -25,7 +25,7 @@ errata: []
 
 ##### Juin 2021
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
@@ -116,7 +116,7 @@ errata: []
 - Réponses des administrations et organismes concernés — p. 283
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 7 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
@@ -192,7 +192,7 @@ PROCÉDURES ET MÉTHODES
 
 5°) des comparaisons internationales, fondées sur l’examen de cinq cas de pays européens : le Royaume-Uni, les Pays-Bas, la Suède, l’Allemagne et l’Espagne.
 
-
+⁂
 
 Le projet de rapport soumis pour adoption à la chambre du conseil a été préparé, puis délibéré le 5 mars 2021 par la quatrième chambre de la Cour, présidée par M. Andréani, président de chambre, et composée de Mme Démier, conseillère maître, présidente de section, de M. Bertucci, Mmes Faugère et Toraille, M. Michelet, conseillers maîtres, ainsi que M. Antoine, conseiller maître, Mmes Bronnec, De Castries, rapporteures extérieures, en tant que rapporteurs et, M. Lair, conseiller maître, en tant que contre-rapporteur.
 
@@ -3209,19 +3209,19 @@ L’application des principes retenus pour évaluer la politique de sécurité r
 
 ###### 1°) Des investigations dans les administrations centrales :
 
- délégation à la sécurité routière (DSR)
+• délégation à la sécurité routière (DSR)
 
- direction générale des infrastructures, des transports et de la mer (DGITM)
+• direction générale des infrastructures, des transports et de la mer (DGITM)
 
- direction générale de l’enseignement scolaire sur le sujet particulier du véhicule autonome : outre la DGITM, direction générale de l’énergie et du climat (DGEC), la direction générale des entreprises (DGE).
+• direction générale de l’enseignement scolaire sur le sujet particulier du véhicule autonome : outre la DGITM, direction générale de l’énergie et du climat (DGEC), la direction générale des entreprises (DGE).
 
 ###### 2°) Deux études quantitatives :
 
- l’une, menée en partenariat avec le CEREMA, analysant une base
+• l’une, menée en partenariat avec le CEREMA, analysant une base
 
 originale recensant l’accidentalité mortelle en France en 2015, et débouchant sur la production de statistiques descriptives sur les facteurs prévalent (cf. annexe 5) ;
 
- l’autre, fondée sur des données massives de l’ANTAI, consistant en une
+• l’autre, fondée sur des données massives de l’ANTAI, consistant en une
 
 série de tests économétriques pour juger de l’effectivité de la politique de contrôle sanction automatisée (cf. annexe 6).
 
@@ -3233,15 +3233,15 @@ série de tests économétriques pour juger de l’effectivité de la politique 
 
 ###### 4°) Des études territoriales, selon trois modalités :
 
- une étude exhaustive des documents généraux d’orientation (DGO), des
+• une étude exhaustive des documents généraux d’orientation (DGO), des
 
 plans départementaux d’action et de sécurité routière (PDASR) et des plans départementaux de contrôle routier (PDCR) produits par les préfectures durant la période sous revue ;
 
- des visites approfondies sur le terrain dans six départements, soit trois
+• des visites approfondies sur le terrain dans six départements, soit trois
 
 paires de départements se prêtant à une comparaison raisonnée, choisis en raison de leurs résultats contrastés sur le plan de l’accidentalité, sur la base de travaux statistiques pilotés par le service d’études sur les transports, les routes et leurs aménagements (SETRA) en 2011 : l’Yonne et la Charente ; l’Eure et les Ardennes ; la Gironde et les Bouches-du-Rhône. Des missions ont été effectuées sur place, à la rencontre des préfets, de leurs collaborateurs, des forces de sécurité intérieure, des services déconcentrés de l’État, des collectivités territoriales, des entreprises et milieux patronaux se préoccupant du risque professionnel, des responsables et militants associatifs œuvrant en faveur de la sécurité routière. Ces visites ont été précédées et suivies par un dialogue à distance permettant le recueil d’éléments documentaires et l’exploitation adéquate des informations collectées ;
 
- six ateliers citoyens (focus groups), conduits en juillet 2020, dans les
+• six ateliers citoyens (focus groups), conduits en juillet 2020, dans les
 
 mêmes départements, avec l’aide de l’IFOP, pour tester auprès de 72 usagers de la route (12 par focus group) les hypothèses issues de l’instruction, à propos du contrôle sanction, de l’adhésion et du pilotage.
 
@@ -3341,13 +3341,13 @@ Un bref retour sur la méthodologie utilisée par SOPRA-STERIA doit être tout d
 
 68 critères de classification utilisés dans leur étude sont les suivants :
 
- population (nombre total, pourcentage par classes d’âge, pourcentage par activités professionnelles) ;  topographie (superficie, pourcentage de surface montagneuse) ;  climat (précipitations, températures minimum et maximum, ensoleillement) ;  territoire (pourcentage espaces urbains, périurbains, multipolaires, ruraux, nombre de communes selon leur taille) ;  tourisme (nombre de nuitées d’hôtels et de camping, pourcentage de résidences secondaires) ;
+• population (nombre total, pourcentage par classes d’âge, pourcentage par activités professionnelles) ; • topographie (superficie, pourcentage de surface montagneuse) ; • climat (précipitations, températures minimum et maximum, ensoleillement) ; • territoire (pourcentage espaces urbains, périurbains, multipolaires, ruraux, nombre de communes selon leur taille) ; • tourisme (nombre de nuitées d’hôtels et de camping, pourcentage de résidences secondaires) ;
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
- parc de véhicules (nombre de véhicules légers, VU, PL, TC, pourcentage ménages équipés d’au moins un véhicule) ;  immatriculations (nombre de 2RM immatriculés par an par exemple) ;  permis délivrés par an (A1 et A2, B) ;  vente de carburant par type ;  linéaires et débits moyens (sur autoroutes, nationales, départementales et communales) ;  activité économique (PIB, nombre d’entreprises de transport, nombre de tonnes de marchandises).
+• parc de véhicules (nombre de véhicules légers, VU, PL, TC, pourcentage ménages équipés d’au moins un véhicule) ; • immatriculations (nombre de 2RM immatriculés par an par exemple) ; • permis délivrés par an (A1 et A2, B) ; • vente de carburant par type ; • linéaires et débits moyens (sur autoroutes, nationales, départementales et communales) ; • activité économique (PIB, nombre d’entreprises de transport, nombre de tonnes de marchandises).
 
 La méthode utilisée par SOPRA-STERIA pour créer les classes de département est une analyse en composantes principales permettant d’identifier ces sept classes de départements. Le nombre de classes pertinent a été identifié par la méthode dite du coude dans la contribution à la restitution de variance des axes factoriels. La description dans ce document des classes retenues emprunte très largement à celle proposée dans le rapport de SOPRA-STERIA.
 
@@ -3594,9 +3594,9 @@ Enfin, quelques-uns (Belgique, Finlande, par exemple) sanctionnent de façon dif
 
 Il est obligatoire dans tous les États membres :
 
- pour la ceinture, tant à l'avant qu'à l'arrière du véhicule ;
+• pour la ceinture, tant à l'avant qu'à l'arrière du véhicule ;
 
- pour le casque, tant pour le conducteur de la moto que pour le passager.
+• pour le casque, tant pour le conducteur de la moto que pour le passager.
 
 ###### L’usage des téléphones portables
 
@@ -3694,45 +3694,45 @@ Le CEREMA est gestionnaire du BAAC. Ce dernier est disponible via une base intit
 
 Au total, 2 878 accidents mortels sont recensés dans FLAM sur les 3300 accidents mortels de l’année 2015. Cette perte d’environ 13 % des accidents s’expliquent notamment par divers facteurs :
 
- des accidents sont toujours en cours d’enquête,
+• des accidents sont toujours en cours d’enquête,
 
- 61 PV non présents dans le BAAC car correspondant à des suicides et/ou
+• 61 PV non présents dans le BAAC car correspondant à des suicides et/ou
 
 malaises,
 
- le périmètre de FLAM se limite à la France métropolitaine et aux DOM.
+• le périmètre de FLAM se limite à la France métropolitaine et aux DOM.
 
 La zone Pacifique n’est pas couverte.
 
 FLAM est constituée de 11 tables portant sur :
 
- les caractéristiques de l’accident (date, jour, intersection, agglomération,
+• les caractéristiques de l’accident (date, jour, intersection, agglomération,
 
 nombre de véhicules…),
 
- le conducteur (sexe, âge, profession, présence d’alcool de sang, validité
+• le conducteur (sexe, âge, profession, présence d’alcool de sang, validité
 
 permis…),
 
- le déroulement de l’accident (situation de la conduite, situation de
+• le déroulement de l’accident (situation de la conduite, situation de
 
 l’accident, situation d’urgence…),
 
- l’environnement (luminosité, éclairage, météo…),
+• l’environnement (luminosité, éclairage, météo…),
 
- le(s) facteur(s) de l’accident (type de facteur, facteur détaillé…),
+• le(s) facteur(s) de l’accident (type de facteur, facteur détaillé…),
 
- le(s) impliqué(s) (nombre de véhicules, nombre de piétons…),
+• le(s) impliqué(s) (nombre de véhicules, nombre de piétons…),
 
- le lieu (nom de la commune, code postal, code INSEE…),
+• le lieu (nom de la commune, code postal, code INSEE…),
 
- nTBH (nombre de passagers tués, blessés, hospitalisés…),
+• nTBH (nombre de passagers tués, blessés, hospitalisés…),
 
- le(s) passager(s) (sexe, âge, position, lien, dispositif de sécurité…),
+• le(s) passager(s) (sexe, âge, position, lien, dispositif de sécurité…),
 
- le(s) véhicule(d) (type de véhicule, marque, carburant…),
+• le(s) véhicule(d) (type de véhicule, marque, carburant…),
 
- la voie (nom de voie, aménagement, profil, pente, vitesse, chantier …).
+• la voie (nom de voie, aménagement, profil, pente, vitesse, chantier …).
 
 La plus-value de FLAM réside dans la caractérisation de la situation de l’accident, représentée par des pictogrammes, mais également dans une analyse pointilleuse des facteurs, qu’ils soient principaux ou aggravants.
 
@@ -4112,37 +4112,37 @@ Plus précisément, FLAM comporte environ 90 facteurs infrastructures, 50 facteu
 
 Ces 16 APAM sont :
 
- alcool
+• alcool
 
- vitesse excessive ou inadaptée
+• vitesse excessive ou inadaptée
 
- stupéfiant
+• stupéfiant
 
- priorité (non-respect des règles de priorité)
+• priorité (non-respect des règles de priorité)
 
- téléphone ou distracteurs technologiques
+• téléphone ou distracteurs technologiques
 
- malaise
+• malaise
 
- somnolence ou fatigue
+• somnolence ou fatigue
 
- inattention (autre que distracteur, téléphone ou appareil électronique)
+• inattention (autre que distracteur, téléphone ou appareil électronique)
 
- facteurs liés au véhicule
+• facteurs liés au véhicule
 
- obstacle sur voie circule
+• obstacle sur voie circule
 
- contresens
+• contresens
 
- dépassement dangereux
+• dépassement dangereux
 
- changement de file
+• changement de file
 
- non-respect des distances de sécurité
+• non-respect des distances de sécurité
 
- autres causes (si aucune autre cause APAM)
+• autres causes (si aucune autre cause APAM)
 
- cause indéterminée (aucune cause claire APAM)
+• cause indéterminée (aucune cause claire APAM)
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
@@ -4285,17 +4285,17 @@ Tableau n° 32 : détail par famille de facteurs des causes les plus souvent rel
 
 Pour rappel les trois plus importants par ordre décroissant :
 
- Humain : vitesse, alcool, stupéfiants,
+• Humain : vitesse, alcool, stupéfiants,
 
- Véhicule : faible perceptibilité des 2RM, état des pneus, puissance du
+• Véhicule : faible perceptibilité des 2RM, état des pneus, puissance du
 
 véhicule,
 
- Infrastructures : mauvaise adéquation de l'infrastructure, Mauvaise
+• Infrastructures : mauvaise adéquation de l'infrastructure, Mauvaise
 
 adéquation de l'infrastructure, Absence de possibilités d’évitement et de récupération,
 
- Conditions de circulation : (mauvaise adéquation de l'infrastructure),
+• Conditions de circulation : (mauvaise adéquation de l'infrastructure),
 
 éblouissement, météo dégradée, visibilité.
 
@@ -4379,17 +4379,17 @@ Pour rappel, parmi eux, les trois plus importants par ordre décroissant :
 
 ###### Cas 1 :
 
- Humain : vitesse, alcool, stupéfiants
+• Humain : vitesse, alcool, stupéfiants
 
- Véhicule : faible perceptibilité des 2RM, état des pneus, puissance du
+• Véhicule : faible perceptibilité des 2RM, état des pneus, puissance du
 
 véhicule
 
- Infrastructures : absence de possibilité de récupération et d’évitement,
+• Infrastructures : absence de possibilité de récupération et d’évitement,
 
 visibilité, lisibilité
 
- Conditions de circulation : éblouissement, météo dégradée, visibilité
+• Conditions de circulation : éblouissement, météo dégradée, visibilité
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
@@ -4397,15 +4397,15 @@ visibilité, lisibilité
 
 ###### Cas 2 :
 
- Humain : alcool, vitesse, stupéfiants
+• Humain : alcool, vitesse, stupéfiants
 
- Véhicule : état des pneus, état du véhicule, autre facteur véhicule
+• Véhicule : état des pneus, état du véhicule, autre facteur véhicule
 
- Infrastructures : absence de possibilité de récupération et d’évitement,
+• Infrastructures : absence de possibilité de récupération et d’évitement,
 
 visibilité, lisibilité
 
- Conditions de circulation : éblouissement, météo dégradée, mauvaise
+• Conditions de circulation : éblouissement, météo dégradée, mauvaise
 
 adéquation de l’infrastructure
 
@@ -4596,7 +4596,7 @@ L’article est organisé de la façon suivante. Dans une première partie, nous
 
 L’étude repose sur deux hypothèses fortes, qui ne valent que de principe :
 
- Les conducteurs avaient conscience durant cette période de l’état de dégradation du parc radar. C’est une hypothèse qu’il est difficile de vérifier directement. Les radars étaient alors nombreux à être visiblement bâchés ou recouverts de peinture, les rendant impropres à flasher les véhicules. Certains étaient évidemment hors service en raison de bris ou d’incendies volontaires. Il est probable, mais non prouvé, que les conducteurs le percevaient clairement. On rappelle que 80 % des trajets sont effectués par des « habitués » des lieux empruntés qui ont loisir de constater ces dégradations. De plus, une fraction non négligeable des usagers de la route utilise des dispositifs les informant sur la présence de radars fonctionnels (type Waze, Coyote, etc.). Par ailleurs, une communication par les médias, insistante, attestait alors de cette dégradation et en informait le public. Si cette hypothèse n’est pas vérifiée, et que l’étude présentée l’accepte d’autorité, il convient de garder en mémoire au cours de son déroulé de cette limite.  Les données de l’ANTAI renseignent sur le comportement d’une sous-
+• Les conducteurs avaient conscience durant cette période de l’état de dégradation du parc radar. C’est une hypothèse qu’il est difficile de vérifier directement. Les radars étaient alors nombreux à être visiblement bâchés ou recouverts de peinture, les rendant impropres à flasher les véhicules. Certains étaient évidemment hors service en raison de bris ou d’incendies volontaires. Il est probable, mais non prouvé, que les conducteurs le percevaient clairement. On rappelle que 80 % des trajets sont effectués par des « habitués » des lieux empruntés qui ont loisir de constater ces dégradations. De plus, une fraction non négligeable des usagers de la route utilise des dispositifs les informant sur la présence de radars fonctionnels (type Waze, Coyote, etc.). Par ailleurs, une communication par les médias, insistante, attestait alors de cette dégradation et en informait le public. Si cette hypothèse n’est pas vérifiée, et que l’étude présentée l’accepte d’autorité, il convient de garder en mémoire au cours de son déroulé de cette limite. • Les données de l’ANTAI renseignent sur le comportement d’une sous-
 
 population de contrevenants. Les caractéristiques non observables de cette population peuvent être différentes de celles de la population ne commettant pas d’infraction à la vitesse maximum autorisée. Il est tentant d’étendre les observations réalisées sur cet échantillon à celle de tous les usagers de la route, mais ce serait alors ignorer ce risque de biais. De plus, même si une large proportion des automobilistes a été un jour ou l’autre prise en défaut sur la vitesse maximum autorisée, environ 70 % de la population des détenteurs du permis de conduire a tous ses points).
 
@@ -4604,11 +4604,11 @@ population de contrevenants. Les caractéristiques non observables de cette popu
 
 Nous cherchons précisément à établir les faits suivants :
 
- Pour toutes les voies de circulation, quelle que soit la limitation de vitesse
+• Pour toutes les voies de circulation, quelle que soit la limitation de vitesse
 
 qui y prévaut, les excès de vitesse ont-ils augmenté en nombre et en sévérité par rapport aux périodes passées ?
 
- L’effet du mouvement « gilets-jaunes » sur les comportements au volant,
+• L’effet du mouvement « gilets-jaunes » sur les comportements au volant,
 
 les dommages à la personne et la mortalité.
 
@@ -4620,15 +4620,15 @@ On remarquera que nous ne nous intéressons pas à la vitesse moyenne observée 
 
 Cela implique donc :
 
- de distinguer d’une part l’incivilité « ordinaire », c’est-à-dire celle qui
+• de distinguer d’une part l’incivilité « ordinaire », c’est-à-dire celle qui
 
 s’exprime communément au regard de la norme de VMA, en dehors de l’évènement « gilet jaune », et de tenter de la contraster avec une incivilité « conjoncturelle » qui aurait pu s’exprimer, au-delà de la destruction des radars, durant la période critique.
 
- pour ce qui est de la période des « gilets jaunes », d’identifier des
+• pour ce qui est de la période des « gilets jaunes », d’identifier des
 
 départements où les dégradations de radars étaient telles que l’hypothèse initiale (conscience de l’état dégradé du parc) est vraisemblablement plus criante, et pourrait avoir engendré un comportement différent des conducteurs. Concurremment, identifier des départements où cela n’a pas été le cas. Ces deux groupes de départements constitueront pour le premier, le groupe test, pour le second, le groupe témoin. Toutefois, il ne sera pas possible de réaliser une étude à contrefactuel non biaisée, car tout le territoire national a été touché par la crise.
 
- de calculer donc :
+• de calculer donc :
 
 - la disponibilité des radars pour établir des avis de contraventions (ACO)
 
@@ -4636,7 +4636,7 @@ une fois relevées les dossiers d’infractions (DIF), c’est-à-dire la mesure
 
 - le nombre de radars détruits, c’est-à-dire ceux qui ne pouvaient engendrer aucun dossier d’infraction durant la période d’intérêt (la condition étant alors que le cinémomètre est lui-même hors service). Cette analyse conduit à calculer ce que nous appelons taux de croissance des équipements fonctionnant (TCEF).
 
- de travailler sur des fenêtres temporelles adaptées à notre objectif : on
+• de travailler sur des fenêtres temporelles adaptées à notre objectif : on
 
 retient ici deux plages de 6 mois pour servir de base « avant » l’épisode, 10/2016-03/2017 (avant_1) et 10/2017-03/2018 (avant_2). L’épisode est quant à lui circonscrit sur la période 10/2018-03/2019 (pendant). Nous avons choisi de réduire la taille des fenêtre « avant » à six mois, bien que nous disposions des données sur toute l’année, de façon à capturer sur un intervalle de temps de même ampleur et positionné de façon identique à la période « pendant », des éléments influençant le trafic routier de façon similaire (conditions atmosphériques, ensoleillement, périodes de vacances etc.).
 
@@ -4644,7 +4644,7 @@ retient ici deux plages de 6 mois pour servir de base « avant » l’épisode, 
 <!-- entete-page: ANNEXES 245 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
- pour les différentes études prévues (globale ou par type de route),
+• pour les différentes études prévues (globale ou par type de route),
 
 d’analyser le nombre et l’ampleur des excès de vitesse constatés pour les groupes tests et témoin. Une étude par différence de différences est mise en œuvre pour contrôler les évolutions endogènes qui se seraient produites en absence du choc « gilet jaunes », autant que possible.
 
@@ -4690,11 +4690,11 @@ La base de l’ONISR est celle du BAAC consolidé.
 
 Parmi les nombreuses informations qui y figurent, on dispose des :
 
- dates des accidents,
+• dates des accidents,
 
- département où ils ont eu lieu,
+• département où ils ont eu lieu,
 
- sévérité de ceux-ci (mort, blessés graves, blessés légers).
+• sévérité de ceux-ci (mort, blessés graves, blessés légers).
 
 Ces informations consolidées sont disponibles de janvier 2016 à décembre 2018, ce qui présente l’inconvénient de ne pas couvrir les trois premiers mois de 2019. Il est envisagé à ce stade d’étendre la base à ces mois sur des données non consolidées dès qu’elles seront disponibles.
 
@@ -4964,7 +4964,7 @@ En d’autres termes, dans quelle mesure l’excès vitesse moyen a augmenté da
 
 Le modèle économétrique à définir doit prendre en compte les résultats de l’excès de vitesse moyen en fonction :
 
- de sa constatation pendant ou avant l’épisode gilet jaune.
+• de sa constatation pendant ou avant l’épisode gilet jaune.
 
 Nous codons cette variable (qui est de facto une « variable de traitement ») sous forme binaire : « 0 » pour les mois courant de janvier 2016 à octobre 2018, « 1 » pour ceux allant de novembre 2018 à mars 2019.
 
@@ -4974,7 +4974,7 @@ Nous codons cette variable (qui est de facto une « variable de traitement ») s
 
 La valeur du coefficient estimé par régression, noté par la suite δ correspond au différentiel des excès de vitesse attribuable à leur observation avant ou pendant l’épisode critique au niveau global.
 
- du groupe de département étudié. Cette variable est également binaire :
+• du groupe de département étudié. Cette variable est également binaire :
 
 𝑋𝑖,𝑘= 1 𝑠𝑖 𝑔𝑟𝑜𝑢𝑝𝑒 𝑡𝑒𝑠𝑡 𝑋𝑖,𝑘= 0 𝑠𝑖 𝑔𝑟𝑜𝑢𝑝𝑒 𝑡é𝑚𝑜𝑖𝑛
 
@@ -4984,7 +4984,7 @@ L’estimateur du coefficient qui l’affecte, noté par la suite γ, correspond
 <!-- entete-page: ANNEXES 263 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
- du croisement les deux précédentes variables 𝑋𝑖,𝑘𝐷𝑖,𝑘.
+• du croisement les deux précédentes variables 𝑋𝑖,𝑘𝐷𝑖,𝑘.
 
 Ces deux variables étant binaires, le seul cas où leur produit vaut 1 correspond à l’épisode gilet jaune dans le groupe test. Dans l’estimation du modèle, la valeur du coefficient estimé pour ces variables croisées s’interprétera comme l’effet différentiel sur le dépassement de vitesse moyen dans le groupe test par rapport au groupe témoin pendant l’épisode critique (ce qui est noté θ par la suite).
 

@@ -99,29 +99,29 @@ Par lettre de mission du 30 janvier 2023, le ministre de l’économie, des fina
 
 La mission s’inscrit dans le contexte de préparation du projet de loi « industrie verte », annoncé par le ministre chargé de l’économie et des finances le 4 janvier 2023. Elle doit en effet contribuer aux travaux préparatoires relatifs au financement de la réindustrialisation1. Dans ce contexte, la lettre de mission est divisée en trois volets, qui invitent respectivement à :
 
- volet n° 1 : réaliser une cartographie des aides à la transition écologique des entreprises opérées par les Chambres de commerce et d’industrie (CCI) et les Chambres de métiers et de l’artisanat (CMA), par Bpifrance, par la Caisse des Dépôts et Consignations (CDC) et par l’Agence de l’environnement et de la maîtrise de l’énergie (Ademe) ;
+◆ volet n° 1 : réaliser une cartographie des aides à la transition écologique des entreprises opérées par les Chambres de commerce et d’industrie (CCI) et les Chambres de métiers et de l’artisanat (CMA), par Bpifrance, par la Caisse des Dépôts et Consignations (CDC) et par l’Agence de l’environnement et de la maîtrise de l’énergie (Ademe) ;
 
- volet n° 2 : évaluer, pour quatre aides aux ménages en matière de transition écologique2, la part des équipements subventionnés produits en France ainsi qu’à l’étranger ;
+◆ volet n° 2 : évaluer, pour quatre aides aux ménages en matière de transition écologique2, la part des équipements subventionnés produits en France ainsi qu’à l’étranger ;
 
- volet n° 3 : procéder à une revue de ces dépenses, en évaluant la pertinence, la cohérence et l’impact sur la transition écologique des aides et en proposant des pistes de rationalisation.
+◆ volet n° 3 : procéder à une revue de ces dépenses, en évaluant la pertinence, la cohérence et l’impact sur la transition écologique des aides et en proposant des pistes de rationalisation.
 
 Ce faisant, la mission s’inscrit aussi dans le contexte des revues de dépenses annoncées par le ministre chargé de l’économie et des finances le 4 janvier 2023.
 
 ###### La mission, constituée le 20 février 2023, s’est déroulée en deux phases :
 
- au terme de la première phase, la mission a remis un livrable d’étape le 20 mars 2023 portant principalement sur le panorama des aides des opérateurs de l’État en faveur de la transition écologique des entreprises (cf. annexe II) ;
+◆ au terme de la première phase, la mission a remis un livrable d’étape le 20 mars 2023 portant principalement sur le panorama des aides des opérateurs de l’État en faveur de la transition écologique des entreprises (cf. annexe II) ;
 
- au terme de la deuxième phase, la mission a formalisé le présent rapport de synthèse qui détaille ses constats et propositions s’agissant de la revue des aides en faveur de la transition écologique destinées aux entreprises et aux ménages.
+◆ au terme de la deuxième phase, la mission a formalisé le présent rapport de synthèse qui détaille ses constats et propositions s’agissant de la revue des aides en faveur de la transition écologique destinées aux entreprises et aux ménages.
 
 La mission s’est appuyée, pour ses travaux, sur les données et études dont elle a pu disposer, ainsi que sur une série d’auditions avec plus de 125 personnes dans le secteur public et le secteur privé (cf. annexe III).
 
 Dans ce contexte, le présent rapport (1) détaille l’offre des opérateurs de l’État d’aides à la transition écologique destinées aux entreprises et propose des pistes de rationalisation de cette offre ; et (2) évalue le contenu en importations des aides à la transition écologique destinées aux ménages et propose des pistes pour améliorer l’efficience des aides à la rénovation énergétique des logements. Le présent rapport est accompagné de la lettre de mission (cf. pièce jointe) et de trois annexes :
 
- annexe I : Évaluation des aides à la rénovation énergétique des logements ;
+◆ annexe I : Évaluation des aides à la rénovation énergétique des logements ;
 
- annexe II : Livrable d’étape sur les aides à la transition écologique des opérateurs ;
+◆ annexe II : Livrable d’étape sur les aides à la transition écologique des opérateurs ;
 
- annexe III : Liste des personnes rencontrées.
+◆ annexe III : Liste des personnes rencontrées.
 
 [^1]: 1 Ministère de l’économie et des finances, « Chantier réindustrialisation verte », séminaire du 8 décembre 2023. 2 Le bonus écologique et la prime à la conversion, MaPrimeRénov et les certificats d’économie d’énergie.
 
@@ -404,9 +404,9 @@ L’évaluation des dispositifs d’aide à la TEE apparaît, en l’état, lacu
 
 En l’absence d’évaluation d’impact pour la majorité des dispositifs et du manque d’indicateurs partagés par tous les opérateurs, il n’a pas été possible pour la mission d’évaluer leur efficacité et efficience comparées. Des travaux de l’IGF sont en cours pour identifier les modalités d’intervention de l’État à privilégier selon les objectifs poursuivis. Sans en préempter les conclusions, la mission note que :
 
- le rapport de l’IGF de 2022 sur l’action climatique des entreprises36 souligne que le principal frein identifié par les entreprises n’ayant pas réalisé d’investissement écologique sur leur processus de production est l’insuffisance des moyens financiers à disposition. Ce résultat apparaît cohérent avec les politiques publiques que les entreprises déclarent souhaiter pour encourager la transformation de leurs processus de production : les subventions à l’investissement et la fiscalité incitative sont préconisées ; a contrario, l’accompagnement des entreprises, la formation de salariés et l’appui en méthode et ingénierie ne sont pas privilégiés ;
+◆ le rapport de l’IGF de 2022 sur l’action climatique des entreprises36 souligne que le principal frein identifié par les entreprises n’ayant pas réalisé d’investissement écologique sur leur processus de production est l’insuffisance des moyens financiers à disposition. Ce résultat apparaît cohérent avec les politiques publiques que les entreprises déclarent souhaiter pour encourager la transformation de leurs processus de production : les subventions à l’investissement et la fiscalité incitative sont préconisées ; a contrario, l’accompagnement des entreprises, la formation de salariés et l’appui en méthode et ingénierie ne sont pas privilégiés ;
 
- le rapport de l’IGF de 2023 sur Bpifrance37 souligne l’importance de recentrer les efforts engagés par la banque publique et les ambitions de son plan stratégique autour des besoins liés à la transition écologique et énergétique des PME et ETI (cf. infra, section 1.2.2.2). À cette fin, il préconise de s’appuyer sur une garantie publique d’État déployée par Bpifrance, tout en identifiant un double enjeu de contrôle du niveau d’exigence des projets financés et de contrôle de la calibration des incitations pour éviter les effets d’aubaine et maximiser l’effet de levier du financement privé. Il suggère aussi de concentrer l’offre d’accompagnement de Bpifrance sur la transition écologique notamment.
+◆ le rapport de l’IGF de 2023 sur Bpifrance37 souligne l’importance de recentrer les efforts engagés par la banque publique et les ambitions de son plan stratégique autour des besoins liés à la transition écologique et énergétique des PME et ETI (cf. infra, section 1.2.2.2). À cette fin, il préconise de s’appuyer sur une garantie publique d’État déployée par Bpifrance, tout en identifiant un double enjeu de contrôle du niveau d’exigence des projets financés et de contrôle de la calibration des incitations pour éviter les effets d’aubaine et maximiser l’effet de levier du financement privé. Il suggère aussi de concentrer l’offre d’accompagnement de Bpifrance sur la transition écologique notamment.
 
 [^32]: 32 Les sites internet des CMA et CCI de Corse illustrent aussi bien cette hétérogénéité. 33 Cabinet I-Care, non daté, « Étude d’impact prêt Vert » : 380 537 tCO2 évitées et 925 tCO2 évitées par M€ de prêts ; 1 € de dotation de l’État permet l’octroi de 8,2 € de prêt vert, soit 132 € de dotation publique par tCO2 évitée. 34 Données non disponibles pour CMA France. 35 Le projet de COP 2023 2027 de CCI France évoque, par exemple : l’impact carbone ou la baisse de la consommation énergétique de l’entreprise ; les investissements générés par les entreprises accompagnées. 36 IGF, IGEDD, IGA, 2022, « Action climatique du Gouvernement, des collectivités territoriales et des entreprises. Bilan et propositions », annexe IV, p. 28. 37 IGF, 2023, « Évaluation des activités de la Banque publique d’investissement », p. 40.
 
@@ -414,7 +414,7 @@ En l’absence d’évaluation d’impact pour la majorité des dispositifs et d
 <!-- entete-page: Rapport -->
 <!-- pied-page: - 12 - -->
 
- le rapport de l’OCDE de 2022 sur le financement de la transition écologique des PME38 souligne la diversité des interventions publiques déployées à l’étranger : prêts, prises de participation, subventions et avances remboursables, instruments hybrides, garanties et dispositifs fiscaux. Il mentionne, au titre des aides directes, les subventions mises en place en Allemagne dans le cadre de la campagne « Action climat » subventionnant jusqu’à 6 % du montant du prêt contracté pour un projet « vert ». S’agissant des prêts publics, il met en avant le dispositif incitatif mis en place en Corée du Sud de modulation du taux d’intérêt en fonction de l’atteinte d’indicateurs de performance prédéfinis.
+◆ le rapport de l’OCDE de 2022 sur le financement de la transition écologique des PME38 souligne la diversité des interventions publiques déployées à l’étranger : prêts, prises de participation, subventions et avances remboursables, instruments hybrides, garanties et dispositifs fiscaux. Il mentionne, au titre des aides directes, les subventions mises en place en Allemagne dans le cadre de la campagne « Action climat » subventionnant jusqu’à 6 % du montant du prêt contracté pour un projet « vert ». S’agissant des prêts publics, il met en avant le dispositif incitatif mis en place en Corée du Sud de modulation du taux d’intérêt en fonction de l’atteinte d’indicateurs de performance prédéfinis.
 
 Les dispositifs d’aide à la transition écologique de faible ampleur se prêtent mal à une évaluation d’impact. La mission observe que l’éclatement des aides à la TEE se traduit par nombre de dispositifs de faible ampleur, en volumes financiers et en nombre d’entreprises accompagnées. Ainsi, sur les 65 dispositifs opérés par l’Ademe pour lesquels la mission a pu disposer du nombre d’entreprises aidées en 2022, seuls 14 d’entre eux (soit 22 %) ont aidé plus de 50 entreprises ; et seuls 2 ont accompagné plus de 500 entreprises (le dispositif Tremplin pour la transition écologique des PME et le Fonds Tourisme Durable). De même, parmi les sept prêts « verts » opérés par Bpifrance et créés après 2022, seuls le Prêt vert et le Prêt énergie environnement ont financé plus de 30 entreprises en 2022. La situation des CCI et des CMA apparaît encore plus illustrative de ce phénomène : les données d’enquête montrent que ~30 % des dispositifs régionaux des CMA et ~45 % des dispositifs régionaux ou déclinés d’une offre nationale des CCI ont accompagné moins de 30 entreprises en 2022. Cette situation suggère que, faute d’une taille critique minimale, de nombreux dispositifs ne pourront pas faire l’objet d’une évaluation robuste.
 
@@ -496,11 +496,11 @@ Enfin, les aides les plus simples en matière de TEE peuvent être distribuées 
 
 Dans ce contexte, la mission suggère de recentrer l’offre d’aides des opérateurs sur un catalogue de dispositifs moins nombreux, de taille critique, visibles au plan national et stables dans le temps51. Cette orientation suppose de supprimer nombre de dispositifs existants, notamment parmi ceux de faible ampleur, pour s’appuyer sur un nombre d’aides plus faible, à plus fort impact en matière de transition écologique et effet de levier, déployées dans une logique de parcours. L’offre devrait être structurée en trois étapes identifiables :
 
- une offre de diagnostics resserrée opérés par Bpifrance, les CCI et CMA étant chargées d’une sensibilisation de premier niveau et d’orienter les entreprises vers les autres opérateurs ;
+◆ une offre de diagnostics resserrée opérés par Bpifrance, les CCI et CMA étant chargées d’une sensibilisation de premier niveau et d’orienter les entreprises vers les autres opérateurs ;
 
- une offre de subventions resserrée distribuées par l’Ademe pour les plus complexes, par Bpifrance pour les aides s’inscrivant dans un parcours, par l’ASP pour les plus simples ;
+◆ une offre de subventions resserrée distribuées par l’Ademe pour les plus complexes, par Bpifrance pour les aides s’inscrivant dans un parcours, par l’ASP pour les plus simples ;
 
- le déploiement à grande échelle d’une « garantie verte », préconisée par le rapport de l’IGF sur Bpifrance, en complément d’une offre de prêts « verts » resserrée.
+◆ le déploiement à grande échelle d’une « garantie verte », préconisée par le rapport de l’IGF sur Bpifrance, en complément d’une offre de prêts « verts » resserrée.
 
 [^47]: 47 Cour des comptes, 2021, « Les chambres de commerce et d’industrie et les chambres de métiers et de l’artisanat : des réseaux en mutation, un avenir à mieux définir ». 48 CGE, 2023, « Audit flash sur le dispositif d’accompagnement des entreprises à la transition écologique par les réseaux consulaires CCI France et CMA France ». 49 Les recettes de TCCI finançant le programme transition écologique de la comptabilité analytique de CCI France représentaient 4 % du montant total des recettes de cette taxe affectée en 2021 ; le COP 2023 2027 prévoit, pour sa part, une cible de 23-24 % de TCCI affectée à cet axe en moyenne pour le réseau. Le projet de COP de CMA France n’était pas disponible en date de la mission. 50 IGF, 2022, ibid., p. 39. 51 Assemblée nationale, 2023, « Propositions des pilotes pour le projet de loi industrie verte », chantier 16, « Garantir une stabilité des normes sur 5 ans pour donner de la visibilité aux porteurs de projets industriels ».
 
@@ -644,9 +644,9 @@ Source : Légifrance ; mission.
 
 Le bonus écologique et la PAC ont financé à hauteur de ~960 M€ des voitures électriques et hybrides rechargeables particuliers importés en 2022. Le bonus écologique et la PAC ont représenté en 2022 respectivement 251 000 et 37 500 aides pour les ménages, pour un montant de 1 040 M€ et de 142 M€ cette même année, soit 1,2 Md€ au total. Les deux aides étant cumulables, le contenu en importations des deux aides apparaît relativement similaire :
 
- le bonus écologique a subventionné à hauteur de 81 % des véhicules électriques et hybrides rechargeables importés en 2022 (54 % en provenance de l’UE et 27 % en dehors de l’UE), soit l’équivalent de 841 M€ (cf. graphique 2) ;
+◆ le bonus écologique a subventionné à hauteur de 81 % des véhicules électriques et hybrides rechargeables importés en 2022 (54 % en provenance de l’UE et 27 % en dehors de l’UE), soit l’équivalent de 841 M€ (cf. graphique 2) ;
 
- la PAC a subventionné à hauteur de 86 % des véhicules électriques et hybrides rechargeables importés en 2022 (46 % en provenance de l’UE et 42 % en dehors de l’UE), soit l’équivalent de 122 M€ (cf. graphique 2).
+◆ la PAC a subventionné à hauteur de 86 % des véhicules électriques et hybrides rechargeables importés en 2022 (46 % en provenance de l’UE et 42 % en dehors de l’UE), soit l’équivalent de 122 M€ (cf. graphique 2).
 
 Ces estimations sur le bonus écologique apparaissent convergentes avec les travaux de la direction générale du Trésor et la direction générale des entreprises (DGE)77, qui fournissent des ordres de grandeur similaires. La mission relève par ailleurs que l’Institut des politiques publiques (IPP) conduit, dans la continuité des travaux d’évaluation du plan France Relance78, des travaux de recherche sur l’impact sur le solde commercial français du bonus/malus écologique, dont les conclusions finales devraient être rendues en juin/juillet 2023.
 
@@ -781,17 +781,17 @@ Une simplification du parcours usager commune aux deux aides pourrait être envi
 
 Un tel système présenterait des bénéfices pour les ménages, l’État et les entreprises :
 
- pour les ménages, en réalisant une démarche de demande d’aide et dépôt de documents unique, en facilitant la comparaison des devis « toutes aides comprises », en réduisant le non-recours aux aides et en supprimant l’enjeu, prégnant pour les ménages modestes, de gestion du surcroît de trésorerie que représentent les aides directes. De plus, la possibilité pour les ménages de signaler la non-qualité des travaux sur la plateforme après réalisation de l’opération devrait encourager la qualité des travaux ;
+◆ pour les ménages, en réalisant une démarche de demande d’aide et dépôt de documents unique, en facilitant la comparaison des devis « toutes aides comprises », en réduisant le non-recours aux aides et en supprimant l’enjeu, prégnant pour les ménages modestes, de gestion du surcroît de trésorerie que représentent les aides directes. De plus, la possibilité pour les ménages de signaler la non-qualité des travaux sur la plateforme après réalisation de l’opération devrait encourager la qualité des travaux ;
 
- pour l’État, en permettant d’unifier les contrôles sur place diligentés aujourd’hui de manière séparée par l’Anah (pour MaPrimeRénov) et par le ministère chargé de l’énergie (pour les CEE)91 ; en cas de travaux non conformes, l’usager pourrait refuser la réception des travaux et suspendre le versement de la prime par l’Anah et la valorisation des certificats auprès des obligés. De plus, cela réduirait le nombre de contreparties financières de l’Anah (plusieurs dizaines de milliers de personnes morales et non des millions de ménages), facilitant la vérification des données et simplifiant les circuits financiers ;
+◆ pour l’État, en permettant d’unifier les contrôles sur place diligentés aujourd’hui de manière séparée par l’Anah (pour MaPrimeRénov) et par le ministère chargé de l’énergie (pour les CEE)91 ; en cas de travaux non conformes, l’usager pourrait refuser la réception des travaux et suspendre le versement de la prime par l’Anah et la valorisation des certificats auprès des obligés. De plus, cela réduirait le nombre de contreparties financières de l’Anah (plusieurs dizaines de milliers de personnes morales et non des millions de ménages), facilitant la vérification des données et simplifiant les circuits financiers ;
 
- pour les entreprises et s’agissant spécifiquement de MaPrimeRénov, en supprimant le risque de contrepartie (elles seraient assurées de se faire payer même si l’usager est défaillant) et en réduisant les délais de paiement. La situation serait inchangée pour les entreprises valorisant les CEE elles-mêmes ou via un intermédiaire.
+◆ pour les entreprises et s’agissant spécifiquement de MaPrimeRénov, en supprimant le risque de contrepartie (elles seraient assurées de se faire payer même si l’usager est défaillant) et en réduisant les délais de paiement. La situation serait inchangée pour les entreprises valorisant les CEE elles-mêmes ou via un intermédiaire.
 
 Cette réforme suppose, à court terme, de poursuivre deux chantiers aujourd’hui engagés :
 
- d’une part, le rapprochement entre les CEE et MaPrimeRénov, avec notamment le rapprochement des spécifications techniques des opérations aidées et des référentiels de contrôle ;
+◆ d’une part, le rapprochement entre les CEE et MaPrimeRénov, avec notamment le rapprochement des spécifications techniques des opérations aidées et des référentiels de contrôle ;
 
- d’autre part, la formation et l’accompagnement des professionnels pour les aider à intégrer dans leurs offres les possibilités offertes par le dispositif CEE ainsi que les aides MaPrimeRénov ; c’est l’objectif du programme OSCAR, financé par les CEE92.
+◆ d’autre part, la formation et l’accompagnement des professionnels pour les aider à intégrer dans leurs offres les possibilités offertes par le dispositif CEE ainsi que les aides MaPrimeRénov ; c’est l’objectif du programme OSCAR, financé par les CEE92.
 
 ###### Proposition n° 3 : Expertiser un système de « tiers-payant » pour le versement des aides MaPrimeRénov et CEE à travers une plateforme de demande unique.
 
@@ -811,15 +811,15 @@ Fin 2022, 931 TWhc avaient été délivrés aux obligés, soit l’équivalent d
 
 Afin d’améliorer l’efficience du dispositif lors de la prochaine période, la mission réitère les préconisations formulées par l’IGF en 2020 :
 
- supprimer les bonifications, hors zones non interconnectées (ZNI), comme instruments de pilotage du dispositif. Afin d’éviter une inflation du coût unitaire de production des CEE, réduire en conséquence le volume de l’obligation totale ;
+◆ supprimer les bonifications, hors zones non interconnectées (ZNI), comme instruments de pilotage du dispositif. Afin d’éviter une inflation du coût unitaire de production des CEE, réduire en conséquence le volume de l’obligation totale ;
 
- limiter à 5 % la part des programmes dans l’obligation totale, et les recentrer sur trois priorités : l’accompagnement des ménages et des professionnels, le financement d’audits énergétiques et de l’assistance à maîtrise d’ouvrage, l’évaluation du dispositif. Soumettre les programmes proposés à consultation publique avant leur adoption ;
+◆ limiter à 5 % la part des programmes dans l’obligation totale, et les recentrer sur trois priorités : l’accompagnement des ménages et des professionnels, le financement d’audits énergétiques et de l’assistance à maîtrise d’ouvrage, l’évaluation du dispositif. Soumettre les programmes proposés à consultation publique avant leur adoption ;
 
- poursuivre la révision des forfaits des fiches d’opérations standardisées, en s’appuyant non seulement sur des modélisations mais aussi sur des mesures d’économies d’énergie réelles. Réviser la procédure d’élaboration des fiches à travers une consultation publique préalable, l’avis conforme d’un comité d’experts indépendants et la publication des données et travaux utilisés pour élaborer les projets de fiches ;
+◆ poursuivre la révision des forfaits des fiches d’opérations standardisées, en s’appuyant non seulement sur des modélisations mais aussi sur des mesures d’économies d’énergie réelles. Réviser la procédure d’élaboration des fiches à travers une consultation publique préalable, l’avis conforme d’un comité d’experts indépendants et la publication des données et travaux utilisés pour élaborer les projets de fiches ;
 
- renforcer les modalités de suivi et d’évaluation du dispositif en poursuivant l’ouverture des données engagée et en renforçant les moyens consacrés à l’évaluation indépendante du dispositif. Afin de tenir compte des interactions entre les aides publiques et les CEE, la gouvernance du dispositif devrait être rééquilibrée en prévoyant un pilotage par arrêtés conjoints des ministres chargés de l’énergie et de l’économie et du budget95 ;
+◆ renforcer les modalités de suivi et d’évaluation du dispositif en poursuivant l’ouverture des données engagée et en renforçant les moyens consacrés à l’évaluation indépendante du dispositif. Afin de tenir compte des interactions entre les aides publiques et les CEE, la gouvernance du dispositif devrait être rééquilibrée en prévoyant un pilotage par arrêtés conjoints des ministres chargés de l’énergie et de l’économie et du budget95 ;
 
- modifier l’unité de compte actuelle du dispositif (kWh cumulés et actualisés - cumac) pour revenir à la mesure d’économies d’énergie réelles (kWh cumulés - cum). Cette unité de mesure, non prévue par la loi, complexifie le pilotage du dispositif et conduit à privilégier des opérations à courte durée de vie.
+◆ modifier l’unité de compte actuelle du dispositif (kWh cumulés et actualisés - cumac) pour revenir à la mesure d’économies d’énergie réelles (kWh cumulés - cum). Cette unité de mesure, non prévue par la loi, complexifie le pilotage du dispositif et conduit à privilégier des opérations à courte durée de vie.
 
 Ces éléments pourront être précisés par une évaluation indépendante diligentée en amont de la prochaine période, à l’instar de la préparation des deux précédentes96.
 
@@ -839,7 +839,7 @@ Encadré 8 : Les CEE, un instrument en l’état peu adapté au secteur industri
 
 L’étude de 2022 sur le dispositif des CEE dans l’industrie précitée formule les constats suivants, cohérents avec l’évaluation du dispositif par l’IGF en 2020 :
 
- le secteur industriel présente un catalogue d’opérations standardisées peu fourni et dont le renouvellement est quasi-nul. Les fiches à très gros volume, qui correspondent à des opérations de récupération de chaleur, se caractérisent par des forfaits surestimés et des mésusages ;  la gouvernance du dispositif des CEE, et notamment la procédure d’adoption d’une nouvelle fiche d’opération standardisée, génère une barrière à l’entrée pour les entreprises outsiders au système et ne disposant pas de moyens suffisants à consacrer aux relations publiques, au détriment des PME notamment ;  l’élaboration de nouvelles fiches est quasi-systématiquement confrontée à un manque de données étayées pour déterminer le gisement et la situation de référence ; cette situation entrave l’élargissement du périmètre des opérations éligibles aux CEE en industrie, déjà très limitée ;  le mécanisme des opérations spécialisées est très peu utilisé, avec un faible nombre de dossiers déposés émanant d’un groupe d’intégrateurs récurrents. Les dossiers déposés sont à 70 % lacunaires et font l’objet de demandes complémentaires, les montants de CEE demandés sont en moyenne revus à la baisse de 30 %. Certains installateurs se détournent du mécanisme, qu’ils jugent trop compliqué ;  l’Ademe et le ministère chargé de l’énergie disposent de moyens faibles pour encadrer et accompagner le dispositif, d’où il résulte notamment des délais d’instruction des opérations spécialisés longs (450 jours, soit un an et trois mois pour l’industrie en moyenne en 2022), qui limitent de facto l’aide aux entreprises capables d’avancer l’investissement et ne permettent pas d’intégrer l’aide dans le calcul du temps de retour des projets d’investissement ;  l’Ademe et le ministère chargé de l’énergie n’ont pas formalisé de feuille de route pour orienter
+▪ le secteur industriel présente un catalogue d’opérations standardisées peu fourni et dont le renouvellement est quasi-nul. Les fiches à très gros volume, qui correspondent à des opérations de récupération de chaleur, se caractérisent par des forfaits surestimés et des mésusages ; ▪ la gouvernance du dispositif des CEE, et notamment la procédure d’adoption d’une nouvelle fiche d’opération standardisée, génère une barrière à l’entrée pour les entreprises outsiders au système et ne disposant pas de moyens suffisants à consacrer aux relations publiques, au détriment des PME notamment ; ▪ l’élaboration de nouvelles fiches est quasi-systématiquement confrontée à un manque de données étayées pour déterminer le gisement et la situation de référence ; cette situation entrave l’élargissement du périmètre des opérations éligibles aux CEE en industrie, déjà très limitée ; ▪ le mécanisme des opérations spécialisées est très peu utilisé, avec un faible nombre de dossiers déposés émanant d’un groupe d’intégrateurs récurrents. Les dossiers déposés sont à 70 % lacunaires et font l’objet de demandes complémentaires, les montants de CEE demandés sont en moyenne revus à la baisse de 30 %. Certains installateurs se détournent du mécanisme, qu’ils jugent trop compliqué ; ▪ l’Ademe et le ministère chargé de l’énergie disposent de moyens faibles pour encadrer et accompagner le dispositif, d’où il résulte notamment des délais d’instruction des opérations spécialisés longs (450 jours, soit un an et trois mois pour l’industrie en moyenne en 2022), qui limitent de facto l’aide aux entreprises capables d’avancer l’investissement et ne permettent pas d’intégrer l’aide dans le calcul du temps de retour des projets d’investissement ; ▪ l’Ademe et le ministère chargé de l’énergie n’ont pas formalisé de feuille de route pour orienter
 
 l’élaboration des fiches standardisées. Cette situation, cohérente avec le fonctionnement théorique des CEE, aboutit néanmoins à des distorsions de concurrence non contrôlées au profit de certaines technologies et ne permet pas de mettre le dispositif en cohérence avec les enjeux de décarbonation du secteur de l’industrie.
 
@@ -863,9 +863,9 @@ Source : Site internet de l’Office of Gas and Electricity Markets (Ofgem) ; mi
 
 Cette orientation pourrait s’accompagner de modifications paramétriques permettant de répondre à trois objectifs fixés par le Gouvernement pour la rénovation énergétique des logements99 :
 
- la massification des rénovations performantes et la baisse des aides aux rénovations mono-gestes100 : la transformation de la sous-obligation « précarité » du dispositif CEE en une sous-obligation « sauts de classe » de passoires, comme c’est le cas au Royaume-Uni, permettrait de massifier les aides à la rénovation performante et de diminuer les aides mono-gestes. De plus, et comme c’est le cas pour le dispositif ECO4, l’idée d’un ordonnancement dans le temps des opérations subventionnées par les CEE et MaPrimeRénov pourrait être expertisée101, de façon à s’assurer que les systèmes de chauffage sont rénovés dans des « contenants » bien isolés ;
+◆ la massification des rénovations performantes et la baisse des aides aux rénovations mono-gestes100 : la transformation de la sous-obligation « précarité » du dispositif CEE en une sous-obligation « sauts de classe » de passoires, comme c’est le cas au Royaume-Uni, permettrait de massifier les aides à la rénovation performante et de diminuer les aides mono-gestes. De plus, et comme c’est le cas pour le dispositif ECO4, l’idée d’un ordonnancement dans le temps des opérations subventionnées par les CEE et MaPrimeRénov pourrait être expertisée101, de façon à s’assurer que les systèmes de chauffage sont rénovés dans des « contenants » bien isolés ;
 
- la diminution du reste à charge des ménages très modestes et modestes, qui pourrait être obtenue en conditionnant l’aide CEE à un niveau de revenu maximum (ménages très modestes à intermédiaires), comme c’est le cas au Royaume-Uni.
+◆ la diminution du reste à charge des ménages très modestes et modestes, qui pourrait être obtenue en conditionnant l’aide CEE à un niveau de revenu maximum (ménages très modestes à intermédiaires), comme c’est le cas au Royaume-Uni.
 
 [^99]: 99 Comptes rendus des réunions interministérielles du 21 octobre 2022, « Planification écologique : chantiers logement », et du 7 février 2023, « Préparation de la réunion de ministres du 10 février sur la rénovation énergétique des bâtiments ». 100 Ademe, 2022, « Financer la rénovation énergétique performante des logements ». 101 Les travaux de l’Ademe (2021, « Rénovation performante par étapes ») soulignent que certains travaux ne doivent jamais être conduits en premier et seuls : changements de fenêtres, changement de chaudière notamment.
 
@@ -875,7 +875,7 @@ Cette orientation pourrait s’accompagner de modifications paramétriques perme
 
 L’obligation qui serait définie pour la sixième période devrait être calibrée de façon à éviter un effet inflationniste sur le coût unitaire du certificat car l’exploitation de ce gisement pourrait s’avérer plus coûteuse – ce qu’il conviendra d’expertiser à travers une étude de gisements économiquement accessibles ;
 
- la convergence des aides : le recentrage du dispositif CEE sur la rénovation énergétique des bâtiments simplifierait un pilotage en cohérence avec MaPrimeRénov. Dans ce schéma, la gestion des CEE, devenus « MonCertificatRénov », devrait être confiée à l’Anah (transfert du pôle national des CEE) de façon à capitaliser sur les synergies entre les deux dispositifs notamment en matière de contrôles. De même, le pilotage des CEE devrait être aligné avec celui de MaPrimeRénov, c’est-à-dire par arrêtés conjoints des ministres chargés du logement, de l'énergie, de l'économie et du budget et de l’outre-mer.
+◆ la convergence des aides : le recentrage du dispositif CEE sur la rénovation énergétique des bâtiments simplifierait un pilotage en cohérence avec MaPrimeRénov. Dans ce schéma, la gestion des CEE, devenus « MonCertificatRénov », devrait être confiée à l’Anah (transfert du pôle national des CEE) de façon à capitaliser sur les synergies entre les deux dispositifs notamment en matière de contrôles. De même, le pilotage des CEE devrait être aligné avec celui de MaPrimeRénov, c’est-à-dire par arrêtés conjoints des ministres chargés du logement, de l'énergie, de l'économie et du budget et de l’outre-mer.
 
 Dans ce contexte et compte tenu de l’efficience moindre de MaPrimeRénov, des économies pourraient être réalisées en adoptant des forfaits plus économes et centrés sur les ménages très modestes et modestes.
 
@@ -1073,7 +1073,7 @@ et matériaux importés en 2022
 | › | Total |  | - |  | - |  | 47 % | 855 | 18 % | 584 |
 <!-- /tableau -->
 
-Source : Factures MPR (ANAH) ; DGEC ; mission (PSD). Note de lecture : ~10% des pompes à chaleur installées en France sont produites en France. Lors de travaux d’installation d’une pompe à chaleur, l’achat de l’équipement représente ~70 % du prix des travaux, les 30 % restant recouvrent notamment les coûts de main d’œuvre. Ainsi, 63 % (soit 0,9 x 0,7) du montant des travaux d’installation de pompes à chaleur finance des équipements importés. MaPrimeRénov a financé en 2022 pour 602 M€ ces opérations (cf. supra) donc on peut estimer que 379 M€ d’aides MaPrimeRénov (602 x 0,63) a financé des équipements importés. Ces résultats doivent être interprétés avec précaution :  l’échantillon de gestes/équipements retenu représente seulement 74 % du montant de l’aide MPR et 88 % des CEE dans le résidentiel ;  la part du prix de l’équipement dans le montant total des travaux diffère du prix du produit importé en raison des marges commerciales et des marges de transport ;  L’installation d’un équipement peut donner lieu à l’importation d’autres équipements accessoires (tuyauterie, thermostat) qui sont potentiellement importés mais ne sont pas comptabilisés dans cette étude.
+Source : Factures MPR (ANAH) ; DGEC ; mission (PSD). Note de lecture : ~10% des pompes à chaleur installées en France sont produites en France. Lors de travaux d’installation d’une pompe à chaleur, l’achat de l’équipement représente ~70 % du prix des travaux, les 30 % restant recouvrent notamment les coûts de main d’œuvre. Ainsi, 63 % (soit 0,9 x 0,7) du montant des travaux d’installation de pompes à chaleur finance des équipements importés. MaPrimeRénov a financé en 2022 pour 602 M€ ces opérations (cf. supra) donc on peut estimer que 379 M€ d’aides MaPrimeRénov (602 x 0,63) a financé des équipements importés. Ces résultats doivent être interprétés avec précaution : ▪ l’échantillon de gestes/équipements retenu représente seulement 74 % du montant de l’aide MPR et 88 % des CEE dans le résidentiel ; ▪ la part du prix de l’équipement dans le montant total des travaux diffère du prix du produit importé en raison des marges commerciales et des marges de transport ; ▪ L’installation d’un équipement peut donner lieu à l’importation d’autres équipements accessoires (tuyauterie, thermostat) qui sont potentiellement importés mais ne sont pas comptabilisés dans cette étude.
 
 [^1]: 1 Estimation à partir de l’analyse des factures MaPrimeRénov.
 
@@ -1097,15 +1097,15 @@ Les éléments qui suivent détaillent les constats de la mission sur l’effici
 
 Le dispositif des CEE présente, en théorie, une efficience élevée. Cette appréciation tient notamment à deux caractéristiques propres aux mécanismes de « certificats blancs », comme les CEE en France2 :
 
- ils donnent la priorité aux opérations d’économies d’énergie les moins coûteuses au KWh économisé. La puissance publique fixe les objectifs en matière de volume d’économies d’énergie mais la nature et le volume des actions réalisées pour les atteindre résultent d’un mécanisme de marché : les obligés sont incités à exploiter par priorité les opérations présentant le meilleur ratio de coût rapporté aux économies d’énergie réalisées ;
+◆ ils donnent la priorité aux opérations d’économies d’énergie les moins coûteuses au KWh économisé. La puissance publique fixe les objectifs en matière de volume d’économies d’énergie mais la nature et le volume des actions réalisées pour les atteindre résultent d’un mécanisme de marché : les obligés sont incités à exploiter par priorité les opérations présentant le meilleur ratio de coût rapporté aux économies d’énergie réalisées ;
 
- ils reposent sur les informations détenues par les entreprises pour exploiter les gisements d’économies d’énergie à réaliser. C’est une différence fondamentale avec les autres mesures de politique publique mobilisables comme la réglementation, les crédits d’impôt ou les subventions. Ces mesures d’ordre général ne peuvent, en effet, que reposer sur les informations, nécessairement plus limitées, dont dispose la puissance publique, et risquent d’être mal calibrées et de s’avérer peu efficientes (risque d’effet d’aubaine notamment). À l’inverse, il est attendu des obligés du dispositif des CEE qu’ils prennent en compte au plus près la propension de chaque bénéficiaire à réaliser une opération d’économie d’énergie, ce qui exclut en théorie tout effet d’aubaine.
+◆ ils reposent sur les informations détenues par les entreprises pour exploiter les gisements d’économies d’énergie à réaliser. C’est une différence fondamentale avec les autres mesures de politique publique mobilisables comme la réglementation, les crédits d’impôt ou les subventions. Ces mesures d’ordre général ne peuvent, en effet, que reposer sur les informations, nécessairement plus limitées, dont dispose la puissance publique, et risquent d’être mal calibrées et de s’avérer peu efficientes (risque d’effet d’aubaine notamment). À l’inverse, il est attendu des obligés du dispositif des CEE qu’ils prennent en compte au plus près la propension de chaque bénéficiaire à réaliser une opération d’économie d’énergie, ce qui exclut en théorie tout effet d’aubaine.
 
 Les CEE présentent aussi l’avantage d’un faible coût pour les finances publiques, les aides financières étant directement apportées par les énergéticiens aux bénéficiaires des opérations, éventuellement via des intermédiaires mais sans transiter par le budget de l’État, qui en assure uniquement le pilotage et le contrôle.
 
 Le pilotage du dispositif par la puissance publique affecte toutefois considérablement son efficience. Le rapport de l’IGF de 2020 sur la 4ème période des CEE3 identifie trois facteurs pilotés par l’administration qui réduisent le niveau d’économies d’énergie réelles générées par le dispositif. La mission note que ces facteurs n’ont que partiellement été corrigés pour la cinquième période :
 
- la délivrance de certificats « bonifiés » (dits aussi « pondérations ») : les bonifications consistent à délivrer un nombre de certificats supérieur à celui prévu par les fiches d’opérations standardisées afin d’encourager certaines opérations correspondant à des priorités de politique publique. Il s’agit notamment des « coups de pouce » (72 % des certificats bonifiés délivrés en 2022) par exemple pour la décarbonation du chauffage (« coups de pouce » chauffage) et la rénovation performante (« coups de pouce » rénovation performante d’une maison individuelle et rénovation globale d’un bâtiment résidentiel), des opérations en faveur des ménages en situation de « grande précarité énergétique » (20 %) (bonification supprimée au 31 août 2022), qui s’accompagnent de garanties de performance (dite CPE, 6 %) et dans les zones non interconnectées (1 %). Les bonifications représentaient 42 % des certificats délivrés au titre des opérations standardisées entre janvier 2018 et mai 2020. Cette situation a en partie évolué pour 2  IGF, CGE, CGEDD, 2020, « La cinquième période du dispositif des certificats d’économie d’énergie (CEE) ». 3  IGF, CGE, CGEDD, 2020, ibid.
+◆ la délivrance de certificats « bonifiés » (dits aussi « pondérations ») : les bonifications consistent à délivrer un nombre de certificats supérieur à celui prévu par les fiches d’opérations standardisées afin d’encourager certaines opérations correspondant à des priorités de politique publique. Il s’agit notamment des « coups de pouce » (72 % des certificats bonifiés délivrés en 2022) par exemple pour la décarbonation du chauffage (« coups de pouce » chauffage) et la rénovation performante (« coups de pouce » rénovation performante d’une maison individuelle et rénovation globale d’un bâtiment résidentiel), des opérations en faveur des ménages en situation de « grande précarité énergétique » (20 %) (bonification supprimée au 31 août 2022), qui s’accompagnent de garanties de performance (dite CPE, 6 %) et dans les zones non interconnectées (1 %). Les bonifications représentaient 42 % des certificats délivrés au titre des opérations standardisées entre janvier 2018 et mai 2020. Cette situation a en partie évolué pour 2  IGF, CGE, CGEDD, 2020, « La cinquième période du dispositif des certificats d’économie d’énergie (CEE) ». 3  IGF, CGE, CGEDD, 2020, ibid.
 
 <!-- p. 56 -->
 <!-- entete-page: Annexe I 6 -->
@@ -1113,9 +1113,9 @@ Le pilotage du dispositif par la puissance publique affecte toutefois considéra
 
 la cinquième période, pour laquelle le volume des CEE délivrés au titre des bonifications est plafonné à 25 %4. Pour autant, il est notable qu’en 2022, première année de cette période, les bonifications ont représenté 38 % des certificats délivrés au titre des opérations standardisées, soit un niveau similaire à celui de la 4ème période. De plus, deux nouvelles bonifications ont été créées en 2023, pour le covoiturage courte distance et les systèmes de gestion technique des bâtiments ;
 
- l’introduction de programmes : ils correspondent à des actions contribuant indirectement à la transition énergétique (accompagnement des ménages, formation des professionnels de la rénovation, cofinancement de la maîtrise d’œuvre, financement de prêts, financement d’emplacements de vélos, interventions à l’école, etc.) portées par des obligés, des associations, des collectivités territoriales, des entreprises, etc. et donnant lieu à la délivrance de certificats pour les obligés qui les financent. Pour la cinquième période, l’enveloppe totale des programmes est fixée à 357 TWhc soit 12 % de l’obligation totale de la période, un ratio identique à celui fixé pour la 4ème période. Le nombre de programmes a certes diminué, de 74 en 2020 à 43 en 2023, mais le montant total qu’ils représentent s’est accru, de 1,1 Md€ pour les programmes en vigueur en 2020 à 1,6 Md€ pour ceux en vigueur en mars 2023. En réalité, les programmes dont le montant était le plus faible ont été supprimés (30 programmes de moins de 5 M€ en 2020, 1 seul en 2023) au profit de programmes plus coûteux (10 programmes de 20 M€ ou plus en 2020, 20 en 2023) ;
+◆ l’introduction de programmes : ils correspondent à des actions contribuant indirectement à la transition énergétique (accompagnement des ménages, formation des professionnels de la rénovation, cofinancement de la maîtrise d’œuvre, financement de prêts, financement d’emplacements de vélos, interventions à l’école, etc.) portées par des obligés, des associations, des collectivités territoriales, des entreprises, etc. et donnant lieu à la délivrance de certificats pour les obligés qui les financent. Pour la cinquième période, l’enveloppe totale des programmes est fixée à 357 TWhc soit 12 % de l’obligation totale de la période, un ratio identique à celui fixé pour la 4ème période. Le nombre de programmes a certes diminué, de 74 en 2020 à 43 en 2023, mais le montant total qu’ils représentent s’est accru, de 1,1 Md€ pour les programmes en vigueur en 2020 à 1,6 Md€ pour ceux en vigueur en mars 2023. En réalité, les programmes dont le montant était le plus faible ont été supprimés (30 programmes de moins de 5 M€ en 2020, 1 seul en 2023) au profit de programmes plus coûteux (10 programmes de 20 M€ ou plus en 2020, 20 en 2023) ;
 
- la surévaluation du forfait des fiches d’opérations standardisées : ce phénomène, bien identifié par la littérature académique et les rapports d’évaluation5, provient, premièrement, de la difficulté à modéliser finement ex ante les économies d’énergie attendues d’opérations hétérogènes. En ce sens, il n’est pas propre au mécanisme des CEE et affecte l’évaluation d’autres aides comme MaPrimeRénov. Ce phénomène revêt toutefois une importance singulière dans le cas des CEE, qui sont attribués non pas forfaitairement comme les subventions publiques, mais à raison des économies d’énergie réalisées. Surtout, il trouve, dans le cas des CEE, une deuxième cause, spécifique à ce dispositif, à savoir une gouvernance et un processus d’élaboration des fiches d’opérations standardisées qui favorisent une inflation des forfaits (cf. infra). Des travaux de révision des forfaits ont été engagés depuis 2020, mais apparaissent inachevés6 et leur résultat reste difficile à apprécier du fait des modifications apportées aux formules de calcul.
+◆ la surévaluation du forfait des fiches d’opérations standardisées : ce phénomène, bien identifié par la littérature académique et les rapports d’évaluation5, provient, premièrement, de la difficulté à modéliser finement ex ante les économies d’énergie attendues d’opérations hétérogènes. En ce sens, il n’est pas propre au mécanisme des CEE et affecte l’évaluation d’autres aides comme MaPrimeRénov. Ce phénomène revêt toutefois une importance singulière dans le cas des CEE, qui sont attribués non pas forfaitairement comme les subventions publiques, mais à raison des économies d’énergie réalisées. Surtout, il trouve, dans le cas des CEE, une deuxième cause, spécifique à ce dispositif, à savoir une gouvernance et un processus d’élaboration des fiches d’opérations standardisées qui favorisent une inflation des forfaits (cf. infra). Des travaux de révision des forfaits ont été engagés depuis 2020, mais apparaissent inachevés6 et leur résultat reste difficile à apprécier du fait des modifications apportées aux formules de calcul.
 
 Or, le pilotage du dispositif à travers les bonifications ainsi que la surévaluation des forfaits ont pour effet de modifier le « merit order » des opérations réalisées : certaines actions, apportant une quantité équivalente d’économies d’énergie réelles à celles qui sont « bonifiées » mais à moindre coût initial, ne sont plus réalisées alors qu’il aurait été plus rationnel de les entreprendre en termes d’efficience. De plus, les bonifications et programmes contribuent à accroître le volume de certificats délivrés sans produire aucune économie d’énergie réelle – ils ne sont donc pas pris en compte dans le reporting réalisé auprès de la Commission européenne par la France. Ce faisant, ils témoignent de la recherche implicite par l’État d’un prix des CEE limité tout en permettant d’afficher, à chaque nouvelle période, un volume d’obligations (bonifications et programmes compris) plus élevé que la précédente. Autrement dit, ils « facilitent le respect (formel) de l’obligation […] en injectant dans le dispositif des CEE créés ex nihilo à l’image d’une banque centrale faisant tourner la planche à billets. Ils apparaissent alors comme un moyen pour corriger une obligation mal calibrée au départ »7.
 
@@ -1145,11 +1145,11 @@ Enfin, il y a lieu de noter que l’instabilité dans le temps des « coups de p
 
 La gouvernance du dispositif ne garantit pas son efficience. Il y a lieu, à ce sujet, de rappeler trois principaux constats déjà formulés par l’IGF en 2020 :
 
- le processus d’élaboration des fiches d’opérations standardisées ne garantit pas le bon calibrage des forfaits : il repose en effet sur l’association ATEE, qui réunit les acteurs privés (obligés, intermédiaires, etc.) et anime des groupes de travail sectoriels chargés de proposer de nouvelles fiches ou de révisions de fiches à l’expertise de l’Ademe et du ministère chargé de l’énergie, ce dernier étant chargé de rendre les décisions d’approbation. Or, l’ATEE a intérêt à maximiser les forfaits des fiches11, élaborées par « consensus entre les professionnels »12 avec une faible capacité d’expertise de l’Ademe et du ministère de l’énergie pour contre-expertiser leurs propositions13, et aucune transparence n’est faite sur les travaux qui président à l’adoption ou la modification d’une fiche, ni sur la composition des groupes de travail14 ;
+◆ le processus d’élaboration des fiches d’opérations standardisées ne garantit pas le bon calibrage des forfaits : il repose en effet sur l’association ATEE, qui réunit les acteurs privés (obligés, intermédiaires, etc.) et anime des groupes de travail sectoriels chargés de proposer de nouvelles fiches ou de révisions de fiches à l’expertise de l’Ademe et du ministère chargé de l’énergie, ce dernier étant chargé de rendre les décisions d’approbation. Or, l’ATEE a intérêt à maximiser les forfaits des fiches11, élaborées par « consensus entre les professionnels »12 avec une faible capacité d’expertise de l’Ademe et du ministère de l’énergie pour contre-expertiser leurs propositions13, et aucune transparence n’est faite sur les travaux qui président à l’adoption ou la modification d’une fiche, ni sur la composition des groupes de travail14 ;
 
- une asymétrie dans la construction administrative du dispositif, au profit du ministre chargé de l’énergie qui en pilote par arrêté les principaux paramètres, notamment la définition des opérations standardisées, des bonifications et des programmes. Une légère inflexion est intervenue par décret du 3 juin 2021, prévoyant un avis consultatif du ministre chargé de l’économie et du budget pour la création de programmes supérieurs à 2 milliards de KWhc ainsi que pour toute création ou modification d’une pondération, avis réputé rendu dans un délai de deux semaines15 ;
+◆ une asymétrie dans la construction administrative du dispositif, au profit du ministre chargé de l’énergie qui en pilote par arrêté les principaux paramètres, notamment la définition des opérations standardisées, des bonifications et des programmes. Une légère inflexion est intervenue par décret du 3 juin 2021, prévoyant un avis consultatif du ministre chargé de l’économie et du budget pour la création de programmes supérieurs à 2 milliards de KWhc ainsi que pour toute création ou modification d’une pondération, avis réputé rendu dans un délai de deux semaines15 ;
 
- la faible transparence du dispositif : des rapports d’évaluation ont été diligentés ces dernières années par les pouvoirs publics, sans toutefois être publiés (IGF, CGE, CGEDD, 2020) ou publiés exhaustivement (Ademe, 2019). Le bilan de la 4ème période publié par le ministère chargé de l’énergie constitue une présentation des résultats atteints16 plus qu’une évaluation, et aucune garantie d’indépendance n’est prévue pour le rapport d’évaluation que le Gouvernement doit remettre au Parlement avant le début de chaque nouvelle période17. De plus, les obligations réglementaires en matière d’ouverture des données du dispositif n’apparaissent pas toutes respectées, ce qui freine la recherche académique sur le sujet18. Or, l’exigence de transparence et d’évaluation indépendante est d’autant plus forte pour les CEE qui, sans faire l’objet d’un examen annuel par le Parlement, ont le même effet économique qu’une taxe sur l’énergie.
+◆ la faible transparence du dispositif : des rapports d’évaluation ont été diligentés ces dernières années par les pouvoirs publics, sans toutefois être publiés (IGF, CGE, CGEDD, 2020) ou publiés exhaustivement (Ademe, 2019). Le bilan de la 4ème période publié par le ministère chargé de l’énergie constitue une présentation des résultats atteints16 plus qu’une évaluation, et aucune garantie d’indépendance n’est prévue pour le rapport d’évaluation que le Gouvernement doit remettre au Parlement avant le début de chaque nouvelle période17. De plus, les obligations réglementaires en matière d’ouverture des données du dispositif n’apparaissent pas toutes respectées, ce qui freine la recherche académique sur le sujet18. Or, l’exigence de transparence et d’évaluation indépendante est d’autant plus forte pour les CEE qui, sans faire l’objet d’un examen annuel par le Parlement, ont le même effet économique qu’une taxe sur l’énergie.
 
 [^11]: 11 Cour des comptes, 2013, « Les certificats d'économies d'énergie ». 12 Site internet du ministère chargé de l’énergie, « Opérations standardisées d'économies d'énergie ». 13 Cf. par exemple Alliance industrielle pour la compétitive et l’efficacité énergétique (ALLICE), 2022, « Mission d’évaluation de l’appropriation des CEE par l’offre française de décarbonation de l’industrie ». 14 En contradiction avec les stipulations de la directive efficacité énergétique (annexe V) qui prévoient que les économies d’énergie réalisées sont déterminées selon des modalités transparentes. 15 Articles R. 221-14 et 221-18 du code de l’énergie. Avis dont la portée consultative limite l’intérêt : la création de la bonification pour l’installation d’un système de gestion technique des bâtiments tertiaires et d’une fiche relative au développement du fret ferroviaire a été actée malgré l’avis défavorable des services du ministre chargés de l’économie et du budget en date du 22 septembre 2022. 16 Au demeurant biaisée car elle ne présente pas les économies d’énergie réelles mais « bonifiées ». 17 Article L. 221-1-2 du code de l’énergie. 18 L’article R. 221-18 du code de l’énergie prévoit la publication, chaque trimestre, du volume des CEE délivrés au titre des bonifications (ces données n’apparaissent, en l’état, que sous un format non réutilisable dans les comptes rendus des COPIL CEE) ; l’article R. 221-12 du même code prévoit la publication de la liste des obligés de la cinquième période.
 
@@ -1180,9 +1180,9 @@ Source : IGF, 2020 ; Chiffres clés ANAH 2022 ; PLF 2022 et 2023, Voies et moyen
 
 L’articulation insuffisante entre les CEE et MaPrimeRénov limite leur efficience. Créés respectivement en 2005 et 2020, ces aides n’ont pas été calibrées ni révisées pour intervenir conjointement de manière la plus efficiente et lisible possible. Cette situation ne permet pas de capitaliser pleinement sur le fonctionnement additif des CEE, qui peuvent venir compléter le financement d’opérations que les aides publiques rendent exploitables à moindre coût pour les obligés et qui n’auraient pas été entreprises sans cela. Le fonctionnement en parallèle des deux aides limite cette possibilité et aboutit à un système d’aides peu lisible pour les ménages (cf. rapport de la mission, section 1.1.2) et les professionnels concernés20. À titre d’exemple :
 
- l’éligibilité d’une même opération à MaPrimeRénov et aux CEE varie selon des spécifications techniques propres à chaque aide, ce qui complexifie l’assemblage des aides par les professionnels et les ménages. La définition de ces spécifications techniques relève de textes réglementaires distincts, adoptés par des procédures différentes : par arrêté du seul ministre chargé de l’énergie pour les CEE (cf. supra) ; par arrêté conjoint des ministres chargés du logement, de l'énergie, de l'outre-mer, de l'économie et du budget pour MaPrimeRénov21 ;
+◆ l’éligibilité d’une même opération à MaPrimeRénov et aux CEE varie selon des spécifications techniques propres à chaque aide, ce qui complexifie l’assemblage des aides par les professionnels et les ménages. La définition de ces spécifications techniques relève de textes réglementaires distincts, adoptés par des procédures différentes : par arrêté du seul ministre chargé de l’énergie pour les CEE (cf. supra) ; par arrêté conjoint des ministres chargés du logement, de l'énergie, de l'outre-mer, de l'économie et du budget pour MaPrimeRénov21 ;
 
- les logements rénovés avec l’aide MaPrimeRénov doivent avoir été construits depuis au moins quinze ans (au moins deux ans lors du remplacement d'une chaudière au fioul) et être occupés à titre de résidence principale (au moins 8 mois par an), mais sans aucune condition de durée ou d’occupation pour les CEE22.
+◆ les logements rénovés avec l’aide MaPrimeRénov doivent avoir été construits depuis au moins quinze ans (au moins deux ans lors du remplacement d'une chaudière au fioul) et être occupés à titre de résidence principale (au moins 8 mois par an), mais sans aucune condition de durée ou d’occupation pour les CEE22.
 
 [^19]: 19 En 2022, devenue MPR Sérénité. 20 CGEDD et CGE, 2020, « La rénovation énergétique des logements du parc privé », p.55. 21 Article 2 du décret n° 2020-26 du 14 janvier 2020 pour MaPrimeRénov ; article R. 221-14 du code de l’énergie pour les CEE. Les gestes éligibles à la TVA à taux réduit sont définis par arrêté conjoint des ministres chargés du budget, du logement et de l'énergie (article 278-0 bis A du code général des impôts). 22 Depuis plus de deux ans, sauf exceptions, pour la TVA à 5,5 % en revanche.
 
@@ -1208,15 +1208,15 @@ Finalement, afin de prévenir un risque de sur-subventionnement, la dépense él
 
 Enfin, MaPrimeRénov est moins efficiente que les CEE en termes d’économie d’énergie par euro d’aide. La mission a estimé le gain en unité d’énergie par euro de MaPrimeRénov à partir des primes engagées par l’Anah en 2022 et des forfaits d’économies d’énergie par geste estimés à partir des travaux du comité d’évaluation du plan France Relance29. Le même exercice a été réalisé à partir des données de délivrance des CEE du ministère chargé de l’énergie, en prenant soin de considérer des économies d’énergie réelles non « cumacisées »30 (cf. supra). Dans chacun des deux cas, l’impact de la surévaluation des forfaits d’économies d’énergie par geste, de la non-qualité et de la fraude ainsi que de l’effet rebond n’a pas été pris en compte. Il résulte de cette évaluation que :
 
- MaPrimeRénov et les CEE génèrent respectivement un gain de ~1,5 kWh et ~5,1 kWh par euro dépensé et par an (cf. tableau 5 et tableau 6). Autrement dit, les CEE sont plus de trois fois plus efficients en termes d’économies d’énergie par euro dépensé que MaPrimeRénov. Cette situation tient au fait que les CEE financent en priorité des gestes plus efficients, notamment l’isolation ;
+◆ MaPrimeRénov et les CEE génèrent respectivement un gain de ~1,5 kWh et ~5,1 kWh par euro dépensé et par an (cf. tableau 5 et tableau 6). Autrement dit, les CEE sont plus de trois fois plus efficients en termes d’économies d’énergie par euro dépensé que MaPrimeRénov. Cette situation tient au fait que les CEE financent en priorité des gestes plus efficients, notamment l’isolation ;
 
- un examen des résultats opération par opération souligne que MaPrimeRénov est plus efficiente pour certains gestes (ex : PAC air/eau, chaudière à haute performance) et les CEE pour d’autres (isolation des combles et toitures, chaudières à granulés) (cf. tableau 7).
+◆ un examen des résultats opération par opération souligne que MaPrimeRénov est plus efficiente pour certains gestes (ex : PAC air/eau, chaudière à haute performance) et les CEE pour d’autres (isolation des combles et toitures, chaudières à granulés) (cf. tableau 7).
 
 Cette situation peut trouver, selon la mission, au moins deux causes :
 
- premièrement, comme explicité supra, le fait que les mécanismes de marché comme les CEE ont par construction une forte efficience pour massifier des opérations au moindre coût ;
+◆ premièrement, comme explicité supra, le fait que les mécanismes de marché comme les CEE ont par construction une forte efficience pour massifier des opérations au moindre coût ;
 
- deuxièmement, que la puissance publique poursuit, à travers MaPrimeRénov, d’autres objectifs et notamment la décarbonation du secteur résidentiel, qui peut conduire à privilégier des opérations moins efficaces énergétiquement mais plus économes en CO2 – hypothèse que la mission n’a pas pu étayer.
+◆ deuxièmement, que la puissance publique poursuit, à travers MaPrimeRénov, d’autres objectifs et notamment la décarbonation du secteur résidentiel, qui peut conduire à privilégier des opérations moins efficaces énergétiquement mais plus économes en CO2 – hypothèse que la mission n’a pas pu étayer.
 
 [^28]: 28 Article 3 du décret n° 2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique. 29 IGF et France Stratégie, 2022, « Comité d’évaluation du plan France Relance. Deuxième rapport », p. 167 et s. 30 Les économies d’énergie des CEE sont comptabilisées cumulées et actualisées (« cumac »), ce qui doit être retraité pour pouvoir comparer le dispositif à MaPrimeRénov.
 
@@ -1299,9 +1299,9 @@ L’évaluation d’impact de cette mesure se heurte aujourd’hui à la difficu
 
 Cette mesure est à la fois anti-redistributive, source de complexité et coûteuse. Les travaux de l’IGF de 2017 sur les aides à la rénovation énergétique33 relevaient que :
 
- le taux réduit de TVA sur les travaux de rénovation énergétique est une aide non conditionnée aux ressources, ce qui tend à lui donner un profil anti-redistributif dès lors que la part des ménages réalisant des travaux de rénovation énergétique augmente avec le décile de revenus. Cet effet anti-redistributif est accru par le fait que les conditions pour pouvoir bénéficier du taux réduit n’excluent pas, contrairement à MaPrimeRénov, les résidences secondaires34. Leur inclusion dans le champ de la TVA à taux réduit diminue en outre son rapport coût-efficacité en matière environnementale, dans la mesure où les dépenses énergétiques de ces logements, qui sont moins occupés que les résidences principales, sont également moindres ;
+◆ le taux réduit de TVA sur les travaux de rénovation énergétique est une aide non conditionnée aux ressources, ce qui tend à lui donner un profil anti-redistributif dès lors que la part des ménages réalisant des travaux de rénovation énergétique augmente avec le décile de revenus. Cet effet anti-redistributif est accru par le fait que les conditions pour pouvoir bénéficier du taux réduit n’excluent pas, contrairement à MaPrimeRénov, les résidences secondaires34. Leur inclusion dans le champ de la TVA à taux réduit diminue en outre son rapport coût-efficacité en matière environnementale, dans la mesure où les dépenses énergétiques de ces logements, qui sont moins occupés que les résidences principales, sont également moindres ;
 
- de plus, la coexistence de deux taux réduits de TVA pour les travaux de rénovation est source de complexité pour les professionnels comme pour les services des impôts des entreprises35. L’effet déclencheur ou incitatif pour les ménages du taux de 5,5 % par rapport à celui de 10 % est au demeurant incertain : les professionnels peuvent faire du taux réduit à 5,5 % un argument de vente en raison de la sensibilité des ménages au prix toutes taxes comprises ; mais, dans un contexte où coexistent deux taux assez proches, dont l’écart avec le taux normal est significatif, les ménages peuvent difficilement comprendre le jeu des différents taux et les assiettes des travaux correspondantes.
+◆ de plus, la coexistence de deux taux réduits de TVA pour les travaux de rénovation est source de complexité pour les professionnels comme pour les services des impôts des entreprises35. L’effet déclencheur ou incitatif pour les ménages du taux de 5,5 % par rapport à celui de 10 % est au demeurant incertain : les professionnels peuvent faire du taux réduit à 5,5 % un argument de vente en raison de la sensibilité des ménages au prix toutes taxes comprises ; mais, dans un contexte où coexistent deux taux assez proches, dont l’écart avec le taux normal est significatif, les ménages peuvent difficilement comprendre le jeu des différents taux et les assiettes des travaux correspondantes.
 
 Cette dépense fiscale a par ailleurs un coût dynamique, passé de 1,1 Md€ en 2018 à 1,9 Md€ en 2022 (+72 % - le coût de la mesure était initialement estimé à 450 M€ fin 2013), ce qui tient notamment à l’accroissement des opérations de rénovation énergétique dans le contexte de la montée en charge de MaPrimeRénov et des CEE. La Cour des comptes relevait en 2016 un effet d’aubaine « très élevé » pour cette dépense fiscale, notant notamment que lorsqu’une visite d’entretien ou une réparation de matériel de chauffage est inévitable, le taux de TVA est accessoire dans la décision de réparer36.
 
@@ -2321,21 +2321,21 @@ entreprises – 0,7 M€
 
 ###### 1.1. Cabinet du ministre de l’économie, des finances et de la souveraineté industrielle et numérique
 
- Mme Morgane Weill, directrice adjointe de cabinet
+◆ Mme Morgane Weill, directrice adjointe de cabinet
 
- Mme Claire Durrieu, conseillère chargée de la transition écologique et du suivi de l'exécution des réformes
+◆ Mme Claire Durrieu, conseillère chargée de la transition écologique et du suivi de l'exécution des réformes
 
- M. Étienne Floret, conseiller innovation, numérique et PME
+◆ M. Étienne Floret, conseiller innovation, numérique et PME
 
 ###### 1.2. Cabinet du ministre délégué chargé de l’industrie
 
- M. Benjamin Carantino, conseiller industries de base et décarbonation
+◆ M. Benjamin Carantino, conseiller industries de base et décarbonation
 
- M. Éric Paridimal, conseiller électronique, innovation et industrie 4.0
+◆ M. Éric Paridimal, conseiller électronique, innovation et industrie 4.0
 
 ###### 1.3. Cabinet de la ministre déléguée chargée des petites et moyennes entreprises, du commerce, de l’artisanat et du tourisme
 
- M. Pierre de Romanet, conseiller petites et moyennes entreprises
+◆ M. Pierre de Romanet, conseiller petites et moyennes entreprises
 
 ###### 2. Administrations centrales
 
@@ -2343,73 +2343,73 @@ entreprises – 0,7 M€
 
 ###### 2.1.1. Secrétariat général pour l’investissement (SGPI)
 
- Mme Géraldine Leveau, secrétaire générale adjointe
+◆ Mme Géraldine Leveau, secrétaire générale adjointe
 
 ###### 2.1.2. Secrétariat général à la planification écologique (SGPE)
 
- M. Emmanuel Schneider, directeur de programme
+◆ M. Emmanuel Schneider, directeur de programme
 
- Mme Léa Boudet, directrice de programme
+◆ Mme Léa Boudet, directrice de programme
 
- M. Louis Boillot, inspecteur des finances en assistance
+◆ M. Louis Boillot, inspecteur des finances en assistance
 
 ###### 2.2. Ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 
 ###### 2.2.1. Direction générale du Trésor
 
- M. Stéphane Sorbe, service des politiques publiques (SPP), sous-directeur des politiques sectorielles (POLSEC)
+◆ M. Stéphane Sorbe, service des politiques publiques (SPP), sous-directeur des politiques sectorielles (POLSEC)
 
- M. François Emmanuel Lacassagne, SPP, sous-direction POLSEC, adjoint au chef du bureau des transports et de l’énergie (POLSEC 3)
+◆ M. François Emmanuel Lacassagne, SPP, sous-direction POLSEC, adjoint au chef du bureau des transports et de l’énergie (POLSEC 3)
 
 <!-- p. 92 -->
 <!-- entete-page: Annexe III 2 -->
 <!-- pied-page: - 2 - -->
 
- M. François-Emmanuel Lacassagne, SPP, sous-direction POLSEC, adjoint au chef du bureau POLSEC 3
+◆ M. François-Emmanuel Lacassagne, SPP, sous-direction POLSEC, adjoint au chef du bureau POLSEC 3
 
- Mme Laura Berthet, SPP, sous-direction POLSEC, cheffe du bureau climat, environnement et agriculture (POLSEC 4)*1
+◆ Mme Laura Berthet, SPP, sous-direction POLSEC, cheffe du bureau climat, environnement et agriculture (POLSEC 4)*1
 
- Mme Clarisse Hida, SPP, sous-direction POLSEC, adjoint à la cheffe du bureau POLSEC 4
+◆ Mme Clarisse Hida, SPP, sous-direction POLSEC, adjoint à la cheffe du bureau POLSEC 4
 
- M. Clément Robert, service du financement de l’économie (SFE), sous-direction du financement des entreprises et du marché financier, chef du bureau du financement et du développement des entreprises (Finent 2)
+◆ M. Clément Robert, service du financement de l’économie (SFE), sous-direction du financement des entreprises et du marché financier, chef du bureau du financement et du développement des entreprises (Finent 2)
 
- M. Thomas Pessis, SFE, sous-direction financement des entreprises et marché financier, adjoint au chef du bureau Finent 2
+◆ M. Thomas Pessis, SFE, sous-direction financement des entreprises et marché financier, adjoint au chef du bureau Finent 2
 
- Mme Mélanie Thoinet, SFE, sous-direction banques et financements d’intérêt général (Bancfin), adjointe au chef du bureau financement du logement et d’activités d’intérêt général (Bancfin 3)
+◆ Mme Mélanie Thoinet, SFE, sous-direction banques et financements d’intérêt général (Bancfin), adjointe au chef du bureau financement du logement et d’activités d’intérêt général (Bancfin 3)
 
- Mme Adèle Chartouny, SFE, sous-direction Bancfin, adjointe au chef du bureau Bancfin 3
+◆ Mme Adèle Chartouny, SFE, sous-direction Bancfin, adjointe au chef du bureau Bancfin 3
 
- M. Frédéric Monfroy, SFE, sous-direction Bancfin, adjoint au chef du bureau Bancfin 3
+◆ M. Frédéric Monfroy, SFE, sous-direction Bancfin, adjoint au chef du bureau Bancfin 3
 
- M. Pierre Darbre, service des affaires bilatérales et de l'internationalisation des entreprises (SABINE), sous-direction financement international des entreprises, chef du bureau des crédits-export et des garanties à l'international (FININTER 1)
+◆ M. Pierre Darbre, service des affaires bilatérales et de l'internationalisation des entreprises (SABINE), sous-direction financement international des entreprises, chef du bureau des crédits-export et des garanties à l'international (FININTER 1)
 
- Mme Claire Cadel, SABINE, sous-direction du financement international des entreprises, adjointe au chef du bureau FININTER 1
+◆ Mme Claire Cadel, SABINE, sous-direction du financement international des entreprises, adjointe au chef du bureau FININTER 1
 
- M. Grégoire de Warren, sous-direction du financement international des entreprises, adjoint au chef du bureau FININTER 1
+◆ M. Grégoire de Warren, sous-direction du financement international des entreprises, adjoint au chef du bureau FININTER 1
 
- M. Ezéchiel Kahn, sous-direction du financement international des entreprises, adjoint au chef du bureau FININTER 1
+◆ M. Ezéchiel Kahn, sous-direction du financement international des entreprises, adjoint au chef du bureau FININTER 1
 
 ###### 2.2.2. Direction du budget (DB)
 
- M. Laurent Pichard, sous-directeur de la 4ème sous-direction
+◆ M. Laurent Pichard, sous-directeur de la 4ème sous-direction
 
- M. Ulric de La Batut, 4ème sous-direction, chef du bureau logement, ville et territoires
+◆ M. Ulric de La Batut, 4ème sous-direction, chef du bureau logement, ville et territoires
 
- Mme Ingrid Barrat, 4ème sous-direction, cheffe du bureau développement durable
+◆ Mme Ingrid Barrat, 4ème sous-direction, cheffe du bureau développement durable
 
- M. Thomas Caltagirone, 3ème sous-direction, adjoint au chef du bureau énergie, participations, industrie et innovation
+◆ M. Thomas Caltagirone, 3ème sous-direction, adjoint au chef du bureau énergie, participations, industrie et innovation
 
 ###### 2.2.3. Direction de la législation fiscale (DLF)
 
- M. Matthieu Deconinck, sous-directeur D, fiscalité des transactions, fiscalité énergétique et environnementale, fiscalité sectorielle*
+◆ M. Matthieu Deconinck, sous-directeur D, fiscalité des transactions, fiscalité énergétique et environnementale, fiscalité sectorielle*
 
 ###### 2.2.4. Direction générale des entreprises (DGE)
 
- M. Thomas Gouzènes, service de l’industrie (SI), sous-directeur de la politique industrielle
+◆ M. Thomas Gouzènes, service de l’industrie (SI), sous-directeur de la politique industrielle
 
- Mme Orianne Chenain, SI, sous-directrice des matériels de transport, de la mécanique et de l’énergie
+◆ Mme Orianne Chenain, SI, sous-directrice des matériels de transport, de la mécanique et de l’énergie
 
- M. Pierre Peuvion, SI, sous-direction des matériels de transport, de la mécanique et de l’énergie, chef de projet automobile
+◆ M. Pierre Peuvion, SI, sous-direction des matériels de transport, de la mécanique et de l’énergie, chef de projet automobile
 
 [^1]: 1 Les personnes ayant transmis une contribution écrite à la mission sont signalées par un *.
 
@@ -2417,107 +2417,107 @@ entreprises – 0,7 M€
 <!-- entete-page: 3 Annexe III -->
 <!-- pied-page: - 3 - -->
 
- M. Bruno Geeraert, service du tourisme, du commerce, de l'artisanat et des services (STCAS), sous-directeur des chambres consulaires (SDCC)
+◆ M. Bruno Geeraert, service du tourisme, du commerce, de l'artisanat et des services (STCAS), sous-directeur des chambres consulaires (SDCC)
 
- Mme Sylvie Thivel, STCAS, SDCC, directrice de projets tutelle du réseau des CCI
+◆ Mme Sylvie Thivel, STCAS, SDCC, directrice de projets tutelle du réseau des CCI
 
- Mme Luisa Oliveira, STCAS, SDCC, directrice de projets réforme, tutelle et pilotage des CMA
+◆ Mme Luisa Oliveira, STCAS, SDCC, directrice de projets réforme, tutelle et pilotage des CMA
 
- Mme Marion-Anne Macé, service de la compétitivité, de l'innovation et du développement des entreprises (SCIDE), sous-directrice du développement des entreprises
+◆ Mme Marion-Anne Macé, service de la compétitivité, de l'innovation et du développement des entreprises (SCIDE), sous-directrice du développement des entreprises
 
- M. Valentin Dilliès, SCIDE, sous-direction de l’innovation, chef de projet France 2030
+◆ M. Valentin Dilliès, SCIDE, sous-direction de l’innovation, chef de projet France 2030
 
- Mme Laurence Megard, déléguée à la transition écologique
+◆ Mme Laurence Megard, déléguée à la transition écologique
 
- M. Quentin Navaro Auburtin, directeur de projet transition écologique des entreprises
+◆ M. Quentin Navaro Auburtin, directeur de projet transition écologique des entreprises
 
 ###### 2.2.5. Direction générale des douanes et des droits indirects (DGDDI)
 
- M. Yann Ambach, sous-direction du commerce international (SDCI), chef du bureau politique tarifaire et commerciale (COMINT 3)
+◆ M. Yann Ambach, sous-direction du commerce international (SDCI), chef du bureau politique tarifaire et commerciale (COMINT 3)
 
- M. Arnaud Bettochi, SDCI, adjoint au chef du bureau COMINT 3
+◆ M. Arnaud Bettochi, SDCI, adjoint au chef du bureau COMINT 3
 
 ###### 2.2.6. Agence des participations de l’État (APE)
 
- M. Gustave Gauquelin, secrétaire général
+◆ M. Gustave Gauquelin, secrétaire général
 
- M. Victor Richon, direction de participations services et finance, chargé de participations de Bpifrance
+◆ M. Victor Richon, direction de participations services et finance, chargé de participations de Bpifrance
 
- Mme Emmeline Stein, chargée de mission responsabilité sociale des entreprises
+◆ Mme Emmeline Stein, chargée de mission responsabilité sociale des entreprises
 
 ###### 2.2.7. Contrôle général économique et financier (CGefi)
 
- M. Emmanuel Charron, chef de mission de contrôle économique et financier
+◆ M. Emmanuel Charron, chef de mission de contrôle économique et financier
 
- M. Bernard Zarka, contrôleur général économique et financier
+◆ M. Bernard Zarka, contrôleur général économique et financier
 
 ###### 2.2.8. Directions régionales de l'économie, de l'emploi, du travail et des solidarités (DREETS)
 
- Mme Mélissa Benchalal, DREETS Provence-Alpes-Côte d’Azur, service emploi compétence appui aux mutations économiques, chargée de mission*
+◆ Mme Mélissa Benchalal, DREETS Provence-Alpes-Côte d’Azur, service emploi compétence appui aux mutations économiques, chargée de mission*
 
- M. François Crasson, DREETS Normandie, responsable du département économie*
+◆ M. François Crasson, DREETS Normandie, responsable du département économie*
 
- M. Philippe Curtelin, DREETS Bourgogne-Franche-Comté, chef adjoint du service économique de l’État en région*
+◆ M. Philippe Curtelin, DREETS Bourgogne-Franche-Comté, chef adjoint du service économique de l’État en région*
 
- Mme Caroline Dussart, DREETS Pays-de-la-Loire, service économique de l’État en région, chargée de mission*
+◆ Mme Caroline Dussart, DREETS Pays-de-la-Loire, service économique de l’État en région, chargée de mission*
 
- M. Yannick Jeannin, DREETS Hauts-de-France, chef du service économique de l’État en région*
+◆ M. Yannick Jeannin, DREETS Hauts-de-France, chef du service économique de l’État en région*
 
- M. Charles de Lastic, DREETS Nouvelle-Aquitaine, chef du service économique de l’État en région*
+◆ M. Charles de Lastic, DREETS Nouvelle-Aquitaine, chef du service économique de l’État en région*
 
- Mme Florence Le Roux, DREETS Bretagne, service économique de l’État en région, chargée de mission*
+◆ Mme Florence Le Roux, DREETS Bretagne, service économique de l’État en région, chargée de mission*
 
- M. Angel Prieto, DREETS Auvergne Rhône-Alpes, chef du département entreprises*
+◆ M. Angel Prieto, DREETS Auvergne Rhône-Alpes, chef du département entreprises*
 
 <!-- p. 94 -->
 <!-- entete-page: Annexe III 4 -->
 <!-- pied-page: - 4 - -->
 
- M. Hugo Thierry, DRIEETS d'Ile-de-France, adjoint au chef du département entreprises*
+◆ M. Hugo Thierry, DRIEETS d'Ile-de-France, adjoint au chef du département entreprises*
 
- M. Vincent Vache, DREETS Occitanie, chef du service économique de l’État en région*
+◆ M. Vincent Vache, DREETS Occitanie, chef du service économique de l’État en région*
 
 ###### 2.3. Ministre de la transition écologique et de la cohésion des territoires
 
 ###### 2.3.1. Direction générale de l’énergie et du climat (DGEC)
 
- M. Xavier de Lacaze, service du climat et de l'efficacité énergétique (SCEE), sous-direction de l'efficacité énergétique et de la qualité de l’air (SD5), chef du bureau économie d’énergie et chaleur renouvelable
+◆ M. Xavier de Lacaze, service du climat et de l'efficacité énergétique (SCEE), sous-direction de l'efficacité énergétique et de la qualité de l’air (SD5), chef du bureau économie d’énergie et chaleur renouvelable
 
- M. Pascal Barthe, SCEE, SD5, adjoint au chef du bureau économie d’énergie et chaleur renouvelable
+◆ M. Pascal Barthe, SCEE, SD5, adjoint au chef du bureau économie d’énergie et chaleur renouvelable
 
- M. Damien Goislot, SCEE, SD5, chef de projet au bureau économie d’énergie et chaleur renouvelable
+◆ M. Damien Goislot, SCEE, SD5, chef de projet au bureau économie d’énergie et chaleur renouvelable
 
- M. Louis-Marie Denoyel, SCEE, SD5, chef du pôle national des certificats d’énergie (PNCEE)
+◆ M. Louis-Marie Denoyel, SCEE, SD5, chef du pôle national des certificats d’énergie (PNCEE)
 
- M. Quentin Wargnier, SCEE, SD5, chargé de mission au PNCEE
+◆ M. Quentin Wargnier, SCEE, SD5, chargé de mission au PNCEE
 
- M. Julien Viau, SCEE, département de la lutte contre l'effet de serre, chef du bureau marchés carbone
+◆ M. Julien Viau, SCEE, département de la lutte contre l'effet de serre, chef du bureau marchés carbone
 
 ###### 2.3.2. Direction générale de l’aménagement, du logement et de la nature (DGALN)
 
- M. François Adam, directeur de l’habitat, de l’urbanisme et des paysages (DHUP)
+◆ M. François Adam, directeur de l’habitat, de l’urbanisme et des paysages (DHUP)
 
- M. Emmanuel Rousselot, DHUP, sous-directeur du financement et de l'économie du logement et de l'aménagement
+◆ M. Emmanuel Rousselot, DHUP, sous-directeur du financement et de l'économie du logement et de l'aménagement
 
- M. Mathieu Przybylski, DHUP, sous-direction du financement et de l'économie du logement et de l'aménagement (SDFELA), adjoint au sous-directeur
+◆ M. Mathieu Przybylski, DHUP, sous-direction du financement et de l'économie du logement et de l'aménagement (SDFELA), adjoint au sous-directeur
 
- M. Benoit Ameye, DHUP, SDFELA, adjoint au sous-directeur
+◆ M. Benoit Ameye, DHUP, SDFELA, adjoint au sous-directeur
 
- M. Sylvain Bergamini, DHUP, SDFELA, chef du bureau de la fiscalité du logement et de l'aménagement
+◆ M. Sylvain Bergamini, DHUP, SDFELA, chef du bureau de la fiscalité du logement et de l'aménagement
 
- M. Arthur Jan, DHUP, SDFELA, adjoint au chef du bureau de la fiscalité du logement et de l'aménagement
+◆ M. Arthur Jan, DHUP, SDFELA, adjoint au chef du bureau de la fiscalité du logement et de l'aménagement
 
- M. Raphaël Montagner, DHUP, SDEFLA, adjoint au chef du bureau de la fiscalité du logement et de l'aménagement
+◆ M. Raphaël Montagner, DHUP, SDEFLA, adjoint au chef du bureau de la fiscalité du logement et de l'aménagement
 
- Mme Céline Bonhomme, DHUP, sous-direction de la qualité et du développement durable dans la construction (SDQDDC), adjointe au sous-directeur
+◆ Mme Céline Bonhomme, DHUP, sous-direction de la qualité et du développement durable dans la construction (SDQDDC), adjointe au sous-directeur
 
- M. Étienne Brunet, DHUP, SDQDDC, chef du bureau performance environnementale du bâtiment et animation territoriale
+◆ M. Étienne Brunet, DHUP, SDQDDC, chef du bureau performance environnementale du bâtiment et animation territoriale
 
- M. Étienne Le Norcy, DHUP, chargé de mission coordination interministérielle à la rénovation énergétique des bâtiments
+◆ M. Étienne Le Norcy, DHUP, chargé de mission coordination interministérielle à la rénovation énergétique des bâtiments
 
 ###### 2.3.3. Direction générale de la prévention des risques (DGPR)
 
- Mme Doris Nicklaus, chargée de mission économie circulaire
+◆ Mme Doris Nicklaus, chargée de mission économie circulaire
 
 <!-- p. 95 -->
 <!-- entete-page: 5 Annexe III -->
@@ -2525,123 +2525,123 @@ entreprises – 0,7 M€
 
 ###### 2.3.4. Direction générale des infrastructures, des transports et des mobilités (DGITM)
 
- Thierry du Crest, coordonnateur interministériel pour le développement du vélo et de la marche*
+◆ Thierry du Crest, coordonnateur interministériel pour le développement du vélo et de la marche*
 
 ###### 2.3.5. Commissariat général au développement durable (CGDD)
 
- Mme Diane Simiu, adjointe au commissaire général
+◆ Mme Diane Simiu, adjointe au commissaire général
 
- Mme Béatrice Sedillot, cheffe du service des données et études statistiques (SDES)
+◆ Mme Béatrice Sedillot, cheffe du service des données et études statistiques (SDES)
 
- Mme Berangère Mesqui, SDES, sous-directrice des statistiques de l'énergie
+◆ Mme Berangère Mesqui, SDES, sous-directrice des statistiques de l'énergie
 
- M. Jérôme Harnois, SDES, sous-directeur des statistiques du logement et de la construction
+◆ M. Jérôme Harnois, SDES, sous-directeur des statistiques du logement et de la construction
 
- M. Vincent Marcus, service de l’économie verte et solidaire (SEVS), sous-directeur de l'économie des ressources naturelles et des risques
+◆ M. Vincent Marcus, service de l’économie verte et solidaire (SEVS), sous-directeur de l'économie des ressources naturelles et des risques
 
- Mme Julie Hanot, SEVS, sous-directrice des entreprises
+◆ Mme Julie Hanot, SEVS, sous-directrice des entreprises
 
- M. Thomas Cottinet, responsable de l’éco-lab
+◆ M. Thomas Cottinet, responsable de l’éco-lab
 
- Mme Marie Ramon Daré, cheffe de projet au sein de l’éco-lab
+◆ Mme Marie Ramon Daré, cheffe de projet au sein de l’éco-lab
 
 ###### 2.3.6. Secrétariat général
 
- M. Guillaume Leforestier, secrétaire général
+◆ M. Guillaume Leforestier, secrétaire général
 
- M. Vincent Moreau, directeur des affaires financières
+◆ M. Vincent Moreau, directeur des affaires financières
 
- M. Alexandre Valot, adjoint au directeur des affaires financières
+◆ M. Alexandre Valot, adjoint au directeur des affaires financières
 
 ###### 3. Opérateurs de l’État et agences publiques
 
 ###### 3.1. Agence de l’environnement et de la maîtrise de l’énergie (Ademe)
 
- M. Geoffrey Abécassis, conseiller du président
+◆ M. Geoffrey Abécassis, conseiller du président
 
- Mme Anne-Cécile Sigwalt, directrice des entreprises et de la transition industrielle
+◆ Mme Anne-Cécile Sigwalt, directrice des entreprises et de la transition industrielle
 
- M. Guillaume Crézé, direction des entreprises et de la transition industrielle (DETI), coordinateur de la cellule mobilisation des entreprises
+◆ M. Guillaume Crézé, direction des entreprises et de la transition industrielle (DETI), coordinateur de la cellule mobilisation des entreprises
 
- M. Samuel Masson, DETI, coordinateur Plan de Relance
+◆ M. Samuel Masson, DETI, coordinateur Plan de Relance
 
- Mme Karine Merere, directrice générale d’Ademe Investissement
+◆ Mme Karine Merere, directrice générale d’Ademe Investissement
 
- M. Jean-Baptiste Le Devehat, intrapreneur
+◆ M. Jean-Baptiste Le Devehat, intrapreneur
 
 ###### 3.2. Bpifrance
 
- M. Benjamin Richard, directeur général adjoint
+◆ M. Benjamin Richard, directeur général adjoint
 
- Mme Isabelle Albertalli, directrice Climat
+◆ Mme Isabelle Albertalli, directrice Climat
 
- Mme Anne Guérin, directrice financement et téseau
+◆ Mme Anne Guérin, directrice financement et téseau
 
- M. Guillaume Mortelier, directeur de l’accompagnement
+◆ M. Guillaume Mortelier, directeur de l’accompagnement
 
- M. Alexandre Guillot, directeur du développement
+◆ M. Alexandre Guillot, directeur du développement
 
- M. Arnaud de Rouffignac, direction des relations internationales export, chef des affaires environnementales et sociales
+◆ M. Arnaud de Rouffignac, direction des relations internationales export, chef des affaires environnementales et sociales
 
 <!-- p. 96 -->
 <!-- entete-page: Annexe III 6 -->
 <!-- pied-page: - 6 - -->
 
- M. Alexandre Amar, direction des relations internationales export, chef du développement commercial et des données
+◆ M. Alexandre Amar, direction des relations internationales export, chef du développement commercial et des données
 
- Mme Anne Dupuy, service assurance export ETI-PME, responsable développement export
+◆ Mme Anne Dupuy, service assurance export ETI-PME, responsable développement export
 
- M. Rémi Dupuy, service assurance export ETI-PME, chef de développement export
+◆ M. Rémi Dupuy, service assurance export ETI-PME, chef de développement export
 
 ###### 3.3. Caisse des Dépôts et Consignations (CDC)
 
- M. François Blouvac, direction de l’investissement, responsable du programme territoires d'industrie
+◆ M. François Blouvac, direction de l’investissement, responsable du programme territoires d'industrie
 
 ###### 3.4. CCI France
 
- M. Anthony Valentin, directeur général
+◆ M. Anthony Valentin, directeur général
 
- M. Arnaud Guillemin, directeur mutation de l’offre de services
+◆ M. Arnaud Guillemin, directeur mutation de l’offre de services
 
- Mme Frédéricke Lonchambon, responsable du service développement des entreprises et des territoires
+◆ Mme Frédéricke Lonchambon, responsable du service développement des entreprises et des territoires
 
- M. Julien Puel, responsable du système d’information géographique
+◆ M. Julien Puel, responsable du système d’information géographique
 
 ###### 3.5. CMA France et Chambres des métiers et de l’artisanat (CMA)
 
- Mme Nathalie Bassaler, CMA France, directrice des services aux entreprises et territoires
+◆ Mme Nathalie Bassaler, CMA France, directrice des services aux entreprises et territoires
 
- M. Antoine Chevillard, CMA Auvergne-Rhône-Alpes, référent développement durable
+◆ M. Antoine Chevillard, CMA Auvergne-Rhône-Alpes, référent développement durable
 
- M. Fabrice Boury-Esnault, CMA Occitanie, référent développement durable
+◆ M. Fabrice Boury-Esnault, CMA Occitanie, référent développement durable
 
 ###### 3.6. Agence nationale de l’habitat (Anah)
 
- M. Grégoire Frèrejacques, directeur général adjoint
+◆ M. Grégoire Frèrejacques, directeur général adjoint
 
- Mme Oriane Raulet, adjointe de la directrice de l’expertise et des politiques publiques
+◆ Mme Oriane Raulet, adjointe de la directrice de l’expertise et des politiques publiques
 
- M. Vincent Pavard, adjoint de la directrice de l’expertise et des politiques publiques
+◆ M. Vincent Pavard, adjoint de la directrice de l’expertise et des politiques publiques
 
- M. Simon Corteville, responsable rénovation énergétique et politiques sociales
+◆ M. Simon Corteville, responsable rénovation énergétique et politiques sociales
 
 ###### 3.7. Agence des services et de paiement (ASP)
 
- M. Philippe Nauleau, directeur adjoint emploi, politique sociale
+◆ M. Philippe Nauleau, directeur adjoint emploi, politique sociale
 
- Mme Sylvie Lelandais, responsable du service de la donnée et du financement des aides
+◆ Mme Sylvie Lelandais, responsable du service de la donnée et du financement des aides
 
- Mme Claire Amelin, chargée de mission contrôle interne
+◆ Mme Claire Amelin, chargée de mission contrôle interne
 
 ###### 3.8. Centre scientifique et technique du bâtiment (CSTB)
 
- Mme Sylvie Ravalet, directrice générale déléguée
+◆ Mme Sylvie Ravalet, directrice générale déléguée
 
- M. Romain Mege, directeur de la stratégie
+◆ M. Romain Mege, directeur de la stratégie
 
 ###### 3.9. Centre technique des industries aérauliques et thermiques (CETIAT)
 
- M. Pierre Claudel, directeur général
+◆ M. Pierre Claudel, directeur général
 
 <!-- p. 97 -->
 <!-- entete-page: 7 Annexe III -->
@@ -2649,7 +2649,7 @@ entreprises – 0,7 M€
 
 ###### 4. Collectivités territoriales
 
- Mme Karine Goulet, secrétaire général de l’Association des régions de France (ARF)*
+◆ Mme Karine Goulet, secrétaire général de l’Association des régions de France (ARF)*
 
 ###### 5. Entreprises et organisations patronales et professionnelles
 
@@ -2657,95 +2657,95 @@ entreprises – 0,7 M€
 
 ###### 5.1.1. Saint-Gobain
 
- M. Dominique Azam, directeur des affaires institutionnelles
+◆ M. Dominique Azam, directeur des affaires institutionnelles
 
- M. Damien Berthelot, directeur général adjoint de la distribution
+◆ M. Damien Berthelot, directeur général adjoint de la distribution
 
- M. Olivier Servant, directeur des solutions de construction
+◆ M. Olivier Servant, directeur des solutions de construction
 
- M. Patrick Bourdon, directeur des relations extérieures pour la distribution
+◆ M. Patrick Bourdon, directeur des relations extérieures pour la distribution
 
 ###### 5.1.2. IDEX
 
- M. Jean-Baptiste Nicolas, directeur financier
+◆ M. Jean-Baptiste Nicolas, directeur financier
 
- M. Florien Dulong, directeur de l’unité Origin
+◆ M. Florien Dulong, directeur de l’unité Origin
 
 ###### 5.2. Organisations patronales et professionnelles
 
 ###### 5.2.1. Mouvement des entreprises de France (Medef)
 
- M. Jean-Baptiste Léger, responsable du pôle transition écologique
+◆ M. Jean-Baptiste Léger, responsable du pôle transition écologique
 
- M. Jean-Baptiste Baroni, directeur adjoint politique climatique
+◆ M. Jean-Baptiste Baroni, directeur adjoint politique climatique
 
 ###### 5.2.2. Confédération des petites et moyennes entreprises (CPME)
 
- Mme Sandrine Bourgogne, secrétaire générale adjointe*
+◆ Mme Sandrine Bourgogne, secrétaire générale adjointe*
 
 ###### 5.2.3. France chimie
 
- Mme Magali Smets, directrice générale*
+◆ Mme Magali Smets, directrice générale*
 
 ###### 5.2.4. Confédération de l’artisanat et des petites entreprises du bâtiment (CAPEB)
 
- M. David Morales, vice-président chargé des affaires économiques
+◆ M. David Morales, vice-président chargé des affaires économiques
 
- M. Alain Chouguiat, directeur des affaires économiques
+◆ M. Alain Chouguiat, directeur des affaires économiques
 
- M. Yann Le Port, directeur adjoint, pôle technique et professionnel
+◆ M. Yann Le Port, directeur adjoint, pôle technique et professionnel
 
 ###### 5.2.5. Union des fabricants de menuiseries (UFME)
 
- M. Philippe Macquart, délégué général
+◆ M. Philippe Macquart, délégué général
 
 <!-- p. 98 -->
 <!-- entete-page: Annexe III 8 -->
 <!-- pied-page: - 8 - -->
 
- Mme Virgine Muzzolini, directrice de la communication
+◆ Mme Virgine Muzzolini, directrice de la communication
 
- Mme Ludivine Menez, déléguée technique
+◆ Mme Ludivine Menez, déléguée technique
 
 ###### 5.2.6. Fédération des distributeurs de matériaux de construction (FDMC)
 
- M. Laurent Martin Saint Léon, délégué général
+◆ M. Laurent Martin Saint Léon, délégué général
 
 ###### 5.2.7. Fédération des magasins de bricolage (FMB)
 
- Mme Caroline Hupin, directrice générale
+◆ Mme Caroline Hupin, directrice générale
 
 ###### 5.2.8. Uniclima
 
- M. Jean-Paul Ouin, délégué général
+◆ M. Jean-Paul Ouin, délégué général
 
 ###### 5.2.9. Coédis
 
- M. Roland Mongin, délégué général
+◆ M. Roland Mongin, délégué général
 
- Mme Kim Si Hassen, responsable développement durable
+◆ Mme Kim Si Hassen, responsable développement durable
 
 ###### 5.2.10. Eurovent certification
 
- M. Sylvain Courtey, président
+◆ M. Sylvain Courtey, président
 
- M. Arnaud Lacourt, directeur général
+◆ M. Arnaud Lacourt, directeur général
 
 ###### 5.2.11. Association Alliance HQE-GBC
 
- M. Jacques Chevalier, coordinateur INIES
+◆ M. Jacques Chevalier, coordinateur INIES
 
 ###### 6. Académiques
 
 ###### 6.1. Office français des conjonctures économiques (OFCE)
 
- Mme Sarah Guillou, directrice du département innovation et concurrence, économiste
+◆ Mme Sarah Guillou, directrice du département innovation et concurrence, économiste
 
 ###### 6.2. Institut des politiques publiques (IPP)
 
- M. Clément Malgouyres, économiste, chercheur associé
+◆ M. Clément Malgouyres, économiste, chercheur associé
 
- M. Maxime To, économiste à l’IPP
+◆ M. Maxime To, économiste à l’IPP
 
 <!-- p. 99 -->
 

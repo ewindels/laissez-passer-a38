@@ -1439,7 +1439,7 @@ On constate que le taux de retour de la France au titre du programme Horizon 202
 
 Il convient de souligner que la sous-rubrique est sensible à certains biais méthodologiques inhérents à la comptabilisation des retours :
 
- les dépenses - et donc les retours associés - de la plupart des programmes inclus dans cette sous-rubrique ont une dimension pluriannuelle forte : un même engagement peut donner lieu à plusieurs paiements, répartis sur plusieurs années. Le taux de retour, apprécié annuellement, est ainsi susceptible de varier de façon importante du seul fait des dynamiques individuelles de projets ayant déjà donné lieu à des engagements les années précédentes ;  certains projets financés au titre d’Horizon 2020 ou d’Euratom ont pour objectif de redistribuer les financements versés par la Commission à des bénéficiaires finaux dans toute l’Europe, toutefois le retour est comptabilisé comme bénéficiant uniquement au pays de résidence de l’entité gestionnaire du projet ;  les trois programmes relatifs aux grands projets d’infrastructures sont également particulièrement sujets à ce biais de comptabilisation des retours auprès du pays de résidence de l’entité gestionnaire du programme. Ainsi, la France accueille le siège de l’Agence spatiale européenne, qui met en œuvre une part importante des programmes Galileo et Copernicus, ce qui se traduit par des taux de retour très importants pour ces programmes, qui toutefois ne bénéficient in fine pas seulement à la France.
+• les dépenses - et donc les retours associés - de la plupart des programmes inclus dans cette sous-rubrique ont une dimension pluriannuelle forte : un même engagement peut donner lieu à plusieurs paiements, répartis sur plusieurs années. Le taux de retour, apprécié annuellement, est ainsi susceptible de varier de façon importante du seul fait des dynamiques individuelles de projets ayant déjà donné lieu à des engagements les années précédentes ; • certains projets financés au titre d’Horizon 2020 ou d’Euratom ont pour objectif de redistribuer les financements versés par la Commission à des bénéficiaires finaux dans toute l’Europe, toutefois le retour est comptabilisé comme bénéficiant uniquement au pays de résidence de l’entité gestionnaire du projet ; • les trois programmes relatifs aux grands projets d’infrastructures sont également particulièrement sujets à ce biais de comptabilisation des retours auprès du pays de résidence de l’entité gestionnaire du programme. Ainsi, la France accueille le siège de l’Agence spatiale européenne, qui met en œuvre une part importante des programmes Galileo et Copernicus, ce qui se traduit par des taux de retour très importants pour ces programmes, qui toutefois ne bénéficient in fine pas seulement à la France.
 
 <!-- p. 45 -->
 <!-- entete-page: Partie 2. Le cadre annuel : budgétisation, retours français, exécution et contrôle 45 -->
@@ -1970,16 +1970,16 @@ Source : Commission européenne.
 
 Au 6 septembre 2022, quatre projets de budgets rectificatifs ont été présentés par la Commission respectivement le 28 janvier 2022, le 12 avril 2022, le 22 avril 2022, et le 1er juillet 2022. Les projets de budgets rectificatifs n°2, 3 et 1 ont été adoptés dans cet ordre par l’autorité budgétaire. Le projet de budget rectificatif n°4 est actuellement en cours de discussion par l’autorité budgétaire :
 
- le budget rectificatif n°1 (PBR n°1) applique au budget 2022 l’article 7 de l’accord CFP qui dispose qu’en cas d’adoption, après le 1er janvier 2021, de nouvelles règles ou de nouveaux programmes en gestion partagée concernant les Fonds structurels, le Fonds de cohésion, le Fonds pour une transition juste, le Fonds européen agricole pour le développement rural, le Fonds européen pour les affaires maritimes et la pêche, le Fonds «Asile et migration», le Fonds pour la sécurité intérieure et l’instrument relatif à la gestion des frontières et aux visas relevant du Fonds pour la gestion intégrée des frontières, les montants correspondant aux dotations non utilisées en 2021 sont transférés en proportions égales sur chacune des années 2022 à 2025 et les plafonds correspondants du CFP sont adaptés en conséquence. C’est en application de cette disposition que la Commission a présenté le projet de budget rectificatif n°1, pour un montant total de 48 988 M€ en CE dont 12 247 M€ en 2022. Les plafonds CFP seraient ainsi revus à la hausse chaque année, uniquement en crédits d’engagement, de 2022 à 2025.
+▪ le budget rectificatif n°1 (PBR n°1) applique au budget 2022 l’article 7 de l’accord CFP qui dispose qu’en cas d’adoption, après le 1er janvier 2021, de nouvelles règles ou de nouveaux programmes en gestion partagée concernant les Fonds structurels, le Fonds de cohésion, le Fonds pour une transition juste, le Fonds européen agricole pour le développement rural, le Fonds européen pour les affaires maritimes et la pêche, le Fonds «Asile et migration», le Fonds pour la sécurité intérieure et l’instrument relatif à la gestion des frontières et aux visas relevant du Fonds pour la gestion intégrée des frontières, les montants correspondant aux dotations non utilisées en 2021 sont transférés en proportions égales sur chacune des années 2022 à 2025 et les plafonds correspondants du CFP sont adaptés en conséquence. C’est en application de cette disposition que la Commission a présenté le projet de budget rectificatif n°1, pour un montant total de 48 988 M€ en CE dont 12 247 M€ en 2022. Les plafonds CFP seraient ainsi revus à la hausse chaque année, uniquement en crédits d’engagement, de 2022 à 2025.
 
- le budget rectificatif n° 2 (PBR n°2) reporte le solde excédentaire de l’exercice 2021 (+ 3 227 M€) ;
+▪ le budget rectificatif n° 2 (PBR n°2) reporte le solde excédentaire de l’exercice 2021 (+ 3 227 M€) ;
 
- le budget rectificatif n°3 (PBR n° 3), rehausse le niveau de CE et de CP du budget 2022 de + 99,8 M€ et de + 176 M€ en CP pour augmenter les dépenses au titre du Fonds pour l'asile, la migration et l'intégration (FAMI) et l’instrument relatif à la gestion des frontières et aux visas (IGFV), afin de soutenir financièrement les États membres pour l’accueil des personnes fuyant l’Ukraine ;
+▪ le budget rectificatif n°3 (PBR n° 3), rehausse le niveau de CE et de CP du budget 2022 de + 99,8 M€ et de + 176 M€ en CP pour augmenter les dépenses au titre du Fonds pour l'asile, la migration et l'intégration (FAMI) et l’instrument relatif à la gestion des frontières et aux visas (IGFV), afin de soutenir financièrement les États membres pour l’accueil des personnes fuyant l’Ukraine ;
 
 <!-- p. 62 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 62 -->
 
- le projet de budget rectificatif n°4 met à jour les recettes diverses par une budgétisation d’amendes nouvelles (+ 339,5 M€) et actualise également les prévisions de RPT, de ressources propres plastique, TVA et RNB ainsi que le montant de contribution britannique, à la suite du CCRP de mai 2022. La Commission intègre également dans ce projet de budget rectificatif une demande de 11 postes supplémentaires pour Europol, financés par redéploiements.
+▪ le projet de budget rectificatif n°4 met à jour les recettes diverses par une budgétisation d’amendes nouvelles (+ 339,5 M€) et actualise également les prévisions de RPT, de ressources propres plastique, TVA et RNB ainsi que le montant de contribution britannique, à la suite du CCRP de mai 2022. La Commission intègre également dans ce projet de budget rectificatif une demande de 11 postes supplémentaires pour Europol, financés par redéploiements.
 
 Encadré n° 8 : Les mesures de soutien à l’Ukraine et aux États membres Plusieurs mesures ont d’ores et déjà été prises par l’Union européenne en réponse à la crise actuelle afin, d’une part, de venir en soutien des populations et du gouvernement ukrainien et, d’autre part, d’atténuer les impacts économiques de ce conflit au sein de l’Union.
 
@@ -2486,7 +2486,7 @@ A titre de comparaison, l’enveloppe allouée au programme Horizon Europe a ét
 
 La rubrique 1 est divisée en 4 « pôles » thématiques :
 
- Recherche et innovation ;  Investissements stratégiques européens ;  Marché unique ;  Spatial.
+• Recherche et innovation ; • Investissements stratégiques européens ; • Marché unique ; • Spatial.
 
 <!-- p. 82 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 82 -->
@@ -2501,12 +2501,12 @@ Le programme Horizon Europe, 8e programme-cadre européen pour la recherche et l
 
 Horizon Europe est structuré en « piliers » :
 
- Un premier pilier dédié à l’ « Excellence scientifique » finance des projets de recherche fondamentale à travers le Conseil européen de la recherche ainsi que des échanges et des bourses pour les chercheurs dans le cadre des actions Marie Skłodowska-Curie. Il soutient également la mise en réseau, et le développement d’infrastructures de recherche ;  Le pilier « Problématiques mondiales et compétitivité industrielle européenne » a pour objectif de soutenir les travaux de recherche collaborative liés aux questions sociétales telles que la santé, le changement climatique ou encore l'alimentation ;  Le troisième pilier, « Europe innovante », prévoit notamment la création d'un Conseil européen de l'innovation pour soutenir les entreprises, en particulier les PME, les plus innovantes ;
+• Un premier pilier dédié à l’ « Excellence scientifique » finance des projets de recherche fondamentale à travers le Conseil européen de la recherche ainsi que des échanges et des bourses pour les chercheurs dans le cadre des actions Marie Skłodowska-Curie. Il soutient également la mise en réseau, et le développement d’infrastructures de recherche ; • Le pilier « Problématiques mondiales et compétitivité industrielle européenne » a pour objectif de soutenir les travaux de recherche collaborative liés aux questions sociétales telles que la santé, le changement climatique ou encore l'alimentation ; • Le troisième pilier, « Europe innovante », prévoit notamment la création d'un Conseil européen de l'innovation pour soutenir les entreprises, en particulier les PME, les plus innovantes ;
 
 <!-- p. 83 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne - CFP 2021-2027 83 -->
 
- Enfin, un axe transversal doit contribuer à accroitre la participation de l’ensemble des pays européens au programme. Il vise en outre à attirer des talents, à favoriser leur circulation et à prévenir l'exode des compétences hors de l'Union européenne.
+• Enfin, un axe transversal doit contribuer à accroitre la participation de l’ensemble des pays européens au programme. Il vise en outre à attirer des talents, à favoriser leur circulation et à prévenir l'exode des compétences hors de l'Union européenne.
 
 Le programme Horizon Europe continuera à être principalement mis en place à travers le lancement d’appels à projets concurrentiels.
 
@@ -2562,7 +2562,7 @@ Si la politique de cohésion a pour principale vocation de renforcer la cohésio
 
 Dans le cadre du CFP 2021-2027, la rubrique 2 « cohésion, résilience et valeurs » comporte :
 
- une sous-rubrique consacrée à la cohésion économique, sociale et territoriale  une sous-rubrique consacrée à la résilience et aux valeurs.
+• une sous-rubrique consacrée à la cohésion économique, sociale et territoriale • une sous-rubrique consacrée à la résilience et aux valeurs.
 
 Cette rubrique reprend principalement les politiques de la sous-rubrique 1.b du cadre financier 2014-2020, mais en l’élargissant à d’autres programmes, notamment les programmes d’investissement dans le capital humain comme Erasmus+ et la Facilité pour la reprise et la résilience créée en réponse à la crise consécutive à la pandémie de COVID-19.
 
@@ -2890,7 +2890,7 @@ Les aides au développement rural comprennent notamment l’Indemnité compensat
 
 Le FEADER a été doté pour 2021-2027 de 95,5 Md€courants, soit une légère augmentation par rapport à 2014-2020 (95,1 Md€49). 87,4 Md€ du FEADER 2021-2027, soit 92% des crédits, sont financés via le CFP tandis que 8,1 Md€, soit 8% des crédits, proviennent de l’instrument de relance Next Generation EU.
 
-Selon l’accord du Conseil européen du 21 juillet 2020, confirmé par l’accord interinstitutionnel du 16 décembre 2020, l’enveloppe FEADER est répartie entre États-membres comme suit :  la part financée par l’instrument du plan de relance Next Generation EU est répartie selon la même clef que celle de la période 2014-2020 (UE27) ;  la part financée par le CFP est répartie selon une nouvelle clef.
+Selon l’accord du Conseil européen du 21 juillet 2020, confirmé par l’accord interinstitutionnel du 16 décembre 2020, l’enveloppe FEADER est répartie entre États-membres comme suit : • la part financée par l’instrument du plan de relance Next Generation EU est répartie selon la même clef que celle de la période 2014-2020 (UE27) ; • la part financée par le CFP est répartie selon une nouvelle clef.
 
 [^48]: 48 Plafonds UE 27 FEAGA 2014-2020, après transferts effectués entre piliers. 49 Plafonds UE 27 FEADER 2014-2020, après transferts effectués entre piliers.
 

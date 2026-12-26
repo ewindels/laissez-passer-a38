@@ -121,26 +121,26 @@ S’agissant des prestations de conseil en stratégie et en organisation, la cir
 
 Au début de l’année 2022, en associant à ses travaux la direction des achats de l’État (DAE), la direction interministérielle de la transformation publique (DITP) a donc mis en place un pôle interministériel d’achat de prestations intellectuelles concernant le périmètre suivant :
 
- Stratégie et évaluation des politiques publiques
+➢ Stratégie et évaluation des politiques publiques
 
- Organisation et transformations
+➢ Organisation et transformations
 
- Efficacité opérationnelle
+➢ Efficacité opérationnelle
 
- Design
+➢ Design
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 Recours aux conseils extérieurs 9 -->
 
- Sciences comportementales
+➢ Sciences comportementales
 
- Facilitation, co-développement, accompagnement managérial des transformations
+➢ Facilitation, co-développement, accompagnement managérial des transformations
 
- Innovation et expérimentation
+➢ Innovation et expérimentation
 
- Participation et consultation citoyennes
+➢ Participation et consultation citoyennes
 
- Cartographie, amélioration et simplification des parcours usagers, écoute usagers, panels d’usagers.
+➢ Cartographie, amélioration et simplification des parcours usagers, écoute usagers, panels d’usagers.
 
 Le pôle interministériel d’achat interne à la DITP a pour mission en matière de conseil en stratégie et en organisation :
 
@@ -528,13 +528,13 @@ Le traitement par la DITP des données Chorus1 permet de présenter de façon in
 
 Le choix de recourir ou non à des conseils extérieurs prend en compte plusieurs facteurs visant à déterminer la plus-value d’une telle prestation par rapport à une expertise interne. Ces facteurs ont trait au contenu de la prestation, à la technicité et/ou à la complexité des problématiques en cause, aux délais impartis et à l'évaluation des compétences disponibles en interne. Sur ces bases, le ministère de l’Agriculture et de la Souveraineté alimentaire (MASA) a pu faire appel à des prestations externes notamment dans les situations suivantes :
 
- apport d'un regard extérieur pour étayer un diagnostic, fournir des éléments de comparaison et de bonnes pratiques ;
+• apport d'un regard extérieur pour étayer un diagnostic, fournir des éléments de comparaison et de bonnes pratiques ;
 
- utilité d'un appui méthodologique pour organiser le travail afin de faire face à une charge exceptionnelle ;
+• utilité d'un appui méthodologique pour organiser le travail afin de faire face à une charge exceptionnelle ;
 
- besoin d'un accompagnement des agents ou des communautés de travail dans le cadre d'une transformation d'organisation ou d'un projet de développement ;
+• besoin d'un accompagnement des agents ou des communautés de travail dans le cadre d'une transformation d'organisation ou d'un projet de développement ;
 
- pertinence de réaliser une étude, une modélisation ou une expertise très spécialisée sur un sujet dans un domaine métier (par exemple, expertise scientifique sur une question agronomique), support (par exemple, audits à blanc pour préparer un dossier de labellisation), ou transversal (par exemple, expertise ergonomique pour améliorer les conditions de travail en abattoirs…).
+• pertinence de réaliser une étude, une modélisation ou une expertise très spécialisée sur un sujet dans un domaine métier (par exemple, expertise scientifique sur une question agronomique), support (par exemple, audits à blanc pour préparer un dossier de labellisation), ou transversal (par exemple, expertise ergonomique pour améliorer les conditions de travail en abattoirs…).
 
 [^1]: 1 Source : restitution Chorus « Liste des engagements juridiques ».
 
@@ -545,19 +545,19 @@ S'agissant de l'exercice 2021, les principales dépenses concernaient les consei
 
 Les principales dépenses ont été les suivantes :
 
- l'accompagnement de l'organisation du Varenne de l'Eau (prestation d’ingénierie dans la préparation de l’événement au lancement et dans son suivi, organisation pratique des ateliers, comptes rendus et synthèses des échanges avec les participants) (348 539 € en AE ; 257 103 € en CP) ;
+• l'accompagnement de l'organisation du Varenne de l'Eau (prestation d’ingénierie dans la préparation de l’événement au lancement et dans son suivi, organisation pratique des ateliers, comptes rendus et synthèses des échanges avec les participants) (348 539 € en AE ; 257 103 € en CP) ;
 
- l’appui aux services déconcentrés dans l’analyse de processus (collecte et analyse documentaire, entretiens, rapport de diagnostic) et l’organisation de service (aide à la construction de plan d’actions) (235 718 € en AE et 284 341 € en CP) ;
+• l’appui aux services déconcentrés dans l’analyse de processus (collecte et analyse documentaire, entretiens, rapport de diagnostic) et l’organisation de service (aide à la construction de plan d’actions) (235 718 € en AE et 284 341 € en CP) ;
 
- l'accompagnement de projets d'organisation ou d'évolution de processus en administration centrale : accompagnement au projet stratégique de la direction des pêches maritimes et de l'aquaculture (DPMA) et préfiguration de la direction générale des affaires maritimes, de la pêche et de l'aquaculture (DGAMPA), processus associés aux analyses dans le cadre des contrôles officiels de la police sanitaire, retour d’expérience de la gestion de crise Covid-19 (291 960 € en AE ; 131 820 € en CP) ;
+• l'accompagnement de projets d'organisation ou d'évolution de processus en administration centrale : accompagnement au projet stratégique de la direction des pêches maritimes et de l'aquaculture (DPMA) et préfiguration de la direction générale des affaires maritimes, de la pêche et de l'aquaculture (DGAMPA), processus associés aux analyses dans le cadre des contrôles officiels de la police sanitaire, retour d’expérience de la gestion de crise Covid-19 (291 960 € en AE ; 131 820 € en CP) ;
 
- l'accompagnement de la réorganisation de la fonction numérique (191 109 € en AE ; 280 749 € en CP) dans un contexte d’évolution très rapide des technologies, des usages et des besoins dans ce domaine.
+• l'accompagnement de la réorganisation de la fonction numérique (191 109 € en AE ; 280 749 € en CP) dans un contexte d’évolution très rapide des technologies, des usages et des besoins dans ce domaine.
 
 Les autres dépenses concernent :
 
- les conseils en expertise juridique et en communication : 181 601 € en AE et 238 662 € en CP ;
+• les conseils en expertise juridique et en communication : 181 601 € en AE et 238 662 € en CP ;
 
- les conseils en expertise métier : 196 821 € en AE et 176 506 € en CP.
+• les conseils en expertise métier : 196 821 € en AE et 176 506 € en CP.
 
 Pour 2022, le MASA a défini, par voie de note de service SG/DPT/2022-637 du 12/08/2022, l'organisation qu’il met en place pour encadrer le recours aux prestations intellectuelles, conformément aux orientations interministérielles. Le comité d'engagement ministériel a vocation à examiner la programmation annuelle des services ainsi que, de manière systématique, tout projet de conseil en stratégie et organisation dès le premier euro et, pour les autres dépenses, tout projet supérieur à 140 000 € HT. Ce comité associe, sous la présidence de la secrétaire générale du MASA, les services concernés du secrétariat général, le responsable ministériel des achats et le conseil général de l'alimentation, de l'agriculture et des espaces ruraux (CGAAER). Les porteurs de projets en services centraux et déconcentrés viennent y présenter leurs dossiers pour vérification du calibrage du projet, de la possibilité de mobiliser en priorité les ressources internes du MASA et, le cas échéant, de l’opportunité du recours à un conseil extérieur.
 
@@ -749,11 +749,11 @@ Le recours à des prestataires externes n’est pas systématique : une partie 
 
 Ont ainsi été réalisées les prestations suivantes :
 
- évaluation de la réforme des zones franches d’activité nouvelle génération ;
+• évaluation de la réforme des zones franches d’activité nouvelle génération ;
 
- évaluation du dispositif de bonification des prêts accordés aux collectivités ultramarines ;
+• évaluation du dispositif de bonification des prêts accordés aux collectivités ultramarines ;
 
- étude prospective sur l’évolution de la capacité de recrutement des régiments du service militaire adapté dans l’environnement de la formation et de l’insertion professionnelle en Guadeloupe et Martinique à horizon 2025.
+• étude prospective sur l’évolution de la capacité de recrutement des régiments du service militaire adapté dans l’environnement de la formation et de l’insertion professionnelle en Guadeloupe et Martinique à horizon 2025.
 
 Pour chaque prestation, des termes de référence sont élaborés par les services du ministère, qui assurent le suivi et le contrôle des prestations réalisées, avec l’appui d’un comité de pilotage composé des parties prenantes (autres ministères concernés par la politique publique évaluée, services territoriaux de l’État et acteurs socio-économiques concernés
 

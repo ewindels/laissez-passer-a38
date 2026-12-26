@@ -3937,7 +3937,7 @@ et Mayotte).
 
 Les principaux projets financés en 2023 sont les suivants :
 
- Pour la Guyane :
+► Pour la Guyane :
 
 - Festival FIFAC volet professionnel 2023 – Porteur du projet : Association du festival
 
@@ -3973,7 +3973,7 @@ Il s’agit d’une rencontre de l’association Energia Pura de Macapa avec cel
 
 fleuve Amazone situé au nord du Brésil.
 
- Pour La Réunion :
+► Pour La Réunion :
 
 - Formation spécialisée 2D/3D à Maurice destinée à 12 stagiaires sur 6 mois – Porteur de projet :
 
@@ -3987,7 +3987,7 @@ fleuve Amazone situé au nord du Brésil.
 
 #### engagé : Madagascar – FCR alloué : 6 300€
 
- Pour La Martinique :
+► Pour La Martinique :
 
 - Coopération culturelle, linguistique et éducative entre La Trinité et Linvingston – Porteur du
 
@@ -4013,7 +4013,7 @@ fleuve Amazone situé au nord du Brésil.
 
 #### alloué : 3000 €
 
- Pour Mayotte :
+► Pour Mayotte :
 
 - Programme d'accompagnement de jeunes créateurs artistiques et culturels de Mayotte et des
 

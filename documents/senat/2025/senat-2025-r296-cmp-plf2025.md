@@ -99,21 +99,21 @@ L’Assemblée nationale et le Sénat ont désigné :
 
 - Membres titulaires :
 
-  Pour l’Assemblée nationale :
+•  Pour l’Assemblée nationale :
 
 MM. Jean-Philippe Tanguy, Matthias Renault, David Amiel, Éric Coquerel, Philippe Brun, Philippe Juvin, Jean-Paul Mattei.
 
-  Pour le Sénat :
+•  Pour le Sénat :
 
 MM. Claude Raynal, Jean-François Husson, Mme Christine Lavarde, MM. Stéphane Sautarel, Thierry Cozic, Vincent Capo-Canellas, Didier Rambaud.
 
 - Membres suppléants :
 
-  Pour l’Assemblée nationale :
+•  Pour l’Assemblée nationale :
 
 Mme Claire Marais-Beuil, MM.  Jean-René Cazeneuve, Aurélien Le Coq, Boris Vallaud, Mme Eva Sas, MM. Charles de Courson, Emmanuel Maurel.
 
-  Pour le Sénat :
+•  Pour le Sénat :
 
 MM. Albéric de Montgolfier, Laurent Somon, Patrick Kanner, Bernard Delcros, Pascal Savoldelli, Emmanuel Capus, Raphaël Daubet.
 

@@ -194,30 +194,30 @@ Au total, en PBI, la dépense prévisionnelle est de 849,1 M€ dont 831,9 M€ 
 
 Par ailleurs, deux gels supplémentaires sont intervenus en début de gestion 2013 au titre de la maîtrise des dépenses de l’État :
 
- par le tamponné n° 3 du 14 février 2013, surgel de 5 M€
+▪ par le tamponné n° 3 du 14 février 2013, surgel de 5 M€
 
 supplémentaire en AE=CP sur les autres titres du programme P169 « Reconnaissance et réparation en faveur du monde combattant » portant la réserve de 167,19 M€ à 172,19 M€ ;
 
- blocage supplémentaire en autres titres de 170 000€ sur le programme
+▪ blocage supplémentaire en autres titres de 170 000€ sur le programme
 
 167 et 40 000 € sur le P169, montants correspondant aux crédits gelés pour le Fonds Etat exemplaire en 2012, levés en fin de gestion 2012, reportés en 2013 et annulés en fin d’année.
 
 ♦ Levée de la réserve : Les crédits excédentaires du titre 2 sur le P167 ont été annulés pour 2,2 M€ en AE et CP au titre du décret d’avance et pour 0,5 M€ au titre de la loi de finances rectificative. Les crédits annulés par décret d’avance ont été ouverts sur le titre 2 de la mission « Défense ». Sur les autres titres de la mission, la loi de finances rectificative a annulé :
 
- -0,4 M€ en AE et en CP sur le P167 ;
+▪ -0,4 M€ en AE et en CP sur le P167 ;
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 11 -->
 
- -3 M€ en AE et -37,9 M€ en CP sur le P169
+▪ -3 M€ en AE et -37,9 M€ en CP sur le P169
 
 Selon la DAF du ministère de la défense, ces annulations n’ont pas eu de répercussion sur la gestion des programmes 167 et 169 en 2013. Pour autant, le CBCM estimait, lors de la présentation de la PBI, que, pour le programme 169, la gestion 2013 devait être à l’équilibre, sous réserve de la levée du gel. Il prenait en compte l’extrême rigidité des dépenses. Manifestement, le défaut de levée de la réserve a été compensé par la consommation de l’avoir du ministère sur le CAS Pensions (programme 742).
 
 2/ Les opérations de fin de gestion : charges à payer et report de charge Pour le programme 167, les dépenses obligatoires à fin 2013, en cours de recensement par les comptables concerneront :
 
- les majorations avancées en 2013 par les organismes mutualistes à leurs souscripteurs (service fait par ces organismes). Cependant, au 31 décembre 2013, les factures n’ont pas encore été émises par ces organismes et par conséquent n’ont pas été reçues par le ministère. Cette dépense (de l’ordre de 250 M€) est une dépense obligatoire au sens de l’article 95 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique puisque le service a été fait en 2013 par les organismes mutualistes pour le compte du ministère. Elle sera engagée et payée en 2014 à réception des factures en provenance de ces organismes et est comptabilisée dans les charges à payer dites « supplémentaires » ;
+▪ les majorations avancées en 2013 par les organismes mutualistes à leurs souscripteurs (service fait par ces organismes). Cependant, au 31 décembre 2013, les factures n’ont pas encore été émises par ces organismes et par conséquent n’ont pas été reçues par le ministère. Cette dépense (de l’ordre de 250 M€) est une dépense obligatoire au sens de l’article 95 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique puisque le service a été fait en 2013 par les organismes mutualistes pour le compte du ministère. Elle sera engagée et payée en 2014 à réception des factures en provenance de ces organismes et est comptabilisée dans les charges à payer dites « supplémentaires » ;
 
- les autres dépenses obligatoires issues d’engagements passés avant la fin 2013, ayant donné lieu à services faits certifiés prononcés en 2013 et non payées à fin 2013 s’élèvent à 1,5M€.
+▪ les autres dépenses obligatoires issues d’engagements passés avant la fin 2013, ayant donné lieu à services faits certifiés prononcés en 2013 et non payées à fin 2013 s’élèvent à 1,5M€.
 
 Pour le programme 158, le montant inscrit en LFI prend en compte la charge annuelle prévisible au moment de la préparation du projet de loi de finances.  Il  intègre d’ailleurs une revalorisation annuelle de 2,5 % des rentes, taux qui découle de l’application de la réglementation et ne correspond à aucun autre indicateur économique. Ce taux est particulièrement élevé au regard de l’évolution du PIB.
 

@@ -1875,7 +1875,7 @@ Le présent article, introduit à l’initiative du rapporteur du Sénat après 
 
 LE FONCTIONNEMENT DE LA NORME HBBTV
 
-Source : schéma issu de la présentation de l’AFNUM et du SECIMAVI transmise aux rapporteures (NB : les numéros  à  représentent le cheminement chronologique du signal)
+Source : schéma issu de la présentation de l’AFNUM et du SECIMAVI transmise aux rapporteures (NB : les numéros ① à ⑤ représentent le cheminement chronologique du signal)
 
 À cette fin, le 1° du présent article complète l’article 20-5 de la loi du 30 septembre 1986 précitée, introduit par l’ordonnance n° 2020-1642 du 21 décembre 2020 (1) et relatif à la protection de l’intégrité du signal des éditeurs de services de radio, de télévision et de médias audiovisuels à la demande. Ainsi, le signal correspondant aux services interactifs associés à des services de communication audiovisuelle autorisés ou conventionnés par l’ARCOM ne pourra être modifiée ou supprimée sans l’accord de l’éditeur.
 
@@ -3305,38 +3305,38 @@ La rapporteure est favorable à l’adoption du présent article.
 
 (par ordre chronologique)
 
-#  Hadopi – Mme Monique Zerbib, présidente par intérim, Mme Pauline Blassel,
+# ➢ Hadopi – Mme Monique Zerbib, présidente par intérim, Mme Pauline Blassel,
 
 secrétaire générale, et M. Nicolas Faucouit, responsable des relations institutionnelles
 
-#  Conseil supérieur de l’audiovisuel (CSA) – M. Roch-Olivier Maistre,
+# ➢ Conseil supérieur de l’audiovisuel (CSA) – M. Roch-Olivier Maistre,
 
 président, M. Guillaume Blanchot, directeur général, et M. Yannick Faure, directeur de cabinet
 
- Audition commune :
+➢ Audition commune :
 
 - Fédération nationale des cinémas français (FNCF) (*) – M. Marc-Olivier Sebbag, délégué général, et M. Erwan Escoubet, directeur des affaires réglementaires et institutionnelles
 
 - Association française des cinémas d’art et d’essai (AFCAE) – M. Renaud Laville, délégué général
 
-#  Syndicat des catalogues de films de patrimoine (SCFP) – Mme Sabrina
+# ➢ Syndicat des catalogues de films de patrimoine (SCFP) – Mme Sabrina
 
 Joutard, présidente, et M. Jérôme Soulet, vice-président
 
-#  Centre national du cinéma et de l’image animée (CNC) – M. Olivier Henrard,
+# ➢ Centre national du cinéma et de l’image animée (CNC) – M. Olivier Henrard,
 
 directeur général délégué
 
- Société des auteurs et compositeurs dramatiques (SACD) – M. Pascal Rogard, directeur général, et M. Guillaume Prieur, directeur des affaires institutionnelles et européennes
+➢ Société des auteurs et compositeurs dramatiques (SACD) – M. Pascal Rogard, directeur général, et M. Guillaume Prieur, directeur des affaires institutionnelles et européennes
 
- Canal+ (*) – M. Maxime Saada, président du directoire, M. Christophe
+➢ Canal+ (*) – M. Maxime Saada, président du directoire, M. Christophe
 
 Witchitz, directeur des affaires publiques du groupe, M. Bruno Rodrigues, directeur de cabinet du président du directoire, et Mme Amélie Meynard, responsable des affaires publiques
 
 <!-- p. 140 -->
 <!-- entete-page: — 140 — -->
 
- Audition commune :
+➢ Audition commune :
 
 - Netflix (*) – Mme Marie-Laure Daridan, directrice des relations institutionnelles
 
@@ -3344,48 +3344,48 @@ Witchitz, directeur des affaires publiques du groupe, M. Bruno Rodrigues, direct
 
 - Disney (*) – M. Thomas Limouzin-Lamothe, juriste-expert en charge des questions de contrefaçon
 
-#  Association « Les locales TV » – M. Dominique Renauld, coprésident, et Mme Mylène Ramm, permanente
+# ➢ Association « Les locales TV » – M. Dominique Renauld, coprésident, et Mme Mylène Ramm, permanente
 
- Table ronde :
+➢ Table ronde :
 
 - Bureau de la radio (*) – M. Régis Ravanas, président du Bureau de la Radio et président des radios du groupe M6, Mme Maryam Salehi, membre du Bureau de la Radio et directrice déléguée à la direction générale du groupe NRJ, et Mme Anne Fauconnier, déléguée générale du Bureau de la Radio
 
 - Syndicat des radios indépendantes (SIRTI) (*) – M. Alain Liberty, président, M. Kevin Moignoux, secrétaire général, et Mme Léa Boccara, responsable des affaires juridiques et des relations institutionnelles
 
-#  Autorité de régulation des communications électroniques, des postes et de la
+# ➢ Autorité de régulation des communications électroniques, des postes et de la
 
 distribution de la presse (ARCEP) – Mme Cécile Dubarry, directrice générale, et M. Loïc Duflot, directeur Internet et utilisateurs
 
- Audition commune :
+➢ Audition commune :
 
 - Fédération française des télécoms (*) – M. Olivier Riffard, directeur des affaires publiques de la FFT, Mme Alexandra Laffitte, responsable des contenus et usages de la FFT, Mme Anne Derouin, responsable juridique chez Orange, M. Thibaut Chaix, chargé d’affaires publiques chez Bouygues Telecom, et M. Frédéric Dejonkheere, responsable des affaires réglementaires chez Altice SFR
 
 - Groupe Iliad (*) – Mme Ombeline Bartin, directrice des affaires publiques
 
-#  Société civile des auteurs multimédias (SCAM) (*) – M. Hervé Rony, directeur
+# ➢ Société civile des auteurs multimédias (SCAM) (*) – M. Hervé Rony, directeur
 
 général, et M. Vianney Baudeu, chargé des affaires institutionnelles et européennes
 
- Altice (*) – M. Alain Weill, président, et M. Arthur Dreyfuss, directeur général
+➢ Altice (*) – M. Alain Weill, président, et M. Arthur Dreyfuss, directeur général
 
 d’Altice Médias France et secrétaire général d’Altice France, et Mme Joanna Chansel, directrice conseil chez Affaires Publiques Consultants
 
 <!-- p. 141 -->
 <!-- entete-page: — 141 — -->
 
- Groupe M6 – M. Nicolas de Tavernost, président du directoire, Mme Karine
+➢ Groupe M6 – M. Nicolas de Tavernost, président du directoire, Mme Karine
 
 Blouët, secrétaire générale, Mme Marie Grau-Chevallereau, directrice des études réglementaires, Mme Cécile Durand Girard, directrice des relations institutionnelles et affaires réglementaires, et Mme Julie B’Tit, chargée de mission au secrétariat général
 
- TF1 – M. Gilles Pélisson, président-directeur général, et M. Didier Casas,
+➢ TF1 – M. Gilles Pélisson, président-directeur général, et M. Didier Casas,
 
 secrétaire général du groupe TF1
 
- Google (*) – M. Thibault Guiroy et Mme Floriane Fay, responsables des
+➢ Google (*) – M. Thibault Guiroy et Mme Floriane Fay, responsables des
 
 relations institutionnelles
 
- Table ronde « presse » :
+➢ Table ronde « presse » :
 
 - Association de la presse d’information politique et générale (AIPG) – M. Pierre Louette, président et M. Pierre Petillault, directeur général
 
@@ -3397,11 +3397,11 @@ relations institutionnelles
 
 # – Fédération française des agences de presse (*) – M. Christian Gerin, président, et Mme Florence Braka, déléguée générale
 
- Facebook (*) – M. Anton Maria Battesti, responsable des affaires publiques,
+➢ Facebook (*) – M. Anton Maria Battesti, responsable des affaires publiques,
 
 M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch, responsable des partenariats avec les médias d’actualités
 
- Table ronde « piratage » :
+➢ Table ronde « piratage » :
 
 # – Association de lutte contre la piraterie audiovisuelle (ALPA) (*) – M. Nicolas Seydoux, président, et M. Frédéric Delacroix, délégué général
 
@@ -3412,7 +3412,7 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 <!-- p. 142 -->
 <!-- entete-page: — 142 — -->
 
- Table ronde « cinéma » :
+➢ Table ronde « cinéma » :
 
 - Union des producteurs de cinéma (UPC) (*) – Mme Valérie Lepine-Karnik, déléguée générale et Mme Mina Corler, déléguée aux affaires juridiques et institutionnelles
 
@@ -3422,9 +3422,9 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 
 - Association des producteurs indépendants (API) (*) – Mme Hortense de Labriffe, déléguée générale
 
- Association des chaînes conventionnées éditrices de services : ACCeS – M. Richard Maroko, président, et M. Éric Brion, délégué général
+➢ Association des chaînes conventionnées éditrices de services : ACCeS – M. Richard Maroko, président, et M. Éric Brion, délégué général
 
- Audition commune « distributeurs » :
+➢ Audition commune « distributeurs » :
 
 # – Distributeurs indépendants réunis européens (DIRE) – M. Éric Lagesse, coprésident, et M. Hugues Quattrone, délégué général
 
@@ -3438,7 +3438,7 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 
 - Alliance française des industries du numérique (AFNUM) (*) – M. Noël Vittori, président de la commission audio/vidéo, Mme Stella Morabito, déléguée générale, et M. Philippe de Cuetos, directeur des affaires techniques et règlementaires
 
- Table ronde « producteurs audiovisuels » :
+➢ Table ronde « producteurs audiovisuels » :
 
 - Syndicat des producteurs et créateurs d’émissions de programmes audiovisuels (SPECT) (*) – M. Jérôme Caza, président, et M. Vincent Gisbert, délégué général
 
@@ -3453,25 +3453,25 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 
 # – Syndicat des agences de presse audiovisuelles (SATEV) (*) – M. Christian Gerin, président, et Mme Florence Braka, déléguée générale
 
- OCS/Orange – Mme Claire Chalvidant, directrice des relations institutionnelles, M. Guillaume Lacroix, directeur des divertissements, M. François David, responsable de la réglementation audiovisuelle, et M. Bernard Tani, directeur des relations institutionnelles d’Orange Content
+➢ OCS/Orange – Mme Claire Chalvidant, directrice des relations institutionnelles, M. Guillaume Lacroix, directeur des divertissements, M. François David, responsable de la réglementation audiovisuelle, et M. Bernard Tani, directeur des relations institutionnelles d’Orange Content
 
- TDF - M. Arnaud Lucaussy, secrétaire général, M. Franck Langrand, directeur
+➢ TDF - M. Arnaud Lucaussy, secrétaire général, M. Franck Langrand, directeur
 
 de la division audiovisuelle, M. Mathieu Denoix, directeur de la réglementation, et M. Jean-Luc Archambault, président du cabinet Lysios
 
-#  Direction générale des Médias et des Industries culturelles (DGMIC) –
+# ➢ Direction générale des Médias et des Industries culturelles (DGMIC) –
 
 ministère de la Culture – M. Jean-Baptiste Gourdin, directeur général, Mme Julie Ghibellini, sous-directrice de l’audiovisuel, M. Matthieu Couranjou, chef du bureau de la diffusion et des réseaux audiovisuels, M. Sébastien Croix, chef du bureau du régime juridique de l’audiovisuel, et M. Guillaume Meunier
 
- M. Alban de Nervaux, chef de service des affaires juridiques et internationales du
+➢ M. Alban de Nervaux, chef de service des affaires juridiques et internationales du
 
 ministère de la Culture
 
-#  France Télévisions (*) – Mme Delphine Ernotte Cunci, présidente directrice
+# ➢ France Télévisions (*) – Mme Delphine Ernotte Cunci, présidente directrice
 
 générale, M. Christophe Tardieu, secrétaire général, M. Florian Humez, directeur des relations avec les pouvoirs publics, et M. Bruno Loutrel, directeur de cabinet
 
- Audition commune :
+➢ Audition commune :
 
 - Société des auteurs des arts visuels et de l’image fixe (SAIF) – M. Olivier Brillanceau, directeur général, et Mme Agnès Defaux, directrice juridique
 

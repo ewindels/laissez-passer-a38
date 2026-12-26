@@ -175,15 +175,15 @@ Sommaire
 
 Le ministère de l’Europe et des affaires étrangères (MEAE) a mis en œuvre en 2020 les trois programmes budgétaires qui composent la mission Action extérieure de l’État :
 
-Le programme 105 Action de la France en Europe et dans le monde,
+•Le programme 105 Action de la France en Europe et dans le monde,
 
 programme support de la politique étrangère française, qui comprend les crédits de soutien (fonctionnement du réseau et de l’administration centrale) et les crédits d’intervention destinés à financer les contributions internationales et opérations de maintien de la paix (CIOMP).
 
-Le programme 185 Diplomatie culturelle et d’influence, qui
+•Le programme 185 Diplomatie culturelle et d’influence, qui
 
 regroupe les moyens destinés aux politiques culturelle, linguistique, universitaire, scientifique et d’attractivité, ainsi que les crédits destinés aux subventions pour charge de service public (SCSP) versées aux opérateurs de la mission.
 
-Le programme 151 Français à l’étranger et affaires consulaires, qui
+•Le programme 151 Français à l’étranger et affaires consulaires, qui
 
 recouvre les dépenses liées aux services publics rendus aux Français de l’étranger, ainsi que les bourses scolaires attribuées pour l’enseignement du français.
 
@@ -315,23 +315,23 @@ Le risque de change, bien que n’étant plus considéré comme un risque majeur
 
 Il porte sur des dépenses directement réalisées en monnaie locale, mais aussi des dépenses en euros sensibles12 aux effets du change et des prix :
 
-les contributions internationales et OMP sensibles à la parité euro-
+•les contributions internationales et OMP sensibles à la parité euro-
 
 dollar.
 
-Le T2 et les indemnités de résidence à l’étranger (IRE) libellées en
+•Le T2 et les indemnités de résidence à l’étranger (IRE) libellées en
 
 euros mais ajustées trimestriellement au titre du change et du prix et la rémunération des agents de droit local.
 
-Les dépenses de fonctionnement des postes et les dépenses
+•Les dépenses de fonctionnement des postes et les dépenses
 
 immobilières et de sécurité.
 
-Le financement du fonctionnement des réseaux culturels et éducatifs
+•Le financement du fonctionnement des réseaux culturels et éducatifs
 
 à l'étranger, comme l'AEFE ou les EAF qui comporte une part sensible de rémunérations.
 
-Dans le domaine consulaire, les allocations sociales et les bourses
+•Dans le domaine consulaire, les allocations sociales et les bourses
 
 scolaires.
 
@@ -367,11 +367,11 @@ Des négociations menées en 2019 par le MEAE et la direction du budget pour met
 
 En LFI 2020, un dispositif de provision a été mis en place pour les rémunérations à l’étranger :
 
-L’extension en 2020 des effets des exercices change-prix (CP) de
+•L’extension en 2020 des effets des exercices change-prix (CP) de
 
 2019, dont une estimation de la seule composante « prix », sur la base des prévisions établies en année n pour le PLF de l’année suivante.
 
-L’effet de l’inflation sur les IRE et la rémunération des agents de
+•L’effet de l’inflation sur les IRE et la rémunération des agents de
 
 droit local.
 
@@ -379,11 +379,11 @@ Le risque de change n’a pas été provisionné : la prise en compte de l’eff
 
 En outre, le risque de change et de prix n’a pas été couvert en 2020 pour différentes dépenses, dont :
 
-sur le programme 151, la perte au change constaté sur les bourses
+•sur le programme 151, la perte au change constaté sur les bourses
 
 scolaires, (l’AEFE signale cependant un gain au change de l’ordre de 1,6 M€ en 2020 sur cette enveloppe).
 
-Sur le programme 185, l’animation du réseau (3,3 M€ en LFI 2020)
+•Sur le programme 185, l’animation du réseau (3,3 M€ en LFI 2020)
 
 et les dotations de fonctionnement des EAF et des IFRE (dotation LFI 2020 de 38,2 M€). Les opérateurs subventionnés en euros, notamment l’AEFE dont les dépenses sont majoritairement assurées à l’étranger, assument directement le risque de change sans dispositif de compensation. Il faut également prendre en considération les risques de pertes en pouvoir d’achat que subissent les dépenses d’intervention et moyens bilatéraux d’influence dans l’ensemble des secteurs (linguistique, culturel, scientifique, tourisme, universitaire et attractivité).
 
@@ -428,15 +428,15 @@ Le détail des mouvements budgétaires est présenté en annexe n°4.
 
 La crise sanitaire a profondément bouleversé l’exécution budgétaire en 2020, avec :
 
-l’organisation du retour de 243 000 Français à l’étranger et Français
+•l’organisation du retour de 243 000 Français à l’étranger et Français
 
 vulnérables par le centre de crise et de soutien, et par le réseau consulaire, impactant ainsi les programmes 105 et 151 ;
 
-La mise en place de mesures de soutien sanitaire, social et éducatif
+•La mise en place de mesures de soutien sanitaire, social et éducatif
 
 pour les Français résidant à l’étranger sur le programme 151 ;
 
-Le soutien financier apporté à l’AEFE16 aux alliances françaises et
+•Le soutien financier apporté à l’AEFE16 aux alliances françaises et
 
 instituts français, à Atout France à partir du programme 185 pour compenser la perte de leurs recettes pendant la crise.
 
@@ -457,11 +457,11 @@ Les ressources extrabudgétaires (douze fonds de concours et onze attributions d
 
 En 2020, deux fonds de concours, rattachés au centre de crise et de soutien (CDCS) ont été créés sur le programme 105, en lien avec la crise sanitaire :
 
-le fonds de concours 1-1-00637 « Participation de la commission
+•le fonds de concours 1-1-00637 « Participation de la commission
 
 européenne aux dépenses du centre de crise et de soutien » sur lequel ont été perçus les remboursements de la commission européenne dans le cadre du mécanisme européen de protection civile à hauteur de 1,3 M€ au titre de l’évacuation de Wuhan en février 2020 et de 5,6 M€ au titre des opérations de rapatriement ultérieures.
 
-Le fonds de concours 1-2-00641 « Participations diverses aux
+•Le fonds de concours 1-2-00641 « Participations diverses aux
 
 dépenses du centre de crise et de soutien » sur lequel ont été perçus les remboursements des passagers des avions affrétés par le MEAE et les remboursements des assurances dans le cadre des évacuations sanitaires, pour un total de 6,5 M€.
 
@@ -714,7 +714,7 @@ En 2020, les dépenses de la mission sont majoritairement des dépenses d’inte
 
 En exécution, le total des dépenses du titre 2 de la mission, CAS pensions inclus, s’élève en 2020 à 982,83 M€ en AE et CP (pour 988,08 M€ de crédits ouverts en LFI), dont 683,39 M€ sur le programme 105, 227,82 M€ sur le programme 151 et 69,46 M€ sur le programme 185.
 
-Une exécution de la masse salariale conforme aux prévisions de la LFI
+•Une exécution de la masse salariale conforme aux prévisions de la LFI
 
 Au 31 décembre 2020, la mission « Action extérieure de l’État »t a consommé 102 % des crédits disponibles sur le titre 2. Ainsi, l’exécution 2020 est de 980,68 M€ de crédits de titre 2, dont 151,46 M€ de crédits CAS « Pensions » en augmentation par rapport à celle de 2019 (974,94 M€). La mission « Action extérieure de l’État » laisse un solde de fin de gestion de l’ordre de 7,4 M€ dont 0,66 M€ de crédits CAS « Pensions ». Les déterminants de la masse salariale sont rappelés en annexe n°5.
 
@@ -729,7 +729,7 @@ Pour le programme 151, le socle d’exécution 2019 hors CAS pensions de 203,13 
 
 Pour le programme 185, le socle d’exécution 2019 à hauteur de 63,78 M€ HCAS tient compte du débasage de dépenses au profil atypique, telles que la garantie individuelle du pouvoir d’achat et le compte épargne-temps, pour un total de -0,06 M€. Aucune mesure de périmètre n'impacte le programme 185 pour 2020. Des transferts intervenus en 2019 s’élèvent à 1,55 M€ hors CAS pensions
 
-Un plafond d’emploi en diminution
+•Un plafond d’emploi en diminution
 
 ###### Plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -751,27 +751,27 @@ Le plafond d’emplois de la mission Action extérieure de l’État, prévu en 
 
 Le plafond d’emplois a été marqué par les mouvements suivants :
 
-le transfert de 12 ETPT (8 ETPT sur le programme 105 et 4 ETPT
+•le transfert de 12 ETPT (8 ETPT sur le programme 105 et 4 ETPT
 
 sur le programme 185), dont 11 G2 (Titulaires/CDI étranger) et 1 G5 (agents de droit local),  lié à l’extension en année pleine des transferts validés en LFI 2019 du fait de la fermeture de trésoreries à Rabat, Tunis, Dakar et Washington (10 ETPT) ; la fermeture en juin 2020 des trésoreries à Libreville et Alger (5 ETPT) ; la régularisation de trois ETP d’EAF transférés par erreur sous le plafond d’emplois du MEAE en 2019 (-3 ETPT).
 
-le transfert de 38 ETP de G5 aux secrétariats généraux des
+•le transfert de 38 ETP de G5 aux secrétariats généraux des
 
 ambassades sur le P105 (5 ETP) et aux services de coopération et d’action culturelle sur le P185 (33 ETP) dans le cadre de la réintégration des effectifs et de la masse salariale de 3 établissements à autonomie financière au Brésil, au Costa Rica et en Norvège (au titre de l’effet report 2019 et au titre des transferts intervenant en 2020).
 
-le transfert de 4 ETP (3 G5 et 1 G2) du programme 169 vers le
+•le transfert de 4 ETP (3 G5 et 1 G2) du programme 169 vers le
 
 programme 105 au titre de l’entretien des nécropoles en Tunisie dont la mission était jusqu’à cette année assumée par l’antenne locale de l’Office national des anciens combattants et des victimes de guerre (ONAC-VG) ;
 
-le transfert provisoire d’un ETP (G1) au ministère des sports (du
+•le transfert provisoire d’un ETP (G1) au ministère des sports (du
 
 programme 105 vers le programme 214) au bénéfice de la délégation interministérielle pour les grands événements sportifs (DIGES) dans le cadre de la connexion des billetteries (sport, transport, offre culturelle et touristique) en prévision de la coupe du monde de rugby 2023 et des Jeux olympiques et paralympiques de 2024 ;
 
-le transfert d’un ETPT (G1) du programme 105 vers le ministère de
+•le transfert d’un ETPT (G1) du programme 105 vers le ministère de
 
 l’action et des comptes publics (P156) au titre de la réforme de la gestion des retraites ;
 
-Un schéma d’emploi en baisse et respecté.
+•Un schéma d’emploi en baisse et respecté.
 
 Pour 2020, le schéma d’emplois fixé par la loi de finances initiale (- 81 ETP) s’est inscrit dans le cadre de la réforme des réseaux de l’État à l’étranger. Le schéma d’emplois 2020 a été revu (-51 ETP) à la suite du rehaussement, opéré en LFR4 du plafond d’emplois du MEAE de 10 ETPT pour prendre en compte la création de 30 ETP liés à la présidence française de l’Union européenne (PFUE) au titre de l’exercice 2020.
 
@@ -799,22 +799,22 @@ Source : MEAE
 
 Les écarts au schéma d’emplois constatés par catégorie s’expliquent de la façon suivante :
 
-dans la catégorie G1, la sous-exécution du schéma d’emplois de 8 ETP
+•dans la catégorie G1, la sous-exécution du schéma d’emplois de 8 ETP
 
 par rapport aux mesures prévues en LFI est notamment due à un nombre de départs en retraite moins élevé que prévu.
 
-Dans la catégorie G2, l’écart constaté par rapport au schéma d’emplois
+•Dans la catégorie G2, l’écart constaté par rapport au schéma d’emplois
 
 prévu en LFI (établi à -34 ETP) s’explique par la création de postes dans le cadre de la PFUE et la transformation en gestion de 15 postes de G3 en G2 (titulaires affectés dans des postes du réseau culturel et de coopération jusqu’à présent occupés par des contractuels). Cette sous-exécution est toutefois atténuée par des vacances de postes.
 
-Dans la catégorie G3, l’écart constaté par rapport au schéma d’emplois
+•Dans la catégorie G3, l’écart constaté par rapport au schéma d’emplois
 
 prévu en LFI (établi à -15 ETP) est très léger (sur-exécution de 2 ETP). Ce solde résulte de plusieurs évolutions qui se compensent entre elles : la création de postes dans le cadre de la présidence française de l’Union européenne (notamment du fait du recours aux contractuels pour remplacer temporairement les titulaires affectés sur des postes PFUE) et la création de postes en administration centrale nécessaires à l’organisation d’événements internationaux et à la gestion de crises : (par exemple le sommet Afrique France, la coalition pour le Sahel, la coordination de l’aide internationale au Liban) ; une sur-exécution du schéma d’emplois des G3 à l’étranger, notamment du fait des transformations de G3 en G2 évoquée plus haut et de la transformation de postes de volontaires internationaux à la suite de la modification de l’article L.122-4 du code du service national par la loi n°2020-734 du 17 juin 2020 mettant notamment fin à l’affectation de VI dans les services consulaires ; des vacances de postes liées à la crise sanitaire.
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 45 -->
 
-Dans la catégorie G5, la sous-exécution par rapport aux mesures prévues
+•Dans la catégorie G5, la sous-exécution par rapport aux mesures prévues
 
 en LFI de 5 ETP correspond à l’évolution des mesures de programmation ainsi qu’au report à 2021 de certaines mesures de licenciements pour prendre en compte les difficultés conjoncturelles liées à la crise sanitaire.
 
@@ -851,32 +851,32 @@ Les crédits inscrits en LFI 2020 au titre des dépenses de fonctionnement (834,
 
 Sur le programme 105, en dehors des dépenses liées à la gestion de la crise sanitaire, celles effectuées à l’étranger par les postes demeurent stables : la dotation pour le fonctionnement des postes est passée de 98,8 M€ en LFI 2019 à 99,7 M€ en LFI 2020. La modération de l’évolution s’explique par des efforts de maîtrise, notamment :
 
-les résultats de la réforme des réseaux de l’État à l’étranger, qui a
+•les résultats de la réforme des réseaux de l’État à l’étranger, qui a
 
 permis une meilleure coordination interministérielle et le fonctionnement sur budget unique.
 
-Le fait que les postes sont encouragés à rationaliser leurs dépenses
+•Le fait que les postes sont encouragés à rationaliser leurs dépenses
 
 notamment via la passation de marchés couvrant l’ensemble des emprises du MEAE et de ses opérateurs dans les pays dits « à réseau », permettant ainsi des économies d’échelle.
 
-Le lancement progressif du logiciel de gestion comptable CROCUS,
+•Le lancement progressif du logiciel de gestion comptable CROCUS,
 
 déployé en 2020 dans neuf postes puis à l’ensemble du réseau à l’horizon 2022, permettra à moyen terme des économies de fonctionnement, notamment grâce à la dématérialisation des pièces budgétaires et comptables.
 
 Les efforts des postes pour stabiliser leurs dépenses restent néanmoins soumis à de nombreux aléas :
 
-l’augmentation régulière des coûts pour la fourniture d’énergie et
+•l’augmentation régulière des coûts pour la fourniture d’énergie et
 
 des coûts liés aux télécommunications.
 
 <!-- p. 47 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 47 -->
 
-Le recours de plus en plus important à des prestataires extérieurs,
+•Le recours de plus en plus important à des prestataires extérieurs,
 
 notamment pour le gardiennage, rendu nécessaire face à la réduction des effectifs d’agents de droit local. Ces contrats sont affectés par l’augmentation du coût salarial de ces prestations.
 
-L’augmentation régulière des coûts du transport aérien pour les
+•L’augmentation régulière des coûts du transport aérien pour les
 
 missions et départs en postes. En conséquence de la crise sanitaire, le MEAE a fait face à une augmentation des coûts pour les départs en poste et des missions, une tendance qui pourrait perdurer dans les prochaines années.
 
@@ -944,19 +944,19 @@ Concernant le programme 185, les dépenses d’intervention sont de nouveau en b
 
 Les crédits d’intervention (T6) sont mis en œuvre sous la forme :
 
-de bourses du gouvernement français (BGF), dont la gestion est,
+•de bourses du gouvernement français (BGF), dont la gestion est,
 
 pour une majeure partie d’entre elles, assurée par Campus France (la dépense prenant alors la forme d’un transfert pour intervention à l’opérateur) ;
 
-d’échanges d’expertise (missions d’experts à l’étranger, d’invitations de personnalités étrangères en France et partenariats Hubert Curien) ;
+•d’échanges d’expertise (missions d’experts à l’étranger, d’invitations de personnalités étrangères en France et partenariats Hubert Curien) ;
 
-de dotations versées aux EAF et aux alliances françaises ;
+•de dotations versées aux EAF et aux alliances françaises ;
 
-de subventions allouées par le ministère ou par les postes à d’autres
+•de subventions allouées par le ministère ou par les postes à d’autres
 
 organismes (associations…).
 
-Les conséquences de la crise sanitaire ont particulièrement perturbé
+•Les conséquences de la crise sanitaire ont particulièrement perturbé
 
 l’exercice 2020 en matière de dépenses d’intervention.
 
@@ -988,7 +988,7 @@ S’agissant du programme 151, les aides à la scolarité et l’aide sociale on
 
 Concernant le programme 185, l’impact de la crise sanitaire a causé une baisse des crédits d’intervention, notamment des échanges d’expertise (missions et invitations ; partenariats scientifiques Hubert Curien) du fait du confinement au niveau mondial et de l’interruption quasi-totale du trafic aérien.
 
-La part des dépenses d’intervention dédiées à la protection de
+•La part des dépenses d’intervention dédiées à la protection de
 
 l’environnement.
 
@@ -1195,11 +1195,11 @@ A la date de dépôt du rapport, et malgré des relances, le MEAE n’a pas ét�
 
 Les agents du MEAE en poste à l’étranger sont rémunérés en euros, et convertissent leurs salaires en devises locales. Ainsi, leur pouvoir d’achat dépend de l’évolution de deux facteurs :
 
-La parité des monnaies locales par rapport à l’euro, susceptibles de
+•La parité des monnaies locales par rapport à l’euro, susceptibles de
 
 fluctuer dans des proportions importantes (« effet change ») ;
 
-Les différentiels d’inflation entre la France et le reste du monde,
+•Les différentiels d’inflation entre la France et le reste du monde,
 
 sachant que la tendance est à une inflation plus forte à l’étranger qu’en France (« effet prix »).
 
@@ -1401,18 +1401,18 @@ Afin de soutenir le réseau d’enseignement français à l’étranger, un plan
 
 L’enveloppe de 50 M€ du P185 a été mobilisée ainsi :
 
-18 M€ ont été consacrés à l’apport d’une aide aux familles
+•18 M€ ont été consacrés à l’apport d’une aide aux familles
 
 étrangères pour le paiement des droits de scolarité, dont près de 10 M€ concernent les établissements du réseau libanais.
 
 <!-- p. 77 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 77 -->
 
-7 M€ ont été dédiés à la reconstruction d’établissements au Liban
+•7 M€ ont été dédiés à la reconstruction d’établissements au Liban
 
 suite à l’explosion du 4 août 2020.
 
-25M€ ont permis d’apporter un soutien aux établissements les plus
+•25M€ ont permis d’apporter un soutien aux établissements les plus
 
 touchés par la crise sanitaire (soutien dans le domaine de l’enseignement à distance, soutien en cas en difficultés financières et de perte d’effectifs supérieure à 5%).
 

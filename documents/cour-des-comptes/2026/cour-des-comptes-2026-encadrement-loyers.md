@@ -101,7 +101,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -150,13 +150,13 @@ Par ailleurs, les rapporteurs ont auditionné plus de 170 parties prenantes : le
 
 De plus, une analyse approfondie de la qualité des données produites par les observatoires locaux des loyers et de la méthode de fixation des loyers de référence a été conduite à partir des bases de données des dix observatoires des loyers sur la période 2019-2025 et une analyse contrefactuelle avec trois collectivités non expérimentatrices de l’encadrement des loyers (Toulouse, Rennes et Nice) a été diligentée.
 
-
+⁂
 
 Le projet de rapport d’observations définitives a été préparé, puis délibéré le 14 septembre 2026, par la cinquième chambre présidée par Mme Thibault, présidente de chambre, et composée de M. Cabourdin, conseiller maître, président de section, Mme Lajus, conseillère maître et MM.  Vareille, Maquart, conseillers maîtres, ainsi que, en tant que rapporteurs de Mmes Magnier et Barbara, conseillères référendaires, Mme Chenkier, conseillère référendaire en service extraordinaire, M. Raymond, vérificateur, et, en tant que contre-rapporteur, de M. Keïta, conseiller maître en service extraordinaire.
 
 Il a été examiné et approuvé, le 6 octobre 2026, par le comité du rapport public et des programmes de la Cour des comptes, composé de Mme de Montchalin, Première présidente, M.  Hayez, Rapporteur général, Mme Camby, M. Lejeune, Mme Thibault, M. Cazé, M. Glimet, présidentes et présidents de chambre, Mme de Mazières, M. Allain, présidente et président de chambre par intérim, MM. Albertini, Vught, Roux, Mmes Daussin-Charpantier, Renet, Daam, présidentes et présidents de chambre régionale des comptes et Mme Hamayon, Procureure générale, entendue en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr
 
@@ -2855,7 +2855,7 @@ Les territoires qui recueillent les parts les plus importantes de gestion direct
 
 Comme on le verra infra, ce déséquilibre dans la représentation entre la gestion directe et la gestion déléguée est corrigé par des méthodes de redressement de la base de données, au risque d’une amplification des biais éventuels sur le segment désintermédié.
 
-
+⁂
 
 Des tests sont effectués afin de vérifier certaines relations structurelles attendues dans les données.
 
@@ -3236,7 +3236,7 @@ L’ANOVA séquentielle consiste à estimer une série de modèles emboîtés, c
 
 Les variables catégorielles sont introduites sous forme d’indicatrices avec suppression d’une modalité de référence. Les interactions sont construites par concaténation des modalités. Les tranches de surface sont construites en découpant la distribution de la surface habitable en terciles au sein de chaque catégorie de nombre de pièces. Deux encodages de l’époque de construction sont par ailleurs testés : un encodage en quatre modalités (avant 1946, 1946–1970, 1971–1990, après 1990) pour la comparabilité entre les OLL ; l’encodage exact des catégories de l’arrêté préfectoral applicable lorsque celui-ci existe.
 
-
+⁂
 
 La grille réglementaire explique en moyenne moins de la moitié de la variance des loyers. Sur les seules variables retenues pour fixer les arrêtés préfectoraux, à savoir le zonage, le nombre de pièces et l’époque de construction, le R² médian est de 47,7 %. Le modèle complet, c’est-à-dire tenant compte en outre de la surface, du type de gestion et de l’ancienneté d’occupation, explique en médiane 62,6 % de la variance des loyers au m². Autrement dit, même en mobilisant un maximum de variables disponibles dans la base OLL, une large de part des écarts de loyers entre logements reste inexpliquée. Ce résidu correspond à des caractéristiques non observées par le modèle : l’étage, l’état du logement, son exposition, la qualité des prestations, le micro-quartier au sein de la zone. C’est un niveau de résidu élevé mais pas anormal au regard du nombre limité de variables explicatives. Les modèles hédoniques basés sur les enquêtes nationales atteignent 74–78 % de variance expliquée sur le parc locatif privé collectif en y incluant notamment des variables de confort du logement (ascenseur, balcon, état) et de statut socio-économique infra-communal183.
 
@@ -3347,7 +3347,7 @@ La méthode de construction des zones utilisée par l’OLAP pour la banlieue pa
 
 Source : ANIL Le graphique de gauche représente l’histogramme des coefficients de localisation associés à chaque zone élémentaire du territoire (ici : les quartiers IRIS des communes de Lyon et Villeurbanne), classés par ordre croissant de coefficient. Les zones sont définies par regroupement de ces quartiers présentant des coefficients de localisation proches. Le code couleur permet d’identifier les zones définies statistiquement à gauche et les quartiers qui y sont associés sur les cartes à droite. On observe que le découpage statistique conduit à regrouper des quartiers qui ne sont pas nécessairement contigus.
 
-
+⁂
 
 Sur les 546 paires de zones testées sur l’ensemble des observatoires et des millésimes disponibles, 116 (21 %) s’avèrent non séparables.
 
@@ -3722,7 +3722,7 @@ En premier lieu, les analyses réalisées dans les volets 2.1 à 2.3 précédent
 
 Les résultats de ces confrontations restent ambigus car ils conduisent à considérer des mailles géographiques infra-zonage de l’OLL, lesquelles par construction ne sont pas nécessairement représentatives à ces échelles-là. Ils ont donc vocation essentiellement à présenter des signaux dont l’interprétation doit être maniée avec prudence.
 
-
+⁂
 
 <!-- p. 159 -->
 <!-- entete-page: ANNEXES 159 -->

@@ -428,7 +428,7 @@ Hors effet de la crise, la principale baisse a trait à la taxation au taux réd
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
- quatre dépenses concernent l’impôt sur le revenu : - le coût de l’exonération de l’impôt sur le revenu, dans une limite annuelle égale à 5 000 €, des rémunérations versées à raison des heures supplémentaires et complémentaires (n° 120146), a progressé de 847 M€, du fait de la montée en charge du dispositif ; - pour la même raison, le coût des réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel - n° 110261) a augmenté de 246 M€, soit une progression comparable à celle constatée l’année précédente ; - l’abattement de 10 % sur le montant des pensions et des retraites (n° 120401) a vu son coût augmenter de 205 M€, du fait de la hausse des montants éligibles ; - le coût du crédit d'impôt au titre de l'emploi d'un salarié à domicile (n° 110246) a progressé de 200 M€, en raison de la hausse des dépenses éligibles ;  le tarif réduit de TICPE sur le gazole utilisé comme carburant par les véhicules routiers de transport de marchandises d'au moins 7,5 tonnes (n°800221) a progressé de 292 M€, du fait du passage d'un remboursement semestriel à un remboursement trimestriel à compter du 1er janvier 2020.  le coût du crédit d’impôt en faveur de la recherche (n° 200302) a augmenté de 200 M€ ; cette hausse pouvant potentiellement s’expliquer par  un mouvement d’accélération de l’imputation de la créance qui n'a pu être anticipé.
+• quatre dépenses concernent l’impôt sur le revenu : - le coût de l’exonération de l’impôt sur le revenu, dans une limite annuelle égale à 5 000 €, des rémunérations versées à raison des heures supplémentaires et complémentaires (n° 120146), a progressé de 847 M€, du fait de la montée en charge du dispositif ; - pour la même raison, le coût des réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel - n° 110261) a augmenté de 246 M€, soit une progression comparable à celle constatée l’année précédente ; - l’abattement de 10 % sur le montant des pensions et des retraites (n° 120401) a vu son coût augmenter de 205 M€, du fait de la hausse des montants éligibles ; - le coût du crédit d'impôt au titre de l'emploi d'un salarié à domicile (n° 110246) a progressé de 200 M€, en raison de la hausse des dépenses éligibles ; • le tarif réduit de TICPE sur le gazole utilisé comme carburant par les véhicules routiers de transport de marchandises d'au moins 7,5 tonnes (n°800221) a progressé de 292 M€, du fait du passage d'un remboursement semestriel à un remboursement trimestriel à compter du 1er janvier 2020. • le coût du crédit d’impôt en faveur de la recherche (n° 200302) a augmenté de 200 M€ ; cette hausse pouvant potentiellement s’expliquer par  un mouvement d’accélération de l’imputation de la créance qui n'a pu être anticipé.
 
 ### 1.3. Des dépenses fiscales qui recouvrent des dispositifs divers et mal appréhendés
 
@@ -905,11 +905,11 @@ D’autres contrôles, pouvant porter sur des dépenses fiscales à fort enjeu, 
 
 - s’agissant de la mission Recherche et enseignement supérieur :
 
-Le crédit d’impôt innovation29 (200 M€ en 2020) a fait l’objet d’une
+•Le crédit d’impôt innovation29 (200 M€ en 2020) a fait l’objet d’une
 
 évaluation par l’INSEE en décembre 2019, qui a conclu à un effet positif sur l’emploi et le chiffre d’affaire, avec toutefois des effets contradictoires sur les nouveaux produits ;
 
-Suite à l’avis de synthèse publié en mars 2019 par la commission
+•Suite à l’avis de synthèse publié en mars 2019 par la commission
 
 nationale d’évaluation des politiques d’innovation (CNEPI) sur la réforme du CIR de 200830, une seconde phase d’évaluation portant plus spécifiquement sur les effets indirects du CIR a été lancée en 2019. Les résultats de ces travaux n’ont toujours pas été publiés ;
 
@@ -918,7 +918,7 @@ nationale d’évaluation des politiques d’innovation (CNEPI) sur la réforme 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-Dans le cadre du plan d’évaluation du régime cadre des aides d’État
+•Dans le cadre du plan d’évaluation du régime cadre des aides d’État
 
 françaises à la recherche, au développement et à l’innovation (RDI), validé par la Commission européenne, le dispositif Jeunes entreprises innovantes (JEI)31, estimé à 12 M€, a été évalué. En octobre 2020, le rapport d’évaluation a souligné la difficulté d’estimer l’impact spécifique du dispositif JEI sur l’emploi et d’établir des critères permettant de déterminer quelles entreprises profitent au mieux de ce dispositif.
 

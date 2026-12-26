@@ -4323,31 +4323,31 @@ Après avoir atteint 10,03 Md€ en 2015, en léger recul par rapport à 2014, l
 
 L’évolution des dépenses de gestion au cours des exercices 2015 et 2016 reflète la mise en œuvre des orientations de gestion prévues par les COG, en particulier :
 
- un encadrement des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
+• un encadrement des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
 
 taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, et à 1,7% en moyenne sur 2015 et 2016 ;
 
- la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque
+• la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque
 
 branche ;
 
-######  l’encadrement des autres dépenses de fonctionnement courant, qui doivent diminuer de 15%
+###### • l’encadrement des autres dépenses de fonctionnement courant, qui doivent diminuer de 15%
 
 sur la période conventionnelle (à l’exception de celles concourant à la réalisation des projets informatiques).
 
 Pour faire face à ces contraintes, le maintien d’un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’Etat et les caisses nationales mobilisent à cet égard des leviers variés :
 
-######  le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier
+###### • le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier
 
 (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF) au niveau local ou national voire en interbranches. La branche maladie a quant à elle retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou les capitaux décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
 ##### 2.8 • La gestion administrative
 
- le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
+• le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
 
 d’appui à la production, à la CNAF) ;
 
- la rénovation du maillage territorial, dans un contexte de fort développement des échanges
+• la rénovation du maillage territorial, dans un contexte de fort développement des échanges
 
 dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
@@ -4411,15 +4411,15 @@ Source : DSS/caisses
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 100 • Les Comptes de la Sécurité Sociale - septembre 2016 -->
 
-######  la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier
+###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier
 
 dans les URSSAF ;
 
-######  l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la
+###### • l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la
 
 LMDE à la CNAM ;
 
-######  la modernisation de la relation avec les usagers et des processus de production, reposant sur
+###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur
 
 la dématérialisation et l’acquisition à la source des informations. Il faut encore noter que l’éditique et l’affranchissement continuent de représenter l’un des premiers postes de dépense des ADF. La rationalisation des achats constitue également un vecteur d’économie de gestion.
 

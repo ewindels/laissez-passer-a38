@@ -231,7 +231,7 @@ Programme 354 – Administration territoriale de l’État
 <!-- tableau id=p014-t280 pages=14 -->
 crédits ouverts en LFI pour 2024 par programme à périmètre courant
 
-| En M€ | AE | Évolution 20232024 | CP | Évolution 20232024 |
+| En M€ | AE | Évolution 2023⇨2024 | CP | Évolution 2023⇨2024 |
 | --- | --- | --- | --- | --- |
 | Programme 216 | 2704,63 | \+ 38,3 % | 1816,33 | -2,9 % |
 | › HT2 | 1843,43 | \+ 63,7 % | 955,13 | -8,2 % |

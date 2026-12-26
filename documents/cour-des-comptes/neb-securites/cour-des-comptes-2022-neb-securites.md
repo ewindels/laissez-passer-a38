@@ -775,25 +775,25 @@ Tableau n° 12 :  évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2021 | Montant 2022 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Transport et déplacements | 28,6 | 35,1 | 22,7% |  |
-|  | Immobilier | 694,4 | 775 | 11,6% |  |
-|  | dont énergie, fluides | 94,6 | 101,5 | 7% |  |
-| › P 152 | Gend. Mobile Alimentation | 44,4 | 48 | 8% |  |
+|  | Transport et déplacements | 28,6 | 35,1 | 22,7% | ↗ |
+|  | Immobilier | 694,4 | 775 | 11,6% | ↗ |
+|  | dont énergie, fluides | 94,6 | 101,5 | 7% | ↗ |
+| › P 152 | Gend. Mobile Alimentation | 44,4 | 48 | 8% | ↗ |
 |  | Transport et |  |  |  |  |
-|  | déplacements | 45 | 50,2 | 11,6% |  |
+|  | déplacements | 45 | 50,2 | 11,6% | ↗ |
 |  | Gend. Mobile |  |  |  |  |
-| › | Carburant | 55 | 77,2 | 40,3% |  |
-| › | Réservations hôtels | 39,4 | 41.4 | 5% |  |
-| › | Alimentation CRS | 12,9 | 12,7 | -1,6% |  |
-| › | Carburant | 52,6 | 69,7 | 32,5% |   |
+| › | Carburant | 55 | 77,2 | 40,3% | ↗ |
+| › | Réservations hôtels | 39,4 | 41.4 | 5% | ↗ |
+| › | Alimentation CRS | 12,9 | 12,7 | -1,6% | ↘ |
+| › | Carburant | 52,6 | 69,7 | 32,5% | ↗ ↗ |
 | P 176 |  |  |  |  |  |
 | › | Immobilier | 236,3 | 271,7 | 15% |  |
-| › | Dont énergie, fluides | 47,1 | 48,4 | 7,4% |  |
-| › | Transport et déplacement | 61,3 | 107,3 | 75% |  |
-| ›› P 161 | MCO Avions | 47,6 | 59,8 | 25,6% |  |
-| ››› | Retardant | 4,2 | 8,6 | 104,8% |  |
-| ››› | MCO Hélicoptères | 33,6 | 28,7 | -14,6% |  |
-| ››› | Carburant aéronefs | 9,3 | 17 | 82,8% |  |
+| › | Dont énergie, fluides | 47,1 | 48,4 | 7,4% | ↗ |
+| › | Transport et déplacement | 61,3 | 107,3 | 75% | ↗ |
+| ›› P 161 | MCO Avions | 47,6 | 59,8 | 25,6% | ↗ |
+| ››› | Retardant | 4,2 | 8,6 | 104,8% | ↗ |
+| ››› | MCO Hélicoptères | 33,6 | 28,7 | -14,6% | ↘ |
+| ››› | Carburant aéronefs | 9,3 | 17 | 82,8% | ↗ |
 <!-- /tableau -->
 
 Source : CHORUS

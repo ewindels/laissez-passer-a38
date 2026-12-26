@@ -101,7 +101,7 @@ L’exercice par la Cour de sa mission de certification des comptes de l’État
 
 - la collégialité, qui intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Conformément aux principes précédemment exposés, les vérifications ont été conduites par une équipe associant des magistrats, des experts de certification et des conseillers référendaires en service extraordinaire sous la responsabilité d’un magistrat, rapporteur général.
 
@@ -113,7 +113,7 @@ Le projet de rapport a été examiné et approuvé, le 28 avril 2022, par le com
 
 Le rapport de certification a ensuite été délibéré par la chambre du conseil.
 
-
+⁂
 
 Le rapport de certification des comptes du régime général de sécurité sociale est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : https://www.ccomptes.fr.
 

@@ -181,13 +181,13 @@ L’objectif des traitements réalisés était de dresser le profil des cotisant
 <!-- entete-page: 8 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L'épargne retraite - novembre 2024 -->
 
-
+⁂
 
 Le projet de rapport a été délibéré le 16 juillet 2024 par la première chambre, présidée par Mme Camby et composée de M. Barbé, M. Turenne, M. Vareille, M. Von Lennep, conseillers maîtres, ainsi que, en tant que rapporteurs, Mme Bouzanne des Mazery, conseillère maître, M. Huart, conseiller maître, M.  d’Hondt, conseiller référendaire en service extraordinaire et en tant que contre-rapporteur, M. Giannesini,  conseiller maître.
 
 Il a été examiné et approuvé, le 3 septembre 2024, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général, M. Charpy, Mme Camby, Mme Démier, M. Bertucci, Mme Hamayon, M. Meddah et Mme Mercereau, présidentes et présidents de chambre de la Cour, M. Strassel, M. Lejeune, M. Serre, Mme Daussin-Charpantier, Mme Renet et Mme Bonnafoux, présidentes et présidents de chambre régionale des comptes, M. Gautier, Procureur général, entendu en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -278,7 +278,7 @@ La pondération en actions des placements réalisés sur les fonds d’épargne 
 
 Quelques années après l’adoption de la loi Pacte, qui avait entre autres objectifs celui de favoriser l’investissement dans l’économie productive, les placements auxquels donnent lieu l’épargne retraite assurantielle demeurent donc caractérisés par une prédominance des fonds euros et, pour l’épargne retraite compte-titres, par une forte pondération en produits de taux. La propension à porter du risque en actions pourrait être accentuée par une invitation plus forte à investir dans les PME/ETI, comme la loi Industrie verte d’octobre 2023 enjoint de le faire.
 
-
+⁂
 
 La faiblesse de l’impact sur les investissements en fonds propres des entreprises et le caractère peu équitable de la distribution de l’épargne retraite dans la population justifient, dans un contexte budgétaire très contraint, un resserrement de l’avantage fiscal attaché à ce produit. Ces constats amènent la Cour à formuler quatre orientations :
 

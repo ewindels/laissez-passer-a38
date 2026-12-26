@@ -3306,7 +3306,7 @@ Par ailleurs, le compte d’opérations monétaires « Opérations avec le FMI �
 Ainsi, en 2020, la balance d’entrée du compte est débitrice de 20,15 Md€, correspondant à la quote-part de la France au capital du FMI et des prêts effectués dans le cadre de cet organisme. L'évolution du solde budgétaire de ce compte entre 2019 et 2020 (+ 1,4 Md€) s'explique essentiellement par l'augmentation des recettes (+ 1,6 Md€) liée à l’octroi de prêts sur la quote-part française au FMI, en forte hausse en 2020. En effet, en 2019, seuls 0,8 Md€ de prêts avaient été comptabilisés à destination de l'Argentine alors qu’en 2020, 2,2 Md€ de prêts à destination de sept pays, dont 0,6 pour la Colombie et 0,5 Md€ pour l’Ukraine, sont comptabilisés. Au total, le découvert complémentaire demandé dans la loi de règlement correspond à la balance de sortie du compte, débitrice à hauteur de 18,65 Md€. Les montants sont détaillés ci-dessous :
 
 <!-- tableau id=p102-t587 pages=102 -->
-| N des comptes | Comptes spéciaux | Découverts complémentaires demandés | Explications |
+| N° des comptes | Comptes spéciaux | Découverts complémentaires demandés | Explications |
 | --- | --- | --- | --- |
 | 952 | Opérations avec le Fonds monétaire international | 18 653 238 157,55 | Ce compte est doté pour mémoire. Il s’agit d’inscrire une autorisation de découvert correspondant au solde débiteur de 20 151 072 459,65 € repris au 1er janvier 2020 diminué du solde créditeur des opérations de l’année 2020 de 1 497 834 302,10 €. |
 <!-- /tableau -->

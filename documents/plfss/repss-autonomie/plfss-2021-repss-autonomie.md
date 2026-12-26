@@ -605,9 +605,9 @@ La prestation de compensation du handicap (PCH) possède la particularité d’�
 
 Qu’il s’agisse des aides techniques, des aménagements du logement ou du véhicule, ces aides sont ponctuelles (non récurrentes). Au titre des surcoûts liés aux transports peuvent être pris en compte des surcoûts liés à des transports réguliers, fréquents ou correspondants à un départ annuel en congés. En fonction des types de surcoût (dépense régulière ou dépense ponctuelle), le type de versement de la prestation varie :
 
- des versements ponctuels correspondent majoritairement à des situations où les surcoûts ne sont liés qu’à des départs en congés,
+• des versements ponctuels correspondent majoritairement à des situations où les surcoûts ne sont liés qu’à des départs en congés,
 
- des versements mensuels correspondent aux autres situations (surcoûts liés à des transports fréquents et réguliers avec ou sans surcoûts liés à un départ annuel en congés). Le montant moyen relatif aux aides liées aux surcoûts des frais de transport avec versement mensuels s’élève à 154 € en 2018. Le montant moyen mensuel attribué au titre de l’élément n°4 est de 281 € en moyenne : les charges spécifiques sont des dépenses mensuelles (64 € en moyenne chaque mois) tandis que les charges exceptionnelles sont ponctuelles (662 €). Le montant moyen mensuel attribué au titre de l’élément n°5 (aides animalières) atteint 45 € en moyenne
+• des versements mensuels correspondent aux autres situations (surcoûts liés à des transports fréquents et réguliers avec ou sans surcoûts liés à un départ annuel en congés). Le montant moyen relatif aux aides liées aux surcoûts des frais de transport avec versement mensuels s’élève à 154 € en 2018. Le montant moyen mensuel attribué au titre de l’élément n°4 est de 281 € en moyenne : les charges spécifiques sont des dépenses mensuelles (64 € en moyenne chaque mois) tandis que les charges exceptionnelles sont ponctuelles (662 €). Le montant moyen mensuel attribué au titre de l’élément n°5 (aides animalières) atteint 45 € en moyenne
 
 <!-- p. 32 -->
 <!-- entete-page: 1 • Données de cadrage -->
@@ -1208,11 +1208,11 @@ Finalité L’allocation d’éducation de l’enfant handicapé (AEEH) est dest
 
 L’AEEH est – avec la « PCH-enfant » dans une moindre mesure – la seule allocation qui permet une participation à la dépense de compensation supportée par les familles des enfants en situation de handicap. Ainsi, la mesure du délai moyen de traitement de l’AEEH permet d’approcher le délai moyen d’attente pour les familles qui sollicitent de la MDPH une aide pour un ou plusieurs enfants dont les difficultés entraînent des charges supplémentaires. L’objectif de réduction du délai moyen de traitement de l’AEEH est très attendu pour les familles. La durée d’attribution de l’AEEH et ses compléments antérieurement comprise entre un et cinq ans a été allongée par le décret n°2018-1294 du 27 décembre 2018 relatif à l’allocation d’éducation de l’enfant handicapé pour les demandes initiales ou de renouvellement déposées à compter du 1er janvier 2019 :
 
- Pour les personnes ayant un taux d’incapacité égal ou supérieur à 80 % :
+• Pour les personnes ayant un taux d’incapacité égal ou supérieur à 80 % :
 
 - Attribution de l’AEEH de base jusqu’à l’âge limite du bénéfice des prestations familiales (20 ans dans le cas général) ou du basculement à l’AAH ). Par dérogation, en cas de perspective d’amélioration de l’état de l’enfant mentionnée sur le certificat médical et par dérogation, sur proposition de l’équipe pluridisciplinaire, la CDAPH pourra fixer la durée entre trois et cinq ans - Attribution des compléments de l’AEEH entre trois et cinq ans
 
- Pour les personnes ayant un taux d’incapacité compris entre 50 et moins de 80 % :
+• Pour les personnes ayant un taux d’incapacité compris entre 50 et moins de 80 % :
 
 - Attribution de l’AEEH de base et des compléments entre deux et cinq ans Précisions sur l’indicateur Le délai moyen de traitement des demandes d’AEEH correspond au nombre de jours écoulés entre la date de recevabilité de la demande et la date de la décision relative à chacune de ces demandes. Le délai moyen de traitement des demandes inclut les délais d’attente de pièces complémentaires qui incombent aux demandeurs. Pour mémoire, la recevabilité de la demande nécessite un formulaire de demande dûment rempli, un certificat médical de moins de 6 mois, un justificatif de domicile et une pièce d’identité. Cette définition est « aménagée » en pratique. En effet, la date de recevabilité n’étant pas toujours renseignée dans les systèmes d’information, le délai moyen de traitement des demandes est calculé à partir de la date de dépôt, même si celle-ci ne permet pas forcément le démarrage de l’instruction ni de l’évaluation. En effet, le dépôt de la demande, à la limite, n’est parfois constitué que d’une demande sur papier libre, ce qui est insuffisant pour débuter l’instruction de la demande. L’indicateur présenté majore donc le délai moyen de traitement réel des demandes.
 

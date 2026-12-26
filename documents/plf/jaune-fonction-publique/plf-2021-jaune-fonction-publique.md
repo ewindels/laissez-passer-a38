@@ -15454,37 +15454,37 @@ RAFP (7)
 
 selon leur statut
 
-Fonctionnaires des ministères, des autorités administratives ou publiques indépendantes et des établissements publics de l’État et magistrats (1) (2)  
+Fonctionnaires des ministères, des autorités administratives ou publiques indépendantes et des établissements publics de l’État et magistrats (1) (2) ✔ ✔
 
 Fonction publique
 
 de l’État
 
-Militaires (de carrière ou sous contrat) (1)  
+Militaires (de carrière ou sous contrat) (1) ✔ ✔
 
-Contractuels des ministères et établissements publics de l’État (y compris PACTE)  
+Contractuels des ministères et établissements publics de l’État (y compris PACTE) ✔ ✔
 
-Ouvriers d’État (1) 
+Ouvriers d’État (1) ✔
 
-Emplois aidés de la fonction publique (contrat d’avenir, contrat d’accompagnement)  
+Emplois aidés de la fonction publique (contrat d’avenir, contrat d’accompagnement) ✔ ✔
 
-Fonctionnaires territoriaux sur un poste d’au moins 28 h hebdomadaires (1) (2)  
+Fonctionnaires territoriaux sur un poste d’au moins 28 h hebdomadaires (1) (2) ✔ ✔
 
 territoriale et hospitalière
 
 Fonctions publiques
 
-Fonctionnaires territoriaux sur un poste de moins de 28 h hebdomadaires  
+Fonctionnaires territoriaux sur un poste de moins de 28 h hebdomadaires ✔ ✔
 
-Fonctionnaires hospitaliers (1) (2)  
+Fonctionnaires hospitaliers (1) (2) ✔ ✔
 
-Contractuels territoriaux ou hospitaliers (y compris PACTE)  
+Contractuels territoriaux ou hospitaliers (y compris PACTE) ✔ ✔
 
-Médecins hospitaliers (hors praticiens hospitalo‑universitaires fonctionnaires de la FPE) (9)  
+Médecins hospitaliers (hors praticiens hospitalo‑universitaires fonctionnaires de la FPE) (9) ✔ ✔
 
-Assistantes maternelles de la fonction publique territoriale  
+Assistantes maternelles de la fonction publique territoriale ✔ ✔
 
-Emplois aidés de la FPT ou de la FPH (contrat d’avenir, contrat d’accompagnement)  
+Emplois aidés de la FPT ou de la FPH (contrat d’avenir, contrat d’accompagnement) ✔ ✔
 
 Fonctionnaires soumis au statut autonome de l’Assemblée nationale Caisse de retraite du personnel de l’Assemblée nationale
 
@@ -15500,9 +15500,9 @@ Stagiaires (sous convention de stage) Pas de cotisation retraite (sauf en cas de
 
 Cas particuliers
 
-Fonctionnaires ou militaires de la FPE mis à disposition ou détachés (cas général)  
+Fonctionnaires ou militaires de la FPE mis à disposition ou détachés (cas général) ✔ ✔
 
-Fonctionnaires de la FPT ou de la FPH mis à disposition ou détachés (cas général)  
+Fonctionnaires de la FPT ou de la FPH mis à disposition ou détachés (cas général) ✔ ✔
 
 Fonctionnaires de la FPE détachés dans un organisme international PCMR + RAFP ou/et régime(s) de retraite de détachement
 
@@ -15514,9 +15514,9 @@ Caisse des pensions des députés (12) / caisse des retraites des anciens
 
 sénateurs / régime de retraite de l’Union européenne
 
-Fonctionnaires ou militaires de la FPE en disponibilité pour un mandat d’élu local  
+Fonctionnaires ou militaires de la FPE en disponibilité pour un mandat d’élu local ✔ ✔
 
-Fonctionnaires de la FPT ou de la FPH en disponibilité pour un mandat d’élu local  
+Fonctionnaires de la FPT ou de la FPH en disponibilité pour un mandat d’élu local ✔ ✔
 
 Fonctionnaires ou militaires de la FP en position hors‑cadres ou en disponibilité Régime(s) de retraite de l’organisme d’accueil éventuel
 
@@ -15524,19 +15524,19 @@ Enseigne­
 
 ment privé
 
-Enseignants du privé sous contrat dans l’enseignement général  (13)  
+Enseignants du privé sous contrat dans l’enseignement général ✔ ✔(13) ✔ ✔
 
-Enseignants du privé sous contrat dans l’enseignement agricole  (13)  
+Enseignants du privé sous contrat dans l’enseignement agricole ✔ ✔(13) ✔ ✔
 
-Fonctionnaires de La Poste et Orange  
+Fonctionnaires de La Poste et Orange ✔ ✔
 
 Autres cas,
 
 hors FP
 
-Ouvriers de l'ex-GIAT (Nexter) 
+Ouvriers de l'ex-GIAT (Nexter) ✔
 
-Élus locaux (10)  
+Élus locaux (10) ✔ ✔
 
 Députés européens (14)
 

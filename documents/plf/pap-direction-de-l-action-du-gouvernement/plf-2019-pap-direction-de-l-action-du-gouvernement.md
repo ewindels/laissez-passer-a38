@@ -530,7 +530,7 @@ Sources des données :  outils de mesure d’audience Analyzer NXIII (société 
 
 Modalités de calcul : la méthode de calcul, qui se base sur la technologie de mesure d’audience fournie par AT Internet, comptabilise les appels des différents marqueurs présents sur les pages des sites. Les audiences ainsi fournies correspondent au nombre de visiteurs uniques mensuels sur la toile gouvernementale constaté en moyenne au cours de l’année.
 
-La base de calcul, composée précédemment de 730 sites, va évoluer. Suite à des fermetures/fusions/nettoyage de la base de données, elle comprend en 2018  631 sites de la toile gouvernementale répartis comme suit :  34 sites de ministères (sites portail de chaque ministère et des services du Premier ministre concernés) ;  26 sites de services (sites à dominante servicielle pouvant proposer des démarches en ligne ou des outils) ;  30 sites thématiques (sites traitant d'une thématique précise, pouvant être de nature interministérielle) ;  541 sites de services déconcentrés (ambassades, académies, préfectures départementales et régionales, etc.).
+La base de calcul, composée précédemment de 730 sites, va évoluer. Suite à des fermetures/fusions/nettoyage de la base de données, elle comprend en 2018  631 sites de la toile gouvernementale répartis comme suit : ▪ 34 sites de ministères (sites portail de chaque ministère et des services du Premier ministre concernés) ; ▪ 26 sites de services (sites à dominante servicielle pouvant proposer des démarches en ligne ou des outils) ; ▪ 30 sites thématiques (sites traitant d'une thématique précise, pouvant être de nature interministérielle) ; ▪ 541 sites de services déconcentrés (ambassades, académies, préfectures départementales et régionales, etc.).
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5455,7 +5455,7 @@ Les résultats sont obtenus à partir du quotient suivant :
 
 - des solutions d’impression qui correspondent aux services d’impression individuels ou partagés mis à disposition des utilisateurs individuels du système d’information ;
 
-- des télécommunications individuelles  c’est à dire les services de solutions de téléphonie fixe et mobile et audiovisuel (solutions de projection, visioconférences, etc.) mis à disposition des utilisateurs individuels et des services, que ce soit sous forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblage, etc.), d’abonnement ou de facturation individuelle ou collective. Ces dépenses correspondent à l’axe « service bureautique » du référentiel d’activité SIC mis en œuvre dans CHORUS.
+- des télécommunications individuelles 🕐 c’est à dire les services de solutions de téléphonie fixe et mobile et audiovisuel (solutions de projection, visioconférences, etc.) mis à disposition des utilisateurs individuels et des services, que ce soit sous forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblage, etc.), d’abonnement ou de facturation individuelle ou collective. Ces dépenses correspondent à l’axe « service bureautique » du référentiel d’activité SIC mis en œuvre dans CHORUS.
 
 - Dénominateur : estimation du nombre de postes de travail bureautique (PC fixes et portables) des services du périmètre considéré d'après le nombre de licences informatiques en DDI.
 

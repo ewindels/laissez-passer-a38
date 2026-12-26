@@ -995,16 +995,16 @@ Tableau n° 13 :  évolution de certaines dépenses de fonctionnement (en CP et 
 
 |  | Nature | Montant 2024 | Montant 2025 | Variation 2024/2025 | Variation 2024/2025 |
 | --- | --- | --- | --- | --- | --- |
-|  | DINUM, innovation, appui aux ministères | 58,0 | 64,7 | 12 % |  |
-|  | MILDECA | 25,9 | 38,8 | 50 % |  |
-| › P 129 | SIG | 13,4 | 14,0 | 5 % |  |
-|  | SGDSN | 88,6 | 103,2 | 16 % |  |
-|  | Fonds spéciaux | 114,2 | 160,4 | 41 % |  |
-|  | Communication | 13,9 | 16 | 17,9 % |  |
+|  | DINUM, innovation, appui aux ministères | 58,0 | 64,7 | 12 % | ↗ |
+|  | MILDECA | 25,9 | 38,8 | 50 % | ↗ |
+| › P 129 | SIG | 13,4 | 14,0 | 5 % | ↗ |
+|  | SGDSN | 88,6 | 103,2 | 16 % | ↗ |
+|  | Fonds spéciaux | 114,2 | 160,4 | 41 % | ↗ |
+|  | Communication | 13,9 | 16 | 17,9 % | ↗ |
 |  | Défenseur des droits | 8,5 | 8,4 | -1 % |  |
 |  | CNIL | 3,9 | 3,9 | 1 % |  |
-| › P 308 | HATVP | 3,3 | 5,5 | 66 % |  |
-|  | CGLPL | 1,3 | 1,1 | -19 % |  |
+| › P 308 | HATVP | 3,3 | 5,5 | 66 % | ↗ |
+|  | CGLPL | 1,3 | 1,1 | -19 % | ↘ |
 <!-- /tableau -->
 
 Source : Chorus

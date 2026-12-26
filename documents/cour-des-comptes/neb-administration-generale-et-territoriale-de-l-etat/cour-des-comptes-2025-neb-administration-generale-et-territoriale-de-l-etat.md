@@ -280,7 +280,7 @@ En revanche, les CP inscrits en LFI 2025 à hauteur de 4947,93 M€ sont en haus
 <!-- tableau id=p017-t234 pages=17 -->
 Tableau n° 1 :  crédits ouverts en LFI pour 2025 par programme à périmètre courant
 
-| En M€ | AE | Évolution 20242025 | CP | Évolution 20242025 |
+| En M€ | AE | Évolution 2024⇨2025 | CP | Évolution 2024⇨2025 |
 | --- | --- | --- | --- | --- |
 | Programme 216 | 1858,88 | - 31,3 % | 2189,23 | \+20,5 % |
 | › HT2 | 951,58 | -46,8 % | 1311,93 | \+ 37,4 % |

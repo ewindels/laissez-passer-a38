@@ -1391,7 +1391,7 @@ sont des PRC, en augmentation par rapport à 2022 (63 %) ;
 
 Commission européenne, ont permis de mobiliser 14,68 M€ de l’ANR.
 
- Actions thématiques en santé du programme d’investissements d’avenir (PIA) et plan Innovation santé
+➢ Actions thématiques en santé du programme d’investissements d’avenir (PIA) et plan Innovation santé
 
 ###### 2030 de France 2030
 
@@ -1491,7 +1491,7 @@ CEA, l’Université Paris-Est Créteil, l’Université Paris Cité, l’Univer
 
 PEPR bénéficie d’une dotation de 80 M€.
 
- La feuille de route interministérielle de maîtrise de l’antibiorésistance
+➢ La feuille de route interministérielle de maîtrise de l’antibiorésistance
 
 Le risque que représente la montée de la résistance des bactéries aux traitements par les antibiotiques (AMR) a été souligné depuis les années 1990. En France les travaux sur des actions concrètes ont fait l’objet de propositions dès 1999 centrées sur la réduction de la prescription d’antibiotiques et une campagne de communication en
 
@@ -1551,7 +1551,7 @@ En parallèle, le JPI AMR a évolué vers un partenariat cofinancé selon les no
 
 « Une seule santé - One Health » et dans un cadre de santé mondiale ou de santé globale, dans une logique générale liée aux objectifs de développement durable. Le projet soumis en avril 2024 est en évaluation, pour un budget de la Commission européenne de 100 M€.
 
- La stratégie pour l’autisme au sein des troubles du neuro-développement 2018-2022
+➢ La stratégie pour l’autisme au sein des troubles du neuro-développement 2018-2022
 
 Priorité du Président de la République, la stratégie autisme et troubles du neuro développement a été lancée en
 
@@ -1575,7 +1575,7 @@ Différents groupes de travail, sous l’égide d’une coordination interminist
 
 Au niveau européen, la Commission européenne a programmé pour la seconde partie d’Horizon Europe un grand partenariat cofinancé pour la santé du cerveau, qui pourrait démarrer en 2026 ou 2027 et serait doté de 150 M€ en plusieurs tranches.
 
- Maladies rares : mise en œuvre du 3e plan national 2018-2022 (prolongé en 2023)
+➢ Maladies rares : mise en œuvre du 3e plan national 2018-2022 (prolongé en 2023)
 
 Le 3e plan national maladies rares (PNMR3), co-piloté par le MSP et le MESR, s’étend sur la période 2018-2022 et a été prolongé en 2024. En adéquation avec les priorités du consortium international sur les maladies rares IRDIRC, ce plan vise à ce que tous les malades souffrant de maladies rares aient reçu un diagnostic précis un an après la consultation médicale spécialisée et bénéficient des soins et thérapies disponibles. Ce PNMR3 est porteur de 5 ambitions (55 actions) au premier rang desquelles figure donc la réduction des impasses diagnostiques et thérapeutiques.
 
@@ -1598,7 +1598,7 @@ Les éléments de cette évaluation, et les propositions, ont été intégrés �
 
 Au niveau européen, le partenariat ERDERA, un développement ambitieux de l’EJP maladies rare, et toujours coordonné par l’Inserm, a été soumis en septembre 2023, retenu après évaluation début 2024 pour un lancement prévu en septembre 2024, et un financement de la Commission européenne en plusieurs tranches dont une première de 50 M€ avec un total attendu supérieur à 150 M€. Ce partenariat regroupera de l’ordre de 170 partenaires issus de 34 pays dont 26 membres ou associés à l’Union européenne, et en coordination étroite avec les ERN et IRDIRC, le consortium international sur les maladies rares.
 
- Plan France médecine génomique 2025 (PFMG 2025)
+➢ Plan France médecine génomique 2025 (PFMG 2025)
 
 Le plan France médecine génomique 2025 (PFMG2025), lancé en 2016, est un programme institutionnel national visant à intégrer de manière équitable sur le territoire la médecine génomique au parcours de soins. Deux plateformes de séquençage à très haut débit ont été installées à Paris et Lyon et s'articulent autour de projets pilotes et de pré-indications dans le domaine du cancer et des maladies rares. Au-delà̀ de sa vocation sanitaire première, le PFMG2025 s’inscrit dans un continuum soin-recherche. La réutilisation des données issues du soin pour des projets de recherche constitue un des axes majeurs du plan et doit être confortée. Les principales questions qui restent ouvertes sont l'amélioration du rendu des analyses pour le soin et la création du collecteur analyseur de données (CAD) qui doit regrouper l’ensemble des données produites et faciliter leur interprétation pour le soin et leur réutilisation pour la recherche. Le CAD figure comme projet sur la feuille de route des infrastructures françaises de recherche. Il bénéficie d’un financement à hauteur de 80 M€ du PIA et est structuré au sein d’un GIP (créé le 26 octobre 2022).
 
@@ -1617,7 +1617,7 @@ EDIC.
 
 L’année 2024 sera marquée par l’initiation de l’instruction des suites à donner au PFMG après 2025.
 
- 4e plan national santé-environnement
+➢ 4e plan national santé-environnement
 
 Le 4e plan santé-environnement (PNSE4) a été lancé en mai 2021 ; il est piloté par les ministères en charge de la santé et de l’environnement. Il est conçu comme un « chapeau » englobant d’autres plans, dont les plans sur les perturbateurs endocriniens, le chlordécone, les volets santé des plans pesticides, la feuille de route nanomatériaux, les actions interdisciplinaires « Une seule santé ». Un axe dédié à la recherche est copiloté par le
 
@@ -1625,7 +1625,7 @@ MESR. Le MESR assume ainsi le secrétariat d’un comité interministériel de p
 
 Deux PEPR sur les maladies infectieuses émergentes PREZODE et MIE inclus dans la stratégie MIE-MN ont été lancés en 2022, et des appels à projets initiés pour chacun. Les résultats de ces premières vagues d’AAP ont été annoncés au second semestre 2023 et les secondes vagues d’appels à projets ont été lancées en 2024.
 
- Autres plans, programmes et actions de priorisation
+➢ Autres plans, programmes et actions de priorisation
 
 De multiples autres plans ou stratégies en santé sont proposés par le ministère chargé de la santé. À titre d’exemples récents, on peut citer la feuille de route des assises de la santé mentale ou la stratégie endométriose.
 
@@ -1633,7 +1633,7 @@ En support de ces priorités gouvernementales, les outils PPR et PEPR ont été 
 
 ###### 1.1.3.2. La stratégie de lutte contre le cancer et la recherche sur les cancers pédiatriques
 
- Stratégie décennale de lutte contre le cancer
+➢ Stratégie décennale de lutte contre le cancer
 
 La stratégie décennale de lutte contre le cancer 2021-2030, en cohérence avec l’European beating cancer plan
 
@@ -1755,7 +1755,7 @@ Europe. Le budget des appels 2024 s’élevait autour de 120 M€ ;
 
 - Resilience & Recovery Facility.
 
- Recherche sur les cancers pédiatriques
+➢ Recherche sur les cancers pédiatriques
 
 Une dotation spécifique de 5 M€ pour la recherche en cancérologie pédiatrique a été validée en 2019 et pérennisée à partir de 2020. L’INCa est chargé de la gouvernance et de la coordination des actions. Il œuvre en lien avec les organismes de recherche, les opérateurs publics et privés en cancérologie, les professionnels de santé, les usagers du système de santé et les associations, dont les associations de parents d’enfants atteints de cancers, acteurs essentiels dans la réflexion et le choix des actions de recherche qui seront financées.
 
@@ -1974,20 +1974,20 @@ Dans le cadre du Belmont Forum, la France s’investit au travers de plusieurs C
 
 (CRA) :
 
- le CRA Climate and Cultural Heritage, qui vise à identifier et à financer des priorités de recherche à
+▪ le CRA Climate and Cultural Heritage, qui vise à identifier et à financer des priorités de recherche à
 
 l'interface entre le patrimoine culturel et le changement climatique, a retenu 16 projets dont 6 avec des partenaires français. Deux principales lacunes en termes de connaissances sont traitées par cette action
 
 : 1) L'impact du changement climatique sur le patrimoine culturel, et 2) les opportunités d’atténuation du changement climatique et de développement durable apportées par le patrimoine culturel. Cette proposition devrait fournir des connaissances nécessaires afin d’implémenter la mise en œuvre de politiques nationales, européennes et internationales pertinentes dans ce domaine ;
 
- le CRA Africa. Regional lancé début 2024 et doté de 1 M€, se mobilise sur 3 thèmes : (i) Interfaces/Nexus
+▪ le CRA Africa. Regional lancé début 2024 et doté de 1 M€, se mobilise sur 3 thèmes : (i) Interfaces/Nexus
 
 entre l'eau, l'énergie, l'alimentation et la santé, (ii) Pollution et (iii) Préparation, réaction et récupération climatique, une situation exacerbée par l'interaction de multiples facteurs de stress, survenant à différents niveaux, et par une faible capacité d'adaptation ;
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
 
- le CRA Tropical Forests, lancé mi-2024 et doté de 1 M€, qui aborde les défis urgents et les opportunités
+▪ le CRA Tropical Forests, lancé mi-2024 et doté de 1 M€, qui aborde les défis urgents et les opportunités
 
 pour atteindre les objectifs de développement durable des Nations Unies et le cadre mondial de biodiversité Kunming-Montréal dans les forêts tropicales du monde entier. Cette initiative vise à coordonner des projets de recherche avec une approche transdisciplinaire afin de développer des solutions innovantes aux défis rencontrés dans les régions forestières tropicales.
 
@@ -2102,7 +2102,7 @@ avec l’État un volet dédié aux enjeux environnementaux et climatiques assor
 
 diminution des gaz à effet de serre, réduction de la consommation d’énergie, production d’un schéma directeur développement durable et responsabilité sociétale, etc.
 
-######  La recherche agricole
+###### ➢ La recherche agricole
 
 \1. dans les pays du Sud avec le lancement de l'initiative DeSIRA (Development Smart Innovation through
 
@@ -2120,11 +2120,11 @@ DeSIRA. L’AFD y contribue à hauteur de 5 M€.
 
 \2. dans les pays du pourtour méditerranéen via le programme multilatéral PRIMA sur les ressources agricoles et en eau, réalisé avec la plupart des pays des deux rives de la Méditerranée (6 M€ par an de l’ANR et un total de 40 M€). Ce programme est en cours de discussion au sein de la Commission européenne afin qu’il puisse se poursuivre au-delà de 2025.
 
-######  Climat et développement durable – Adaptation en Afrique : dans le prolongement du Conseil des ministres
+###### ➢ Climat et développement durable – Adaptation en Afrique : dans le prolongement du Conseil des ministres
 
 franco-allemand commun du 13 juillet 2017 et du 6e Forum franco-allemand en recherche du 20 juin 2018, l’IRD co-construit avec l’Allemagne et les États d’Afrique de l’Ouest partenaires des webinaires sur le changement climatique qui visent à mettre en cohérence les actions des établissements français et allemands pour accompagner l’adaptation des pays africains au changement climatique.
 
-######  La mise en œuvre de l’orientation scientifique « Observation de la Terre » implique :
+###### ➢ La mise en œuvre de l’orientation scientifique « Observation de la Terre » implique :
 
 - un effort de structuration des feuilles de route nationales et européennes (ESFRI) des infrastructures de recherche, la mise en œuvre d’un pôle national des données d’observation de la Terre et l’européanisation des observatoires de recherche sur l’environnement ;
 
@@ -2134,7 +2134,7 @@ franco-allemand commun du 13 juillet 2017 et du 6e Forum franco-allemand en rech
 
 (Atmosphere observing system) en collaboration avec la NASA, projet international majeur pour les 10 prochaines années.
 
-######  Le programme international pour le piégeage de carbone dans les sols (« 4/1000 »), lancé au moment de la
+###### ➢ Le programme international pour le piégeage de carbone dans les sols (« 4/1000 »), lancé au moment de la
 
 COP21 (2015), qui lie évolution des pratiques agricoles et atténuation du changement climatique au travers
 
@@ -2142,7 +2142,7 @@ COP21 (2015), qui lie évolution des pratiques agricoles et atténuation du chan
 <!-- entete-page: 60 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
 <!-- pied-page: ou des résultats de simulations numériques. -->
 
-######  Biodiversité, Alimentation, transition écologique
+###### ➢ Biodiversité, Alimentation, transition écologique
 
 En cohérence avec la priorité du gouvernement de mieux définir l'articulation entre les différents acteurs de la recherche, deux agences de programme ont été créées : d’une part l’agence « Climat, Biodiversité,
 
@@ -2166,11 +2166,11 @@ La stratégie nationale biodiversité 2030 a été présentée par la Première 
 
 Plusieurs actions phares sont mises en œuvre dans le cadre de ce grand chantier :
 
- Le programme 172, outre les actions de recherche des organismes et les financements de l’ANR (plus de 8 M€ par
+➢ Le programme 172, outre les actions de recherche des organismes et les financements de l’ANR (plus de 8 M€ par
 
 an sur ce domaine), finance à hauteur de 1,5 M€ par an la Fondation pour la recherche sur la biodiversité (FRB), qui structure l’interaction des établissements d’enseignement supérieur et de recherche avec les acteurs de la société civile (associations et entreprises) ;
 
- Appel à projets générique 2023 de l’ANR (AAPG 2023) :
+➢ Appel à projets générique 2023 de l’ANR (AAPG 2023) :
 
 - L’axe A.2 : Terre vivante concerne les projets qui visent l’acquisition de connaissances fondamentales sur la
 
@@ -2198,15 +2198,15 @@ l’environnement vise le traitement et l’analyse des données issues des syst
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 61 -->
 <!-- pied-page: d’accélération ont été lancées à la suite du PPR « Cultiver et Protéger autrement », avec un engagement de 877,5 -->
 
- Les questions de biodiversité et de connectivité des aires marines protégées sont abordées via l’appel à projets
+➢ Les questions de biodiversité et de connectivité des aires marines protégées sont abordées via l’appel à projets
 
 SIOMPA (Southwest Indian Ocean Marine Portected Area) doté de 4 M€ (voir le paragraphe 4 relatif aux recherches sur l’océan et le DPT Outre-Mer pour l’initiative Iles Eparses).
 
- Les PEPR Solubiod, Atlasea Agroécologie et numérique, ou Forestt lancé en septembre 2024, abordent aussi les
+➢ Les PEPR Solubiod, Atlasea Agroécologie et numérique, ou Forestt lancé en septembre 2024, abordent aussi les
 
 questions de la biodiversité, sous l’angle de la nature ou de l’agriculture.
 
- Au niveau européen, les chercheurs des organismes de recherche sont très actifs dans le partenariat Horizon
+➢ Au niveau européen, les chercheurs des organismes de recherche sont très actifs dans le partenariat Horizon
 
 Europe Biodiversa+ pour lequel le MESR s’est engagé à financer les équipes françaises à hauteur minimale de 2 M€ par an pendant la durée du partenariat (7 ans). En 2023, 14 projets ont ainsi été financés pour un montant de plus de 3 M€. Le partenariat Horizon Europe Agroecology qui a été lancé en 2023 aborde aussi les questions d’agrobiodiversité. Le MESR s’est engagé sur une contribution de 2 M€ par an pendant la durée de ce partenariat
 
@@ -2260,23 +2260,23 @@ Grand Défi « Ferments du futur » pour maintenir le leadership international d
 
 Les actions complémentaires mises en œuvre dans le cadre de ce grand chantier :
 
- PPR « Cultiver et protéger autrement » : Afin de permettre l’émergence, à l’horizon 2030-2040, d’une agriculture
+➢ PPR « Cultiver et protéger autrement » : Afin de permettre l’émergence, à l’horizon 2030-2040, d’une agriculture
 
 sans pesticides, mobilisant intensément les principes de prophylaxie et d’agro-écologie, un programme prioritaire de recherche (PPR) intitulé « Cultiver et protéger autrement », doté d’une enveloppe de 30 M€ et sous pilotage
 
 INRAE, vise à permettre des avancées décisives en matière de développement de nouvelles pratiques et de nouveaux systèmes de production agricole n’utilisant pas de pesticides.
 
- ECOPHYTO : la transition des pratiques agricoles vers la sortie des pesticides s’inscrit dans le cadre des objectifs
+➢ ECOPHYTO : la transition des pratiques agricoles vers la sortie des pesticides s’inscrit dans le cadre des objectifs
 
 du Comité d'orientation stratégique et de suivi du plan d'ECOPHYTO (71 M€ de crédits annuels nationaux et régionaux financés par une partie des recettes de la redevance pour pollutions diffuses). Le Plan ECOPHYTO
 
 2030 a été validé au printemps 2024 et commence à être mis en œuvre.
 
- Le plan d’action pour la mise en œuvre de la stratégie nationale bioéconomie qui se concentre sur la partie non
+➢ Le plan d’action pour la mise en œuvre de la stratégie nationale bioéconomie qui se concentre sur la partie non
 
 alimentaire de la bioéconomie : production, utilisation et transformation des bioressources. Cette stratégie nationale s’articule avec le plan protéines végétales, le projet agroécologique pour la France, la stratégie nationale bas carbone, la stratégie nationale de mobilisation de la biomasse et les schémas régionaux biomasse, la feuille de route pour l’économie circulaire, la stratégie nationale pour la biodiversité, la programmation pluriannuelle de l’énergie, le programme 4 pour 1000, le programme national de la forêt et du bois, la convention sur la diversité biologique, la stratégie nationale pour la mer et le littoral.
 
- Le PEPR Forestt, dont le responsable de programme est INRAE, doté de 40 M€ et qui vise notamment à proposer
+➢ Le PEPR Forestt, dont le responsable de programme est INRAE, doté de 40 M€ et qui vise notamment à proposer
 
 et expérimenter des trajectoires innovantes de gestion adaptative, de restauration et de conservation des forêts dans le contexte du changement climatique.
 
@@ -2287,7 +2287,7 @@ Agroecology, le partnership Animal Health and Welfare et le partnership Future F
 
 France s’est engagée à une contribution annuelle de 2 M€. Suivra un partnership dédié à la forêt, en cours de préparation pour 2025.
 
-######  Recherches sur l’Océan
+###### ➢ Recherches sur l’Océan
 
 L’océan est aujourd’hui gravement menacé. Les principaux dangers qui pèsent sur lui sont les effets du réchauffement climatique (avec ses conséquences en termes d’intensification des événements extrêmes, d’acidification, de désoxygénation, de montée du niveau de la mer, de disparition d’écosystèmes etc.), la pollution (par les substances chimiques, les déchets dont les plastiques, la pollution sonore etc.), la surexploitation de ses ressources, la dégradation et la destruction des habitats marins.
 
@@ -2317,7 +2317,7 @@ Enfin, la France a identifié les grands fonds marins comme un domaine à mieux 
 
 Plusieurs actions phares sont mises en œuvre dans le cadre de l’appel à projets générique annuel de l’ANR, du plan France 2030 et d’appels à projets spécifiques :
 
- Le Programme prioritaire de recherche (PPR) du PIA 3 « Océan et climat : un océan de solutions » a été lancé en
+➢ Le Programme prioritaire de recherche (PPR) du PIA 3 « Océan et climat : un océan de solutions » a été lancé en
 
 2020 pour permettre à la France de se doter d’une politique scientifique maritime ambitieuse à la croisée des grandes transitions à l’œuvre dans notre société. Le premier appel à projets a été lancé en juin 2021 par l’ANR et
 
@@ -2326,13 +2326,13 @@ Plusieurs actions phares sont mises en œuvre dans le cadre de l’appel à proj
 <!-- p. 64 -->
 <!-- entete-page: 64 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
 
- Le phénomène d’échouages des algues sargasses sur le littoral des Antilles et de la Guyane est un phénomène aux
+➢ Le phénomène d’échouages des algues sargasses sur le littoral des Antilles et de la Guyane est un phénomène aux
 
 conséquences négatives très importantes, en matière sanitaire et environnementale ainsi que pour l’économie des îles concernées, notamment sur le secteur touristique. Deux AAP Sargasses ont déjà été lancés en 2019 et en
 
 2022 et un troisième AAP a été annoncé en février 2024. Les thématiques ont été redéfinies et convergent sur les questions de valorisation (méthanisation, pollutions des sols etc. avec comme partenaire l’ADEME) et de Santé humaine (exploration d’un partenariat avec France Santé Publique).
 
- Un programme de recherche intitulé « Initiative pour le développement de la recherche dans les îles Éparses :
+➢ Un programme de recherche intitulé « Initiative pour le développement de la recherche dans les îles Éparses :
 
 feuille de route 2022-2026 » co-piloté par les Terres australes et antarctiques françaises (TAAF) et le MESR a été lancé en 2022. Cette initiative s’est traduite notamment par le lancement en septembre 2023 d’un appel à projets régional (SIOMPA) doté d’un budget de 4 M€ émanant de l’ANR et de l’AFD en collaboration avec l’Afrique du
 
@@ -2340,11 +2340,11 @@ Sud. Il a pour objectif de soutenir des projets étudiant l'évolution, le fonct
 
 SIOMPA. Le lancement institutionnel de ce PEPR a eu lieu en décembre 2023 au ministère chargé des outremers dans le cadre d’une journée organisée par les TAAF et le MESR.
 
- Enfin, un PEPR de stratégie « Grands fonds marins » doté de 50 M€ et dont le responsable de programme est
+➢ Enfin, un PEPR de stratégie « Grands fonds marins » doté de 50 M€ et dont le responsable de programme est
 
 l’Ifremer a été lancé en 2022 en complément de l’objectif 10 du plan France 2030 piloté par le SG mer. Signe de la qualité scientifique des pilotes, le projet et le document de cadrage du PEPR GFM viennent de recevoir un avis favorable du comité international scientifique.
 
- Le PEPR exploratoire AtlaSea s’inscrit dans le cadre des recherches menées sur la biodiversité marine, dans la
+➢ Le PEPR exploratoire AtlaSea s’inscrit dans le cadre des recherches menées sur la biodiversité marine, dans la
 
 zone économique exclusive de la France.
 
@@ -2415,11 +2415,11 @@ De même que le PEPR exploratoire DIADEM, lauréat du premier appel à projets d
 
 2023, qui, face aux enjeux actuels autour de l’énergie, du transport, du numérique et de la santé, vise à accélérer la conception et l’arrivée sur le marché de matériaux plus performants et durables, notamment grâce à l’intelligence artificielle, contribuant ainsi à la compétitivité des industries françaises et au développement économique.
 
- Le suivi du déploiement de la nouvelle Agence de programme Energie décarbonée (APED) portée par le
+➢ Le suivi du déploiement de la nouvelle Agence de programme Energie décarbonée (APED) portée par le
 
 CEA, chargée de la coordination de l’ensemble des forces de recherche nationales sur l’énergie, avec la mise en place en 2024 d’une gouvernance, la proposition de premiers programmes de recherche dédiés, en visant l’élaboration d’une feuille de route d’ici fin 2024 qui sera ensuite traduite en priorités et modalités d’actions tant au niveau national qu’à l’Europe, tant avec les partenaires publics que privés ;
 
- La contribution et l’accompagnement de la mise en œuvre de plusieurs stratégies d’accélération du plan
+➢ La contribution et l’accompagnement de la mise en œuvre de plusieurs stratégies d’accélération du plan
 
 ###### France 2030 liées au domaine de la transition énergétique : hydrogène, batteries, technologies avancées des systèmes énergétiques (avec photovoltaïque, éolien et réseaux énergétiques), décarbonation de l’industrie, décarbonation des mobilités, ville durable et bâtiment innovant, biotechnologies et biocarburants. Ce suivi par la
 
@@ -2431,7 +2431,7 @@ DGRI s’exerce au travers des CPMO du plan France 2030, en lien notamment avec 
 
 CGDD que ce soit pour l’accompagnement des PEPR, la rédaction des appels à projets avec les agences de financement ou la sélection des lauréats ;
 
- Dans ce cadre, l’outil principal porteur des actions de recherche sont les PEPR. On peut citer notamment :
+➢ Dans ce cadre, l’outil principal porteur des actions de recherche sont les PEPR. On peut citer notamment :
 
 o - le PEPR hydrogène qui s’intéresse à la production décarbonée via différentes technologies
 
@@ -2453,23 +2453,23 @@ o - le PEPR Ville durable et Bâtiment Innovant construit autour de trois thème
 
 un système d’information capitalisant les résultats des travaux mais aussi les données, modèles et expériences menées en France et à l’étranger. Une action centrée sur l’élaboration d’approches intégrées et multi-échelles de la modélisation urbaine, et une action autour des méthodes d’évaluation de scénarios d’action publique en appui aux collectivités territoriales.
 
- L’accompagnement par les organismes nationaux de recherche à la pré-maturation ou maturation de 12
+➢ L’accompagnement par les organismes nationaux de recherche à la pré-maturation ou maturation de 12
 
 ###### concepts de réacteurs nucléaires innovants (RNI), dont 11 proposés par des acteurs émergents lauréats de l’appel à projets RNI du plan France 2030 : ceux-ci sont à modularité accrue et recourent à un large éventail de technologies évolutives ou en rupture - divers caloporteurs, neutrons thermiques ou rapides, fission ou fusion nucléaire - , pour des objectifs étendus en matière de compétitivité, de sûreté et
 
 sécurité, d’économie circulaire et de gestion des déchets, de diversification des usages énergétiques.
 
- L’accompagnement des évolutions des Instituts pour la Transition Énergétique (ITE), suite à l’évaluation
+➢ L’accompagnement des évolutions des Instituts pour la Transition Énergétique (ITE), suite à l’évaluation
 
 coordonnée par le HCERES et à l’évaluation des inspections générales réalisée en 2023. Ces 7 Instituts couvrent les thématiques du bâtiment (INEF4), de la ville durable (Efficacity), du photovoltaïque (INES et
 
 IPVF), des énergies marines (FEM), du véhicule décarboné (Vedecom) et des réseaux électriques de transport (SuperGrid).
 
- Le suivi des projets lancés et pilotés par l’ADEME dans le cadre du plan France 2030 sur les systèmes
+➢ Le suivi des projets lancés et pilotés par l’ADEME dans le cadre du plan France 2030 sur les systèmes
 
 énergétiques, la décarbonation de l’industrie et des mobilités, la bioéconomie et l’économie circulaire, le déploiement de la filière Hydrogène, le déploiement de carburants durables pour l’aéronautique en soutenant des projets pluriannuels.
 
- Enfin ces grands chantiers doivent être nécessairement articulés avec les actions développées dans un
+➢ Enfin ces grands chantiers doivent être nécessairement articulés avec les actions développées dans un
 
 cadre européen : que ce soit avec le programme de travail du 9ème programme-cadre Horizon Europe /
 
@@ -2573,7 +2573,7 @@ En complément, dans le cadre de la démarche de modernisation des infrastructur
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 69 -->
 <!-- pied-page: recherche), des actions de pré-maturation et maturation et de nouvelles offres de formation dédiées aux -->
 
- Intelligence artificielle (IA)
+➢ Intelligence artificielle (IA)
 
 Le Président de la République a fixé en mars 2018 un cap ambitieux : faire de la France un leader mondial de l’intelligence artificielle (IA). Après un premier plan national lancé en 2018, une stratégie d’accélération a débuté en novembre 2022. Cette stratégie va diffuser l’IA dans notre économie et prévoit notamment un programme de soutien aux infrastructures matérielles (utilisation pour l’IA du supercalculateur scientifique Jean Zay, poursuite du développement de la bibliothèque Scikit-Learn initiée par l’INRIA et au cœur de nombreuses applications en IA), un programme de recherche (PEPR) de 72 M€ et un volet formation pour disposer de davantage de talents développant et utilisant l’IA. En 2023, un appel à manifestations d’intérêt (AMI) doté de 360 M€ et géré par l’ANR a permis de construire un réseau « IA-
 
@@ -2589,7 +2589,7 @@ Thématiques Spécifiques en Intelligence Artificielle « TSIA 2024 sur l’IA p
 
 Au niveau européen, la France participe à la rédaction du paquet législatif de l’UE sur l’intelligence artificielle, « Artificial Intelligence Act », qui vise à classer les systèmes d'IA par risque et à leur associer des exigences en termes de développement et d'utilisation. Au niveau international, la France est à l’origine, avec le Canada, du Partenariat Mondial sur l’Intelligence Artificielle (PMIA - GPAI en anglais), lancé en juin 2020. Ce partenariat associe actuellement 28 États et l’Union européenne pour effectuer des recherches et des projets pilotes sur l’IA associant des experts du secteur privé, des gouvernements et de la société civile. Par ailleurs, la France accueillera les 10 et 11 février 2025 des acteurs du monde entier pour un sommet international sur la sécurité de l’IA.
 
- Technologies quantiques
+➢ Technologies quantiques
 
 Les technologies quantiques ont fait l’objet dès 2018 d’un axe prioritaire au sein de l’appel à projets générique (AAPG) de l’ANR, dotant les recherches dans ce domaine de 10 M€ supplémentaires par an. Cette action a permis de financer chaque année une quinzaine de projets nationaux et plusieurs projets collaboratifs internationaux. Fort de ce succès, cet axe prioritaire est reconduit.
 
@@ -2602,7 +2602,7 @@ Au niveau recherche, on compte notamment un PEPR (programme et équipements prio
 
 CNRS et l’INRIA.
 
- Électronique
+➢ Électronique
 
 Les programmes français en électronique sont élaborés sur 5 ans en étroite articulation avec une entreprise commune européenne (JU ECSEL, puis JU KDT, puis JU Chips en 2024), le dispositif EUREKA et un projet important d’intérêt européen commun (PIIEC ou IPCEI en anglais) construit avec les grands pays européens en électronique, notamment l’Allemagne, et la Commission européenne.
 
@@ -2659,7 +2659,7 @@ IRL- CNRS ;
 
 Plusieurs actions phares sont mises en œuvre dans le cadre des priorités de recherche du MESR pour les SHS :
 
- Appel à projets générique 2024 de l’ANR (AAPG 2024)
+➢ Appel à projets générique 2024 de l’ANR (AAPG 2024)
 
 Les 7 axes scientifiques de l’AAPG 2024 de l’ANR dédiés aux sciences humaines et sociales reprennent largement la répartition des ERC (European Research Grant). L’objectif est toujours d’inclure davantage les humanités et d’inciter davantage de chercheurs à déposer des projets qui pourront être poursuivis et élargis à l’échelle européenne.
 
@@ -2701,7 +2701,7 @@ Le programme pilote, appelé Access ERC créé en 2023 dans le département SHS 
 <!-- entete-page: 72 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
 <!-- pied-page: recherches et l’accroissement de la connexion entre les chercheurs et les utilisateurs finaux (industriels, décideurs -->
 
- Plan « Sciences Humaines et sociales » (SHS)
+➢ Plan « Sciences Humaines et sociales » (SHS)
 
 ###### Un soutien du MESR aux recherches en SHS a été réaffirmé en 2023 par plusieurs actions incitatives majeures financées par le programme 172 :
 
@@ -2735,11 +2735,11 @@ laboratoires communs. Plusieurs acteurs, à différents échelons territoriaux, 
 
 o l’expérimentation de laboratoires européens, notamment dans le cadre des Alliances universitaires européennes, a été lancée.
 
- France 2030
+➢ France 2030
 
 - Lancement d’un AMI SHS doté de 100 M€ sur 7 priorités stratégiques, résultats à venir fin 2024.
 
- Horizon Europe
+➢ Horizon Europe
 
 - Soutien au déploiement de partenariats SHS dans le cadre de la programmation pour le second plan stratégique Horizon Europe (2025-2027), alors qu’il n’y avait jusque-là aucun partenariat SHS.
 
@@ -7321,7 +7321,7 @@ Titre 2 = masse salariale (effectifs sous plafond d'emploi Etat)
 
 87,5% de taux de participation
 
- Développement au sein des organismes de recherche
+▪ Développement au sein des organismes de recherche
 
 Les organismes de recherche développent également des politiques actives d’emploi en direction des agents en situation de handicap. En raison de la circulaire DGAFP du 17 mars 2022 précitée, un travail de rapprochement entre la MHIP et les organismes de recherche a été réalisé, avec la participation depuis 2023 de la MHIP aux réunions du groupe informel des correspondants handicap de la Recherche.
 
@@ -11625,7 +11625,7 @@ ANNEXES
 
 ##### Météo-France
 
-#####  École nationale de la météorologie (ENM)
+##### ➢ École nationale de la météorologie (ENM)
 
 Installée à Toulouse depuis 1982, l’ENM, École nationale de la Météorologie, est le seul établissement français d'enseignement supérieur couvrant l’ensemble des domaines météorologique et climatique, depuis les bases scientifiques jusqu'aux activités opérationnelles. L’ENM commémore en 2022 les 100 ans d’existence de l’École de la Météorologie.
 
@@ -13151,7 +13151,7 @@ Cela constitue une opportunité majeure pour l’École de se positionner davant
 
 ###### Projets transversaux
 
-######  Refonte du règlement intérieur
+###### ▪ Refonte du règlement intérieur
 
 Un travail collaboratif de refonte du règlement intérieur de l’EHESP a été mené courant 2023.
 
@@ -13166,7 +13166,7 @@ Rennes (INSA Rennes) et Sciences Po Rennes par le conseil d’administration le 
 <!-- p. 416 -->
 <!-- entete-page: 416 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
 
- La démarche qualité Qualiopi : une implémentation en deux temps
+▪ La démarche qualité Qualiopi : une implémentation en deux temps
 
 o L’obtention de la certification Qualiopi : en janvier 2023, l’audit initial a mobilisé une
 
@@ -13176,7 +13176,7 @@ o Le déploiement de la démarche Qualiopi : depuis février 2023, la nouvelle
 
 responsable qualité de la formation professionnelle continue a accompagné les équipes dans la sécurisation et l’harmonisation de leurs pratiques par la conduite d’audits internes sur deux masters, un diplôme d’établissement et cinq formations courtes, ainsi que par l’animation de formations au référentiel, la création d’une base documentaire et d’un guide pratique.
 
-######  Mise en œuvre du plan d’action sobriété
+###### ▪ Mise en œuvre du plan d’action sobriété
 
 Plusieurs projets du plan d’action sobriété énergétique adopté en 2022 ont été mis en œuvre en
 
@@ -13184,7 +13184,7 @@ Plusieurs projets du plan d’action sobriété énergétique adopté en 2022 on
 
 ###### Relations institutionnelles et partenariales
 
-######  Visites ministérielles
+###### ▪ Visites ministérielles
 
 L’EHESP a reçu ses deux ministres de tutelle au cours de l’année 2023. Tout d’abord, M. François
 
@@ -13192,7 +13192,7 @@ Braun, ministre de la Santé et de la prévention, qui a prononcé un discours d
 
 Simone Veil devant les nouvelles promotions d’élèves fonctionnaires d’État et hospitaliers le 13 janvier, marquant solennellement cette période de rentrée et le début de la formation de ces futurs dirigeants et cadres du système de santé. Ensuite, le 4 octobre, dans le cadre de la stratégie nationale de lutte contre l’endométriose, Sylvie Retailleau, ministre de l’Enseignement supérieur et de la recherche, est venue sur le campus de l’École à l’IRSET, où elle a notamment échangé avec les équipes de recherche sur les thèmes de l’endométriose, la santé féminine/santé des couples et l’exposome. Cette visite constitue une reconnaissance de l’excellence des activités scientifiques menées par les équipes de l’IRSET et du LERES (Département sciences en santé environnementale), en partenariat avec l’Université de Rennes et l’Inserm.
 
-######  Inauguration de l’Institut One Health
+###### ▪ Inauguration de l’Institut One Health
 
 À l’occasion du salon international de l’agriculture 2023, les ministères de la Santé, de l’agriculture et de la transition écologique ont annoncé la création de l’institut « One health »
 
@@ -13205,7 +13205,7 @@ VetAgroSup et son École interne ENSV-FVI ainsi qu’AgroParisTech. Cet institut
 <!-- p. 417 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 417 -->
 
-######  Partenariats
+###### ▪ Partenariats
 
 Au cours des 6 derniers mois, l’EHESP a établi ou renouvelé des conventions-cadre de partenariat avec des acteurs majeurs de son champs d’action :
 
@@ -15828,13 +15828,13 @@ titre principal au programme 206 « Sécurité et qualité sanitaire de l’alim
 
 -des organismes de recherche et d’expertise :
 
-  certains de ces organismes sont rattachés au programme 190 : l’Institut français du
+❑  certains de ces organismes sont rattachés au programme 190 : l’Institut français du
 
 pétrole -Énergies nouvelles (IFPEN), établissement public à caractère industriel et commercial (EPIC), pour l‘action 17 ; l’IRSN, EPIC, pour l’action 11 ; l’Université Gustave
 
 Eiffel (UGE), pour l’action 12 ;
 
-  d’autres organismes sont des opérateurs rattachés à d’autres programmes chef de file
+❑  d’autres organismes sont des opérateurs rattachés à d’autres programmes chef de file
 
 : le programme 172 « Recherches scientifiques et technologies pluridisciplinaires » pour le CEA et le programme 181 « Prevention des risques » de la mission « Écologie, développement et mobilités durables » pour l’INERIS. Leurs contrats quadriennaux permettent d'arrêter les priorités de recherche, fournissant le cadre d'un suivi de l'activité par objectifs et indicateurs de l'activité des laboratoires et des équipes de recherche. Ils disposent chacun d'un conseil scientifique intervenant sur la programmation des recherches de l'établissement.
 

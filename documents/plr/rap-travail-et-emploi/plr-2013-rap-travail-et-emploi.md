@@ -2154,7 +2154,7 @@ Les aides directes constituent des transferts aux ménages, les aides indirectes
 <!-- tableau id=p061-t663 pages=61 -->
 La dépense s’élève à 3,15 M€ en autorisations d’engagement et 3,25 M€ en crédits de paiement.
 
-|  | Coût unitaire d’une action de parrainage (1) | Objectif/Réalisé (2) | Coût année pleine (3) = (1)  (2) | Cofinancements mobilisables localement * (4) | Crédits (3)  (4) |
+|  | Coût unitaire d’une action de parrainage (1) | Objectif/Réalisé (2) | Coût année pleine (3) = (1) × (2) | Cofinancements mobilisables localement * (4) | Crédits (3) × (4) |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 (AE) | 305 € | 26 230 | 8 M€ | 50 % du coût | 4 M€ |
 | Consommation 2013 (AE) | 305 € | 21 311 | 6,5 M€ | 50 % du coût | 3,25 M€ |

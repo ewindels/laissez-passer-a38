@@ -103,7 +103,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 <!-- entete-page: 6 COUR DES COMPTES -->
 <!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-
+⁂
 
 Le présent rapport est issu d’une enquête conduite sur le fondement de l’article L.143 6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
@@ -124,13 +124,13 @@ PROCÉDURES ET MÉTHODES
 
 7
 
-
+⁂
 
 Le projet de rapport a été préparé, puis délibéré le 14 mars 2025, par la cinquième chambre présidée par Mme Thibault, conseillère maître et composée de M. Cabourdin, conseiller maître et président de section, MM. Duguépéroux, Rabaté, conseillers maîtres, M. Brottes, conseiller maître en service extraordinaire, ainsi que, en tant que rapporteures, Mmes Chenkier, conseillère référendaire en service extraordinaire, et Barbara, auditrice, et, en tant que contre-rapporteur, M. Pierre, conseiller maître, responsable de secteur
 
 Il a été examiné le 8 avril 2025, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Hayez, rapporteur général du comité, M. Charpy, Mme Camby, M. Bertucci, M. Meddah, Mme Mercereau, M. Lejeune et Mme Thibault, présidentes et présidents de chambre de la Cour, M. Albertini, M. Strassel, M. Roux, Mme Daussin-Charpantier, Mme Mouysset et Mme Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

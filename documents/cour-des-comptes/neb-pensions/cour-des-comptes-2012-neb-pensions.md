@@ -141,9 +141,9 @@ La Cour formule quatre recommandations au titre de l’exercice 2012 :
 
 -Recommandation n°4 : améliorer l’estimation des coûts de gestion du programme 741 en :
 
-affinant le calcul du coût annuel par ressortissant ;
+− affinant le calcul du coût annuel par ressortissant ;
 
-menant à bien les travaux de définition d’indicateurs de coûts permettant des comparaisons inter-régimes (recommandation reconduite).
+− menant à bien les travaux de définition d’indicateurs de coûts permettant des comparaisons inter-régimes (recommandation reconduite).
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
@@ -985,9 +985,9 @@ La Cour a formulé 8 recommandations au titre des exercices 2010 et 2011. Parmi 
 
 5) Améliorer l’estimation des coûts de gestion du programme 741 en :
 
-affinant le calcul du coût annuel par ressortissant ;
+− affinant le calcul du coût annuel par ressortissant ;
 
-et en menant à bien les travaux de définition d’indicateurs de coûts permettant des comparaisons inter-régimes. Ces recommandations ont connu des fortunes diverses.
+− et en menant à bien les travaux de définition d’indicateurs de coûts permettant des comparaisons inter-régimes. Ces recommandations ont connu des fortunes diverses.
 
 a) Les recommandations pleinement mises en œuvre
 
@@ -1025,6 +1025,6 @@ Introduire dans le PLF 2014 un indicateur de performance mesurant l’écart ent
 
 Améliorer l’estimation des coûts de gestion du programme 741 en :
 
-affinant le calcul du coût annuel par ressortissant ;
+− affinant le calcul du coût annuel par ressortissant ;
 
-menant à bien les travaux de définition d’indicateurs de coûts permettant des comparaisons inter-régimes (recommandation reconduite).
+− menant à bien les travaux de définition d’indicateurs de coûts permettant des comparaisons inter-régimes (recommandation reconduite).

@@ -331,22 +331,22 @@ Les reports demandés sur le programme 122 « Concours spécifiques et administr
 
 - 15 461 332,05 € d’AE et 260 641,42 € de CP au titre de la « dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques » :
 
- 14 981 327,05 € d’AE correspondent aux crédits non
+• 14 981 327,05 € d’AE correspondent aux crédits non
 
 délégués en 2017 sur cette sous-action qui restent disponibles au niveau central. Le report de ces crédits a été demandé en cas de survenance sur le territoire métropolitain d’événements climatiques ou géologiques de grande ampleur,
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
- 102 308 € délégué le 17 octobre 2017 à la préfecture de
+• 102 308 € délégué le 17 octobre 2017 à la préfecture de
 
 l’Aude à la suite des inondations entraînées par l’épisode cévenol de l’automne 2017. Ces crédits n’ont pu être engagés en fin d’année du fait d’un dysfonctionnement interne,
 
- 377 697 € délégué le 23 mai 2017 à la préfecture de
+• 377 697 € délégué le 23 mai 2017 à la préfecture de
 
 police de Paris à la suite des inondations liées au débordement de la Seine en 2016. Ces crédits n’ont pu être engagés en fin d’année,
 
- 260 641,42 € de CP sur la dotation de solidarité. Ce
+• 260 641,42 € de CP sur la dotation de solidarité. Ce
 
 montant correspond à des crédits non mandatés par les préfectures de cinq départements (Alpes de Haute-Provence, Ariège, Cantal, Marne et Meuse).
 
@@ -551,20 +551,20 @@ Les reports demandés sur pour le programme 122 concernent :
 
 - les autres crédits demandés en reports s’élèvent à 45,61 M€ en AE et 30,05 M€ en CP. Ils correspondent à :
 
- 20,21 M€ d’AE et 4,4 M€ de CP au titre de la « dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques ». Il s’agit de crédits non consommés en 2018 dont le report est demandé à titre préventif en cas de survenance sur le territoire métropolitain d’événements climatiques ou géologiques de grande ampleur ;
+• 20,21 M€ d’AE et 4,4 M€ de CP au titre de la « dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques ». Il s’agit de crédits non consommés en 2018 dont le report est demandé à titre préventif en cas de survenance sur le territoire métropolitain d’événements climatiques ou géologiques de grande ampleur ;
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
- 4,4 M€ de CP sur la dotation de solidarité. Ce montant correspond à des crédits non mandatés par la préfecture de l’Aude, les crédits ayant été délégués tardivement dans l’année (fin octobre 2018) ;
+• 4,4 M€ de CP sur la dotation de solidarité. Ce montant correspond à des crédits non mandatés par la préfecture de l’Aude, les crédits ayant été délégués tardivement dans l’année (fin octobre 2018) ;
 
- 25 M€ en AE=CP au titre du fonds d’urgence pour les départements destinés à des travaux de reconstruction de la collectivité de Saint-Martin à la suite de l’ouragan Irma. Il s’agit de crédits déjà reportés en 2018 à la suite de leur mise à disposition tardive en 2017 ;
+• 25 M€ en AE=CP au titre du fonds d’urgence pour les départements destinés à des travaux de reconstruction de la collectivité de Saint-Martin à la suite de l’ouragan Irma. Il s’agit de crédits déjà reportés en 2018 à la suite de leur mise à disposition tardive en 2017 ;
 
- 13 914 € en AE et 23 289 € en CP en budget de fonctionnement pour le comité des finances locales (CFL) ;
+• 13 914 € en AE et 23 289 € en CP en budget de fonctionnement pour le comité des finances locales (CFL) ;
 
- 70 595 € en AE = CP pour l’observatoire des finances et de la gestion publique locale (OFPGL) ;
+• 70 595 € en AE = CP pour l’observatoire des finances et de la gestion publique locale (OFPGL) ;
 
- 321 374 € en AE (dont 291 622 € d’AENE) et 563 590 € en CP pour la sous action « Systèmes d’information et de communication » du BOP « Administration de la DGCL ». La raison de cette demande de report est liée selon la DGCL au caractère tardif du dégel des crédits (fin novembre pour une fin de gestion fixée au 10 décembre 2018).
+• 321 374 € en AE (dont 291 622 € d’AENE) et 563 590 € en CP pour la sous action « Systèmes d’information et de communication » du BOP « Administration de la DGCL ». La raison de cette demande de report est liée selon la DGCL au caractère tardif du dégel des crédits (fin novembre pour une fin de gestion fixée au 10 décembre 2018).
 
 ##### 1.4.3 Des reports structurels qui devraient diminuer en 2019 dans le cadre de la réforme de la DGE
 

@@ -792,9 +792,9 @@ En 2024, les nombres de tués en véhicule utilitaire ainsi qu’en poids lourd 
 
 #### Enjeux en France métropolitaine
 
-En 2024, 3 193 personnes sont décédées sur la route. On estime à 16 000 le nombre de blessés graves et 220 000 les blessés légers ou modérés. L’objectif fixé pour 2030 est de réduire de 50 % le nombre de tués et de blessés graves. Parmi les cibles prioritaires :  42 % des décès interviennent alors qu’un usager
+En 2024, 3 193 personnes sont décédées sur la route. On estime à 16 000 le nombre de blessés graves et 220 000 les blessés légers ou modérés. L’objectif fixé pour 2030 est de réduire de 50 % le nombre de tués et de blessés graves. Parmi les cibles prioritaires : − 42 % des décès interviennent alors qu’un usager
 
-###### au moins effectue un trajet lié au travail ;  les usagers de 2RM comptent pour 23 % de la mortalité et 32 % des blessés graves alors qu’ils représentent moins de 2 % du trafic motorisé ;  les 14-17 ans comptent pour 5 % de la population, mais 10 % des blessés graves ;  les 18-34 ans représentent un tiers de la mortalité et des blessés graves pour 20 % de la population ;  les seniors de 75 ans et plus représentent 17 % de la mortalité pour 10 % de la population ;  dans un contexte de développement des modes actifs, les piétons et les cyclistes comptent respectivement pour 14 % et 7 % de la mortalité et pour 12 % et 16 % des blessés graves.
+###### au moins effectue un trajet lié au travail ; − les usagers de 2RM comptent pour 23 % de la mortalité et 32 % des blessés graves alors qu’ils représentent moins de 2 % du trafic motorisé ; − les 14-17 ans comptent pour 5 % de la population, mais 10 % des blessés graves ; − les 18-34 ans représentent un tiers de la mortalité et des blessés graves pour 20 % de la population ; − les seniors de 75 ans et plus représentent 17 % de la mortalité pour 10 % de la population ; − dans un contexte de développement des modes actifs, les piétons et les cyclistes comptent respectivement pour 14 % et 7 % de la mortalité et pour 12 % et 16 % des blessés graves.
 
 [^1]: 1 Dans le prolongement de la modélisation réalisée par l’Univ. Eiffel à l’aide des fichiers BAAC et du registre du Rhône, l’ONISR produit une estimation du nombre de blessés (voir p. 192 et définitions p. 200).
 
@@ -1735,9 +1735,9 @@ Les valeurs tutélaires définies pour la vie humaine et les blessures ont néce
 
 ###### Sur cette base, le coût de l’insécurité routière est estimé à 83,4 Md€, soit 2,8 % du PIB en 2024.
 
-###### Les tués et blessés graves représentent près de la moitié de ce coût :  21,3 Md€ au titre de la mortalité (26 %) ;  16,5 Md€ au titre des blessés graves (20 %) ;  32,9 Md€ au titre des blessés légers ou modérés
+###### Les tués et blessés graves représentent près de la moitié de ce coût : − 21,3 Md€ au titre de la mortalité (26 %) ; − 16,5 Md€ au titre des blessés graves (20 %) ; − 32,9 Md€ au titre des blessés légers ou modérés
 
-###### (39%) ;  12,7 Md€ pour les dégâts matériels (15 %).
+###### (39%) ; − 12,7 Md€ pour les dégâts matériels (15 %).
 
 Toutefois, cette estimation ne couvre pas l’ensemble des coûts associés aux accidents de la route tels que les identifie le projet européen Safetycube : les coûts administratifs, la perte de production et une partie des coûts médicaux ne sont pas intégrés. Ces derniers re-présentent environ 25 % du coût total de l'insécurité routière ; l’estimation du coût total s’élève ainsi à 104 Md€, soit 3,6 % du PIB.
 
@@ -2844,9 +2844,9 @@ Durant les années 2000, est apparue la notion de « route apaisée », dont la 
 
 La directive européenne 2019/1936 modifie la directive 2008/96/CE relative à la gestion de la sécurité des infrastructures routières. Elle impose sur le réseau routier principal, et non plus le seul réseau routier transeuropéen, la mise en œuvre de démarches de sécurité tout au long de la vie d’une infrastructure routière. Le décret 2021-1689 la transpose en droit français : il s’applique au réseau autoroutier et routier national (dont les routes transférées aux collectivités après la loi 3DS). La démarche SURE, en cours d’amélioration, doit intégrer les spécificités des usagers vulnérables et classer les sections dont les travaux doivent être priorisés en croisant l’analyse des accidents et celle des caractéristiques de conception de la route. L’entretien et l’exploitation
 
-La gestion du réseau routier s’exerce à différents niveaux. Les acteurs les plus récurrents sont l’État, les départements et les communes. La gestion décentralisée est parfois mutualisée au sein de regroupements de collectivités territoriales. Il arrive aussi que certains axes soient concédés à des sociétés privées. Pour garantir une route sûre, les gestionnaires de voirie mettent en place une politique d'exploitation et d’entretien :  l’exploitation concerne le quotidien : déneige-
+La gestion du réseau routier s’exerce à différents niveaux. Les acteurs les plus récurrents sont l’État, les départements et les communes. La gestion décentralisée est parfois mutualisée au sein de regroupements de collectivités territoriales. Il arrive aussi que certains axes soient concédés à des sociétés privées. Pour garantir une route sûre, les gestionnaires de voirie mettent en place une politique d'exploitation et d’entretien : − l’exploitation concerne le quotidien : déneige-
 
-###### ment, surveillance, balisage des chantiers pour la protection des usagers et des intervenants…  l’entretien courant comprend les activités cura- tives réalisées tout au long de l'année pour traiter des dégradations ponctuelles : fauchage, rebou-chage des nids de poule, balayage des voies…  l’entretien préventif (ou périodique) consiste à éviter la dégradation du patrimoine et à assurer les fonctions minimales de sécurité comme l’adhé-rence, la signalisation, la viabilité...
+###### ment, surveillance, balisage des chantiers pour la protection des usagers et des intervenants… − l’entretien courant comprend les activités cura- tives réalisées tout au long de l'année pour traiter des dégradations ponctuelles : fauchage, rebou-chage des nids de poule, balayage des voies… − l’entretien préventif (ou périodique) consiste à éviter la dégradation du patrimoine et à assurer les fonctions minimales de sécurité comme l’adhé-rence, la signalisation, la viabilité...
 
 [^1]: 1 Plan mondial pour la Décennie d’action pour la sécurité routière 2021-2030
 
@@ -2875,9 +2875,9 @@ Source : ONISR
 
 ###### État du schéma national des véloroutes en 2024
 
- Objectif : 25 900 km de réseau à fin 2030  Le réseau de véloroutes s’étend en 2024 sur 21 655 km
+− Objectif : 25 900 km de réseau à fin 2030 − Le réseau de véloroutes s’étend en 2024 sur 21 655 km
 
-(84 % de l’objectif), dont 46 % en site propre  En 2024, réalisation de 610 km de réseau supplémentaires, dont 24 % en site propre  59 itinéraires inscrits, dont 10 EuroVelo
+(84 % de l’objectif), dont 46 % en site propre − En 2024, réalisation de 610 km de réseau supplémentaires, dont 24 % en site propre − 59 itinéraires inscrits, dont 10 EuroVelo
 
 Source : https://www.velo-territoires.org/schemas-itineraires/schema-na-tional/ carte mise à jour le 27 mars 2025
 
@@ -2887,9 +2887,9 @@ Source : https://www.velo-territoires.org/schemas-itineraires/schema-na-tional/ 
 
 Après la période du « tout automobile », la plupart des agglomérations privilégient dorénavant le « partage de la voirie ». Il s’agit de remettre le piéton au centre du projet, tant en urbain qu’en péri-urbain, ainsi que le vélo, les transports publics, les livraisons et le co-voiturage pour certains déplacements.
 
-La démarche « code de la rue » lancée en 2006 a per-mis une évolution du code de la route (décret 2008-754) pour promouvoir la sécurité des usagers vulné-rables et l’usage des modes actifs. La loi d’orienta-tion sur les mobilités (LOM) de 2019 dispose que les plans de mobilité visent à garantir l’amélioration de la sécurité de tous les déplacements, par :  la hiérarchisation des voies : un traitement diffé- rencié entre grands axes où les modes actifs et modes motorisés sont séparés, et espaces mutua-lisés où la vitesse et les flux sont réduits ;  le déploiement des zones de circulation apaisée (zone 30, zone de rencontre, aire piétonne) pour construire la « ville des courtes distances » ; le dé-veloppement des « villes 30 », où le 30 km/h est la règle, le 50 km/h l’exception ;  la préservation des continuités piétonnes pour
+La démarche « code de la rue » lancée en 2006 a per-mis une évolution du code de la route (décret 2008-754) pour promouvoir la sécurité des usagers vulné-rables et l’usage des modes actifs. La loi d’orienta-tion sur les mobilités (LOM) de 2019 dispose que les plans de mobilité visent à garantir l’amélioration de la sécurité de tous les déplacements, par : − la hiérarchisation des voies : un traitement diffé- rencié entre grands axes où les modes actifs et modes motorisés sont séparés, et espaces mutua-lisés où la vitesse et les flux sont réduits ; − le déploiement des zones de circulation apaisée (zone 30, zone de rencontre, aire piétonne) pour construire la « ville des courtes distances » ; le dé-veloppement des « villes 30 », où le 30 km/h est la règle, le 50 km/h l’exception ; − la préservation des continuités piétonnes pour
 
-###### favoriser l’accès aux équipements structurants et commerces de proximité à pied ou à vélo ;  la diminution de l’offre de stationnement des véhicules motorisés pour donner plus d’espace aux modes doux, transports publics, terrasses...
+###### favoriser l’accès aux équipements structurants et commerces de proximité à pied ou à vélo ; − la diminution de l’offre de stationnement des véhicules motorisés pour donner plus d’espace aux modes doux, transports publics, terrasses...
 
 Pour améliorer la sécurité des déplacements à pied, les gestionnaires œuvrent à la suppression du stationne-ment des véhicules motorisés 5 m avant les passages piétons avec un objectif de conformité en 2026. En 2022, les feux à décompte de temps pour les piétons et les feux mixtes piétons vélo ont été intégrés à la réglementation. Le plan Vélo et Marche 2023-2027 lance le programme ID-Marche pour intensifier l’appui aux collectivités.
 
@@ -3371,9 +3371,9 @@ Source : ONISR. (2024, 29 octobre). Les familles de départements des ILSR. http
 
 Les familles de départements¹ permettent de com-parer les indicateurs d’un département à ceux de départements présentant des caractéristiques si-milaires.
 
-En 2024, les départements de montagne et les dé-partements ruraux ou peu denses représentent plus de 33% de la mortalité. Pour la période 2020-2024, la mortalité dans ces départements (familles 1 et 2) a des caractéristiques similaires :  un taux élevé de personnes tuées par million d’ha-
+En 2024, les départements de montagne et les dé-partements ruraux ou peu denses représentent plus de 33% de la mortalité. Pour la période 2020-2024, la mortalité dans ces départements (familles 1 et 2) a des caractéristiques similaires : − un taux élevé de personnes tuées par million d’ha-
 
-###### bitants tous âges confondus et pour les 18-24 ans, les 25-34 ans et les 65 ans et plus ;  une part importante de personnes tuées dans des accidents sans tiers : famille 1 à 49 % et famille 2 à 45 %.
+###### bitants tous âges confondus et pour les 18-24 ans, les 25-34 ans et les 65 ans et plus ; − une part importante de personnes tuées dans des accidents sans tiers : famille 1 à 49 % et famille 2 à 45 %.
 
 ###### Dans les départements méditerranéens, la morta-lité se distingue par une forte implication des 2RM (32 % des décès contre 22 % en France métropoli-taine) mais aussi avec des taux élevés chez les 18-24 ans (131 tués/Mhab) et 25-34 ans (79 tués/Mhab).
 
@@ -4392,7 +4392,7 @@ Nombre de tués sur le réseau géré par les départements selon le milieu et l
 
 En agglomération Hors agglomération
 
-###### En 2024, les RRDM ont connu le transfert de :  plusieurs tronçons gérés par des DIR à des départements³ (loi 3DS du 21 février 2022) ;  la gestion des routes départementales par l’EPI Yvelines-Hauts-de-Seine au SMO⁴ Seine-et-Yvelines Voirie, en capacité de gérer des voies communales depuis le 16 octobre 2024.
+###### En 2024, les RRDM ont connu le transfert de : − plusieurs tronçons gérés par des DIR à des départements³ (loi 3DS du 21 février 2022) ; − la gestion des routes départementales par l’EPI Yvelines-Hauts-de-Seine au SMO⁴ Seine-et-Yvelines Voirie, en capacité de gérer des voies communales depuis le 16 octobre 2024.
 
 #### Identification de la mortalité
 
@@ -4890,15 +4890,15 @@ Guadeloupe Martinique Guyane La Réunion Mayotte
 
 93 personnes sont décédées non respon-sables : 24 piétons, 4 cyclistes, 11 usagers de 2RM (dont 3 passagers), 37 occupants de VT (dont 31 passagers), 4 passagers de VU, PL, ou TC.
 
-Les Outre-mer habités comprennent :  les départements et régions d’Outre-mer (DROM) : Guadeloupe, Martinique, Guyane, La Réunion et Mayotte ;
+Les Outre-mer habités comprennent : − les départements et régions d’Outre-mer (DROM) : Guadeloupe, Martinique, Guyane, La Réunion et Mayotte ;
 
-######  les collectivités d’Outre-mer (COM) : Saint-Bar- thélemy, Saint-Martin, Saint-Pierre-et-Miquelon, la Polynésie française, les îles Wallis-et-Futuna ;
+###### − les collectivités d’Outre-mer (COM) : Saint-Bar- thélemy, Saint-Martin, Saint-Pierre-et-Miquelon, la Polynésie française, les îles Wallis-et-Futuna ;
 
-######  la Nouvelle-Calédonie (NC).
+###### − la Nouvelle-Calédonie (NC).
 
 ###### En 2024, le bilan de l’accidentalité en Outre-mer, qui représente 4 % de la population française, est de :
 
-######  3 344 accidents corporels enregistrés par les forces de l’ordre ;  239 personnes tuées (198 hommes, 41 femmes), soit 7 % de la mortalité routière en France ;  4 300 blessés (en hausse de + 2 % par rapport à 2023 et + 17 % par rapport à 2019).
+###### − 3 344 accidents corporels enregistrés par les forces de l’ordre ; − 239 personnes tuées (198 hommes, 41 femmes), soit 7 % de la mortalité routière en France ; − 4 300 blessés (en hausse de + 2 % par rapport à 2023 et + 17 % par rapport à 2019).
 
 La mortalité en Outre-mer augmente de + 3 % entre 2023 et 2024 : + 19 % dans les DROM et - 18 % dans les COM-NC. En France métropolitaine, elle évolue de + 0,8 %.
 
@@ -4908,17 +4908,17 @@ Les gouvernements propres des COM (hors Saint-Pierre-et-Miquelon) et de la Nouve
 
 ###### Le bilan pour l’année 2024 des cinq DROM, qui regrou-pent 3 % de la population française, est le suivant :
 
-######  2 851 accidents corporels enregistrés ;  160 personnes tuées (135 hommes, 25 femmes) ;
+###### − 2 851 accidents corporels enregistrés ; − 160 personnes tuées (135 hommes, 25 femmes) ;
 
-######  3 672 personnes blessées.
+###### − 3 672 personnes blessées.
 
 Entre 2023 et 2024 le nombre d’accidents dans les DROM est en hausse de + 4 %. On observe une hausse plus importante pour la mortalité (160 tués en 2024 contre 135 tués en 2023, soit + 19 %). Cependant, ces données agrégées masquent des disparités entre DROM : hausse sensible en Guadeloupe (+ 14 tués) et à La Réunion (+ 10 tués), mais stabilité en Guyane et en Martinique.
 
 #### Accidentalité dans les COM et en NC
 
-En 2024, le bilan des 5 COM et de la Nouvelle-Calé-donie, qui représentent ensemble 1 % de la popula-tion française, est le suivant :  493 accidents corporels enregistrés ;
+En 2024, le bilan des 5 COM et de la Nouvelle-Calé-donie, qui représentent ensemble 1 % de la popula-tion française, est le suivant : − 493 accidents corporels enregistrés ;
 
- 79 personnes tuées (63 hommes, 16 femmes) ;  628 blessés. Entre 2023 et 2024, le nombre de tués dans les COM et en NC diminue (- 17 tués, soit - 18 %) alors que le nombre d’accidents augmente (+ 12 %) : en particu-lier, on enregistre une baisse sensible de la mortalité en Nouvelle-Calédonie (- 18 tués) alors que sur ce territoire les routes ont été bloquées une partie de l’année.
+− 79 personnes tuées (63 hommes, 16 femmes) ; − 628 blessés. Entre 2023 et 2024, le nombre de tués dans les COM et en NC diminue (- 17 tués, soit - 18 %) alors que le nombre d’accidents augmente (+ 12 %) : en particu-lier, on enregistre une baisse sensible de la mortalité en Nouvelle-Calédonie (- 18 tués) alors que sur ce territoire les routes ont été bloquées une partie de l’année.
 
 <!-- p. 67 -->
 <!-- entete-page: 65 -->
@@ -5522,9 +5522,9 @@ En agglomération Route hors agglomération Autoroute
 
 En Outre-mer, les usagers vulnérables (piétons, cyclistes et usagers de deux-roues motorisés) repré-sentent 57 % de la mortalité routière sur la période 2022-2024. Cette proportion est plus forte qu’en France métropolitaine où elle est de 45 % sur la même période. Elle est particulièrement élevée en Martinique (76 %), en Polynésie française (75 %), à Mayotte (74 %), et à La Réunion (65 %). A contrario, cette proportion est plus faible en Nouvelle-Calédonie où elle est de 23 %.
 
-###### On observe quelques spécificités territoriales :  les piétons représentent 24 % des tués à La Réu- nion ;  les cyclomotoristes, 26 % des tués en Polynésie française et 23 % des tués en Guyane ;
+###### On observe quelques spécificités territoriales : − les piétons représentent 24 % des tués à La Réu- nion ; − les cyclomotoristes, 26 % des tués en Polynésie française et 23 % des tués en Guyane ;
 
-######  les motocyclistes, 51 % des tués en Martinique.
+###### − les motocyclistes, 51 % des tués en Martinique.
 
 ###### Contrairement à la France métropolitaine, la part des 2RM tués (45 %) est supérieure à celle en VT (32 %) chez les 25-34 ans en Outre-mer.
 
@@ -6394,7 +6394,7 @@ Sans tiers
 Total Autres
 
 <!-- tableau id=p076-t669 pages=76 -->
-
+∅
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6718,7 +6718,7 @@ Tués
 
 Sans tiers
 
-
+∅
 
 <!-- tableau id=p078-t663 pages=78 -->
 Total Autres
@@ -7896,7 +7896,7 @@ En 2024, le nombre de personnes tuées ramené à la population de la tranche d�
 
 Les seniors sont plus souvent tués en agglomé-ration que les moins de 65 ans : 43 % des per-sonnes tuées de 65 ans et plus le sont en agglomé-ration (36 % pour les 65-74 ans, 46 % pour les 75-84 ans et 51 % pour les 85 ans et plus), contre 28 % pour les moins de 65 ans. Cet écart est avant tout lié au mode piéton, surreprésenté parmi les modes dans la mortalité des seniors (25 %).
 
-###### Les écarts observés entre les seniors et les moins de 65 ans varient selon les modes de déplacement :  les automobilistes seniors tués le sont dans 77 % des cas hors agglomération (autoroutes com-prises), contre 82 % pour les moins de 65 ans ;  a contrario, les piétons seniors tués le sont 9 fois sur 10 en agglomération (84 % des 65-74 ans et 93 % des 75 ans et plus), contre la moitié pour les piétons de moins de 65 ans.
+###### Les écarts observés entre les seniors et les moins de 65 ans varient selon les modes de déplacement : − les automobilistes seniors tués le sont dans 77 % des cas hors agglomération (autoroutes com-prises), contre 82 % pour les moins de 65 ans ; − a contrario, les piétons seniors tués le sont 9 fois sur 10 en agglomération (84 % des 65-74 ans et 93 % des 75 ans et plus), contre la moitié pour les piétons de moins de 65 ans.
 
 #### Selon le mode de déplacement
 
@@ -8348,13 +8348,13 @@ Lors de trajets domicile-travail Lors de trajets professionnels
 
 En 2024, on estime que 1 349 personnes ont été tuées dans un accident impliquant une personne en trajet lié au travail, dont 549 personnes qui effec-tuaient un déplacement lié au travail :
 
-######  74 % (407) lors d’un trajet « domicile-travail » ;  26 % (142) lors d’un trajet « professionnel »
+###### − 74 % (407) lors d’un trajet « domicile-travail » ; − 26 % (142) lors d’un trajet « professionnel »
 
 (réalisé dans l’exercice d’une mission professionnelle).
 
 ###### Ces estimations sont calculées en extrapolant à l’en-semble de la mortalité routière (3 193 tués) les parts cal-culées avec motifs de trajet connus :
 
-######  42 % des décès lorsque tous les motifs de trajet sont connus le sont dans un accident impliquant une personne en trajet lié au travail ;  la part que représentent les tués en trajet lié au tra- vail parmi ceux dont on connaît le motif de dépla-cement est de 17 %.
+###### − 42 % des décès lorsque tous les motifs de trajet sont connus le sont dans un accident impliquant une personne en trajet lié au travail ; − la part que représentent les tués en trajet lié au tra- vail parmi ceux dont on connaît le motif de dépla-cement est de 17 %.
 
 Le nombre de décès en trajet professionnel baisse par rapport aux trois années précédentes, alors que le nombre de décès en trajet domicile-travail augmente par rapport à 2023. Il reste inférieur à 2022.
 
@@ -8896,7 +8896,7 @@ Dans une collision avec
 
 tiers
 
-
+∅
 
 Tués
 
@@ -11463,17 +11463,17 @@ En 2024, les PL étrangers réalisent 30 % des par-cours PL en France et constit
 
 #### Les victimes usagers du PL
 
-Sur les 30 usagers de PL tués en 2024 :  25 sont conducteurs et 5 sont passagers ;  21 sont tués dans des accidents sans tiers ;  11 sont tués sur autoroute, 15 sur route hors agglo-
+Sur les 30 usagers de PL tués en 2024 : − 25 sont conducteurs et 5 sont passagers ; − 21 sont tués dans des accidents sans tiers ; − 11 sont tués sur autoroute, 15 sur route hors agglo-
 
-###### mération et 4 en agglomération ;  12 ont plus de 55 ans, soit 40 %, ce qui est compa-
+###### mération et 4 en agglomération ; − 12 ont plus de 55 ans, soit 40 %, ce qui est compa-
 
 rable à ce qui est observé chez les VU et les VT (respectivement 40 % et 41 %). Pour la période 2020-2024, plus de la moitié des pas-sagers tués ne portent pas la ceinture, contre 27 % des conducteurs.
 
 #### Les victimes en-dehors du PL
 
-369 personnes tuées dans les accidents impliquant un PL ne sont pas des usagers de PL (soit 92 % des tués dans les accidents PL).  les parts d’automobilistes tués dans les accidents
+369 personnes tuées dans les accidents impliquant un PL ne sont pas des usagers de PL (soit 92 % des tués dans les accidents PL). − les parts d’automobilistes tués dans les accidents
 
-###### avec PL et dans ceux sans PL sont proches (res-pectivement : 49 % et 47 %) ;  la part des piétons tués avec PL (17 %) est supé- rieure à celle des accidents sans PL (14 %) ;  la part de motocyclistes tués dans les accidents avec PL (8 %) est plus faible que dans les acci-dents sans PL (20 %) ;  la part des cyclistes tués dans les accidents avec PL (7 %) est identique à celle dans les accidents sans PL.
+###### avec PL et dans ceux sans PL sont proches (res-pectivement : 49 % et 47 %) ; − la part des piétons tués avec PL (17 %) est supé- rieure à celle des accidents sans PL (14 %) ; − la part de motocyclistes tués dans les accidents avec PL (8 %) est plus faible que dans les acci-dents sans PL (20 %) ; − la part des cyclistes tués dans les accidents avec PL (7 %) est identique à celle dans les accidents sans PL.
 
 [^1]: 1 Les comptes des transports en 2024, CGDD/SDES 2025, 2024 prov.
 
@@ -11594,9 +11594,9 @@ En agglomération Hors agglomération Autoroute
 
 #### Selon le milieu routier
 
-###### Les accidents impliquant un PL contribuent pour :  40 % de la mortalité générale sur autoroute (96) ;  12 % de la mortalité générale hors agglomération
+###### Les accidents impliquant un PL contribuent pour : − 40 % de la mortalité générale sur autoroute (96) ; − 12 % de la mortalité générale hors agglomération
 
-###### (231) ;  7 % de la mortalité générale en agglomération (72).
+###### (231) ; − 7 % de la mortalité générale en agglomération (72).
 
 ###### 24 % des tués dans les accidents impliquant un PL le sont sur autoroute, une part beaucoup plus impor-tante que pour les accidents sans PL (5 %).
 
@@ -11612,7 +11612,7 @@ Le pic d’accidents mortels impliquant un PL a lieu entre 8 h et 10 h en agglom
 
 #### Selon la catégorie de PL
 
-Parmi les différents types de PL impliqués dans les accidents mortels, trois sont majoritaires :  les PL avec remorque (occasionnant 183 décès) ;  les PL de plus de 7,5 t sans remorque (106) ;  les tracteurs routiers avec semi-remorque (100).
+Parmi les différents types de PL impliqués dans les accidents mortels, trois sont majoritaires : − les PL avec remorque (occasionnant 183 décès) ; − les PL de plus de 7,5 t sans remorque (106) ; − les tracteurs routiers avec semi-remorque (100).
 
 #### Facteurs d’accidents mortels
 
@@ -11696,7 +11696,7 @@ Pour 1 usager d’autocar tué, on compte 5 tués à l’extérieur des autocars
 
 #### Les victimes
 
-###### Entre 2020 et 2024**, parmi les 123 personnes tuées dans un accident d’autocar :  70 % des tués circulent avec un autre véhicule que l’autocar (soit 86 personnes tuées dont 21 usagers vulnérables à vélo ou 2RM) ;  25 tués sont des piétons (16 femmes et 11 seniors de 65 ans ou plus) ;  12 tués sont des occupants de l’autocar.
+###### Entre 2020 et 2024**, parmi les 123 personnes tuées dans un accident d’autocar : − 70 % des tués circulent avec un autre véhicule que l’autocar (soit 86 personnes tuées dont 21 usagers vulnérables à vélo ou 2RM) ; − 25 tués sont des piétons (16 femmes et 11 seniors de 65 ans ou plus) ; − 12 tués sont des occupants de l’autocar.
 
 ###### Parmi les usagers de l’autocar tués, 8 sont conduc-teurs (dont une femme) et 4 passagères (toutes sont des femmes).
 
@@ -11787,9 +11787,9 @@ En 2024, 664 accidents corporels ont impliqué un autobus1 (0,5 % de l’ensembl
 
 #### Les victimes
 
-###### Entre 2020 et 2024**, parmi les 97 personnes tuées dans un accident d’autobus :  la moitié des tués sont des piétons (28 sont des hommes ; 24 sont des seniors de plus de 65 ans dont 14 femmes et 10 hommes);  42 tués circulent avec un autre véhicule que l’auto-
+###### Entre 2020 et 2024**, parmi les 97 personnes tuées dans un accident d’autobus : − la moitié des tués sont des piétons (28 sont des hommes ; 24 sont des seniors de plus de 65 ans dont 14 femmes et 10 hommes); − 42 tués circulent avec un autre véhicule que l’auto-
 
-bus (dont 9 personnes décédées en engin de dé-placement personnel motorisé et 13 autres usagers vulnérables à vélo ou 2RM) ;  8 tués étaient des occupants de l’autobus.
+bus (dont 9 personnes décédées en engin de dé-placement personnel motorisé et 13 autres usagers vulnérables à vélo ou 2RM) ; − 8 tués étaient des occupants de l’autobus.
 
 ###### Parmi les usagers de l’autobus tués, 2 hommes sont conducteurs et 6 tués sont passagers (4 femmes et 2 hommes).
 
@@ -11877,9 +11877,9 @@ PL+VU
 
 En 2024, les BAAC font état de 31 accidents impliquant un train. Ils sont particulièrement graves puisque parmi eux, 19 ont été mortels (soit 61 %), alors que parmi l’ensemble des accidents seuls 6 % sont mortels.
 
-###### Les 19 décès de l’année 2024 se déclinent ainsi :  12 piétons, dont 11 en agglomération et 5 entre
+###### Les 19 décès de l’année 2024 se déclinent ainsi : − 12 piétons, dont 11 en agglomération et 5 entre
 
-###### 18 h et 23 h ;  7 hommes conducteurs de VT dont 4 en agglomération.
+###### 18 h et 23 h ; − 7 hommes conducteurs de VT dont 4 en agglomération.
 
 #### Selon le mode et l’âge
 
@@ -12179,7 +12179,7 @@ La part de poids lourds parmi les 1 875 véhicules étrangers impliqués dans un
 
 #### Selon le pays d’origine
 
-###### En 2024, la moitié des véhicules étrangers impliqués sont immatriculés dans quatre pays :  l’Allemagne et la Belgique représentent 17 % chacun des véhicules de tourisme ;  l’Espagne représente 25 % des poids lourds ;  la Pologne représente 18 % des poids lourds et 17 % des véhicules utilitaires.
+###### En 2024, la moitié des véhicules étrangers impliqués sont immatriculés dans quatre pays : − l’Allemagne et la Belgique représentent 17 % chacun des véhicules de tourisme ; − l’Espagne représente 25 % des poids lourds ; − la Pologne représente 18 % des poids lourds et 17 % des véhicules utilitaires.
 
 ###### La moitié des motocyclettes immatriculées à l’étran-ger dans des accidents proviennent d’Allemagne, de Suisse et d’Italie.
 
@@ -12509,7 +12509,7 @@ En France, l’étude FLAM sur les facteurs déclenchants des accidents mortels 
 
 ###### Vitesses moyennes pratiquées par les véhicules selon le réseau, le type et la période, France métropolitaine, 2024
 
-Les KPIs (Key Performance Indicators) sont des indi-cateurs chiffrés permettant d’évaluer de façon objec-tive la performance d’un système de sécurité routière à l’échelle d’un territoire. Ils font partie intégrante de l'approche « Système sûr » de la sécurité routière. Dans le cadre du projet Trendline porté par la Com-mission européenne et coordonné par l’institut SWOV pour la période 2022-2025, 3 KPIs parmi les 8 sui-vants sont demandés à chacun des 25 pays euro-péens participants1 :  vitesse ;  ceinture de sécurité ;  équipement de protection pour les deux-roues ;  alcool ;  distraction (utilisation du téléphone en conduite) ;  sécurité du véhicule ;  qualité de l’infrastructure ;  délai de prise en charge post-accident.
+Les KPIs (Key Performance Indicators) sont des indi-cateurs chiffrés permettant d’évaluer de façon objec-tive la performance d’un système de sécurité routière à l’échelle d’un territoire. Ils font partie intégrante de l'approche « Système sûr » de la sécurité routière. Dans le cadre du projet Trendline porté par la Com-mission européenne et coordonné par l’institut SWOV pour la période 2022-2025, 3 KPIs parmi les 8 sui-vants sont demandés à chacun des 25 pays euro-péens participants1 : − vitesse ; − ceinture de sécurité ; − équipement de protection pour les deux-roues ; − alcool ; − distraction (utilisation du téléphone en conduite) ; − sécurité du véhicule ; − qualité de l’infrastructure ; − délai de prise en charge post-accident.
 
 <!-- tableau id=p125-t096 pages=125 -->
 |  | VT | VT | VT | PL | PL | PL |
@@ -13326,11 +13326,11 @@ Lecture : 16,2% des adultes ont déclaré avoir eu une *alcoolisation ponctuelle
 
 Les Français de plus de 15 ans ont consommé en 2019 en moyenne 11,3 litres d’alcool pur par personne (18,0 L pour les hommes, 5,1 L pour les femmes) ; la France est le 16e pays le plus consommateur au Monde. Les Italiens ont consommé 8 L (hommes 12,7 L / femmes 3,5 L). Source : OMS « Statistiques mondiales de la santé 2022 ».
 
-En 2024, 81 % des accidents corporels du fichier BAAC (74 % pour les mortels) disposent de l’information alcool. Les analyses sont donc réalisées sur les accidents où l’alcoolémie est connue, en distinguant :  les accidents avec alcool : au moins un conducteur impliqué a une alcoolémie illégale ;  les accidents sans alcool : tous les conducteurs ont une alcoolémie renseignée et légale ;  les accidents avec alcoolémie inconnue : aucun
+En 2024, 81 % des accidents corporels du fichier BAAC (74 % pour les mortels) disposent de l’information alcool. Les analyses sont donc réalisées sur les accidents où l’alcoolémie est connue, en distinguant : − les accidents avec alcool : au moins un conducteur impliqué a une alcoolémie illégale ; − les accidents sans alcool : tous les conducteurs ont une alcoolémie renseignée et légale ; − les accidents avec alcoolémie inconnue : aucun
 
 conducteur impliqué n’a une alcoolémie illégale, mais au moins un conducteur à l’alcoolémie non connue.
 
-Le risque d’être responsable d’un accident mortel est multiplié en moyenne par 18 chez les conduc-teurs alcoolisés, avec un effet-dose marqué. Selon les résultats de ActuSAM1, le risque est multiplié :  par 6,4 entre 0,5 et 0,8 g/l,  par 8,3 entre 0,8 et 1,2 g/l,  par 24,4 entre 1,2 et 2 g/l,  jusqu'à 44,4 au-delà de 2 g/l.
+Le risque d’être responsable d’un accident mortel est multiplié en moyenne par 18 chez les conduc-teurs alcoolisés, avec un effet-dose marqué. Selon les résultats de ActuSAM1, le risque est multiplié : − par 6,4 entre 0,5 et 0,8 g/l, − par 8,3 entre 0,8 et 1,2 g/l, − par 24,4 entre 1,2 et 2 g/l, − jusqu'à 44,4 au-delà de 2 g/l.
 
 En 2024, 684 usagers ont été tués dans un accident avec alcool2 (dont 479 conducteurs alcoolisés : 451 hommes et 28 femmes). Ces usagers représentent 29 % des tués dans les accidents avec alcool connu. En extrapolant ce pourcentage sur l’ensemble des ac-cidents, on estime que 922 individus (dont 678 con-ducteurs alcoolisés) ont été tués en 2024 dans un accident avec alcool (1 052 individus en 2019).
 
@@ -13338,9 +13338,9 @@ Chez les présumés responsables d’accidents mortels (PR), l’alcool est un f
 
 #### Conduite sous influence
 
-886 personnes ont été tuées dans un accident impli-quant au moins un conducteur sous l'emprise d'une substance psychoactive (alcool ou stupéfiants), soit 39 % des personnes tuées dans un accident avec alcool ou stupéfiants connus. En extrapolant ce pour-centage sur l’ensemble des accidents, il est estimé que 1 243 personnes ont été tuées en 2024 dans un accident impliquant au moins un conducteur sous l’influence de substances (dont 866 étaient le conducteur sous influence), contre 1 442 en 2019 :  50 % des conducteurs impliqués (avec alcool et
+886 personnes ont été tuées dans un accident impli-quant au moins un conducteur sous l'emprise d'une substance psychoactive (alcool ou stupéfiants), soit 39 % des personnes tuées dans un accident avec alcool ou stupéfiants connus. En extrapolant ce pour-centage sur l’ensemble des accidents, il est estimé que 1 243 personnes ont été tuées en 2024 dans un accident impliquant au moins un conducteur sous l’influence de substances (dont 866 étaient le conducteur sous influence), contre 1 442 en 2019 : − 50 % des conducteurs impliqués (avec alcool et
 
-###### stupéfiants connus) sont uniquement alcoolisés ;  23 % sont sous l’emprise seule de stupéfiants ;  27 % cumulent les deux.
+###### stupéfiants connus) sont uniquement alcoolisés ; − 23 % sont sous l’emprise seule de stupéfiants ; − 27 % cumulent les deux.
 
 Selon l’âge, la part de l’alcool seul varie de 41 % pour les 25-34 ans à 69 % pour les 55-64 ans. À l’inverse, la part des conducteurs cumulant les deux passe de 39 % pour les 25-34 ans à 14 % pour les 55-64 ans.
 
@@ -13458,9 +13458,9 @@ Lecture : parmi les conducteurs motocyclistes de 25 à 34 ans impli-qués dans u
 
 Dans les accidents mortels, 17 % de l’ensemble des conducteurs contrôlés est alcoolisé (20 % des conducteurs hommes et 6 % des conductrices). Ce pourcentage varie selon le mode de déplacement : il est de 29 % pour les cyclomotoristes et nul pour les conducteurs de PL ou de TC.
 
-###### Les conducteurs alcoolisés sont :  à 67 % des conducteurs de VT, à 17 % des motocyclistes et à 8 % des conducteurs de VU,  à 94 % des hommes,  à 26 % âgés de 25 à 34 ans, à 23 % âgés de 18 à
+###### Les conducteurs alcoolisés sont : − à 67 % des conducteurs de VT, à 17 % des motocyclistes et à 8 % des conducteurs de VU, − à 94 % des hommes, − à 26 % âgés de 25 à 34 ans, à 23 % âgés de 18 à
 
-###### 24 ans et à 21 % âgés de 35 à 44 ans,  à 28 % des ouvriers et à 26 % des professions in- termédiaires et employés. Parmi les 25-34 ans, un quart des conducteurs contrô-lés dans les accidents mortels sont alcoolisés.
+###### 24 ans et à 21 % âgés de 35 à 44 ans, − à 28 % des ouvriers et à 26 % des professions in- termédiaires et employés. Parmi les 25-34 ans, un quart des conducteurs contrô-lés dans les accidents mortels sont alcoolisés.
 
 ###### Dans les accidents mortels, 58 % des conducteurs alcoolisés ont un taux supérieur ou égal à 1,5 g/L.
 
@@ -13544,7 +13544,7 @@ Chez les présumés responsables d’accidents mortels (PR), le facteur stupéfi
 
 Parmi les 415 conducteurs positifs aux stupéfiants impliqués dans un accident mortel en 2024, 218 pré-sentent également une alcoolémie illégale (53 %). Ce ratio est de 57 % pour les motocyclistes, 56 % pour les automobilistes et 46 % pour les cyclomotoristes.
 
-Dans les accidents mortels, la part de conducteurs alcoolisés parmi ceux positifs aux stupéfiants est de :  64 % pour les conducteurs âgés de 25 à 34 ans ;  59 % pour les conducteurs âgés de 45 à 54 ans ;  49 % pour les conducteurs âgés de 18 à 24 ans.
+Dans les accidents mortels, la part de conducteurs alcoolisés parmi ceux positifs aux stupéfiants est de : − 64 % pour les conducteurs âgés de 25 à 34 ans ; − 59 % pour les conducteurs âgés de 45 à 54 ans ; − 49 % pour les conducteurs âgés de 18 à 24 ans.
 
 ###### Parmi les conducteurs alcoolisés impliqués dans les accidents mortels avec résultat stupéfiants connu, un tiers sont aussi positifs à au moins un stupéfiant.
 
@@ -13656,7 +13656,7 @@ Rouge, bleu : signalent respectivement une hausse ou une baisse statistiquement 
 
 Dans les accidents mortels, 11 % des conducteurs contrôlés sont positifs aux stupéfiants (13 % en 2019). Cette proportion varie selon le sexe (13 % des conducteurs hommes et 5 % des conductrices) et selon le mode de transport : elle est de 31 % pour les cyclomotoristes, 17 % pour les motocyclistes, 12 % pour les automobilistes.
 
-###### Les conducteurs contrôlés positifs aux stupéfiants dans les accidents mortels sont :  à 61 % des conducteurs de véhicule de tourisme et à 19 % des conducteurs de motocyclette ;  à 92 % des hommes ;  à 31 % âgés de 25 à 34 ans, à 24 % de 18 à 24 ans et à 23 % de 35 à 44 ans.
+###### Les conducteurs contrôlés positifs aux stupéfiants dans les accidents mortels sont : − à 61 % des conducteurs de véhicule de tourisme et à 19 % des conducteurs de motocyclette ; − à 92 % des hommes ; − à 31 % âgés de 25 à 34 ans, à 24 % de 18 à 24 ans et à 23 % de 35 à 44 ans.
 
 Parmi les 25-34 ans, 19 % des conducteurs contrôlés dans les accidents mortels sont positifs. Cette proportion est de 16 % pour les 18-24 ans et les 35-44 ans puis baisse fortement à partir de 45 ans (7 % pour les 45-64 ans).
 
@@ -14122,11 +14122,11 @@ PL VU VT
 
 Le port de la ceinture reste un enjeu important. En 2024, 328 personnes tuées dans des véhicules de tourisme (VT), véhicules utilitaires (VU), poids lourds (PL), autocars ou voiturettes ne portaient pas leur ceinture, soit 22 % des personnes tuées pour les-quelles le port de la ceinture est renseigné. Entre 2022 et 2024, ce taux est de 22 % pour les usagers de VT, 32 % pour les VU et 30 % les PL.
 
-###### Le défaut de port de la ceinture, parmi les cas où ce-lui-ci est renseigné, est particulièrement élevé :  chez les conducteurs alcoolisés : 36 % des con- ducteurs tués, contre 13 % quand le conducteur n’est pas alcoolisé ;  chez les usagers tués de nuit : 30 %, contre 16 % de jour ;  chez les passagers de VT tués : 38 % chez les
+###### Le défaut de port de la ceinture, parmi les cas où ce-lui-ci est renseigné, est particulièrement élevé : − chez les conducteurs alcoolisés : 36 % des con- ducteurs tués, contre 13 % quand le conducteur n’est pas alcoolisé ; − chez les usagers tués de nuit : 30 %, contre 16 % de jour ; − chez les passagers de VT tués : 38 % chez les
 
-###### 18-24 ans et 37 % chez les 25-34 ans ;  chez les jeunes de 14 à 17 ans tués dans les VT :
+###### 18-24 ans et 37 % chez les 25-34 ans ; − chez les jeunes de 14 à 17 ans tués dans les VT :
 
-###### 41% contre 27 % en moyenne ;  chez les enfants de moins de 14 ans tués pas- sagers dans les VT : 18 % n’étaient pas attachés.
+###### 41% contre 27 % en moyenne ; − chez les enfants de moins de 14 ans tués pas- sagers dans les VT : 18 % n’étaient pas attachés.
 
 Dans les accidents mortels de la période 2022-2024, pour les conducteurs de VT tués et dont le port est connu, le taux de non ceinturés est de 20 % sur les autoroutes, de 18 % sur les routes hors aggloméra-tion et de 25 % en agglomération. Dans les VT dont le conducteur est alcoolisé, le taux de non port est de 36 % pour les conducteurs, et il est de 46 % pour les passagers.
 
@@ -15729,11 +15729,11 @@ Dans les accidents mortels, les VT électriques sont sur-représentés sur autor
 
 #### Les conducteurs de VT électriques
 
-###### Les conducteurs accidentés de VT électriques sont dif-férents des conducteurs de VT thermiques, ils sont :  Plus âgés (8 % de 18-24 ans et 48 % de 35-54 ans contre resp. 19 % et 32 % pour les VT thermiques) ;  Plus souvent sur un trajet lié au travail (43 % contre
+###### Les conducteurs accidentés de VT électriques sont dif-férents des conducteurs de VT thermiques, ils sont : − Plus âgés (8 % de 18-24 ans et 48 % de 35-54 ans contre resp. 19 % et 32 % pour les VT thermiques) ; − Plus souvent sur un trajet lié au travail (43 % contre
 
-29 % des conducteurs de VT thermiques). Le VT électrique appartient plus souvent à l’entreprise (17 % pour 6 % des VT thermiques) ;  La conduite des VT électriques accidentés ne pré-
+29 % des conducteurs de VT thermiques). Le VT électrique appartient plus souvent à l’entreprise (17 % pour 6 % des VT thermiques) ; − La conduite des VT électriques accidentés ne pré-
 
-###### sente pas de spécificité homme/femme ;  Quand ils sont présumés responsables, ils sont moins alcoolisés ou sous stupéfiants (7 % et 1 % contre resp. 14 % et 6 % des VT thermiques).
+###### sente pas de spécificité homme/femme ; − Quand ils sont présumés responsables, ils sont moins alcoolisés ou sous stupéfiants (7 % et 1 % contre resp. 14 % et 6 % des VT thermiques).
 
 #### Selon le type de collision
 
@@ -16068,7 +16068,7 @@ Le week-end de Pâques 2024 (3 jours) enregistre 19 personnes tuées, un niveau 
 
 #### Accidents les plus graves en 2024
 
-Sur les 3 011 accidents mortels survenus en 2024 :  1 accident compte 7 personnes tuées ;  1 accident compte 5 personnes tuées ;  8 accidents comptent 4 personnes tuées ;  18 accidents (1 %) comptent 3 personnes tuées ;  118 accidents (4 %) comptent 2 personnes tuées ;  2 871 accidents (95 %) avec 1 personne tuée.
+Sur les 3 011 accidents mortels survenus en 2024 : − 1 accident compte 7 personnes tuées ; − 1 accident compte 5 personnes tuées ; − 8 accidents comptent 4 personnes tuées ; − 18 accidents (1 %) comptent 3 personnes tuées ; − 118 accidents (4 %) comptent 2 personnes tuées ; − 2 871 accidents (95 %) avec 1 personne tuée.
 
 <!-- p. 157 -->
 <!-- entete-page: 155 -->
@@ -16243,7 +16243,7 @@ Sans tiers
 Total Autres
 
 <!-- tableau id=p158-t617 pages=158 -->
-
+∅
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16526,7 +16526,7 @@ Sans tiers
 Total Autres
 
 <!-- tableau id=p160-t615 pages=160 -->
-
+∅
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16821,7 +16821,7 @@ Tués
 
 10,5
 
-Sans tiers 
+Sans tiers ∅
 
 <!-- tableau id=p162-t629 pages=162 -->
 Total Autres
@@ -16983,11 +16983,11 @@ La majorité des victimes tuées le sont de jour (61 %), mais beaucoup d’usage
 
 Sur la période 2022-2024, 109 défaillances propres au véhicule ont été relevées dans les accidents mor-tels dont 15 défectuosités mécaniques, 34 pneus usés, 47 problèmes d’éclairage et 7 de chargement. Les facteurs humains
 
-En agglomération, on compte 1 060 présumés res-ponsables (dont 583 tués), dont 48 % sont des con-ducteurs de VT et 14 % des conducteurs de VU, PL ou TC. Par ailleurs, on dénombre 444 tués non PR, parmi eux 54 % sont des piétons et 13 % des passa-gers de VT. En agglomération, on note ces principaux facteurs :  la vitesse avec 25 % tous véhicules confondus, fac-
+En agglomération, on compte 1 060 présumés res-ponsables (dont 583 tués), dont 48 % sont des con-ducteurs de VT et 14 % des conducteurs de VU, PL ou TC. Par ailleurs, on dénombre 444 tués non PR, parmi eux 54 % sont des piétons et 13 % des passa-gers de VT. En agglomération, on note ces principaux facteurs : − la vitesse avec 25 % tous véhicules confondus, fac-
 
-###### teur qui s’élève à 56 % pour les motos lourdes ;  l’alcool avec 20 % tous usagers confondus, atteint
+###### teur qui s’élève à 56 % pour les motos lourdes ; − l’alcool avec 20 % tous usagers confondus, atteint
 
-###### 37 % pour les cyclos ;  la conduite sous stupéfiants est plus élevée chez les usagers de deux-roues motorisés (31 %) que pour la moyenne des usagers (11 %) ;  l’inattention est présente dans 36 % des accidents avec véhicules utilitaires ou lourds (VU, PL, TC).
+###### 37 % pour les cyclos ; − la conduite sous stupéfiants est plus élevée chez les usagers de deux-roues motorisés (31 %) que pour la moyenne des usagers (11 %) ; − l’inattention est présente dans 36 % des accidents avec véhicules utilitaires ou lourds (VU, PL, TC).
 
 Les trois principaux facteurs chez les piétons sont l’inattention (43 %), le non-respect des règles de prio-rité (23 %) et l’alcool (17 %). La vitesse est le premier facteur à moto lourde (56 %) ainsi qu’en VT (27 %).
 
@@ -17005,7 +17005,7 @@ Enfin, les malaises touchent fortement les popula-tions les plus âgées. Prése
 
 ###### Les axes prioritaires de recherche 2023 – 2027 sont :
 
- Les facteurs d'accidents  Les usagers de la route (les personnes en sur-risque d'être victimes ou d'être responsables d'accidents de la route ; la santé des conducteurs et des autres usagers de la route)  Les victimes (les blessés graves, les usagers vulnérables, l’onde de choc)  L'éducation et la formation tout au long de la vie  Les évolutions du véhicule (le véhicule à délégation de conduite partielle ou totale, les dis-positifs d'aide à la conduite, mobilité douce et véhicules innovants, les 2-3-4 roues motorisés)  Les spécificités territoriales https://www.onisr.securite-routiere.gouv.fr/politique-de-securite-routiere/historique-des-projets-retenus
+• Les facteurs d'accidents • Les usagers de la route (les personnes en sur-risque d'être victimes ou d'être responsables d'accidents de la route ; la santé des conducteurs et des autres usagers de la route) • Les victimes (les blessés graves, les usagers vulnérables, l’onde de choc) • L'éducation et la formation tout au long de la vie • Les évolutions du véhicule (le véhicule à délégation de conduite partielle ou totale, les dis-positifs d'aide à la conduite, mobilité douce et véhicules innovants, les 2-3-4 roues motorisés) • Les spécificités territoriales https://www.onisr.securite-routiere.gouv.fr/politique-de-securite-routiere/historique-des-projets-retenus
 
 <!-- p. 165 -->
 
@@ -17134,9 +17134,9 @@ Améliorer la sécurité du passage piéton : le projet ZEBRA
 | › Mots clés | Passages piétons, SIG, audit de sécurité, intelligence artificielle |
 <!-- /tableau -->
 
-Le projet ZEBRA ambitionne d’améliorer la qualité et la sécurité des passages piétons en développant des outils dont les fonctions sont :  la géolocalisation automatique des passages pié-
+Le projet ZEBRA ambitionne d’améliorer la qualité et la sécurité des passages piétons en développant des outils dont les fonctions sont : − la géolocalisation automatique des passages pié-
 
-###### tons ;  la visualisation cartographique avec filtres multicri- tères et indicateurs de sécurité ;  la réalisation d’un diagnostic de sécurité : grille de terrain et guide d’audit.
+###### tons ; − la visualisation cartographique avec filtres multicri- tères et indicateurs de sécurité ; − la réalisation d’un diagnostic de sécurité : grille de terrain et guide d’audit.
 
 Ce projet s’inscrit comme preuve de concept en ma-tière de diagnostic de sécurité routière automatisé. Il apporte plusieurs briques de réflexions, outils, docu-ments, permettant in fine de repérer, filtrer, catégori-ser et diagnostiquer les passages piétons.
 
@@ -17426,7 +17426,7 @@ Les règles sont peu connues par les automobilistes mais bien assimilées par le
 
 #### Des expérimentations concluantes
 
-######  Des effets encourageants observés.  Une diffusion progressive des règles.  Une absence d’impact observé sur l’accidentalité.
+###### − Des effets encourageants observés. − Une diffusion progressive des règles. − Une absence d’impact observé sur l’accidentalité.
 
 #### Les recommandations du Cerema
 
@@ -18475,7 +18475,7 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 
 1970 : Mission interministérielle à la sécurité routière.
 
-- Loi du 9 juillet rendant obligatoire le contrôle de l’alcoolémie après une infraction ou accident, avec les seuils :  0,80 g/l de sang pour la contravention ;  1,20 g/l de sang pour le délit.
+- Loi du 9 juillet rendant obligatoire le contrôle de l’alcoolémie après une infraction ou accident, avec les seuils : − 0,80 g/l de sang pour la contravention ; − 1,20 g/l de sang pour le délit.
 
 - Équipement obligatoire de ceintures trois points aux places avant des véhicules neufs.
 
@@ -18505,9 +18505,9 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 
 1983 : VMA par temps de pluie et autres précipitations : 110 km/h sur les autoroutes, 100 km/h sur routes à chaussées séparées, 80 km/h sur les autres routes.
 
-- Limiteurs de vitesse obligatoires pour les PL > 1er oct. 1983 :  100 km/h pour les véh. équipés d’antiblocage des roues ;
+- Limiteurs de vitesse obligatoires pour les PL > 1er oct. 1983 : − 100 km/h pour les véh. équipés d’antiblocage des roues ;
 
- 90 km/h pour les véhicules de 10 à 19 tonnes ;  80 km/h pour les véhicules de plus de 19 tonnes et TC ;
+− 90 km/h pour les véhicules de 10 à 19 tonnes ; − 80 km/h pour les véhicules de plus de 19 tonnes et TC ;
 
 - Loi du 8 décembre fixant à 0,80 g/l de sang ou 0,40 mg/l d’air expiré le taux maximum d’alcool autorisé pour la conduite d’un véhicule. Délit ramené à 0,80 g/l au lieu de 1,20 g/l de sang.
 
@@ -18535,7 +18535,7 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 
 1995 : Abaissement du taux contraventionnel de l’alcoolémie au volant de 0,7 g/l à 0,5 g/l.
 
-1996 : Accès à la conduite 2RM précisé par décret :  Accès progressif moto à partir de 16 ans jusqu’à 21 ans.  Autorisation de conduire une moto de 125 cm3 si on possède le permis B depuis au moins deux ans.  Brevet de sécurité routière (jeunes>14 ans) pour le cyclo.
+1996 : Accès à la conduite 2RM précisé par décret : − Accès progressif moto à partir de 16 ans jusqu’à 21 ans. − Autorisation de conduire une moto de 125 cm3 si on possède le permis B depuis au moins deux ans. − Brevet de sécurité routière (jeunes>14 ans) pour le cyclo.
 
 1999 : Décret du 3 mai pour apposer un pictogramme concernant les risques induits par l’usage de certains médicaments.
 
@@ -18607,7 +18607,7 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 
 2011 : Réunion du CISR le 11 mai.
 
-- Loi du 14 mars d'orientation et de programmation pour la Performance de la Sécurité Intérieure (LOPPSI 2) :  Extension du cadre des dépistages de stupéfiants ;  Peine complémentaire de confiscation du véhicule ;  Immobilisation et mise en fourrière d’un véhicule par le préfet ;  Conditionnement possible par l’autorité judiciaire du maintien du droit de conduire pour l'auteur d’un délit « alcool » à l'installation dans le véhicule d'un éthylotest anti-démarrage (EAD).
+- Loi du 14 mars d'orientation et de programmation pour la Performance de la Sécurité Intérieure (LOPPSI 2) : − Extension du cadre des dépistages de stupéfiants ; − Peine complémentaire de confiscation du véhicule ; − Immobilisation et mise en fourrière d’un véhicule par le préfet ; − Conditionnement possible par l’autorité judiciaire du maintien du droit de conduire pour l'auteur d’un délit « alcool » à l'installation dans le véhicule d'un éthylotest anti-démarrage (EAD).
 
 - Déploiement des premiers radars discriminants.
 
@@ -19830,7 +19830,7 @@ Alcool dans les accidents mortels selon le mode de déplacement et l’âge
 
 ###### Blessé BAAC : blessé léger ou blessé hospitalisé plus de 24 heures enregistré par les forces de l’ordre.
 
-###### Blessé selon l’échelle internationale de lésions « Abbreviated Injury Scale » dite échelle AIS :  Blessé léger ou modéré MAIS1-2 : blessé dont toutes les lésions corporelles sont qualifiées comme infé- rieures à 3 selon l’échelle AIS (dit blessé MAIS1-2, voir page 180) ;  Blessé grave MAIS3+ : blessé dont au moins une lésion corporelle est qualifiée comme supérieure ou égale à 3 selon l’échelle AIS (dit MAIS 3+, voir page 180).
+###### Blessé selon l’échelle internationale de lésions « Abbreviated Injury Scale » dite échelle AIS : − Blessé léger ou modéré MAIS1-2 : blessé dont toutes les lésions corporelles sont qualifiées comme infé- rieures à 3 selon l’échelle AIS (dit blessé MAIS1-2, voir page 180) ; − Blessé grave MAIS3+ : blessé dont au moins une lésion corporelle est qualifiée comme supérieure ou égale à 3 selon l’échelle AIS (dit MAIS 3+, voir page 180).
 
 Blessé avec séquelles : personne susceptible de conserver des séquelles majeures de toutes natures à 1 an, c’est-à-dire personne pour laquelle la lésion corporelle de niveau de séquelles attendues le plus élevé a une valeur comprise entre 1 et 3 sur l’échelle « Functional Capacity Index » (FCI, voir page 180).
 
@@ -19890,11 +19890,11 @@ ADEME : Agence de l’environnement et de la maîtrise de l’énergie ANSM : Ag
 
 ###### Bureau d’Enquêtes sur les Accidents de Transport Terrestre – BEA-TT http://www.bea-tt.developpement-durable.gouv.fr/ Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement – Cerema
 
-https://www.cerema.fr/fr  Memento des maires : https://publications.cerema.fr/webdcdc/les-essentiels/securite-routiere/  Savoirs de base en sécurité routière : https://www.cerema.fr/fr/actualites/savoirs-base-securite-routiere-serie-fiches-pedagogiques-du  Cartographie de diagnostic des passages à niveau : https://diagnostic-pn.cerema.fr/  Envisager autrement les espaces publics : https://publications.cerema.fr/webdcdc/espaces-publics/  Chiffres clés : Trottinettes électriques : un vélo pour les jeunes ? : https://www.cerema.fr/fr/actualites/chiffres-cles-trottinettes-electriques-velo-jeunes Certimoov : Tests sur casques vélo et 2RM
+https://www.cerema.fr/fr • Memento des maires : https://publications.cerema.fr/webdcdc/les-essentiels/securite-routiere/ • Savoirs de base en sécurité routière : https://www.cerema.fr/fr/actualites/savoirs-base-securite-routiere-serie-fiches-pedagogiques-du • Cartographie de diagnostic des passages à niveau : https://diagnostic-pn.cerema.fr/ • Envisager autrement les espaces publics : https://publications.cerema.fr/webdcdc/espaces-publics/ • Chiffres clés : Trottinettes électriques : un vélo pour les jeunes ? : https://www.cerema.fr/fr/actualites/chiffres-cles-trottinettes-electriques-velo-jeunes Certimoov : Tests sur casques vélo et 2RM
 
 ###### https://www.certimoov.com/ Conseil national de la sécurité routière – CNSR https://conseilnational-securiteroutiere.fr/ Délégation à la sécurité routière – DSR https://www.securite-routiere.gouv.fr/ European Road Safety Decision Support System – Safety cube DSS https://www.roadsafety-dss.eu/ European Road Safety Observatory – ERSO https://road-safety.transport.ec.europa.eu/statistics-and-analysis_en European Transport Safety Council – ETSC : PIN The Road Safety Performance Index https://etsc.eu/projects/pin/ Établissement public de sécurité ferroviaire – EPSF https://securite-ferroviaire.fr/ Institut national de la statistique et des études économiques – INSEE https://www.insee.fr/fr/accueil Ministère de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche – MTE
 
-https://www.ecologie.gouv.fr/  Les passages à niveau : https://www.ecologie.gouv.fr/politiques-publiques/passages-niveau  Statistiques sur les transports : https://www.statistiques.developpement-durable.gouv.fr/transports  Rapports annuels sur le parc, le trafic et les événements d’exploitation des systèmes de tramways https://www.strmtg.developpement-durable.gouv.fr/rapports-annuels-sur-le-parc-le-trafic-et-les-a556.html Ministère des sports, de la Jeunesse et de la vie associative- Bilan des JOP 2024
+https://www.ecologie.gouv.fr/ • Les passages à niveau : https://www.ecologie.gouv.fr/politiques-publiques/passages-niveau • Statistiques sur les transports : https://www.statistiques.developpement-durable.gouv.fr/transports • Rapports annuels sur le parc, le trafic et les événements d’exploitation des systèmes de tramways https://www.strmtg.developpement-durable.gouv.fr/rapports-annuels-sur-le-parc-le-trafic-et-les-a556.html Ministère des sports, de la Jeunesse et de la vie associative- Bilan des JOP 2024
 
 ###### https://www.sports.gouv.fr/premier-bilan-des-jeux-olympiques-et-paralympiques-de-paris-2024-3020 National Technical University of Athens – NTUA : Road safety observatory :
 
@@ -19902,7 +19902,7 @@ https://www.ecologie.gouv.fr/  Les passages à niveau : https://www.ecologie.
 
 ###### https://www.onisr.securite-routiere.gouv.fr Organisation de coopération et de développement économique – OCDE : International transport forum – ITF https://www.itf-oecd.org/ Organisation mondiale de la santé – OMS : Road traffic injuries https://www.who.int/health-topics/road-safety#tab=tab_1 Registre des Victimes d'Accidents de la Route dans le Rhône https://www.revarrhone.org/ Réseau vélo et marche – RVM : Schéma national des véloroutes https://www.velo-territoires.org/schemas-itineraires/schema-national/ SNCF Réseaux : Prévention ferroviaire https://www.sncf-reseau.com/fr/securite-ferroviaire/prevenir-les-prises-de-risque-sur-le-domaine-ferroviaire Université Gustave Eiffel – UGE
 
-https://www.univ-gustave-eiffel.fr/  Projet « Sécurité des usagers de la route et conduite automatisée » – SURCA https://surca.univ-gustave-eiffel.fr/  Département Transport Santé Sécurité - TS2 https://ts2.univ-gustave-eiffel.fr/ts2
+https://www.univ-gustave-eiffel.fr/ • Projet « Sécurité des usagers de la route et conduite automatisée » – SURCA https://surca.univ-gustave-eiffel.fr/ • Département Transport Santé Sécurité - TS2 https://ts2.univ-gustave-eiffel.fr/ts2
 
 <!-- p. 205 -->
 <!-- entete-page: 203 -->
@@ -19922,15 +19922,15 @@ Anne-Laure Afchain, Touria Afriad, Geoffrey Bouilleaux, Charles-Maxime Brodin, M
 
 ###### Constitution du fichier national des accidents de la route (dit fichier BAAC) :
 
- Direction générale de la gendarmerie nationale (DGGN)  Direction générale de la police nationale (DGPN)
+− Direction générale de la gendarmerie nationale (DGGN) − Direction générale de la police nationale (DGPN)
 
-pour le recueil sur le terrain des données sur les accidents corporels de la circulation  Préfectures de département, pour le recueil et la transmission à l’ONISR des remontées rapides des statistiques concernant les accidents et l’activité des forces de l’ordre  ONISR et Cerema Sud-Ouest pour la centralisation et le contrôle qualité du fichier national du BAAC  Observatoires départementaux de sécurité routière, observatoires des collectivités locales et gestionnaires de voirie pour la consolidation des données du BAAC  Equipe projet du système d’information TRAxy : Assistance à maîtrise d’ouvrage Sopra-Steria et Cerema, Maîtrise
+pour le recueil sur le terrain des données sur les accidents corporels de la circulation − Préfectures de département, pour le recueil et la transmission à l’ONISR des remontées rapides des statistiques concernant les accidents et l’activité des forces de l’ordre − ONISR et Cerema Sud-Ouest pour la centralisation et le contrôle qualité du fichier national du BAAC − Observatoires départementaux de sécurité routière, observatoires des collectivités locales et gestionnaires de voirie pour la consolidation des données du BAAC − Equipe projet du système d’information TRAxy : Assistance à maîtrise d’ouvrage Sopra-Steria et Cerema, Maîtrise
 
 d’œuvre Direction de la Transformation Numérique (DTNUM), Assistance à Maîtrise d’œuvre Cap Gemini.
 
 ###### Services partenaires :
 
- Services de la Délégation à la sécurité routière (DSR) ;  Université Gustave Eiffel ;  Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) ;  Service de la donnée et des études statistiques (SDES) du Commissariat général au développement durable (CGDD) ;  Service statistique du Ministère de la justice ;  Services de la Direction générale des infrastructures, des transports et des mobilités ;  Réseau Vélo et Marche ;  Kantar TNS  Sociétés concessionnaires d’autoroute (Asfa, Sanef) ;  Union technique de l'automobile, du motocycle et du cycle – Organisme Technique Central (Utac-OTC).
+− Services de la Délégation à la sécurité routière (DSR) ; − Université Gustave Eiffel ; − Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) ; − Service de la donnée et des études statistiques (SDES) du Commissariat général au développement durable (CGDD) ; − Service statistique du Ministère de la justice ; − Services de la Direction générale des infrastructures, des transports et des mobilités ; − Réseau Vélo et Marche ; − Kantar TNS − Sociétés concessionnaires d’autoroute (Asfa, Sanef) ; − Union technique de l'automobile, du motocycle et du cycle – Organisme Technique Central (Utac-OTC).
 
 <!-- p. 206 -->
 

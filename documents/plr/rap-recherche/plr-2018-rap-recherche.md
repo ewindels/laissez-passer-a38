@@ -3580,7 +3580,7 @@ Les crédits CPER, exécutés au niveau local sur des BOP académiques, ont ét�
 
 -sur le titre 6 : 3,46 M€ en AE et 1,87 M€ en CP ; ces dépenses en CP correspondent au financement de d’opérations réalisées sous maîtrise d’ouvrage d’une collectivité territoriale (construction du pôle universitaire de santé pour l’université des Antilles en Martinique) ou d’une université (université des Antilles pour les opérations CPER de Guadeloupe) ;
 
--sur le titre 7 : 114,39 M€ en AE et 113,64 M€ en CP ; ces dépenses correspondent au financement d’opérations réalisées avec une maîtrise d’ouvrage confiée :  à des établissements (comme l’opération du CPER 2007-2014 : construction du centre de recherche en biomédecine pour l’université de Strasbourg ou celles du CPER 2015-2020 : 2e tranche de requalification du site Rockefeller – campus Lyon santé Est pour l’université Lyon 1, modernisation de la halle de sports de l’UFR STAPS de l’université d’Orléans, réhabilitation du bâtiment du campus 1 de l’université de Caen, construction de l’institut de physique - Infini de l’université de Nice),  à des collectivités territoriales (à l’exemple des opérations du CPER 2015-2020 suivantes : construction d’un bâtiment à Serris pour l’université Paris-Est Marne-le-Vallée, la réhabilitation et extension du campus d’Albi pour l’Institut national universitaire Champollion ou la construction de l’école supérieure d’ingénieurs – ESI de l’université de Reims).
+-sur le titre 7 : 114,39 M€ en AE et 113,64 M€ en CP ; ces dépenses correspondent au financement d’opérations réalisées avec une maîtrise d’ouvrage confiée : ⮘ à des établissements (comme l’opération du CPER 2007-2014 : construction du centre de recherche en biomédecine pour l’université de Strasbourg ou celles du CPER 2015-2020 : 2e tranche de requalification du site Rockefeller – campus Lyon santé Est pour l’université Lyon 1, modernisation de la halle de sports de l’UFR STAPS de l’université d’Orléans, réhabilitation du bâtiment du campus 1 de l’université de Caen, construction de l’institut de physique - Infini de l’université de Nice), ⮘ à des collectivités territoriales (à l’exemple des opérations du CPER 2015-2020 suivantes : construction d’un bâtiment à Serris pour l’université Paris-Est Marne-le-Vallée, la réhabilitation et extension du campus d’Albi pour l’Institut national universitaire Champollion ou la construction de l’école supérieure d’ingénieurs – ESI de l’université de Reims).
 
 Sont inclus dans la consommation des crédits CPER un montant de 1,3 M€ en AE et CP exécuté sur le BOP de l’académie de Lyon et imputé par erreur sur l’action 14-1.
 
@@ -3592,7 +3592,7 @@ Les crédits alloués pour les constructions hors CPER (et hors PPP) ont été c
 
 -sur le titre 3 en fonctionnement général : 2,71 M€ en AE et 2,58 M€ en CP ; ces dépenses correspondent essentiellement à des frais de fonctionnement liée à l’opération de décontamination du site d’Arcueil dans le département du Val-de-Marne, qui a accueilli à partir des années 1930 jusqu’à la fin des années 1970 l’institut du radium de l’université de Paris, un laboratoire de recherche sur la radioactivité, et aussi à des frais connexes ou de contentieux hors CPER dans les académies de Caen, Clermont-Ferrand ou Mayotte et aux études sur le foncier de l’opération de construction du campus hospitalo-universitaire Grand Paris Nord (CHUGPN) ;
 
--sur le titre 5 : 6,08 M€ en AE et 6,13 M€ en CP pour des opérations réalisées sous maîtrise d’ouvrage État dont :  l’acquisition de la Manufacture des Tabacs à Strasbourg pour l’Université (5,58 M€ en AE et CP financés sur fonds de concours),  la décontamination du site d’Arcueil, (0,02 M€ en AE et 0,22 en CP),  le solde correspond à des crédits consommés par l’académie de Caen (financement hors CPER sur fonds de concours).
+-sur le titre 5 : 6,08 M€ en AE et 6,13 M€ en CP pour des opérations réalisées sous maîtrise d’ouvrage État dont : ⮘ l’acquisition de la Manufacture des Tabacs à Strasbourg pour l’Université (5,58 M€ en AE et CP financés sur fonds de concours), ⮘ la décontamination du site d’Arcueil, (0,02 M€ en AE et 0,22 en CP), ⮘ le solde correspond à des crédits consommés par l’académie de Caen (financement hors CPER sur fonds de concours).
 
 -sur le titre 6 : 0,03 M€ en AE et en CP ; ces dépenses correspondent à une convention passée entre le MESRI et le collectif pour l’intégration sociétale et du développement durable dans l’enseignement supérieur (CIRSES) en vue de la construction d’un plateforme numérique de saisie du référentiel DD et RS.
 
@@ -9119,7 +9119,7 @@ L’Académie a développé sa notoriété, comme l’attestent les nombreux art
 
 Le plan stratégique à horizon 2025, voté en 2017, listait cinq objectifs stratégiques : développer les relations avec l’éducation et le monde économique ainsi que les coopérations en Europe et à l’international ; doubler l’écosystème d’experts et les ressources de l’Académie, grâce au financement par projet.
 
-8Dix pôles, animés par un président et un vice-président remplacent les onze commissions, la commission éthique devenant un comité. Les pôles ont pour mission de développer une vision prospective de leur domaine d’intérêt :  Alimentation et santé  Habitat, mobilité et villes  Éducation, formation, emploi et travail  Culture, loisirs  Énergie  Sécurité et Défense  Numérique  Industrie et services  Environnement et impact du changement climatique  Technologies, économies et sociétés
+8Dix pôles, animés par un président et un vice-président remplacent les onze commissions, la commission éthique devenant un comité. Les pôles ont pour mission de développer une vision prospective de leur domaine d’intérêt : ▪ Alimentation et santé ▪ Habitat, mobilité et villes ▪ Éducation, formation, emploi et travail ▪ Culture, loisirs ▪ Énergie ▪ Sécurité et Défense ▪ Numérique ▪ Industrie et services ▪ Environnement et impact du changement climatique ▪ Technologies, économies et sociétés
 
 9Les contributions de l’Académie se fondent sur des auditions d’industriels. Elles ont porté sur l’impression 3D, la rénovation énergétique des bâtiments, le projet Hyperloop, les solutions de stockage de l’électricité, les lanceurs spatiaux réutilisables, les perspectives et les enjeux de la technologie 5G, les technologies solaires, les scénarii technologiques possibles en vue de l’arrêt de la vente des véhicules thermiques à horizon 2040, dans le cadre du plan climat gouvernemental.
 
@@ -10176,11 +10176,11 @@ Le compte de résultat est arrêté avec un montant de produits à 193,143 M€ 
 
 Les produits, en diminution par rapport au BI (-3,3 M€, soit -1,7 %), représentent un montant total de 193,1 M€ qui se décomposent comme suit :
 
- produits d’exploitation : 191,9 M€ en baisse de 1,6 %
+▪ produits d’exploitation : 191,9 M€ en baisse de 1,6 %
 
- produits financiers : 0,9 M€ en baisse de 30 %
+▪ produits financiers : 0,9 M€ en baisse de 30 %
 
- produits exceptionnels : 0,3 M€ non prévus au BI.
+▪ produits exceptionnels : 0,3 M€ non prévus au BI.
 
 ### Les produits d’exploitation comprennent :
 
@@ -10207,17 +10207,17 @@ Les produits financiers pour 0,9 M€ sont en baisse de 0,4 M€ par rapport au 
 
 Les charges, en diminution par rapport au BI (-3,7 M€, soit -1,9 %), représentent un montant total de 192,7 M€ qui se décompose comme suit :
 
- charges d’exploitation : 192,2 M€ en diminution de 2 %,  charges financières : 0,3 M€ contre 0,2 M€ prévu,  charges exceptionnelles : 0,2 M€ non prévu.
+▪ charges d’exploitation : 192,2 M€ en diminution de 2 %, ▪ charges financières : 0,3 M€ contre 0,2 M€ prévu, ▪ charges exceptionnelles : 0,2 M€ non prévu.
 
 Les charges d’exploitation comprennent les charges de personnel et les charges de fonctionnement.
 
 Les charges de personnel, pour 128,8 M€, sont au même niveau que les prévisions. Elles comprennent notamment :
 
- un niveau d’effectifs plus élevé que prévu de 10 Etpt  (-1 Etpt sous plafond et +11 Etpt hors plafond), soit un impact de +0,3 M€. Ceci provient notamment du nombre important de recrutements de CDD et Allocataires de recherche financés à 100 % par les conventions de recherche compte tenu de l’évolution du portefeuille de contrats,  une variation de la provision pour congés payés et compte épargne temps inférieure de 0,3 M€ due à un déstockage important de jours de congés non prévu au BI.
+▪ un niveau d’effectifs plus élevé que prévu de 10 Etpt  (-1 Etpt sous plafond et +11 Etpt hors plafond), soit un impact de +0,3 M€. Ceci provient notamment du nombre important de recrutements de CDD et Allocataires de recherche financés à 100 % par les conventions de recherche compte tenu de l’évolution du portefeuille de contrats, ▪ une variation de la provision pour congés payés et compte épargne temps inférieure de 0,3 M€ due à un déstockage important de jours de congés non prévu au BI.
 
 La réalisation des charges de fonctionnement, pour 63,4 M€, est inférieure de 4 M€ à la prévision, soit 6,1 %. Cette évolution correspond principalement à :
 
- une baisse de la cotraitance pour 2,8 M€ neutre en terme de résultat et en lien avec la diminution des produits de cotraitance,  une baisse du fonctionnement et des frais de mission de 2,3 M€ liée principalement à la baisse de produits externes et à l’amélioration de la marge sur les contrats qui passe de 22,1 M€ au BI à 23,6 M€, niveau le plus élevé jamais atteint,  une diminution des frais liés à la mobilité géographique de 0,5 M€ du fait du nombre inférieur d’agents en mobilité à l’étranger et dans les départements d’outre-mer (313 Etpt prévus contre 311 Etpt en réalisation) ainsi que d’une baisse du coût moyen par agent amorcée fin 2017,  une hausse des dotations aux provisions de 1,5 M€, dont 1,8 M€ liée aux difficultés dans la mise en place du cadre contractuel des projets de recherche aux Antilles nécessitant une dotation sur 2018 non prévue au BI. Elle concerne les contrats Feder Guadeloupe pour 0,9 M€ ainsi que les Plans Banane Durable Guadeloupe (0,4 M€) et Martinique (0,5 M€).
+▪ une baisse de la cotraitance pour 2,8 M€ neutre en terme de résultat et en lien avec la diminution des produits de cotraitance, ▪ une baisse du fonctionnement et des frais de mission de 2,3 M€ liée principalement à la baisse de produits externes et à l’amélioration de la marge sur les contrats qui passe de 22,1 M€ au BI à 23,6 M€, niveau le plus élevé jamais atteint, ▪ une diminution des frais liés à la mobilité géographique de 0,5 M€ du fait du nombre inférieur d’agents en mobilité à l’étranger et dans les départements d’outre-mer (313 Etpt prévus contre 311 Etpt en réalisation) ainsi que d’une baisse du coût moyen par agent amorcée fin 2017, ▪ une hausse des dotations aux provisions de 1,5 M€, dont 1,8 M€ liée aux difficultés dans la mise en place du cadre contractuel des projets de recherche aux Antilles nécessitant une dotation sur 2018 non prévue au BI. Elle concerne les contrats Feder Guadeloupe pour 0,9 M€ ainsi que les Plans Banane Durable Guadeloupe (0,4 M€) et Martinique (0,5 M€).
 
 Les charges financières comprennent essentiellement les pertes de change pour 0,3 M€.
 

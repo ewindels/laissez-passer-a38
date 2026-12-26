@@ -124,7 +124,7 @@ dépenses fiscales :
 
 1,60 0,00
 
-Principaux opérateurs :  Réseau CANOPE (ex Service culture, éditions, ressources pour l’éducation nationale (SCEREN))  Centre national d’enseignement à distance (CNED)  Office national d’information sur les enseignements et les professions (ONISEP)  Centre d’étude et de recherche sur les qualifications (CEREQ)  Centre international d’études pédagogiques (CIEP)
+Principaux opérateurs : • Réseau CANOPE (ex Service culture, éditions, ressources pour l’éducation nationale (SCEREN)) • Centre national d’enseignement à distance (CNED) • Office national d’information sur les enseignements et les professions (ONISEP) • Centre d’étude et de recherche sur les qualifications (CEREQ) • Centre international d’études pédagogiques (CIEP)
 
 Plafonds d'emplois et exécution en ETPT pour l’État et ses opérateurs :
 
@@ -506,16 +506,16 @@ Elle a été effectuée conformément à la circulaire de la direction du budget
 
 - un taux de 8 % a été calculé sur les autres titres. Toutefois, pour les dotations assimilables à des dépenses de personnels - qui représentent plus de la moitié des crédits du hors titre 2 du ministère -, ce taux a été ramené à 0,5 %. Il s’est appliqué notamment sur :
 
- la part « personnel » du forfait d’externat ;
+• la part « personnel » du forfait d’externat ;
 
- la rémunération des assistants d’éducation, des auxiliaires de vie
+• la rémunération des assistants d’éducation, des auxiliaires de vie
 
 scolaire, des contrats aidés, des emplois d’avenir professeurs ;
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
- la part des subventions pour charges de service public versées aux établissements publics nationaux consacrée à la rémunération des personnels. En conséquence, la réserve de précaution initiale ne pèse que sur 3,8 % des AE et 3,85 % des CP du hors titre 2 du ministère de l’éducation nationale.
+• la part des subventions pour charges de service public versées aux établissements publics nationaux consacrée à la rémunération des personnels. En conséquence, la réserve de précaution initiale ne pèse que sur 3,8 % des AE et 3,85 % des CP du hors titre 2 du ministère de l’éducation nationale.
 
 En fin de gestion, une opération de blocage (ou « surgel ») de 38,4 M€ sur les seuls crédits du titre 2 (31,2 M€ en hors CAS et 7,2 M€ en CAS) a été réalisée suite aux résultats de la préliquidation de la paie du mois de décembre. Ce « surgel » a concerné quatre des cinq programmes du ministère16.
 

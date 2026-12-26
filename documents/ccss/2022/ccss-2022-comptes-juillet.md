@@ -2618,23 +2618,23 @@ Source : Constat de l’ONDAM/DSS/6B
 
 Ces dépenses sont regroupées dans le graphique 1 et font suite à 18,3 Md€ de surcoûts bruts en 2020. Elles se décomposent comme suit :
 
- 4,3 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 3,0 Md€ pour l’achat de vaccins et au titre de l’organisation de la campagne de vaccination (matériels, logistique) et 1,3 Md€ de dépenses supplémentaires en lien avec la Covid (traitements Covid, tests, autres dépenses, etc.).
+• 4,3 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 3,0 Md€ pour l’achat de vaccins et au titre de l’organisation de la campagne de vaccination (matériels, logistique) et 1,3 Md€ de dépenses supplémentaires en lien avec la Covid (traitements Covid, tests, autres dépenses, etc.).
 
- 1,7 Md€ au titre de la campagne de vaccination (rémunérations des personnels en établissements de santé, en centre de vaccination ou en cabinet). Au total, sur l’ensemble du territoire français, près de 125 millions de doses ont été injectées, principalement en cabinet, à domicile ou en centre de vaccination.
+• 1,7 Md€ au titre de la campagne de vaccination (rémunérations des personnels en établissements de santé, en centre de vaccination ou en cabinet). Au total, sur l’ensemble du territoire français, près de 125 millions de doses ont été injectées, principalement en cabinet, à domicile ou en centre de vaccination.
 
 <!-- p. 72 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 72 • Les Comptes de la Sécurité Sociale - juillet 2022 -->
 
- 7,1 Md€ au titre des dépenses de dépistage de la covid-19. Environ 160 millions de tests ont été réalisés en ville et à hôpital, dont 85 millions de tests PCR (73 millions en ville, 12 millions à l’hôpital) et 75 millions de tests antigéniques. Plusieurs baisses de prix sont intervenues en 2021, faisant évoluer le prix moyen d’un test PCR de 70€ à 49€ fin 2021 (Cf. fiche 2.3).
+• 7,1 Md€ au titre des dépenses de dépistage de la covid-19. Environ 160 millions de tests ont été réalisés en ville et à hôpital, dont 85 millions de tests PCR (73 millions en ville, 12 millions à l’hôpital) et 75 millions de tests antigéniques. Plusieurs baisses de prix sont intervenues en 2021, faisant évoluer le prix moyen d’un test PCR de 70€ à 49€ fin 2021 (Cf. fiche 2.3).
 
- 3,6 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux, dont 2,9 Md€ à destination des établissements de santé pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements et des pertes de recettes. Les établissements médico-sociaux ont quant à eux reçu une dotation de 0,7 Md€ afin de couvrir les surcoûts en lien avec la crise sanitaire (recrutements, achats d’équipements de protection individuelle, compensation de pertes de recettes).
+• 3,6 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux, dont 2,9 Md€ à destination des établissements de santé pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements et des pertes de recettes. Les établissements médico-sociaux ont quant à eux reçu une dotation de 0,7 Md€ afin de couvrir les surcoûts en lien avec la crise sanitaire (recrutements, achats d’équipements de protection individuelle, compensation de pertes de recettes).
 
- 0,9 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie en lien avec la Covid, comprenant les arrêts dérogatoires (personnes infectées, cas contacts, professions libérales) prescrits notamment via le télé-service « déclare.ameli.fr », et les arrêts maladies non dérogatoires prescrits par un médecin en lien avec la Covid.
+• 0,9 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie en lien avec la Covid, comprenant les arrêts dérogatoires (personnes infectées, cas contacts, professions libérales) prescrits notamment via le télé-service « déclare.ameli.fr », et les arrêts maladies non dérogatoires prescrits par un médecin en lien avec la Covid.
 
- 0,4 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger », ainsi que d’autres dépenses de crises (contact tracing, primes étudiants, etc.)
+• 0,4 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger », ainsi que d’autres dépenses de crises (contact tracing, primes étudiants, etc.)
 
- 0,1 Md€ de dépenses au titre de la délivrance des masques. Ces dépenses sont inférieures de 0,6 Md€ à la provision en LFSS pour 2021.
+• 0,1 Md€ de dépenses au titre de la délivrance des masques. Ces dépenses sont inférieures de 0,6 Md€ à la provision en LFSS pour 2021.
 
 ##### Graphique 1– Synthèse des surcoûts 2021 par sous-objectif
 
@@ -2760,7 +2760,7 @@ La principale source de révision depuis la LFSS 2022 concerne les coûts liés 
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 78 • Les Comptes de la Sécurité Sociale - juillet 2022 -->
 
- 1,2 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France). Cette dotation complémentaire concerne pour un tiers la campagne vaccinale contre la COVID-19 et pour le reste la gestion courante de l’épidémie (via l’achat de traitements, ainsi que l’abondement de fonds de concours).  2,8 Md€ de surcoûts au titre des dépenses de dépistage de la covid-19, en plus de la provision de 1,6 Md€ dans la LFSS pour 2022. En moyenne, entre début janvier et mi-juin 2022, 3,4 millions de tests - PCR (1,4 millions) et antigéniques (2 millions) - ont été réalisés chaque semaine avec un pic à plus de 10 millions la première quinzaine de janvier, et un point bas de 1 million la dernière semaine de mai. Au total, au cours des six premiers mois de l’année 2021, environ 34 millions de tests PCR et 50 millions de tests antigéniques ont été réalisés en ville et à hôpital. La provision ainsi révisée à la hausse repose sur un rythme moyen d’ici la fin de l’année de 2 millions de tests remboursés par semaine. Cette hypothèse repose sur un niveau endémique engendrant 1,5 millions de tests/semaine, comparable à ce qui a été observé entre deux vagues épidémiques en 2020 et 2021 et à laquelle est ajoutée à titre de provision une vague épidémique d’intensité moyenne en terme d’impact sur le dépistage.  1,4 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie. Les dépenses d’IJ maladie en lien avec la Covid auraient déjà été d’environ 0,9 Md€ sur le premier trimestre 2022, dont 0,5 Md€ pour le seul mois de janvier 2022 en raison de la cinquième vague épidémique ;  Une dotation de 230 M€ pour les surcoûts Covid est intégrée au FIR, visant notamment la couverture des dépenses relatives la campagne de vaccination Covid et la stratégie « tester-alerter-protéger » (montant arrêté sur la base des estimations de dépenses au titre du 1er semestre 2022). .
+• 1,2 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France). Cette dotation complémentaire concerne pour un tiers la campagne vaccinale contre la COVID-19 et pour le reste la gestion courante de l’épidémie (via l’achat de traitements, ainsi que l’abondement de fonds de concours). • 2,8 Md€ de surcoûts au titre des dépenses de dépistage de la covid-19, en plus de la provision de 1,6 Md€ dans la LFSS pour 2022. En moyenne, entre début janvier et mi-juin 2022, 3,4 millions de tests - PCR (1,4 millions) et antigéniques (2 millions) - ont été réalisés chaque semaine avec un pic à plus de 10 millions la première quinzaine de janvier, et un point bas de 1 million la dernière semaine de mai. Au total, au cours des six premiers mois de l’année 2021, environ 34 millions de tests PCR et 50 millions de tests antigéniques ont été réalisés en ville et à hôpital. La provision ainsi révisée à la hausse repose sur un rythme moyen d’ici la fin de l’année de 2 millions de tests remboursés par semaine. Cette hypothèse repose sur un niveau endémique engendrant 1,5 millions de tests/semaine, comparable à ce qui a été observé entre deux vagues épidémiques en 2020 et 2021 et à laquelle est ajoutée à titre de provision une vague épidémique d’intensité moyenne en terme d’impact sur le dépistage. • 1,4 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie. Les dépenses d’IJ maladie en lien avec la Covid auraient déjà été d’environ 0,9 Md€ sur le premier trimestre 2022, dont 0,5 Md€ pour le seul mois de janvier 2022 en raison de la cinquième vague épidémique ; • Une dotation de 230 M€ pour les surcoûts Covid est intégrée au FIR, visant notamment la couverture des dépenses relatives la campagne de vaccination Covid et la stratégie « tester-alerter-protéger » (montant arrêté sur la base des estimations de dépenses au titre du 1er semestre 2022). .
 
 ##### Tableau 3 ● Synthèse des dépenses exceptionnelles de gestion de la crise sanitaire
 
@@ -3013,9 +3013,9 @@ En 2021, les dépenses relevant du champ de l’ONDAM ont atteint 239,8 Md€ se
 
 Par ailleurs, en 2021, si les dépenses relevant du champ de l’ONDAM étaient de 239,4 Md€ (approche comptable), les charges nettes des branches maladie, AT-MP et autonomie se sont élevées au total à 278,0 Md€. L’écart s’explique par plusieurs différences de périmètre entre ces deux agrégats :
 
- L’ONDAM ne retient pas les charges de gestion courante, financières ou exceptionnelles, ni certaines prestations versées par les branches qui ne sont pas strictement liées aux risques qu’elles portent, comme les indemnités journalières maternité, les pensions d’invalidité ou la prise en charge de l’éducation de l’enfant handicapé (cf. fiche 2.5) ;
+• L’ONDAM ne retient pas les charges de gestion courante, financières ou exceptionnelles, ni certaines prestations versées par les branches qui ne sont pas strictement liées aux risques qu’elles portent, comme les indemnités journalières maternité, les pensions d’invalidité ou la prise en charge de l’éducation de l’enfant handicapé (cf. fiche 2.5) ;
 
- L’ONDAM tient compte de certains produits venant minorer les dépenses (recettes dites «atténuatives»), comme les remises sur les produits de santé versées par les laboratoires pharmaceutiques à l’assurance maladie.
+• L’ONDAM tient compte de certains produits venant minorer les dépenses (recettes dites «atténuatives»), comme les remises sur les produits de santé versées par les laboratoires pharmaceutiques à l’assurance maladie.
 
 Toujours en 2021, ce même montant de 239,4 Md€ (approche comptable) couvrait l’ensemble des dépenses relevant du champ de l’ONDAM tous régimes, à comparer à 238,4 Md€ (toujours selon l’approche comptable) sur le seul champ PUMa, l’écart s’expliquant par la présence dans l’ONDAM de dépenses hors PUMa, à l’image des indemnités journalières des exploitants agricoles.
 
@@ -4265,11 +4265,11 @@ Afin de renforcer l’attractivité des métiers du secteur sanitaire et médico
 
 Les métiers du soin et du médicosocial sont confrontés à un déficit d’attractivité (cf. encadré 1). Cela s’explique par plusieurs facteurs :
 
- Des salaires plutôt faibles par rapport à la moyenne européenne : ainsi, en 2015, un infirmier hospitalier perçoit une rémunération équivalente à 94% du salaire moyen, contre 113% en Allemagne, par exemple (OCDE, 2019).
+• Des salaires plutôt faibles par rapport à la moyenne européenne : ainsi, en 2015, un infirmier hospitalier perçoit une rémunération équivalente à 94% du salaire moyen, contre 113% en Allemagne, par exemple (OCDE, 2019).
 
- De plus, ces métiers sont marqués par de fortes contraintes organisationnelles (travail de nuit, horaires décalés, etc.), ce qui induit un nombre d’accidents du travail et de maladies professionnelles trois fois supérieur à la moyenne nationale.
+• De plus, ces métiers sont marqués par de fortes contraintes organisationnelles (travail de nuit, horaires décalés, etc.), ce qui induit un nombre d’accidents du travail et de maladies professionnelles trois fois supérieur à la moyenne nationale.
 
- Des analyses de vécu des salariés sur leur situation au travail montrent que 58% des agents de la fonction publique hospitalière déclarent être en manque de reconnaissance.
+• Des analyses de vécu des salariés sur leur situation au travail montrent que 58% des agents de la fonction publique hospitalière déclarent être en manque de reconnaissance.
 
 En conséquence, les candidatures aux diplômes d’aide-soignant et d’accompagnement éducatif et social étaient en baisse de 25% entre 2012 et 2017 (El Khomri, 2019).
 
@@ -4360,11 +4360,11 @@ Le financement des revalorisations salariales peut se faire selon plusieurs circ
 
 Dans les établissements de santé, les financements sont intégrés dans les dispositifs de droit commun de financement de ces établissements (tarifs, dotations, etc.) afin de les orienter vers les établissements en tenant compte à la fois de leur niveau d’activité et des charges globalement supportées. Dans le social et médicosocial, cela a pris des formes différentes :
 
- Majoration des tarifs, quand la participation des finances publiques à l’aide prend une forme tarifaire. C’est en partie le cas du complément de traitement indiciaire pour les établissements de santé, avec une intégration homothétique partielle dans les tarifs. C’est également ce qu’a fait la Cnav afin de tenir compte de la hausse des salaires dans la branche de l’aide à domicile en revalorisant son tarif horaire de 3,40€ (+16%) pour le porter à 24,50€ depuis le 1er octobre 2021.
+• Majoration des tarifs, quand la participation des finances publiques à l’aide prend une forme tarifaire. C’est en partie le cas du complément de traitement indiciaire pour les établissements de santé, avec une intégration homothétique partielle dans les tarifs. C’est également ce qu’a fait la Cnav afin de tenir compte de la hausse des salaires dans la branche de l’aide à domicile en revalorisant son tarif horaire de 3,40€ (+16%) pour le porter à 24,50€ depuis le 1er octobre 2021.
 
- Majoration des dotations existantes, quand la participation des finances publiques se fait via ce mode de financement. C’est notamment le cas pour le complément de traitement indiciaire en EHPAD, la dotation soin – donc l’OGD personnes âgées – a été majorée de manière à couvrir la hausse des rémunérations de l’ensemble du personnel, y compris lorsqu’il est rémunéré au titre des sections hébergement et dépendance. C’est également le cas pour les soins de suite et de réadaptation ou les établissements psychiatriques.
+• Majoration des dotations existantes, quand la participation des finances publiques se fait via ce mode de financement. C’est notamment le cas pour le complément de traitement indiciaire en EHPAD, la dotation soin – donc l’OGD personnes âgées – a été majorée de manière à couvrir la hausse des rémunérations de l’ensemble du personnel, y compris lorsqu’il est rémunéré au titre des sections hébergement et dépendance. C’est également le cas pour les soins de suite et de réadaptation ou les établissements psychiatriques.
 
- Mise en place des dotations spécifiques, afin de compenser les surcoûts : c’est notamment le cas pour les services d’aide à domicile de la BAD, qui se voient attribuer dans la plupart des départements une dotation complémentaire pour chaque heure réalisée au titre d’une prestation financée par les conseils départementaux.  C’est également le cas des accords du Ségur en EHPAD, qui s’est traduit par des financements complémentaires pérennes, hors équations tarifaires.
+• Mise en place des dotations spécifiques, afin de compenser les surcoûts : c’est notamment le cas pour les services d’aide à domicile de la BAD, qui se voient attribuer dans la plupart des départements une dotation complémentaire pour chaque heure réalisée au titre d’une prestation financée par les conseils départementaux.  C’est également le cas des accords du Ségur en EHPAD, qui s’est traduit par des financements complémentaires pérennes, hors équations tarifaires.
 
 <!-- p. 121 -->
 <!-- entete-page: 3 • Eclairages -->
@@ -4424,15 +4424,15 @@ Les hausses de rémunération se caractérisent, dans le secteur privé, par des
 
 Afin de tenir compte de la hausse de la masse salariale de manière opérationnelle, la répartition par établissement ou service, si les coûts ne sont pas intégrés via une hausse des tarifs, peut s’appuyer sur :
 
- Le surcoût estimé dans la structure : le calcul est néanmoins très complexe, puisqu’il exige, pour la comparaison, de s’appuyer sur une situation fictive dans laquelle la hausse, et elle seule, n’aurait pas eu lieu. Ce calcul est d’autant plus complexe à mesure que l’on avancera dans le temps. Ainsi, si cela avait été privilégié dans le cadre de la BAD pour 2021, le décret du 28 avril 2022 prévoit, dès 2022, une dotation forfaitaire par heure prestée.
+• Le surcoût estimé dans la structure : le calcul est néanmoins très complexe, puisqu’il exige, pour la comparaison, de s’appuyer sur une situation fictive dans laquelle la hausse, et elle seule, n’aurait pas eu lieu. Ce calcul est d’autant plus complexe à mesure que l’on avancera dans le temps. Ainsi, si cela avait été privilégié dans le cadre de la BAD pour 2021, le décret du 28 avril 2022 prévoit, dès 2022, une dotation forfaitaire par heure prestée.
 
- Un surcoût moyen estimé par ETP : en faisant abstraction des différences de coût individuel entre les ETP, en raison des niveaux de salaire ou de la part des titulaires, ce surcoût moyen induit de légers écarts (positifs ou négatifs selon les structures) entre le coût et la compensation. Cela exige de la part des départements ou des ARS, la collecte d’informations complémentaires auprès des structures. C’est notamment ce mécanisme qui est retenu à ce stade pour compenser aux départements les surcoûts pour les établissements médicosociaux pour adultes handicapés sans financement OGD.
+• Un surcoût moyen estimé par ETP : en faisant abstraction des différences de coût individuel entre les ETP, en raison des niveaux de salaire ou de la part des titulaires, ce surcoût moyen induit de légers écarts (positifs ou négatifs selon les structures) entre le coût et la compensation. Cela exige de la part des départements ou des ARS, la collecte d’informations complémentaires auprès des structures. C’est notamment ce mécanisme qui est retenu à ce stade pour compenser aux départements les surcoûts pour les établissements médicosociaux pour adultes handicapés sans financement OGD.
 
- Un surcoût moyen estimé par nombre de places : comparativement au surcoût moyen par ETP, ce calcul conduit à faire l’hypothèse que les taux d’encadrement, c’est-à-dire le nombre d’ETP rapporté au nombre de places, de lits ou de résidents, varie faiblement entre structures de même catégorie. Ce mode de calcul présente l’avantage de la simplicité de gestion, les données relatives aux capacités d’accueil étant mieux connues. Cela présente cependant l’inconvénient de renforcer les gains et les pertes comparativement au coût réel pour les établissements et services.
+• Un surcoût moyen estimé par nombre de places : comparativement au surcoût moyen par ETP, ce calcul conduit à faire l’hypothèse que les taux d’encadrement, c’est-à-dire le nombre d’ETP rapporté au nombre de places, de lits ou de résidents, varie faiblement entre structures de même catégorie. Ce mode de calcul présente l’avantage de la simplicité de gestion, les données relatives aux capacités d’accueil étant mieux connues. Cela présente cependant l’inconvénient de renforcer les gains et les pertes comparativement au coût réel pour les établissements et services.
 
- D’autres critères peuvent enfin être retenus. C’est notamment le cas pour les revalorisations des professionnels de la filière socioéducative de la conférence des métiers pour lesquels sont appliqués différents coefficients comme la proportion moyenne des ETP des catégories de personnels éligibles par catégories de structure.
+• D’autres critères peuvent enfin être retenus. C’est notamment le cas pour les revalorisations des professionnels de la filière socioéducative de la conférence des métiers pour lesquels sont appliqués différents coefficients comme la proportion moyenne des ETP des catégories de personnels éligibles par catégories de structure.
 
- Sur le champ des EHPAD et pour l’application du CTI, les crédits ont été répartis entre les ARS, en fonction du nombre de places, des forfaits cibles dépendance et soin (sans neutralisation des options tarifaires) et des financements complémentaires (FC) au titre des modalités d’accueil particulières (HT, AJ, PASA, UHR).
+• Sur le champ des EHPAD et pour l’application du CTI, les crédits ont été répartis entre les ARS, en fonction du nombre de places, des forfaits cibles dépendance et soin (sans neutralisation des options tarifaires) et des financements complémentaires (FC) au titre des modalités d’accueil particulières (HT, AJ, PASA, UHR).
 
 Les dotations par ESMS sont attribuées par les agences régionales de santé, qui peuvent utiliser les critères fixés pour la répartition régionale de l’enveloppe, ou d’autres éléments dont elles disposeraient grâce à la connaissance fine de leur territoire.
 
@@ -4989,7 +4989,7 @@ Source : DSS/EPF/6C
 
 Plus de neuf salariés sur dix sont couverts par au moins un dispositif d’allègement :
 
- 57% des salariés (en équivalent temps plein) des entreprises éligibles aux allégements généraux ont des revenus inférieurs à 1,6 Smic (cf. graphique 5). Leur employeur bénéficie donc de la réduction dégressive de cotisations. Les moindres recettes correspondantes, évaluées à 30 Md€, sont mécaniquement concentrées sur les tranches de revenus les plus proches du SMIC  qui regroupent une proportion importante de salariés et pour lesquels l’ampleur de la réduction est la plus forte : ainsi, les deux tiers des allégements généraux concernent des rémunérations inférieures à 1,2 SMIC.
+• 57% des salariés (en équivalent temps plein) des entreprises éligibles aux allégements généraux ont des revenus inférieurs à 1,6 Smic (cf. graphique 5). Leur employeur bénéficie donc de la réduction dégressive de cotisations. Les moindres recettes correspondantes, évaluées à 30 Md€, sont mécaniquement concentrées sur les tranches de revenus les plus proches du SMIC  qui regroupent une proportion importante de salariés et pour lesquels l’ampleur de la réduction est la plus forte : ainsi, les deux tiers des allégements généraux concernent des rémunérations inférieures à 1,2 SMIC.
 
 [^1]: 1 La baisse des cotisations chômage et maladie de 2018 (-3,15%) a été
 
@@ -4997,9 +4997,9 @@ Plus de neuf salariés sur dix sont couverts par au moins un dispositif d’all�
 <!-- entete-page: 3 • Eclairages -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - juillet 2022 • 135 -->
 
- La réduction de 6 points du taux de cotisation maladie s’appliquant jusqu’aux rémunérations équivalentes à 2,5 SMIC, elle porte sur une part de salariés encore plus importante : près de 8 salariés sur 10 sont ainsi concernés. Cette réduction est proportionnelle au salaire, donc relativement plus faible sur les bas salaires, mais les effectifs étant plus nombreux au début de la distribution des salaires, les moindres recettes induites (23 Md€ au total) par ce dispositif sont également concentrées au début de la distribution des revenus.
+• La réduction de 6 points du taux de cotisation maladie s’appliquant jusqu’aux rémunérations équivalentes à 2,5 SMIC, elle porte sur une part de salariés encore plus importante : près de 8 salariés sur 10 sont ainsi concernés. Cette réduction est proportionnelle au salaire, donc relativement plus faible sur les bas salaires, mais les effectifs étant plus nombreux au début de la distribution des salaires, les moindres recettes induites (23 Md€ au total) par ce dispositif sont également concentrées au début de la distribution des revenus.
 
- Les salariés dont la rémunération est inférieure à 3,5 Smic ouvrent également droit, pour leur employeur, à la réduction de 1,8 point du taux de cotisation d’allocation familiale qui concerne 92% des salariés des entreprises éligibles aux allégements généraux. Les moindres recettes induites par ce dispositif sont évaluées à 8 Md€. Là encore, les moindres recettes sont concentrées au début de la distribution, compte tenu des effectifs plus nombreux aux alentours du SMIC.
+• Les salariés dont la rémunération est inférieure à 3,5 Smic ouvrent également droit, pour leur employeur, à la réduction de 1,8 point du taux de cotisation d’allocation familiale qui concerne 92% des salariés des entreprises éligibles aux allégements généraux. Les moindres recettes induites par ce dispositif sont évaluées à 8 Md€. Là encore, les moindres recettes sont concentrées au début de la distribution, compte tenu des effectifs plus nombreux aux alentours du SMIC.
 
 ##### Graphique 5 ● Répartition du coût des différents dispositifs d’allégement selon la tranche de salaire, en 2021
 
@@ -5030,17 +5030,17 @@ Le minimum vieillesse est le plus ancien des minima sociaux. Il recouvre aujourd
 
 L’allocation de solidarité aux personnes âgées (Aspa) est aujourd’hui la principale allocation du minimum vieillesse (cf. encadré 1). Son objet est de lutter contre la pauvreté des personnes âgées, via un mécanisme de solidarité. Pour une grande majorité des personnes éligibles, l’Aspa vient compléter la pension de retraite, mais l’Aspa peut aussi être versée à des assurés qui ne perçoivent aucune pension de retraite. Elle se distingue également des minima de pension, qui ont une dimension contributive, dépendent de la carrière de l’assuré et sont individualisés, tandis le montant d’Aspa ne dépend que des ressources du foyer au sein duquel vit ce dernier.
 
-##### Encadré 1  Histoire du minimum vieillesse
+##### Encadré 1 • Histoire du minimum vieillesse
 
 Le minimum vieillesse, créé en 1956, est le plus ancien des minima sociaux. Avant 2006, il se composait de deux « étages ». Le premier étage consistait en un ensemble d’allocations, dont la principale était l’allocation aux vieux travailleurs salariés (AVTS). Le second étage était constitué par l’allocation supplémentaire du minimum vieillesse (ASV), qui présentait notamment la particularité de n’être versée qu’à des résidents en France. A partir de 2006, ces deux dispositifs ont été fusionnés pour former l’Aspa (elle aussi soumise à condition de résidence en France). Les nouveaux éligibles perçoivent dorénavant l’Aspa, mais les bénéficiaires des anciennes allocations au moment de la réforme continuent de percevoir ces dernières. Par conséquent, le minimum vieillesse reste constitué de plusieurs dispositifs, parmi lesquels l’Aspa tient une place de plus en plus importante à mesure que les bénéficiaires des anciennes allocations décèdent.
 
 Pour pouvoir prétendre à l’Aspa, il faut remplir trois conditions.
 
- Le demandeur doit avoir 65 ans au moins. Il existe cependant des aménagements pour certaines catégories. En particulier, une partie des retraités inaptes, invalides, ou handicapés, peuvent prétendre à l’Aspa dès 62 ans.
+• Le demandeur doit avoir 65 ans au moins. Il existe cependant des aménagements pour certaines catégories. En particulier, une partie des retraités inaptes, invalides, ou handicapés, peuvent prétendre à l’Aspa dès 62 ans.
 
- La personne doit avoir sa résidence principale en France (à la différence des pensions de retraites). Les étrangers doivent de plus remplir une condition supplémentaire, comme être réfugié ou disposer d’un titre de séjour avec autorisation de travail depuis plus de 10 ans.
+• La personne doit avoir sa résidence principale en France (à la différence des pensions de retraites). Les étrangers doivent de plus remplir une condition supplémentaire, comme être réfugié ou disposer d’un titre de séjour avec autorisation de travail depuis plus de 10 ans.
 
- Le demandeur (ou le foyer du demandeur s’il est en couple) doit avoir des revenus inférieurs au barème de l’Aspa. Si le demandeur vit en couple et que son conjoint a un très faible revenu, il peut donc bénéficier de l’Aspa même si ses ressources dépassent le barème pour une personne seule, et que son conjoint n’y est pas éligible.
+• Le demandeur (ou le foyer du demandeur s’il est en couple) doit avoir des revenus inférieurs au barème de l’Aspa. Si le demandeur vit en couple et que son conjoint a un très faible revenu, il peut donc bénéficier de l’Aspa même si ses ressources dépassent le barème pour une personne seule, et que son conjoint n’y est pas éligible.
 
 ##### Le calcul de l’Aspa est différentiel
 
@@ -5052,7 +5052,7 @@ L’Aspa est une prestation différentielle : son montant correspond à l’éca
 
 Au 1er janvier 2022, le montant maximum de l’Aspa pour une personne seule est de 916,78€, et celui pour un couple de 1 423,31€. Le caractère différentiel conduit l’ensemble des bénéficiaires à disposer d’un montant identique, correspondant à la somme de leur pension et de l’Aspa (cf. schéma 1).
 
-##### Schéma 1  Ressources nette (Aspa et pension) d’un assuré vivant seul, selon le montant de pension nette
+##### Schéma 1 • Ressources nette (Aspa et pension) d’un assuré vivant seul, selon le montant de pension nette
 
 Lecture : Un assuré vivant seul dont la pension nette est de 200€ et qui n’a aucun autre revenu peut bénéficier d’un montant d’Aspa de 716,78€. Il perçoit au total 916,78€.
 
@@ -5064,10 +5064,10 @@ En 2020, 635 000 personnes bénéficiaient de l’Aspa ou de l’ASV (cf. tablea
 
 Dans le cas des couples, il est courant que les deux conjoints soient éligibles, mais que l’allocation soit perçue entièrement par un seul des conjoints (cf. infra). De ce fait, le nombre de bénéficiaires réels est plutôt sous-estimé. La Drees (cf. encadré 4) estime ainsi à 720 000 le nombre de bénéficiaires couverts en 2019, en comptant les conjoints non allocataires.
 
-##### Tableau 1  Effectifs de bénéficiaires et masses versées en 2020
+##### Tableau 1 • Effectifs de bénéficiaires et masses versées en 2020
 
 <!-- tableau id=p137-t089 pages=137 -->
-Tableau 1  Effectifs de bénéficiaires et masses versées en 2020
+Tableau 1 • Effectifs de bénéficiaires et masses versées en 2020
 
 |  | Effectifs | Masses Versées |
 | --- | --- | --- |
@@ -5087,7 +5087,7 @@ La Cnav verse l’essentiel (plus de 80%, 530 000 bénéficiaires) des allocatio
 
 ### 3.7 • L’allocation de solidarité aux personnes âgées (Aspa) et le minimum vieillesse
 
-##### Encadré 2  Le non-recours à l’Aspa
+##### Encadré 2 • Le non-recours à l’Aspa
 
 Comme la retraite, l’Aspa est une prestation « quérable », c’est-à-dire qu’il faut en faire la demande pour se la voir attribuer. Par conséquent, une partie des personnes éligibles ne sont pas bénéficiaires de l’Aspa. Les raisons du non-recours peuvent être diverses. Les bénéficiaires potentiels peuvent ne pas avoir connaissance du dispositif (notamment lorsqu’ils deviennent éligibles après leur liquidation, moment auquel il est possible de leur rappeler l’existence de l’Aspa). Dans le cas contraire, ils peuvent renoncer à la démarche parce qu’elle leur semble trop complexe pour un bénéfice parfois limité. Certains bénéficiaires peuvent aussi craindre une stigmatisation associée à la perception d’un minimum social. Enfin, les bénéficiaires souhaitant transmettre un patrimoine à leurs héritiers peuvent chercher à éviter la récupération sur succession (cf. infra). D’après une étude récente de la Drees (cf. encadré 4), un bénéficiaire potentiel sur deux ne fait pas la demande de l’Aspa. Si elles en faisaient la demande, ces personnes pourraient bénéficier d’un montant médian d’Aspa de 140 €. Au global, le montant équivalent à ces prestations non-versées est estimé à 1,1 Md€ par an.
 
@@ -5099,10 +5099,10 @@ En 2020, 56% des bénéficiaires étaient des femmes (cf. tableau 2), soit davan
 
 Quand les bénéficiaires sont plus âgés, ils vivent plus souvent seuls (notamment car les situations de veuvage sont plus fréquentes). Par ailleurs, la part des femmes est de plus en plus élevée, en lien avec leur espérance de vie plus importante. De ce fait, elles sont très largement majoritaires parmi les bénéficiaires les plus âgés. Au-delà de 90 ans, trois bénéficiaires sur quatre sont ainsi des femmes seules.
 
-##### Tableau 2  Part de bénéficiaires par sexe, âge, et statut marital en 2020
+##### Tableau 2 • Part de bénéficiaires par sexe, âge, et statut marital en 2020
 
 <!-- tableau id=p138-t186 pages=138 -->
-Tableau 2  Part de bénéficiaires par sexe, âge, et statut marital en 2020
+Tableau 2 • Part de bénéficiaires par sexe, âge, et statut marital en 2020
 
 | 62 à 64 ans › 65 à 69 ans › 70 à 74 ans | Isolés › Femmes Hommes Ensemble › 46% 36% 82% › 46% 32% 78% › 47% 27% 74% | En couple › Femmes Hommes Ensemble › 5% 13% 18% › 6% 16% 22% › 6% 21% 26% | Ensemble › Femmes Hommes Ensemble › 51% 49% 100% › 52% 48% 100% › 53% 48% 100% |
 | --- | --- | --- | --- |
@@ -5124,7 +5124,7 @@ Lecture : Parmi les bénéficiaires du minimum vieillesse de 65 à 69 ans, 46% s
 
 Les femmes perçoivent des montants d’Aspa moins élevés que les hommes, bien qu’elles soient plus nombreuses parmi les bénéficiaires. Cela s’explique par le fait qu’elles sont plus souvent éligibles à des pensions de réversion lorsqu’elles sont veuves. En 2020, les femmes isolées percevaient un montant médian d’Aspa de 417 € par mois, contre 483 € pour les hommes (cf. tableau 3).
 
-##### Tableau 3  montants mensuels médians perçus en 2020, par sexe et statut marital
+##### Tableau 3 • montants mensuels médians perçus en 2020, par sexe et statut marital
 
 Femmes Hommes Ensemble
 
@@ -5150,7 +5150,7 @@ L’Aspa est un dispositif de solidarité, contrairement aux pensions de retrait
 <!-- entete-page: 3 • Eclairages -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - juillet 2022 • 139 -->
 
-##### Encadré 3  La récupération sur succession des sommes perçues au titre de l’ASPA
+##### Encadré 3 • La récupération sur succession des sommes perçues au titre de l’ASPA
 
 Les sommes versées aux bénéficiaires au titre du minimum vieillesse sont en outre partiellement récupérables sur succession (cf. encadré 3). Si l’actif net de la succession (montant du patrimoine dont on a retranché les dettes) dépasse un certain seuil, les sommes perçues au titre de l’Aspa peuvent être recouvrées. Le recouvrement se fait uniquement sur la partie de l’actif net qui excède le seuil. En France métropolitaine, ce seuil est de 39 000 €. Il n’a pas évolué depuis 1982. Dans une partie des territoires d’Outre-Mer, le seuil est provisoirement fixé à 100 000 €, et ce jusqu’en 2026. Par ailleurs, le montant récupérable sur succession ne concerne que les sommes perçues en deçà d’un seuil annuel, correspondant au montant de l’ASV (allocation de second étage). En 2022, ce montant maximal annuel est de 7 435 € pour une personne seule et 9 947 € pour un couple. Au-delà, les montants perçus au titre de l’Aspa ne sont plus récupérables. En 2019, environ 23 000 bénéficiaires de l’Aspa (ou ASV) du RG sont décédés. La Cnav estime à environ 1 Md€ les montants d’Aspa versés à ces assurés au cours de leurs vies. En pratique, 76 M€ ont été effectivement récupérés sur successions. Le reste des sommes ne l’a pas été, par exemple car elles excédaient le plafond annuel, ou concernaient des assurés dont l’actif successoral était faible ou nul.
 
@@ -5180,7 +5180,7 @@ C’est notamment le cas des femmes, dont les carrières se sont nettement amél
 
 Selon le panorama « Les retraités et les retraites » (Drees, 2022), seules 39% des femmes de la génération 1926 avaient une carrière complète, contre 60% des femmes de la génération 1953. Par ailleurs, l’introduction des minima de pension, en particulier le minimum contributif au régime général en 1983, a permis d’améliorer les pensions des assurés éligibles à ces dispositifs et donc de réduire le nombre de personnes dont la pension est complétée par l’Aspa, même si ce constat doit désormais être relativisé. Ces dernières années, en effet, les barèmes des minima ont été moins fortement revalorisés que l’Aspa, tandis que les assurés éligibles aux minima de pension ont souvent une carrière incomplète, ce qui limite les montants de minima perçus. Dès lors, les assurés éligibles aux minima de pension sont de plus en plus souvent éligibles à l’Aspa.
 
-##### Graphique 1  Evolution des effectifs au minimum vieillesse
+##### Graphique 1 • Evolution des effectifs au minimum vieillesse
 
 Source : Drees, Les retraités et les retraites, 2022
 
@@ -5192,7 +5192,7 @@ Lecture : en 2020, 635 000 personnes étaient bénéficiaires de l’Aspa ou de 
 
 La stabilisation, depuis le milieu des années 2000, du nombre de bénéficiaires du minimum vieillesse aux alentours de 600 000 personnes s’explique partiellement par des raisons démographiques. L’arrivée des générations du baby-boom, particulièrement nombreuses, à l’âge d’éligibilité au dispositif entraîne mécaniquement une augmentation des effectifs. Ainsi, alors que la part des bénéficiaires parmi les seniors continue de décroître jusqu’en 2016, le nombre d’individus se stabilise dès le milieu des années 2000. Cependant, la part des bénéficiaires parmi les seniors s’est elle aussi stabilisée autour de 4%.
 
-##### Graphique 2  Part des bénéficiaires du minimum vieillesse parmi les seniors
+##### Graphique 2 • Part des bénéficiaires du minimum vieillesse parmi les seniors
 
 12%
 
@@ -5244,7 +5244,7 @@ Entre 2009 et 2012, le barème pour une personne seule a été fortement revalor
 
 Une seconde série de revalorisations a été mise en œuvre entre 2018 et 2020, avec pour objectif d’augmenter de 100 € le barème mensuel pour une personne seule entre janvier 2018 et janvier 2020. Jusqu’en 2018, le barème était revalorisé en avril. A partir de 2019, la revalorisation a lieu en janvier, si bien que cette revalorisation de 100 € s’est étalée sur trois revalorisations successives. Le barème applicable aux couples a également été revalorisé, selon les mêmes coefficients.
 
-##### Graphique 3  Evolution des barèmes du minimum vieillesse, des prix, et des pensions du RG, base 100 en 2000
+##### Graphique 3 • Evolution des barèmes du minimum vieillesse, des prix, et des pensions du RG, base 100 en 2000
 
 Source : Drees, Les retraités et les retraites, 2022
 
@@ -5262,9 +5262,9 @@ Les assurés déjà éligibles reçoivent quant à eux un montant plus élevé d
 
 Grâce à des travaux de micro-simulation (cf. encadré 4), il est possible de mesurer précisément l’impact de ces revalorisations exceptionnelles, par rapport à une situation où seule la revalorisation habituelle aurait été appliquée. On distingue deux effets :
 
- Le nombre de bénéficiaires de l’Aspa est plus important, car des individus deviennent éligibles. Comme il s’agit de nouveaux éligibles, ils perçoivent tous l’Aspa, l’ASV n’étant plus attribuée.
+• Le nombre de bénéficiaires de l’Aspa est plus important, car des individus deviennent éligibles. Comme il s’agit de nouveaux éligibles, ils perçoivent tous l’Aspa, l’ASV n’étant plus attribuée.
 
- Les autres bénéficiaires du minimum vieillesse (Aspa comme ASV) perçoivent des montants plus élevés.
+• Les autres bénéficiaires du minimum vieillesse (Aspa comme ASV) perçoivent des montants plus élevés.
 
 Pour le seul régime général, 46 000 personnes ont perçu l’Aspa en 2020 alors qu’elles ne l’auraient pas perçu en l’absence de revalorisation (cf. tableau 5). Ce chiffre ne couvre pas les nouveaux bénéficiaires hors régime général, qui représentent environ un bénéficiaire sur cinq. Il se compare donc à un effectif de bénéficiaires hors réforme de 532 000 retraités du RG en 2020.
 
@@ -5272,7 +5272,7 @@ Environ 600 M€ supplémentaires ont été versés par le RG du fait de ces rev
 
 ### 3.7 • L’allocation de solidarité aux personnes âgées (Aspa) et le minimum vieillesse
 
-##### Tableau 4  Impact des revalorisations exceptionnelles 2018-2020 au RG
+##### Tableau 4 • Impact des revalorisations exceptionnelles 2018-2020 au RG
 
 2018 2019 2020 2021 2022 2023 2024 2025
 
@@ -5284,7 +5284,7 @@ Source : Cnav, modèle Prisme, effectifs en moyenne annuelle
 
 Lecture : Au RG, 46 000 personnes bénéficient de l’Aspa en 2020 alors qu’elles n’en auraient pas bénéficié en cas de revalorisations normales en 2018-2020. Au total, 592 M€ supplémentaires ont été versées en Aspa ou ASV, du fait des revalorisations exceptionnelles 2018-2020
 
-##### Encadré 4  Sources et Méthodes
+##### Encadré 4 • Sources et Méthodes
 
 Les données exploitées proviennent en grande partie de la Drees, et en particulier de l’enquête annuelle sur les allocataires du minimum vieillesse. Les résultats de cette enquête sont notamment présentés dans le panorama annuel de la Drees « Les retraités et les retraites ». Des éléments complémentaires sont disponibles directement sur le site internet de la Drees. Les éléments sur le non-recours proviennent du dossier de la Drees n°97, paru en 2022 et consacré à cette question. Les données générales d’effectifs et de coûts proviennent du rapport d’activité du FSV, qui détaille ces éléments par allocations. Les données présentées sont le résultat d’une agrégation par la DSS des données relatives à l’Aspa et de celles relatives à l’ASV. Les données concernant les revalorisations exceptionnelles proviennent de la Cnav et de son modèle de micro-simulation Prisme. Ce modèle permet de reconstituer une situation fictive dans laquelle le minimum vieillesse aurait été revalorisé comme les prix entre 2018 et 2020. Par différence, il est alors possible de connaître le nombre de nouveaux bénéficiaires et les montants complémentaires perçus grâce aux revalorisations exceptionnelles. Cependant, ce modèle ne permet pas de connaître l’impact sur des bénéficiaires n’ayant aucun droit au RG, les chiffres présentés sont donc inférieurs à l’impact global de la mesure. Enfin, les données relatives à la récupération sur succession sont issues du Système national statistiques prestataires (SNSP) et des données comptables de la Cnav.
 
@@ -6590,27 +6590,27 @@ En revanche, ce sous-secteur exclut les régimes privés d’assurance sociale, 
 
 Les régimes d’assurance sociale des administrations de sécurité sociale comprennent :
 
- le régime général de la sécurité sociale1 ;
+− le régime général de la sécurité sociale1 ;
 
- les fonds spéciaux, qui versent des prestations sociales et sont financés par des ressources propres et des versements provenant des caisses de sécurité sociale, qui répartissent les recettes affectées entre les différentes caisses, ou qui gèrent les actifs de réserve et la dette du système de protection sociale (FIVA, FSV, CADES, FRR) ;
+− les fonds spéciaux, qui versent des prestations sociales et sont financés par des ressources propres et des versements provenant des caisses de sécurité sociale, qui répartissent les recettes affectées entre les différentes caisses, ou qui gèrent les actifs de réserve et la dette du système de protection sociale (FIVA, FSV, CADES, FRR) ;
 
- les autres régimes de base des salariés (régimes spéciaux d’entreprises et d’établissements publics, salariés agricoles, etc.) ;
+− les autres régimes de base des salariés (régimes spéciaux d’entreprises et d’établissements publics, salariés agricoles, etc.) ;
 
- les régimes des non-salariés (dont le régime des exploitants agricoles et les régimes de retraite des professionnels libéraux) ;
+− les régimes des non-salariés (dont le régime des exploitants agricoles et les régimes de retraite des professionnels libéraux) ;
 
- le régime d’indemnisation du chômage ;
+− le régime d’indemnisation du chômage ;
 
- les régimes complémentaires d’assurance vieillesse des salariés (Agirc-Arrco notamment).
+− les régimes complémentaires d’assurance vieillesse des salariés (Agirc-Arrco notamment).
 
 Les organismes dépendant des assurances sociales (ODASS) – qui dépendent des administrations de Sécurité sociale – comprennent :
 
- les hôpitaux publics et privés à but non lucratif, anciennement financés par dotation globale et désormais via la tarification à l’activité (T2A), et leurs groupements de coopérations sanitaires (GCS) ;
+− les hôpitaux publics et privés à but non lucratif, anciennement financés par dotation globale et désormais via la tarification à l’activité (T2A), et leurs groupements de coopérations sanitaires (GCS) ;
 
- Pôle emploi ;
+− Pôle emploi ;
 
- l’Agence Technique de l'Information sur l'Hospitalisation ;
+− l’Agence Technique de l'Information sur l'Hospitalisation ;
 
- les œuvres sociales intégrées aux organismes de Sécurité sociale sont reclassées en ODASS et déduites du régime général.
+− les œuvres sociales intégrées aux organismes de Sécurité sociale sont reclassées en ODASS et déduites du régime général.
 
 [^1]: 1 À partir de l’exercice 2021, le régime général comprend les comptes de la CNSA en tant que nouvelle branche autonomie, ils étaient auparavant suivis en comptabilité nationale dans la catégorie des fonds spéciaux.
 

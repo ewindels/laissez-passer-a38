@@ -319,15 +319,15 @@ France Stratégie a contracté avec deux équipes de recherche pour évaluer que
 
 Malgré ces évaluations peu conclusives, le comité a considéré dans son rapport de 2021 que la majorité de cette augmentation a bien été causée par l’instauration du PFU. Plusieurs éléments plaident en ce sens :
 
- les résultats des évaluations de la réforme de la barémisation de 2013, qui peut être
+− les résultats des évaluations de la réforme de la barémisation de 2013, qui peut être
 
 considérée à maints égards comme la réforme miroir du PFU, sont sans ambiguïté ;
 
- au niveau macroéconomique, les dividendes ont chuté en 2013 simultanément à la mise
+− au niveau macroéconomique, les dividendes ont chuté en 2013 simultanément à la mise
 
 en place de la barémisation, puis ont retrouvé leur niveau initial en 2018 simultanément à la mise en place du PFU, pour se maintenir à ce niveau en 2019 et 2020 ;
 
- le surcroît de versement de dividendes est essentiellement observé chez les
+− le surcroît de versement de dividendes est essentiellement observé chez les
 
 entreprises non cotées contrôlées par des personnes physiques, susceptibles de pouvoir adapter le montant de dividendes versés en fonction de leur fiscalité.
 
@@ -345,11 +345,11 @@ Malgré ces difficultés d’identification, les équipes de recherche sont à m
 
 Pour autant, d’autres éléments laissent penser que la hausse marquée des dividendes enregistrée en 2018 pourrait ne pas être exclusivement due à l’instauration du PFU :
 
- Au niveau individuel, les foyers dont les dividendes ont été fortement réduits en 2013 ne
+− Au niveau individuel, les foyers dont les dividendes ont été fortement réduits en 2013 ne
 
 contribuent que pour une part minoritaire à la hausse des dividendes à partir de 2018 : sur les 7 milliards d’euros de hausse de dividendes en 2018-2019 au sein du panel, seuls 2 milliards proviennent des contribuables dont les dividendes ont à la fois fortement baissé en 2013 et les années suivantes, puis fortement augmenté en 2018-2019.
 
- D’autres facteurs peuvent avoir contribué à la hausse des dividendes en 2018. L’année
+− D’autres facteurs peuvent avoir contribué à la hausse des dividendes en 2018. L’année
 
 2017 correspond à la première année de franche amélioration de la conjoncture, après plusieurs années d’activité en berne. L’annonce d’une « double année » de CICE en 2019 a pu conforter les anticipations des chefs d’entreprise sur leur capacité à se verser des dividendes. Quant au remplacement de l’ISF par l’IFI, elle a pu avoir un effet baissier sur les dividendes pour les actionnaires qui avaient besoin de dividendes pour payer l’ISF, mais aussi haussier d’une part car elle a supprimé l’incitation à garder l’argent dans les sociétés pour bénéficier de l’exonération pour biens professionnels, et d’autre part car elle a supprimé l’incitation à réduire au maximum les dividendes afin de bénéficier à plein du plafonnement de l’ISF, comme évoqué supra.
 
@@ -480,13 +480,13 @@ Ce quatrième et dernier rapport actualise les éléments chiffrés fournis dans
 
 Plus précisément, ce rapport est structuré de la manière suivante :
 
- le premier chapitre rappelle les éléments de contexte sur les réformes de 2018, leurs effets directs, et actualise l’analyse sur le positionnement de la France en comparaison internationale ;
+• le premier chapitre rappelle les éléments de contexte sur les réformes de 2018, leurs effets directs, et actualise l’analyse sur le positionnement de la France en comparaison internationale ;
 
- le deuxième synthétise les enseignements de nos travaux sur les limites de l’ISF, et présente notamment une analyse inédite des effets du mécanisme de plafonnement ;
+• le deuxième synthétise les enseignements de nos travaux sur les limites de l’ISF, et présente notamment une analyse inédite des effets du mécanisme de plafonnement ;
 
- le troisième chapitre actualise l’ensemble des analyses descriptives permettant de porter une appréciation sur les réformes de 2018, notamment sur la distribution et la concentration des revenus du capital, et sur les départs à l’étranger et les retours des assujettis à l’IFI ;
+• le troisième chapitre actualise l’ensemble des analyses descriptives permettant de porter une appréciation sur les réformes de 2018, notamment sur la distribution et la concentration des revenus du capital, et sur les départs à l’étranger et les retours des assujettis à l’IFI ;
 
- le quatrième chapitre présente l’ensemble des résultats obtenus s’agissant de l’impact des réformes de 2018 sur l’activité économique. Après avoir rappelé les principales conclusions des travaux antérieurs sur l’impact des réformes de 2018 à la « marge intensive » (c’est-à-dire dans les entreprises où étaient présents les foyers fiscaux les plus bénéficiaires), il décrit les résultats inédits obtenus cette année sur l’impact « à la marge extensive », d’une part sur les comportements de réinvestissement, et d’autre part sur les créations d’entreprises, les départs à l’étranger et les retours.
+• le quatrième chapitre présente l’ensemble des résultats obtenus s’agissant de l’impact des réformes de 2018 sur l’activité économique. Après avoir rappelé les principales conclusions des travaux antérieurs sur l’impact des réformes de 2018 à la « marge intensive » (c’est-à-dire dans les entreprises où étaient présents les foyers fiscaux les plus bénéficiaires), il décrit les résultats inédits obtenus cette année sur l’impact « à la marge extensive », d’une part sur les comportements de réinvestissement, et d’autre part sur les créations d’entreprises, les départs à l’étranger et les retours.
 
 <!-- p. 27 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 25 OCTOBRE 2023 -->
@@ -575,19 +575,19 @@ Les entreprises sont soumises à d’autres impôts sur la production qui sont a
 
 Juste avant la réforme votée fin 2017, l’ISF était assis sur l’ensemble des biens, droits et valeurs imposables (biens immobiliers, fonds de commerce, liquidités, valeurs mobilières, etc.) du foyer fiscal (époux, partenaires de Pacs, concubins notoires et leurs enfants mineurs dont ils ont l’administration légale des biens), à l’exception notamment des biens professionnels, lorsque la valeur nette totale du patrimoine était au moins égale à 1 300 000 euros. Le patrimoine net imposable était constitué notamment des biens, droits et valeurs suivants :
 
- les biens immobiliers bâtis ou non bâtis,
+− les biens immobiliers bâtis ou non bâtis,
 
- les liquidités (espèces, comptes courants, comptes de dépôt, compte créditeur d’associé, livrets d’épargne, etc.),
+− les liquidités (espèces, comptes courants, comptes de dépôt, compte créditeur d’associé, livrets d’épargne, etc.),
 
- les placements financiers (assurance-vie, créances, bons du Trésor, etc.),
+− les placements financiers (assurance-vie, créances, bons du Trésor, etc.),
 
- les biens professionnels qui ne remplissent pas les conditions pour être exonérés,
+− les biens professionnels qui ne remplissent pas les conditions pour être exonérés,
 
- les meubles (meubles meublants et biens assimilés),
+− les meubles (meubles meublants et biens assimilés),
 
- les véhicules (voitures, bateaux de plaisance, avions de tourisme), les chevaux de course,
+− les véhicules (voitures, bateaux de plaisance, avions de tourisme), les chevaux de course,
 
- les bijoux, or et métaux précieux non exonérés.
+− les bijoux, or et métaux précieux non exonérés.
 
 Par ailleurs, les dispositions de l’article 885G du Code général des impôts (CGI) stipulent que les biens ou droits grevés d’un usufruit, d’un droit d’habitation ou d’un droit d’usage accordé à titre personnel sont compris dans le patrimoine imposable de l’usufruitier ou du titulaire du droit pour leur valeur en pleine propriété.
 
@@ -617,29 +617,29 @@ L’ISF était complété par un mécanisme de plafonnement afin d’éviter tou
 
 L’ISF était ainsi réduit de la différence entre,
 
- d’une part, le total de l’ISF et des impôts dus en France et à l’étranger au titre des revenus et produits de l’année précédente, calculés avant imputation des seuls crédits d’impôt représentatifs d’une imposition acquittée à l’étranger et des retenues non libératoires et,
+− d’une part, le total de l’ISF et des impôts dus en France et à l’étranger au titre des revenus et produits de l’année précédente, calculés avant imputation des seuls crédits d’impôt représentatifs d’une imposition acquittée à l’étranger et des retenues non libératoires et,
 
- d’autre part, 75 % du total des revenus imposables ou exonérés de l’année précédente, après déduction des déficits imputables sur le revenu global.
+− d’autre part, 75 % du total des revenus imposables ou exonérés de l’année précédente, après déduction des déficits imputables sur le revenu global.
 
 Il est important de rappeler que les revenus pris en compte pour le calcul du plafonnement de l’ISF sont les revenus de source française et étrangère, qu’ils soient imposables ou non, perçus par l’un des membres du foyer fiscal :
 
- Traitements et salaires : montant net de frais professionnel (ou abattement de 10 %),
+− Traitements et salaires : montant net de frais professionnel (ou abattement de 10 %),
 
- Pension de retraite : montant avant l’abattement de 10 %,
+− Pension de retraite : montant avant l’abattement de 10 %,
 
- Revenus fonciers : montant net avec prise en compte des déficits,
+− Revenus fonciers : montant net avec prise en compte des déficits,
 
- Plus-values immobilières : montant brut avant imputation des abattements ou exonérations,
+− Plus-values immobilières : montant brut avant imputation des abattements ou exonérations,
 
- Dividendes : montant brut avant imputation de l’abattement de 40 %,
+− Dividendes : montant brut avant imputation de l’abattement de 40 %,
 
- Intérêts : montant des intérêts imposables,
+− Intérêts : montant des intérêts imposables,
 
- Intérêts des contrats d’assurance-vie ou de capitalisation : quote-part assujettie à l’IR ou au PFL lors des rachats,
+− Intérêts des contrats d’assurance-vie ou de capitalisation : quote-part assujettie à l’IR ou au PFL lors des rachats,
 
- Plus-values mobilières : montant net après imputation des moins-values de l’année et des années antérieures mais avant application de l’abattement pour durée de détention,
+− Plus-values mobilières : montant net après imputation des moins-values de l’année et des années antérieures mais avant application de l’abattement pour durée de détention,
 
- Plus-values sur biens meubles : montant avant application de l’abattement pour durée de détention.
+− Plus-values sur biens meubles : montant avant application de l’abattement pour durée de détention.
 
 [^1]: 1 L’abattement était de 20 % lors de sa mise en place par l’article 17 de la loi n° 98-1266 du 30 décembre 1998 de finances pour 1999. Il a été porté en 2007à 30 % par la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ».
 
@@ -728,13 +728,13 @@ L’ISF à partir de 2013
 
 Pérennisant le principe d’une contribution plus importante des contribuables les plus fortunés au redressement des finances publiques, l’article 13 de la loi de finances pour 2013 (loi n° 2012-1509 du 29 décembre 2012) a prévu de nouvelles modifications des règles de l’ISF :
 
- le seuil d’assujettissement étant resté fixé à 1,3 million d’euros, un nouveau barème progressif par fraction de patrimoine imposable et comprenant cinq tranches a été établi, avec des taux compris entre 0,5 % (pour la fraction de patrimoine comprise entre 0,8 million et 1,3 million d’euros) et 1,5 % (pour les patrimoines supérieurs à 10 millions d’euros) ;
+− le seuil d’assujettissement étant resté fixé à 1,3 million d’euros, un nouveau barème progressif par fraction de patrimoine imposable et comprenant cinq tranches a été établi, avec des taux compris entre 0,5 % (pour la fraction de patrimoine comprise entre 0,8 million et 1,3 million d’euros) et 1,5 % (pour les patrimoines supérieurs à 10 millions d’euros) ;
 
- les dettes contractées par un redevable, pour l’acquisition ou dans l’intérêt de biens non pris en compte pour l’assiette de l’ISF dû par l’intéressé ou qui en sont exonérés, ont été rendues exclusivement imputables sur la valeur de ces biens et donc non déductibles de l’assiette imposable ;
+− les dettes contractées par un redevable, pour l’acquisition ou dans l’intérêt de biens non pris en compte pour l’assiette de l’ISF dû par l’intéressé ou qui en sont exonérés, ont été rendues exclusivement imputables sur la valeur de ces biens et donc non déductibles de l’assiette imposable ;
 
- le mécanisme de plafonnement de l’ISF a été réintroduit mais le niveau du plafond a été abaissé à 75 % (contre 85 % avant 2011), tandis que la réduction d’impôt résultant du plafonnement n’a plus été elle-même plafonnée ;
+− le mécanisme de plafonnement de l’ISF a été réintroduit mais le niveau du plafond a été abaissé à 75 % (contre 85 % avant 2011), tandis que la réduction d’impôt résultant du plafonnement n’a plus été elle-même plafonnée ;
 
- la simplification des obligations déclaratives a été circonscrite aux contribuables dont le patrimoine est inférieur à 2,57 millions d’euros, contre 3 millions d’euros précédemment, en cohérence avec le nouveau barème.
+− la simplification des obligations déclaratives a été circonscrite aux contribuables dont le patrimoine est inférieur à 2,57 millions d’euros, contre 3 millions d’euros précédemment, en cohérence avec le nouveau barème.
 
 En outre, deux amendements parlementaires ont, d’une part, inclus les œuvres d’art d’une valeur supérieure à 50 000 euros dans le champ de l’ISF et, d’autre part, supprimé l’abattement de 300 euros par enfant à charge.
 
@@ -858,17 +858,17 @@ L’abattement s’appliquait à la masse de l’ensemble des produits imposable
 
 Du fait des réformes successives ne s’appliquant que pour l’avenir et des dispositifs incitatifs visant à optimiser l’apport de l’épargne en assurance-vie pour le financement de l’économie, ces produits étaient exonérés de l’impôt sur le revenu dans les cas suivants (développés supra), et sous réserve que le bénéficiaire du contrat renonce à l’anonymat2 :
 
- produits des contrats souscrits avant le 1er janvier 1983 ;
+− produits des contrats souscrits avant le 1er janvier 1983 ;
 
- produits des contrats souscrits du 1er janvier 1983 au 25 septembre 1997 acquis ou constatés jusqu’au 31 décembre 1997 ou acquis ou constatés postérieurement s’ils étaient attachés à des primes versées jusqu’au 25 septembre 1997 ;
+− produits des contrats souscrits du 1er janvier 1983 au 25 septembre 1997 acquis ou constatés jusqu’au 31 décembre 1997 ou acquis ou constatés postérieurement s’ils étaient attachés à des primes versées jusqu’au 25 septembre 1997 ;
 
- produits des contrats « DSK » et « NSK » ;
+− produits des contrats « DSK » et « NSK » ;
 
- sortie des contrats pour des motifs exceptionnels : licenciement ou mise à la retraite anticipée du bénéficiaire ou survenance d’une invalidité de deuxième ou troisième catégorie frappant le bénéficiaire ou son conjoint ;
+− sortie des contrats pour des motifs exceptionnels : licenciement ou mise à la retraite anticipée du bénéficiaire ou survenance d’une invalidité de deuxième ou troisième catégorie frappant le bénéficiaire ou son conjoint ;
 
- sortie des contrats en rente viagère (sous réserve de l’imposition de la rente elle-même à l’impôt sur le revenu), indépendamment de la durée du contrat, à l’exception des contrats se dénouant par le versement d’un capital ultérieurement converti en rente viagère (par exemple lorsque l’option pour la conversion est exercée après la date d’échéance du contrat) ;
+− sortie des contrats en rente viagère (sous réserve de l’imposition de la rente elle-même à l’impôt sur le revenu), indépendamment de la durée du contrat, à l’exception des contrats se dénouant par le versement d’un capital ultérieurement converti en rente viagère (par exemple lorsque l’option pour la conversion est exercée après la date d’échéance du contrat) ;
 
- décès.
+− décès.
 
 [^1]: 1 L’abattement s’appliquait dans un premier temps sur les produits soumis au barème progressif puis, en cas de reliquat (lorsque le montant de ces produits était inférieur au montant de l’abattement annuel), sur les produits imposés au PFL. Dans cette dernière hypothèse, l’abattement prenait la forme d’un crédit d’impôt égal à 7,5 % du montant du reliquat d’abattement non imputé sur les produits soumis au barème progressif ou du montant des produits soumis au PFL, lorsque ce dernier était inférieur au montant du reliquat d’abattement.
 
@@ -1309,15 +1309,15 @@ L’assurance-vie est un contrat par lequel l’assureur s’engage, en contrepa
 
 Avant les réformes de 2018, les titulaires d’un contrat d’assurance avaient deux options en matière de fiscalité des gains issus des contrats d’assurance-vie : soit choisir d’être soumis à un prélèvement forfaitaire libératoire (PFL), soit au barème progressif au titre de l’impôt sur le revenu. En choisissant la première option (PFL), la fiscalité de l’assurance-vie s’applique par tranche d’âge du contrat souscrit :
 
- si le contrat d’assurance-vie a moins de quatre ans, le taux PFL est de 35 % ;
+− si le contrat d’assurance-vie a moins de quatre ans, le taux PFL est de 35 % ;
 
- si le contrat d’assurance-vie a entre quatre et huit ans, le taux PFL est de 15 % ;
+− si le contrat d’assurance-vie a entre quatre et huit ans, le taux PFL est de 15 % ;
 
 <!-- p. 61 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 59 OCTOBRE 2023 -->
 
- si le contrat d’assurance-vie a plus de huit ans, le taux PFL est de 7,5 % pour les contrats, en plus d’un abattement effectué (4 600 euros pour un célibataire et 9 200 euros pour un couple) avant le prélèvement.
+− si le contrat d’assurance-vie a plus de huit ans, le taux PFL est de 7,5 % pour les contrats, en plus d’un abattement effectué (4 600 euros pour un célibataire et 9 200 euros pour un couple) avant le prélèvement.
 
 En revanche, si les titulaires d’un contrat d’assurance-vie optaient pour le prélèvement à l’impôt sur le revenu, leurs gains étaient soumis à ce barème. Ainsi, pour déterminer l’option la plus avantageuse, il leur suffisait de comparer le taux forfaitaire et le taux marginal du foyer moyen (0 %, 14 %, 41 % ou 45 %).
 
@@ -1325,11 +1325,11 @@ Il est important de noter qu’au prélèvement forfaitaire ou à l’intégrati
 
 Les réformes de 2018 ont modifié quelques règles en durcissant un peu le régime fiscal des produits de l’assurance-vie même si ce régime reste avantageux par rapport au droit commun. En effet, des règles nouvelles ont été introduites pour les seuls versements postérieurs à la réforme, dans l’objectif de rapprocher ce régime fiscal du droit commun de la fiscalité de l’épargne. À la suite de la réforme et pour les nouveaux versements (primes versées à compter du 27 septembre 2017) :
 
- le prélèvement forfaitaire obligatoire appliqué en année N, dont le taux est abaissé à 12,8 %, de droit commun n’est plus libératoire, l’ensemble de ces revenus étant imposés au PFU (donc au taux global de 30 % ou, sur option, au barème de l’IR et aux prélèvements sociaux) en année N+1 ;
+− le prélèvement forfaitaire obligatoire appliqué en année N, dont le taux est abaissé à 12,8 %, de droit commun n’est plus libératoire, l’ensemble de ces revenus étant imposés au PFU (donc au taux global de 30 % ou, sur option, au barème de l’IR et aux prélèvements sociaux) en année N+1 ;
 
- toutefois, pour les contrats de plus de huit ans1, le prélèvement forfaitaire obligatoire s’effectue au taux dérogatoire de 7,5 %, comme avant la réforme, uniquement pour les produits correspondant aux primes n’excédant pas 150 000 euros d’encours. Pour les encours supérieurs à 150 000 euros, le PFU au taux de 12,8 % s’applique au prorata de l’encours dépassant ce seuil ;
+− toutefois, pour les contrats de plus de huit ans1, le prélèvement forfaitaire obligatoire s’effectue au taux dérogatoire de 7,5 %, comme avant la réforme, uniquement pour les produits correspondant aux primes n’excédant pas 150 000 euros d’encours. Pour les encours supérieurs à 150 000 euros, le PFU au taux de 12,8 % s’applique au prorata de l’encours dépassant ce seuil ;
 
- l’abattement fixe annuel2 applicable pour les contrats de plus de huit ans est maintenu. Cet abattement est appliqué selon un ordre défini qui dépend, d’une part, de la date de versement des primes auxquelles sont attachés les produits et, d’autre part, des modalités d’imposition de ces produits. En effet, l’abattement est imputé en priorité sur le montant des produits attachés aux primes versées jusqu’au 26 septembre 20173, le reliquat d’abattement excédant ce montant étant ensuite appliqué au montant des produits attachés aux primes versées à compter du 27 septembre 2017. En ce qui concerne l’imputation prioritaire sur les produits attachés à des primes versées jusqu’au 26 septembre 2017, l’abattement est appliqué selon l’ordre suivant : il est appliqué d’abord au montant des produits imposables suivant le barème progressif de l’impôt sur le revenu ; puis, au montant des produits qui ont supporté, lors de leur encaissement, le PFL. En ce qui concerne l’imputation du reliquat d’abattement sur les produits attachés à des primes versées à compter du 27 septembre 2017, le montant de l’abattement est, à défaut d’option pour l’imposition de ces produits, imputé d’abord sur la fraction des produits imposables au taux 7,5 % et pour le solde, sur la fraction des produits imposables au taux 12,8 %.
+− l’abattement fixe annuel2 applicable pour les contrats de plus de huit ans est maintenu. Cet abattement est appliqué selon un ordre défini qui dépend, d’une part, de la date de versement des primes auxquelles sont attachés les produits et, d’autre part, des modalités d’imposition de ces produits. En effet, l’abattement est imputé en priorité sur le montant des produits attachés aux primes versées jusqu’au 26 septembre 20173, le reliquat d’abattement excédant ce montant étant ensuite appliqué au montant des produits attachés aux primes versées à compter du 27 septembre 2017. En ce qui concerne l’imputation prioritaire sur les produits attachés à des primes versées jusqu’au 26 septembre 2017, l’abattement est appliqué selon l’ordre suivant : il est appliqué d’abord au montant des produits imposables suivant le barème progressif de l’impôt sur le revenu ; puis, au montant des produits qui ont supporté, lors de leur encaissement, le PFL. En ce qui concerne l’imputation du reliquat d’abattement sur les produits attachés à des primes versées à compter du 27 septembre 2017, le montant de l’abattement est, à défaut d’option pour l’imposition de ces produits, imputé d’abord sur la fraction des produits imposables au taux 7,5 % et pour le solde, sur la fraction des produits imposables au taux 12,8 %.
 
 [^1]: 1 Le seuil de huit ans est abaissé à six ans pour les contrats souscrits entre le 1er janvier 1983 et le 31 décembre 1989.
 
@@ -1367,15 +1367,15 @@ Source : France Stratégie, d’après la page « L’assurance-vie et le PEA »
 
 En résumé, on peut retenir trois durcissements du régime de l’assurance-vie bien qu’il est reste avantageux par rapport au régime du droit commun :
 
- L’augmentation du taux de prélèvements sociaux qui passe de 15,5 % à 17,2 %, qui
+− L’augmentation du taux de prélèvements sociaux qui passe de 15,5 % à 17,2 %, qui
 
 est de droit commun, et concerne les revenus du capital en général ;
 
- L’augmentation, de 7,5 % à 12,8 %, du taux de taxation sur les gains issus de
+− L’augmentation, de 7,5 % à 12,8 %, du taux de taxation sur les gains issus de
 
 versements réalisés à compter du 27 septembre 2017 si les sommes placées en assurance-vie dépassent 150 000 euros (300 000 euros pour un couple) ;
 
- La fin de l’exonération totale de l’impôt sur le revenu pour les gains des versements
+− La fin de l’exonération totale de l’impôt sur le revenu pour les gains des versements
 
 effectués sur les vieux contrats d’assurance-vie souscrits avant le 1er janvier 1983. En effet, avant les réformes, les détenteurs de contrats d’assurance-vie souscrits avant la date de 1er janvier 1983 restaient exonérés totalement d’impôt sur le revenu et ce, quelle que soit la date de versements effectués sur ces contrats : seule compte la date de l’ouverture de l’assurance-vie. Les plus-values étaient soumises uniquement aux prélèvements sociaux. Depuis 2020, un article de la loi de finances pour 2020 a supprimé cette exonération pour les produits se rapportant aux primes versées depuis le 10 octobre 2019. Le régime fiscal applicable désormais aux gains des versements réalisés sur ces contrats est aligné sur celui des autres contrats. Ces modifications s’appliquent aux rachats intervenant à compter du 1er janvier 2020.
 
@@ -1935,11 +1935,11 @@ La taxation du capital est l’un des sujets les plus difficiles et les plus con
 
 La littérature théorique sur l’imposition du capital s’est principalement concentrée sur la théorie de la fiscalité optimale, tout en cherchant à répondre à la question de savoir pourquoi taxer le capital et, surtout, comment. Les principaux enseignements de la littérature théorique sur la fiscalité du capital sont :
 
- la taxation du capital est nécessaire, notamment pour capter des différences de
+− la taxation du capital est nécessaire, notamment pour capter des différences de
 
 capacité contributives que la taxation des seuls revenus d’activité ne peut atteindre ;
 
- la taxation du capital prend des formes diverses, qui peuvent impacter l’économie par
+− la taxation du capital prend des formes diverses, qui peuvent impacter l’économie par
 
 des comportements d’optimisation fiscale ou par des effets sur l’investissement, l’activité et l’emploi. De ce point de vue, toutes les formes de taxation du capital ne sont pas équivalentes.
 
@@ -1947,7 +1947,7 @@ des comportements d’optimisation fiscale ou par des effets sur l’investissem
 
 La littérature empirique sur la fiscalité du capital s’est quant à elle intéressée à évaluer les effets de cette fiscalité sur, d’une part, le comportement des contribuables (approximé par le changement de l’assiette fiscale et du niveau du patrimoine) et, d’autre part, sur l’économie réelle (croissance, investissement et emploi). Les principaux enseignements de la littérature internationale sur les évaluations empiriques des évolutions de la fiscalité du capital (hors réformes intervenues en France depuis 2012) sont les suivants.
 
- Les études macroéconomiques suggèrent souvent que les variations de taxation du capital – en particulier celle de l’impôt sur les sociétés – s’accompagnent de variations substantielles de la croissance1. Pour autant, ces résultats ne font pas consensus, en particulier parce qu’ils sont assis sur une analyse sophistiquée de corrélations entre variables économiques qui ne permet pas véritablement de conclure à un lien de cause à effet.
+• Les études macroéconomiques suggèrent souvent que les variations de taxation du capital – en particulier celle de l’impôt sur les sociétés – s’accompagnent de variations substantielles de la croissance1. Pour autant, ces résultats ne font pas consensus, en particulier parce qu’ils sont assis sur une analyse sophistiquée de corrélations entre variables économiques qui ne permet pas véritablement de conclure à un lien de cause à effet.
 
 [^1]: 1 L’allégement de l’impôt sur les sociétés aurait un impact positif sur la croissance économique.
 
@@ -1955,13 +1955,13 @@ La littérature empirique sur la fiscalité du capital s’est quant à elle int
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 76 OCTOBRE 2023 -->
 
- Les études sur données microéconomiques suggèrent que les effets de la fiscalité transitant via le coût du capital dépendent largement du type d’imposition (taxation des entreprises via IS versus taxation des ménages via imposition des dividendes et des plus-values), et des caractéristiques de l’entreprise considérée (forme de financement auquel elle a accès, structure managériale). Au-delà des nuances, la plupart des travaux empiriques convergent pour conclure à l’existence d’un effet négatif significatif sur l’investissement du niveau de l’impôt sur les sociétés, mais à l’absence d’un effet tangible du niveau d’imposition qui s’exerce sur les revenus des actionnaires (dividendes en particulier). Cette différence pourrait être expliquée par la théorie selon laquelle, pour les entreprises qui autofinancent leurs investissements, la fiscalité des dividendes pèse de façon symétrique sur le coût marginal des investissements, en terme de dividendes non distribués, et le gain marginal, en terme de dividendes espérés supplémentaires dans le futur, alors que l’imposition du bénéfice des sociétés ne pèse que sur le gain marginal de l’investissement. Une partie de la littérature empirique a par ailleurs mis en évidence l’existence d’effets « de second tour », conduisant à ce que le poids de l’imposition sur les sociétés soit porté in fine pour partie par le facteur travail (niveau de l’emploi salarié, niveau des salaires).
+• Les études sur données microéconomiques suggèrent que les effets de la fiscalité transitant via le coût du capital dépendent largement du type d’imposition (taxation des entreprises via IS versus taxation des ménages via imposition des dividendes et des plus-values), et des caractéristiques de l’entreprise considérée (forme de financement auquel elle a accès, structure managériale). Au-delà des nuances, la plupart des travaux empiriques convergent pour conclure à l’existence d’un effet négatif significatif sur l’investissement du niveau de l’impôt sur les sociétés, mais à l’absence d’un effet tangible du niveau d’imposition qui s’exerce sur les revenus des actionnaires (dividendes en particulier). Cette différence pourrait être expliquée par la théorie selon laquelle, pour les entreprises qui autofinancent leurs investissements, la fiscalité des dividendes pèse de façon symétrique sur le coût marginal des investissements, en terme de dividendes non distribués, et le gain marginal, en terme de dividendes espérés supplémentaires dans le futur, alors que l’imposition du bénéfice des sociétés ne pèse que sur le gain marginal de l’investissement. Une partie de la littérature empirique a par ailleurs mis en évidence l’existence d’effets « de second tour », conduisant à ce que le poids de l’imposition sur les sociétés soit porté in fine pour partie par le facteur travail (niveau de l’emploi salarié, niveau des salaires).
 
- Au total, la taxation du capital par l’impôt sur les sociétés semble peser non seulement sur les bénéfices imposables mais aussi sur l’investissement des entreprises et sur leur demande de travail (avec des effets sur les salaires ou sur l’emploi.
+• Au total, la taxation du capital par l’impôt sur les sociétés semble peser non seulement sur les bénéfices imposables mais aussi sur l’investissement des entreprises et sur leur demande de travail (avec des effets sur les salaires ou sur l’emploi.
 
- La littérature sur la taxation du patrimoine des ménages semble indiquer que la taxation du patrimoine a un impact durable sur son accumulation par les ménages les plus aisés. Les études les plus récentes1 suggèrent en outre que les modalités de l’imposition sur le patrimoine déterminent largement l’impact de cette imposition sur les recettes fiscales ainsi que ses effets redistributifs. Elles mettent en avant des stratégies d’évitement fiscal légal (notamment la mobilité des contribuables) et illégal de l’impôt sur le patrimoine. Ces études montrent enfin que les stratégies visant à échapper à l’impôt peuvent être contrecarrées par des dispositifs complémentaires reposant sur un contrôle renforcé ou des incitations à la divulgation du patrimoine dissimulé.
+• La littérature sur la taxation du patrimoine des ménages semble indiquer que la taxation du patrimoine a un impact durable sur son accumulation par les ménages les plus aisés. Les études les plus récentes1 suggèrent en outre que les modalités de l’imposition sur le patrimoine déterminent largement l’impact de cette imposition sur les recettes fiscales ainsi que ses effets redistributifs. Elles mettent en avant des stratégies d’évitement fiscal légal (notamment la mobilité des contribuables) et illégal de l’impôt sur le patrimoine. Ces études montrent enfin que les stratégies visant à échapper à l’impôt peuvent être contrecarrées par des dispositifs complémentaires reposant sur un contrôle renforcé ou des incitations à la divulgation du patrimoine dissimulé.
 
- La littérature estimant l’effet de la taxation sur les revenus du patrimoine des ménages est moins fournie. Il semble qu’une baisse de la taxation sur les dividendes augmente les dividendes distribués. Cet effet pourrait être dû en partie à des comportements de redénomination des rémunérations (income shifting) ou de thésaurisation des dividendes en vue d’une liquidation lorsque la fiscalité devient plus favorable, mais l’ampleur de ces phénomènes reste très incertaine.
+• La littérature estimant l’effet de la taxation sur les revenus du patrimoine des ménages est moins fournie. Il semble qu’une baisse de la taxation sur les dividendes augmente les dividendes distribués. Cet effet pourrait être dû en partie à des comportements de redénomination des rémunérations (income shifting) ou de thésaurisation des dividendes en vue d’une liquidation lorsque la fiscalité devient plus favorable, mais l’ampleur de ces phénomènes reste très incertaine.
 
 [^1]: 1 Voir France Stratégie (2020), Comité d’évaluation des réformes de la fiscalité du capital. Deuxième rapport, octobre.
 
@@ -1971,11 +1971,11 @@ La littérature empirique sur la fiscalité du capital s’est quant à elle int
 
 En ce qui concerne la littérature empirique française sur les effets de la fiscalité du capital, elle s’est intéressée non seulement à évaluer les effets des réformes antérieures à celles de 2018, en particulier la barémisation des dividendes ; mais aussi les effets des réformes de 2018 à l’instar du prélèvement forfaitaire unique (PFU) et de l’impôt sur la fortune immobilière (IFI). Les principaux enseignements tirés de cette littérature sont les suivants.
 
- Concernant l’évaluation de la barémisation des dividendes en 2013, les études documentées1 dans le rapport 2020 du comité ont établi un lien causal de la barémisation de 2013 sur la baisse des montants des dividendes versés. Toutefois, l’ampleur de cette baisse reste incertaine, car de nombreuses réformes sont intervenues concomitamment, ayant également affecté la taxation des revenus du capital (soumission à cotisation sociale des revenus versés aux gérants de SARL notamment). Aucun effet significatif n’a été identifié sur l’investissement et l’emploi (voir l’Encadré 1 pour une étude trouvant des résultats différents).
+• Concernant l’évaluation de la barémisation des dividendes en 2013, les études documentées1 dans le rapport 2020 du comité ont établi un lien causal de la barémisation de 2013 sur la baisse des montants des dividendes versés. Toutefois, l’ampleur de cette baisse reste incertaine, car de nombreuses réformes sont intervenues concomitamment, ayant également affecté la taxation des revenus du capital (soumission à cotisation sociale des revenus versés aux gérants de SARL notamment). Aucun effet significatif n’a été identifié sur l’investissement et l’emploi (voir l’Encadré 1 pour une étude trouvant des résultats différents).
 
- Concernant l’évaluation de l’instauration du PFU, les travaux empiriques2 ont mis en évidence l’existence d’un effet causal de l’instauration du PFU sur la hausse des dividendes perçus par les ménages, qui expliquerait plus de la moitié de la hausse observée au niveau macroéconomique en 2018, mais aucun effet n’a pu être identifié sur l’économie réelle (investissement, emploi, etc.).
+• Concernant l’évaluation de l’instauration du PFU, les travaux empiriques2 ont mis en évidence l’existence d’un effet causal de l’instauration du PFU sur la hausse des dividendes perçus par les ménages, qui expliquerait plus de la moitié de la hausse observée au niveau macroéconomique en 2018, mais aucun effet n’a pu être identifié sur l’économie réelle (investissement, emploi, etc.).
 
- Concernant l’évaluation du remplacement de l’ISF par l’IFI, une équipe de recherche3, pour la première fois, s’est attachée à estimer l’effet causal de l’ISF sur le comportement des firmes (versement des dividendes, investissement et masse salariale) ainsi que sur leur gouvernance. Les résultats encore préliminaires ne permettent pas d’établir de façon robuste l’impact de cette réforme sur l’accroissement des dividendes versés. En revanche, ces travaux4 montrent que les entreprises dont les actionnaires étaient majoritairement plafonnés à l’ISF distribuaient moins de dividendes, moins souvent, et que c’est pour ces entreprises que la probabilité de verser des dividendes a le plus augmenté en 2018. Aucun effet de cette réforme n’est décelé sur la direction des entreprises, ni sur la circulation du capital. Ces résultats doivent cependant être interprétés avec encore plus de précaution que les précédents, dans la mesure où l’impact de la suppression de l’ISF sur la gouvernance des entreprises peut mettre plusieurs années à se matérialiser. Il peut en outre dépendre des anticipations sur la pérennité de la réforme.
+• Concernant l’évaluation du remplacement de l’ISF par l’IFI, une équipe de recherche3, pour la première fois, s’est attachée à estimer l’effet causal de l’ISF sur le comportement des firmes (versement des dividendes, investissement et masse salariale) ainsi que sur leur gouvernance. Les résultats encore préliminaires ne permettent pas d’établir de façon robuste l’impact de cette réforme sur l’accroissement des dividendes versés. En revanche, ces travaux4 montrent que les entreprises dont les actionnaires étaient majoritairement plafonnés à l’ISF distribuaient moins de dividendes, moins souvent, et que c’est pour ces entreprises que la probabilité de verser des dividendes a le plus augmenté en 2018. Aucun effet de cette réforme n’est décelé sur la direction des entreprises, ni sur la circulation du capital. Ces résultats doivent cependant être interprétés avec encore plus de précaution que les précédents, dans la mesure où l’impact de la suppression de l’ISF sur la gouvernance des entreprises peut mettre plusieurs années à se matérialiser. Il peut en outre dépendre des anticipations sur la pérennité de la réforme.
 
 [^1]: 1 Pour plus de détails sur la littérature, voir France Stratégie (2020), Comité d’évaluation des réformes de la fiscalité du capital. Deuxième rapport, op. cit., Chapitre 2.
 
@@ -2015,13 +2015,13 @@ La France se caractérise, au moins depuis le milieu des années 2000 et même a
 
 Plus précisément, après une baisse de 0,3 point entre 2017 et 2018, la part des prélèvements sur le capital des ménages et des entreprises françaises enregistre une hausse de 0,3 point entre 2018 et 2020, avant de baisser à nouveau de 0,2 point entre 2020 et 2021 pour atteindre 10,5 points, peu ou prou le niveau moyen de 2012 à 2017. Comptablement, cette évolution en 2021 s’explique par :
 
- une baisse de 0,1 point de la part dans le PIB des prélèvements sur le revenu des indépendants (Graphique 7c), qui était stable depuis 2017 ;
+− une baisse de 0,1 point de la part dans le PIB des prélèvements sur le revenu des indépendants (Graphique 7c), qui était stable depuis 2017 ;
 
- une baisse de 0,2 point de la part dans le PIB des prélèvements sur le stock du capital des entreprises et des ménages (Graphique 7d) ;
+− une baisse de 0,2 point de la part dans le PIB des prélèvements sur le stock du capital des entreprises et des ménages (Graphique 7d) ;
 
- a contrario, la part dans le PIB des prélèvements sur les revenus du capital des ménages a augmenté de nouveau de 0,1 point – comme en 2018 – (Graphique 7b), du fait de la forte augmentation des versements de dividendes.
+− a contrario, la part dans le PIB des prélèvements sur les revenus du capital des ménages a augmenté de nouveau de 0,1 point – comme en 2018 – (Graphique 7b), du fait de la forte augmentation des versements de dividendes.
 
- on peut enfin noter que la part dans le PIB des prélèvements sur les revenus du capital des entreprises (Graphique 7a) a évolué en dents de scie depuis les réformes 2018, oscillant entre 2,9 % et 3 %.
+− on peut enfin noter que la part dans le PIB des prélèvements sur les revenus du capital des entreprises (Graphique 7a) a évolué en dents de scie depuis les réformes 2018, oscillant entre 2,9 % et 3 %.
 
 Graphique 7 – Part des prélèvements sur le capital dans le PIB sur la décennie écoulée
 
@@ -2251,9 +2251,9 @@ Il faut souligner qu’en raison de la crise sanitaire liée à la pandémie de 
 
 Le taux statutaire maximal de l’impôt sur les sociétés en France1 a diminué, passant de 34,4 % en 2019 à 25,8 % depuis 2022, ce qui classe la France au cinquième rang des pays de l’Union européenne en 2023 (21,2 % en moyenne au sein de l’UE en 2023), désormais derrière l’Allemagne (29,9 %) (Graphique 10). Rappelons que les taux statutaires ne représentent toutefois pas parfaitement le niveau d’impôt :
 
- les règles d’assiette peuvent induire un effet significatif sur le montant réellement acquitté : à taux égal, une entreprise peut payer un montant d’impôt bien moindre dans un pays si les règles fiscales en vigueur lui permettent de déduire un montant important de dépenses de son assiette. C’est notamment souvent le cas pour des frais liés à la R & D, les charges financières, et la possibilité de report des déficits en amont et en aval ;
+• les règles d’assiette peuvent induire un effet significatif sur le montant réellement acquitté : à taux égal, une entreprise peut payer un montant d’impôt bien moindre dans un pays si les règles fiscales en vigueur lui permettent de déduire un montant important de dépenses de son assiette. C’est notamment souvent le cas pour des frais liés à la R & D, les charges financières, et la possibilité de report des déficits en amont et en aval ;
 
- les tax rulings, ces accords directs entre certaines administrations fiscales et des multinationales sur des dispositifs dérogatoires au droit classique, font de facto baisser l’impôt acquitté par rapport au taux théorique.
+• les tax rulings, ces accords directs entre certaines administrations fiscales et des multinationales sur des dispositifs dérogatoires au droit classique, font de facto baisser l’impôt acquitté par rapport au taux théorique.
 
 Graphique 10 – Taux statutaires d’IS 2022 (y compris contributions additionnelles)
 
@@ -2285,11 +2285,11 @@ Source : France Stratégie, à partir de Commission européenne (2022), Taxation
 
 Pour finir, il convient de signaler que, en comparaison internationale, la France se distingue par un poids élevé des impôts sur la production1, alors qu’à l’inverse le taux de TVA est relativement modéré en France2. À cet égard, dans le cadre du Plan de relance, les impôts de production ont été abaissés de 10 milliards d’euros à partir de 2021. Cette baisse repose sur la combinaison de trois mesures :
 
- une réduction de moitié de la cotisation sur la valeur ajoutée des entreprises (CVAE) pour toutes les entreprises redevables de cet impôt, ce qui correspond à la suppression de la part régionale ;
+• une réduction de moitié de la cotisation sur la valeur ajoutée des entreprises (CVAE) pour toutes les entreprises redevables de cet impôt, ce qui correspond à la suppression de la part régionale ;
 
- une réduction de moitié des impôts fonciers des établissements industriels (taxe foncière sur les propriétés bâties et cotisation foncière des entreprises) pour environ 32 000 entreprises exploitant 86 000 établissements ;
+• une réduction de moitié des impôts fonciers des établissements industriels (taxe foncière sur les propriétés bâties et cotisation foncière des entreprises) pour environ 32 000 entreprises exploitant 86 000 établissements ;
 
- enfin, le taux de plafonnement de la contribution économique territoriale a été abaissé de 3 % à 2 % de la valeur ajoutée de l’entreprise.
+• enfin, le taux de plafonnement de la contribution économique territoriale a été abaissé de 3 % à 2 % de la valeur ajoutée de l’entreprise.
 
 En outre, la loi des finances pour 2023 a prévu de baisser encore les impôts de production de 9 milliards d’euros à compter de 2023, en supprimant la cotisation sur la valeur ajoutée des entreprises (CVAE). Environ 4 milliards ont été déjà supprimés en 2023, la suppression de 5 milliards3 d’euros restants en 2024 devant être étalés sur quatre ans, de 2024 à 2027, à raison d’un peu plus d’un milliard d’euros chaque année.
 
@@ -2391,13 +2391,13 @@ Source : calculs France Stratégie, d’après Eurostat, système européen des 
 
 Les courbes relatives à l’Union européenne sont évidemment plus lisses que celles qui concernent la France, par simple effet de moyennisation des trajectoires des différents pays (Graphique 11). De cette comparaison, on peut retenir les points suivants.
 
- La part de l’excédent net d’exploitation des SNF qui est distribuée aux actionnaires est toujours inférieure en France à ce qu’elle est en moyenne en Europe, où cette part est néanmoins décroissante, passante de 48 % au début des années 2000 à moins de 40 % en 2021. Une telle tendance n’est pas à l’œuvre en France.
+• La part de l’excédent net d’exploitation des SNF qui est distribuée aux actionnaires est toujours inférieure en France à ce qu’elle est en moyenne en Europe, où cette part est néanmoins décroissante, passante de 48 % au début des années 2000 à moins de 40 % en 2021. Une telle tendance n’est pas à l’œuvre en France.
 
- La part de l’excédent net d’exploitation consacrée à l’impôt sur les sociétés croît en France un peu plus vite qu’en Europe. Cette part est par ailleurs toujours supérieure en France à ce qu’elle est en moyenne en Europe (autour de 30 % en France, autour de 20 % en Europe).
+• La part de l’excédent net d’exploitation consacrée à l’impôt sur les sociétés croît en France un peu plus vite qu’en Europe. Cette part est par ailleurs toujours supérieure en France à ce qu’elle est en moyenne en Europe (autour de 30 % en France, autour de 20 % en Europe).
 
- En France comme en Europe, la part de l’excédent net d’exploitation consacrée à la rémunération des créanciers a beaucoup baissé depuis le début des années 2000 et surtout depuis 2008. Elle est plus élevée (4 %) pour les SNF françaises que pour les SNF européennes (2 %), ce qui est cohérent avec le plus grand endettement des premières.
+• En France comme en Europe, la part de l’excédent net d’exploitation consacrée à la rémunération des créanciers a beaucoup baissé depuis le début des années 2000 et surtout depuis 2008. Elle est plus élevée (4 %) pour les SNF françaises que pour les SNF européennes (2 %), ce qui est cohérent avec le plus grand endettement des premières.
 
- Enfin, le ratio entre épargne nette et excédent net d’exploitation suit des mouvements parallèles en France et en Europe, avec néanmoins des variations beaucoup moins importantes en Europe puisque d’éventuelles évolutions divergentes entre pays peuvent s’annuler. Depuis la crise de 2008, cette part augmente continûment en Europe (11 % en 2008, 31 % en 2021). Elle a augmenté très fortement en France entre 2009 (- 3 %) et 2016 (25 %) et semble osciller autour de 25 % depuis si l’on met de côté les année 2020 et 2021, sans doute assez exceptionnelles.
+• Enfin, le ratio entre épargne nette et excédent net d’exploitation suit des mouvements parallèles en France et en Europe, avec néanmoins des variations beaucoup moins importantes en Europe puisque d’éventuelles évolutions divergentes entre pays peuvent s’annuler. Depuis la crise de 2008, cette part augmente continûment en Europe (11 % en 2008, 31 % en 2021). Elle a augmenté très fortement en France entre 2009 (- 3 %) et 2016 (25 %) et semble osciller autour de 25 % depuis si l’on met de côté les année 2020 et 2021, sans doute assez exceptionnelles.
 
 Pour résumer, les SNF françaises utiliseraient davantage leur excédent net d’exploitation que les SNF européennes pour rémunérer les créanciers et payer des impôts. Inversement, elles distribueraient une part plus faible de leurs bénéfices aux actionnaires, même si l’écart s’est beaucoup réduit depuis 2017, à la fois parce que la part des bénéfices qui est distribuée a beaucoup augmenté en France depuis cette date et parce que cette part est en baisse quasi-continue en Europe depuis deux décennies.
 
@@ -2651,13 +2651,13 @@ Source : calculs France Stratégie, à partir des données OCDE
 
 Au total, cette analyse de comparaison internationale nous conduit à retenir les enseignements suivants.
 
- L’imposition du capital était, avant les réformes de 2018, globalement plus lourde en France que dans les autres pays de l’OCDE, en particulier sur les actifs mobiliers. Ces réformes ont rapproché la fiscalité du capital de la France de celles des autres pays industrialisés (telles qu’elles étaient en 2016), notamment de l’Allemagne, du Royaume-Uni et des États-Unis.
+• L’imposition du capital était, avant les réformes de 2018, globalement plus lourde en France que dans les autres pays de l’OCDE, en particulier sur les actifs mobiliers. Ces réformes ont rapproché la fiscalité du capital de la France de celles des autres pays industrialisés (telles qu’elles étaient en 2016), notamment de l’Allemagne, du Royaume-Uni et des États-Unis.
 
- Cette convergence concerne au premier chef les contribuables les plus aisés. La progressivité de l’impôt reste visible en France sur la plupart des actifs, mais elle a été fortement réduite par les réformes.
+• Cette convergence concerne au premier chef les contribuables les plus aisés. La progressivité de l’impôt reste visible en France sur la plupart des actifs, mais elle a été fortement réduite par les réformes.
 
- Aussi bien avant qu’après les réformes françaises de la fiscalité du capital, la résidence principale apparaît comme l’actif le moins taxé (en dehors bien sûr des placements défiscalisés). Cela ne s’observe pas nécessairement dans les autres pays du fait d’une fiscalité plus légère, notamment sur les actifs financiers. À l’inverse, le locatif apparaît presque systématiquement comme l’actif le plus taxé1.
+• Aussi bien avant qu’après les réformes françaises de la fiscalité du capital, la résidence principale apparaît comme l’actif le moins taxé (en dehors bien sûr des placements défiscalisés). Cela ne s’observe pas nécessairement dans les autres pays du fait d’une fiscalité plus légère, notamment sur les actifs financiers. À l’inverse, le locatif apparaît presque systématiquement comme l’actif le plus taxé1.
 
- Cette comparaison internationale est réalisée sur la base des systèmes fiscaux en place dans les autres pays en 2016 et l’analyse, pour être consolidée, devra tenir compte des modifications de fiscalité qui ont pu se produire dans le même temps au sein des autres pays.
+• Cette comparaison internationale est réalisée sur la base des systèmes fiscaux en place dans les autres pays en 2016 et l’analyse, pour être consolidée, devra tenir compte des modifications de fiscalité qui ont pu se produire dans le même temps au sein des autres pays.
 
 [^1]: 1 Systématiquement pour les contribuables à faibles et moyens revenus avant et après les réformes et systématiquement pour les contribuables à hauts revenus uniquement après les réformes.
 
@@ -3105,11 +3105,11 @@ Une autre limite soulignée par le comité est que la modélisation des taux d�
 
 Une fois ces limites posées, il n’en demeure pas moins que des enseignements semblent pouvoir être tirés de cet exercice de comparaison internationale.
 
- Les TEIs permettent de déduire comment la conception de la politique fiscale entraîne des différences dans l’imposition effective des revenus du capital et du travail en fonction du niveau et de la composition des revenus des contribuables. Bien que les résultats du TEI ne reflètent pas les impôts réellement payés par les contribuables et ne tiennent pas compte des réactions comportementales des individus à l’impôt, ils sont néanmoins instructifs car ils indiquent les limites supérieures du TEI.
+• Les TEIs permettent de déduire comment la conception de la politique fiscale entraîne des différences dans l’imposition effective des revenus du capital et du travail en fonction du niveau et de la composition des revenus des contribuables. Bien que les résultats du TEI ne reflètent pas les impôts réellement payés par les contribuables et ne tiennent pas compte des réactions comportementales des individus à l’impôt, ils sont néanmoins instructifs car ils indiquent les limites supérieures du TEI.
 
- Les revenus du capital, en particulier les dividendes et les plus-values, sont généralement soumis à des TEIs moins élevés que les revenus salariaux au niveau personnel car dans presque tous les pays et pour tous les niveaux de revenus, les TEIs au niveau personnel pour les personnes qui perçoivent au moins une partie des revenus du capital sont inférieurs aux TEIs pour les personnes qui ne perçoivent que des revenus salariaux. Par ailleurs, l’écart entre les TEIs sur les revenus du travail et du capital s’accroît souvent avec le niveau de revenu. Cet écart est expliqué par diverses caractéristiques (dispositions) des systèmes fiscaux qui sont favorables à l’imposition du capital.
+• Les revenus du capital, en particulier les dividendes et les plus-values, sont généralement soumis à des TEIs moins élevés que les revenus salariaux au niveau personnel car dans presque tous les pays et pour tous les niveaux de revenus, les TEIs au niveau personnel pour les personnes qui perçoivent au moins une partie des revenus du capital sont inférieurs aux TEIs pour les personnes qui ne perçoivent que des revenus salariaux. Par ailleurs, l’écart entre les TEIs sur les revenus du travail et du capital s’accroît souvent avec le niveau de revenu. Cet écart est expliqué par diverses caractéristiques (dispositions) des systèmes fiscaux qui sont favorables à l’imposition du capital.
 
- Lorsque l’on tient en compte des charges fiscales totales, c’est-à-dire les impôts payés par les entreprises et les particuliers, l’imposition des revenus du capital reste généralement favorisée dans de nombreux pays, même si l’écart entre l’imposition des revenus du travail et celle des revenus du capital peut être plus faible que si l’on ne tient compte que des impôts au niveau des particuliers. Cela s’explique par le fait que les impôts sur les bénéfices au niveau de l’entreprise sont souvent plus élevés que les impôts sur le revenu du travail au niveau de l’entreprise (CSS de l’employeur). Toutefois, certains pays affichent des charges fiscales totales plus élevées sur le capital que sur le travail pour certains ou tous les niveaux de revenus.
+• Lorsque l’on tient en compte des charges fiscales totales, c’est-à-dire les impôts payés par les entreprises et les particuliers, l’imposition des revenus du capital reste généralement favorisée dans de nombreux pays, même si l’écart entre l’imposition des revenus du travail et celle des revenus du capital peut être plus faible que si l’on ne tient compte que des impôts au niveau des particuliers. Cela s’explique par le fait que les impôts sur les bénéfices au niveau de l’entreprise sont souvent plus élevés que les impôts sur le revenu du travail au niveau de l’entreprise (CSS de l’employeur). Toutefois, certains pays affichent des charges fiscales totales plus élevées sur le capital que sur le travail pour certains ou tous les niveaux de revenus.
 
 Ces résultats ont des implications significatives à la fois pour l’efficacité et l’équité, mais des travaux supplémentaires seront nécessaires pour identifier les options de réforme potentielles.
 
@@ -3506,15 +3506,15 @@ Les graphiques 24a et 24b représentent l’évolution de ces deux taux d’impo
 
 L’analyse des graphiques 24a et 24b permet de dégager les résultats suivants :
 
- Lorsque l’on considère le revenu fiscal comme seule mesure de la capacité
+− Lorsque l’on considère le revenu fiscal comme seule mesure de la capacité
 
 contributive, la progressivité des prélèvements payés directement par les foyers fiscaux, voulue par le législateur, se vérifie, même si on constate une légère baisse du taux d’imposition à partir du dernier dix-millime. Cette progressivité est principalement le fait de l’IR et dans une moindre mesure de l’ISF.
 
- En revanche, lorsque l’on considère le revenu économique comme seule mesure de
+− En revanche, lorsque l’on considère le revenu économique comme seule mesure de
 
 la capacité contributive des ménages, les prélèvements censés contribuer à la progressivité du système fiscal sont très peu payés par les ménages les plus riches. La régressivité des prélèvements personnels s’observe au sommet de la distribution des revenus. En effet, les prélèvements personnels restent progressifs jusqu’à un niveau élevé de revenu (autour de 600 000 euros de revenu économique annuel, soit le top 0,1 %), mais ils deviennent fortement régressifs passé ce niveau, jusqu’à ne représenter plus que 2 % du revenu économique parmi les 378 ménages les plus aisés contre 35 % environ à l’entrée du dernier centile de revenu économique (autour de 170 000 euros annuels). Selon les auteurs, cette régressivité s’explique par le fait qu’au fur et à mesure que l’on s’élève dans la distribution des revenus, les foyers fiscaux reçoivent de plus en plus de revenus par le biais des bénéfices des sociétés qu’ils détiennent, sans pour autant décider de se distribuer tous ces bénéfices.
 
- Le rôle de l’impôt sur les sociétés au sommet de la distribution des revenus. L’analyse
+− Le rôle de l’impôt sur les sociétés au sommet de la distribution des revenus. L’analyse
 
 du graphique 24b nous révèle que cette forte régressivité des impôts personnels est en partie compensée par le paiement de l’impôt sur les sociétés. L’imposition sur les sociétés est mineure à l’entrée dans le 1 % des ménages ayant le revenu économique le plus élevé, et devient prépondérante au sein des 0,01 % des ménages les plus riches, dont la plupart des revenus sont logés dans les sociétés qu’ils contrôlent. Les auteurs précisent que ce transfert d’une assiette de revenus imposables à l’IR vers une assiette de revenus uniquement imposables à l’IS n’est toutefois pas neutre du point de vue du fardeau fiscal global supporté par les ménages les plus riches. En effet, par ce biais, le taux des impositions assises sur le revenu et le patrimoine personnels (cotisations incluses), situé au plus haut autour de 59 %, est remplacé par le taux bien plus bas de l’IS, de 33,33 % en 2016. Il y a donc bien une forte régressivité du taux d’imposition global une fois passé le seuil des 0,1 % les plus riches, avec un taux global passant de 46 % à ce seuil à 26 % parmi les 0,000 2 % les plus riches.
 
@@ -3536,11 +3536,11 @@ Source : Bach et al. (2023a), p. 6
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 127 OCTOBRE 2023 -->
 
- Il est important de noter que cette régressivité apparaît tout en haut de la distribution
+− Il est important de noter que cette régressivité apparaît tout en haut de la distribution
 
 des revenus. Ainsi, la majorité des foyers les plus aisés (95 % des 378 000 foyers au sein du top 1 % des revenus) paient des impôts personnels importants du fait de la progressivité du barème, mais les 37 800 foyers fiscaux aux revenus les plus élevés (le top 0,01 %) bénéficient d’un taux global d’imposition plus faible. Pour bien mettre en perspective la régressivité du système fiscal au sommet de la distribution des revenus, les auteurs fixent comme point de référence, le taux d’imposition obtenu si le revenu économique était intégré dans sa totalité au barème d’imposition des revenus personnels voulu par le législateur. Dans le graphique 24b, ce niveau d’imposition est appelé « contrefactuel » du revenu économique. Cet exercice permet de conclure que, pour les 0,000 2 % les plus riches, le taux effectif global d’imposition du revenu économique passerait de 26 % à 59 % si le barème des impôts personnels leur était appliqué, et si ce changement n’entraînait aucune réponse comportementale de leur part.
 
- Comparaisons internationales. Les auteurs recensent les études disponibles à
+− Comparaisons internationales. Les auteurs recensent les études disponibles à
 
 l’étranger (en Suède [Bach, Calvet et Sodini, 2020]1, aux Pays-Bas [Bruil et al., 2022])2, en Nouvelle-Zélande [New Zealand Inland Revenue, 2023]3 et dans une moindre mesure aux États-Unis [Leiserson et Yagan, 2021])4, portant sur l’analyse de la progressivité du système fiscal. Leur conclusion est qu’il existe une forme de régressivité en haut de la distribution des revenus, dans leur système fiscal. Même si les méthodologies et les sources varient selon les études, le mécanisme de régressivité au sommet de la distribution des revenus est similaire dans la plupart des pays européens. Ce mécanisme de régressivité au sommet de la distribution, des revenus a été accentué par la baisse généralisée des taux de l’impôt sur les sociétés. En conséquence, l’IPP conclut que le système fiscal français n’offre pas une situation plus avantageuse aux très grandes fortunes que ses voisins.
 
@@ -4455,9 +4455,9 @@ En 2022, les flux de placements financiers des ménages ont atteint 158,7 millia
 
 Pour ramener le taux d’inflation vers sa cible de 2 %, la politique monétaire de la BCE s’est durcie à partir du milieu de l’année 2022, les hausses successives des taux directeurs ont entraîné une forte remontée des rémunérations des produits financiers détenus par les ménages, avec toutefois une hétérogénéité selon les produits (voir Graphique 43 infra). Cette situation a conduit les ménages à réallouer des montants significatifs :
 
- en faveur des livrets A (+ 31,1 milliards), des livrets de développement durable et solidaire (+ 7,9 milliards), des livrets d’épargne populaire (+ 9,5 milliards), des dépôts à terme (+ 9,8 milliards) ;
+− en faveur des livrets A (+ 31,1 milliards), des livrets de développement durable et solidaire (+ 7,9 milliards), des livrets d’épargne populaire (+ 9,5 milliards), des dépôts à terme (+ 9,8 milliards) ;
 
- en défaveur des livrets ordinaires, des plans d’épargne logement (- 8,2 milliards), et surtout des dépôts à vue (+ 7,4 milliards sur l’année, mais - 29,6 milliards depuis juillet).
+− en défaveur des livrets ordinaires, des plans d’épargne logement (- 8,2 milliards), et surtout des dépôts à vue (+ 7,4 milliards sur l’année, mais - 29,6 milliards depuis juillet).
 
 La hausse marquée des rendements de placements sans risque comme le livret A est susceptible d’altérer l’analyse des conséquences de l’évolution de la fiscalité du capital : en réduisant l’attrait relatif des placements sous forme de fonds propres en termes d’écart de rémunération, les ménages sont moins incités à acquérir des actions, toutes choses égales par ailleurs.
 
@@ -5669,17 +5669,17 @@ des départs et des retours1
 
 L’identification des départs et des retours des contribuables par la DGFiP a fait l’objet d’une refonte en 2021. Elle est désormais réalisée exclusivement à partir des données d’impôt sur le revenu, selon la méthode suivante :
 
- les départs IR de l’année N sont les foyers redevables de l’impôt au titre des revenus de l’année N déclarant un départ ou dont le départ est constaté au titre de l’année N ;
+− les départs IR de l’année N sont les foyers redevables de l’impôt au titre des revenus de l’année N déclarant un départ ou dont le départ est constaté au titre de l’année N ;
 
- les retours IR de l’année N sont les foyers redevables de l’impôt au titre des revenus de l’année N précédemment détectés en départ IR et déclarant un retour ou dont le retour est constaté au titre de l’année N.
+− les retours IR de l’année N sont les foyers redevables de l’impôt au titre des revenus de l’année N précédemment détectés en départ IR et déclarant un retour ou dont le retour est constaté au titre de l’année N.
 
 Les départs et les retours IR de l’année N sont identifiés sur la base de l’annonce de la date du départ ou du retour sur la déclaration au titre des revenus N ou, en l’absence de date, sur la base de la variation du régime de taxation (résident ou non-résident) qui leur est appliqué.
 
 S’agissant des retours et départs des contribuables à l’ISF/IFI :
 
- les départs ISF/IFI de l’année N sont sélectionnés parmi les départs identifiés en impôt sur les revenus de l’année N et redevables de l’ISF/IFI en année N ;
+− les départs ISF/IFI de l’année N sont sélectionnés parmi les départs identifiés en impôt sur les revenus de l’année N et redevables de l’ISF/IFI en année N ;
 
- les retours ISF/IFI de l’année N sont sélectionnés parmi les retours identifiés en impôt sur les revenus de l’année N et redevables de l’ISF/IFI en année N+1.
+− les retours ISF/IFI de l’année N sont sélectionnés parmi les retours identifiés en impôt sur les revenus de l’année N et redevables de l’ISF/IFI en année N+1.
 
 L’ensemble des départs et retours de contribuables à l’ISF/IFI est donc un sous-ensemble de la population des départs et retours IR, la résidence fiscale définie à l’article 4 B du Code général des impôts étant une notion relative à l’impôt sur le revenu.
 
@@ -6389,7 +6389,7 @@ Malgré ces difficultés d’identification, les équipes de recherche ont été
 
 Malgré les évaluations peu conclusives des équipes de recherche, le comité a considéré dans son avis au rapport de 2021 que la majorité de cette augmentation a bien été causée par l’instauration du PFU. Plusieurs éléments plaident en ce sens :
 
- les résultats des évaluations de la réforme de la barémisation, qui peut être considérée
+− les résultats des évaluations de la réforme de la barémisation, qui peut être considérée
 
 à maints égards comme la réforme miroir du PFU, sont sans ambiguïté ;
 
@@ -6397,21 +6397,21 @@ Malgré les évaluations peu conclusives des équipes de recherche, le comité a
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 223 OCTOBRE 2023 -->
 
- au niveau macroéconomique, les dividendes ont chuté en 2013 simultanément à la mise
+− au niveau macroéconomique, les dividendes ont chuté en 2013 simultanément à la mise
 
 en place de la barémisation, puis ont retrouvé leur niveau initial en 2018 simultanément à la mise en place du PFU, et se sont maintenus à ce niveau en 2019 et 2020 ;
 
- le surcroît de versement de dividendes est essentiellement observé chez les
+− le surcroît de versement de dividendes est essentiellement observé chez les
 
 entreprises non cotées contrôlées par des personnes physiques, susceptibles de pouvoir adapter le montant de dividendes versés en fonction de leur fiscalité.
 
 Pour autant, d’autres éléments laissent penser que la hausse marquée des dividendes enregistrée en 2018 pourrait ne pas être exclusivement due à l’instauration du PFU ;
 
- au niveau individuel, les foyers dont les dividendes ont été fortement réduits en 2013
+− au niveau individuel, les foyers dont les dividendes ont été fortement réduits en 2013
 
 ne contribuent que pour une part minoritaire à la hausse des dividendes à partir de 2018 : sur les 7 milliards d’euros de hausse de dividendes en 2018-2019 au sein du panel, 2 milliards d’euros proviennent des contribuables dont les dividendes ont à la fois fortement baissé en 2013 et les années suivantes, puis fortement augmenté en 2018-2019 ;
 
- d’autres facteurs peuvent avoir contribué à la hausse des dividendes en 2018.
+− d’autres facteurs peuvent avoir contribué à la hausse des dividendes en 2018.
 
 L’année 2017 correspond à la première année de franche amélioration de la conjoncture, après plusieurs années d’activité en berne. L’annonce d’une « double année » de CICE en 2019 a pu conforter les anticipations des chefs d’entreprise sur leur capacité à se verser des dividendes. Quant au remplacement de l’ISF par l’IFI, elle a pu avoir un effet baissier sur les dividendes pour les actionnaires qui avaient besoin de dividendes pour payer l’ISF, mais aussi haussier pour les actionnaires qui réduisaient au maximum leurs dividendes afin de bénéficier à plein du plafonnement de l’ISF (en fonction du revenu).
 
@@ -6931,9 +6931,9 @@ b/ En contrôlant de l’effet des autres réformes
 
 Notes :
 
- les coefficients de régression correspondent à l’effet d’un point d’exposition au réforme supplémentaire sur les années 2017-2022, avec effets fixes pour chaque secteur-année (maille à 20 secteurs). Les coefficients du graphique 77b sont obtenus en ajoutant le taux d’exposition aux autres réformes comme contrôles. Les barres d’erreur représentent les intervalles de confiance à 95 %.
+− les coefficients de régression correspondent à l’effet d’un point d’exposition au réforme supplémentaire sur les années 2017-2022, avec effets fixes pour chaque secteur-année (maille à 20 secteurs). Les coefficients du graphique 77b sont obtenus en ajoutant le taux d’exposition aux autres réformes comme contrôles. Les barres d’erreur représentent les intervalles de confiance à 95 %.
 
- le taux de création d’entreprises (hors microentreprises et entreprises individuelles) est compris entre 8 % et 10 % par an entre 2012 et 2022.
+− le taux de création d’entreprises (hors microentreprises et entreprises individuelles) est compris entre 8 % et 10 % par an entre 2012 et 2022.
 
 Lecture : en contrôlant l’effet des autres réformes, l’effet d’une hausse d’un point du taux d’exposition générée par la baisse de l’IS ou l’instauration du PFU induirait des créations d’entreprises supplémentaires à hauteur de 0,4 % du stock d’entreprises. L’intervalle de confiance à 95 % va de + 0,18 % à + 0,65 %.
 
@@ -7775,9 +7775,9 @@ Tableau A2 – Détails de calcul des TEIs non-intégrés pour les contribuables
 
 Notes :
 
- le revenu brut moyen annuel en 2021 est de 39 971 euros ;
+− le revenu brut moyen annuel en 2021 est de 39 971 euros ;
 
- lorsque les dividendes sont imposés selon le barème progressif, un abattement de 40 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués.
+− lorsque les dividendes sont imposés selon le barème progressif, un abattement de 40 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués.
 
 Lecture : pour un ménage percevant comme seul revenu un dividende de 119 913 euros, représentant trois fois le salaire moyen, les prélèvements sociaux s’élèvent à 20 625 euros et l’impôt sur le revenu au barème (plus intéressant que le PFU), à 13 144 euros. Au total, le taux effectif d’imposition est de 28 %.
 
@@ -7809,9 +7809,9 @@ Tableau A3 – Détails de calcul des TEIs non-intégrés pour les contribuables
 
 Notes :
 
- Le revenu brut moyen annuel en 2021 est de 39 971 euros ;
+− Le revenu brut moyen annuel en 2021 est de 39 971 euros ;
 
- lorsque les plus-values sont imposées selon le barème progressif, un abattement de 65 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués (car on suppose que les actions ont une durée de détention au moins égale à huit ans).
+− lorsque les plus-values sont imposées selon le barème progressif, un abattement de 65 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués (car on suppose que les actions ont une durée de détention au moins égale à huit ans).
 
 Lecture : pour un ménage percevant comme seul revenu une plus-value de long terme de 119 913 euros, représentant trois fois le salaire moyen, les prélèvements sociaux s’élèvent à 20 625 euros et l’impôt sur le revenu au barème (plus intéressant que le PFU), à 4 150 euros. Au total, le taux effectif d’imposition est de 21 %.
 
@@ -7843,9 +7843,9 @@ Tableau A4 – Détails de calcul des TEIs non-intégrés pour les contribuables
 
 Notes :
 
- le revenu brut moyen annuel en 2021 est de 39 971 euros ;
+− le revenu brut moyen annuel en 2021 est de 39 971 euros ;
 
- lorsque les plus-values sont imposées selon le barème progressif, un abattement de 65 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués (car on suppose que les actions ont une durée de détention au moins égale à huit ans).
+− lorsque les plus-values sont imposées selon le barème progressif, un abattement de 65 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués (car on suppose que les actions ont une durée de détention au moins égale à huit ans).
 
 Lecture : pour un ménage dont le seul revenu est une plus-value à long terme de 119 913 euros (représentant trois fois le salaire moyen), constituée progressivement sur quatre ans (soit 29 978 euros par an), les cotisations sociales sur les 29 978 euros s’élèvent à 5 156 euros et l’impôt sur le revenu au barème (plus intéressant que le PFU) à 0 euro. Au total, le taux d’imposition effectif est de 17 %.
 
@@ -7883,9 +7883,9 @@ des revenus composés de 50 % de salaires et 50 % de dividendes
 
 Notes :
 
- le revenu brut moyen annuel en 2021 est de 39 971 euros ;
+− le revenu brut moyen annuel en 2021 est de 39 971 euros ;
 
- lorsque les dividendes sont imposés selon le barème progressif, un abattement de 40 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués.
+− lorsque les dividendes sont imposés selon le barème progressif, un abattement de 40 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués.
 
 Lecture : pour un ménage percevant un revenu composé de 50 % de dividende et 50 % de salaires de 119 913 euros, représentant trois fois le salaire moyen, les prélèvements sociaux s’élèvent à 22 881 euros (10 313 +12 568) et l’impôt sur le revenu au barème (plus intéressant que le PFU), à 14 475 euros. Au total, le taux effectif d’imposition est de 31 %.
 
@@ -7923,9 +7923,9 @@ des revenus composés de 50 % de salaires et 50 % de plus-values à long terme
 
 Notes :
 
- le revenu brut moyen annuel en 2021 est de 39 971 euros ;
+− le revenu brut moyen annuel en 2021 est de 39 971 euros ;
 
- lorsque les plus-values sont imposées selon le barème progressif, un abattement de 65 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués (car on suppose que les actions ont une durée de détention d’au moins huit ans).
+− lorsque les plus-values sont imposées selon le barème progressif, un abattement de 65 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués (car on suppose que les actions ont une durée de détention d’au moins huit ans).
 
 Lecture : pour un ménage percevant un revenu composé de 50 % de plus-values à long terme et 50 % de salaires de 119 913 euros, représentant trois fois le salaire moyen, les prélèvements sociaux s’élèvent à 22 881 euros (10 313 +12 568) et l’impôt sur le revenu au barème (plus intéressant que le PFU), à 11 713 euros. Au total, le taux effectif d’imposition est de 29 %.
 
@@ -7966,11 +7966,11 @@ Tableau A7 – Détails de calcul des TEIs intégrés pour les contribuables ne 
 
 Notes :
 
- le revenu brut moyen annuel en 2021 est de 39 971 euros ;
+− le revenu brut moyen annuel en 2021 est de 39 971 euros ;
 
- le bénéfice avant IS est obtenu en divisant les dividendes par le chiffre (1-26,5 %), 26,5 % étant le taux d’IS en 2021 ;
+− le bénéfice avant IS est obtenu en divisant les dividendes par le chiffre (1-26,5 %), 26,5 % étant le taux d’IS en 2021 ;
 
- lorsque les dividendes sont imposés selon le barème progressif, un abattement de 40 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués.
+− lorsque les dividendes sont imposés selon le barème progressif, un abattement de 40 % ainsi qu’une déduction de 6,8 % de la CSG sont appliqués.
 
 Lecture : pour un ménage percevant comme seul revenu un dividende de 119 913 euros, représentant trois fois le salaire moyen, les prélèvements sociaux s’élèvent à 20 625 euros, l’impôt sur le revenu au barème (plus intéressant que le PFU), à 13 144 euros, le bénéfice avant l’impôt sur les sociétés est de 163 147 euros, et l’impôt sur les sociétés est de 43 243 euros. Au total, le taux intégré effectif d’imposition est de 47 %.
 
@@ -8009,9 +8009,9 @@ Tableau A8 – Détails de calcul des TEIs intégrés pour les contribuables ne 
 
 Notes :
 
- le revenu brut moyen annuel en 2021 est de 39 971 euros ;
+− le revenu brut moyen annuel en 2021 est de 39 971 euros ;
 
- les différences entre les TEI intégrés de France Stratégie et ceux de l’OCDE sont respectivement de 2,4 points de pourcentage, 1,69 pp, et 1,87 pp pour des niveaux de coût du travail équivalents à 1, 3 et 5 fois le salaire annuel moyen, respectivement.
+− les différences entre les TEI intégrés de France Stratégie et ceux de l’OCDE sont respectivement de 2,4 points de pourcentage, 1,69 pp, et 1,87 pp pour des niveaux de coût du travail équivalents à 1, 3 et 5 fois le salaire annuel moyen, respectivement.
 
 Lecture : pour un ménage percevant comme seul revenu un salaire de 119 913 euros, représentant trois fois le salaire moyen, les cotisations sociales du salarié s’élèvent à 24 350 euros, les cotisations sociales de l’entreprise s’élèvent à 51 720 euros, l’impôt sur le revenu à 21 566 euros, le coût total du travail de l’entreprise est de 171 642 euros. Au total, le taux intégré effectif d’imposition est de 57 %.
 
@@ -8032,15 +8032,15 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 
 Les populations cibles sont définies de la manière suivante :
 
- les départs ISF/IFI de l’année N sont sélectionnés parmi les départs identifiés en impôt sur les revenus de l’année N et redevables de l’ISF/IFI en année N ;
+− les départs ISF/IFI de l’année N sont sélectionnés parmi les départs identifiés en impôt sur les revenus de l’année N et redevables de l’ISF/IFI en année N ;
 
- les retours ISF/IFI de l’année N sont sélectionnés parmi les retours identifiés en impôt sur les revenus de l’année N et redevables de l’ISF/IFI en année N+1.
+− les retours ISF/IFI de l’année N sont sélectionnés parmi les retours identifiés en impôt sur les revenus de l’année N et redevables de l’ISF/IFI en année N+1.
 
 Cette définition fait appel aux concepts de départs et retours à l’impôt sur les revenus (IR) et qui sont définis ainsi :
 
- les départs IR de l’année N sont les foyers redevables de l’impôt au titre des revenus de l’année N déclarant un départ ou dont le départ est constaté au titre de l’année N ;
+− les départs IR de l’année N sont les foyers redevables de l’impôt au titre des revenus de l’année N déclarant un départ ou dont le départ est constaté au titre de l’année N ;
 
- les retours IR de l’année N sont les foyers redevables de l’impôt au titre des revenus de l’année N précédemment détectés en départ IR et déclarant un retour ou dont le retour est constaté au titre de l’année N.
+− les retours IR de l’année N sont les foyers redevables de l’impôt au titre des revenus de l’année N précédemment détectés en départ IR et déclarant un retour ou dont le retour est constaté au titre de l’année N.
 
 La population cible telle qu’elle est définie est donc un sous-ensemble de la population des départs et retours IR, la résidence fiscale définie à l’article 4 B du Code général des impôts étant une notion relative à l’impôt sur le revenu.
 

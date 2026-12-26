@@ -421,7 +421,7 @@ Des approches statiques des deux piliers ont pu être réalisées, mais la produ
 <!-- p. 25 -->
 <!-- pied-page: 19 -->
 
-####  Le pilier 1
+#### ➢ Le pilier 1
 
 Le calcul effectué permet d’estimer l’impact sur l’assiette taxable française de l’application du pilier 1 sur le champ des déclarants CbCR français. Les deux types de clefs de source sont appliquées, et les paramètres retenus sont 10 % du chiffre d’affaires comme seuil du surprofit et une redistribution de 20 % de ce surprofit.
 
@@ -441,7 +441,7 @@ Les montants agrégés apparaissent faibles. L’estimation indique une perte d�
 
 Au total, le résultat portant uniquement sur la réallocation de l’impôt dû par les multinationales ayant leur siège en France aboutit in fine à une perte très mesurée pour la France, qui serait très certainement plus que compensée par le surcroît d’impôt acquitté en France par les multinationales étrangères (estimation cependant impossible sans les données CbCR de l’ensemble des pays). De plus, elles reposent sur des données 2017 et ne prennent pas en compte la dynamique de l’économie numérique.
 
-####  Le pilier 2
+#### ➢ Le pilier 2
 
 L’analyse fondée sur l’étude des grands groupes fiscaux8 conduit probablement à surestimer les recettes fiscales induites par la réforme, puisque le champ des groupes fiscaux est plus large que celui des groupes fiscaux appartenant à une multinationale.
 

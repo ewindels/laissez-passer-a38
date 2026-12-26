@@ -2873,13 +2873,13 @@ La présente mesure vise donc à compléter les mesures de lutte contre le non-r
 
 ###### b) Autres options possibles
 
-######  Sur la revalorisation des petites retraites
+###### • Sur la revalorisation des petites retraites
 
 La mesure choisie vise une augmentation de minima de pension et non de l’allocation de solidarité aux personnes âgées (ASPA), dans un objectif de valorisation de l’effort contributif. L’ASPA, qui est en 2023 fixé à 961€ par mois, a déjà bénéficié d’une revalorisation de son montant de 100€ entre 2018 et 2020. Or, le MICO n’offre à une personne seule qu’un très faible avantage financier par rapport au minimum social : pour un salarié à la carrière complète rémunéré à 80 % du SMIC, sa pension de retraite relevée du MICO majoré ne dépasse le montant de l’ASPA que de 532 € par an1.
 
 Une autre option aurait pu consister à revaloriser uniquement le MICO majoré. Lors des évolutions prévues par les décrets n°2005-1770 du 30 décembre 2005 relatif à la revalorisation du minimum de pension vieillesse et n° 2007-1899 du 26 décembre 2007 revalorisant le minimum de pension vieillesse, seul le MICO majoré avait ainsi bénéficié d’une revalorisation supérieure à l’inflation. Néanmoins, l’augmentation prévue des deux bornes de minima permet, contrairement aux revalorisations antérieures, d’assurer que les assurés ne justifiant pas de 120 trimestres cotisés bénéficient d’une augmentation de leur prestation. Cette option permet de revaloriser également les retraites des assurés justifiant du taux plein en l’absence d’une carrière complète (invalides ou inaptes).
 
-######  Sur la revalorisation du seuil de la récupération sur succession des bénéficiaires de l’ASPA
+###### • Sur la revalorisation du seuil de la récupération sur succession des bénéficiaires de l’ASPA
 
 Il n’est pas apparu pertinent de remettre en cause le principe même de récupération sur succession des bénéficiaires de l’ASPA. En effet, cette allocation se substitue à la solidarité familiale, ce qui justifie qu’elle soit récupérée au décès du bénéficiaire lorsque les ressources le permettent. En outre, de nombreuses mesures sont venues assouplir ce principe afin de préserver les droits des héritiers les moins aisés et d’inciter au recours à l’ASPA ; en particulier, le recouvrement sur la part de succession attribuée au conjoint de l’allocataire ou à une personne âgée ou invalide à sa charge est systématiquement différé jusqu'au décès de ce dernier. En outre, en gestion, les organismes de retraite ont également aménagé certaines procédures : par exemple, dès lors que les héritiers apportent des éléments caractérisant la faiblesse de leurs revenus, un échéancier de règlement peut être élaboré (sans frais ni majoration).
 
@@ -2969,7 +2969,7 @@ L’impact financier de la revalorisation de 100 € du Mico et de la PMR, de la
 
 -S’agissant plus particulièrement de la mesure relative à l’assouplissement des conditions d’accès au RCO, elle s’applique également aux actuels retraités (dont les pensions sont déjà liquidées). Cette application au stock représente un coût évalué à 15 M€ en 2023 et 50 M€ les années suivantes.
 
- Le coût de la revalorisation du Mico pour les assurés qui ont déjà liquidé leur pension (stock) s’élève à 0,4 M€ en 2023 et 1,3 Md€ à horizon 2026.
+− Le coût de la revalorisation du Mico pour les assurés qui ont déjà liquidé leur pension (stock) s’élève à 0,4 M€ en 2023 et 1,3 Md€ à horizon 2026.
 
 Au total, l’impact des mesures est évalué à 440 M€ en 2023, compte tenu de leur entrée en vigueur en septembre 2023. Il s’élèverait, selon les estimations à 1,4 Md€ en 2024, 1,5 Md€ en 2025 et 1,6 Md€ en 2026 (chiffres arrondis à la dizaine de millions d’euros).
 
@@ -3131,23 +3131,23 @@ L’impact sur la trajectoire d’emploi des caisses donnera lieu à discussion 
 
 En application de la présente mesure, un décret :
 
- fixera les montants du minimum contributif et de sa majoration et supprimera de la partie règlementaire les règles de revalorisation du minimum contributif majoré  (article D. 351-2-1 du code de la sécurité sociale) ;
+• fixera les montants du minimum contributif et de sa majoration et supprimera de la partie règlementaire les règles de revalorisation du minimum contributif majoré  (article D. 351-2-1 du code de la sécurité sociale) ;
 
- modifiera les règles d’éligibilité du minimum contributif majoré pour y intégrer des trimestres d’AVPF (article D. 351-2-2 du code de la sécurité sociale) ;
+• modifiera les règles d’éligibilité du minimum contributif majoré pour y intégrer des trimestres d’AVPF (article D. 351-2-2 du code de la sécurité sociale) ;
 
- fixera le montant d'actif net à partir duquel il est procédé au recouvrement sur la succession de l'allocataire des arrérages servis à ce dernier au titre de l'allocation de solidarité aux personnes âgées et introduira une règle de revalorisation (article D. 815-4 du code de la sécurité sociale) ;
+• fixera le montant d'actif net à partir duquel il est procédé au recouvrement sur la succession de l'allocataire des arrérages servis à ce dernier au titre de l'allocation de solidarité aux personnes âgées et introduira une règle de revalorisation (article D. 815-4 du code de la sécurité sociale) ;
 
- modifiera les articles D.732-154 et D.732-154-1 du code rural et de la pêche maritime pour permettre l’assouplissement de l’accès aux mesures de revalorisation des petites retraites agricoles ;
+• modifiera les articles D.732-154 et D.732-154-1 du code rural et de la pêche maritime pour permettre l’assouplissement de l’accès aux mesures de revalorisation des petites retraites agricoles ;
 
- fixera le montant du plafond de la pension majorée de référence (article D. 732-111 du code rural et de la pêche maritime) ;
+• fixera le montant du plafond de la pension majorée de référence (article D. 732-111 du code rural et de la pêche maritime) ;
 
- fixera le montant du minimum contributif et de sa majoration applicable à Mayotte et modifiera les règles de revalorisation du minimum contributif majoré  à Mayotte (article 15 du décret du 1er juillet 2003 portant application des dispositions du titre II (Assurance vieillesse) et du chapitre Ier du titre VI (Allocation spéciale pour les personnes âgées) de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte) ;
+• fixera le montant du minimum contributif et de sa majoration applicable à Mayotte et modifiera les règles de revalorisation du minimum contributif majoré  à Mayotte (article 15 du décret du 1er juillet 2003 portant application des dispositions du titre II (Assurance vieillesse) et du chapitre Ier du titre VI (Allocation spéciale pour les personnes âgées) de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte) ;
 
 <!-- p. 114 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 <!-- pied-page: 114 • PLFRSS 2023 -->
 
- fixera les valeurs prévues au V.
+• fixera les valeurs prévues au V.
 
 ###### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -3590,7 +3590,7 @@ Actuellement, l’assurance vieillesse des parents au foyer (AVPF), qui est à l
 
 Pour son volet aidant, l’AVPF est aujourd’hui ouverte :
 
- aux bénéficiaires de l’allocation journalière de présence parentale (AJPP), pour les parents qui cessent ponctuellement leur activité pour s’occuper d’un enfant atteint d'une maladie, d'un handicap ou victime d'un accident d'une particulière gravité ;  aux bénéficiaires de l’allocation journalière du proche aidant (AJPA), d’un congé de proche aidant (CPA), et aux travailleurs non-salariés et chômeurs qui aident un proche dans les mêmes conditions que les bénéficiaires d’un CPA, pour un an au maximum ;  aux parents qui ont réduit ou interrompu leur activité professionnelle à condition qu’ils aient la charge d’un enfant en situation de handicap dont le taux d’incapacité (TI) est égal ou supérieur à 80 % ;  aux aidants de personnes adultes s’ils ont assumé la charge, au foyer familial, d’un adulte en situation de handicap ayant un taux d’incapacité égal ou supérieur à 80 % dont l’état nécessite une assistance ou une présence reconnue par la commission des droits et de l'autonomie des personnes handicapées (CDAPH).
+• aux bénéficiaires de l’allocation journalière de présence parentale (AJPP), pour les parents qui cessent ponctuellement leur activité pour s’occuper d’un enfant atteint d'une maladie, d'un handicap ou victime d'un accident d'une particulière gravité ; • aux bénéficiaires de l’allocation journalière du proche aidant (AJPA), d’un congé de proche aidant (CPA), et aux travailleurs non-salariés et chômeurs qui aident un proche dans les mêmes conditions que les bénéficiaires d’un CPA, pour un an au maximum ; • aux parents qui ont réduit ou interrompu leur activité professionnelle à condition qu’ils aient la charge d’un enfant en situation de handicap dont le taux d’incapacité (TI) est égal ou supérieur à 80 % ; • aux aidants de personnes adultes s’ils ont assumé la charge, au foyer familial, d’un adulte en situation de handicap ayant un taux d’incapacité égal ou supérieur à 80 % dont l’état nécessite une assistance ou une présence reconnue par la commission des droits et de l'autonomie des personnes handicapées (CDAPH).
 
 L’AVPF couvre ainsi deux publics très distincts (parents élevant leurs enfants d’une part, aidants d’une personne handicapée ou en perte d’autonomie), ce qui altère largement la lisibilité du dispositif actuel. Le financement des cotisations versées à la branche vieillesse est par ailleurs réparti entre branche famille (pour l’ensemble des affiliations hors CPA et AJPA) et branche autonomie (pour les affiliations au titre du CPA et de l’AJPA).
 

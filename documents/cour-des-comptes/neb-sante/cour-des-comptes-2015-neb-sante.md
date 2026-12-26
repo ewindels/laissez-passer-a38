@@ -91,7 +91,7 @@ Nombre de dépenses fiscales :
 
 ##### Principaux opérateurs :
 
- Agence de la biomédecine (ABM)  GIP Addictions drogues alcool info services (ADALIS)  Agence nationale de la sécurité du médicament et des produits de santé (ANSM)  Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSèS)  École des hautes études en santé publique (EHESP)  Établissement de préparation et de réponse aux urgences sanitaires (EPRUS)  Institut national du cancer (INCa)  Institut national de prévention et d’éducation à la santé (INPES)  Institut de veille sanitaire (InVS)
+• Agence de la biomédecine (ABM) • GIP Addictions drogues alcool info services (ADALIS) • Agence nationale de la sécurité du médicament et des produits de santé (ANSM) • Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSèS) • École des hautes études en santé publique (EHESP) • Établissement de préparation et de réponse aux urgences sanitaires (EPRUS) • Institut national du cancer (INCa) • Institut national de prévention et d’éducation à la santé (INPES) • Institut de veille sanitaire (InVS)
 
 <!-- p. 4 -->
 
@@ -274,17 +274,17 @@ La mission Santé (1 201,4 M€ en PLF 2015) se compose de deux programmes plac�
 
 Le programme 204 « Prévention, sécurité sanitaire et offre de soins» (515 M€ en PLF 2015), sous la responsabilité du directeur général de la santé (DGS), est divisé en neuf actions, numérotées de 11 à 19, regroupées en deux BOP :
 
- le BOP DGOS est essentiellement consacré à la modernisation de
+• le BOP DGOS est essentiellement consacré à la modernisation de
 
 l’offre de soins (action 19), et finance à ce titre des études et expertises diverses, les subventions au GIP « Agence pour le développement des systèmes d’information partagés «  (ASIP) et la dotation de l’agence de santé de Wallis-et-Futuna ; s’y ajoute une partie des actions juridiques et contentieuses (incluses dans l’action 11)1 ;
 
- le BOP DGS finance le pilotage de la politique de santé publique
+• le BOP DGS finance le pilotage de la politique de santé publique
 
 (action 11), l’accès et l’éducation à la santé (action 12), la prévention des risques infectieux et liés aux soins (action 13), celle des maladies chroniques (action 14), celle des risques liés à l’environnement, au travail et à l’alimentation (action 15), la réponse aux alertes, urgences et crises sanitaires (action 16), la qualité et la sécurité des produits de santé (action 17) ; il intègre aussi l’ensemble des crédits de prévention, veille et sécurité sanitaire alloués aux ARS par l’intermédiaire du Fonds d’intervention régionale (FIR) (action 18).
 
 Le programme 183 « Protection maladie » (686 M€ en PLF 2015), sous la responsabilité du directeur de la sécurité sociale (DSS), comprend deux actions :
 
- l’aide médicale de l’Etat (action 02), qui recouvre en réalité plusieurs
+• l’aide médicale de l’Etat (action 02), qui recouvre en réalité plusieurs
 
 dispositifs : l’AME de droit commun, gérée par l’assurance maladie mais intégralement financée à la charge de l’Etat, versée aux personnes étrangères résidant en France depuis plus de trois mois sans remplir la condition de régularité de séjour exigée pour l’admission à la CMU (632,6 M€ inscrits en PLF 2015) ; les soins urgents aux patients étrangers en situation irrégulière ne pouvant bénéficier de l’AME, financés conjointement par l’Etat et l’assurance maladie (participation forfaitaire de 40 M€ versée par l’Etat à l’assurance maladie qui assure le remboursement aux hôpitaux) ; trois autres dispositifs plus limités ( 4,9 M€ inscrits en PLF 2015) : l’AME dite humanitaire, les évacuations sanitaires d’étrangers résidant à Mayotte vers des hôpitaux réunionnais ou métropolitains, et l’aide médicale pour les personnes gardées à vue ;
 
@@ -293,7 +293,7 @@ dispositifs : l’AME de droit commun, gérée par l’assurance maladie mais in
 <!-- p. 13 -->
 <!-- entete-page: MISSION SANTÉ 13 -->
 
- le Fonds d’indemnisation des victimes de l’amiante (action 03) est
+• le Fonds d’indemnisation des victimes de l’amiante (action 03) est
 
 chargé d’assurer la réparation des préjudices subis par les victimes de l’amiante. Outre la dotation budgétaire de l’Etat, les ressources du fond sont constituées majoritairement par la contribution de la branche AT-MP. Le PLF 2015 prévoyait une participation de l’Etat à son budget de 10 M€ (après deux années de participation nulle en 2013 et 2014, compte tenu du niveau important de réserves du fonds égal à 47 M€ fin 2012).
 

@@ -47,19 +47,19 @@ Presse Retransmissions sportives en direct
 
 91% 89% 90%
 
-
+↗
 
-
+↗
 
 78% 77% 81% 83% 83% 86% 87%
 
-
+↗
 
- Taux de consommation des 7 contenus « historiques » : Musique, Films, Séries TV, Photos, Jeux vidéo, Logiciels, Livres
+↗ Taux de consommation des 7 contenus « historiques » : Musique, Films, Séries TV, Photos, Jeux vidéo, Logiciels, Livres
 
-
+↗
 
-
+↗
 
 69% 70%
 
@@ -89,39 +89,39 @@ Films
 
 56%
 
-
+↗
 
 51% 52% 54% 55%
 
-
+↘
 
 50% 50% 56% 51% 51% 49% 47%
 
 52%
 
-
+↗
 
-
+↘
 
-
+↗
 
 Musique / Vidéos clips
 
-
+↗
 
 50% 51%
 
 46% 48% 49% 49%
 
-
+↗
 
 43% 42%
 
-
+↗
 
 45%
 
-
+↗
 
 43% 42%
 
@@ -129,31 +129,31 @@ Musique / Vidéos clips
 
 Séries
 
-
+↘
 
 38% 38% 38% 41% 39%
 
-
+↗
 
 40% 39%
 
 40%
 
-
+↘
 
 41%
 
-
+↗
 
-
+↘
 
-
+↗
 
 Photos
 
 39% 39%
 
-
+↗
 
 36% 38% 37% 38%
 
@@ -163,11 +163,11 @@ Jeux vidéo
 
 35%
 
-
+↗
 
 31% 33%
 
-
+↗
 
 32%
 
@@ -179,27 +179,27 @@ Documentaires
 
 34%
 
-
+↗
 
 32% 29%
 
-
+↘
 
-
+↗
 
 25% 25%
 
-
+↗
 
 29%
 
 29%
 
-
+↘
 
-
+↗
 
-
+↘
 
 Presse
 
@@ -215,43 +215,43 @@ Presse
 
 24% 22% 20% 22%
 
- 
+↗ ↗
 
- 
+↗ ↗
 
 Retransmissions sportives en direct
 
-
+↘
 
 22% 25%
 
 21%
 
-
+↘
 
 17% 19% 21% 22% 19%
 
 18% 19%
 
-
+↗
 
 Podcasts
 
-
+↘
 
 - 3 pts
 
-
+↗
 
 19% 17% 19%
 
-
+↘
 
-
+↗
 
 19% 16%
 
-
+↘
 
 Logiciels
 
@@ -259,7 +259,7 @@ Logiciels
 
 17%
 
-
+↘
 
 13% 13% 13% 13%
 
@@ -267,17 +267,17 @@ Livres numériques ou audio
 
 14%
 
-
+↘
 
 7% 8% 9%
 
-
+↗
 
 Spectacles vivants
 
 10% 10%
 
-
+↗
 
 2018 2019 2020 2021 2022 2023 2024 2025 2026
 
@@ -303,7 +303,7 @@ Usage illicite 27 %
 
 25 %
 
-
+↘
 
 25 %
 
@@ -321,9 +321,9 @@ Base : Ensemble des internautes français de 15 ans et plus (4500 ind.)
 
 50% 56% 57% 56% 62% 64% 67% 64% 65%
 
-
+↘
 
-
+↘
 
 23% 19% 17% 17% 14% 12% 9% 11% 11%
 
@@ -359,11 +359,11 @@ Ensemble des internautes français 15 ans et +  (4500 ind.)
 
 14% 14% 13%
 
-
+↗
 
 13%
 
-
+↘
 
 Films
 
@@ -381,9 +381,9 @@ Films
 
 9%
 
-
+↘
 
-
+↗
 
 8%
 
@@ -397,7 +397,7 @@ Séries
 
 6%
 
-
+↘
 
 6%
 
@@ -409,7 +409,7 @@ Musique / Vidéos clips
 
 6%
 
-
+↘
 
 6% 6%
 
@@ -425,11 +425,11 @@ Jeux vidéo
 
 6% 5%
 
-
+↘
 
 6%
 
- Photos
+↗ Photos
 
 5%
 
@@ -453,7 +453,7 @@ Documentaires
 
 4% 4% 4% 4% 3% 3% 3%
 
-
+↘
 
 4% 4% 4% 4% 4%
 
@@ -463,7 +463,7 @@ Logiciels
 
 4%
 
- 
+↘ ↘
 
 3%
 
@@ -479,13 +479,13 @@ Livres numériques ou audio
 
 2% 3% 2% 3% 3%
 
-
+↘
 
 Presse
 
-
+↘
 
-
+↘
 
 2% 2%
 
@@ -689,7 +689,7 @@ Les services de cloud
 
 24 %
 
-
+↗
 
 + 4 pts
 
@@ -701,7 +701,7 @@ Les réseaux pair à pair ou torrent
 
 25 %
 
-
+↗
 
 + 2 pts
 
@@ -743,7 +743,7 @@ Usenet et les newsgroups
 
 19%
 
-
+↗
 
 + 4 pts
 
@@ -751,9 +751,9 @@ Le sites ou applications de live streaming
 
 7%
 
-
+↗
 
-
+↘
 
 ----
 
@@ -761,9 +761,9 @@ Les serveurs parallèles, non officiels
 
 6%
 
-
+↘
 
-
+↗
 
 - 1 pt
 
@@ -837,13 +837,13 @@ Au global, 14% des internautes utilisent les réseaux sociaux ou les plateformes
 
 54%
 
-
+↗
 
 52%
 
 50%
 
-
+↗
 
 46%
 
@@ -855,7 +855,7 @@ Au global, 14% des internautes utilisent les réseaux sociaux ou les plateformes
 
 36%
 
-
+↗
 
 33% 35%
 
@@ -958,7 +958,7 @@ Au global, 14% des internautes utilisent les réseaux sociaux ou les plateformes
 
 10%
 
-/Evolutions significatives à 95 % avec la vague précédente
+↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 <!-- p. 11 -->
 <!-- entete-page: MOYENS DE CONSOMMATION ILLICITE SUR LES RÉSEAUX SOCIAUX Nouvelles questions -->
@@ -1090,7 +1090,7 @@ Payant 8 € Panier moyen mensuel
 
 (15€ en 2025)
 
-
+↗
 
 58% 42%
 
@@ -1104,7 +1104,7 @@ Gratuit
 
 (49 % en 2025)
 
-/Evolutions significatives à 95 % avec la vague précédente
+↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 <!-- p. 14 -->
 <!-- entete-page: USAGE IPTV -->
@@ -1150,7 +1150,7 @@ Donnent accès à une large offre de films ou séries
 
 39 %
 
-
+↗
 
 Donnent accès à des chaînes étrangères non
 
@@ -1184,7 +1184,7 @@ Donnent accès à des contenus gratuits ou à moindre
 
 20%
 
- 
+↗ ↗
 
 frais
 
@@ -1206,7 +1206,7 @@ Prix
 
 Aucune de ces raisons
 
-/Evolutions significatives à 95 % avec la vague précédente
+↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 [^15]: 15 %
 
@@ -1260,7 +1260,7 @@ Musique
 
 Note de lecture :  47% des consommateurs  illicites de contenus sportifs le font en utilisant l’IPTV.
 
-/Evolutions significatives à 95 % avec la vague précédente
+↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 <!-- p. 16 -->
 <!-- entete-page: FREINS À LA CONSOMMATION LICITE DE CONTENUS CULTURELS OU SPORTIFS DÉMATÉRIALISÉS -->
@@ -1276,25 +1276,25 @@ Note de lecture :  47% des consommateurs  illicites de contenus sportifs le font
 |  |
 | --- |
 | 2025 2024 2023 2022 2021 2020 2019 |
-| › 46 53 % 57 % 53 % 52 % 48 % % 55 % |
-| › 34 % 35 % 32 %33 % 28 % 29 %38 % |
-| › 38 % 41 % 41 % 35 % 34 % 32 %36 % |
+| › 46 53 % 57 % 53 % 52 % 48 % %↘ 55 % |
+| › 34 % 35 % 32 %↗33 % 28 % 29 %↘38 % |
+| › 38 % 41 % 41 %↗ 35 % 34 % 32 %↘36 % |
 | › 46 % 43 % 40 % 41 % 38 % 39 % 38 % |
-| 20 % 16 % 18 % 16 % 17 % 15 % 18 % |
+| 20 %↗ 16 % 18 %↗ 16 % 17 % 15 % 18 % |
 | › 18 % 17 % 16 % 18 % 12 % 14 % 13 % |
 | › 13 % 13 % 11 % 12 % 11 % 11 % 13 % |
-| › 12 % 14 % 11 % 12 % 9 % 11 % 8 % |
-| 23 % 20 % 25 %19 % 19 % 21 % 22 % |
+| › 12 % 14 % 11 % 12 % 9 % 11 %↗ 8 % |
+| 23 % 20 % 25 %↗19 % 19 % 21 % 22 % |
 | › 10 % 9 % 10 % 8 % 7 % 8 % 10 % |
-| › 9 % 7 % 10 %6 % 8 % 9 % 8 % |
+| › 9 % 7 % 10 %↗6 %↘ 8 % 9 % 8 % |
 | 8 % 7 % 8 % 7 % 7 % 8 % 7 % |
 | › 32 % 30 % 35 % 37 % 34 % 33 % 32 % |
 | › 21 % 20 % 22 % 24 % 22 % 20 % 21 % |
 | › 16 % 15 % 17 % 19 % 19 % 19 % 17 % |
 | 21 % 20 % 19 % 18 % 19 % 19 % 17 % |
 | › 15 % 14 % 12 % 15 % 13 % 14 % 12 % |
-| › 7 % 6 % 8 % 4 % 7 % 7 % 6 % |
-| 10 % 10 % 11 % 12 % 14 %18 %12 % |
+| › 7 % 6 % 8 %↗ 4 %↘ 7 % 7 % 6 % |
+| 10 % 10 % 11 % 12 % 14 %↘18 %↗12 % |
 | 8 % 5 % 7 % 6 % 5 % 7 % 5 % |
 <!-- /tableau -->
 
@@ -1338,13 +1338,13 @@ ST Usages
 
 97 % ont sélectionné au moins une raison
 
-
+↗
 
 Les sites légaux ne sont pas faciles à trouver
 
 13%
 
-
+↗
 
 (96 % en 2025)
 
@@ -1380,7 +1380,7 @@ Je n'ai pas de carte bancaire ou d'autres moyens de paiement
 
 9%
 
-
+↗
 
 Pas besoin d'aller sur des sites légaux pour des contenus que je ne souhaite pas garder
 
@@ -1390,7 +1390,7 @@ Je ne connais pas de sites légaux
 
 9%
 
-/Evolutions significatives à 95 % avec la vague précédente
+↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 <!-- p. 17 -->
 <!-- entete-page: ENSEIGNEMENTS CLÉS -->

@@ -237,13 +237,13 @@ errata: []
 
 Les exonérations et exemptions d’assiettes applicables aux cotisations ou contributions sociales, communément dénommées « niches sociales » constituent dans le domaine du financement de la sécurité sociale l’équivalent des dépenses fiscales pour l’État même si les deux types de concepts ne sont pas transposables sur tous leurs aspects. En effet, un certain nombre de spécificités sont attachées historiquement au système de protection sociale français :
 
- ses recettes, qui dépassent globalement en montant celles de l’État, sont composées d’un nombre plus limité de prélèvements ;
+• ses recettes, qui dépassent globalement en montant celles de l’État, sont composées d’un nombre plus limité de prélèvements ;
 
- elles portent sur des assiettes très larges et ont le plus souvent comme caractéristique d’être proportionnelles ;
+• elles portent sur des assiettes très larges et ont le plus souvent comme caractéristique d’être proportionnelles ;
 
- au sein de celles-ci, un type de prélèvement, assis sur l’ensemble des rémunérations d’activité, est nettement majoritaire ;
+• au sein de celles-ci, un type de prélèvement, assis sur l’ensemble des rémunérations d’activité, est nettement majoritaire ;
 
- enfin, à la différence de l’État, les recettes sont affectées, de manière identifiée entre chaque risque, pour l’ouverture de droits individuels ou pour le financement solidaire de couvertures de type universel.
+• enfin, à la différence de l’État, les recettes sont affectées, de manière identifiée entre chaque risque, pour l’ouverture de droits individuels ou pour le financement solidaire de couvertures de type universel.
 
 L’identification dans un cadre global unique de ces dispositifs dérogatoires est relativement récente. C’est l’objet de cette annexe 5, qui recense depuis 2006 les dispositifs touchant aux cotisations et contributions assises sur les revenus d’activité du secteur privé qui représentent la part la plus élevée de ses ressources. Ceux-ci se présentent, pour la plupart, sous la forme d’exonérations et d’exemptions d’assiette. Paradoxalement, c’est sur le champ des exonérations, pourtant comparativement plus récentes, que ce type de recensement a d’abord été mené, les travaux d’analyse sur les exemptions d’assiette (dont certaines ont pourtant été mises en place il y a près de 50 ans) s’étant surtout développés depuis 2005. Depuis 2009, cette annexe est complétée des éléments relatifs aux prélèvements assis sur les revenus autres, afin de parvenir à un recensement plus exhaustif, similaire à celui des dépenses fiscales.
 
@@ -259,27 +259,27 @@ Prises dans leur ensemble, en dépit d’une baisse importante, de l’ordre de 
 <!-- entete-page: INTRODUCTION -->
 <!-- pied-page: 8 • PLFSS 2015 - Annexe 5 -->
 
- 38,8 milliards d’euros au titre des réalisations de l’année 2012 ;
+• 38,8 milliards d’euros au titre des réalisations de l’année 2012 ;
 
- 34,2 milliards d’euros au titre de l’année 2013 – c’est sur la base de ce chiffre que sont établies les différentes fiches de la présente annexe5 ;
+• 34,2 milliards d’euros au titre de l’année 2013 – c’est sur la base de ce chiffre que sont établies les différentes fiches de la présente annexe5 ;
 
- 34,9 milliards d’euros en prévision pour 2014 (soit + 1,9 % par rapport aux réalisations 2013) ;
+• 34,9 milliards d’euros en prévision pour 2014 (soit + 1,9 % par rapport aux réalisations 2013) ;
 
- 35,8 milliards d’euros en prévision pour 2015 (soit + 2,8 % par rapport aux prévisions 2014).
+• 35,8 milliards d’euros en prévision pour 2015 (soit + 2,8 % par rapport aux prévisions 2014).
 
 La prévision pour 2015 est la conséquence directe de la mise en œuvre du pacte de responsabilité qui réduira le coût du travail pour les salaires inférieurs à 1,6 SMIC versés en 2015, afin de créer un « zéro cotisations URSSAF au niveau du SMIC » (article 2 de la loi n° 2014-892 du 8 août 2014 de financement rectificative de la sécurité sociale pour 2014). Le pacte aura ainsi pour effet mécanique d’augmenter le coût des allègements sur les bas salaires de 3,6 % en 2015. Il comporte également un volet de baisse du taux des cotisations d’allocations familiales qui ne relève pas de la présente annexe puisque la modulation du taux de ces cotisations ne constitue pas une « niche » au regard de la définition donnée ci-après (cf. la partie I).
 
 Dans une moindre mesure, l’évolution dynamique de certains dispositifs explique également la hausse du coût des « niches » sociales constatée à court terme. L’évolution des pertes de recettes liées à l’application de dispositifs dérogatoires, telle que retracée dans le tableau ci-après, fait en effet apparaître, entre 2012 et 2013 :
 
- Un fort dynamisme du coût des dispositifs bénéficiant au secteur des services à la personne : en dépit d’un constat « spontané » relativement fréquent qui peut être fait sur les évolutions récentes de l’emploi dans ce secteur, les données de l’ACOSS attestent une augmentation de 189 millions d’euros de 2012 à 2013 du coût de ces exonérations, du fait de la création de la déduction forfaitaire pour les particuliers employeurs à domicile en LFSS pour 2013 (133 M€ en 2013) et de la croissance des exonérations applicables pour l’emploi au domicile d’une personne fragile (+ 55,7 M€ en faisant la somme de l’exonération en emploi direct et de celle accordée en cas de recours à un prestataire) ;
+• Un fort dynamisme du coût des dispositifs bénéficiant au secteur des services à la personne : en dépit d’un constat « spontané » relativement fréquent qui peut être fait sur les évolutions récentes de l’emploi dans ce secteur, les données de l’ACOSS attestent une augmentation de 189 millions d’euros de 2012 à 2013 du coût de ces exonérations, du fait de la création de la déduction forfaitaire pour les particuliers employeurs à domicile en LFSS pour 2013 (133 M€ en 2013) et de la croissance des exonérations applicables pour l’emploi au domicile d’une personne fragile (+ 55,7 M€ en faisant la somme de l’exonération en emploi direct et de celle accordée en cas de recours à un prestataire) ;
 
- L’augmentation du coût de certains dispositifs à vocation d’amélioration de l’emploi et d’insertion professionnelle : il s’agit des dispositifs en faveur de l’apprentissage (+ 6,5 %), du service civique (+17 %), du contrat de professionalisation (+23 %) et des jeunes entreprises innovantes (+ 69 %) ;
+• L’augmentation du coût de certains dispositifs à vocation d’amélioration de l’emploi et d’insertion professionnelle : il s’agit des dispositifs en faveur de l’apprentissage (+ 6,5 %), du service civique (+17 %), du contrat de professionalisation (+23 %) et des jeunes entreprises innovantes (+ 69 %) ;
 
- Un dynamisme toujours significatif de ceux des éléments qui sont à la fois exclus de l’assiette sociale et qui ne sont pas assujettis au forfait social : ces « niches intégrales » sur lesquelles ne sont prélevées ni cotisations ni contributions sociales (CSG-CRDS) regroupent les titres restaurant, les avantages versés par les comités d’entreprise ou les divers « chèques » (cadeaux, vacances, lire) accordés par les entreprises dont le ciblage sur des produits de consommation spécifiques tend à s’estomper alors même qu’ils constituent désormais une part significative des rémunérations.
+• Un dynamisme toujours significatif de ceux des éléments qui sont à la fois exclus de l’assiette sociale et qui ne sont pas assujettis au forfait social : ces « niches intégrales » sur lesquelles ne sont prélevées ni cotisations ni contributions sociales (CSG-CRDS) regroupent les titres restaurant, les avantages versés par les comités d’entreprise ou les divers « chèques » (cadeaux, vacances, lire) accordés par les entreprises dont le ciblage sur des produits de consommation spécifiques tend à s’estomper alors même qu’ils constituent désormais une part significative des rémunérations.
 
- A l’inverse, la participation financière des salariés, qui est exclue de l’assiette sociale et assujettie au forfait social occasionne des pertes de cotisations qui tendent à se réduire significativement du fait de la hausse du taux du forfait social lui-même (loi de finances rectificative du 16 août 2012). Il en va de même des stock options et des attributions d’option d’actions gratuites  assujetties à des contributions spécifiques dont le taux a été relevé.
+• A l’inverse, la participation financière des salariés, qui est exclue de l’assiette sociale et assujettie au forfait social occasionne des pertes de cotisations qui tendent à se réduire significativement du fait de la hausse du taux du forfait social lui-même (loi de finances rectificative du 16 août 2012). Il en va de même des stock options et des attributions d’option d’actions gratuites  assujetties à des contributions spécifiques dont le taux a été relevé.
 
- Le coût se réduit également pour certains dispositifs visant des territoires spécifiques (c’est notamment le cas pour les exonérations en ZFU, ZRR et ZRU – mais pas cependant pour l’exonération des entreprises implantées en bassin d’emploi à redynamiser, BER) ou certains secteurs d’activité (il en va ainsi de l’exonération des « contrats vendanges », dont la suppression est proposée par le projet de loi de finance pour 2015, et de l’exonération « TO-DE » applicable aux travailleurs occasionnels et demandeurs d’emploi dans le secteur agricole). Le coût des allègements applicables aux heures supplémentaires a également diminué de 80 % de 2012 à 2013 bien que ceux-ci continuent, dans leur nouvelle configuration prenant la forme d’une déduction patronale forfaitaire spécifique aux petites entreprises, à représenter un effort substantiel des pouvoirs publics (de 560 millions d’euros en 2013).
+• Le coût se réduit également pour certains dispositifs visant des territoires spécifiques (c’est notamment le cas pour les exonérations en ZFU, ZRR et ZRU – mais pas cependant pour l’exonération des entreprises implantées en bassin d’emploi à redynamiser, BER) ou certains secteurs d’activité (il en va ainsi de l’exonération des « contrats vendanges », dont la suppression est proposée par le projet de loi de finance pour 2015, et de l’exonération « TO-DE » applicable aux travailleurs occasionnels et demandeurs d’emploi dans le secteur agricole). Le coût des allègements applicables aux heures supplémentaires a également diminué de 80 % de 2012 à 2013 bien que ceux-ci continuent, dans leur nouvelle configuration prenant la forme d’une déduction patronale forfaitaire spécifique aux petites entreprises, à représenter un effort substantiel des pouvoirs publics (de 560 millions d’euros en 2013).
 
 [^5]: 5 Sauf exception (dans ce cas, l’année à laquelle se rapportent les chiffres est précisée) les montants mentionnés dans les fiches ci-après portent sur les réalisations 2013.
 
@@ -603,13 +603,13 @@ exo. secteurs économiques
 
 Comme l’indique le premier alinéa de l’article L. 242-1 du code de la sécurité sociale, l’assiette des cotisations de sécurité sociale du régime général comprend l’ensemble des salaires et avantages versés au salarié en contrepartie ou à l’occasion de son travail. Il existe toutefois des exceptions à ce principe qui peuvent être regroupées en quatre catégories :
 
- Les dispositifs de participation financière (intéressement, participation, plan d’épargne d’entreprise) ou d’actionnariat salarié (stock-options, actions gratuites) ;
+• Les dispositifs de participation financière (intéressement, participation, plan d’épargne d’entreprise) ou d’actionnariat salarié (stock-options, actions gratuites) ;
 
- Les accessoires de salaires qui prennent en général la forme de chèques ou de titres de paiement destinés au financement de besoins fléchés: restauration, vacances, services à domicile ;
+• Les accessoires de salaires qui prennent en général la forme de chèques ou de titres de paiement destinés au financement de besoins fléchés: restauration, vacances, services à domicile ;
 
- Le financement de la prévoyance complémentaire et de la retraite supplémentaire (y compris par le biais des plans d’épargne collectifs, qui sont proches sur certains aspects des dispositifs de participation financière) ;
+• Le financement de la prévoyance complémentaire et de la retraite supplémentaire (y compris par le biais des plans d’épargne collectifs, qui sont proches sur certains aspects des dispositifs de participation financière) ;
 
- Les indemnités versées dans certains cas de rupture du contrat de travail (plan de sauvegarde de l’emploi, licenciement, rupture conventionnelle).
+• Les indemnités versées dans certains cas de rupture du contrat de travail (plan de sauvegarde de l’emploi, licenciement, rupture conventionnelle).
 
 L’exclusion d’assiette a pour conséquence que les dispositifs concernés ne sont pas seulement exemptés des cotisations de sécurité sociale. Ils sont également exemptés de l’ensemble des autres prélèvements calculés sur la même assiette. Ceci revient à appliquer à ces rémunérations un taux nul en matière de cotisations patronales et salariales (la CSG, la CRDS et des prélèvements patronaux particuliers restant néanmoins maintenus dans la plupart des cas, cf. infra). L’avantage accordé dans ce cas est donc environ deux fois plus élevé que dans le cas des exonérations.
 
@@ -1037,11 +1037,11 @@ Depuis la révision constitutionnelle du 23 juillet 2008, la Constitution prévo
 
 Le projet de LPFP pour les années 2014 à 2019, prévoit des modalités renforcées d’encadrement des niches sociales :
 
- Une stabilisation en valeur, à compter du 1er janvier 2015, du montant annuel de celles dont le coût est évalué dans la présente annexe (hors renforcement des allègements généraux de cotisations patronales de sécurité sociale mis en place par la LFRSS pour 2014) ;
+• Une stabilisation en valeur, à compter du 1er janvier 2015, du montant annuel de celles dont le coût est évalué dans la présente annexe (hors renforcement des allègements généraux de cotisations patronales de sécurité sociale mis en place par la LFRSS pour 2014) ;
 
- Une limitation à trois ans de la durée des dispositifs créés ou étendus à compter du 1er janvier 2015 ;
+• Une limitation à trois ans de la durée des dispositifs créés ou étendus à compter du 1er janvier 2015 ;
 
- Une évaluation obligatoire, au plus tard six mois avant l’expiration de ce délai de trois ans, des nouveaux dispositifs mis en place.
+• Une évaluation obligatoire, au plus tard six mois avant l’expiration de ce délai de trois ans, des nouveaux dispositifs mis en place.
 
 Ces dispositions vont contribuer à l’évaluation des dispositifs qui avait été énoncée par la loi de programmation des finances publiques 2011-2014 (art. 13) et avait conduit à la création du Comité d’évaluation des dépenses fiscales et des niches sociales, piloté par l’Inspection générale des finances. Mobilisant des expertises tant administratives que scientifiques, ce comité a procédé en 2011 à un examen de 470 dépenses fiscales et 68 niches sociales, représentant près de 104 Md€. La présente annexe reprend certains éléments du référentiel utilisé dans le cadre de ces travaux (notamment s’agissant de la présentation des objectifs et de l’historique des mesures) pour enrichir la présentation de chacune des mesures d’exonération ou d’exemption. Chaque fiche indique également les  références de l’évaluation menée par le comité, ainsi que, le cas échéant, celles d’autres évaluations menées, par exemple par la Cour des comptes.
 
@@ -1174,9 +1174,9 @@ Le cas échéant, le montant du SMIC à prendre en compte est majoré du produit
 
 La réduction générale entre dans le champ d’application du dispositif de conditionnalité de certaines exonérations :
 
- Le montant de la réduction est réduit de 10 % lorsque l’employeur n’a pas rempli au cours d’une année son obligation de négociation annuelle sur les salaires ; il est supprimé lorsque l’employeur n’a pas rempli cette obligation pour la troisième année consécutive ;
+• Le montant de la réduction est réduit de 10 % lorsque l’employeur n’a pas rempli au cours d’une année son obligation de négociation annuelle sur les salaires ; il est supprimé lorsque l’employeur n’a pas rempli cette obligation pour la troisième année consécutive ;
 
- Dans les entreprises d’au moins 300 salariés qui n’ont pas conclu un accord ou, à défaut, un plan d’action « contrat de génération », une pénalité d’un montant maximal de 1% de la masse salariale, ou, lorsque qu’il est plus élevé, de 10% du montant des allègements généraux, peut être prononcée par les services territoriaux de l’Etat (Direccte).
+• Dans les entreprises d’au moins 300 salariés qui n’ont pas conclu un accord ou, à défaut, un plan d’action « contrat de génération », une pénalité d’un montant maximal de 1% de la masse salariale, ou, lorsque qu’il est plus élevé, de 10% du montant des allègements généraux, peut être prononcée par les services territoriaux de l’Etat (Direccte).
 
 Bien que le montant définitif de la réduction soit calculé annuellement, l’exonération peut être appliquée par anticipation, mensuellement, comme cela était le cas avant l’annualisation du calcul. Dans ce cas, la régularisation peut être opérée soit à la fin de l’année, soit au mois le mois. La régularisation à la fin de l’année s’opère, en comparant le total des réductions appliquées chaque mois avec la réduction résultant du calcul annuel. La régularisation progressive au mois le mois consiste à sommer lors de chaque paie au numérateur et au dénominateur de la formule les valeurs de SMIC et de la rémunération de l’ensemble des mois écoulés depuis le début de l’année.
 
@@ -1775,11 +1775,11 @@ Le dispositif d’assujettissement des sommes versées aux volontaires du servic
 
 ###### Assiette réduite :
 
- A la différence des salariés pour lesquels les cotisations sont calculées sur la rémunération brute (incluant les cotisations salariales), les cotisations dues pour l’emploi d’un volontaire du service civique sont calculées sur le montant net de la rétribution versée au volontaire (507,20 € en 2014) ;
+• A la différence des salariés pour lesquels les cotisations sont calculées sur la rémunération brute (incluant les cotisations salariales), les cotisations dues pour l’emploi d’un volontaire du service civique sont calculées sur le montant net de la rétribution versée au volontaire (507,20 € en 2014) ;
 
- De plus, l’agence du service civique prend en charge les cotisations salariales maladie et vieillesse des volontaires (aux taux respectifs de 0,75% et 6,75% en 2013), sans que les montants ainsi pris en charge soient réintégrés dans l’assiette sociale - comme l’exige le droit commun ;
+• De plus, l’agence du service civique prend en charge les cotisations salariales maladie et vieillesse des volontaires (aux taux respectifs de 0,75% et 6,75% en 2013), sans que les montants ainsi pris en charge soient réintégrés dans l’assiette sociale - comme l’exige le droit commun ;
 
- Enfin, l’indemnité dite de « subsistance » d’un montant de 106,31 € en 2013 versée aux volontaires en complément de leur rétribution (et qui a la nature d’une rémunération au sens de l’article L. 242-1 du code de la sécurité sociale) est exclue de l’assiette des cotisations.
+• Enfin, l’indemnité dite de « subsistance » d’un montant de 106,31 € en 2013 versée aux volontaires en complément de leur rétribution (et qui a la nature d’une rémunération au sens de l’article L. 242-1 du code de la sécurité sociale) est exclue de l’assiette des cotisations.
 
 <!-- tableau id=p056-t548 pages=56 -->
 Taux de cotisation AT-MP forfaitaire : Par simplification, le taux moyen de 2,44 % est retenu indépendamment de la sinistralité (arrêté du 25 février 2014).
@@ -1906,17 +1906,17 @@ Insérer socialement et professionnellement des jeunes sans qualification ou en 
 
 ###### Cotisations forfaitaires :
 
- maladie-maternité : 18,5% du plafond mensuel de la sécurité sociale par période de 12 mois consécutifs (soit 578,87€ pour l’année 2014).
+• maladie-maternité : 18,5% du plafond mensuel de la sécurité sociale par période de 12 mois consécutifs (soit 578,87€ pour l’année 2014).
 
- cotisation annuelle forfaitaire ATMP : 0,45% du salaire minimum des rentes (soit 82,19€ pour l’année 2014).
+• cotisation annuelle forfaitaire ATMP : 0,45% du salaire minimum des rentes (soit 82,19€ pour l’année 2014).
 
 ###### Exonérations :
 
- cotisations d’allocations familiales,
+• cotisations d’allocations familiales,
 
- CSG et CRDS,
+• CSG et CRDS,
 
- CSA, FNAL, VT et cotisations d’assurance chômage (salariales et patronales).
+• CSA, FNAL, VT et cotisations d’assurance chômage (salariales et patronales).
 
 ##### Condition d’éligibilité
 
@@ -2074,9 +2074,9 @@ Montant de l'exonération ZRR (2014)
 
 Les ZRR sont constituées de communes reconnues comme fragiles et bénéficiant à ce titre d’aides (communes ou EPCI situés dans un arrondissement ou un canton à faible densité de population et connaissant soit un déclin de leur population totale ou de leur population active, soit une forte proportion d’emplois agricoles). Ces zonages sont définis par l’arrêté du 10 juillet 2013 constatant le classement de communes en zone de revitalisation rurale.
 
- Public visé : sont concernées par l’exonération les rémunérations versées à des salariés embauchés dans un établissement situé dans une ZRR. Les salariés doivent être salariés au regard du droit du travail, sous CDI ou CDD d’au moins 12 mois.
+• Public visé : sont concernées par l’exonération les rémunérations versées à des salariés embauchés dans un établissement situé dans une ZRR. Les salariés doivent être salariés au regard du droit du travail, sous CDI ou CDD d’au moins 12 mois.
 
- Employeurs concernés :
+• Employeurs concernés :
 
 -entreprises du secteur privé employant 50 salariés au plus (activités artisanales, industrielles, commerciales, libérales ou agricoles) ;
 
@@ -2235,13 +2235,13 @@ Pour les entreprises, l’exonération est applicable à cinquante emplois au pl
 
 Pour les entreprises, l’exonération est applicable pendant 5 ans à taux plein, puis est abattue progressivement :
 
- pendant 3 ans pour les entreprises de cinq salariés et plus (taux réduit à 60 % la première année, puis à 40 % la seconde année et à 20 % la troisième année);
+• pendant 3 ans pour les entreprises de cinq salariés et plus (taux réduit à 60 % la première année, puis à 40 % la seconde année et à 20 % la troisième année);
 
- pendant 9 ans pour les entreprises de moins de cinq salariés (taux réduit à 60 % pendant cinq ans, puis à 40 % les 6e et 7e années et à 20 % les 8e et 9e années).
+• pendant 9 ans pour les entreprises de moins de cinq salariés (taux réduit à 60 % pendant cinq ans, puis à 40 % les 6e et 7e années et à 20 % les 8e et 9e années).
 
 Pour les associations, l’exonération est applicable durant cinq années à taux plein, puis prolongée de manière dégressive pendant 3 années ou 9 années si l’association emploie moins de 5 salariés, selon les mêmes modalités que celles applicables aux entreprises.
 
- Champ des cotisations exonérées
+• Champ des cotisations exonérées
 
 L’exonération porte sur les cotisations à la charge de l’employeur au titre des assurances sociales (maladie, maternité, invalidité, décès et vieillesse) et des allocations familiales et au titre du FNAL et, le cas échéant, sur le versement de transport.
 
@@ -2263,13 +2263,13 @@ Associations de moins de 50 salariés.
 
 Sont exclues certaines activités :
 
- crédit-bail mobilier, location d’immeubles à usage d’habitation ;
+• crédit-bail mobilier, location d’immeubles à usage d’habitation ;
 
- entreprises dont l’activité principale relève des secteurs de la construction automobile et navale, de la fabrication de fibres textiles artificielles ou synthétiques, de la sidérurgie ou des transports routiers de marchandises (condition applicable dans les ZFU créées en 2004 et en 2006 et dans les ZFU créées en 1997 pour les entreprises qui s’implantent dans ces zones à compter du 1er janvier 2008) ;
+• entreprises dont l’activité principale relève des secteurs de la construction automobile et navale, de la fabrication de fibres textiles artificielles ou synthétiques, de la sidérurgie ou des transports routiers de marchandises (condition applicable dans les ZFU créées en 2004 et en 2006 et dans les ZFU créées en 1997 pour les entreprises qui s’implantent dans ces zones à compter du 1er janvier 2008) ;
 
- les services publics (État, collectivités locales), les chambres consulaires, les syndicats et les particuliers sont exclus du champ de la mesure ;
+• les services publics (État, collectivités locales), les chambres consulaires, les syndicats et les particuliers sont exclus du champ de la mesure ;
 
- sont également exclues les filiales de grandes entreprises, comprises comme les entreprises dont 25 % ou plus du capital ou des droits de vote sont contrôlés par une ou plusieurs entreprises employant 250 salariés ou plus et dont le chiffre d’affaires annuel hors taxes excède 50 M€ ou dont le total de bilan annuel excède 43 M€ (condition applicable dans les ZFU créées en 2004 et en 2006 et dans les ZFU créées en 1997 pour les entreprises qui s’implantent dans ces zones à compter du 1er janvier 2008).
+• sont également exclues les filiales de grandes entreprises, comprises comme les entreprises dont 25 % ou plus du capital ou des droits de vote sont contrôlés par une ou plusieurs entreprises employant 250 salariés ou plus et dont le chiffre d’affaires annuel hors taxes excède 50 M€ ou dont le total de bilan annuel excède 43 M€ (condition applicable dans les ZFU créées en 2004 et en 2006 et dans les ZFU créées en 1997 pour les entreprises qui s’implantent dans ces zones à compter du 1er janvier 2008).
 
 ###### Public visé
 
@@ -2277,11 +2277,11 @@ Pour les entreprises : salariés au regard du droit du travail, sous CDI ou CDD 
 
 Pour les associations : salariés pour lesquels l’association cotise obligatoirement à l’assurance chômage :
 
- en CDI ou CDD d’au moins douze mois, présents lors de l’entrée dans le dispositif ou embauchés dans les cinq ans ;
+• en CDI ou CDD d’au moins douze mois, présents lors de l’entrée dans le dispositif ou embauchés dans les cinq ans ;
 
- dont l’activité, réelle, régulière et indispensable à l’exécution du contrat de travail, s’exerce principalement dans la zone d’implantation de l’association (ZFU ou ZRU) ;
+• dont l’activité, réelle, régulière et indispensable à l’exécution du contrat de travail, s’exerce principalement dans la zone d’implantation de l’association (ZFU ou ZRU) ;
 
- et qui résident dans cette même zone (appréciation pour chaque salarié, mais uniquement au moment de l’embauche).
+• et qui résident dans cette même zone (appréciation pour chaque salarié, mais uniquement au moment de l’embauche).
 
 ##### Conditions requises pour bénéficier de l’exonération
 
@@ -2477,9 +2477,9 @@ Durée de l’exonération : pour les entreprises implantées en BER à compter 
 
 ###### Public visé :
 
- salariés des entreprises qui s’implantent dans un BER entre le 1er janvier 2007 et le 31 décembre 2014, dont l’activité réelle, régulière et indispensable à l’exécution du contrat de travail, s’exerce en tout ou partie dans un bassin d’emploi à redynamiser ;
+• salariés des entreprises qui s’implantent dans un BER entre le 1er janvier 2007 et le 31 décembre 2014, dont l’activité réelle, régulière et indispensable à l’exécution du contrat de travail, s’exerce en tout ou partie dans un bassin d’emploi à redynamiser ;
 
- salariés recrutés à l’occasion d’une extension d’établissement (ouvrant droit à l’exonération de taxe professionnelle prévue au I quinquies A de l’article 1466 du code général des impôts), sous réserve qu’ils soient recrutés sous CDI ou CDD d’au moins douze mois, dans un délai de douze mois suivant la date d’effet de l’extension, et que l’employeur n’ait pas procédé à un licenciement pour motif économique dans les douze mois précédant cette date d’effet.
+• salariés recrutés à l’occasion d’une extension d’établissement (ouvrant droit à l’exonération de taxe professionnelle prévue au I quinquies A de l’article 1466 du code général des impôts), sous réserve qu’ils soient recrutés sous CDI ou CDD d’au moins douze mois, dans un délai de douze mois suivant la date d’effet de l’extension, et que l’employeur n’ait pas procédé à un licenciement pour motif économique dans les douze mois précédant cette date d’effet.
 
 <!-- p. 78 -->
 <!-- entete-page: 3. • Territoires et publics en difficulté -->
@@ -2487,21 +2487,21 @@ Durée de l’exonération : pour les entreprises implantées en BER à compter 
 
 ###### Autres conditions requises pour bénéficier de l’exonération :
 
- respect des plafonds prévus par les règlements communautaires relatifs aux aides à finalité régionale et aux aides de minimis (plafond limitant en droit communautaire les aides versées par les autorités publiques) ;
+• respect des plafonds prévus par les règlements communautaires relatifs aux aides à finalité régionale et aux aides de minimis (plafond limitant en droit communautaire les aides versées par les autorités publiques) ;
 
- l’employeur doit être à jour de ses obligations à l’égard de l’URSSAF ou avoir souscrit un engagement d’apurement progressif de ses dettes ;
+• l’employeur doit être à jour de ses obligations à l’égard de l’URSSAF ou avoir souscrit un engagement d’apurement progressif de ses dettes ;
 
- l’employeur doit avoir rempli ses obligations déclaratives : déclaration annuelle des mouvements de main-d’œuvre intervenus au cours de l’année précédente, déclaration annuelle relative aux aides de minimis et aux aides à finalité régionale, déclaration spécifique en cas d’extension d’établissement ;
+• l’employeur doit avoir rempli ses obligations déclaratives : déclaration annuelle des mouvements de main-d’œuvre intervenus au cours de l’année précédente, déclaration annuelle relative aux aides de minimis et aux aides à finalité régionale, déclaration spécifique en cas d’extension d’établissement ;
 
- l’exonération est soumise aux règles détaillées dans la circulaire n°DSS/5B/DGT/2009/145 du 29 mai 2009 relative à la mise en œuvre du mécanisme de conditionnalité des allègements de cotisations sociales.
+• l’exonération est soumise aux règles détaillées dans la circulaire n°DSS/5B/DGT/2009/145 du 29 mai 2009 relative à la mise en œuvre du mécanisme de conditionnalité des allègements de cotisations sociales.
 
 ###### Employeurs concernés :
 
- établissements des entreprises exerçant une activité industrielle, artisanale, commerciale ou non commerciale, à l’exception des activités de crédit-bail mobilier et de location d’immeubles à usage d’habitation, qui s’implantent dans un bassin d’emploi à redynamiser entre le 1er janvier 2007 et le 31 décembre 2014.
+• établissements des entreprises exerçant une activité industrielle, artisanale, commerciale ou non commerciale, à l’exception des activités de crédit-bail mobilier et de location d’immeubles à usage d’habitation, qui s’implantent dans un bassin d’emploi à redynamiser entre le 1er janvier 2007 et le 31 décembre 2014.
 
- établissements ayant fait l’objet d’une extension entre les mêmes dates (y compris de la part d’entreprises implantées dans la zone avant le 1er janvier 2007).
+• établissements ayant fait l’objet d’une extension entre les mêmes dates (y compris de la part d’entreprises implantées dans la zone avant le 1er janvier 2007).
 
- excepté le cas de l’extension d’établissement, les établissements présents dans ces zones au 1er janvier 2007 n’ouvrent pas droit à l’exonération.
+• excepté le cas de l’extension d’établissement, les établissements présents dans ces zones au 1er janvier 2007 n’ouvrent pas droit à l’exonération.
 
 ##### Règles de cumul
 
@@ -2750,7 +2750,7 @@ Encourager l’emploi dans les territoires d’outre-mer par l’abaissement du 
 
 ##### Description de l’avantage social
 
- Pour la Guadeloupe, la Guyane, la Martinique, la Réunion, Saint-Barthélemy et Saint-Martin :
+• Pour la Guadeloupe, la Guyane, la Martinique, la Réunion, Saint-Barthélemy et Saint-Martin :
 
 Depuis le 1er janvier 2014, le dispositif a pris six formes différentes. Il convient dès lors de faire la distinction dans un premier temps entre les employeurs éligibles ou non au crédit d’impôt pour la compétitivité et l’emploi (CICE), puis dans un second temps entre les employeurs occupant plus ou moins de onze salariés, ou ceux éligibles à la forme de l’exonération dite « renforcée ».
 
@@ -2784,7 +2784,7 @@ B. Employeurs éligibles au CICE ; 1/ Pour les employeurs de onze salariés et p
 <!-- entete-page: 3. • Territoires et publics en difficulté -->
 <!-- pied-page: 88 • PLFSS 2015 - Annexe 5 -->
 
- Régime particulier applicable à Saint-Pierre-et-Miquelon
+• Régime particulier applicable à Saint-Pierre-et-Miquelon
 
 Pour Saint-Pierre-et-Miquelon, l’exonération consiste en une franchise de cotisations patronales de sécurité sociale hors ATMP dont le niveau (de 1,3 à 1,5 smic)  varie en fonction du secteur et de la taille de l’entreprise.
 
@@ -3236,7 +3236,7 @@ Durée de l’exonération : même durée que l’aide de l’Etat attachée au 
 
 Créé par la loi n° 2008-1249 du 1er décembre 2008 qui en a prévu l'entrée en vigueur à compter du 1er janvier 2010, le contrat unique d'insertion se décline sous la forme d'un contrat d'initiative emploi (CUI-CIE) dans le secteur marchand et d'un contrat d'accompagnement dans l'emploi (CUI-CAE) dans le secteur non marchand.  C'est un contrat de travail à durée indéterminée ou déterminée. Dans ce dernier cas, sa durée minimale et de 6 mois et sa durée maximale de 24 mois. Pour les personnes reconnues handicapées et les personnes âgées de plus de 50 ans, la durée maximale est portée à 5 ans. Il prévoit une durée de travail hebdomadaire ne pouvant, saufs exceptions, être inférieur à 20 heures par semaines (cette durée est en pratique de 22 heures). Il ouvre droit à une aide de l'Etat complétée, s'agissant du CUI-CAE, par l'exonération de cotisations et de contributions sociales décrite ci-après.
 
-######  CUI-CAE de droit commun :
+###### • CUI-CAE de droit commun :
 
 Employeurs : les employeurs concernés sont les collectivités territoriales, les organismes de droit privé à but non lucratif ou les personnes morales chargées d’une mission de service public et, pour certaines fonctions, le ministère de l’intérieur et le ministère de la défense.
 
@@ -3254,7 +3254,7 @@ Forme du contrat : le CAE peut prendre la forme soit d’un CDI ou un CDD à tem
 
 La durée minimum de travail de vingt heures hebdomadaires (sauf exception justifiée par les difficultés d’insertion de la personne embauchée) peut varier sur tout ou partie de la période couverte par le contrat sans être supérieure à la durée légale hebdomadaire.
 
-######  Emplois d’avenir sous la forme de CAE
+###### • Emplois d’avenir sous la forme de CAE
 
 Employeurs : les organismes de droit privé à but non lucratif ; les collectivités territoriales et leurs groupements ; les autres personnes morales de droit public, à l'exception de l'Etat ; les groupements d'employeurs qui organisent des parcours d'insertion et de qualification ; les structures d'insertion par l'activité économique; les personnes morales de droit privé chargées de la gestion d'un service public, autres employeurs déterminés par décret.
 
@@ -3266,7 +3266,7 @@ Public : ce contrat s’adresse aux jeunes de 16-25 ans (30 ans pour les travail
 
 Forme du contrat : CDI ou CDD d’1 à 3 ans à temps plein (sauf exceptions)
 
-######  Emplois d’avenir professeur :
+###### • Emplois d’avenir professeur :
 
 Employeurs : établissements publics d'enseignement et les établissements publics d'enseignement agricole. Public : personne présentant des difficultés professionnelles et prioritairement ceux ayant fait l’objet d’un suivi personnalisé pour son insertion professionnelle par un référent RSA, de Pôle emploi, de mission locale ou de maison départementale des personnes handicapées
 
@@ -4538,9 +4538,9 @@ Le dispositif dérogatoire comporte plusieurs étages :
 
 -Exemption partielle d’assiette, résultant d’une assiette forfaitaire (arrêté du 7 janvier 1991) : les prélèvements sociaux (cotisations et contributions, dont ATMP, FNAL et VT) sont calculés sur une partie réduite de la rémunération fixée forfaitairement, pour 2014 :
 
- à 6,23 € par tranche de 100 journaux distribués pour la presse quotidienne départementale, régionale et nationale, ainsi que pour la presse magazine d’information politique générale ;
+▪ à 6,23 € par tranche de 100 journaux distribués pour la presse quotidienne départementale, régionale et nationale, ainsi que pour la presse magazine d’information politique générale ;
 
- à 11,19 € par tranche de 100 journaux pour la presse de rue.
+▪ à 11,19 € par tranche de 100 journaux pour la presse de rue.
 
 -Exemption totale de l’assiette sociale lorsque la vente ou la distribution porte sur un nombre inférieur à 100 journaux par tournée.
 
@@ -7121,7 +7121,7 @@ La loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a modifié l’a
 <!-- tableau id=p222-t184 pages=222 -->
 | Entrée en vigueur | 1er janvier 2005 |
 | --- | --- |
-| Données chiffrées | Assiette exemptée : 17 960M€ Dont :  14 945 M€ de prévoyance complémentaire  3 015 M€ de retraite supplémentaire |
+| Données chiffrées | Assiette exemptée : 17 960M€ Dont : • 14 945 M€ de prévoyance complémentaire • 3 015 M€ de retraite supplémentaire |
 | › | Source : estimations DSS pour la protection sociale complémentaire à partir des données du Centre technique des institutions de prévoyance, de la Fédération française des sociétés d’assurance, de la Fédération nationale de la Mutualité française, et de l’autorité de contrôle des assurances et des mutuelles. Données DREES concernant la retraite supplémentaire. |
 | › Compensation | Mesure non compensée |
 | › Évaluation | Cour des Comptes, Rapport sur la sécurité sociale 2011, chapitre consacré aux aides publiques à l’épargne retraite Conseil des prélèvements obligatoires, « Entreprises et « niches » fiscales et sociales », octobre 2010. Rapport du Haut conseil pour l’avenir de l’assurance maladie sur la généralisation de la couverture complémentaire santé, juillet 2013. |
@@ -7544,11 +7544,11 @@ En revanche, et pour tous, la CSG et la CRDS sont dues sur les sommes versées a
 
 Sont assujetties les seules indemnités de fonction des élus locaux répondant aux critères suivants, fixés par l’article 18 de la LFSS 2013  :
 
- Indemnités de fonction dont le montant total est supérieur à la moitié du montant du plafond de la
+➢ Indemnités de fonction dont le montant total est supérieur à la moitié du montant du plafond de la
 
 sécurité sociale (18 774 € pour un an, ou 1 565 € pour un mois en 2014) ;
 
- Indemnités de fonction des titulaires des mandats suivants qui ont cessé leur activité professionnelle
+➢ Indemnités de fonction des titulaires des mandats suivants qui ont cessé leur activité professionnelle
 
 pour exercer leur mandat et qui ne relèvent plus à titre obligatoire d’un régime de sécurité sociale :
 
@@ -7620,9 +7620,9 @@ Il découle de l’absence de cotisation maladie, famille et ATMP que les membre
 
 ###### - à une cotisation d’assurance vieillesse dont le taux est divisé par deux pour le deuxième mandat :
 
-######  16,24% pendant les cinq premières années de mandat
+###### • 16,24% pendant les cinq premières années de mandat
 
-######  8,12% au-delà.
+###### • 8,12% au-delà.
 
 ##### Condition d’éligibilité
 
@@ -8479,7 +8479,7 @@ Les allocations de chômage partiel sont assujetties au même taux de CSG (6,2 %
 |  |  |
 | --- | --- |
 | Entrée en vigueur | 1er janvier 1991 pour l’instauration de la CSG 1er janvier 1997 pour l’instauration de la CSG à taux réduit 1er janvier 1998 pour l’instauration du taux spécifique de CSG sur les revenus de remplacement et pour le taux réduit de 3,8 % |
-| › Données chiffrées | Assiettes 2013 :  exonérée : 20, 5 Md€  assujettie à la CSG à 3,8 % : 0,6 Md€  taux compris entre 3,8% et 6,2 % : 0,3 Md€  taux réduit à 6,2 % : 8,3 Md€ |
+| › Données chiffrées | Assiettes 2013 : • exonérée : 20, 5 Md€ • assujettie à la CSG à 3,8 % : 0,6 Md€ • taux compris entre 3,8% et 6,2 % : 0,3 Md€ • taux réduit à 6,2 % : 8,3 Md€ |
 | › | Source: estimation actualisée en tenant compte des montants d’ARE versés en 2013 selon l’UNEDIC (soit 29, 7 Md€ d’allocations brutes ARE). Fiabilité du chiffrage : bonne |
 | › Compensation | Mesure non compensée |
 | › Évaluation | Non disponible. La complexité de ce dispositif a été relevée dans la Revue des dépenses fiscales et sociales relatives à l’inactivité (IGF, 2009). |
@@ -8671,11 +8671,11 @@ Le CLCA est attribué lorsque l’un des parents n’exerce pas d’activité pr
 
 Pour les enfants nés ou adoptés avant le 1er avril 2014 et lorsque les parents ne perçoivent pas l’allocation de base, le montant mensuel du CLCA est égal à :
 
- 576,24 € si l’allocataire cesse toute activité professionnelle ;
+• 576,24 € si l’allocataire cesse toute activité professionnelle ;
 
- 438,17 € si l’activité professionnelle est inférieure ou égale à un mi-temps ;
+• 438,17 € si l’activité professionnelle est inférieure ou égale à un mi-temps ;
 
- 331,35 € si l’activité est réduite pour atteindre 50 % à 80 % d’un temps plein.
+• 331,35 € si l’activité est réduite pour atteindre 50 % à 80 % d’un temps plein.
 
 Le complément peut être versé pendant six mois pour les parents ayant un seul enfant, et jusqu’aux trois ans de l’enfant pour les parents ayant au moins deux enfants à charge.
 
@@ -9362,23 +9362,23 @@ La loi de financement de la sécurité sociale pour 2014 a poursuivi ce mouvemen
 
 La loi de financement rectificative de la sécurité sociale pour 2014 a abaissé les cotisations d’allocation familiale et renforcé les allègements généraux sur les bas salaires.
 
- La baisse du taux des cotisations d’allocation familiale entraîne une diminution du montant des exonérations :
+− La baisse du taux des cotisations d’allocation familiale entraîne une diminution du montant des exonérations :
 
- Pour les salariés : un taux de 3,45 % (contre 5,25 % actuellement) s’appliquera aux salaires dont le montant annuel est inférieur à 1,6 fois le SMIC. Les salariés concernés sont ceux entrant dans le champ d’application des allègements généraux de cotisations patronales.
+• Pour les salariés : un taux de 3,45 % (contre 5,25 % actuellement) s’appliquera aux salaires dont le montant annuel est inférieur à 1,6 fois le SMIC. Les salariés concernés sont ceux entrant dans le champ d’application des allègements généraux de cotisations patronales.
 
- Pour les travailleurs indépendants : un taux de 2,15 % (contre 5,25 % actuellement) s’appliquera à ceux dont les revenus d’activité sont inférieurs à 110 % du plafond annuel de la sécurité sociale (PASS), soit environ 41 300 € (niveau de revenu équivalent à 3 SMIC nets). Le taux de cotisation augmentera à partir de ce seuil pour atteindre 5,25 % à 140 % du PASS, soit environ 52 570 €.
+• Pour les travailleurs indépendants : un taux de 2,15 % (contre 5,25 % actuellement) s’appliquera à ceux dont les revenus d’activité sont inférieurs à 110 % du plafond annuel de la sécurité sociale (PASS), soit environ 41 300 € (niveau de revenu équivalent à 3 SMIC nets). Le taux de cotisation augmentera à partir de ce seuil pour atteindre 5,25 % à 140 % du PASS, soit environ 52 570 €.
 
-######  Les allègements généraux sur les bas salaires sont renforcés. Pour ce faire :
+###### − Les allègements généraux sur les bas salaires sont renforcés. Pour ce faire :
 
- Sont intégrées dans le champ de ces allègements de nouvelles cotisations, qui seront exonérées comme le sont actuellement les cotisations d’allocations familiales, d’assurance maladie et d’assurance vieillesse : sont désormais exonérés les prélèvements dus pour le financement du FNAL, la contribution de solidarité pour l’autonomie et une part des cotisations d’accident du travail – maladies professionnelle, correspondant au taux minimal applicable dans une entreprise où aucun accident du travail n’est survenu ;
+• Sont intégrées dans le champ de ces allègements de nouvelles cotisations, qui seront exonérées comme le sont actuellement les cotisations d’allocations familiales, d’assurance maladie et d’assurance vieillesse : sont désormais exonérés les prélèvements dus pour le financement du FNAL, la contribution de solidarité pour l’autonomie et une part des cotisations d’accident du travail – maladies professionnelle, correspondant au taux minimal applicable dans une entreprise où aucun accident du travail n’est survenu ;
 
 <!-- p. 299 -->
 <!-- entete-page: Eléments financiers détaillés associés aux mesures d’exonérations et d’exemptions d’assiette -->
 <!-- pied-page: PLFSS 2015 - Annexe 5 • 299 -->
 
- La distinction entre les entreprises de moins de 20 salariés et celles de plus de 20 salariés (sous la forme d’un coefficient de réduction moins important dans les grandes entreprises) est supprimée ;
+• La distinction entre les entreprises de moins de 20 salariés et celles de plus de 20 salariés (sous la forme d’un coefficient de réduction moins important dans les grandes entreprises) est supprimée ;
 
- Le coefficient d’exonération est ajusté pour prendre en compte les hausses des taux des cotisations d’assurance vieillesse, qui augmenteront jusqu’en 2017.
+• Le coefficient d’exonération est ajusté pour prendre en compte les hausses des taux des cotisations d’assurance vieillesse, qui augmenteront jusqu’en 2017.
 
 ### III - Eléments financiers détaillés associés aux mesures d’exonérations et d’exemptions d’assiette
 
@@ -9422,11 +9422,11 @@ Les exonérations concernent à 43 % les cotisations de la branche maladie, à 4
 
 En 2014, les coûts prévisionnels des différentes mesures progresseraient par rapport à 2013 de 1 %. Cette évolution intègre :
 
- La progression du coût de la prise en charge des cotisations au titre des contrats d’apprentissage (+12 %) liée principalement à l’intégration en 2013 du montant de la réfaction opérée au titre des années 2008 et 2009, qui conduit à minorer le montant 2013 de 150 M€36.
+− La progression du coût de la prise en charge des cotisations au titre des contrats d’apprentissage (+12 %) liée principalement à l’intégration en 2013 du montant de la réfaction opérée au titre des années 2008 et 2009, qui conduit à minorer le montant 2013 de 150 M€36.
 
- la poursuite de la diminution (-27 % en 2014 après -14 % en 2013) du coût de la mesure d’exonération pour les créations d’emplois en zones franches urbaines – ZFU – , baisse liée à plusieurs effets se cumulant : la mise en place de la dégressivité de l’exonération en fonction de la rémunération, la sortie au bout de 5 ans du dispositif à taux plein, puis la sortie anticipée du dispositif à taux dégressif ;
+− la poursuite de la diminution (-27 % en 2014 après -14 % en 2013) du coût de la mesure d’exonération pour les créations d’emplois en zones franches urbaines – ZFU – , baisse liée à plusieurs effets se cumulant : la mise en place de la dégressivité de l’exonération en fonction de la rémunération, la sortie au bout de 5 ans du dispositif à taux plein, puis la sortie anticipée du dispositif à taux dégressif ;
 
- l’augmentation du montant d’exonération pour les jeunes entreprises innovantes résultant de la mise en œuvre de la fin de la dégressivité de la mesure ;
+− l’augmentation du montant d’exonération pour les jeunes entreprises innovantes résultant de la mise en œuvre de la fin de la dégressivité de la mesure ;
 
 [^36]: 36 L’ACOSS a révisé les modalités de calcul de l’exonération des contrats d’apprentissage : depuis la suppression de l’exonération des cotisations AT-MP l’ACOSS peut disposer en effet de déclarations d’assiette des employeurs, alors qu’auparavant elle avait uniquement connaissance des éléments déclarés dans les contrats. Ces éléments, qui font état d’un coût du dispositif plus faible ont donné lieu à régularisation.
 
@@ -9434,17 +9434,17 @@ En 2014, les coûts prévisionnels des différentes mesures progresseraient par 
 <!-- entete-page: Eléments financiers détaillés associés aux mesures d’exonérations et d’exemptions d’assiette -->
 <!-- pied-page: PLFSS 2015 - Annexe 5 • 301 -->
 
- l’augmentation du montant des exonérations au titre des contrats vendanges liée au retard des vendanges de 2013 qui a conduit à basculer la comptabilisation des emplois saisonniers de 2013 vers 2014 ;
+− l’augmentation du montant des exonérations au titre des contrats vendanges liée au retard des vendanges de 2013 qui a conduit à basculer la comptabilisation des emplois saisonniers de 2013 vers 2014 ;
 
- la hausse du coût des déductions forfaitaires pour service à la personne compte tenu de l’effet année pleine de la mesure à partir de 2014 uniquement (décalage d’un trimestre).
+− la hausse du coût des déductions forfaitaires pour service à la personne compte tenu de l’effet année pleine de la mesure à partir de 2014 uniquement (décalage d’un trimestre).
 
 En 2015, le montant des exonérations ciblées compensées devrait augmenter de 9 % pour atteindre 3,5 Md€ du fait notamment de :
 
- la compensation via crédits budgétaires de l’exonération des heures supplémentaires et complémentaires pour les entreprises de moins de 20 salariés ;
+− la compensation via crédits budgétaires de l’exonération des heures supplémentaires et complémentaires pour les entreprises de moins de 20 salariés ;
 
- la réduction du champ des bénéficiaires de l’exonération au titre des travailleurs occasionnels demandeurs d’emploi dans le secteur agricole et de la suppression des exonérations pour les contrats vendanges prévues en projet de loi de finances pour 2015 ;
+− la réduction du champ des bénéficiaires de l’exonération au titre des travailleurs occasionnels demandeurs d’emploi dans le secteur agricole et de la suppression des exonérations pour les contrats vendanges prévues en projet de loi de finances pour 2015 ;
 
- la poursuite de la diminution des coûts des exonérations au titre des zones ZFU ou au titre des organismes d’intérêt général en zone de revitalisation rurale –OIG-ZRR–.
+− la poursuite de la diminution des coûts des exonérations au titre des zones ZFU ou au titre des organismes d’intérêt général en zone de revitalisation rurale –OIG-ZRR–.
 
 Les dispositifs d’exonérations compensées les plus importants en montant concernent toujours les contrats d’apprentissage (1,0 Md€), les entreprises et travailleurs indépendants implantés en outre mer (1,1 Md€) et les travailleurs occasionnels demandeurs d’emploi dans le secteur agricole (0,3 Md€).
 

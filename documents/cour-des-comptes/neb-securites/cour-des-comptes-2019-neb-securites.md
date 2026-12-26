@@ -849,21 +849,21 @@ De même, les crédits de fonctionnement exécutés au titre du programme 161- S
 
 | En CP et en M€ | Nature | Montant 2018 | Montant 2019 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-| P 152 | Transport et déplacements | 27,4 | 24,5 | -10,6 % |  |
-|  | Loyers | 508,1 | 496,5 | -2,3 % |  |
-|  | Énergie, fluides | 82,1 | 88,1 | 7,3 % |  |
-|  | Carburant | 54,3 | 58,5 | 7,7 % |  |
-|  | Alimentation Gend. Mobile | 37 | 33,5 | -9,4 % |  |
-|  | Transport et déplacements Gend. Mobile | 35,9 | 38,8 | 8,1 % |  |
-| › P 176 | Réservations hôtels | 23,4 | 28,0 | 19,7 % |  |
-|  | Alimentation CRS | 13,9 | 13,1 | -5,8 % |  |
-|  | Carburant | 53,4 | 55,7 | 4,3 % |  |
-|  | Transport et déplacements | 48,2 | 46,4 | - 3,7 % |  |
-|  | Énergie, fluides | 44 | 44,8 | 1,8 % |  |
-| › P 161 | MCO Avions | 35,1 | 41,8 | 19,1 % |  |
-|  | Retardant | 2 | 5,0 | 150,0 % |  |
-|  | MCO Hélicoptères | 25,1 | 19,0 | -24,3 % |  |
-|  | Carburant aéronefs | 8,4 | 11,9 | 41,7 % |  |
+| P 152 | Transport et déplacements | 27,4 | 24,5 | -10,6 % | ↘  |
+|  | Loyers | 508,1 | 496,5 | -2,3 % | ↘  |
+|  | Énergie, fluides | 82,1 | 88,1 | 7,3 % | ↗  |
+|  | Carburant | 54,3 | 58,5 | 7,7 % | ↗  |
+|  | Alimentation Gend. Mobile | 37 | 33,5 | -9,4 % | ↘  |
+|  | Transport et déplacements Gend. Mobile | 35,9 | 38,8 | 8,1 % | ↗  |
+| › P 176 | Réservations hôtels | 23,4 | 28,0 | 19,7 % | ↗  |
+|  | Alimentation CRS | 13,9 | 13,1 | -5,8 % | ↘  |
+|  | Carburant | 53,4 | 55,7 | 4,3 % | ↗  |
+|  | Transport et déplacements | 48,2 | 46,4 | - 3,7 % | ↘  |
+|  | Énergie, fluides | 44 | 44,8 | 1,8 % | ↗  |
+| › P 161 | MCO Avions | 35,1 | 41,8 | 19,1 % | ↗  |
+|  | Retardant | 2 | 5,0 | 150,0 % | ↗  |
+|  | MCO Hélicoptères | 25,1 | 19,0 | -24,3 % | ↘  |
+|  | Carburant aéronefs | 8,4 | 11,9 | 41,7 % | ↗  |
 <!-- /tableau -->
 
 Source : CHORUS

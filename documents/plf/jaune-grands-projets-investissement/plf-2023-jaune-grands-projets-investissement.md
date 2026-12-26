@@ -82,7 +82,7 @@ A ces fins, le pilotage des investissements civils de l’État, de ses établis
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 6 -->
 <!-- pied-page: sur la nature des évaluations déjà constituées et celles en cours ; 4/ un calendrier des étapes décisives du projet. Ont été ajoutées cette année quelques éléments qualitatifs concernant les impacts environnementaux des projets, analysés en deuxième partie. -->
 
- un grand nombre de projets à l’étude ont été mis en chantier cette année,  beaucoup de nouveaux projets sont apparus en parallèle, notamment dans le secteur hospitalier suite au Ségur de la santé et dans une visée de modernisation des infrastructures publiques,  des réévaluations à la hausse des coûts et des ambitions de nombreux projets déjà à l’étude. Cet état des lieux, renforcé par la diffusion progressive de pratiques homogènes d’évaluation ex ante dont certaines progressent à l’occasion des contre-expertises, constitue un outil pertinent pour assurer la cohérence de la politique d’investissement de l’État et des établissements.
+▪ un grand nombre de projets à l’étude ont été mis en chantier cette année, ▪ beaucoup de nouveaux projets sont apparus en parallèle, notamment dans le secteur hospitalier suite au Ségur de la santé et dans une visée de modernisation des infrastructures publiques, ▪ des réévaluations à la hausse des coûts et des ambitions de nombreux projets déjà à l’étude. Cet état des lieux, renforcé par la diffusion progressive de pratiques homogènes d’évaluation ex ante dont certaines progressent à l’occasion des contre-expertises, constitue un outil pertinent pour assurer la cohérence de la politique d’investissement de l’État et des établissements.
 
 ### Objet et structure de la présente annexe
 
@@ -90,7 +90,7 @@ La présente annexe budgétaire est publiée en application de l’article 4 du 
 
 « Le secrétaire général pour l'investissement prépare annuellement un rapport public relatif aux projets d'investissements intitulé « Évaluation des grands projets d'investissements publics ». Ce rapport constitue une annexe générale du projet de loi de finances de l'année au sens du 7° de l'article 51 de la loi organique du 1er août 2001 susvisée. Ce rapport comporte une synthèse de l'inventaire et indique les contre-expertises réalisées. » Elle est également publiée en application de l’article 128 de la loi de finances pour 2016 disposant : « Le Gouvernement présente chaque année, au sein d'une annexe générale au projet de loi de finances, un rapport relatif aux investissements financés seuls ou de concert par l'État, ses établissements publics, les établissements publics de santé et les structures de coopération sanitaire. ». Cette annexe comprend trois parties :
 
- La 1ère partie contient des éléments généraux sur les investissements réalisés par l’État et plus largement, sur les investissements publics en France, en insistant notamment sur la comparaison avec les autres pays de l’Union européenne ;  La 2ème partie rend compte et commente l’inventaire des projets d’investissement réalisé par le SGPI ;  La 3ème partie, enfin, revient sur les contre-expertises organisées par le SGPI et en présente le bilan sur l’exercice 2021.
+▪ La 1ère partie contient des éléments généraux sur les investissements réalisés par l’État et plus largement, sur les investissements publics en France, en insistant notamment sur la comparaison avec les autres pays de l’Union européenne ; ▪ La 2ème partie rend compte et commente l’inventaire des projets d’investissement réalisé par le SGPI ; ▪ La 3ème partie, enfin, revient sur les contre-expertises organisées par le SGPI et en présente le bilan sur l’exercice 2021.
 
 [^3]: 3 Commission européenne, Public Investment Management in the EU: Key Features & Practices, décembre 2021
 
@@ -453,11 +453,11 @@ Ainsi, conformément aux priorités définies par le Gouvernement et consacrées
 
 (LOM) du 24 décembre 2019, les investissements en cours et à venir dans le domaine des infrastructures de transport viseront l’amélioration des transports de la vie quotidienne et le maintien voire l’optimisation de la qualité et de l’efficacité des réseaux de transport :
 
- Pour le secteur ferroviaire et du réseau routier national, priorité est donnée à la rénovation et la
+▪ Pour le secteur ferroviaire et du réseau routier national, priorité est donnée à la rénovation et la
 
 modernisation du réseau existant plutôt qu’à la construction de nouvelles lignes et de nouveaux axes ;
 
- Pour les transports collectifs urbains, le principal projet est celui de la Société du Grand Paris, étant
+▪ Pour les transports collectifs urbains, le principal projet est celui de la Société du Grand Paris, étant
 
 précisé que les autorités organisatrices des transports au plan local sont les collectivités locales qui ont chacune leurs priorités ;
 
@@ -555,9 +555,9 @@ Encadré – Le plan « France 2030 » Lancé le 12 octobre 2021, le plan France
 
 Pour ce faire, 10 objectifs sociétaux sont fixés. Ils s’articulent autour de trois enjeux majeurs :
 
- Mieux produire – Faire émerger des réacteurs nucléaires de petite taille (SMR) ; Devenir le leader de l’hydrogène vert ;
+▪ Mieux produire – Faire émerger des réacteurs nucléaires de petite taille (SMR) ; Devenir le leader de l’hydrogène vert ;
 
-Décarboner notre économie en réduisant les émissions de gaz à effet de serre de 35% ; Produire près de 2 millions de véhicules électriques et hybrides d’ici 2030 ; Produire le 1er avion bas carbone ;  Mieux vivre – Investir dans une alimentation saine, durable et traçable ; Produire 20 bio médicaments contre les cancers, les maladies chroniques et créer les dispositifs médicaux de demain ; Placer la France en tête de la production de contenus culturels et créatifs ;  Mieux comprendre le monde – Investir dans la nouvelle aventure spatiale avec notamment la production de mini-lanceurs réutilisables et de micro et mini satellites ; Investir dans le champ des fonds marins pour une meilleure compréhension du vivant ;  Ces objectifs sont accompagnés de 6 leviers stratégiques visant à assurer notre souveraineté des chaines
+Décarboner notre économie en réduisant les émissions de gaz à effet de serre de 35% ; Produire près de 2 millions de véhicules électriques et hybrides d’ici 2030 ; Produire le 1er avion bas carbone ; ▪ Mieux vivre – Investir dans une alimentation saine, durable et traçable ; Produire 20 bio médicaments contre les cancers, les maladies chroniques et créer les dispositifs médicaux de demain ; Placer la France en tête de la production de contenus culturels et créatifs ; ▪ Mieux comprendre le monde – Investir dans la nouvelle aventure spatiale avec notamment la production de mini-lanceurs réutilisables et de micro et mini satellites ; Investir dans le champ des fonds marins pour une meilleure compréhension du vivant ; ▪ Ces objectifs sont accompagnés de 6 leviers stratégiques visant à assurer notre souveraineté des chaines
 
 d’approvisionnement et des chaînes de production, de permettre le développement de nos territoires et villes de demain, de nos filières de formation, d’enseignement supérieur et de recherche. L’évaluation et la mesure des impacts de l’ensemble du programme en constituera, également un levier important. La pertinence des innovations ciblées est assurée par une gouvernance impliquant toutes les sphères de la vie économique. Le comité de suivi présidé par le Premier ministre, instance de la gouvernance unifiée de France 2030, a tenu sa première séance le 1er février 2022, en présence des ministres concernés des organisations syndicales et patronales, des associations de collectivités territoriales, des représentants des écosystèmes d’innovation et de recherche et des opérateurs. Cette gouvernance promet un échange constant entre l’État et les écosystèmes. Quatorze comités de pilotage ministériels permettent de prendre les décisions d’investissement dans chacun des secteurs définis comme stratégiques par le Gouvernement : des personnalités qualifiées sont parties prenantes de ces comités. L’exécution et le pilotage du plan sont assurés par le Secrétariat général pour l’investissement (SGPI), service du Premier Ministre chargé d'assurer la cohérence et le suivi de la politique d’investissement de l’État. De plus, un Comité de surveillance des investissements d’avenir est installé pour éclairer et conseiller le gouvernement dans l’élaboration et la conduite des politiques d’innovation et donner un avis consultatif sur l’identification et la qualification de nouvelles priorités d’investissement, tout en conservant sa mission d’évaluation de l’exécution des programmes des investissements d’avenir.
 
@@ -657,7 +657,7 @@ Le financement direct par l’État central ou ses établissements publics est e
 
 L’inventaire regroupe essentiellement :
 
- Des projets immobiliers – cette catégorie comprend non seulement des projets classiques d’aménagement, de construction ou de réhabilitation de bureaux, de logements ou d’écoles (66), mais aussi des projets immobiliers plus spécialisés : 245 hôpitaux ou établissements médico-sociaux, 21 opérations sur des campus universitaires, 18 institutions culturelles, 48 établissements pénitentiaires ou palais de justice ;  Des infrastructures physiques – ce sont en grande partie des projets de transport (43 projets routiers, 67 projets ferroviaires ou urbains, un projet lié au transport fluvial et un au transport  aérien) et des opérations de couverture des territoires en très haut débit (13 opérations).
+▪ Des projets immobiliers – cette catégorie comprend non seulement des projets classiques d’aménagement, de construction ou de réhabilitation de bureaux, de logements ou d’écoles (66), mais aussi des projets immobiliers plus spécialisés : 245 hôpitaux ou établissements médico-sociaux, 21 opérations sur des campus universitaires, 18 institutions culturelles, 48 établissements pénitentiaires ou palais de justice ; ▪ Des infrastructures physiques – ce sont en grande partie des projets de transport (43 projets routiers, 67 projets ferroviaires ou urbains, un projet lié au transport fluvial et un au transport  aérien) et des opérations de couverture des territoires en très haut débit (13 opérations).
 
 Néanmoins, certains projets recensés dans l’inventaire s’écartent de cette représentation traditionnelle de l’investissement avec une vocation uniquement matérielle : il en va ainsi des projets de recherche comme ceux du CNES ou du CEA, des infrastructures de recherche – les supercalculateurs de Météo France par exemple – et des projets de modernisation de l’État, en particulier ceux liés au développement de logiciels spécialisés.
 
@@ -667,9 +667,9 @@ Cet inventaire donne un bon aperçu de la politique d’investissement engagée 
 
 Cet inventaire recense un stock mais se construit sur des flux qui permettent de préciser la dynamique de la politique d’investissement :
 
- Certains projets sortent de l’inventaire, pour différentes raisons : ils peuvent être retirés du recensement des projets à l’étude du fait du démarrage des travaux, être abandonnés - ou leurs clefs de financement évoluant, ils peuvent ne plus relever du périmètre du décret -, ou être regroupés ; entre l’inventaire 2021 et 2022, 122 projets sont sortis de l’inventaire, essentiellement du fait de leur mise en chantier.
+▪ Certains projets sortent de l’inventaire, pour différentes raisons : ils peuvent être retirés du recensement des projets à l’étude du fait du démarrage des travaux, être abandonnés - ou leurs clefs de financement évoluant, ils peuvent ne plus relever du périmètre du décret -, ou être regroupés ; entre l’inventaire 2021 et 2022, 122 projets sont sortis de l’inventaire, essentiellement du fait de leur mise en chantier.
 
- Inversement, certains projets entrent dans l’inventaire : cette année, on dénombre 253 nouveaux projets, pour un montant total d’un peu plus de 33 milliards d’euros. Le secteur hospitalier tire cette évolution à la hausse, en ajoutant 125 projets à l’étude. Les nouveaux projets viennent également du secteur des transports (39 ajouts) et de l’immobilier (37). S’y ajoutent 5 projets de recherche, 13 visant la modernisation de l’État, 2 concernant le domaine culturel et 9 dans le domaine de l’énergie.
+▪ Inversement, certains projets entrent dans l’inventaire : cette année, on dénombre 253 nouveaux projets, pour un montant total d’un peu plus de 33 milliards d’euros. Le secteur hospitalier tire cette évolution à la hausse, en ajoutant 125 projets à l’étude. Les nouveaux projets viennent également du secteur des transports (39 ajouts) et de l’immobilier (37). S’y ajoutent 5 projets de recherche, 13 visant la modernisation de l’État, 2 concernant le domaine culturel et 9 dans le domaine de l’énergie.
 
 Le taux de renouvellement des projets est de l’ordre de 43 % entre 2021 et 2022, 336 projets déjà à l’étude l’an passé restant dans l’inventaire cette année.
 
@@ -799,27 +799,27 @@ On peut mettre en évidence plusieurs grands projets structurants pour chaque te
 <!-- tableau id=p025-t172 pages=25 -->
 Tableau 4 – Présentation des grands projets d’investissement de chaque territoire
 
-| Auvergne-Rhône-Alpes |  Autoroute ferroviaire transalpin Transport ferroviaire  Contournement ferroviaire de l’agglomération lyonnaise Transport ferroviaire  Programme Très Haut Débit Numérique |
+| Auvergne-Rhône-Alpes | ▪ Autoroute ferroviaire transalpin Transport ferroviaire ▪ Contournement ferroviaire de l’agglomération lyonnaise Transport ferroviaire ▪ Programme Très Haut Débit Numérique |
 | --- | --- |
-| Bourgogne-Franche-Comté |  Plusieurs grands projets d’amélioration des réseaux routier et ferroviaire Transports |
-| › Bretagne |  Amélioration de la performance du réseau ferroviaire à l’ouest de Rennes Transport ferroviaire  Nouvel hôpital Saint-Malo-Dinan Hôpitaux  Programme Très Haut Débit Numérique |
-| Centre-Val de Loire |  Reconstruction du CHRU de Tours Hôpitaux  Rénovation de la 2x2 voies Allaines-Nonancourt Transport routier |
-| › Corse |  Nouvel hôpital de Bastia Hôpitaux |
-| › Grand Est |  Cigéo Energie  A31 bis (frontière luxembourgeoise) Transport routier  LGV Rhin-Rhône Transport ferroviaire  SDI CHU de Nancy Hôpitaux |
-| Guadeloupe |  Communauté d’Agglomération Cap Excellence (ANRU) Aménagement |
-| › Guyane |  CH Cayenne Hôpitaux  TJ Saint-Laurent-du-Maroni Justice |
-| Hauts-de-France |  RN2 Laon-Avesnes Transport routier  Liaison ferroviaire Roissy-Picardie Transport ferroviaire  CHU Lille Hôpitaux |
-| Île-de-France |  Ligne Paris-Normandie Transport ferroviaire  Extensions des métros et des tramways Transports urbains  ORCOD-IN Grigny Aménagement |
-| › La Réunion |  CHU de la Réunion Hôpitaux |
-| Martinique |  CHU de Martinique Hôpitaux |
-| › Mayotte |  Nouvel hôpital de Mayotte Hôpitaux  Piste longue aéroport Transport aérien |
-| Normandie |  Eastman (projet de recyclage) Aménagement  Reconstructions du CHU de Caen Hôpitaux  Programme Très Haut Débit Numérique  A28 contournement de Rouen Transport routier |
-| › Nouvelle-Aquitaine |  Restructuration du CHU de Bordeaux Hôpitaux  Reconstruction du CH de La Rochelle Hôpitaux  Programme Très Haut Débit Numérique |
-| › Occitanie |  SDI CHU de Montpellier Hôpitaux  Projet EDEN CEA Energie  Ligne nouvelle Montpellier-Perpignan Transport ferroviaire |
-| Pays de la Loire |  Projet hôpital Ile-de-Nantes Hôpitaux  Ligne Paris-Nantes Transport ferroviaire  CHU Angers Hôpitaux |
-| › Polynésie |  CP Faa’a Justice |
-| Provence-Alpes-Côte d'Azur |  Projets ANRU Marseille Aménagement  Ligne nouvelle train PACA littoral Transport ferroviaire  Contournement autoroutier d’Arles Transport routier |
-| France entière |  Modernisation de l’axe ferroviaire Paris-Lyon Transport ferroviaire  Réseau radio du futur Numérique  Renouvellement de la flotte de véhicules pour la sécurité civile Modernisation de l’État |
+| Bourgogne-Franche-Comté | ▪ Plusieurs grands projets d’amélioration des réseaux routier et ferroviaire Transports |
+| › Bretagne | ▪ Amélioration de la performance du réseau ferroviaire à l’ouest de Rennes Transport ferroviaire ▪ Nouvel hôpital Saint-Malo-Dinan Hôpitaux ▪ Programme Très Haut Débit Numérique |
+| Centre-Val de Loire | ▪ Reconstruction du CHRU de Tours Hôpitaux ▪ Rénovation de la 2x2 voies Allaines-Nonancourt Transport routier |
+| › Corse | ▪ Nouvel hôpital de Bastia Hôpitaux |
+| › Grand Est | ▪ Cigéo Energie ▪ A31 bis (frontière luxembourgeoise) Transport routier ▪ LGV Rhin-Rhône Transport ferroviaire ▪ SDI CHU de Nancy Hôpitaux |
+| Guadeloupe | ▪ Communauté d’Agglomération Cap Excellence (ANRU) Aménagement |
+| › Guyane | ▪ CH Cayenne Hôpitaux ▪ TJ Saint-Laurent-du-Maroni Justice |
+| Hauts-de-France | ▪ RN2 Laon-Avesnes Transport routier ▪ Liaison ferroviaire Roissy-Picardie Transport ferroviaire ▪ CHU Lille Hôpitaux |
+| Île-de-France | ▪ Ligne Paris-Normandie Transport ferroviaire ▪ Extensions des métros et des tramways Transports urbains ▪ ORCOD-IN Grigny Aménagement |
+| › La Réunion | ▪ CHU de la Réunion Hôpitaux |
+| Martinique | ▪ CHU de Martinique Hôpitaux |
+| › Mayotte | ▪ Nouvel hôpital de Mayotte Hôpitaux ▪ Piste longue aéroport Transport aérien |
+| Normandie | ▪ Eastman (projet de recyclage) Aménagement ▪ Reconstructions du CHU de Caen Hôpitaux ▪ Programme Très Haut Débit Numérique ▪ A28 contournement de Rouen Transport routier |
+| › Nouvelle-Aquitaine | ▪ Restructuration du CHU de Bordeaux Hôpitaux ▪ Reconstruction du CH de La Rochelle Hôpitaux ▪ Programme Très Haut Débit Numérique |
+| › Occitanie | ▪ SDI CHU de Montpellier Hôpitaux ▪ Projet EDEN CEA Energie ▪ Ligne nouvelle Montpellier-Perpignan Transport ferroviaire |
+| Pays de la Loire | ▪ Projet hôpital Ile-de-Nantes Hôpitaux ▪ Ligne Paris-Nantes Transport ferroviaire ▪ CHU Angers Hôpitaux |
+| › Polynésie | ▪ CP Faa’a Justice |
+| Provence-Alpes-Côte d'Azur | ▪ Projets ANRU Marseille Aménagement ▪ Ligne nouvelle train PACA littoral Transport ferroviaire ▪ Contournement autoroutier d’Arles Transport routier |
+| France entière | ▪ Modernisation de l’axe ferroviaire Paris-Lyon Transport ferroviaire ▪ Réseau radio du futur Numérique ▪ Renouvellement de la flotte de véhicules pour la sécurité civile Modernisation de l’État |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -861,7 +861,7 @@ Inventaire 2022 du SGPI – en milliards d’euros
 
 L’inventaire permet de mettre en lumière la pratique des évaluations par les porteurs de projet, en en distinguant trois types :
 
- Les évaluations financières – comparatif des recettes et des dépenses pour le porteur de projet  Les évaluations socio-économiques – valorisation des coûts et bénéfices financiers et extra-financiers pour la collectivité ; la conduite de cette évaluation est obligatoire pour tout projet d’investissement public selon la lettre du décret de 2012.  Les évaluations environnementales – les porteurs de projets ont la possibilité de préciser quels indicateurs ils ont fait évaluer notamment concernant la performance énergétique, les émissions de gaz à effet de serre, l’artificialisation des sols ou le rejet de substances nocives.
+▪ Les évaluations financières – comparatif des recettes et des dépenses pour le porteur de projet ▪ Les évaluations socio-économiques – valorisation des coûts et bénéfices financiers et extra-financiers pour la collectivité ; la conduite de cette évaluation est obligatoire pour tout projet d’investissement public selon la lettre du décret de 2012. ▪ Les évaluations environnementales – les porteurs de projets ont la possibilité de préciser quels indicateurs ils ont fait évaluer notamment concernant la performance énergétique, les émissions de gaz à effet de serre, l’artificialisation des sols ou le rejet de substances nocives.
 
 Le tableau ci-dessous (tableau 4) donne un aperçu de la conduite des évaluations socioéconomiques et environnementales selon les domaines d’investissement. Il s’agit cependant de noter qu’une part non-négligeable des projets soumis n’est qu’au début de la phase d’étude ou n’a pas fait remonter les informations sur le déroulé de la procédure. Il est également possible que les porteurs de projets conduisent les évaluations dans des phases ultérieures.
 
@@ -963,24 +963,24 @@ Le nombre de contre-expertises varie nettement d’une année sur l’autre. Le 
 
 Des projets des secteurs des transports (28 projets) et des hôpitaux (28) font régulièrement l’objet de contre-expertises. Les autres secteurs présentent, quant à eux plus, ponctuellement des projets nécessitant un financement de l’État de plus de 100 millions d’euros :
 
- L’immobilier universitaire avait disparu après le plan Campus. Il est à nouveau présent avec 3 projets contre-expertisés en 3 ans ;
+▪ L’immobilier universitaire avait disparu après le plan Campus. Il est à nouveau présent avec 3 projets contre-expertisés en 3 ans ;
 
- L’immobilier de l’État a été relancé, il y a deux ans, notamment par le programme des cités administratives et l’effort de rationalisation en matière immobilière piloté par la Direction de l’Immobilier de l’État ; en 2022 ce sont 4 projets de ce type qui sont soumis à contre-expertise, pour 7 en 9 ans ;
+▪ L’immobilier de l’État a été relancé, il y a deux ans, notamment par le programme des cités administratives et l’effort de rationalisation en matière immobilière piloté par la Direction de l’Immobilier de l’État ; en 2022 ce sont 4 projets de ce type qui sont soumis à contre-expertise, pour 7 en 9 ans ;
 
- Le numérique concernait prioritairement le programme THD, avec 7 projets contre-expertisés et la contre-expertise de 2022 avait trait aux supercalculateurs de Météo France ;
+▪ Le numérique concernait prioritairement le programme THD, avec 7 projets contre-expertisés et la contre-expertise de 2022 avait trait aux supercalculateurs de Météo France ;
 
- Les projets de recherche se sont multipliés récemment, notamment en santé ;
+▪ Les projets de recherche se sont multipliés récemment, notamment en santé ;
 
- Les grands aménagements urbains avaient apporté 4 projets en 2018-2019 : ils sont de retour cette année avec un nouvel ORCOD-IN ;
+▪ Les grands aménagements urbains avaient apporté 4 projets en 2018-2019 : ils sont de retour cette année avec un nouvel ORCOD-IN ;
 
 [^18]: 18 dont 2 projets actuellement en cours de contre-expertise et 10 attendus avant la fin de l’année 2022 aux dires des porteurs de projets. Signalons que certains projets ont eu à présenter 2 fois des dossiers à la contre-expertise, comme par exemple les lignes 18 et 15 du Grand Paris. Ces doubles expertises portent ainsi sur une dizaine de Mds d’euros d’investissements. Le « financement de l’Etat » renvoie dans cette partie au financement de
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 32 -->
 
- L’énergie n’a apporté que deux projets en 9 ans, mais l’un des deux est Cigéo, enfouissement des déchets radioactif en grande profondeur, pour un engagement prévu de l’État de 25.8 milliards d’euros
+▪ L’énergie n’a apporté que deux projets en 9 ans, mais l’un des deux est Cigéo, enfouissement des déchets radioactif en grande profondeur, pour un engagement prévu de l’État de 25.8 milliards d’euros
 
- Enfin, le spatial a apporté un projet en 2015 ; compte tenu de la structure de financement, souvent internationale, les projets sont recensés dans l’inventaire mais ne passent pas le seuil de 100 millions d’euros nécessaire à la conduite d’une contre-expertise.
+▪ Enfin, le spatial a apporté un projet en 2015 ; compte tenu de la structure de financement, souvent internationale, les projets sont recensés dans l’inventaire mais ne passent pas le seuil de 100 millions d’euros nécessaire à la conduite d’une contre-expertise.
 
 #### Tableau 6 - Répartition par domaine des contre-expertises réalisées entre 2013 et 2022
 
@@ -1143,7 +1143,7 @@ A ce titre, l’inventaire annuel des projets d’investissement financés à pl
 
 L’inventaire donne la possibilité de visualiser les priorités gouvernementales traduites en actions concrètes. Il s’agit à ce titre d’un véritable outil au service de la transparence et de la démocratisation de l’action de l’État. A ce stade, il s’agit de noter des pistes d’amélioration pour garantir la précision et la pertinence des données analysées. A ces fins, plusieurs recommandations et propositions peuvent être faites pour les prochaines échéances :
 
- Sur le processus et les règles de transmission des fiches inventaire
+▪ Sur le processus et les règles de transmission des fiches inventaire
 
 Les règles d’entrée et de sortie des fiches de l’inventaire doivent être reprécisées.
 
@@ -1151,7 +1151,7 @@ En effet, beaucoup de projets sont recensés une fois les études préalables et
 
 De nombreux projets dont les travaux ont déjà démarré sont également transmis : le principe posé est la sortie de l’inventaire de tout projet dont l’exécution a débuté, hormis si les tranches de travaux ont des finalités ou des caractéristiques bien distinctes.
 
- Sur le contenu et les informations transmises
+▪ Sur le contenu et les informations transmises
 
 Certaines informations déjà demandées bénéficieraient d’une harmonisation entre les différentes déclarations.
 
@@ -1166,7 +1166,7 @@ Afin d’étayer les analyses, une systématisation de la transmission de la str
 <!-- p. 38 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 38 -->
 
- Sur l’animation du processus
+▪ Sur l’animation du processus
 
 Le calendrier de remontée des informations par les ministères pilotes est similaire chaque année : la demande est notifiée par le SGPI dans le courant du mois d’avril et l’échéance de transmission des fiches est fixée à fin juin. Beaucoup de ministères et de structures envoient leur contribution bien au-delà de la date fixée. Le respect de ce délai est nécessaire pour pouvoir consolider les résultats dans l’été et produire une analyse la plus exhaustive possible.
 

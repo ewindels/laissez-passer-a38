@@ -1581,7 +1581,7 @@ Ce solde positif correspond à la couverture des frais de fonctionnement, de per
 | --- | --- | --- |
 | Effectifs (1) | 27 864 | 24 568 |
 | Taux journalier moyen (2) (source : prévision Pôle emploi décembre 2011) | 29,25 € | 31,30 € |
-| Montants des allocations (3) = (1)  (2)  365 jours | 297,45 M€ | 280,67 M€ |
+| Montants des allocations (3) = (1) × (2) × 365 jours | 297,45 M€ | 280,67 M€ |
 <!-- /tableau -->
 
 (1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’AER n’enregistre plus d’entrées depuis le 1er janvier 2009. Le nombre de sorties du dispositif a été sous-évalué, entraînant une sous-consommation de 17 M€ par rapport aux crédits prévus en loi de finances initiale. ● (C) L’allocation de fin de formation (AFF)
@@ -1670,7 +1670,7 @@ Par ailleurs, il est à noter que 0,14 M€ ont été versés à Pôle emploi au
 | --- | --- | --- |
 | Effectif moyen mensuel (1) (source : prévision Pôle emploi décembre 2011) | 6 179 | 7 362 |
 | Taux moyen journalier (2) (source : prévision Pôle emploi décembre 2011) | 34,6 € | 29,9 € |
-| Montants des allocations (3) = (1)  (2)  273,75 jours | 58,42 M€ | 78,2 € |
+| Montants des allocations (3) = (1) × (2) × 273,75 jours | 58,42 M€ | 78,2 € |
 <!-- /tableau -->
 
 <!-- tableau id=p053-t493 pages=53 -->
@@ -1680,7 +1680,7 @@ Par ailleurs, il est à noter que 0,14 M€ ont été versés à Pôle emploi au
 | --- | --- | --- |
 | Effectif moyen mensuel (1) (source : prévision Pôle emploi décembre 2011) | 10 458 | 12 364 |
 | Taux moyen journalier (2) (source : prévision Pôle emploi décembre 2011) | 34,6 € | 31,2 € |
-| Montants des allocations (3) = (1)  (2)  273,75 jours | 98,88 M€ | 124,8 M€ |
+| Montants des allocations (3) = (1) × (2) × 273,75 jours | 98,88 M€ | 124,8 M€ |
 <!-- /tableau -->
 
 (1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). La relative sous-exécution de ces dépenses par rapport aux crédits votés s’explique par une décroissance du stock plus rapide que ne l’anticipaient les prévisions ayant présidé à l’élaboration de la loi de finances initiale.
@@ -1713,7 +1713,7 @@ Pôle emploi a versé aux bénéficiaires 91,3 M€ pour l’AER 2009 et 117,6 M
 | --- | --- | --- |
 | Effectifs (1) | 8 584 | 9 030 |
 | Taux moyen journalier prévisionnel 2011 (2) (source : prévision Pôle emploi décembre 2011) | 29,25 € | 27,7 € |
-| Montants des allocations (G) = (1)  (2)  365 jours | 91,64 M€ | 91,3 M€ |
+| Montants des allocations (G) = (1) × (2) × 365 jours | 91,64 M€ | 91,3 M€ |
 <!-- /tableau -->
 
 <!-- tableau id=p054-t664 pages=54 -->
@@ -1723,7 +1723,7 @@ Pôle emploi a versé aux bénéficiaires 91,3 M€ pour l’AER 2009 et 117,6 M
 | --- | --- | --- |
 | Effectifs (1) | 15 291 | 12 396 |
 | Taux moyen journalier prévisionnel 2011 (2) (source : prévision Pôle emploi décembre 2011) | 29,25 € | 26 € |
-| Montants des allocations (H) = (1)  (2)  365 jours | 163,25 M€ | 117,6 M€ |
+| Montants des allocations (H) = (1) × (2) × 365 jours | 163,25 M€ | 117,6 M€ |
 <!-- /tableau -->
 
 (1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés).
@@ -2501,7 +2501,7 @@ Un montant de 4 M€ en autorisations d’engagement et en crédits de paiement 
 <!-- tableau id=p076-t144 pages=76 -->
 Les éléments de justification de la dépense sont fournis ci-après :
 
-|  | Coût unitaire d’une action de parrainage (1) | Objectif/Réalisé (2) | Coût année pleine (3) = (1)  (2) | Cofinancements mobilisables localement * (4) | Crédits (3)  (4) |
+|  | Coût unitaire d’une action de parrainage (1) | Objectif/Réalisé (2) | Coût année pleine (3) = (1) × (2) | Cofinancements mobilisables localement * (4) | Crédits (3) × (4) |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2011 (AE) | 305 € | 26 230 | 8 M€ | 50 % du coût | 4,00 M€ |
 | Consommation 2011 (AE) | 305 € | 22 623 | 6,9 M€ | 50 % du coût | 3,45 M€ |
@@ -4473,7 +4473,7 @@ Les allocations spéciales du fonds national de l’emploi (ASFNE) sont des pré
 La dotation de la LFI pour 2011 au titre de ce dispositif était de 76,35 M€ en autorisations d’engagement et en crédits de paiement. En 2011, la dépense facturée par Pôle emploi, organisme payeur de la mesure, s’établit à 94,42 M€. L’écart à la loi de finance initiale s’explique par une mauvaise appréciation de la décroissance du stock (pour rappel : 126 M€ d’exécution en 2010 sur ce dispositif). A l’intérieur de ce montant, la dépense d’allocations proprement dite s’est élevée à 93,41 M€ en autorisations d’engagement et en crédits de paiement en 2011. S’y ajoutent des dépenses de fonctionnement représentant 1,06M€, au titre des frais de gestion Pôle emploi (cf. la partie dépense de fonctionnement de cette action). Par ailleurs, parmi les dépenses d’intervention, 0,01 M€ ont été imputés à tort en DIRECCTE en autorisations d’engagement et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux ménages. Les écarts à la prévision de la LFI pour 2011 constatés en réalisation sont retracés ci-dessous : Prévision - Coût de la mesure : ASFNE
 
 <!-- tableau id=p136-t374 pages=136 -->
-| Nombre moyen mensuel de bénéficiaires (1) › 6 102 1428,77 € - Financement de la mesure : Participation des Participation de entreprises l’Unedic (6) (7) | Allocation moyenne mensuelle (2) › 6 102 1428,77 € - Financement de la mesure : Participation des Participation de entreprises l’Unedic (6) (7) | Coût brut des allocations (3) = (1)  (2) x 12 › 104,62 M€ Contribution totale des tiers (9) = (6 + (7) + (8) | Frais de gestion de Pôle emploi › 1,01 M€ 105,63 M€ Participation de l’État en 2011 (5) - (9) | Coût brut des ASFNE (5) = (3) + (4) › 1,01 M€ 105,63 M€ Participation de l’État en 2011 (5) - (9) |
+| Nombre moyen mensuel de bénéficiaires (1) › 6 102 1428,77 € - Financement de la mesure : Participation des Participation de entreprises l’Unedic (6) (7) | Allocation moyenne mensuelle (2) › 6 102 1428,77 € - Financement de la mesure : Participation des Participation de entreprises l’Unedic (6) (7) | Coût brut des allocations (3) = (1) × (2) x 12 › 104,62 M€ Contribution totale des tiers (9) = (6 + (7) + (8) | Frais de gestion de Pôle emploi › 1,01 M€ 105,63 M€ Participation de l’État en 2011 (5) - (9) | Coût brut des ASFNE (5) = (3) + (4) › 1,01 M€ 105,63 M€ Participation de l’État en 2011 (5) - (9) |
 | --- | --- | --- | --- | --- |
 | 17,15 M€ | 12,13 M€ | 29,28 M€ | 76,35 M€ |  |
 <!-- /tableau -->
@@ -4502,7 +4502,7 @@ Les préretraites progressives (PRP) ont été supprimées par l’article 12 de
 <!-- tableau id=p137-t321 pages=137 -->
 PRP
 
-| Nombre moyen mensuel de bénéficiaires (1) | Allocation mensuelle moyenne (2) | Coût brut des allocations (3’) = (1)  (2) x 12 | Frais de gestion de Pôle emploi (1%) (4’) = (3’)  1% | Coût des PRP (5) = (3) + (4) |
+| Nombre moyen mensuel de bénéficiaires (1) | Allocation mensuelle moyenne (2) | Coût brut des allocations (3’) = (1) × (2) x 12 | Frais de gestion de Pôle emploi (1%) (4’) = (3’) × 1% | Coût des PRP (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 975 | 762 € | 8,91 M€ | 0,09 M€ | 9 M€ |
 <!-- /tableau -->
@@ -4510,7 +4510,7 @@ PRP
 <!-- tableau id=p137-t413 pages=137 -->
 Réalisation PRP
 
-| Nombre moyen mensuel de bénéficiaires (1) | Allocation mensuelle moyenne (2) | Coût brut des allocations (3’) = (1)  (2) x 12 | Frais de gestion de Pôle emploi (1%) (4’) = (3’)  1% | Coût des PRP (5) = (3) + (4) |
+| Nombre moyen mensuel de bénéficiaires (1) | Allocation mensuelle moyenne (2) | Coût brut des allocations (3’) = (1) × (2) x 12 | Frais de gestion de Pôle emploi (1%) (4’) = (3’) × 1% | Coût des PRP (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 607 | 758,25 € | 5,5 M€ | 0,05 M€ | 5,45 M€ |
 <!-- /tableau -->
@@ -4525,7 +4525,7 @@ Les CATS constituent un dispositif de préretraite réservé, lorsqu’il y a pa
 <!-- entete-page: 138 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p138-t113 pages=138 -->
-| Nombre mensuel moyen de bénéficiaires (1) | Salaire mensuel moyen de référence (2) | Allocation mensuelle moyenne) (65 %) (3) = 65%  (2) | Participation de l’État (46,80 %) (4) = 46,8%  (3) | Coût brut des allocations (5) = (1)  (4)  12 | Prise en charge des cotisations de retraite complémentaire (6) = 3,05%  (1) * (2) * 12 | Crédits prévus en PLF 2011 (5) + (6) |
+| Nombre mensuel moyen de bénéficiaires (1) | Salaire mensuel moyen de référence (2) | Allocation mensuelle moyenne) (65 %) (3) = 65% × (2) | Participation de l’État (46,80 %) (4) = 46,8% × (3) | Coût brut des allocations (5) = (1) × (4) × 12 | Prise en charge des cotisations de retraite complémentaire (6) = 3,05% × (1) * (2) * 12 | Crédits prévus en PLF 2011 (5) + (6) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 586 | 2 558,27 € | 1 662,88 € | 778,23 € | 33,5 M€ | 3,35 M€ | 36,85 M€ |
 <!-- /tableau -->
@@ -4535,7 +4535,7 @@ Les CATS constituent un dispositif de préretraite réservé, lorsqu’il y a pa
 <!-- tableau id=p138-t231 pages=138 -->
 La dépense au titre de l’année 2011 s’est établie à 19,62 M€ en autorisations d’engagement et en crédits de paiement, justifiée comme suit :
 
-| Nombre mensuel moyen de bénéficiaires (1) | Salaire mensuel moyen de référence (2) | Allocation mensuelle moyenne (65 %) (3) = 65%  (2) | Participation de l’État (46,80 %) (4) = 46,8%  (3) | Coût brut des allocations (5) = (1)  (4)  12 | Prise en charge des cotisations de retraite complémentaire (6) = 3,05%  (1) * (2) * 12 | Dépense 2011 (5) + (6) |
+| Nombre mensuel moyen de bénéficiaires (1) | Salaire mensuel moyen de référence (2) | Allocation mensuelle moyenne (65 %) (3) = 65% × (2) | Participation de l’État (46,80 %) (4) = 46,8% × (3) | Coût brut des allocations (5) = (1) × (4) × 12 | Prise en charge des cotisations de retraite complémentaire (6) = 3,05% × (1) * (2) * 12 | Dépense 2011 (5) + (6) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 647 | 2 558,27 € | 1662,88 € | 778,23 € | 17,84 M€ | 1,79 M€ | 19,62 M€ |
 <!-- /tableau -->
@@ -4633,7 +4633,7 @@ Cette dépense correspond au versement d’une subvention d’équilibre à l’
 <!-- tableau id=p142-t222 pages=142 -->
 COÛT ALLOCATION (CTP Pôle Emploi)
 
-| Stock moyen mensuel (1) | Coût moyen de l’indemnisation (2) | Coût brut (3) = (1)  (2)  12 | Aide au retour à l’emploi (ARE) (4) | Total ARE perçue (5) = (4)  (1)  12 | Coût État (6) = (3) – (5) |
+| Stock moyen mensuel (1) | Coût moyen de l’indemnisation (2) | Coût brut (3) = (1) × (2) × 12 | Aide au retour à l’emploi (ARE) (4) | Total ARE perçue (5) = (4) × (1) × 12 | Coût État (6) = (3) – (5) |
 | --- | --- | --- | --- | --- | --- |
 | 7 828 | 1 607 € | 133,32 M€ | 825 € | 64,51 M€ | 68,81 M€ |
 <!-- /tableau -->
@@ -4813,7 +4813,7 @@ Les contrats d’apprentissage ont pour but de permettre à leur bénéficiaire 
 <!-- tableau id=p147-t679 pages=147 -->
 La justification de la dépense est la suivante :
 
-| Année d’entrée | Nombre d’entrées* (1) | Mois pris en charge en 2011 (sur une durée moyenne de 21 mois) (2) | Nombre moyen mensuel de bénéficiaires (3) = (1)  (2) / 12 |
+| Année d’entrée | Nombre d’entrées* (1) | Mois pris en charge en 2011 (sur une durée moyenne de 21 mois) (2) | Nombre moyen mensuel de bénéficiaires (3) = (1) × (2) / 12 |
 | --- | --- | --- | --- |
 | 2009 | 288 008 | 4,6 | 110 403 |
 | 2010 | 287 683 | 11,6 | 278 094 |
@@ -4829,7 +4829,7 @@ La justification de la dépense est la suivante :
 <!-- tableau id=p148-t126 pages=148 -->
 COÛT
 
-| SMIC 2011 (5) | Temps de travail mensuel forfaitaire (6) | Base forfaitaire de calcul des cotisations (7) | Cotisations exonérées (8) | Coût mensuel moyen (9) = (5)  (6)  (7)  (8) | Nombre de contrats (4) | Coût 2011 justifié (10)= (9)  (4)  12 | Ecart consommation |
+| SMIC 2011 (5) | Temps de travail mensuel forfaitaire (6) | Base forfaitaire de calcul des cotisations (7) | Cotisations exonérées (8) | Coût mensuel moyen (9) = (5) × (6) × (7) × (8) | Nombre de contrats (4) | Coût 2011 justifié (10)= (9) × (4) × 12 | Ecart consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 9,00 € | 151,67 h. | 32 % | 49,82 % | 217,62 | 506 593 | 1 322,93 | 36,71 M€ |
 <!-- /tableau -->

@@ -3511,9 +3511,9 @@ S’agissant du I du présent article : Option 1 : Affectation d’une fraction 
 
 ##### Option 1 :
 
- avantage : cette option a l’avantage de présenter dans le même dispositif législatif l’ensemble des recettes et dépenses dédiées à la mise en œuvre de la réforme de l’apprentissage ;
+• avantage : cette option a l’avantage de présenter dans le même dispositif législatif l’ensemble des recettes et dépenses dédiées à la mise en œuvre de la réforme de l’apprentissage ;
 
- Inconvénient : la fraction de TICPE dont il est question ne présente pas un lien par nature suffisant avec les dépenses en faveur de l’apprentissage pour qu’elle puisse être affectée à un compte d’affectation spéciale conformément à l’article 21 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF). Option 2 : cette option est conforme aux dispositions de la LOLF et permet de mettre en œuvre les dispositions prévues par l’article 8 de la loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014 qui, en créant la ressource régionale pour l’apprentissage, apporte une meilleure visibilité financière aux régions nécessaire à une politique de développement de l’apprentissage sur leurs territoires.
+• Inconvénient : la fraction de TICPE dont il est question ne présente pas un lien par nature suffisant avec les dépenses en faveur de l’apprentissage pour qu’elle puisse être affectée à un compte d’affectation spéciale conformément à l’article 21 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF). Option 2 : cette option est conforme aux dispositions de la LOLF et permet de mettre en œuvre les dispositions prévues par l’article 8 de la loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014 qui, en créant la ressource régionale pour l’apprentissage, apporte une meilleure visibilité financière aux régions nécessaire à une politique de développement de l’apprentissage sur leurs territoires.
 
 ##### S’agissant du II du présent article :
 

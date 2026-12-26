@@ -610,9 +610,9 @@ Le fonds pour l’innovation et l’industrie (FII), créé le 15 janvier 2018, 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
- à un versement de 1,6 Md€ en numéraire en septembre 2018 à la suite des cessions d’actifs d’Engie et de Renault de septembre et octobre 2017, dont le produit avait été identifié comme devant abonder le FII ;
+− à un versement de 1,6 Md€ en numéraire en septembre 2018 à la suite des cessions d’actifs d’Engie et de Renault de septembre et octobre 2017, dont le produit avait été identifié comme devant abonder le FII ;
 
- à des apports en titres d’EDF et de Thales (TSA), pour une valeur d’environ 8,4 Md€ à la date d’apport au FII en janvier 201831.
+− à des apports en titres d’EDF et de Thales (TSA), pour une valeur d’environ 8,4 Md€ à la date d’apport au FII en janvier 201831.
 
 L’État a indiqué que la cession de titres Safran d’octobre 2018 (1,24 Md€) ainsi que celles prévues dans la loi PACTE (ADP et Française des Jeux) devraient permettre de remplacer par des apports en numéraire les titres EDF et Thales (TSA) qui seront repris par l’État, cf. schéma cible ci-dessous.
 
@@ -633,9 +633,9 @@ Les dividendes EDF et Thales (TSA) et les revenus de la dotation en numéraire d
 
 En 2018, les opérations liées au fonds pour l’innovation n’ont pas eu d’impact en comptabilité nationale, en l’absence de contribution au financement d’entreprises. Ces opérations ont toutefois eu un impact en comptabilité budgétaire :
 
- 1,6 Md€ de dotation en numéraire ;
+− 1,6 Md€ de dotation en numéraire ;
 
- 265 M€ de moindres recettes en dividendes.
+− 265 M€ de moindres recettes en dividendes.
 
 En 2018, la création du FII a ainsi contribué à dégrader le déficit du budget de l’État en comptabilité budgétaire.
 
@@ -654,16 +654,16 @@ Source : Cour des comptes
 
 La création du fonds a ainsi conduit à de nombreuses opérations qui auraient pu être évitées si le financement de ses actions avait été prévu à travers le budget général :
 
- déclaration des franchissements de seuil à l’AMF pour les titres transférés à l’EPIC ;
+− déclaration des franchissements de seuil à l’AMF pour les titres transférés à l’EPIC ;
 
- rachat à l’EPIC des dividendes versés en titres par EDF ;
+− rachat à l’EPIC des dividendes versés en titres par EDF ;
 
- élaboration d’une convention cadre avec l’EPIC ;
+− élaboration d’une convention cadre avec l’EPIC ;
 
 <!-- p. 39 -->
 <!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 39 -->
 
- amendement du projet de loi PACTE pour permettre à l’EPIC de percevoir des intérêts.
+− amendement du projet de loi PACTE pour permettre à l’EPIC de percevoir des intérêts.
 
 La gouvernance du fonds ajoute également de la complexité : un conseil de l’innovation, non prévu par un texte, décidera des opérations à financer, le conseil d’administration de l’EPIC BPI adoptera formellement les décisions correspondantes et délèguera leur mise en œuvre notamment à BPI SA, qui mettra enfin en œuvre les financements aux entreprises33.
 

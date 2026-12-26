@@ -424,7 +424,7 @@ Source : Cour des comptes d’après données DNPJ
 
 Quels que soient leur âge et leur catégorie professionnelle et sociale, l’observatoire français des drogues et des conduites addictives (OFTD) distingue quatre profils de consommateurs :
 
- des personnes en situation de précarité socio-économique qui consomment à titre principal les stupéfiants les moins onéreux, médicaments, crack ou stimulants synthétiques : usagers désocialisés, migrants en provenance d’Europe centrale et orientale, jeunes en errance ou en rupture familiale ;  des profils beaucoup plus diversifiées, qui consomment dans un cadre festif alternatif (rave party, milieu électro) ou commercial ;  les consommateurs en soins bénéficiant d’un traitement de substitution ;
+• des personnes en situation de précarité socio-économique qui consomment à titre principal les stupéfiants les moins onéreux, médicaments, crack ou stimulants synthétiques : usagers désocialisés, migrants en provenance d’Europe centrale et orientale, jeunes en errance ou en rupture familiale ; • des profils beaucoup plus diversifiées, qui consomment dans un cadre festif alternatif (rave party, milieu électro) ou commercial ; • les consommateurs en soins bénéficiant d’un traitement de substitution ;
 
 [^11]: 11 Ce bilan présentait un total de 111,9 tonnes de cannabis saisies, en augmentation de 16 % par rapport à 2022, de 26,5 tonnesde cocaïne (+ 102 %), de 1,3 tonnes d’héroïne (+ 16 %) et de 1,5 million de comprimés d’ecstasy/MDMA (+ 18 %). Cette hausse de saisies s’est accompagnée de 164 560 condamnations pour infraction à la législation sur les stupéfiants, dont une majorité (87 %) pour transport, détention, offre, cession, acquisition ou emploi.
 
@@ -432,7 +432,7 @@ Quels que soient leur âge et leur catégorie professionnelle et sociale, l’ob
 <!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 <!-- pied-page: 18 -->
 
- des populations aisées, dont la consommation est facilitée par la livraison à domicile,
+• des populations aisées, dont la consommation est facilitée par la livraison à domicile,
 
 qui se développe parallèlement aux achats sur les réseaux sociaux et les centres d’appel.
 
@@ -440,7 +440,7 @@ qui se développe parallèlement aux achats sur les réseaux sociaux et les cent
 
 Première drogue produite, trafiquée et consommée au monde, le cannabis, avec près de 18 millions d’expérimenteurs et 1,3 million d’usagers réguliers, demeure en 2023 la drogue la plus consommée en France. Sa diffusion ne cesse de progresser. Son taux d’expérimentation est passé de 12,7 % en 1992 à 50,4 % en 2023, soit une personne sur deux. Évalué à 1,2 Md€ en 2020, ce marché est en forte hausse (+ 72 % entre 2010 et 2017), cette progression pouvant être appréhendée par différents indicateurs :
 
- 900 000 consommateurs quotidiens en 2019 contre 550 000 en 2010 ;  l’usage régulier de cannabis entre 2017 et 2023 pour les 55-64 ans a été multiplié par six, passant de 0,2 à 1,2% ;  trois fois plus de consommateurs dans l’année en 2017 qu’en 1987 ;  hausse de 37 % des procédures initiées pour usage de stupéfiants entre 2020 et 2021.
+• 900 000 consommateurs quotidiens en 2019 contre 550 000 en 2010 ; • l’usage régulier de cannabis entre 2017 et 2023 pour les 55-64 ans a été multiplié par six, passant de 0,2 à 1,2% ; • trois fois plus de consommateurs dans l’année en 2017 qu’en 1987 ; • hausse de 37 % des procédures initiées pour usage de stupéfiants entre 2020 et 2021.
 
 Graphique n° 3 :   Évolution des usages de cannabis entre 1992 et 2023 parmi les 18-64 ans (en
 
@@ -2054,7 +2054,7 @@ Les stupéfiants sont classés en trois catégories en fonction de leur dangeros
 
 ###### Figurent parmi les principaux stupéfiants :
 
- le cannabis ;  les opiacés : opium (extrait du pavot), morphine, héroïne, codéine ;  la cocaïne (provenant de la feuille de coca) et le crack ;  les amphétamines et dérivés : ecstasy (MDMA), STP, DOB ;  les hallucinogènes : LSD, mescaline, psilocybine, phencyclidine, ibogaïne, datura, etc. ;  les solvants et inhalants : acétone, éther, colle, poppers (nitrite d’amyle), etc. ;  les médicaments détournés de leur usage : anxiolytiques (benzodiazépines),
+• le cannabis ; • les opiacés : opium (extrait du pavot), morphine, héroïne, codéine ; • la cocaïne (provenant de la feuille de coca) et le crack ; • les amphétamines et dérivés : ecstasy (MDMA), STP, DOB ; • les hallucinogènes : LSD, mescaline, psilocybine, phencyclidine, ibogaïne, datura, etc. ; • les solvants et inhalants : acétone, éther, colle, poppers (nitrite d’amyle), etc. ; • les médicaments détournés de leur usage : anxiolytiques (benzodiazépines),
 
 hypnotiques (barbituriques, benzodiazépines), anorexigènes, antidépresseurs, vasodilatateurs, anesthésiques (kétamine, GHB), etc.
 

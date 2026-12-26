@@ -19,7 +19,7 @@ errata: []
 
 <!-- p. 1 -->
 
-### N° 2021/1  Février 2021
+### N° 2021/1 • Février 2021
 
 # PRISE DE PARTICIPATION DANS LES START-UPS FRANÇAISES
 
@@ -27,7 +27,7 @@ errata: []
 
 ## Guillaume Roulleau Faÿçal Hafied Chakir Rachiq
 
-Direction générale du Trésor #DocumentsdeTravail  n° 2021/1  Février 2021  p.1
+Direction générale du Trésor #DocumentsdeTravail ● n° 2021/1 ● Février 2021 ● p.1
 
 <!-- p. 2 -->
 <!-- pied-page: #DocumentsdeTravail  n° 2021/1  Février 2021  p.2 Direction générale du Trésor -->

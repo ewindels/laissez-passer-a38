@@ -1073,7 +1073,7 @@ i.  La fiscalité à l’entrée
 
 La possibilité de déduire ou de bénéficier d’une exonération d’IR pour les versements à l’entrée ainsi que les modalités applicables dépendent de la nature des versements, qui peuvent être volontaires, obligatoires ou provenir de l’épargne salariale. Elle varie également en fonction du statut professionnel de l’épargnant (les travailleurs non-salariés bénéficient de dispositions spécifiques).
 
- Les versements volontaires
+• Les versements volontaires
 
 Conformément à l’article 163 quatervicies du CGI, toute personne titulaire d’un PER, quelle que soit son activité professionnelle et également en l’absence d’activité professionnelle (voir supra), peut déduire ses versements volontaires (1) de son revenu imposable dans une limite égale, pour chaque membre du foyer fiscal, au plus élevé des deux plafonds suivants :
 
@@ -1175,7 +1175,7 @@ Néanmoins, les non-résidents « Schumacker », au sens de la jurisprudence de 
 
 D’après les informations communiquées aux rapporteurs par la direction de la législation fiscale, on comptait en 2022 1 736 non-résidents ayant déclaré posséder un PER. Parmi les eux, les non-résidents « Schumacker » ne peuvent être complètement individualisés pour des raisons méthodologiques et sont regroupés avec les agents de l’État qui exercent leurs fonctions ou sont chargés de mission dans un pays étranger et ne sont pas soumis dans ce pays à un impôt personnel sur l’ensemble de leurs revenus. En outre, seuls les non-résidents Schumacker ayant justifié de leur statut dans leur déclaration de revenus peuvent être identifiés par les statistiques fiscales. En tenant compte de ces différents paramètres, l’estimation fournie pour l’année 2022 concernant le nombre de non-résidents « Schumacker » ayant demandé la déduction de versements effectués sur un PER s’élève à 811. En conséquence, environ 920 non-résidents Schumacker étaient concernés par la problématique de non-déduction. Source : direction de la législation fiscale.
 
- Les sommes issues de l’épargne salariale
+• Les sommes issues de l’épargne salariale
 
 Enfin, certaines sommes issues de l’épargne salariale et en principe imposables sont exonérées d’impôt sur le revenu lorsqu’elles sont affectées par leur bénéficiaire à un PER d’entreprise collectif ou obligatoire (1), conformément au 18° de l’article 81 du CGI et à l’article 163 bis AA du CGI concernant la participation :
 
@@ -1198,7 +1198,7 @@ Enfin, certaines sommes issues de l’épargne salariale et en principe imposabl
 
 Les sommes provenant d’un CET ou de jours de repos non pris sont réduites des plafonds des déductions des autres versements volontaires (voir supra).
 
- Les versements obligatoires
+• Les versements obligatoires
 
 Les versements obligatoires (1) des entreprises sur un PER collectif ou un PER obligatoire ne sont pas considérés comme un complément de salaire imposable pour les bénéficiaires, tandis que ceux des salariés sont déductibles de leur salaire brut imposable dans la limite d’un plafond. Ce plafond, prévu au 2° de l’article 83 du CGI, tient compte à la fois des versements obligatoires de l’employeur et du salarié. Il s’élève à 8 % de la rémunération annuelle brute, retenue dans la limite de huit fois le PASS. Lorsque les versements obligatoires aux PER excèdent le plafond de déduction, l’excédent est ajouté à la rémunération.
 
@@ -1215,7 +1215,7 @@ Les principaux paramètres déterminant le traitement socio-fiscal des prestatio
 <!-- p. 62 -->
 <!-- entete-page: — 62 — -->
 
- La sortie en rente
+• La sortie en rente
 
 La fiscalité des prestations versées en rente varie, pour les versements volontaires, en fonction de la déductibilité des versements initiaux.
 
@@ -1249,7 +1249,7 @@ Les contribuables exonérés de CSG sont également exonérés de CRDS et de la 
 
 Dans le cas d’une réversion, les rentes versées aux ayants droit des titulaires de PER ont vocation à être imposées à l’IR selon les règles de droit commun des pensions, définies à l’article 79 du CGI.
 
- La sortie en capital
+• La sortie en capital
 
 La fiscalité des prestations versées en capital repose systématiquement, à la différence de la fiscalité appliquée aux rentes, sur une distinction entre la fraction correspondant au cumul des versements effectués en phase d’épargne et la fraction correspondant aux produits générés par ces versements durant la même période. Elle dépend également de l’origine des versements et du recours ou non à la déductibilité
 
@@ -1262,7 +1262,7 @@ En pratique, la part correspondant aux versements est imposée au barème progre
 
 Dans le cas des versements non déduits, seuls les produits font l’objet d’un prélèvement fiscal et social, sous la forme du PFU.
 
- La sortie en cas de déblocage anticipé
+• La sortie en cas de déblocage anticipé
 
 En cas de déblocage anticipé, le choix a été fait, à l’exception de la résidence principale qui ne constitue pas un évènement imprévu ou un accident de la vie, d’appliquer une fiscalité réduite, indépendamment du recours initial à la déduction des versements.
 

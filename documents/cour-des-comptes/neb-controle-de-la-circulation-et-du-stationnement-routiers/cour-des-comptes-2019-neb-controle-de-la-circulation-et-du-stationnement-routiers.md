@@ -158,13 +158,13 @@ Le CAS créé en 20062 avait initialement pour objectif, dans la suite du déplo
 
 - la première section est principalement consacrée aux radars :
 
- Les recettes proviennent exclusivement des amendes forfaitaires issues du contrôle automatisé, sans toutefois les comprendre toutes. Une partie de ces recettes alimente aussi la section 2 et une autre partie est attribuée, en dehors du CAS, à l’agence de financement des infrastructures de transport (AFITF) et au fonds de modernisation des établissements de santé publics et privés (FMESPP).
+✔ Les recettes proviennent exclusivement des amendes forfaitaires issues du contrôle automatisé, sans toutefois les comprendre toutes. Une partie de ces recettes alimente aussi la section 2 et une autre partie est attribuée, en dehors du CAS, à l’agence de financement des infrastructures de transport (AFITF) et au fonds de modernisation des établissements de santé publics et privés (FMESPP).
 
- Les dépenses sont celles de l’unique programme de la section, le programme 751 - Structures et dispositifs de sécurité routière dont l’objet principal est la mise en œuvre de la politique de contrôle automatisé mais également le traitement du fichier des permis de conduire.
+✔ Les dépenses sont celles de l’unique programme de la section, le programme 751 - Structures et dispositifs de sécurité routière dont l’objet principal est la mise en œuvre de la politique de contrôle automatisé mais également le traitement du fichier des permis de conduire.
 
 - La seconde section a un objet moins bien défini dans ses recettes comme ses dépenses :
 
- Les recettes sont très majoritairement issues des amendes forfaitaires majorées (AFM), quel que soit le mode de verbalisation, et des amendes forfaitaires (AF) issues de la verbalisation par procès-verbal électronique (PVe) et marginalement désormais par carnet à souche ; l’ensemble de ces recettes n’est toutefois pas attribué au CAS, 45 M€ étant affectés au budget de l’État ex ante ; par ailleurs cette section comprend également une partie des recettes issues des amendes forfaitaires radar.
+✔ Les recettes sont très majoritairement issues des amendes forfaitaires majorées (AFM), quel que soit le mode de verbalisation, et des amendes forfaitaires (AF) issues de la verbalisation par procès-verbal électronique (PVe) et marginalement désormais par carnet à souche ; l’ensemble de ces recettes n’est toutefois pas attribué au CAS, 45 M€ étant affectés au budget de l’État ex ante ; par ailleurs cette section comprend également une partie des recettes issues des amendes forfaitaires radar.
 
 [^2]: 2 Article 49 de la loi de finances pour 2006, loi n°2005-1719 du 30 décembre 2005.
 
@@ -173,7 +173,7 @@ Le CAS créé en 20062 avait initialement pour objectif, dans la suite du déplo
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
- Les dépenses sont réparties entre trois programmes : le programme 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routier, essentiellement consacré à la gestion du procès-verbal électronique (Pve) ; le programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routière et le programme 755 – Désendettement de l’État. Ce dernier programme est sans lien direct avec la sécurité routière, mais il a représenté plus de 47% des crédits de la section en 2019.
+✔ Les dépenses sont réparties entre trois programmes : le programme 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routier, essentiellement consacré à la gestion du procès-verbal électronique (Pve) ; le programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routière et le programme 755 – Désendettement de l’État. Ce dernier programme est sans lien direct avec la sécurité routière, mais il a représenté plus de 47% des crédits de la section en 2019.
 
 ##### Schéma n° 1 : Présentation du CAS (PLF = LFI pour 2019)
 

@@ -248,14 +248,14 @@ Au 31 décembre 2018, les AE affectées et non engagées (AENE) s’élevaient �
 
 Ces AENE reportés concernent uniquement le programme 214- Soutien de la politique de l’éducation nationale. Ils ont notamment financé les opérations suivantes :
 
- des constructions scolaires à Mayotte (82 M€) ;  la construction du nouveau rectorat de Créteil (24,8 M€) ;
+• des constructions scolaires à Mayotte (82 M€) ; • la construction du nouveau rectorat de Créteil (24,8 M€) ;
 
 [^3]: 3 Adressée à la direction du budget le 19 juin 2019. 4 Adressée à la direction du budget le 20 septembre 2019. 5 Décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (art 158 : « si pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération d’investissement pour laquelle une décision d’affectation est intervenue, les autorisations d’engagement correspondantes ne sont pas reportées (…) »).
 
 <!-- p. 15 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 15 -->
 
- le regroupement des services académiques de Nancy sur le site de l’ancienne École des Mines (24,6 M€).
+• le regroupement des services académiques de Nancy sur le site de l’ancienne École des Mines (24,6 M€).
 
 Après une croissance significative en 2017 (+ 102 %) et en 2018 (+ 84 %), les AENE diminuent de 14 % pour atteindre 132,3 M€ au 31 décembre 2019. Elles demeurent néanmoins élevées en raison du retard pris dans les opérations immobilières relatives aux bâtiments administratifs des services déconcentrés et aux construction scolaires (Mayotte et internat de la réussite Jean Zay).
 

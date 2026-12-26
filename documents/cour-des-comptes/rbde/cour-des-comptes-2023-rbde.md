@@ -150,7 +150,7 @@ Si l’on excepte les rapports demandés par le Parlement ou par le Premier mini
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Leur rapport d’instruction, comme leurs projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une chambre ou une autre formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles. Il en va de même pour les projets de rapports publics.
 
-
+⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par une formation interchambres présidée par Mme Camby, présidente de chambre, et composée de MM. Viola, Glimet, Mmes Périn, de Coincy, MM. Fulachier, Giannesini, Bouvard, Oseredczuk, Boullanger, Mme Lignot-Leloup, M. Fourrier, conseillères et conseillers maîtres. Mme Bossière, avocate générale, représentait le Procureur général.
 
@@ -167,7 +167,7 @@ assisté de Mme Aeberhardt, conseillère référendaire, de Mme Falzone-Allard, 
 
 Le contre-rapporteur était M. Giannesini, conseiller maître.
 
-
+⁂
 
 Le projet de rapport a été examiné le 2 avril 2024 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général, M. Charpy, Mme Camby, Mme Démier, M. Bertucci, Mme Hamayon, M. Meddah et Mme Mercereau, présidentes et présidents de chambre de la Cour, M. Strassel, M. Lejeune, M. Serre et Mme Daussin-Charpantier, présidente et présidents de chambre régionale des comptes, M. Barichard, premier avocat général, représentant le procureur général, entendu en ses avis.
 
@@ -175,7 +175,7 @@ Le présent rapport repose notamment sur 56 notes d’exécution budgétaire (NE
 
 Ces documents contiennent une analyse approfondie de l’exécution budgétaire par grande politique publique. Ils sont assortis de recommandations et complètent le diagnostic global.
 
-
+⁂
 
 Ces 61 notes sont consultables sur le site internet de la Cour des comptes : www.ccomptes.fr.
 
@@ -321,7 +321,7 @@ Alors que la charge de la dette était en baisse depuis une dizaine d’années 
 
 Emportée par son volume et par la hausse des taux d’intérêts à l’émission, la charge de la dette est appelée à croître encore : la loi de programmation des finances publiques 2023-2027 prévoit en effet que, dans un scénario central d’évolution des taux, la charge en intérêts (donc hors provisions et opérations de trésorerie liées au capital) pourrait encore augmenter de 9,5 Md€ en 2024 et de près de 36 Md€ à l’horizon 2027. Cette perspective ne sera soutenable qu’au prix d’efforts considérables sur les autres dépenses, alors même que se pose la question du financement des investissements nécessaires à la croissance et à la transition écologique.
 
-
+⁂
 
 La première année de la trajectoire tracée par la loi de programmation des finances publiques 2023-2027 se conclut de façon préoccupante.
 
@@ -1312,7 +1312,7 @@ Sur cette augmentation de 4,9 Md€ de la charge de la dette de moyen et long te
 
 Portée par l’augmentation continue et soutenue de l’encours de dette et par la hausse des taux, la charge d’intérêt est appelée à croître encore : la loi de programmation des finances publiques 2023-2027 prévoit en effet que, dans un scénario central d’évolution des taux d’intérêt, celle-ci pourrait augmenter de 9,5 Md€ en 2024 et de près de 36 Md€ à l’horizon 2027. Le paiement de cette charge, très élevée, se fera nécessairement au détriment d’autres dépenses.
 
-
+⁂
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
@@ -1667,7 +1667,7 @@ source sur les revenus distribués ainsi que par les droits de donation et de su
 
 Enfin, le coût des contentieux est stable par rapport à 2022 : les décaissements au titre du contentieux OPCVM (organismes de placement collectif en valeurs mobilières) sont proches de ceux de 2022 et aucun versement n’est intervenu au titre du contentieux « précompte » comme en 2022, compte-tenu des délais induits par les saisines de la Cour de justice de l’Union européenne et du Conseil Constitutionnel et des procédures d’appel49.
 
-
+⁂
 
 L’exercice 2023 présente deux traits marquants en matière de recettes fiscales.
 
@@ -3372,7 +3372,7 @@ l’augmenter ou de le réduire en cours d’année. Sur les 26 PSR dotés par l
 
 Dans le cadre de la préparation du projet de loi de finances pour 2025, il conviendrait de circonscrire le périmètre des prélèvements sur recettes aux seuls concours financiers de l’État dont le montant a un caractère évaluatif, et d’inscrire les crédits correspondants à ceux fixés pour leur montant exact dans la mission Relations avec les collectivités territoriales.
 
-
+⁂
 
 Dans sa note thématique de juillet 2023131, la Cour avait identifié trois leviers d’action afin de faire jouer aux transferts financiers de l’État aux collectivités territoriales un rôle plus actif dans le redressement des finances publiques, de mieux proportionner leur contribution au financement des missions des collectivités dans un cadre solidaire et de les redéployer vers le financement des coûts de la transition écologique. Alors que l’exercice 2023 n’a guère apporté de clarification ou de plus grande lisibilité sur ce front, il conviendrait à tout le moins que les objectifs assignés aux collectivités territoriales par la LPFP 2023-2027 soient sous-tendus par des instruments de pilotage plus efficaces et plus transparents.
 
@@ -3585,7 +3585,7 @@ Pour ce qui concerne l’Ukraine, en complément des prêts accordés, le Consei
 
 Par ailleurs, l’accord interinstitutionnel du 16 décembre 2020 prévoit l’introduction, avant la fin du cadre financier pluriannuel 2021-2027, de nouvelles ressources propres destinées au remboursement de l’emprunt commun contracté pour le financement de Next Generation EU et de l’emprunt destiné au Fonds social climat148. En l’absence d’accord sur de nouvelles ressources propres destinées à financer l’emprunt de Next Generation EU et le fonds social pour le climat d’ici à 2028149, la hausse de la contribution RNB de la France serait de l’ordre de + 2,5 Md€ à compter de 2028, pour un montant total de près de 75 Md€.
 
-
+⁂
 
 [^146]: 146 La direction du budget propose de comptabiliser désormais les engagements donnés en faveur de l’UE par un engagement hors bilan correspondant à l'estimation de la contribution attendue de la France au titre du cadre financier pluriannuel 2021-2027, soit 83,5Md€ pour les années 2025 à 2027. 147 La volonté de la Commission était double : libérer de la marge sous plafond (crainte d’une surconsommation de crédits) et inscrire l’aide à l’Ukraine dans un cadre pluriannuel. 148 La somme de ces deux fonds représente un total de 425 Md€ financés par des emprunts dont les remboursements commenceront en 2028 (pour Next Generation, seul le remboursement des subventions est concerné). 149 L’accord interinstitutionnel du 16 décembre 2020 prévoit l’introduction, avant la fin du cadre financier pluriannuel 2021-2027 de nouvelles ressources propres destinées au remboursement de l’emprunt commun contracté pour le financement de Next Generation EU et de l’emprunt destiné au Fonds social climat.
 

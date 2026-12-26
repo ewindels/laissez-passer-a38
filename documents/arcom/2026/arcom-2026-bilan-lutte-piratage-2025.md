@@ -323,7 +323,7 @@ Près de 15 200 noms de domaine bloqués à la demande de l’Arcom depuis 2022
 | Total | 5 057 | 14 263 | 19 320 |
 <!-- /tableau -->
 
-###### 19 320 noms de domaine
+###### ➔19 320 noms de domaine
 
 bloqués depuis 2022 en tout (incluant la demande du tribunal judiciaire)
 
@@ -667,13 +667,13 @@ FAI Moteurs de recherche DNS alternatifs VPN
 
 ###### Sport : une exécution variable selon les intermédiaires
 
-Google Cloudflare Quad9 Comodo* Whalebone* NextDNS*
+▪Google ▪Cloudflare ▪Quad9 ▪Comodo* ▪Whalebone* ▪NextDNS*
 
 6 DNS alternatifs actuellement visés par les
 
 #### 5 VPN
 
-Nord VPN ExpressVPN CyberGhost Surfshark ProtonVPN
+▪Nord VPN ▪ExpressVPN ▪CyberGhost ▪Surfshark ▪ProtonVPN
 
 actuellement visés par
 
@@ -849,11 +849,11 @@ Musique
 
 360° 1%
 
-En moyenne
+➔En moyenne
 
 Photos / images Jeu vidéo Livre numérique Musique Podcast Réalité virtuelle / 360° Télévision de rattrapage Vidéo à la demande
 
-27 683 fiches
+➔27 683 fiches
 
 2100 visiteurs uniques /
 

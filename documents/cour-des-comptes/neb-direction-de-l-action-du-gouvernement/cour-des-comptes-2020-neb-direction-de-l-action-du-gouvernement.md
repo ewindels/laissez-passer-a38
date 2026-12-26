@@ -303,11 +303,11 @@ L’évolution (hausse de 48 M€ en AE et de 19,8 M€ en CP) par rapport à la
 
 - des transferts entrants à hauteur de 810 000 € en AE/CP :
 
- - 540 000 € en AE et CP depuis le programme 174 Énergie, climat et après-mines au titre du Haut conseil pour le climat ;
+• - 540 000 € en AE et CP depuis le programme 174 Énergie, climat et après-mines au titre du Haut conseil pour le climat ;
 
- - 100 000 € en AE et CP depuis les programmes 216 Conduite et pilotage des politiques de l'intérieur, au titre du renforcement des moyens de la DILCRAH avec l’augmentation de la subvention pour le Mémorial de la Shoah, suite à l’annonce du Président de la République ;
+• - 100 000 € en AE et CP depuis les programmes 216 Conduite et pilotage des politiques de l'intérieur, au titre du renforcement des moyens de la DILCRAH avec l’augmentation de la subvention pour le Mémorial de la Shoah, suite à l’annonce du Président de la République ;
 
- - 170 000 € en AE et CP depuis le programme 218 Conduite et pilotage des politiques économiques et financières au titre du transfert des missions de l’observatoire des jeux au sein de l’OFDT.
+• - 170 000 € en AE et CP depuis le programme 218 Conduite et pilotage des politiques économiques et financières au titre du transfert des missions de l’observatoire des jeux au sein de l’OFDT.
 
 - un transfert sortant à hauteur de 160 000 € en AE et CP au bénéfice du programme 217 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables pour la subvention de la Fondation pour la nature et l'Homme.
 
@@ -316,21 +316,21 @@ L’évolution (hausse de 48 M€ en AE et de 19,8 M€ en CP) par rapport à la
 
 - une baisse tendancielle de -2,06 M€ résultant de l’actualisation de la LPFP ainsi que de la consolidation de l’amendement « rabot » du PLF 2020 d’un montant de 2,5 M€ - des mesures nouvelles (en CP) :
 
- + 3 M€ pour le renforcement de la résilience du RIE et la mise en œuvre du projet « tech.gouv » ;
+• + 3 M€ pour le renforcement de la résilience du RIE et la mise en œuvre du projet « tech.gouv » ;
 
- + 10 M€ pour les fonds spéciaux ;
+• + 10 M€ pour les fonds spéciaux ;
 
- + 3 M€ pour les CTIM ;
+• + 3 M€ pour les CTIM ;
 
- + 1 M€ pour le développement des projets du SIG ;
+• + 1 M€ pour le développement des projets du SIG ;
 
- + 0,7 M€ pour le CGSP dans le cadre d’un projet de transfert du CEPII à Sciences Po Paris ;
+• + 0,7 M€ pour le CGSP dans le cadre d’un projet de transfert du CEPII à Sciences Po Paris ;
 
- + 0,1 M€ pour le SGAE afin de préparer la présidence française du Conseil de l’Union européenne en 2022 ;
+• + 0,1 M€ pour le SGAE afin de préparer la présidence française du Conseil de l’Union européenne en 2022 ;
 
- + 4,3 M€ (action 10) pour financer notamment la rénovation et la sécurisation des systèmes d’information et la hausse des loyers du site Ségur-Fontenoy
+• + 4,3 M€ (action 10) pour financer notamment la rénovation et la sécurisation des systèmes d’information et la hausse des loyers du site Ségur-Fontenoy
 
- + 0,5 M€ pour l’augmentation de la subvention versée au Mémorial de la Shoah par la délégation interministérielle à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT (DILCRAH) - une mesure nouvelle en AE : 33 M€ sur le BOP SGDSN pour le
+• + 0,5 M€ pour l’augmentation de la subvention versée au Mémorial de la Shoah par la délégation interministérielle à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT (DILCRAH) - une mesure nouvelle en AE : 33 M€ sur le BOP SGDSN pour le
 
 renouvellement du bail de la Tour Mercure ;
 
@@ -373,17 +373,17 @@ Il s’agit principalement de l’effet des créations d’emplois arbitrées pa
 
 En 2020, le schéma d’emplois est de + 19 ETP :
 
-+ 10 ETP pour la Commission nationale informatique et libertés
+•+ 10 ETP pour la Commission nationale informatique et libertés
 
 (CNIL) ;
 
-+ 3 ETP pour le Défenseur des droits (DDD) ;
+•+ 3 ETP pour le Défenseur des droits (DDD) ;
 
-+ 5 ETP pour la Haute autorité pour la transparence de la vie
+•+ 5 ETP pour la Haute autorité pour la transparence de la vie
 
 publique (HATVP) ;
 
-+ 1 ETP pour la Commission d’accès aux documents administratifs
+•+ 1 ETP pour la Commission d’accès aux documents administratifs
 
 (CADA).
 
@@ -391,34 +391,34 @@ publique (HATVP) ;
 
 La hausse de 0,46 M€ en CP correspond à la différence entre 0,74 M€ de mesures nouvelles et 0,28 M€ d’économies :
 
-+ 100 000 € sur l’action 2 en faveur de la CNIL pour l’augmentation
+•+ 100 000 € sur l’action 2 en faveur de la CNIL pour l’augmentation
 
 pérenne de ses missions par la mise en application du règlement général sur la protection des données du 25 mai 2016 et de la loi du 20 juin 2018 relative à la protection des données personnelles ;
 
-+ 300 000 € sur l’action 6 en faveur de la CNCDH pour la prise en
+•+ 300 000 € sur l’action 6 en faveur de la CNCDH pour la prise en
 
 charge des déplacements de ses membres, notamment un nouveau membre résidant en Nouvelle-Calédonie, ainsi que pour les nouveaux mandats confiés par le Premier ministre à la CNCDH ;
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 21 -->
 
-+ 100 000 € sur l’action 9 au profit du Défenseur des droits pour
+•+ 100 000 € sur l’action 9 au profit du Défenseur des droits pour
 
 renforcer le déploiement des délégués territoriaux ;
 
-+ 236 277 € sur l’action 10 afin permettre la prise de bail de
+•+ 236 277 € sur l’action 10 afin permettre la prise de bail de
 
 nouveaux locaux de la HATVP.
 
-- 210 000 € de fongibilité asymétrique sur l’action 9 en raison de la
+•- 210 000 € de fongibilité asymétrique sur l’action 9 en raison de la
 
 fin du remboursement de mises à disposition au Défenseur des Droits et de la prise en charge de ces agents sur l’enveloppe T2 du Défenseur des droits ;
 
-- 61 958 € sur l’action 11 de l’Autorité de régulation de distribution
+•- 61 958 € sur l’action 11 de l’Autorité de régulation de distribution
 
 de la presse (ARDP) en raison de l’ajustement des crédits HT2 de l’ARDP au regard de sa consommation 2019 et du transfert de ses missions et moyens vers le ministère de l’économie et des finances ;
 
-- 166 003 € dus à l’amendement n° II-22 dit « rabot » (en AE et en
+•- 166 003 € dus à l’amendement n° II-22 dit « rabot » (en AE et en
 
 CP).
 

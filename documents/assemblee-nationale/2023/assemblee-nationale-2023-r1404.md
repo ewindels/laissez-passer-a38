@@ -5449,11 +5449,11 @@ En conséquence, la commission des affaires sociales demande à l’Assemblée n
 
 (Par ordre chronologique)
 
- Fédération française des associations d’actionnaires salariés et anciens salariés (FAS)* – MM. Loïc Desmouceaux, président, Pascal Graff, secrétaire général, Philippe Lépinay, délégué aux relations institutionnelles, Laurent Legendre, membre du conseil fédéral, et Olivier Paon, membre du conseil fédéral
+➢ Fédération française des associations d’actionnaires salariés et anciens salariés (FAS)* – MM. Loïc Desmouceaux, président, Pascal Graff, secrétaire général, Philippe Lépinay, délégué aux relations institutionnelles, Laurent Legendre, membre du conseil fédéral, et Olivier Paon, membre du conseil fédéral
 
- Union des employeurs de l’économie sociale et solidaire (Udes)* – MM. Hugues Vidor, président, et Sébastien Darrigrand, directeur général
+➢ Union des employeurs de l’économie sociale et solidaire (Udes)* – MM. Hugues Vidor, président, et Sébastien Darrigrand, directeur général
 
- Audition conjointe :
+➢ Audition conjointe :
 
 - Ministère du travail, du plein emploi et de l’insertion – Direction générale du travail (DGT) – M. Pierre Ramain, directeur général, et Mme Aurore Vitou, sous-directrice des relations du travail
 
@@ -5461,26 +5461,26 @@ En conséquence, la commission des affaires sociales demande à l’Assemblée n
 
 - Ministère de l’économie et des finances – Direction de la législation fiscale (DLF) – M. François Lecorné, adjoint au chef du bureau principes généraux de l’impôt sur le revenu
 
- Confédération française démocratique du travail (CFDT) – M. Luc Mathieu, secrétaire national, et Mme Sandrine Lambert, secrétaire confédérale
+➢ Confédération française démocratique du travail (CFDT) – M. Luc Mathieu, secrétaire national, et Mme Sandrine Lambert, secrétaire confédérale
 
- Confédération générale du travail (CGT) – M. Mathieu Cocq et Mme Maé Geymond, conseillers confédéraux
+➢ Confédération générale du travail (CGT) – M. Mathieu Cocq et Mme Maé Geymond, conseillers confédéraux
 
- Mouvement des entreprises de France (Medef)* – MM. Christophe Beaux, directeur général, Pierre-Matthieu Jourdan, directeur des relations sociales, François Gonord, directeur de mission au pôle économie, et Adrien Chouguiat, directeur de mission affaires publiques
+➢ Mouvement des entreprises de France (Medef)* – MM. Christophe Beaux, directeur général, Pierre-Matthieu Jourdan, directeur des relations sociales, François Gonord, directeur de mission au pôle économie, et Adrien Chouguiat, directeur de mission affaires publiques
 
- Confédération des petites et moyennes entreprises (CPME)* – Mme Stéphanie Pauzat, vice-présidente déléguée, MM. Éric Chevée, vice-président chargé des affaires sociales, Eliott Demouy, juriste, et Adrien Dufour, responsable affaires publiques
+➢ Confédération des petites et moyennes entreprises (CPME)* – Mme Stéphanie Pauzat, vice-présidente déléguée, MM. Éric Chevée, vice-président chargé des affaires sociales, Eliott Demouy, juriste, et Adrien Dufour, responsable affaires publiques
 
 <!-- p. 216 -->
 <!-- entete-page: — 216 — -->
 
- M. François Perret, ambassadeur au partage de la valeur
+➢ M. François Perret, ambassadeur au partage de la valeur
 
- M. Mathieu Plane, économiste, directeur adjoint du département analyse et prévision de l’Observatoire français des conjonctures économiques (OFCE)
+➢ M. Mathieu Plane, économiste, directeur adjoint du département analyse et prévision de l’Observatoire français des conjonctures économiques (OFCE)
 
- Union des entreprises de proximité (U2P)* – MM. Jean-Christophe Repon, vice-président, Pierre Burban, secrétaire général, et Mme Thérèse Note, conseillère technique chargée des relations avec le Parlement
+➢ Union des entreprises de proximité (U2P)* – MM. Jean-Christophe Repon, vice-président, Pierre Burban, secrétaire général, et Mme Thérèse Note, conseillère technique chargée des relations avec le Parlement
 
- Force ouvrière (FO) – Mme Sylvia Veitl, secrétaire générale de la fédération de la pharmacie, LBM, cuir et habillement, et M. Michel Beaugas, secrétaire confédéral en charge de l’emploi et des retraites
+➢ Force ouvrière (FO) – Mme Sylvia Veitl, secrétaire générale de la fédération de la pharmacie, LBM, cuir et habillement, et M. Michel Beaugas, secrétaire confédéral en charge de l’emploi et des retraites
 
- Confédération française de l’encadrement-Confédération générale des cadres (CFE-CGC) – Mme Marielle Mangeon, déléguée nationale au secteur transition économique, et M. Louis Delbos, chargé d’études économie au secteur transition économique
+➢ Confédération française de l’encadrement-Confédération générale des cadres (CFE-CGC) – Mme Marielle Mangeon, déléguée nationale au secteur transition économique, et M. Louis Delbos, chargé d’études économie au secteur transition économique
 
 * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire de la Haute Autorité pour la transparence de la vie publique, s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.
 
@@ -5489,7 +5489,7 @@ En conséquence, la commission des affaires sociales demande à l’Assemblée n
 
 # ANNEXE N° 2 : LISTE DES CONTRIBUTIONS ÉCRITES ADRESSÉES AU RAPPORTEUR DE LA COMMISSION DES AFFAIRES SOCIALES
 
- Association française de la gestion financière (AFG)
+➢ Association française de la gestion financière (AFG)
 
 <!-- p. 219 -->
 <!-- entete-page: — 219 — -->

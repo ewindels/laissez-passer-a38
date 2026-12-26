@@ -199,22 +199,22 @@ Le ministère de la cohésion des territoires et des relations avec les collecti
 
 En 2020, la mission Cohésion des territoires regroupe six programmes, contrôlés par quatre CBCM différents et gérés par quatre responsables de programme :
 
- La DHUP pour :
+• La DHUP pour :
 
 o le programme 109 – Aide à l’accès au logement, qui contribue au financement des aides au logement à travers la dotation d’équilibre au fonds national d’aide au logement (FNAL) ;
 
 o le programme 135 – Urbanisme, territoires et amélioration de l’habitat, qui porte notamment les aides à la pierre ;
 
- la DIHAL pour le programme 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables, qui porte en particulier les dépenses d’hébergement d’urgence et de veille sociale.
+• la DIHAL pour le programme 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables, qui porte en particulier les dépenses d’hébergement d’urgence et de veille sociale.
 
- La DGCL pour
+• La DGCL pour
 
 o le programme 147 – Politique de la ville, qui porte notamment la contribution financière de l’État aux actions de l’Anru (PNRU et NPNRU), o le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire au travers notamment du financement des contrats de plan État-région au titre du fonds national d’aménagement et de développements du territoire ;
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
- la DMAT pour le programme 162 – Interventions territoriales de l’État qui soutient des plans gouvernementaux sur des territoires spécifiques
+• la DMAT pour le programme 162 – Interventions territoriales de l’État qui soutient des plans gouvernementaux sur des territoires spécifiques
 
 Sixième mission1 en termes de crédits de paiement dans la loi de finances pour 2020, la mission est également censée être l’une des plus importantes contributrices aux économies structurelles budgétaires pour 2018-2022, permises par la réforme de l’accès au logement.
 
@@ -1289,11 +1289,11 @@ Certaines actions ont vu le cadencement habituel de leurs dépenses décalé par
 
 - 103,43 M€ de fonds de concours en AE et 375,99 M€ en CP incluant :
 
-100,52 M€ en AE et 371,88 M€ en CP au titre du FNAP. Les AE reportés seront
+•100,52 M€ en AE et 371,88 M€ en CP au titre du FNAP. Les AE reportés seront
 
 annulés en gestion 2021 (avec un montant équivalent de CP), afin de rembourser le FNAP. Le restant des CP reportés sera mobilisé pour payer les engagements pris les années passées au titre des aides à la pierre ;
 
-2,91 M€ en AE et 4,11 M€ CP au titre des fonds de concours hors FNAP, qui seront
+•2,91 M€ en AE et 4,11 M€ CP au titre des fonds de concours hors FNAP, qui seront
 
 mobilisés selon l’objet du fonds de concours de rattachement et dans le respect de l’intentionnalité de la partie versante.
 

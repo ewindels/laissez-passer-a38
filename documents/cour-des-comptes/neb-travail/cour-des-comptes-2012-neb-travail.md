@@ -646,7 +646,7 @@ Une telle démarche serait de nature à améliorer effectivement le pilotage des
 
 Dix opérateurs sont rattachés à la mission Travail et emploi, comme en 2011 :
 
- au titre des programmes 102 et 103 : Pôle emploi, Agence de services et de paiement (ASP), Fonds de solidarité, Etablissement public d’insertion de la défense (EPIDe) et Centre Inffo ;
+• au titre des programmes 102 et 103 : Pôle emploi, Agence de services et de paiement (ASP), Fonds de solidarité, Etablissement public d’insertion de la défense (EPIDe) et Centre Inffo ;
 
 au titre des programmes 111 et 155 : - tutelle principale : Institut national du travail, de l'emploi et de la formation professionnelle (INTEFP), Agence nationale pour l’amélioration des conditions de travail (ANACT) et Centre d’études de l’emploi (CEE)
 

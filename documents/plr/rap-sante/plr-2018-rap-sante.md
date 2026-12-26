@@ -1869,13 +1869,13 @@ L’enveloppe d’intervention a permis de financer :
 
 - Le réseau de vigilance de l’Agence : échelon régional de pharmacovigilance,matériovigilance et réactovigilance, centres de références
 
- La recherche :
+❿ La recherche :
 
 - appels à projets recherches ;
 
 - plateformes de pharmaco-épidémiologie permettant le développement d’études épidémiologiques.
 
-###  Investissement
+### ❿ Investissement
 
 Les dépenses d’investissement de l’Agence, soit 5,9 M€ en AE et 6,9 M€ en CP 2018.
 

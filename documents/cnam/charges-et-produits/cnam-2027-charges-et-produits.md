@@ -9847,7 +9847,7 @@ FO conteste ces transferts de charges constants vers les complémentaires. La cr
 
 ###### ▪ Sur la prévention, considérée comme la bataille de la décennie
 
-######  Dans l’hexagone ✓ Rendre le Nutri-Score obligatoire et y ajouter une information sur le caractère ultra transformé du produit
+###### ⇒ Dans l’hexagone ✓ Rendre le Nutri-Score obligatoire et y ajouter une information sur le caractère ultra transformé du produit
 
 ###### Pour FO, rendre le nutri-score obligatoire irait dans le sens d’une meilleure information des consommateurs, afin d’être mieux à même d’être acteurs de la prévention de leur santé. S’agissant là encore des recettes une réflexion doit s’engager sur les aliments transformés.
 
@@ -9861,7 +9861,7 @@ FO conteste ces transferts de charges constants vers les complémentaires. La cr
 
 ###### Elle appelle à développer la santé publique en milieu professionnel, à définir une véritable stratégie en faveur de la santé des jeunes, notamment sur l'obésité infantile, et à mieux intégrer la prévention en matière de santé des femmes dans le rapport « Charges et Produits ».
 
-######  Dans les DROM
+###### ⇒ Dans les DROM
 
 Il a été constaté que les DROM présentent des indicateurs de santé plus défavorables que l’Hexagone en raison de fortes inégalités sociales, géographiques et environnementales, ce qui limite l’efficacité des politiques de prévention et appelle une action coordonnée dépassant le seul champ d’intervention de la CNAM.
 
@@ -9957,7 +9957,7 @@ FO soutient les propositions visant à renforcer la prévention et l’accès au
 
 ###### FO ajoute aux propositions existantes :
 
- Campagne de sensibilisation sécurité routière-Cnam sur les mobilités douces,  Valorisation des bonnes initiatives de prévention des risques professionnels en entreprise,  Accentuation des visites de contrôles sur les EPI,  Création de postes de bienveilleurs en entreprise (Type PSSM pour la santé mentale),  Valorisation de la médecine de prévention au travers la politique conventionnelle et dans les cursus de formation
+⇒ Campagne de sensibilisation sécurité routière-Cnam sur les mobilités douces, ⇒ Valorisation des bonnes initiatives de prévention des risques professionnels en entreprise, ⇒ Accentuation des visites de contrôles sur les EPI, ⇒ Création de postes de bienveilleurs en entreprise (Type PSSM pour la santé mentale), ⇒ Valorisation de la médecine de prévention au travers la politique conventionnelle et dans les cursus de formation
 
 ###### FO rappelle toutefois que la prévention des risques professionnels reste du ressort et de la responsabilité des employeurs.
 

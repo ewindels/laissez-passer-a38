@@ -138,7 +138,7 @@ L’objet de cette association est d'organiser tout dispositif de sécurisation 
 
 Les statuts de l’APAGL ont été mis en conformité avec les dispositions de la loi. Les statuts révisés2 de l’association prévoient en particulier :
 
- une représentation renforcée de l’État auprès de l’association : d’une part, à travers le rôle et les prérogatives confiés par la loi aux commissaires du Gouvernement ; d’autre part, à travers la mise en place d’un comité de concertation composé des trois commissaires du Gouvernement ou de leurs représentants dûment désignés et de deux administrateurs (le Président et un autre administrateur nommé par le conseil), qui se réunit au moins trois fois par an avant chaque réunion du conseil d’administration ; ce comité facilite les échanges en amont entre les représentants de l’État et les partenaires sociaux sur certains dossiers inscrits à l’ordre du jour du conseil d’administration ;
+▪ une représentation renforcée de l’État auprès de l’association : d’une part, à travers le rôle et les prérogatives confiés par la loi aux commissaires du Gouvernement ; d’autre part, à travers la mise en place d’un comité de concertation composé des trois commissaires du Gouvernement ou de leurs représentants dûment désignés et de deux administrateurs (le Président et un autre administrateur nommé par le conseil), qui se réunit au moins trois fois par an avant chaque réunion du conseil d’administration ; ce comité facilite les échanges en amont entre les représentants de l’État et les partenaires sociaux sur certains dossiers inscrits à l’ordre du jour du conseil d’administration ;
 
 [^1]: 1 Décret n°2014-1500 du 12 décembre 2014 approuvant les statuts de l’UESL et modifiant le décret n° 2012-353.
 
@@ -147,9 +147,9 @@ Les statuts de l’APAGL ont été mis en conformité avec les dispositions de l
 <!-- p. 9 -->
 <!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 9 -->
 
- la soumission de l’APAGL aux règles de la commande publique ;
+▪ la soumission de l’APAGL aux règles de la commande publique ;
 
- le contrôle de l’association par l’ANCOLS.
+▪ le contrôle de l’association par l’ANCOLS.
 
 Elle est notamment chargée du pilotage du dispositif de GRL.
 
@@ -163,9 +163,9 @@ Association foncière logement (AFL)
 
 L’Association foncière logement (AFL) a été constituée le 7 janvier 2002 par les partenaires sociaux en application des conventions entre l’État et l’UESL du 11 octobre et du 11 décembre 2001 et de l’article 116 de la loi de finances pour 2002. L’action de l’Association est complémentaire de la montée en puissance des opérations de rénovation urbaine. Elle consiste en effet à :
 
- réaliser des logements locatifs libres dans les quartiers faisant l’objet d’opérations de renouvellement urbain, sur des terrains reçus par l’Association foncière logement en contrepartie de la participation d’Action logement au financement de la rénovation urbaine et en particulier des programmes menés par ’ANRU. Depuis la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable, ces logements bénéficient du taux réduit de TVA s’ils sont loués à des ménages sous plafond de ressources PLI ainsi que d’une exonération de taxe foncière pendant 25 ans. Cette part de l’activité est qualifiée de « rénovation urbaine » ;
+▪ réaliser des logements locatifs libres dans les quartiers faisant l’objet d’opérations de renouvellement urbain, sur des terrains reçus par l’Association foncière logement en contrepartie de la participation d’Action logement au financement de la rénovation urbaine et en particulier des programmes menés par ’ANRU. Depuis la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable, ces logements bénéficient du taux réduit de TVA s’ils sont loués à des ménages sous plafond de ressources PLI ainsi que d’une exonération de taxe foncière pendant 25 ans. Cette part de l’activité est qualifiée de « rénovation urbaine » ;
 
- réaliser des logements locatifs sociaux dans les communes souffrant d’une insuffisance de l’offre locative sociale (communes déficitaires en logements sociaux au titre de l’article 55 de la loi SRU en particulier). Ces logements sont soumis aux plafonds de loyers et de ressources et sont appelés « PLS Foncière ». Ils bénéficient d’un taux de TVA réduit ainsi que d’une exonération de taxe foncière pendant 25 ans et ne viennent pas s’imputer sur les contingents de PLS des DDT. Ces logements entrent dans le décompte de la loi SRU. Pour chaque programme prévaut une règle d’occupation dite des trois tiers. Ainsi, un tiers des locataires à l’entrée doivent avoir des revenus inférieurs à 60 % des plafonds d’accès aux logements sociaux (PLUS), un autre tiers des locataires doivent avoir des revenus compris entre 60 et 100 % de ces plafonds, et un dernier tiers entre 100 et 130 %. Le plafond de loyer résultant de la convention est le loyer PLS, même si l’association prévoit des loyers inférieurs pour les ménages dont les ressources sont inférieures au PLUS. Cette part de l’activité est qualifiée de « développement immobilier ».
+▪ réaliser des logements locatifs sociaux dans les communes souffrant d’une insuffisance de l’offre locative sociale (communes déficitaires en logements sociaux au titre de l’article 55 de la loi SRU en particulier). Ces logements sont soumis aux plafonds de loyers et de ressources et sont appelés « PLS Foncière ». Ils bénéficient d’un taux de TVA réduit ainsi que d’une exonération de taxe foncière pendant 25 ans et ne viennent pas s’imputer sur les contingents de PLS des DDT. Ces logements entrent dans le décompte de la loi SRU. Pour chaque programme prévaut une règle d’occupation dite des trois tiers. Ainsi, un tiers des locataires à l’entrée doivent avoir des revenus inférieurs à 60 % des plafonds d’accès aux logements sociaux (PLUS), un autre tiers des locataires doivent avoir des revenus compris entre 60 et 100 % de ces plafonds, et un dernier tiers entre 100 et 130 %. Le plafond de loyer résultant de la convention est le loyer PLS, même si l’association prévoit des loyers inférieurs pour les ménages dont les ressources sont inférieures au PLUS. Cette part de l’activité est qualifiée de « développement immobilier ».
 
 La réforme instaurée par la loi MOLLE de 2009 a conduit à une transformation en profondeur des missions, de la gouvernance ainsi que des modalités de financement de cette association satellite de l’UESL.
 
@@ -173,18 +173,18 @@ Dans le cadre de la rationalisation des charges de fonctionnement du mouvement, 
 
 La gouvernance de l’AFL est également modifiée : les trois commissaires du Gouvernement auprès de l’UESL tiennent les mêmes rôles auprès de l’AFL. Les statuts de l’AFL ont fait l’objet d’une révision et ont été approuvés, conformément à l’article L.313-34 du code de la construction et de l’habitation dans sa rédaction issue de la loi du 25 mars 2009, par le décret n° 2010-877 du 26 juillet 2010. Les statuts révisés de l’association prévoient explicitement :
 
- une représentation renforcée de l’État auprès des organes dirigeants de l’AFL : d’une part, à travers le rôle et les prérogatives confiés par la loi aux commissaires du Gouvernement ; d’autre part, à travers le fait que le président du conseil d’administration ou son représentant réunit les commissaires du Gouvernement, leur suppléant ou leur représentant dûment désignés pour leur faire part des points inscrits à l’ordre du jour du conseil d’administration, avant la tenue de chaque conseil d’administration ;
+▪ une représentation renforcée de l’État auprès des organes dirigeants de l’AFL : d’une part, à travers le rôle et les prérogatives confiés par la loi aux commissaires du Gouvernement ; d’autre part, à travers le fait que le président du conseil d’administration ou son représentant réunit les commissaires du Gouvernement, leur suppléant ou leur représentant dûment désignés pour leur faire part des points inscrits à l’ordre du jour du conseil d’administration, avant la tenue de chaque conseil d’administration ;
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
- l’indépendance des administrateurs puisque les statuts prévoient que la fonction d’administrateur titulaire ou suppléant est incompatible avec toute détention directe ou indirecte d’un intérêt quelconque dans une entreprise ayant des relations contractuelles ou commerciales avec l’AFL ou ses filiales (toutefois, s’agissant des organismes œuvrant dans le domaine du logement social et dans le réseau Action Logement, il est prévu que le règlement intérieur et le code de déontologie précisent les règles applicables) ;
+▪ l’indépendance des administrateurs puisque les statuts prévoient que la fonction d’administrateur titulaire ou suppléant est incompatible avec toute détention directe ou indirecte d’un intérêt quelconque dans une entreprise ayant des relations contractuelles ou commerciales avec l’AFL ou ses filiales (toutefois, s’agissant des organismes œuvrant dans le domaine du logement social et dans le réseau Action Logement, il est prévu que le règlement intérieur et le code de déontologie précisent les règles applicables) ;
 
- l’encadrement des modalités de rémunération des dirigeants : les administrateurs peuvent être rémunérés, sur décision du conseil d’administration prise à la majorité des deux tiers de ses membres, dans les conditions et limites prévues par le d) du 1° du 7 de l’article 261 du code général des impôts portant sur les critères de la gestion désintéressée ;
+▪ l’encadrement des modalités de rémunération des dirigeants : les administrateurs peuvent être rémunérés, sur décision du conseil d’administration prise à la majorité des deux tiers de ses membres, dans les conditions et limites prévues par le d) du 1° du 7 de l’article 261 du code général des impôts portant sur les critères de la gestion désintéressée ;
 
- le respect par l’AFL des règles de la commande publique ;
+▪ le respect par l’AFL des règles de la commande publique ;
 
- le contrôle de l’association et de ses filiales par l’ANCOLS.
+▪ le contrôle de l’association et de ses filiales par l’ANCOLS.
 
 ### d) Contrôle des organismes d’Action Logement par l’Agence nationale de contrôle du logement social (ANCOLS)
 
@@ -236,7 +236,7 @@ La réforme d’Action logement instaurée par la loi du 25 mars 2009 comprenait
 
 Le conseil d’administration de l’ANPEEC avait approuvé en octobre 2011 une série de treize indicateurs permettant d’apprécier la performance des collecteurs en termes de gestion et qui déclinait quatre objectifs principaux :
 
- la réalisation des objectifs d’emplois formalisés dans le « décret enveloppes » ;  le maintien d’un équilibre financier durable ;  la maîtrise du coût du risque ;  l’optimisation des coûts de gestion.
+• la réalisation des objectifs d’emplois formalisés dans le « décret enveloppes » ; • le maintien d’un équilibre financier durable ; • la maîtrise du coût du risque ; • l’optimisation des coûts de gestion.
 
 Pour assurer le suivi des coûts de gestion du réseau, 4 indicateurs ont été mis en place par l’Agence, notamment le coût opérationnel, indicateur qui permet d’apprécier le coût réel global de fonctionnement des collecteurs, sans prise en compte des éléments exceptionnels et financiers (indicateurs différents de ceux utilisés par l’UESL, cf. supra).
 
@@ -265,17 +265,17 @@ Prenant acte du besoin d’augmenter significativement la production de logement
 
 La lettre d’engagement mutuel, signée le 12 novembre 2012 fixe les principaux engagements de l’État et de l’UESL. Ainsi, en contrepartie notamment du financement exceptionnel d’Action logement en faveur du logement social, l’État s’engageait à :
 
- Revoir le dispositif législatif encadrant Action Logement pour en accroître l’efficacité et renforcer le rôle de tête de réseau de l’UESL. Il s’agit, en particulier, de revenir à un mode contractuel – entre l’État et les partenaires sociaux – de gestion de l’emploi des fonds issus de la PEEC ;
+• Revoir le dispositif législatif encadrant Action Logement pour en accroître l’efficacité et renforcer le rôle de tête de réseau de l’UESL. Il s’agit, en particulier, de revenir à un mode contractuel – entre l’État et les partenaires sociaux – de gestion de l’emploi des fonds issus de la PEEC ;
 
- Ouvrir à Action Logement l’accès aux ressources du fonds d’épargne gérés par la Caisse des dépôts et consignations, à hauteur de 1 milliard d’euros par an sur trois ans, pour concourir à l’atteinte de l’objectif de production de 150 000 logements sociaux par an ;
+• Ouvrir à Action Logement l’accès aux ressources du fonds d’épargne gérés par la Caisse des dépôts et consignations, à hauteur de 1 milliard d’euros par an sur trois ans, pour concourir à l’atteinte de l’objectif de production de 150 000 logements sociaux par an ;
 
- Fixer la contribution de la PEEC aux politiques de l’État pour 2013, 2014 et 2015 à 1,2 Mds€ (cette contribution étant réduite à partir de 2016), en vue de financer le programme national de rénovation urbaine pour un montant minimum de 800 M€ et les aides personnelles au logement pour un montant maximum de 400 M€.
+• Fixer la contribution de la PEEC aux politiques de l’État pour 2013, 2014 et 2015 à 1,2 Mds€ (cette contribution étant réduite à partir de 2016), en vue de financer le programme national de rénovation urbaine pour un montant minimum de 800 M€ et les aides personnelles au logement pour un montant maximum de 400 M€.
 
 Parallèlement, l’UESL s’engageait à :
 
- Optimiser les ressources financières d'Action Logement en faveur du logement des salariés, en visant un montant annuel de 4,2 Md€ ;
+• Optimiser les ressources financières d'Action Logement en faveur du logement des salariés, en visant un montant annuel de 4,2 Md€ ;
 
- À l’aide de ces ressources, financer chaque année les emplois suivants sur la période triennale 2013-2015 :
+• À l’aide de ces ressources, financer chaque année les emplois suivants sur la période triennale 2013-2015 :
 
 -1,5 Md€ par an en faveur du logement locatif social, représentant 950 millions d’euros par an d’équivalent subvention – soit 500 M€ d’équivalent-subvention supplémentaire par rapport à 2012 ;
 
@@ -285,7 +285,7 @@ Parallèlement, l’UESL s’engageait à :
 
 -200 M€ par an pour financer l’association Foncière logement ;
 
- Renforcer les liens d’Action Logement avec les territoires.
+• Renforcer les liens d’Action Logement avec les territoires.
 
 ### b) Mise en œuvre des engagements
 
@@ -391,17 +391,17 @@ Les négociations ont eu lieu durant l’été et l’automne 2014 entre la mini
 
 L’État et l’UESL ont signé cette convention le 2 décembre 2014. Les parties se sont accordées sur plusieurs points :
 
- développer le logement social et intermédiaire, avec un total de financements de 6,8 milliards d’euros d’ici 2019 (5,9 Md€ pour le logement social), soit 600 000 logements sur 5 ans ;
+• développer le logement social et intermédiaire, avec un total de financements de 6,8 milliards d’euros d’ici 2019 (5,9 Md€ pour le logement social), soit 600 000 logements sur 5 ans ;
 
- accompagner le parcours résidentiel et professionnel des salariés par la délivrance de prêts accession, prêts travaux ou encore des aides à la mobilité ;
+• accompagner le parcours résidentiel et professionnel des salariés par la délivrance de prêts accession, prêts travaux ou encore des aides à la mobilité ;
 
- mettre en place un nouveau dispositif de sécurisation, remplaçant la Garantie des risques locatifs, permettant de sécuriser en priorité, les salariés entrant dans un emploi ou en emploi précaire et accédant à un logement du parc locatif privé. Ce dispositif est également ouvert aux jeunes salariés de moins de 30 ans et aux ménages accompagnés dans le cadre d’une intermédiation locative ;
+• mettre en place un nouveau dispositif de sécurisation, remplaçant la Garantie des risques locatifs, permettant de sécuriser en priorité, les salariés entrant dans un emploi ou en emploi précaire et accédant à un logement du parc locatif privé. Ce dispositif est également ouvert aux jeunes salariés de moins de 30 ans et aux ménages accompagnés dans le cadre d’une intermédiation locative ;
 
- fixer le montant des contributions du réseau Action Logement aux politiques nationales sur la période 2015-2019 (à hauteur de 1,2 Md€ en 2015, 1 Md€ en 2016, 900 M€ en 2017 et 700 M€ en 2018 puis 500 M€) et en particulier assurer le financement du premier programme national de rénovation urbaine (PNRU) et préciser les modalités de financement du nouveau programme national de renouvellement urbain (NPNRU). Les financements d’Action Logement pour le financement de l’enveloppe initiale de 5 Md€ du NPNRU sont les suivants : une enveloppe de 3,2 milliards d’euros de subventions et une enveloppe de 2,2 milliards d’euros de prêts bonifiés (soit 800 millions d’euros d’équivalent subvention). La convention signée en 2014 prévoit également qu’Action Logement finance l’ANAH à hauteur de 50 M€ par an sur 2015-2017 ;
+• fixer le montant des contributions du réseau Action Logement aux politiques nationales sur la période 2015-2019 (à hauteur de 1,2 Md€ en 2015, 1 Md€ en 2016, 900 M€ en 2017 et 700 M€ en 2018 puis 500 M€) et en particulier assurer le financement du premier programme national de rénovation urbaine (PNRU) et préciser les modalités de financement du nouveau programme national de renouvellement urbain (NPNRU). Les financements d’Action Logement pour le financement de l’enveloppe initiale de 5 Md€ du NPNRU sont les suivants : une enveloppe de 3,2 milliards d’euros de subventions et une enveloppe de 2,2 milliards d’euros de prêts bonifiés (soit 800 millions d’euros d’équivalent subvention). La convention signée en 2014 prévoit également qu’Action Logement finance l’ANAH à hauteur de 50 M€ par an sur 2015-2017 ;
 
- octroyer des prêts à l’Association foncière logement en vue de la réalisation d’un programme de construction de logements locatifs intermédiaires en zone de rénovation urbaine ;
+• octroyer des prêts à l’Association foncière logement en vue de la réalisation d’un programme de construction de logements locatifs intermédiaires en zone de rénovation urbaine ;
 
- améliorer la gouvernance du réseau.
+• améliorer la gouvernance du réseau.
 
 Pour 2016, il était prévu un montant de 100 M€ au titre du financement d’Action Logement aux politiques publiques, non affecté à la signature de la convention. Il a finalement été convenu que cette somme serait versée au Fonds national d’aide au logement (FNAL). Ce versement est prévu par l’article 139 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
@@ -420,15 +420,15 @@ Dans la continuité de la réforme d’Action Logement engagée par les partenai
 
 Afin d’atteindre cet objectif, l’État et Action Logement s’engagent à recentrer leurs actions conjointes autour de priorités fortes :
 
- Renforcer la qualité de vie dans les quartiers à travers le soutien au nouveau programme national de rénovation urbaine (NPNRU), en doublant son financement désormais porté à 10 milliards d’euros. Sur la durée du programme, l’État s’engage à hauteur d’un milliard d’euros et Action Logement mobilisera deux milliards d’euros supplémentaires.
+• Renforcer la qualité de vie dans les quartiers à travers le soutien au nouveau programme national de rénovation urbaine (NPNRU), en doublant son financement désormais porté à 10 milliards d’euros. Sur la durée du programme, l’État s’engage à hauteur d’un milliard d’euros et Action Logement mobilisera deux milliards d’euros supplémentaires.
 
- Accentuer la lutte contre les fractures territoriales en favorisant la revitalisation des centres des villes moyennes : en partenariat avec l’État, Action Logement mobilisera 1,5 milliard d’euros sur 5 ans au bénéfice de la construction, la réhabilitation ou la démolition de logements et d’immeubles.
+• Accentuer la lutte contre les fractures territoriales en favorisant la revitalisation des centres des villes moyennes : en partenariat avec l’État, Action Logement mobilisera 1,5 milliard d’euros sur 5 ans au bénéfice de la construction, la réhabilitation ou la démolition de logements et d’immeubles.
 
- Accélérer la production de logements sociaux : la bonification de 2 milliards d’euros de prêts de haut de bilan sera proposée aux organismes de logement social afin de les accompagner dans leurs projets de construction et de rénovation. La création d’un organisme spécialisé dans la vente HLM, au sein du groupe Action Logement et en cohérence avec les priorités du gouvernement, permettra par ailleurs de faciliter l’acquisition par les locataires de leur logement social, de conforter le développement de l’offre sociale ainsi que de favoriser la mixité sociale et les parcours résidentiels. Action Logement abondera le Fonds National des Aides à la Pierre de 50 millions d’euros par an et continuera à financer la production de logements sociaux, à hauteur d’environ 700 millions d’euros par an, et de logements intermédiaires à hauteur de 120 millions d’euros par an.
+• Accélérer la production de logements sociaux : la bonification de 2 milliards d’euros de prêts de haut de bilan sera proposée aux organismes de logement social afin de les accompagner dans leurs projets de construction et de rénovation. La création d’un organisme spécialisé dans la vente HLM, au sein du groupe Action Logement et en cohérence avec les priorités du gouvernement, permettra par ailleurs de faciliter l’acquisition par les locataires de leur logement social, de conforter le développement de l’offre sociale ainsi que de favoriser la mixité sociale et les parcours résidentiels. Action Logement abondera le Fonds National des Aides à la Pierre de 50 millions d’euros par an et continuera à financer la production de logements sociaux, à hauteur d’environ 700 millions d’euros par an, et de logements intermédiaires à hauteur de 120 millions d’euros par an.
 
- Consolider le parcours résidentiel et professionnel des salariés, et notamment des jeunes. Afin de répondre à leur besoin d’une offre de logements à loyers abordables et adaptée à leur mobilité résidentielle, l’État et Action Logement co-financeront 40 000 logements au bénéfice des jeunes sur les 5 prochaines années. La caution locative « VISALE » sera également étendue à l’ensemble des étudiants sans distinction.
+• Consolider le parcours résidentiel et professionnel des salariés, et notamment des jeunes. Afin de répondre à leur besoin d’une offre de logements à loyers abordables et adaptée à leur mobilité résidentielle, l’État et Action Logement co-financeront 40 000 logements au bénéfice des jeunes sur les 5 prochaines années. La caution locative « VISALE » sera également étendue à l’ensemble des étudiants sans distinction.
 
- Promouvoir la rénovation énergétique du parc privé et la lutte contre la précarité énergétique : afin d’atteindre les objectifs ambitieux du Gouvernement visant à éradiquer les « passoires thermiques », Action Logement contribuera à hauteur de 100 millions d’euros par an à cet objectif au travers du dispositif « Louer pour l’emploi » qui bénéficiera directement aux propriétaires privés.
+• Promouvoir la rénovation énergétique du parc privé et la lutte contre la précarité énergétique : afin d’atteindre les objectifs ambitieux du Gouvernement visant à éradiquer les « passoires thermiques », Action Logement contribuera à hauteur de 100 millions d’euros par an à cet objectif au travers du dispositif « Louer pour l’emploi » qui bénéficiera directement aux propriétaires privés.
 
 La réduction significative et durable des frais de fonctionnement du réseau étant un des objectifs importants de la réforme d’Action Logement, cette nouvelle convention quinquennale fixe en outre un objectif de réduction de 10 % des frais de fonctionnement en euros constants sur la durée de la convention
 
@@ -831,13 +831,13 @@ Les aides aux personnes morales
 
 Concernant les aides en faveur du logement social, il est prévu un arrêt des subventions dès 2016, une diminution progressive des dotations en fonds propres et une augmentation des prêts octroyés aux organismes de logements sociaux. Afin de donner plus de souplesse à Action Logement dans la définition de ses prêts tout en s’assurant de leur réel effet de levier, la convention fixe des équivalents-subventions minimaux pour l’ensemble des prêts Action Logement :
 
- pour les opérations PLAI-PLUS en logements familiaux, l’équivalent subvention des prêts Action Logement ne peut être inférieur à 40 % pour les prêts amortissables, 50 % pour les prêts in fine ;
+• pour les opérations PLAI-PLUS en logements familiaux, l’équivalent subvention des prêts Action Logement ne peut être inférieur à 40 % pour les prêts amortissables, 50 % pour les prêts in fine ;
 
- pour les opérations en structure collective, l’équivalent subvention ne peut être inférieur à 35 % ;
+• pour les opérations en structure collective, l’équivalent subvention ne peut être inférieur à 35 % ;
 
- pour les opérations PLS-PSLA, l’équivalent subvention ne peut être inférieur à 25 % ;
+• pour les opérations PLS-PSLA, l’équivalent subvention ne peut être inférieur à 25 % ;
 
- pour les opérations de réhabilitations de logements sociaux, l’équivalent subvention ne peut être inférieur à 15 %.
+• pour les opérations de réhabilitations de logements sociaux, l’équivalent subvention ne peut être inférieur à 15 %.
 
 Les emplois en faveur du logement locatif intermédiaire se font sous forme de prêts à taux réduit à long terme ou sous forme de dotations en fonds propres.
 
@@ -904,7 +904,7 @@ L’Avenant du 21 juillet 2016 :
 
 Cet avenant portait principalement sur l’extension de la garantie Visale aux jeunes de moins de 30 ans et le renforcement des actions de la PEEC en faveur du logement. Aussi, les ressources de la PEEC ont été réorientées vers plusieurs actions prioritaires :
 
- L’amplification de la production et la rénovation de logements sociaux : Action Logement bonifiera à hauteur de 300 millions d'euros 1 milliard de prêts de haut de bilan destinés à accélérer les investissements des bailleurs sociaux.  L’accroissement de la création de structures collectives, notamment dédiées aux jeunes et aux travailleurs migrants (75 millions d'euros supplémentaires en sus des 400 millions d’euros déjà prévus sur 2016 - 2019).  Le renforcement de la mixité sociale dans les quartiers prioritaires de la politique de la ville, en créant une offre de logements locatifs intermédiaires par l'Association Foncière Logement (150 millions d'euros supplémentaires) : 1000 logements seront créés dans ces quartiers.  Le soutien de l'accession à la propriété (120 millions d'euros supplémentaires sur les 1,8 milliard d’euros prévus sur 2016 - 2019).  L’accélération de la rénovation énergétique du parc privé : 100 millions d'euros supplémentaires au financement des actions de l'ANAH en 2016 et 2017, portant l’engagement de 100 à 200 millions d’euros.
+− L’amplification de la production et la rénovation de logements sociaux : Action Logement bonifiera à hauteur de 300 millions d'euros 1 milliard de prêts de haut de bilan destinés à accélérer les investissements des bailleurs sociaux. − L’accroissement de la création de structures collectives, notamment dédiées aux jeunes et aux travailleurs migrants (75 millions d'euros supplémentaires en sus des 400 millions d’euros déjà prévus sur 2016 - 2019). − Le renforcement de la mixité sociale dans les quartiers prioritaires de la politique de la ville, en créant une offre de logements locatifs intermédiaires par l'Association Foncière Logement (150 millions d'euros supplémentaires) : 1000 logements seront créés dans ces quartiers. − Le soutien de l'accession à la propriété (120 millions d'euros supplémentaires sur les 1,8 milliard d’euros prévus sur 2016 - 2019). − L’accélération de la rénovation énergétique du parc privé : 100 millions d'euros supplémentaires au financement des actions de l'ANAH en 2016 et 2017, portant l’engagement de 100 à 200 millions d’euros.
 
 [^8]: 8 Article 94 de la loi n° 2014-1654 du 29 décembre 2014.
 
@@ -1130,14 +1130,14 @@ Compte tenu des enjeux de la politique de renouvellement urbain, l’accompagnem
 
 Avant la publication du décret du 22 juin 2009 relatif aux emplois de la PEEC, l’intervention d’Action logement dans ce domaine était régie principalement par les conventions suivantes :
 
- Les conventions du 11 octobre et du 11 décembre 2001 ont prévu un accompagnement par Action Logement de la politique de construction-démolition menée par les pouvoirs publics, en particulier à travers la création de l’Association foncière logement. La convention du 10 septembre 2003 a renforcé cet accompagnement à travers un financement de l’ANRU à parité avec le financement assuré par l’État.
+▪ Les conventions du 11 octobre et du 11 décembre 2001 ont prévu un accompagnement par Action Logement de la politique de construction-démolition menée par les pouvoirs publics, en particulier à travers la création de l’Association foncière logement. La convention du 10 septembre 2003 a renforcé cet accompagnement à travers un financement de l’ANRU à parité avec le financement assuré par l’État.
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 41 -->
 
- Deux conventions de 2004 ont précisé les modalités de certaines interventions d’Action logement relatives à la rénovation urbaine : la convention du 15 juillet est relative à la démolition des copropriétés dégradées hors du champ de compétence de l’ANRU, celle du 27 octobre aux prêts à profils spécifiques dits prêts « 1 % rénovation urbaine » pour les opérations PLUS/PALULOS financées dans le champ d’intervention de l’ANRU. Pour cette seconde intervention, une enveloppe annuelle de 170 M€ était prévue jusqu’au 31 décembre 2008.
+▪ Deux conventions de 2004 ont précisé les modalités de certaines interventions d’Action logement relatives à la rénovation urbaine : la convention du 15 juillet est relative à la démolition des copropriétés dégradées hors du champ de compétence de l’ANRU, celle du 27 octobre aux prêts à profils spécifiques dits prêts « 1 % rénovation urbaine » pour les opérations PLUS/PALULOS financées dans le champ d’intervention de l’ANRU. Pour cette seconde intervention, une enveloppe annuelle de 170 M€ était prévue jusqu’au 31 décembre 2008.
 
- Deux conventions de 2006 et 2007 ont revu l’échéancier de l’intervention d’Action logement en faveur de l’ANRU, avec une revalorisation de son montant total : 5 Md€ sur 2004-2015 (convention du 22 mai 2006) puis 6 Md€ sur 2004-2018 (convention du 27 juin 2007).
+▪ Deux conventions de 2006 et 2007 ont revu l’échéancier de l’intervention d’Action logement en faveur de l’ANRU, avec une revalorisation de son montant total : 5 Md€ sur 2004-2015 (convention du 22 mai 2006) puis 6 Md€ sur 2004-2018 (convention du 27 juin 2007).
 
 ### c) Financement du PNRU et du NPNRU depuis la réforme de la PEEC
 
@@ -1201,11 +1201,11 @@ Enfin, le financement des nouvelles opérations de l’AFL reposera sur les prê
 
 Ainsi, le plan de financement des investissements au titre du « 1 Md€ » est le suivant :
 
- Un prêt de l’UESL de 400 M€, déjà versé, auquel s’ajoute un prêt complémentaire de 124 M€ mobilisé par l’UESL et consenti à l’AFL auprès de la CDC, garanti par l’État13. Sur ces 124 M€, un premier prêt de l’UESL à l’AFL de 90 M€ a été consenti à l’AFL. Une fois cette enveloppe consommée, un second contrat de prêt de 34 M€ pourra être souscrit.
+• Un prêt de l’UESL de 400 M€, déjà versé, auquel s’ajoute un prêt complémentaire de 124 M€ mobilisé par l’UESL et consenti à l’AFL auprès de la CDC, garanti par l’État13. Sur ces 124 M€, un premier prêt de l’UESL à l’AFL de 90 M€ a été consenti à l’AFL. Une fois cette enveloppe consommée, un second contrat de prêt de 34 M€ pourra être souscrit.
 
- La CDC apportera ses financements PLI pour un montant de 276 M€. Le contrat de prêt CDC-AFL a été validé par le CA de l’AFL le 14 juin 2016 et est en cours de signature. Par l’article 79 de la loi de finances rectificative du 29 décembre 2013, il est prévu que l’État apporte sa garantie à l’emprunt PLI de la CDC à l’AFL. En contrepartie, cette garantie est soumise à conditions : transmission de données, maîtrise de ses coûts et amélioration de sa gestion locative.
+• La CDC apportera ses financements PLI pour un montant de 276 M€. Le contrat de prêt CDC-AFL a été validé par le CA de l’AFL le 14 juin 2016 et est en cours de signature. Par l’article 79 de la loi de finances rectificative du 29 décembre 2013, il est prévu que l’État apporte sa garantie à l’emprunt PLI de la CDC à l’AFL. En contrepartie, cette garantie est soumise à conditions : transmission de données, maîtrise de ses coûts et amélioration de sa gestion locative.
 
- Des crédits bancaires évalués à 200 M€ dans le plan d’investissement, presque entièrement trouvés (195 M€ de prêts contractés).
+• Des crédits bancaires évalués à 200 M€ dans le plan d’investissement, presque entièrement trouvés (195 M€ de prêts contractés).
 
 L’ensemble de ces mesures permet de concilier l’objectif d’achèvement des logements dont la réalisation était confiée à l’AFL dans le cadre du PNRU, et de minimisation du programme de cession de logements afin d’assurer l’équilibre économique de l’association, dans la perspective d’une cession aux caisses de retraite complémentaire.
 
@@ -1224,21 +1224,21 @@ Concernant l’intervention de l’AFL dans le NPNRU, une sous-convention d’ap
 
 La contribution d’Action logement à la réhabilitation du parc privé prenait jusqu’en 2008 les formes suivantes :
 
- les prêts Pass travaux, mis en place par la convention État-UESL du 3 août 1998, accordés dans les trois ans suivant l’entrée dans les lieux à des propriétaires et locataires pour le financement des travaux de remise en état, d’entretien et d’amélioration de leur résidence principale ;
+▪ les prêts Pass travaux, mis en place par la convention État-UESL du 3 août 1998, accordés dans les trois ans suivant l’entrée dans les lieux à des propriétaires et locataires pour le financement des travaux de remise en état, d’entretien et d’amélioration de leur résidence principale ;
 
- la convention État, UESL et Anah du 19 septembre 2007 qui prévoyait une enveloppe annuelle de 90 M€ au plus pour la remise sur le marché de logements vacants en complément des aides de l’Anah : la mise en œuvre de cette convention n’a pas atteint son régime de croisière lorsque la réforme des emplois d’Action logement est entrée en vigueur.
+▪ la convention État, UESL et Anah du 19 septembre 2007 qui prévoyait une enveloppe annuelle de 90 M€ au plus pour la remise sur le marché de logements vacants en complément des aides de l’Anah : la mise en œuvre de cette convention n’a pas atteint son régime de croisière lorsque la réforme des emplois d’Action logement est entrée en vigueur.
 
 ### b) Évolutions apportées depuis la réforme de la PEEC
 
 La réforme des emplois de la PEEC inclut, en ce qui concerne la réhabilitation du parc privé, trois innovations majeures, un recentrage des Pass-Travaux et un maintien des aides complémentaires à celles de l’Anah :
 
- une contribution d’Action logement au financement de l’Anah : instaurée en 2009 (1 440 M€ sur le triennal 2009-2011), elle a représenté 390 M€ en 2012 (et devait initialement s’élever à 820 M€ en 2013). En 2013 et 2014, toutefois, Action logement n’a pas contribué à l’Anah, dont le financement a été principalement assuré par l’affectation d’une partie des recettes issues des enchères des quotas carbone en application de l’article 43 de la loi de finances initiale pour 2013. La convention État-UESL 2015-2019 prévoit cependant une contribution d’Action Logement au budget de l’Anah de 50 M€ par an entre 2015 et 2017. L’avenant à cette convention, signé en juillet 2016, acte l’augmentation de la contribution de l’UESL en faveur de l’ANAH à 100 M€/an en 2016 et 2017. Par ailleurs, 50 M€ de l’enveloppe 2017 ont été versés par anticipation à l’ANAH fin 2016. La convention quinquennale 2018-2022 ne prévoit plus le financement de l’Anah par le groupe Action Logement ;
+• une contribution d’Action logement au financement de l’Anah : instaurée en 2009 (1 440 M€ sur le triennal 2009-2011), elle a représenté 390 M€ en 2012 (et devait initialement s’élever à 820 M€ en 2013). En 2013 et 2014, toutefois, Action logement n’a pas contribué à l’Anah, dont le financement a été principalement assuré par l’affectation d’une partie des recettes issues des enchères des quotas carbone en application de l’article 43 de la loi de finances initiale pour 2013. La convention État-UESL 2015-2019 prévoit cependant une contribution d’Action Logement au budget de l’Anah de 50 M€ par an entre 2015 et 2017. L’avenant à cette convention, signé en juillet 2016, acte l’augmentation de la contribution de l’UESL en faveur de l’ANAH à 100 M€/an en 2016 et 2017. Par ailleurs, 50 M€ de l’enveloppe 2017 ont été versés par anticipation à l’ANAH fin 2016. La convention quinquennale 2018-2022 ne prévoit plus le financement de l’Anah par le groupe Action Logement ;
 
- une contribution d’Action logement au financement de l’ANRU au titre du PNRQAD à hauteur de 150 M€ sur la période 2009-2011, avec une montée en charge progressive, a été instaurée. Aucune enveloppe n’est consacrée à cet emploi pour la période post 2011 ;
+• une contribution d’Action logement au financement de l’ANRU au titre du PNRQAD à hauteur de 150 M€ sur la période 2009-2011, avec une montée en charge progressive, a été instaurée. Aucune enveloppe n’est consacrée à cet emploi pour la période post 2011 ;
 
- des prêts ou subventions en faveur du traitement de logements indignes avec une enveloppe annuelle augmentant progressivement jusqu’à 100 M€ environ en 2011 sont instaurés. Ces aides sont accordées à des opérateurs liés à Action logement et sous conditions de conventionnement des logements et de destination, principalement, au logement de salariés. Compte tenu des difficultés à mettre en œuvre cet emploi spécifiquement dédié au logement indigne, à compter de 2012, ces aides sont désormais finançables sur l’enveloppe « de droit commun » affectée aux prêts locatifs sociaux. Par ailleurs, à partir de 2013, Action logement oriente les prêts aux travaux sur les logements sociaux sur le financement d’opérations de restructuration lourde, permettant notamment une mise aux normes actuelles des logements ;
+• des prêts ou subventions en faveur du traitement de logements indignes avec une enveloppe annuelle augmentant progressivement jusqu’à 100 M€ environ en 2011 sont instaurés. Ces aides sont accordées à des opérateurs liés à Action logement et sous conditions de conventionnement des logements et de destination, principalement, au logement de salariés. Compte tenu des difficultés à mettre en œuvre cet emploi spécifiquement dédié au logement indigne, à compter de 2012, ces aides sont désormais finançables sur l’enveloppe « de droit commun » affectée aux prêts locatifs sociaux. Par ailleurs, à partir de 2013, Action logement oriente les prêts aux travaux sur les logements sociaux sur le financement d’opérations de restructuration lourde, permettant notamment une mise aux normes actuelles des logements ;
 
- des prêts travaux qui permettent de financer des travaux d’amélioration de la performance énergétique, d’amélioration d’accessibilité et d’adaptation, d’amélioration ouvrant droit à une subvention de l’Anah en faveur des propriétaires occupants ou encore tous travaux réalisés dans les copropriétés dégradées. La distribution de ces prêts a largement baissé à partir de 2009 : avant 2009, leur montant annuel était de l’ordre d’1 Md€ par an, en 2009 il était de 250 M€ et depuis 2009, il est de l’ordre de 50 M€ par an.
+• des prêts travaux qui permettent de financer des travaux d’amélioration de la performance énergétique, d’amélioration d’accessibilité et d’adaptation, d’amélioration ouvrant droit à une subvention de l’Anah en faveur des propriétaires occupants ou encore tous travaux réalisés dans les copropriétés dégradées. La distribution de ces prêts a largement baissé à partir de 2009 : avant 2009, leur montant annuel était de l’ordre d’1 Md€ par an, en 2009 il était de 250 M€ et depuis 2009, il est de l’ordre de 50 M€ par an.
 
 ### c) Financement du FNAP
 

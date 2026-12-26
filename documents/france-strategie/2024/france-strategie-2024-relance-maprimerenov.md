@@ -412,19 +412,19 @@ Dans la synthèse du tableau de bord de la planification écologique, publié le
 
 Encadré 1 – Différents concepts de rénovation
 
- Selon la loi « Climat et Résilience », la rénovation énergétique est dite performante lorsque des travaux, qui veillent à assurer des conditions satisfaisantes de renouvellement de l’air, permettent de respecter les conditions suivantes :
+• Selon la loi « Climat et Résilience », la rénovation énergétique est dite performante lorsque des travaux, qui veillent à assurer des conditions satisfaisantes de renouvellement de l’air, permettent de respecter les conditions suivantes :
 
 – l’atteinte de la classe A ou B au sens du diagnostic de performance énergétique1 ;
 
 - l’étude des six postes de travaux de rénovation suivants : l’isolation des murs, l’isolation des planchers bas, l’isolation de la toiture, le remplacement des menuiseries extérieures, la ventilation, la production de chauffage et d’eau chaude sanitaire ainsi que les interfaces associées.
 
- La loi Climat et Résilience introduit également la notion de rénovation énergétique performante globale.
+• La loi Climat et Résilience introduit également la notion de rénovation énergétique performante globale.
 
 Une rénovation énergétique performante est qualifiée de globale lorsqu’elle est réalisée dans un délai maximal de dix-huit mois pour les bâtiments ou parties de bâtiment ne comprenant qu’un seul logement et de vingt-quatre mois pour les autres bâtiments ou parties de bâtiments et que les six postes de travaux (l’isolation des murs, l’isolation des planchers bas, l’isolation de la toiture, le remplacement des menuiseries extérieures, la ventilation, la production de chauffage et d’eau chaude sanitaire ainsi que les interfaces associées) ont été traités.
 
- Le gain énergétique réalisé lors d’une rénovation complète équivalente correspond au gain réalisé lors de la rénovation de l’ensemble d’un bâtiment à un niveau très performant2 selon la stratégie nationale bas carbone.
+• Le gain énergétique réalisé lors d’une rénovation complète équivalente correspond au gain réalisé lors de la rénovation de l’ensemble d’un bâtiment à un niveau très performant2 selon la stratégie nationale bas carbone.
 
- Rénovation globale au sens MaPrimeRénov’ :
+• Rénovation globale au sens MaPrimeRénov’ :
 
 – jusqu’au 31 décembre 2023, réaliser d’importants travaux de rénovation énergétique dans votre logement. Pour cela, vos travaux doivent permettre de réaliser un gain énergétique d’au minimum 35 % pour les ménages modestes et très modestes ou un gain énergétique d’au minimum 55 % pour les ménages à revenus supérieurs et intermédiaires. Le montant de la prime varie en fonction du montant de vos ressources ;
 
@@ -499,11 +499,11 @@ Source : Gouvernement (2023), « MaPrimeRénov’ évolue : les nouveautés en 2
 
 Le plan de relance a alloué une enveloppe de 2 milliards d’euros à MaPrimeRénov’ pour 2021 et 2022, en supplément des dotations annuelles prévues en loi de finance. Au total sur les deux années 2021 et 2022, 4,4 milliards d’euros d’autorisations d’engagement auront été consacrés à MaPrimeRénov’, qui se décomposent en :
 
- 2 milliards d’euros relevant de la mission « Plan de relance » votés en loi de finances
+− 2 milliards d’euros relevant de la mission « Plan de relance » votés en loi de finances
 
 initiales pour 2021. La majorité de ces 2 milliards a été engagée dès 2021 ;
 
- 2,4 milliards d’euros relevant de la mission « Écologie, développement et mobilité
+− 2,4 milliards d’euros relevant de la mission « Écologie, développement et mobilité
 
 durables ». Pour répondre à la demande adressée à MaPrimeRénov’, les autorisations d’engagement de cette mission sont passées de 740 millions d’euros en 20211 à 1,7 milliard d’euros en 20222.
 
@@ -599,7 +599,7 @@ Dans le cadre du projet de loi de finances 2024, afin de soutenir la montée en 
 
 Pour réussir cet objectif, MaPrimeRénov’ sera restructurée à partir de 2024 en deux parcours :
 
- un parcours « accompagné », à destination des ménages souhaitant s’engager dans des travaux de rénovation permettant un gain minimal de deux classes sur leur DPE. Ce parcours cible notamment les passoires thermiques (logements classés F et G au sens du DPE). Ces ménages bénéficieront d’un accompagnement systématique ainsi que de taux de financement et de plafonds de travaux éligibles significativement relevés. Ainsi, pour un ménage aux revenus très modestes, le taux de financement socle sera de 80 % pour une assiette de travaux éligible comprise entre 40 000 et 70 000 € (HT) selon l’ambition du projet. Les taux de financement seront majorés de 10 % pour les passoires thermiques qui atteignent au moins l’étiquette D du DPE après travaux.
+• un parcours « accompagné », à destination des ménages souhaitant s’engager dans des travaux de rénovation permettant un gain minimal de deux classes sur leur DPE. Ce parcours cible notamment les passoires thermiques (logements classés F et G au sens du DPE). Ces ménages bénéficieront d’un accompagnement systématique ainsi que de taux de financement et de plafonds de travaux éligibles significativement relevés. Ainsi, pour un ménage aux revenus très modestes, le taux de financement socle sera de 80 % pour une assiette de travaux éligible comprise entre 40 000 et 70 000 € (HT) selon l’ambition du projet. Les taux de financement seront majorés de 10 % pour les passoires thermiques qui atteignent au moins l’étiquette D du DPE après travaux.
 
 [^1]: 1 Gouvernement (2022), « Aides à la rénovation énergétique des logements en 2023 : des évolutions au premier trimestre afin d’accroître le soutien aux rénovations les plus performantes », communiqué de presse, 22 décembre.
 
@@ -609,7 +609,7 @@ Pour réussir cet objectif, MaPrimeRénov’ sera restructurée à partir de 202
 <!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 23 JANVIER 2024 -->
 
- un parcours sans accompagnement constitué d’aides forfaitaires définies par type de travaux visant à soutenir la décarbonation du chauffage des locaux et de la production d’eau chaude sanitaire dans les logements, à destination des ménages dont le bâti a déjà une performance énergétique suffisante (les ménages auront l’obligation de fournir un DPE à l’entrée du parcours).
+• un parcours sans accompagnement constitué d’aides forfaitaires définies par type de travaux visant à soutenir la décarbonation du chauffage des locaux et de la production d’eau chaude sanitaire dans les logements, à destination des ménages dont le bâti a déjà une performance énergétique suffisante (les ménages auront l’obligation de fournir un DPE à l’entrée du parcours).
 
 <!-- tableau id=p023-t225 pages=23 -->
 Tableau 3 – Évolution des primes de MaPrimeRénov’
@@ -718,45 +718,45 @@ MaPrimeRénov’ jaune1, avec des financements plus élevés et toujours un acco
 
 Concrètement, voici ce que permet MaPrimeRénov’ Sérénité :
 
- une aide à la rénovation globale : 50 % pour les ménages très modestes et 35 % pour
+− une aide à la rénovation globale : 50 % pour les ménages très modestes et 35 % pour
 
 les ménages modestes du montant des travaux hors taxes, plafonnés à 35 000 euros ;
 
- un gain énergétique minimum de 35 % (attesté par une évaluation énergétique en
+− un gain énergétique minimum de 35 % (attesté par une évaluation énergétique en
 
 amont) ;
 
- un accompagnement technique, financier et social obligatoire par un Accompagnateur
+− un accompagnement technique, financier et social obligatoire par un Accompagnateur
 
 Rénov’ ;
 
- un bonus « Sortie de passoire thermique » de 1 500 euros (si le logement passe d’une
+− un bonus « Sortie de passoire thermique » de 1 500 euros (si le logement passe d’une
 
 étiquette énergétique F ou G à E ou mieux après les travaux) et un bonus « bâtiment basse consommation » de 1 500 euros (si le logement obtient une étiquette énergétique A ou B après les travaux) cumulables, ainsi qu’une bonification « Coup de pouce Chauffage » pour le remplacement du chauffage, qui peut aller jusqu’à 4 000 euros en fonction du type de chauffage installé ;
 
- à partir du 1er juillet 2022, la possibilité de bénéficier des primes CEE ou, pour les
+− à partir du 1er juillet 2022, la possibilité de bénéficier des primes CEE ou, pour les
 
 travaux les plus ambitieux permettant un gain énergétique d’au moins 55 %, de la prime « Coup de pouce rénovation performante » ;
 
- des travaux plus efficaces pour réduire significativement la consommation énergétique
+− des travaux plus efficaces pour réduire significativement la consommation énergétique
 
 et les émissions de gaz à effet de serre du logement.
 
 Les conditions d’éligibilité sont les suivantes :
 
- le ménage ne doit pas avoir contracté un prêt à taux zéro (PTZ) dans les cinq années
+− le ménage ne doit pas avoir contracté un prêt à taux zéro (PTZ) dans les cinq années
 
 précédant la demande de prime ;
 
- l’ancienneté du logement à rénover doit être de quinze ans minimum2 à la date
+− l’ancienneté du logement à rénover doit être de quinze ans minimum2 à la date
 
 d’acceptation de la demande d’aide financière ;
 
- le logement doit être la résidence principale du ménage propriétaire (il faut l’occuper
+− le logement doit être la résidence principale du ménage propriétaire (il faut l’occuper
 
 au moins huit mois par an) ;
 
- le ménage propriétaire doit vivre dans le logement pendant encore au moins trois ans
+− le ménage propriétaire doit vivre dans le logement pendant encore au moins trois ans
 
 à compter de la date d’acceptation de la demande d’aide.
 
@@ -796,13 +796,13 @@ Le cumul avec le CEE est possible sauf pour les copropriétés fragiles, c’est
 
 Les conditions pour bénéficier de MaPrimeRénov’ Copropriétés sont les suivantes :
 
- la copropriété doit avoir au moins 75 % de résidences principales (ou de tantièmes
+− la copropriété doit avoir au moins 75 % de résidences principales (ou de tantièmes
 
 d’habitation principale) et avoir été construite il y a plus de quinze ans ;
 
- la copropriété doit être immatriculée au registre national des copropriétés ;
+− la copropriété doit être immatriculée au registre national des copropriétés ;
 
- les travaux doivent permettre un gain énergétique d’au moins 35 %, et être réalisés
+− les travaux doivent permettre un gain énergétique d’au moins 35 %, et être réalisés
 
 par un professionnel qualifié RGE et avec une assistance à maîtrise d’ouvrage (AMO).
 
@@ -1672,9 +1672,9 @@ Cette section analyse les rénovations énergétiques globales aidées par les d
 
 La réduction de la consommation énergétique passe en priorité par la réduction du nombre de passoires thermiques1 qui représentent un enjeu à double titre :
 
- un enjeu environnemental : ce sont des logements qui consomment plus d’énergie que la moyenne pour un confort thermique limité2. La consommation des passoires thermiques dépasse ainsi les 330 kWh/m2 par an et leurs émissions de gaz à effet de serre sont supérieures à 70 kgCO2eq/m² par an3 ;
+• un enjeu environnemental : ce sont des logements qui consomment plus d’énergie que la moyenne pour un confort thermique limité2. La consommation des passoires thermiques dépasse ainsi les 330 kWh/m2 par an et leurs émissions de gaz à effet de serre sont supérieures à 70 kgCO2eq/m² par an3 ;
 
- un enjeu social : il s’agit de lutter contre la précarité énergétique4 et de permettre à l’ensemble des ménages de vivre dans des logements sains en réduisant la facture énergétique des ménages les plus modestes et les conséquences sanitaires.
+• un enjeu social : il s’agit de lutter contre la précarité énergétique4 et de permettre à l’ensemble des ménages de vivre dans des logements sains en réduisant la facture énergétique des ménages les plus modestes et les conséquences sanitaires.
 
 Selon les estimations du SDES sur les données DPE5, la part des passoires thermiques dans le parc de résidences principales est de 15,7 % au 1er janvier 2023, soit 4,8 millions de logements (voir Graphique 8). Ce montant atteint 6,6 millions de logements sur l’ensemble du parc (y compris les résidences secondaires). Par rapport à la précédente estimation au 1er janvier 2022, le nombre de passoires énergétiques est estimé en baisse d’un peu plus de 7 % (5,1 millions de résidences principales au 1er janvier 2022, soit 17,1 %, et 7,1 millions sur l’ensemble du parc, soit 19,5 %).
 
@@ -1846,11 +1846,11 @@ Cette analyse a pour objet d’évaluer la performance des rénovations globales
 
 Sous la marque MPR, trois dispositifs permettent de financer des rénovations globales :
 
- MaPrimeRénov’ « classique » via le forfait « rénovation globale » destiné aux
+− MaPrimeRénov’ « classique » via le forfait « rénovation globale » destiné aux
 
 ménages supérieurs et intermédiaires ;
 
- MaPrimeRénov’ Sérénité aide à financer des travaux centrés sur les rénovations
+− MaPrimeRénov’ Sérénité aide à financer des travaux centrés sur les rénovations
 
 globales conduisant à des gains énergétiques substantiels pour des ménages modestes ou très modestes. MPR Sérénité prend en charge une partie du volet « Loc’Avantages2 » destiné à financer l’amélioration de la performance énergétique des travaux lourds réalisés par les propriétaires bailleurs avant la mise en location au profit de ménages et très modestes ;
 
@@ -1862,7 +1862,7 @@ globales conduisant à des gains énergétiques substantiels pour des ménages m
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 66 JANVIER 2024 -->
 
- MaPrimeRénov’ Copropriétés subventionne des travaux de rénovation énergétique
+− MaPrimeRénov’ Copropriétés subventionne des travaux de rénovation énergétique
 
 dans les parties communes ou des travaux d’intérêt collectif sur des parties privatives.
 
@@ -1980,9 +1980,9 @@ L’installation d’une pompe à chaleur air-eau représente 34 % des gains mai
 
 Les combinaisons de gestes avec le gain moyen le plus élevé sont :
 
- l’isolation de la toiture en pente, l’installation d’une poêle à granulés et d’une pompe à chaleur air-eau et une ventilation double flux, gratifié d’un bonus « Bâtiment basse consommation » et d’un bonus « Sortie de passoire énergétique » ;
+− l’isolation de la toiture en pente, l’installation d’une poêle à granulés et d’une pompe à chaleur air-eau et une ventilation double flux, gratifié d’un bonus « Bâtiment basse consommation » et d’un bonus « Sortie de passoire énergétique » ;
 
- l’installation d’un chauffe-eau thermodynamique et d’une pompe à chaleur avec une isolation des murs par l’extérieur accompagnés d’un audit énergétique et gratifiés d’un bonus « Bâtiment basse consommation » et d’un bonus « Sortie de passoire énergétique ».
+− l’installation d’un chauffe-eau thermodynamique et d’une pompe à chaleur avec une isolation des murs par l’extérieur accompagnés d’un audit énergétique et gratifiés d’un bonus « Bâtiment basse consommation » et d’un bonus « Sortie de passoire énergétique ».
 
 [^1]: 1 En France métropolitaine la consommation énergétique des résidences principales pour toutes énergies confondues est de 445,84 TWh en 2020.
 
@@ -2480,21 +2480,21 @@ Pour cela, la loi n° 2019-1147 du 8 novembre 2019 « Énergie Climat » a pour 
 
 Résilience pour l’interdiction des logements non décents au sens de la performance énergétique est le suivant :
 
- 2021-2022 : logements dépassant le seuil de 450 kWh/m2/an en énergie finale (considérés comme non décents) ;
+− 2021-2022 : logements dépassant le seuil de 450 kWh/m2/an en énergie finale (considérés comme non décents) ;
 
- 2023-2024 : logements de classe G ;
+− 2023-2024 : logements de classe G ;
 
- 2025-2027 : logements de classe F ;
+− 2025-2027 : logements de classe F ;
 
- 2028-2033 : logements de classe E. En moyenne, sur la période 2021-2034, 200 000 logements supplémentaires1 devraient sortir chaque année de « l’indécence énergétique »2 regroupant les classes E à G.
+− 2028-2033 : logements de classe E. En moyenne, sur la période 2021-2034, 200 000 logements supplémentaires1 devraient sortir chaque année de « l’indécence énergétique »2 regroupant les classes E à G.
 
 #### 2. Le DPE : définition et réforme
 
 Le diagnostic de performance énergétique (DPE) précise la performance énergétique d’un logement ou d’un bâtiment, en évaluant sa consommation d’énergie et son impact en termes d’émissions de gaz à effet de serre. Les modalités de calcul du DPE ont été modifiées en juillet et en octobre 2021. La lecture du DPE est facilitée par deux étiquettes à 7 classes de A à G (A correspondant à la meilleure performance, G à la plus mauvaise) :
 
- l’étiquette énergie, pour connaître la consommation d’énergie primaire ;
+− l’étiquette énergie, pour connaître la consommation d’énergie primaire ;
 
- l’étiquette climat, pour connaître la quantité de gaz à effet de serre émise.
+− l’étiquette climat, pour connaître la quantité de gaz à effet de serre émise.
 
 L’étiquette énergétique (A, B, C, D, E, F et G) est désormais calculée en fonction de deux facteurs : l’énergie primaire et les émissions de gaz à effet de serre. Les seuils de chaque classe énergétique sont donc des « doubles seuils », un logement étant classé selon sa plus mauvaise performance, en énergie primaire ou en gaz à effet de serre.
 
@@ -2510,13 +2510,13 @@ Le nouveau DPE, valable dix ans, décrit le bâtiment ou le logement (surface, o
 
 En effet, par rapport à l’ancien, le nouveau DPE prend en compte de nouvelles, données pour établir le diagnostic :
 
- la zone climatique et l’altitude du bien ;
+− la zone climatique et l’altitude du bien ;
 
- l’éclairage et les auxiliaires (chauffage, refroidissement, eau chaude sanitaire et ventilation), en plus des trois critères habituels (chauffage, production d’eau chaude sanitaire et refroidissement) ;
+− l’éclairage et les auxiliaires (chauffage, refroidissement, eau chaude sanitaire et ventilation), en plus des trois critères habituels (chauffage, production d’eau chaude sanitaire et refroidissement) ;
 
- la capacité du bâtiment à assurer un confort thermique en période estivale ;
+− la capacité du bâtiment à assurer un confort thermique en période estivale ;
 
- la quantité d’émissionss de gaz à effet de serre.
+− la quantité d’émissionss de gaz à effet de serre.
 
 #### 3. Revenu fiscal de référence de MaPrimeRénov’
 

@@ -107,7 +107,7 @@ La contradiction implique que toutes les constatations et appréciations faites 
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -121,7 +121,7 @@ Des questionnaires ont été envoyés à la direction générale de l’énergie
 
 à l’Agence de services et de paiement (ASP) et des réunions ont été tenues avec, outre ces deux dernières, le service du contrôle budgétaire et comptable ministériel du ministère de la transition écologique, la direction générale de la cohésion sociale (DGCS), la direction du budget, la direction générale du trésor, la direction générale des finances publiques (DGFip), le Commissariat général au développement durable (CGDD), le médiateur national de l’énergie, l’Agence de l’environnement et de la maîtrise de l’énergie (Ademe), l’Office national de la précarité énergétique (ONPE), l’Agence nationale pour l'information sur le logement (ANIL), le Secours catholique, l’Union nationale des centres communaux d’action sociale (UNCASS), la Fondation Abbé Pierre, EDF et M. Arnaud (professeur associé de sciences politiques).
 
-
+⁂
 
 Le projet de rapport a été délibéré, le 14 janvier 2022 par la deuxième chambre présidée par Mme Podeur, présidente de chambre, et composée de MM. Albertini, Levionnois, Allain, Tricaud, Mme de Coincy, conseillers maîtres, M. Collin, conseiller maître en service extraordinaire, de M. Guéroult, conseiller maître, M. de Mombynes, conseiller référendaire, et Mme Brillaud-Claveranne, conseillère référendaire en service extraordinaire, en qualité de rapporteurs ainsi que de M. Ory-Lavollée, conseiller maître, en tant que contre-rapporteur.
 
@@ -1679,7 +1679,7 @@ Enfin, le fait d’avoir renoncé à faire du chèque énergie une contrepartie 
 
 Si le législateur souhaitait aller au-delà d’une évolution paramétrique du chèque énergie et renforcer sa cohérence, il pourrait notamment choisir entre les trois scénarios suivants :
 
- soit prendre acte de sa dimension essentiellement sociale et rendre cette aide libre d’emploi par les ménages, ce qui poserait alors la question du rattachement ministériel de ce dispositif dont les crédits pourraient être transférés au ministère des solidarités et de la santé ;  soit, afin de restaurer une plus grande cohérence entre ce dispositif et les objectifs climatiques, accompagner le maintien du dispositif actuel d’une reprise de l’augmentation de la taxation carbone, le montant des chèques attribués aux bénéficiaires pouvant ensuite augmenter au fur et à mesure de la progression du coût du carbone ; ou a minima, recentrer son utilisation sur les énergies domestiques les moins carbonées ;  soit le recentrer sur son objectif initial, la lutte contre la précarité énergétique ; ciblée sur les seuls ménages en situation de précarité énergétique, l’aide pourrait en contrepartie être augmentée, son effet sur la réduction de la précarité étant alors accru.
+• soit prendre acte de sa dimension essentiellement sociale et rendre cette aide libre d’emploi par les ménages, ce qui poserait alors la question du rattachement ministériel de ce dispositif dont les crédits pourraient être transférés au ministère des solidarités et de la santé ; • soit, afin de restaurer une plus grande cohérence entre ce dispositif et les objectifs climatiques, accompagner le maintien du dispositif actuel d’une reprise de l’augmentation de la taxation carbone, le montant des chèques attribués aux bénéficiaires pouvant ensuite augmenter au fur et à mesure de la progression du coût du carbone ; ou a minima, recentrer son utilisation sur les énergies domestiques les moins carbonées ; • soit le recentrer sur son objectif initial, la lutte contre la précarité énergétique ; ciblée sur les seuls ménages en situation de précarité énergétique, l’aide pourrait en contrepartie être augmentée, son effet sur la réduction de la précarité étant alors accru.
 
 <!-- p. 77 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
@@ -2326,7 +2326,7 @@ La lettre de mission du 13 janvier 2013 de la ministre de l’écologie Mme Delp
 
 Des solutions immédiates peuvent maximiser le nombre de bénéficiaires dès cet hiver et améliorer les points faibles du dispositif :
 
- simplifier les modalités de calcul de l’aide et relever significativement le montant des tarifs sociaux, en proposant leur doublement et leur forfaitisation ;  enrichir les données transmises sur les bénéficiaires pour améliorer l’automatisation (exemple : utilisation de données de contact cryptées tels le téléphone ou le courriel) ;  mettre en œuvre des solutions palliatives transitoires pour disposer dès la rentrée 2013 des fichiers de nouveaux bénéficiaires, en acceptant que ces fichiers ne soient pas totalement stabilisés ;  simplifier et rendre plus attrayant le formulaire envoyé aux bénéficiaires non reconnus pour
+• simplifier les modalités de calcul de l’aide et relever significativement le montant des tarifs sociaux, en proposant leur doublement et leur forfaitisation ; • enrichir les données transmises sur les bénéficiaires pour améliorer l’automatisation (exemple : utilisation de données de contact cryptées tels le téléphone ou le courriel) ; • mettre en œuvre des solutions palliatives transitoires pour disposer dès la rentrée 2013 des fichiers de nouveaux bénéficiaires, en acceptant que ces fichiers ne soient pas totalement stabilisés ; • simplifier et rendre plus attrayant le formulaire envoyé aux bénéficiaires non reconnus pour
 
 qu’ils soient plus nombreux à le retourner ;
 
@@ -2334,15 +2334,15 @@ qu’ils soient plus nombreux à le retourner ;
 <!-- entete-page: 112 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
- faire connaître les tarifs sociaux de façon neutre et concertée (ex : campagnes de
+• faire connaître les tarifs sociaux de façon neutre et concertée (ex : campagnes de
 
 communication commune).
 
 Des évolutions en profondeur sont à initier dès à présent pour mettre en place un véritable bouclier énergétique :
 
- compléter les tarifs sociaux avec un « chèque énergie » et étendre le chèque énergie à toutes les énergies, quel que soit le mode de chauffage ;  simplifier diverses dispositions législatives et réglementaires telles le financement direct des FSL (Fonds de solidarité pour le logement) par la CSPE (contribution au service public de l’électricité) ou encore la révision des règles de détermination de la composition familiale ;  mettre en place une gouvernance et une transparence exemplaires, en cohérence avec la notion de service public ;  tester un circuit de rattrapage de proximité pour les ayants droit non bénéficiaires (exemple
+• compléter les tarifs sociaux avec un « chèque énergie » et étendre le chèque énergie à toutes les énergies, quel que soit le mode de chauffage ; • simplifier diverses dispositions législatives et réglementaires telles le financement direct des FSL (Fonds de solidarité pour le logement) par la CSPE (contribution au service public de l’électricité) ou encore la révision des règles de détermination de la composition familiale ; • mettre en place une gouvernance et une transparence exemplaires, en cohérence avec la notion de service public ; • tester un circuit de rattrapage de proximité pour les ayants droit non bénéficiaires (exemple
 
-: s’appuyer sur les CCAS, centre communal d’action sociale) ;  mieux accompagner les bénéficiaires, en particulier pour l’amélioration thermique de leur
+: s’appuyer sur les CCAS, centre communal d’action sociale) ; • mieux accompagner les bénéficiaires, en particulier pour l’amélioration thermique de leur
 
 logement et, plus globalement, pour lutter contre toutes les formes de précarité énergétique.
 

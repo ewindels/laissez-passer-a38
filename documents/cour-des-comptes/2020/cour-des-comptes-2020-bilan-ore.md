@@ -29,7 +29,7 @@ errata: []
 
 ##### Février 2020
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants - février 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -97,7 +97,7 @@ errata: []
   - ANNEXES — p. 119
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 5 -->
 <!-- pied-page: Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants - février 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -116,7 +116,7 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Leur rapport d’instruction, comme leurs projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une chambre ou une autre formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles. Il en va de même pour les projets de rapports publics.
 
-
+⁂
 
 La Cour des comptes a été saisie par le président de l’Assemblée nationale, par lettre du 31 octobre 2018, en application de l’article L. 132-6 du code des juridictions financières et au titre de l’article 22 de la loi constitutionnelle n° 2008-724 du 23 juillet 2008 de modernisation des institutions de la Vème République créant l’article 47-2 de la constitution du 4 octobre 1958, d’une demande d’enquête du Comité d’évaluation et de contrôle (CEC) des politiques publiques portant sur « un premier bilan du dispositif d’accès à l’enseignement supérieur dans le cadre de la loi ORE ». Cette demande a été acceptée par le Premier président le 23 novembre 2018. Ce dernier, par une lettre datée du 24 janvier 2019, a précisé les modalités d’organisation des travaux demandés à la Cour (cf. Annexe n°1).
 
@@ -2491,11 +2491,11 @@ L’existence d’un corps spécifique en charge de l’orientation des élèves
 
 Après les débat au cours des années 1960 autour de la création d’une spécialité de « professeurs conseillers », il est finalement retenu de créer un métier spécifique de conseiller en orientation par le décret du 7 juillet 1971 créant les Centres d’Information et d’Orientation » et le décret de 1972 créant le corps des conseillers d’orientation. Le décret n° 91-290 du 20 mars 1991 reconnait le titre de psychologue aux conseillers d’orientations, rebaptisés conseillers d’orientation-psychologues (CO-P), et dispose qu’ils doivent être titulaires d’un diplôme de psychologie. Enfin, le décret du 1er février 2017 rassemble les psychologues scolaires du premier degré et les conseillers d’orientation psychologues du second degré au sein du corps unique de psychologue de l’éducation nationale (PSY EN), valorisant ainsi la composante psychologique de leur métier, et décline le corps en deux spécialités :
 
-les psychologues de la spécialité Éducation, Développement et Apprentissages (EDA)
+•les psychologues de la spécialité Éducation, Développement et Apprentissages (EDA)
 
 exercent leurs fonctions dans les écoles maternelle et élémentaires, au sein d'un RASED ;
 
- les psychologues de la spécialité Éducation, Développement et conseil en Orientation
+• les psychologues de la spécialité Éducation, Développement et conseil en Orientation
 
 scolaire et professionnelle (EDO) exercent leurs fonctions dans les CIO où ils sont affectés ainsi que dans les établissements d’enseignement du second degré relevant du secteur du CIO.
 
@@ -2565,15 +2565,15 @@ Toutefois, alors que l’heure d’accompagnement personnalisé était inscrite 
 
 ###### Liste des rapports récents consacrés à la politique d’orientation
 
-Haut conseil de l’évaluation scolaire, L'évaluation de l'orientation à la fin du collège et au
+•Haut conseil de l’évaluation scolaire, L'évaluation de l'orientation à la fin du collège et au
 
 lycée - Rêves et réalités de l'orientation, 2004.
 
-Renforcer l'orientation active - Pour une transition réussie du lycée vers l'enseignement
+•Renforcer l'orientation active - Pour une transition réussie du lycée vers l'enseignement
 
 supérieur, Délégation interministérielle à l’orientation, Juillet 2009.
 
-Cour des comptes, L'éducation nationale face à l'objectif de la réussite de tous les élèves,
+•Cour des comptes, L'éducation nationale face à l'objectif de la réussite de tous les élèves,
 
 mai 2010.
 
@@ -2583,27 +2583,27 @@ mai 2010.
 <!-- entete-page: ANNEXES 135 -->
 <!-- pied-page: Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants - février 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
- IGEN, Analyse de l'orientation et des poursuites d'études des lycéens à partir de la
+• IGEN, Analyse de l'orientation et des poursuites d'études des lycéens à partir de la
 
 procédure admission post bac, octobre 2012.
 
-Cour des comptes, L'orientation à la fin du collège : la diversité des destins scolaires selon
+•Cour des comptes, L'orientation à la fin du collège : la diversité des destins scolaires selon
 
 les académies, décembre 2012.
 
-Rapport n° 2015-63 de la mission d'expérimentation du parcours individuel d'information,
+•Rapport n° 2015-63 de la mission d'expérimentation du parcours individuel d'information,
 
 d'orientation et de découverte du monde économique et professionnel, IGEN, juillet 2015.
 
-Sénat, juillet 2016, Rapport d'information de M. Guy-Dominique KENNEL, fait au nom de
+•Sénat, juillet 2016, Rapport d'information de M. Guy-Dominique KENNEL, fait au nom de
 
 la commission de la culture, de l'éducation et de la communication.
 
-Daniel Filâtre, Réformer le premier cycle de l’enseignement supérieur et améliorer la réussite
+•Daniel Filâtre, Réformer le premier cycle de l’enseignement supérieur et améliorer la réussite
 
 des étudiants, octobre 2017.
 
-Pascal Charvet, Michel Lugnier, Didier Lacroix, Refonder l'orientation : un enjeu État-
+•Pascal Charvet, Michel Lugnier, Didier Lacroix, Refonder l'orientation : un enjeu État-
 
 région, juin 2019.
 
@@ -2677,11 +2677,11 @@ Sonder les professeurs principaux est apparu comme un enjeu essentiel car le lé
 
 La finalité de ce sondage, opéré directement par le Cour, est double :
 
-Pour un même ensemble de questions, être en capacité de mettre en regard les réponses des
+•Pour un même ensemble de questions, être en capacité de mettre en regard les réponses des
 
 « élèves-usagers » aux réponses de leurs professeurs en classe de terminale ;
 
-Tenter d’objectiver des éléments qui sont peu ou pas suivis par la DGESCO du MENJ :
+•Tenter d’objectiver des éléments qui sont peu ou pas suivis par la DGESCO du MENJ :
 
 - Les éléments incitatifs (primes, indemnités, heures supplémentaires, etc.) et le temps effectif consacré à l’orientation des élèves par les professeurs ;
 
@@ -3056,7 +3056,7 @@ Tableau n° 18 : synthèse des risques identifiés dans le cadre de l’audit de
 
 Source : Audit CAST et Bearing Point pour la Cour des comptes. Les notes sont données sur une échelle de 1 à 4. 1 correspond à un risque maximal et 4 à un risque minimal.
 
-
+⁂
 
 ###### AUDIT DE LA SÉCURITÉ DU SYSTÈME D’INFORMATION PAR LA COUR
 

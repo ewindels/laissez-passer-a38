@@ -121,7 +121,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Le présent rapport porte sur la mission de lutte contre la fraude fiscale confiée à la direction générale des finances publiques, sur le fondement des articles L. 111-2 et L. 111-3 du code des juridictions financières. Il est rendu public en vertu des dispositions de l’article L. 143-6 du même code.
 
@@ -135,13 +135,13 @@ Ces enquêtes ont porté sur la détection de la fraude fiscale des particuliers
 
 rapport public thématique d’origine citoyenne qui comprenait le contrôle de la direction nationale des vérifications des situations fiscales (DNVSF), chargée du contrôle fiscal des particuliers les plus médiatiques ou fortunés, la direction nationale des enquêtes fiscales (Dnef), chargée de la détection des schémas de fraude les plus sophistiqués, la direction des vérifications nationales et internationales (DVNI) chargée du contrôle des grandes entreprises, et la direction régionale des finances publiques de Bourgogne-Franche-Comté et les directions départementales des finances publiques (DDFiP) du Doubs et de la Nièvre. Ces trois dernières enquêtes ont été publiées sous la forme d’observations définitives.
 
-
+⁂
 
 Le projet de rapport a été préparé, puis délibéré le 23 octobre 2025, par la première chambre, présidée par Mme Camby, présidente de chambre, et composée de Mmes Baccache-Beauvallet, Lignot-Leloup et Rabault, conseillères maîtres, et MM. Blondy, Boudy, Gobelet, Marquet, Soubeyran, Vareille et von Lennep, conseillers maîtres, ainsi que, en tant que rapporteurs, Mme Ferreira-Daniel, conseillère référendaire en service extraordinaire, et M. Basset, conseiller référendaire en service extraordinaire, et, en tant que contre-rapporteur, M. Emmanuel Giannesini, conseiller maître.
 
 M. Moscovici, Premier président, M. Hayez, rapporteur général, Mme Camby, M. Meddah, Mme Mercereau, M. Lejeune, M. Cazé, présidentes et présidents de chambre de la Cour, M. Oseredczuk, président de section, représentant Mme Thibault, présidente de la 5ème chambre, M. Savy, président de section, représentant M Bertucci, président de la 7ème chambre, M. Albertini, M. Roux, Mme Mouysset, Mme Daussin-Charpantier, et Mme Daam, présidentes et présidents de chambre régionale des comptes et Mme Hamayon, Procureure générale, entendu en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -224,7 +224,7 @@ Les systèmes d’information du ministère de la justice ne permettent pas de s
 
 Une des raisons de ce paradoxe est probablement celle des moyens de l’autorité judiciaire pour traiter les dossiers, reflet d’une politique pénale générale dans laquelle la lutte contre la fraude fiscale n’est la priorité que de quelques structures spécialisées. Compte tenu des délais d’instruction et de jugement des juridictions pénales, il est cependant prématuré de tirer des conclusions définitives de l’aménagement du « verrou de Bercy ». Un bilan plus complet des effets de cette réforme devra être mené à bien afin d’identifier précisément les raisons qui ont conduit à ce que la hausse du nombre de dossiers transmis à l’autorité judiciaire s’accompagne d’une réponse pénale moins répressive, à rebours de l’intention du législateur.
 
-
+⁂
 
 Au terme du présent travail de synthèse, qui succède à plusieurs communications de la Cour sur différents aspects de la fraude et du contrôle fiscal, il n’est toujours pas possible, pas plus qu’il ne l’était en 2019 dans la dernière publication de la juridiction sur le sujet, de répondre de manière univoque à la question de l’efficacité de la lutte contre la fraude fiscale.
 
@@ -1604,7 +1604,7 @@ Au terme du présent travail de synthèse, présenté à la suite de plusieurs c
 
 Comme la Cour l’a déjà exprimé, il est indispensable au regard de ces constats que l’administration fiscale engage plus résolument les travaux d’évaluation de nature à démontrer rigoureusement la pertinence et l’efficacité de ses choix stratégiques. Au-delà de cet impératif de pilotage et d’évaluation, chiffrer l’écart fiscal et sortir du flou quant à la réalité du montant de la fraude commise, détectée et réprimée constituent aussi une voie de consolidation du débat public sur l’impôt et sa juste répartition entre les contribuables.
 
-
+⁂
 
 Au terme de ce travail de synthèse, tout en rappelant les 25 recommandations qu’elle a déjà exprimées dans ses quatre rapports sur la détection de la fraude fiscale des particuliers, la direction nationale des enquêtes fiscales (Dnef), les directions régionale et départementale des finances publiques de Bourgogne-Franche-Comté et la direction nationale des vérifications internationales (DVNI) (cf. annexe n° 1), la Cour formule les quatre recommandations suivantes :
 

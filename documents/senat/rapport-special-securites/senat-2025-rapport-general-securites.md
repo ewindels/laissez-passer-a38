@@ -215,7 +215,7 @@ Si les effectifs n’étaient pas augmentés par le Gouvernement par amendement 
 
 Si tant les crédits de la police nationale que ceux de la gendarmerie sont orientés à la hausse, il existe des différences sensibles dans la nature de ces augmentations. À l’inverse de l’année dernière, la gendarmerie voit ses crédits hors dépenses de personnel progresser de manière dynamique (+ 235 millions d’euros en AE, soit + 11,1 %, et + 438 millions d’euros en CP, soit + 29,5 %), tandis que ceux de la police nationale évoluent peu (- 20 millions d’euros en AE, soit - 0,9 %, et + 34 millions d’euros en CP, soit + 2,0 %).
 
-##  Le budget de la police nationale pour 2025
+## ➢ Le budget de la police nationale pour 2025
 
 La hausse des crédits de la police est en effet largement concentrée sur les dépenses de personnel (+ 403 millions d’euros en AE/CP, soit + 3,6 %), contrairement à la gendarmerie nationale (+ 100 millions d’euros en AE/CP, soit + 1,1 %). La progression importante des crédits de « titre 2 » de la police nationale résulte toutefois principalement du CAS « Pensions », notamment en raison d’une hausse du taux de contribution applicable à compter de 2025.
 
@@ -228,7 +228,7 @@ Le niveau des crédits d’investissement en AE constitue ainsi pour la police u
 <!-- p. 11 -->
 <!-- entete-page: - 11 - -->
 
-##  Le budget de la gendarmerie nationale pour 2025
+## ➢ Le budget de la gendarmerie nationale pour 2025
 
 Pour la gendarmerie, le budget vise à permettre une relance des dépenses hors personnel, en faveur de l’investissement et du fonctionnement, face à des besoins très importants.
 

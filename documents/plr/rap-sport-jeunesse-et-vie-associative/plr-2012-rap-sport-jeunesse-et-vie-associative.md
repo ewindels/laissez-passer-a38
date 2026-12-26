@@ -1033,11 +1033,11 @@ En 2012, le volume d’activité correspondant aux secteurs prioritaires est com
 
 - Les formations relatives à des secteurs en tension :
 
- soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du
+• soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du
 
 ministère pour des raisons réglementaires, techniques et économiques. Le critère d’appréciation retenu est que le nombre de stagiaires inscrits chaque année dans les établissements du ministère dépasse significativement le nombre de diplômes délivrés par an ;
 
- soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est
+• soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est
 
 inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20.
 

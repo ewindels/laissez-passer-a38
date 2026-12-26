@@ -661,16 +661,16 @@ Les prestations familiales versées par la branche Famille peuvent être conditi
 <!-- tableau id=p022-t144 pages=22 -->
 |  | Prestation indépendante des ressources | Prestation modulée suivant les ressources | Prestation sous condition de ressources |
 | --- | --- | --- | --- |
-| Allocations familiales (AF) |  | (1) |  |
-| › Complément familial (CF) |  | (2) |  |
-| ›› Allocation de rentrée scolaire (ARS) |  |  |  |
-| › Allocation de soutien familial (ASF) |  |  |  |
-| › Primes de naissance/adoption |  |  |  |
-| ›› Allocation de base (AB) |  | (2) |  |
-| › Complément de libre choix d'activité (CLCA/COLCA) |  |  |  |
-| › Complément de libre choix du mode de garde (CMG) |  |  |  |
-| › Allocation d’éducation de l’enfant handicapé (AEEH) |  |  |  |
-| › Allocation journalière de présence parentale (AJPP) |  |  |  |
+| Allocations familiales (AF) |  | ●(1)  |  |
+| › Complément familial (CF) |  | ●(2)  | ●  |
+| ›› Allocation de rentrée scolaire (ARS) |  |  | ●  |
+| › Allocation de soutien familial (ASF) | ●  |  |  |
+| › Primes de naissance/adoption |  |  | ●  |
+| ›› Allocation de base (AB) |  | ●(2)  | ●  |
+| › Complément de libre choix d'activité (CLCA/COLCA) | ●  |  |  |
+| › Complément de libre choix du mode de garde (CMG) |  | ●  |  |
+| › Allocation d’éducation de l’enfant handicapé (AEEH) | ●  |  |  |
+| › Allocation journalière de présence parentale (AJPP) | ●  |  |  |
 <!-- /tableau -->
 
 (1) Les AF sont modulées en fonction des ressources depuis le 1er juillet 2015. Elles étaient auparavant universelles, hormis en 1998 où elles ont été versées sous condition de ressources. (2) Le CF et l'AB de la PAJE sont modulés en fonction des ressources depuis le 1er avril 2014. Ils étaient auparavant seulement sous condition de ressources.

@@ -2982,25 +2982,25 @@ Une provision de 4,3 Md€ avait été intégrée dans l’ONDAM 2021 afin de co
 
 Ces dépenses sont regroupées dans le graphique 1 et font suite à un montant équivalent (18,3 Md€) de surcoûts bruts en 2020. Elles se décomposent comme suit :
 
- 4,3 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 3,0 Md€ pour l’achat de vaccins et au titre de l’organisation de la campagne de vaccination (matériels, logistique) et 1,3 Md€ de dépenses supplémentaires en lien avec la Covid (traitements Covid, tests, autres dépenses, etc.).
+• 4,3 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 3,0 Md€ pour l’achat de vaccins et au titre de l’organisation de la campagne de vaccination (matériels, logistique) et 1,3 Md€ de dépenses supplémentaires en lien avec la Covid (traitements Covid, tests, autres dépenses, etc.).
 
- 1,7 Md€ au titre de la campagne de vaccination (rémunérations des personnels en établissements de santé, en centre de vaccination ou en cabinet). Au total, sur l’ensemble du territoire français, près de 125 millions de doses ont été injectées, principalement en cabinet, à domicile ou en centre de vaccination.
+• 1,7 Md€ au titre de la campagne de vaccination (rémunérations des personnels en établissements de santé, en centre de vaccination ou en cabinet). Au total, sur l’ensemble du territoire français, près de 125 millions de doses ont été injectées, principalement en cabinet, à domicile ou en centre de vaccination.
 
- 7,1 Md€ au titre des dépenses de dépistage de la covid-19. Environ 160 millions de tests ont été réalisés en ville et à hôpital, dont 85 millions de tests PCR (73 millions en ville, 12 millions à l’hôpital) et 75 millions de tests antigéniques. Plusieurs baisses de prix sont intervenues en 2021, faisant évoluer le prix moyen d’un test PCR de 70€ à 49€ fin 2021 (Cf. fiche 2.3).
+• 7,1 Md€ au titre des dépenses de dépistage de la covid-19. Environ 160 millions de tests ont été réalisés en ville et à hôpital, dont 85 millions de tests PCR (73 millions en ville, 12 millions à l’hôpital) et 75 millions de tests antigéniques. Plusieurs baisses de prix sont intervenues en 2021, faisant évoluer le prix moyen d’un test PCR de 70€ à 49€ fin 2021 (Cf. fiche 2.3).
 
 #### 2.2 • L’ONDAM en 2021, 2022 et 2023
 
- 3,6 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux, dont 2,9 Md€ à destination des établissements de santé pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements et des pertes de recettes. Les établissements médico-sociaux ont quant à eux reçu une dotation de 0,7 Md€ afin de couvrir les surcoûts en lien avec la crise sanitaire (recrutements, achats d’équipements de protection individuelle, compensation de pertes de recettes).
+• 3,6 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux, dont 2,9 Md€ à destination des établissements de santé pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements et des pertes de recettes. Les établissements médico-sociaux ont quant à eux reçu une dotation de 0,7 Md€ afin de couvrir les surcoûts en lien avec la crise sanitaire (recrutements, achats d’équipements de protection individuelle, compensation de pertes de recettes).
 
- 0,9 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie en lien avec la Covid, comprenant les arrêts dérogatoires (personnes infectées, cas contacts, professions libérales) prescrits notamment via le télé-service « déclare.ameli.fr », et les arrêts maladies non dérogatoires prescrits par un médecin en lien avec la Covid.
+• 0,9 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie en lien avec la Covid, comprenant les arrêts dérogatoires (personnes infectées, cas contacts, professions libérales) prescrits notamment via le télé-service « déclare.ameli.fr », et les arrêts maladies non dérogatoires prescrits par un médecin en lien avec la Covid.
 
- 0,4 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger », ainsi que d’autres dépenses de crise (contact tracing, primes étudiants, etc.)
+• 0,4 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger », ainsi que d’autres dépenses de crise (contact tracing, primes étudiants, etc.)
 
 <!-- p. 74 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 74 • Les Comptes de la Sécurité Sociale - septembre 2022 -->
 
- 0,1 Md€ de dépenses au titre de la délivrance des masques. Ces dépenses sont inférieures de 0,6 Md€ à la provision en LFSS pour 2021.
+• 0,1 Md€ de dépenses au titre de la délivrance des masques. Ces dépenses sont inférieures de 0,6 Md€ à la provision en LFSS pour 2021.
 
 ###### Graphique 1 ● Synthèse des surcoûts 2021 liés à la crise sanitaire par sous-objectif
 
@@ -3102,7 +3102,7 @@ Enfin, des dépenses pour 0,2 Md€ ont été intégrées à l’Ondam 2022 afin
 
 La principale source de révision depuis la LFSS 2022 concerne les coûts liés à la crise sanitaire :
 
- 1,2 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France). Cette dotation complémentaire concerne pour un tiers la campagne vaccinale contre la COVID-19 et pour le reste la gestion courante de l’épidémie (via l’achat de traitements, ainsi que l’abondement de fonds de concours).  3,4 Md€ de surcoûts au titre des dépenses de dépistage de la covid-19, en sus de la provision de 1,6 Md€ inscrite dans la LFSS pour 2022. En moyenne, sur les huit premiers mois de l’année 2022, 3,1 millions de tests (se répartissant entre 1,2 millions de tests PCR et 1,9 millions de tests antigéniques) - ont été remboursés par l’assurance maladie chaque semaine avec un pic à plus de 10 millions la première quinzaine de janvier, et un point bas à 0,7 million fin-août 2022. Au total, sur cette période, environ 42 millions de tests PCR et 65 millions de tests antigéniques ont été réalisés en ville et à hôpital (cf. Graphique 5) pour un coût d’environ 4,0 Md€ à date.  1,7 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie. Les dépenses d’IJ maladie en lien avec la Covid déjà engagées à fin juin sont évalué à 1,3 Md€ ;  Une dotation de 230 M€ pour les surcoûts Covid est intégrée au FIR, visant notamment la couverture des dépenses relatives la campagne de vaccination Covid et la stratégie « tester-alerter-protéger » (montant arrêté sur la base des estimations de dépenses au titre du 1er semestre 2022). Tableau 3 ● Synthèse des dépenses exceptionnelles de gestion de la crise sanitaire en 2022
+• 1,2 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France). Cette dotation complémentaire concerne pour un tiers la campagne vaccinale contre la COVID-19 et pour le reste la gestion courante de l’épidémie (via l’achat de traitements, ainsi que l’abondement de fonds de concours). • 3,4 Md€ de surcoûts au titre des dépenses de dépistage de la covid-19, en sus de la provision de 1,6 Md€ inscrite dans la LFSS pour 2022. En moyenne, sur les huit premiers mois de l’année 2022, 3,1 millions de tests (se répartissant entre 1,2 millions de tests PCR et 1,9 millions de tests antigéniques) - ont été remboursés par l’assurance maladie chaque semaine avec un pic à plus de 10 millions la première quinzaine de janvier, et un point bas à 0,7 million fin-août 2022. Au total, sur cette période, environ 42 millions de tests PCR et 65 millions de tests antigéniques ont été réalisés en ville et à hôpital (cf. Graphique 5) pour un coût d’environ 4,0 Md€ à date. • 1,7 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie. Les dépenses d’IJ maladie en lien avec la Covid déjà engagées à fin juin sont évalué à 1,3 Md€ ; • Une dotation de 230 M€ pour les surcoûts Covid est intégrée au FIR, visant notamment la couverture des dépenses relatives la campagne de vaccination Covid et la stratégie « tester-alerter-protéger » (montant arrêté sur la base des estimations de dépenses au titre du 1er semestre 2022). Tableau 3 ● Synthèse des dépenses exceptionnelles de gestion de la crise sanitaire en 2022
 
 <!-- tableau id=p078-t403 pages=78 -->
 | Montants en Md€ | LFSS 2022 Provision ONDAM (1) | Ecart à la LFSS 2022 en CCSS de juillet 2022 (2) | Ecart à la CCSS de juillet 2022 en CCSS de septembre 2022 (3) | Total mesures exceptionnelles (1) + (2) + (3) |
@@ -4166,9 +4166,9 @@ En retraitant les crédits 2019 à périmètre constant 2020, la variation const
 
 L'évolution des dépenses de gestion au cours des exercices depuis 2018 reflète la mise en œuvre des orientations de gestion contractualisées, en particulier :
 
- la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
+• la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
- un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation jusqu’en 2021, le taux d'évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018, 2019, 2020 et 2021.
+• un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation jusqu’en 2021, le taux d'évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018, 2019, 2020 et 2021.
 
 l'encadrement des autres dépenses de fonctionnement courant (à l'exception de celles concourant à la réalisation des projets informatiques), qui ont diminué de 14,3% sur la précédente période conventionnelle. Cette diminution se prolonge sur l’actuelle période conventionnelle, puisqu'en dépit de l'intégration, en 2020, des coûts liés à la gestion des travailleurs indépendants et à la gestion de l'action sociale de la CNAF, ces dépenses sont restées inférieures de près de 9% par rapport à 2017. À périmètre constant 2020, cette diminution est de 27% entre 2017 et 2020.
 
@@ -4176,7 +4176,7 @@ l'encadrement des autres dépenses de fonctionnement courant (à l'exception de 
 
 Le maintien d'un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants, tout en respectant ce cadre financier contraint, nécessitent de renforcer l'efficience des organismes. Les conventions négociées entre l'État et les caisses nationales mobilisent à cet égard des leviers variés :
 
- le renforcement des mutualisations entre organismes, qu'il s'agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF ; mutualisations des capacités d'éditique de la CNAM, de l’ACOSS et de la MSA, à partir de 2021), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d'une logique de mutualisation nationale (ex : création de centres nationaux pour la paie ou le capital décès) ou régionale (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues depuis la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d'autres activités, support ou métier ;
+• le renforcement des mutualisations entre organismes, qu'il s'agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF ; mutualisations des capacités d'éditique de la CNAM, de l’ACOSS et de la MSA, à partir de 2021), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d'une logique de mutualisation nationale (ex : création de centres nationaux pour la paie ou le capital décès) ou régionale (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues depuis la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d'autres activités, support ou métier ;
 
 <!-- p. 105 -->
 <!-- entete-page: 2 • Les dépenses -->
@@ -4265,19 +4265,19 @@ Source : DSS-SD4/A avec données caisses
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 106 • Les Comptes de la Sécurité Sociale - septembre 2022 -->
 
- le développement des outils de régulation de la charge et d'entraide (ex : le service national d'appui à la production à la CNAF et le programme harmonisé d'aide au réseau, à la CNAM) ;
+• le développement des outils de régulation de la charge et d'entraide (ex : le service national d'appui à la production à la CNAF et le programme harmonisé d'aide au réseau, à la CNAM) ;
 
- l'essor du numérique : la dématérialisation accrue des processus de production et de relation à l'usager permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en large partie automatique de la prime d'activité à la CNAF) et une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d'échanges de données ;
+• l'essor du numérique : la dématérialisation accrue des processus de production et de relation à l'usager permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en large partie automatique de la prime d'activité à la CNAF) et une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d'échanges de données ;
 
- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats, notamment avec le réseau des maisons France services, pour assurer l'accessibilité de tous;
+• la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats, notamment avec le réseau des maisons France services, pour assurer l'accessibilité de tous;
 
- la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les URSSAF ;
+• la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les URSSAF ;
 
- l'optimisation des coûts des gestions déléguées, avec la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d'agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l'ensemble des mutuelles d'étudiants puis la suppression depuis le 1er trimestre 2020 des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
+• l'optimisation des coûts des gestions déléguées, avec la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d'agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l'ensemble des mutuelles d'étudiants puis la suppression depuis le 1er trimestre 2020 des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
 
- la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l'acquisition à la source des informations, même si l'éditique et l'affranchissement continuent de représenter l'un des premiers postes des dépenses de fonctionnement, hors personnel ;
+• la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l'acquisition à la source des informations, même si l'éditique et l'affranchissement continuent de représenter l'un des premiers postes des dépenses de fonctionnement, hors personnel ;
 
- la rationalisation des achats, qui constitue également un vecteur d'économies de gestion, avec l'extension de marchés nationaux gérés par l'UCANSS dans de très nombreux domaines (accords-cadres nationaux gérés par la centrale d'achats UCANSS qui concernent notamment les fournitures de bureau, les titres-restaurant, la fourniture et l'acheminement d'électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives a été mutualisée dans le cadre de marchés nationaux. Enfin, dans le cadre du projet CEREUS de mutualisation des capacités d'éditique, un marché commun portant sur l'affranchissement porté par la CNAM a été conclu en 2021 de façon à en réduire le coût unitaire.
+• la rationalisation des achats, qui constitue également un vecteur d'économies de gestion, avec l'extension de marchés nationaux gérés par l'UCANSS dans de très nombreux domaines (accords-cadres nationaux gérés par la centrale d'achats UCANSS qui concernent notamment les fournitures de bureau, les titres-restaurant, la fourniture et l'acheminement d'électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives a été mutualisée dans le cadre de marchés nationaux. Enfin, dans le cadre du projet CEREUS de mutualisation des capacités d'éditique, un marché commun portant sur l'affranchissement porté par la CNAM a été conclu en 2021 de façon à en réduire le coût unitaire.
 
 ###### Une maîtrise des dépenses de personnel
 
@@ -5525,7 +5525,7 @@ Parmi leurs allocataires, les caisses d’allocations familiales (CAF) comptent 
 
 La plupart des prestations étant servies sous conditions de ressources, et les familles nombreuses étant davantage confrontées à la précarité (cf. encadré 1), la proportion de familles nombreuses parmi les foyers allocataires des CAF s’établit à 22% contre 16% dans la population générale (cf. tableau 1).
 
-Encadré 1  Les familles nombreuses sont davantage confrontées à la pauvreté 24% et 43% des enfants vivant dans des familles de respectivement 3 et au moins 4 enfants se situent sous le seuil de pauvreté, contre 15 à 16% pour les enfants vivant dans des familles de 1 à 2 enfants. Le taux d’emploi significativement plus faible pour les mères de familles nombreuses contribue à expliquer ce constat : la part des femmes au foyer, retirées, au moins momentanément, du marché du travail, est plus élevée, surtout parmi les mères de 4 enfants ou plus. Ces dernières sont aussi davantage confrontées au chômage.
+Encadré 1 • Les familles nombreuses sont davantage confrontées à la pauvreté 24% et 43% des enfants vivant dans des familles de respectivement 3 et au moins 4 enfants se situent sous le seuil de pauvreté, contre 15 à 16% pour les enfants vivant dans des familles de 1 à 2 enfants. Le taux d’emploi significativement plus faible pour les mères de familles nombreuses contribue à expliquer ce constat : la part des femmes au foyer, retirées, au moins momentanément, du marché du travail, est plus élevée, surtout parmi les mères de 4 enfants ou plus. Ces dernières sont aussi davantage confrontées au chômage.
 
 Taux de
 
@@ -5551,7 +5551,7 @@ Ensemble 20,7% 11% 7% 9% 0%
 
 Source : Insee Focus n°249
 
-###### Tableau 1  Effectif et part des familles nombreuses parmi les allocataires des CAF et dans la population générale
+###### Tableau 1 • Effectif et part des familles nombreuses parmi les allocataires des CAF et dans la population générale
 
 Allocataires
 
@@ -5590,7 +5590,7 @@ Il est servi en complément des allocations familiales, pour un montant forfaita
 <!-- entete-page: 3 • Eclairages -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2022 • 137 -->
 
-###### Tableau 2  Evolution des montants du CF entre 2014 et 2022 et plafonds applicables en 2022
+###### Tableau 2 • Evolution des montants du CF entre 2014 et 2022 et plafonds applicables en 2022
 
 En % BMAF avant
 
@@ -5635,7 +5635,7 @@ Note de lecture : PI : parents isolés
 
 En 2021, plus de 874 000 familles ont reçu le CF, et 487 000, soit 56%, bénéficient de sa majoration (cf. graphique 1).
 
-###### Graphique 1  Répartition des foyers bénéficiaires du CF et du CF majoré en 2021 selon le nombre d’enfants
+###### Graphique 1 • Répartition des foyers bénéficiaires du CF et du CF majoré en 2021 selon le nombre d’enfants
 
 Source : Cnaf, fascicule des prestations familiales
 
@@ -5649,10 +5649,10 @@ La dépense imputable à la majoration de 50% du CF instaurée dans le cadre du 
 
 Si le complément familial est réservé aux familles nombreuses, pour la quasi-totalité des prestations, la prise en compte de leurs revenus pour la détermination de l’éligibilité aux prestations sociales est également appliquée de façon plus avantageuse que pour les familles avec un ou deux enfants, et dans certains cas, le montant versé à compter de l’enfant de rang 3 est majoré (cf. tableau 3).
 
-###### Tableau 3  Prise en compte du statut de famille nombreuse dans les barèmes de certaines prestations servies par les CAF
+###### Tableau 3 • Prise en compte du statut de famille nombreuse dans les barèmes de certaines prestations servies par les CAF
 
 <!-- tableau id=p137-t246 pages=137 -->
-Tableau 3  Prise en compte du statut de famille nombreuse dans les barèmes de certaines prestations servies par les CAF
+Tableau 3 • Prise en compte du statut de famille nombreuse dans les barèmes de certaines prestations servies par les CAF
 
 |  | RSA | PPA | AF | AB | CF | ARS | CMG |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5669,18 +5669,18 @@ Une pondération plus élevée est appliquée pour les enfants de rang 3 et bén
 
 Les montants des prestations peuvent également être majorés lorsqu’elles sont servies à des familles nombreuses :
 
- C’est ainsi le cas pour le RSA et la prime d’activité, qui sont des prestations différentielles dont les montants forfaitaires retiennent une pondération plus élevée à partir des enfants de rang 3 (0,4 contre 0,3 pour les enfants de rang 2).
+• C’est ainsi le cas pour le RSA et la prime d’activité, qui sont des prestations différentielles dont les montants forfaitaires retiennent une pondération plus élevée à partir des enfants de rang 3 (0,4 contre 0,3 pour les enfants de rang 2).
 
- C’est également le cas pour les allocations familiales, qui sont servies à partir de la naissance d’un deuxième enfant : le montant versé aux familles avec 2 enfants s’établit, depuis juillet 2022 à 140 € pour les AF non modulées, et le supplément par enfant de rangs 3 et suivants s’élève à 179 €.
+• C’est également le cas pour les allocations familiales, qui sont servies à partir de la naissance d’un deuxième enfant : le montant versé aux familles avec 2 enfants s’établit, depuis juillet 2022 à 140 € pour les AF non modulées, et le supplément par enfant de rangs 3 et suivants s’élève à 179 €.
 
 <!-- p. 138 -->
 <!-- entete-page: 3 • Eclairages -->
 <!-- pied-page: 138 • Les Comptes de la Sécurité Sociale - septembre 2022 -->
 
-###### Tableau 4  Prise en compte du statut de famille nombreuse dans les plafonds de ressources conditionnant l’accès aux prestations sociales (barèmes 2022)
+###### Tableau 4 • Prise en compte du statut de famille nombreuse dans les plafonds de ressources conditionnant l’accès aux prestations sociales (barèmes 2022)
 
 <!-- tableau id=p138-t085 pages=138 -->
-Tableau 4  Prise en compte du statut de famille nombreuse dans les plafonds de ressources conditionnant l’accès aux prestations sociales (barèmes 2022)
+Tableau 4 • Prise en compte du statut de famille nombreuse dans les plafonds de ressources conditionnant l’accès aux prestations sociales (barèmes 2022)
 
 | Plafond applicable au foyer selon le nombre Plafond de base d'enfants à charge (PB) foyer 1 enfant 2 enfants 3 enfants 4 enfants | Plafond applicable au foyer selon le nombre Plafond de base d'enfants à charge (PB) foyer 1 enfant 2 enfants 3 enfants 4 enfants | Suppléments par enfants rang 2 rang 3 rang 4 | Suppléments par enfants rang 2 rang 3 rang 4 | Suppléments par enfants rang 2 rang 3 rang 4 |
 | --- | --- | --- | --- | --- |
@@ -5710,13 +5710,13 @@ Tableau 4  Prise en compte du statut de famille nombreuse dans les plafonds d
 
 *Note : Les plafonds des prestations sociales servies par les CAF sont conçus autour d’un plafond de base (PB) et de suppléments par enfant. Cette méthode de construction, présentée dans les instructions ministérielles annuelles fixant les barèmes des prestations, est employée pour toutes les prestations, même si certaines compositions familiales n’y sont pas éligibles : si le CF est réservé aux foyers d’au moins 3 enfants, une pondération spécifique est ainsi retenue pour les enfants de rang 1 et 2. C’est également le cas pour les AF qui ne sont servies qu’à compter de deux enfants à charge.
 
- Le CF est spécifiquement destiné aux familles avec au moins 3 enfants à charge, il est servi par foyer et son montant n’augmente pas avec le nombre d’enfants.
+• Le CF est spécifiquement destiné aux familles avec au moins 3 enfants à charge, il est servi par foyer et son montant n’augmente pas avec le nombre d’enfants.
 
- Les montants des autres prestations familiales ne sont pas modulés selon le rang de l’enfant : l’AB est servie par foyer, le CMG et l’ARS sont servies par enfant, mais leur montant est identique quel que soit leur rang (le montant de l’ARS varie néanmoins selon l’âge des enfants).
+• Les montants des autres prestations familiales ne sont pas modulés selon le rang de l’enfant : l’AB est servie par foyer, le CMG et l’ARS sont servies par enfant, mais leur montant est identique quel que soit leur rang (le montant de l’ARS varie néanmoins selon l’âge des enfants).
 
 Les prestations servies par les CAF ne représentent toutefois que l’un des leviers de la politique familiale à destination des familles nombreuses, qui bénéficient d’autres aides (cf. encadré 2)
 
-Encadré 2  La politique familiale envers les familles nombreuses au-delà des prestations servies par les CAF D’autres prestations de sécurité sociale prennent en compte la situation de famille nombreuse : ainsi, les pensions de retraite des parents ayant eu au moins 3 enfants sont majorées de 10% à ce titre. La plupart des régimes de retraite complémentaires appliquent également une majoration de la pension à compter du troisième enfant. La situation de famille nombreuse est également prise en compte pour le calcul de l’impôt sur le revenu : si les deux premiers enfants à charge donnent droit à une demi-part de quotient familial, chaque enfant, à partir du troisième, donne droit à une part entière.
+Encadré 2 • La politique familiale envers les familles nombreuses au-delà des prestations servies par les CAF D’autres prestations de sécurité sociale prennent en compte la situation de famille nombreuse : ainsi, les pensions de retraite des parents ayant eu au moins 3 enfants sont majorées de 10% à ce titre. La plupart des régimes de retraite complémentaires appliquent également une majoration de la pension à compter du troisième enfant. La situation de famille nombreuse est également prise en compte pour le calcul de l’impôt sur le revenu : si les deux premiers enfants à charge donnent droit à une demi-part de quotient familial, chaque enfant, à partir du troisième, donne droit à une part entière.
 
 #### Les effets redistributifs de la politique familiale envers les familles nombreuses
 
@@ -5731,7 +5731,7 @@ Les familles nombreuses étant plus fréquemment confrontées à des situations 
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2022 • 139 -->
 
 <!-- tableau id=p139-t128 pages=139 -->
-Tableau 5  Part des familles bénéficiaires de prestations sous conditions de ressources parmi les allocataires des CAF, selon la taille de la fratrie
+Tableau 5 • Part des familles bénéficiaires de prestations sous conditions de ressources parmi les allocataires des CAF, selon la taille de la fratrie
 
 |  | 1 ou deux 3 enfants et enfants plus |
 | --- | --- |
@@ -5762,7 +5762,7 @@ A l’inverse, les montants de RSA et de prime d’activité, qui concernent les
 
 .
 
-###### Graphique 2  Montant mensuel en 2022 des prestations sociales pour un couple inactif, biactif, selon la taille de la fratrie
+###### Graphique 2 • Montant mensuel en 2022 des prestations sociales pour un couple inactif, biactif, selon la taille de la fratrie
 
 Source : DSS/EPF/6C
 
@@ -5772,7 +5772,7 @@ Les cas-types représentés correspondent à des couples avec 2 enfants (2E), 3 
 <!-- entete-page: 3 • Eclairages -->
 <!-- pied-page: 140 • Les Comptes de la Sécurité Sociale - septembre 2022 -->
 
-Encadré 3  Le traitement des prestations familiales dans les bases ressources (BR) pour la prime d’activité et le RSA Les « bases ressources » correspondent aux revenus des ménages pris en compte pour la comparaison aux plafonds conditionnant l’accès ou déterminant les montants des prestations. Les ressources prises en compte pour l’attribution des prestations familiales correspondent aux revenus nets catégoriels de l’année N-2 (c’est à dire aux revenus imposables N-2 après déduction de certaines charges et abattements). Les BR des minima sociaux (RSA et prime d’activité) sont plus larges : elles intègrent en effet un forfait logement pour les allocataires des aides au logement et tout ou partie des prestations familiales. Ainsi la majoration pour âge des allocations familiales et la majoration du CF mise en place dans le cadre du plan pauvreté (cf. supra) ne sont pas comptabilisées dans le montant des prestations familiales incluses dans les BR des minima sociaux. La revalorisation de 25% de l’ASF mise en œuvre progressivement entre 2014 et 2018 en est également exclue. Cela sera aussi le cas de l’augmentation de 50% du montant de l’ASF à compter du 1er novembre 2022.
+Encadré 3 • Le traitement des prestations familiales dans les bases ressources (BR) pour la prime d’activité et le RSA Les « bases ressources » correspondent aux revenus des ménages pris en compte pour la comparaison aux plafonds conditionnant l’accès ou déterminant les montants des prestations. Les ressources prises en compte pour l’attribution des prestations familiales correspondent aux revenus nets catégoriels de l’année N-2 (c’est à dire aux revenus imposables N-2 après déduction de certaines charges et abattements). Les BR des minima sociaux (RSA et prime d’activité) sont plus larges : elles intègrent en effet un forfait logement pour les allocataires des aides au logement et tout ou partie des prestations familiales. Ainsi la majoration pour âge des allocations familiales et la majoration du CF mise en place dans le cadre du plan pauvreté (cf. supra) ne sont pas comptabilisées dans le montant des prestations familiales incluses dans les BR des minima sociaux. La revalorisation de 25% de l’ASF mise en œuvre progressivement entre 2014 et 2018 en est également exclue. Cela sera aussi le cas de l’augmentation de 50% du montant de l’ASF à compter du 1er novembre 2022.
 
 #### 3.4 • La prise en compte des familles nombreuses dans les prestations sociales
 
@@ -5782,7 +5782,7 @@ Le fait que les montants en valeur absolue des prestations sociales perçues par
 
 Une évaluation conventionnelle du rôle des prestations sociales dans la correction des inégalités entre familles selon le nombre de leurs enfants peut être proposée sur la base des indicateurs de niveau de vie, qui permettent de comparer entre elles des familles plus ou moins nombreuses. Le niveau de vie après prestations sociales peut ainsi être calculé comme la somme des revenus et des prestations perçues, divisé par le nombre d’unités de consommation (cf. graphique 3 et encadré 4).
 
-###### Graphique 3  Niveau de vie avant et après redistribution en 2022, selon la taille de la fratrie
+###### Graphique 3 • Niveau de vie avant et après redistribution en 2022, selon la taille de la fratrie
 
 Source : DSS/EPF/6C
 
@@ -5792,7 +5792,7 @@ Les cas-types représentés correspondent à des couples avec 2 enfants (2E), 3 
 <!-- entete-page: 3 • Eclairages -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2022 • 141 -->
 
-Encadré 4  Les notions de niveau de vie et d’unités de consommation Le niveau de vie est égal au revenu disponible du ménage divisé par le nombre d'unités de consommation (UC). Le niveau de vie est donc le même pour tous les individus d'un même ménage. Dans les travaux de l’Insee, les unités de consommation sont calculées selon l'échelle d'équivalence dite de l'OCDE modifiée qui attribue 1 UC au premier adulte du ménage, 0,5 UC aux autres personnes de 14 ans ou plus et 0,3 UC aux enfants de moins de 14 ans. Ainsi, pour les cas-types présentés dans le graphique 3, qui présente la situation de couples avec des enfants tous âgés de moins de 14 ans, le nombre d’UC s’établit à  2,1 pour la famille avec  2 enfants, 2,4 pour celle avec 3 enfants et 2,7 pour la famille avec 4  enfants à charge.
+Encadré 4 • Les notions de niveau de vie et d’unités de consommation Le niveau de vie est égal au revenu disponible du ménage divisé par le nombre d'unités de consommation (UC). Le niveau de vie est donc le même pour tous les individus d'un même ménage. Dans les travaux de l’Insee, les unités de consommation sont calculées selon l'échelle d'équivalence dite de l'OCDE modifiée qui attribue 1 UC au premier adulte du ménage, 0,5 UC aux autres personnes de 14 ans ou plus et 0,3 UC aux enfants de moins de 14 ans. Ainsi, pour les cas-types présentés dans le graphique 3, qui présente la situation de couples avec des enfants tous âgés de moins de 14 ans, le nombre d’UC s’établit à  2,1 pour la famille avec  2 enfants, 2,4 pour celle avec 3 enfants et 2,7 pour la famille avec 4  enfants à charge.
 
 Cette analyse montre ainsi que, jusqu’à 1,6 Smic environ par famille (ce qui correspond par exemple à un couple constitué d’un parent salarié à temps plein, l’autre travaillant à mi-temps, tous deux rémunérés à un niveau proche du Smic), les prestations sociales permettent d’aboutir à des niveaux de vie après redistribution globalement comparables entre les familles avec  2, 3 ou 4 enfants à charge quels que soient les revenus avant prestations (cf. graphique 3).
 
@@ -5816,10 +5816,10 @@ Après redistribution, le niveau de vie médian des familles nombreuses équivau
 
 Les prestations et les impôts permettent ainsi de réduire significativement l’écart de niveau de vie des familles nombreuses par rapport à un couple sans enfant. Les prestations familiales (PF) jouent un rôle majeur pour les familles nombreuses : sur la réduction de 14 points d’écart de niveau de vie par rapport aux couples sans enfants, opérée en 2020 par les différents dispositifs de redistribution, les PF contribuent pour près 13 points, le reste étant imputable aux minima sociaux et aux aides au logement. Cette analyse, déclinée par structure familiale, montrerait probablement des effets plus marqués pour les familles monoparentales, et croissants avec le nombre d’enfants.
 
-###### Tableau 6  Niveau de vie des ménages avant et après impôt sur le revenu et prestations sociales, en fonction de leur configuration familiale en 2020
+###### Tableau 6 • Niveau de vie des ménages avant et après impôt sur le revenu et prestations sociales, en fonction de leur configuration familiale en 2020
 
 <!-- tableau id=p141-t649 pages=141 -->
-Tableau 6  Niveau de vie des ménages avant et après impôt sur le revenu et prestations sociales, en fonction de leur configuration familiale en 2020
+Tableau 6 • Niveau de vie des ménages avant et après impôt sur le revenu et prestations sociales, en fonction de leur configuration familiale en 2020
 
 | Couples | sans enfant | 1 enfant | 2 enfants | 3 enfants ou plus |
 | --- | --- | --- | --- | --- |
@@ -5862,7 +5862,7 @@ La CSG prélevée sur les retraites a concentré 16% du rendement global de la C
 
 #### 3.5 • La CSG sur les pensions de retraite
 
-###### Graphique 1  Répartition du rendement de la CSG selon l’assiette en 2021
+###### Graphique 1 • Répartition du rendement de la CSG selon l’assiette en 2021
 
 Source : DSS/EPF/6C sur données comptables
 
@@ -5870,7 +5870,7 @@ La CSG est aussi le prélèvement social le plus important appliqué aux pension
 
 La suite de cette fiche est consacrée aux évolutions récentes de la CSG sur les pensions de retraite, qui est le seul prélèvement social sur les pensions dont les taux ont été modifiés sur la période récente.
 
-Encadré 1  Les autres prélèvements sociaux applicables aux pensions de retraite. La contribution au remboursement de la dette sociale (CRDS) est prélevée au taux de 0,5% sur le montant brut des pensions de retraite, hormis pour les foyers exonérés de CSG. La contribution additionnelle de solidarité pour l'autonomie (Casa) est prélevée au taux de 0,3% sur les retraites assujetties aux taux de CSG médian et normal. Le rendement de la CRDS sur les retraites s’est établi à 1,5 Md€ en 2021, et celui de la CASA à 0,7 Md€, soit des montants nettement inférieurs à celui de la CSG (21 Md€).
+Encadré 1 • Les autres prélèvements sociaux applicables aux pensions de retraite. La contribution au remboursement de la dette sociale (CRDS) est prélevée au taux de 0,5% sur le montant brut des pensions de retraite, hormis pour les foyers exonérés de CSG. La contribution additionnelle de solidarité pour l'autonomie (Casa) est prélevée au taux de 0,3% sur les retraites assujetties aux taux de CSG médian et normal. Le rendement de la CRDS sur les retraites s’est établi à 1,5 Md€ en 2021, et celui de la CASA à 0,7 Md€, soit des montants nettement inférieurs à celui de la CSG (21 Md€).
 
 ###### Les taux de CSG, identiques sur l’ensemble des assiettes lors de son instauration, ont progressivement divergé
 
@@ -5894,10 +5894,10 @@ Cependant, la loi portant mesures d’urgence économiques et sociales (MUES) es
 
 Les taux de CSG sont restés inchangés depuis 2019 et quatre taux de CSG sur les pensions de retraite coexistent désormais : le taux plein, qui s’établit à 8,3% et trois taux dérogatoires : le taux médian à 6,6%, le taux réduit à 3,8% et le taux nul, pour les personnes exonérées de CSG (cf. tableau 1).
 
-###### Tableau 1  Taux de CSG applicables en 2022 selon l’assiette de prélèvement
+###### Tableau 1 • Taux de CSG applicables en 2022 selon l’assiette de prélèvement
 
 <!-- tableau id=p143-t085 pages=143 -->
-Tableau 1  Taux de CSG applicables en 2022 selon l’assiette de prélèvement
+Tableau 1 • Taux de CSG applicables en 2022 selon l’assiette de prélèvement
 
 |  |  |  |
 | --- | --- | --- |
@@ -5912,9 +5912,9 @@ Tableau 1  Taux de CSG applicables en 2022 selon l’assiette de prélèvemen
 | › Allocation chômage et indemnités journalières |  | 6,20% |
 <!-- /tableau -->
 
-Encadré 2  Les baisses de cotisations intervenues en contrepartie de la hausse de la CSG de 2018 La hausse de 1,7 point du taux de CSG en 2018 a été appliquée sans contrepartie pour les retraités mais a été compensée par des baisses de cotisations sur les revenus d’activité. Pour les salariés du secteur privé, les cotisations salariales chômage (au taux de 2,4%) et maladie (0,75%) ont ainsi été supprimées au cours de l’année 2018 conduisant in fine à une augmentation des salaires de 1,45%. Pour les non-salariés, les cotisations familiales ont été réduites de 2,15 points et, pour les plus modestes, les cotisations maladie également de 1,5 point.
+Encadré 2 • Les baisses de cotisations intervenues en contrepartie de la hausse de la CSG de 2018 La hausse de 1,7 point du taux de CSG en 2018 a été appliquée sans contrepartie pour les retraités mais a été compensée par des baisses de cotisations sur les revenus d’activité. Pour les salariés du secteur privé, les cotisations salariales chômage (au taux de 2,4%) et maladie (0,75%) ont ainsi été supprimées au cours de l’année 2018 conduisant in fine à une augmentation des salaires de 1,45%. Pour les non-salariés, les cotisations familiales ont été réduites de 2,15 points et, pour les plus modestes, les cotisations maladie également de 1,5 point.
 
-Encadré 3  Les taux d’assujettissement à la CSG dépendent de la situation fiscale du retraité Les taux de CSG applicables aux pensions de retraite dépendent du revenu fiscal de référence du foyer pour l’année n-2. Les seuils applicables sont revalorisés chaque année conformément à l'évolution des prix à la consommation, hors tabac, constatée pour l'avant-dernière année. Depuis la LFSS 2019, un dispositif de lissage du franchissement des seuils a été mis en place pour l’assujettissement aux taux de 6,6% ou 8,3%. En effet, un retraité ne sera assujetti à un taux de CSG supérieur à 3,8% que si ses revenus n-2 et n-3 excèdent au titre de ces deux années consécutives le plafond d’assujettissement au taux réduit.
+Encadré 3 • Les taux d’assujettissement à la CSG dépendent de la situation fiscale du retraité Les taux de CSG applicables aux pensions de retraite dépendent du revenu fiscal de référence du foyer pour l’année n-2. Les seuils applicables sont revalorisés chaque année conformément à l'évolution des prix à la consommation, hors tabac, constatée pour l'avant-dernière année. Depuis la LFSS 2019, un dispositif de lissage du franchissement des seuils a été mis en place pour l’assujettissement aux taux de 6,6% ou 8,3%. En effet, un retraité ne sera assujetti à un taux de CSG supérieur à 3,8% que si ses revenus n-2 et n-3 excèdent au titre de ces deux années consécutives le plafond d’assujettissement au taux réduit.
 
 #### 3.5 • La CSG sur les pensions de retraite
 
@@ -5945,11 +5945,11 @@ Jusqu’en 2019, les deux-tiers des retraités étaient ainsi assujettis au taux
 
 L’augmentation de la CSG sur les pensions de retraite a logiquement porté sur les ménages les plus aisés : à partir de 2019, alors que la part des retraités assujettis au taux plein se situe aux alentours de 15% pour les retraités appartenant à des ménages des 5 premiers déciles, elle atteint 90% pour ceux du dernier décile (cf. graphique 4)
 
-###### Graphique 3  Structure des effectifs de foyers de retraités selon le taux d’assujetissement à la CSG
+###### Graphique 3 • Structure des effectifs de foyers de retraités selon le taux d’assujetissement à la CSG
 
 Source : calculs DSS/EPF/6C sur données DGFIP
 
-###### Graphique 4  Structure des effectifs de foyers de retraités selon le taux d’assujetissement à la CSG, par décile de pension de retraite
+###### Graphique 4 • Structure des effectifs de foyers de retraités selon le taux d’assujetissement à la CSG, par décile de pension de retraite
 
 #### 3.5 • La CSG sur les pensions de retraite
 
@@ -5963,13 +5963,13 @@ Source : calculs DSS/EPF/6C sur données DGFIP
 
 Si près d’un quart des retraités sont exonérés de CSG, les pensions de retraites versées à ces personnes représentaient seulement 13% de l’assiette constituée de la totalité des pensions de retraite, compte tenu du niveau relativement faible des pensions concernées. 10% de la masse des pensions de retraite est assujettie au taux réduit. Compte-tenu du taux de CSG relativement faible qui lui est applicable, le rendement de la CSG au taux de 3,8% représente 6% du rendement total de la CSG sur les retraites. Les pensions de retraites assujetties au taux médian représentent 30% de l’assiette de la CSG sur les retraites et 32% de son rendement. Si 3 retraités sur 10 sont assujettis au taux plein, ils concentrent 46% de la masse des pensions de retraite et 62% de la CSG sur cette assiette (cf. graphique 5).
 
-###### Graphique 5  Evolution de l’assiette et du rendement de la CSG sur les pensions de retraite selon le taux applicable
+###### Graphique 5 • Evolution de l’assiette et du rendement de la CSG sur les pensions de retraite selon le taux applicable
 
 Source : calculs DSS/EPF/6C sur données DGFIP
 
 Les modifications portées aux taux de CSG ces dernières années ont conduit à des variations du taux moyen de CSG sur les retraites. Celui-ci s’établissait en 2017 à 5,7% en moyenne sur l’ensemble des pensions de retraite (y compris celles exonérées). Il a augmenté pour atteindre 6,8% en 2018 sous l’effet de l’augmentation du taux plein de CSG, puis s’est stabilisé à 6,2% ces dernières années (cf. graphique 6).
 
-###### Graphique 6  Evolution du taux moyen de CSG sur les retraites entre 2017 et 2021
+###### Graphique 6 • Evolution du taux moyen de CSG sur les retraites entre 2017 et 2021
 
 Source : calculs DSS/EPF/6C sur données DGFIP
 
@@ -5977,11 +5977,11 @@ Source : calculs DSS/EPF/6C sur données DGFIP
 
 Le rendement de la CSG sur les retraites s’établissait à 17,2 Md€ en 2017. Il a augmenté de 28% en 2018. Cette forte hausse a essentiellement résulté de l’augmentation de 1,7 point du taux plein applicable aux pensions de retraite, qui a occasionné un rendement supplémentaire évalué à 4,2 Md€ (cf. rapport à la CCSS de septembre 2019). Le rendement s’est ensuite contracté en 2019, en conséquence de la création du taux médian de CSG, qui a conduit à une perte de recette de 1,7 Md€ (cf. rapport à la CCSS de septembre 2020). Son rendement se stabilise aux alentours de 21 Md€ ces dernières années (cf. graphique 7). Ses principaux attributaires sont désormais le FSV, la CNSA et la branche maladie (cf. encadré 4).
 
-###### Graphique 7  Décomposition de la progression du rendement de la CSG sur les retraites entre 2017 et 2021
+###### Graphique 7 • Décomposition de la progression du rendement de la CSG sur les retraites entre 2017 et 2021
 
 Source : calculs DSS/EPF/6C sur données comptables
 
-Encadré 4  Les affectataires de la CSG sur les retraites Le rendement de la CSG est réparti entre différents affectataires selon des clés arrêtées chaque année en LFSS. Alors qu’en 2017, l’assurance maladie était le principal attributaire de la CSG sur les retraites et avait bénéficié de l’intégralité de la hausse de 2018, une partie des recettes de CSG a été orientée vers le FSV à compter de 2019. Depuis 2021, une fraction du rendement est également attribuée à la CNSA, qui gère désormais la branche autonomie de la sécurité sociale.
+Encadré 4 • Les affectataires de la CSG sur les retraites Le rendement de la CSG est réparti entre différents affectataires selon des clés arrêtées chaque année en LFSS. Alors qu’en 2017, l’assurance maladie était le principal attributaire de la CSG sur les retraites et avait bénéficié de l’intégralité de la hausse de 2018, une partie des recettes de CSG a été orientée vers le FSV à compter de 2019. Depuis 2021, une fraction du rendement est également attribuée à la CNSA, qui gère désormais la branche autonomie de la sécurité sociale.
 
 #### 3.5 • La CSG sur les pensions de retraite
 
@@ -6128,11 +6128,11 @@ Pour estimer le coût du dispositif, il est nécessaire de mettre en regard les 
 
 En l’absence de dispositif, les assurés concernés :
 
- soit liquideraient dans les mêmes conditions pour ceux qui ont atteint la DAR ;
+• soit liquideraient dans les mêmes conditions pour ceux qui ont atteint la DAR ;
 
- soit liquideraient avec décote pour ceux qui n’ont pas atteint la DAR et privilégieraient un départ au plus tôt (par exemple car ils n’ont que de faibles ressources courantes) ;
+• soit liquideraient avec décote pour ceux qui n’ont pas atteint la DAR et privilégieraient un départ au plus tôt (par exemple car ils n’ont que de faibles ressources courantes) ;
 
- soit décaleraient leur départ jusqu’à l’atteinte de la DAR ou jusqu’à l’âge d’annulation de la décote pour les autres.
+• soit décaleraient leur départ jusqu’à l’atteinte de la DAR ou jusqu’à l’âge d’annulation de la décote pour les autres.
 
 <!-- p. 149 -->
 <!-- entete-page: 3 • Eclairages -->
@@ -11009,11 +11009,11 @@ La loi organique du 13 novembre 2010 relative à la gestion de la dette sociale 
 
 En 2020, la crise sanitaire ayant pesé lourdement sur les finances sociales, les lois organique et ordinaire relatives à la dette sociale et à l’autonomie ont organisé un nouveau transfert de dette à la CADES de 136 Md€, dont :
 
- 31 Md€ au titre des déficits passés de la branche maladie, du Fonds de solidarité vieillesse (FSV), de la branche vieillesse du régime des exploitants agricoles et de la CNRACL ;
+− 31 Md€ au titre des déficits passés de la branche maladie, du Fonds de solidarité vieillesse (FSV), de la branche vieillesse du régime des exploitants agricoles et de la CNRACL ;
 
- 92 Md€ permettant de couvrir les déficits prévisionnels des années 2020-2023 des branches maladie, famille et vieillesse du régime général, du FSV et de la branche vieillesse du régime des exploitants agricoles ;
+− 92 Md€ permettant de couvrir les déficits prévisionnels des années 2020-2023 des branches maladie, famille et vieillesse du régime général, du FSV et de la branche vieillesse du régime des exploitants agricoles ;
 
- 13 Md€ correspondant aux dotations de soutien au service public hospitalier pour améliorer la situation financière des établissements de santé, prévues à l’article 50 de la LFSS pour 2021.
+− 13 Md€ correspondant aux dotations de soutien au service public hospitalier pour améliorer la situation financière des établissements de santé, prévues à l’article 50 de la LFSS pour 2021.
 
 Afin de faire face à cette nouvelle reprise, l’horizon d’amortissement de la CADES a été prolongé jusqu’en 2033. Dans le même temps, ses recettes ont été modifiées : à compter de 2025, le versement en provenance du FRR sera diminué et s’élèvera à 1,45 Md€. Parallèlement, à compter de 2024, la fraction de toutes les assiettes de contribution sociale généralisée (CSG) – à l’exception de celle sur le produit des jeux – sera diminuée de 0,15 point (soit 0,45 à compter de 2024 contre 0,6 auparavant).
 

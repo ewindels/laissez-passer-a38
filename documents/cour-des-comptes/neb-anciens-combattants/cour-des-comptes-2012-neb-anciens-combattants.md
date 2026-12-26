@@ -372,27 +372,27 @@ Par ailleurs, la circulaire précitée a prévu, sur les autres titres, en compl
 
 Répartition de la réserve :
 
-Programme 167 - Liens entre la nation et son armée:  sur le titre 2, la mise en réserve s'est élevée à 0,43 M€ en AE=CP ;  sur hors titre 2, la mise en réserve (2,51 M€ en AE et 1,85 M€ en CP), a été portée principalement par le BOP DSN (74 % en AE et 64 % en CP).
+Programme 167 - Liens entre la nation et son armée: ▪ sur le titre 2, la mise en réserve s'est élevée à 0,43 M€ en AE=CP ; ▪ sur hors titre 2, la mise en réserve (2,51 M€ en AE et 1,85 M€ en CP), a été portée principalement par le BOP DSN (74 % en AE et 64 % en CP).
 
-Programme 169 - Reconnaissance et réparation en faveur du monde combattant :  sur le titre 2 : néant (le programme 169 n'est plus doté de titre 2 à compter de la dissolution de la direction des statuts, des pensions et de la réinsertion sociale) ;  sur les autres titres, la mise en réserve (171,73 M€ en AE/CP), est portée presque exclusivement (99 % en AE/CP) par le BOP Réparation.
+Programme 169 - Reconnaissance et réparation en faveur du monde combattant : ▪ sur le titre 2 : néant (le programme 169 n'est plus doté de titre 2 à compter de la dissolution de la direction des statuts, des pensions et de la réinsertion sociale) ; ▪ sur les autres titres, la mise en réserve (171,73 M€ en AE/CP), est portée presque exclusivement (99 % en AE/CP) par le BOP Réparation.
 
 Programme 158- Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale : la  mise ne réserve majorée était de 8,84 M€ en AE et 8,87 M€ en CP, imputée sur le HT2.
 
 Mesures en gestion : La loi de finances rectificative du 14 mars 2012 relatif au financement des priorités gouvernementales a annulé des crédits hors titre 2 mis en réserve à hauteur de 10,48 M€ en AE/CP :
 
- - 0,48 M€ en AE/CP sur le programme 167, diminuant la réserve sur le hors titre 2 à 1,38 M€ ;
+▪ - 0,48 M€ en AE/CP sur le programme 167, diminuant la réserve sur le hors titre 2 à 1,38 M€ ;
 
- - 10 M€ en AE/CP sur le programme 169, diminuant la réserve sur le
+▪ - 10 M€ en AE/CP sur le programme 169, diminuant la réserve sur le
 
 hors titre 2 à 161,73 M€.
 
 Levée de la réserve : Les crédits de titre 2 de la mission étant excédentaires, ils n'ont pas fait l'objet d'une levée de réserve. Les crédits des autres titres ont fait l'objet d'une levée de réserve par tamponnée n° 42 du 28 novembre 2012 selon les modalités suivantes :
 
- programme 167 : levée complète du montant résiduel (-1,38 M€) ;
+▪ programme 167 : levée complète du montant résiduel (-1,38 M€) ;
 
- programme 169 : levée partielle de la réserve (-135,33 M€) laissant subsister un solde de 26,40 M€ correspondant à l'excédent prévisionnel sur ce programme qui a été annulé par la LFR du 29 décembre 2012.
+▪ programme 169 : levée partielle de la réserve (-135,33 M€) laissant subsister un solde de 26,40 M€ correspondant à l'excédent prévisionnel sur ce programme qui a été annulé par la LFR du 29 décembre 2012.
 
- Programme 158 : annulation de l’intégralité de la réserve à hauteur des montants gelés
+▪ Programme 158 : annulation de l’intégralité de la réserve à hauteur des montants gelés
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 21 -->

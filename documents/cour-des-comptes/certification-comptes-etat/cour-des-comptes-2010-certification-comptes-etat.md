@@ -132,17 +132,17 @@ Le projet d’acte de certification soumis à la chambre du conseil avait été 
 
 Les rapporteurs étaient :
 
- M. Lefas, conseiller maître, responsable de la certification des comptes de l’Etat ;
+− M. Lefas, conseiller maître, responsable de la certification des comptes de l’Etat ;
 
- M. Blondel, conseiller référendaire, M. Vareille, rapporteur, M. Zérah, expert, rapporteurs de synthèse.
+− M. Blondel, conseiller référendaire, M. Vareille, rapporteur, M. Zérah, expert, rapporteurs de synthèse.
 
 Les travaux dont est issu le projet d’acte de certification ont été effectués par :
 
- les responsables de cycles et de sous-cycles : Mmes Briguet, Vergnet, MM. Lair, Lefas, Monier, Piolé, Vermeulen, Viola, conseillers maîtres ; MM. Blondel, Champomier, Sciacaluga, conseillers référendaires ; MM. Breuilly, Brouillet, Dussoubs, Teboul, auditeurs ; Mmes Baillion, Bonmartel-Couloume, Butel, Girard-Reydet, Philbert, M. Vareille, rapporteurs ; M. Clappier, expert ;
+− les responsables de cycles et de sous-cycles : Mmes Briguet, Vergnet, MM. Lair, Lefas, Monier, Piolé, Vermeulen, Viola, conseillers maîtres ; MM. Blondel, Champomier, Sciacaluga, conseillers référendaires ; MM. Breuilly, Brouillet, Dussoubs, Teboul, auditeurs ; Mmes Baillion, Bonmartel-Couloume, Butel, Girard-Reydet, Philbert, M. Vareille, rapporteurs ; M. Clappier, expert ;
 
- les équipes de certification : Mmes Assouline, Balaktchieva, Ballo, Chaudron, Daros-Plessis, Guély-Tonnerre, Roizen, Verdon, Mlles Baboy, Borrel, Boukezia, Caisso, Coudesfeytes, Guglielmi, L’Hernault, Riberi, Vanden Driessche, MM. Alix, Astorg, Descolonges, Garnaud, Gelin, Lévy, Lompré, Mazzocchi, Poli, Vautier, Wiest, experts ; Mmes Aguillon, Février, Richer, MM. Beau, Bertrand, Doignon, Gagnepain, Marcou, Marie, Sarrazin, assistants ;
+− les équipes de certification : Mmes Assouline, Balaktchieva, Ballo, Chaudron, Daros-Plessis, Guély-Tonnerre, Roizen, Verdon, Mlles Baboy, Borrel, Boukezia, Caisso, Coudesfeytes, Guglielmi, L’Hernault, Riberi, Vanden Driessche, MM. Alix, Astorg, Descolonges, Garnaud, Gelin, Lévy, Lompré, Mazzocchi, Poli, Vautier, Wiest, experts ; Mmes Aguillon, Février, Richer, MM. Beau, Bertrand, Doignon, Gagnepain, Marcou, Marie, Sarrazin, assistants ;
 
- les rapporteurs des notes d’évaluation de la comptabilité établies au stade des missions intermédiaires : M. Tournier, conseiller maître ; MM. Aulin, Tricaud, conseillers référendaires ; Mme Baldacchino, MM. Bertoux, Breuilly, Brouillet, Imbert, Leger, Mory, auditeurs ; Mmes Butel, Clérici, Planté, MM. Capini, Siret, rapporteurs ; Mmes Barro, Février, Gandin, M. d’Inca Le Pann, assistants.
+− les rapporteurs des notes d’évaluation de la comptabilité établies au stade des missions intermédiaires : M. Tournier, conseiller maître ; MM. Aulin, Tricaud, conseillers référendaires ; Mme Baldacchino, MM. Bertoux, Breuilly, Brouillet, Imbert, Leger, Mory, auditeurs ; Mmes Butel, Clérici, Planté, MM. Capini, Siret, rapporteurs ; Mmes Barro, Février, Gandin, M. d’Inca Le Pann, assistants.
 
 Les contre-rapporteurs étaient MM. Houri (jusqu’au 15 avril 2011) et Lefebvre (à compter du 15 avril 2011), conseillers maîtres.
 
@@ -196,9 +196,9 @@ La Cour mène ses vérifications dans le cadre des dispositions du code des juri
 
 Les normes internationales d’audit impliquent l’utilisation de critères d’audit relatifs aux flux d'opérations, aux soldes des comptes en fin de période, ainsi qu'à la présentation et aux informations fournies dans les états financiers. Elles prévoient qu’une opinion sans réserve ne peut être émise si des difficultés significatives sont identifiées. Ces difficultés peuvent être de deux ordres :
 
- un désaccord avec le producteur des comptes, portant sur des questions telles que le caractère acceptable des méthodes comptables retenues, leur mode d’application ou la pertinence de l’information fournie dans les états financiers, ou sur des incertitudes dont l’incidence est contestée ;
+− un désaccord avec le producteur des comptes, portant sur des questions telles que le caractère acceptable des méthodes comptables retenues, leur mode d’application ou la pertinence de l’information fournie dans les états financiers, ou sur des incertitudes dont l’incidence est contestée ;
 
- une limitation dans l’étendue des travaux d’audit, qui est caractérisée si un élément indépendant de la volonté du certificateur l’a empêché de mettre en œuvre des vérifications qu’il jugeait nécessaires.
+− une limitation dans l’étendue des travaux d’audit, qui est caractérisée si un élément indépendant de la volonté du certificateur l’a empêché de mettre en œuvre des vérifications qu’il jugeait nécessaires.
 
 Si de telles difficultés sont identifiées, alors une certification avec réserves, une impossibilité de certifier ou encore un refus de certifier est formulé.
 
@@ -239,17 +239,17 @@ Levées de réserves et de parties de réserves formulées sur les comptes de 20
 
 \5. Au 31 décembre 2010, la Cour lève les deux réserves, dont une substantielle, qu’elle avait formulées sur les comptes de l’Etat de 2009 concernant :
 
- la Caisse d’amortissement de la dette sociale ;
+− la Caisse d’amortissement de la dette sociale ;
 
- les autres immobilisations et stocks des ministères civils.
+− les autres immobilisations et stocks des ministères civils.
 
 \6. Quatre réserves substantielles sur les comptes de l’Etat de 2009 ont été pour partie satisfaites, en ce qui concerne :
 
- au titre de la réserve sur le recensement et la valorisation
+− au titre de la réserve sur le recensement et la valorisation
 
 des opérateurs, les modalités d’établissement de leur liste ;
 
- au titre de la réserve sur les charges et les passifs
+− au titre de la réserve sur les charges et les passifs
 
 d’intervention, les engagements de l’Etat vis-à-vis de Réseau Ferré de France, les engagements de l’Etat au titre de l’allocation aux adultes handicapés (AAH) et des aides au logement, l’absence d’intégration du Fonds national d’aide au logement (FNAL) et du Fonds national des solidarités actives (FNSA) dans les comptes de l’Etat, les exonérations de cotisations sur les heures supplémentaires, l’information financière présentée en annexe des comptes ;
 
@@ -257,11 +257,11 @@ d’intervention, les engagements de l’Etat vis-à-vis de Réseau Ferré de Fr
 <!-- entete-page: 6 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes Certification des comptes de l’État exercice 2010 – mai 2011 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr -->
 
- au titre de la réserve sur les actifs du ministère de la défense,
+− au titre de la réserve sur les actifs du ministère de la défense,
 
 le seuil d’immobilisation retenu par le ministère ;
 
- au titre de la réserve sur le patrimoine immobilier de l’Etat,
+− au titre de la réserve sur le patrimoine immobilier de l’Etat,
 
 les provisions pour désamiantage.
 
@@ -292,13 +292,13 @@ Autres vérifications
 
 \8. Après avoir pris connaissance des informations données dans le rapport de présentation, dans le rapport sur le contrôle interne, et dans le document synthétique de quatre pages de communication financière, afin d’en vérifier la concordance avec celles qui figurent dans le compte général de l’Etat, la Cour constate :
 
- que les discordances significatives que comportait le premier
+− que les discordances significatives que comportait le premier
 
 ont été corrigées ;
 
- que le deuxième ne comporte pas d’anomalie significative ;
+− que le deuxième ne comporte pas d’anomalie significative ;
 
- que le troisième document ne comporte aucune anomalie.
+− que le troisième document ne comporte aucune anomalie.
 
 <!-- p. 14 -->
 <!-- pied-page: Cour des comptes Certification des comptes de l’État exercice 2010 – mai 2011 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr -->
@@ -457,21 +457,21 @@ Les provisions pour désamiantage (partie de la réserve n° 7 sur les comptes d
 
 \55. Ces propositions de modification formulées par la Cour auraient notamment conduit à :
 
- améliorer le solde net des opérations de l’exercice de 1,8 Md€ ;
+− améliorer le solde net des opérations de l’exercice de 1,8 Md€ ;
 
- dégrader la situation nette de l’Etat au 31 décembre 2010 de 12,8 Md€ supplémentaires ;
+− dégrader la situation nette de l’Etat au 31 décembre 2010 de 12,8 Md€ supplémentaires ;
 
- procéder à un certain nombre de reclassements au bilan (0,5 Md€ en valeur absolue) et au compte de résultat (0,1 Md€ en valeur absolue).
+− procéder à un certain nombre de reclassements au bilan (0,5 Md€ en valeur absolue) et au compte de résultat (0,1 Md€ en valeur absolue).
 
 \56. Les incertitudes et limitations qui subsistent portent sur un ensemble encore très important de postes des états financiers. Elles sont susceptibles d’avoir une incidence supérieure.
 
 \57. Le texte de chaque réserve est présenté de la manière suivante :
 
- un encadré qui fait la synthèse des constats relatifs à la réserve considérée ;
+− un encadré qui fait la synthèse des constats relatifs à la réserve considérée ;
 
- des paragraphes grisés présentant les constats saillants relatifs aux points d’audit ;
+− des paragraphes grisés présentant les constats saillants relatifs aux points d’audit ;
 
- des paragraphes non grisés explicitant ces constats.
+− des paragraphes non grisés explicitant ces constats.
 
 <!-- p. 23 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 21 -->
@@ -735,19 +735,19 @@ Le contrôle interne ministériel
 
 \151. Les principales charges à payer au 31 décembre 2010 exclues du tableau des engagements sont relatives aux opérations suivantes :
 
- réconciliation des dettes Etat/sécurité sociale : 2 547,5 M€ ;
+− réconciliation des dettes Etat/sécurité sociale : 2 547,5 M€ ;
 
- contribution du Centre national d’études spatiales (CNES)
+− contribution du Centre national d’études spatiales (CNES)
 
 à l’agence spatiale européenne : 367,4 M€ ;
 
- compensation des exonérations sociales : 253,5 M€ ;
+− compensation des exonérations sociales : 253,5 M€ ;
 
- rentes mutualistes : 255,1 M€ ;
+− rentes mutualistes : 255,1 M€ ;
 
- forfait d’externat : 203,9 M€ ;
+− forfait d’externat : 203,9 M€ ;
 
- majoration des rentes : 197,4 M€. 152. La nécessité de rattacher la charge au bon exercice en comptabilité générale peut conduire à mettre en cause l’exhaustivité des restes à payer de chaque programme qui figure en annexe du CGE dès lors que ceux-ci sont inférieurs au montant des charges à payer constatées en comptabilité générale.
+− majoration des rentes : 197,4 M€. 152. La nécessité de rattacher la charge au bon exercice en comptabilité générale peut conduire à mettre en cause l’exhaustivité des restes à payer de chaque programme qui figure en annexe du CGE dès lors que ceux-ci sont inférieurs au montant des charges à payer constatées en comptabilité générale.
 
 \153. L’administration conteste cette approche en considérant qu’il y a lieu de ne retracer dans ce tableau des engagements budgétaires que la partie des charges à payer correspondant à des consommations d’autorisations d’engagement.
 
@@ -797,15 +797,15 @@ L’audit interne ministériel
 
 \170. La comptabilisation des produits régaliens en droits constatés nécessite la réunion des conditions suivantes :
 
- un dispositif fiscal qui, dans sa conception, permette de
+− un dispositif fiscal qui, dans sa conception, permette de
 
 collecter l’information nécessaire au recensement et à l’évaluation des engagements de l’Etat et des redevables ;
 
- un système d’information qui soit en capacité de gérer
+− un système d’information qui soit en capacité de gérer
 
 l’information comptable utile sans rupture et conformément aux principes de rattachement définis dans les normes ;
 
- un environnement normatif qui respecte autant que possible
+− un environnement normatif qui respecte autant que possible
 
 l’épure de la comptabilité d’engagement consubstantielle à la LOLF. 171. Ces conditions ne sont pas réunies pour la plupart des dispositifs fiscaux en vigueur au 31 décembre 2010.
 
@@ -929,11 +929,11 @@ Les opérateurs de l’Etat
 
 \214. La Cour relève cependant qu’au 31 décembre 2010 :
 
-  une incertitude pèse sur l’exhaustivité et la réalité du recensement effectué ;
+−  une incertitude pèse sur l’exhaustivité et la réalité du recensement effectué ;
 
-  la qualité des évaluations effectuées n’est pas toujours satisfaisante ;
+−  la qualité des évaluations effectuées n’est pas toujours satisfaisante ;
 
-  le périmètre de la fiabilisation n’est pas exhaustif puisque pour des opérateurs significatifs comme Voies Navigables de France (VNF) ou l’Office National des Forêts (ONF), qui disposent de parcs immobiliers spécifiques, le chantier de fiabilisation est toujours en cours.
+−  le périmètre de la fiabilisation n’est pas exhaustif puisque pour des opérateurs significatifs comme Voies Navigables de France (VNF) ou l’Office National des Forêts (ONF), qui disposent de parcs immobiliers spécifiques, le chantier de fiabilisation est toujours en cours.
 
 \215. Une majorité d’opérateurs ne respectent toujours pas les instructions comptables applicables aux actifs, notamment s’agissant de l’approche par composants ainsi que du traitement comptable des biens culturels et monuments historiques.
 
@@ -1047,9 +1047,9 @@ mais qui représenterait une dépréciation complémentaire de 97 M€. En outre
 
 \254.  Le ministère a poursuivi en 2010 l’effort de fiabilisation initié à partir de 2007 :
 
-  les travaux de fiabilisation des encours ont été poursuivis ;
+−  les travaux de fiabilisation des encours ont été poursuivis ;
 
-  la reprise des fichiers d’inventaires informatisés (FII) dans Chorus a permis de stabiliser les informations relatives aux immobilisations en service et de mettre fin à la rupture de l’information comptable entre les exercices que la Cour constatait depuis 2006. 255. Ces avancées ont été menées de front avec le déploiement de Chorus, lequel a été difficile et a nécessité une mobilisation forte du ministère. Pour autant, des difficultés importantes demeurent à la clôture de l’exercice 2010, pour lesquelles le ministère s’est engagé à mettre en œuvre un nouveau plan d’action.
+−  la reprise des fichiers d’inventaires informatisés (FII) dans Chorus a permis de stabiliser les informations relatives aux immobilisations en service et de mettre fin à la rupture de l’information comptable entre les exercices que la Cour constatait depuis 2006. 255. Ces avancées ont été menées de front avec le déploiement de Chorus, lequel a été difficile et a nécessité une mobilisation forte du ministère. Pour autant, des difficultés importantes demeurent à la clôture de l’exercice 2010, pour lesquelles le ministère s’est engagé à mettre en œuvre un nouveau plan d’action.
 
 Des anomalies significatives qui continuent d’affecter les stocks de la défense
 
@@ -1435,9 +1435,9 @@ Incidence des vérifications en missions intermédiaires
 
 \391. Au terme des vérifications intermédiaires, la Cour, sur le fondement de l’article R. 137-2 du code des juridictions financières, a adressé aux secrétaires généraux des ministères, au directeur général des finances publiques et aux directions concernées, le cas échéant :
 
- 14 rapports de synthèse de mission intermédiaire par sous-cycle comportant 283 recommandations ;
+− 14 rapports de synthèse de mission intermédiaire par sous-cycle comportant 283 recommandations ;
 
- 12 documents présentant les résultats provisoires qui, en l’état de la préparation des comptes et des vérifications déjà opérées, paraissaient devoir donner lieu à un examen particulier ou à une action des secrétaires généraux des ministères concernés et qui contenaient au total 220 recommandations, débouchant après contradiction sur une note d’évaluation de la comptabilité par ministère.
+− 12 documents présentant les résultats provisoires qui, en l’état de la préparation des comptes et des vérifications déjà opérées, paraissaient devoir donner lieu à un examen particulier ou à une action des secrétaires généraux des ministères concernés et qui contenaient au total 220 recommandations, débouchant après contradiction sur une note d’évaluation de la comptabilité par ministère.
 
 <!-- p. 72 -->
 <!-- pied-page: Cour des comptes Certification des comptes de l’État exercice 2010 – mai 2011 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr -->

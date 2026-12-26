@@ -295,9 +295,9 @@ En effet, le constat fait à la création de Bpifrance était que peu d’étude
 
 - La mobilisation de méthodes à l’état de l’art scientifique en matière d’évaluation de politiques publiques. Les méthodes utilisées reposent sur les standards académiques en matière d’évaluation de politique publique (analyse en double différence, méthodes d’appariement, études d’évènement, expériences naturelles …) et permettent une évaluation objective, quantifiée et précise de l’impact des dispositifs de soutien aux entreprises, en établissant un lien de causalité solide entre l’action de Bpifrance et la trajectoire des entreprises soutenues ;
 
- La mise en place systématique d’une gouvernance faisant intervenir des parties prenantes externes qualifiées. Ces parties prenantes peuvent venir du monde académique, des administrations, des organisations internationales, de think tanks spécialisés ou encore du secteur privé (marchés du financement où opère Bpifrance). Elles peuvent être sollicitées soit en production des travaux, soit en coproduction avec les économistes de Bpifrance (co-signature du rapport final, co-signature du papier de recherche publié dans une revue académique), soit a minima en tant que copilotes des études. En outre, pour chaque travail d’évaluation, un comité de pilotage est mis en place, avec des représentants de la Direction Générale du Trésor et de la Direction Générale des Entreprises, et d’autres administrations potentiellement concernées, ainsi que des personnalités qualifiées sur les sujets évalués. Cette gouvernance garantit la transparence nécessaire des méthodologies employées (à des fins de reproduction), des résultats ainsi que des limites raisonnables induites.
+• La mise en place systématique d’une gouvernance faisant intervenir des parties prenantes externes qualifiées. Ces parties prenantes peuvent venir du monde académique, des administrations, des organisations internationales, de think tanks spécialisés ou encore du secteur privé (marchés du financement où opère Bpifrance). Elles peuvent être sollicitées soit en production des travaux, soit en coproduction avec les économistes de Bpifrance (co-signature du rapport final, co-signature du papier de recherche publié dans une revue académique), soit a minima en tant que copilotes des études. En outre, pour chaque travail d’évaluation, un comité de pilotage est mis en place, avec des représentants de la Direction Générale du Trésor et de la Direction Générale des Entreprises, et d’autres administrations potentiellement concernées, ainsi que des personnalités qualifiées sur les sujets évalués. Cette gouvernance garantit la transparence nécessaire des méthodologies employées (à des fins de reproduction), des résultats ainsi que des limites raisonnables induites.
 
- La publication des travaux. Ces évaluations sont toutes publiées dans leur version complète sur le site internet de Bpifrance et certaines ont aussi fait l’objet de publications dans des revues académiques à comité de lecture2 (voir ci-dessous).
+• La publication des travaux. Ces évaluations sont toutes publiées dans leur version complète sur le site internet de Bpifrance et certaines ont aussi fait l’objet de publications dans des revues académiques à comité de lecture2 (voir ci-dessous).
 
 ### 2. Bilan des évaluations de Bpifrance
 
@@ -410,7 +410,7 @@ Ils regroupent divers instruments sous la forme d’avances et de cautions (« f
 
 - Ces prêts permettent aux entreprises d’obtenir une avance de trésorerie sur leurs créances liées à l’exécution de commandes publiques ou privées ou de favoriser l’octroi de cautions solidaires ou de garanties à première demande exigées pour l’exécution de marchés des donneurs d’ordres publics et privés (« mobilisation des comptes clients ») ;
 
- Par le passé, Bpifrance a également proposé, sur le même modèle, le préfinancement du crédit d’impôt pour la compétitivité et l’emploi (CICE), ayant permis aux entreprises de disposer d’une avance de trésorerie en anticipation de leur activation du crédit d’impôt.
+• Par le passé, Bpifrance a également proposé, sur le même modèle, le préfinancement du crédit d’impôt pour la compétitivité et l’emploi (CICE), ayant permis aux entreprises de disposer d’une avance de trésorerie en anticipation de leur activation du crédit d’impôt.
 
 Bpifrance contribue au financement du cycle d’exploitation et finance les besoins de trésorerie des petites et moyennes entreprises clientes des donneurs d’ordres publics et privés. Au titre des marchés financés, elle délivre des engagements par signature : cautions et garanties à première demande.
 
@@ -954,7 +954,7 @@ Cette gamme de soutiens repose sur trois piliers :
 
 - La formation, qui permet d’accroître le capital entrepreneurial des entreprises et de favoriser leur développement ;
 
- La mise en réseau, notamment vecteur d’opportunités business et de partage entre pairs pour les dirigeants.
+• La mise en réseau, notamment vecteur d’opportunités business et de partage entre pairs pour les dirigeants.
 
 Bpifrance propose des offres de soutien correspondant à chacun de ces piliers, et notamment des « Accélérateurs » qui les combinent tous les trois (participation de l’équipe dirigeante à une promotion composée de pairs et proposant des activités de conseil, de formation et de mise en œuvre s’étalant sur une période pouvant durer jusqu’à deux ans).
 
@@ -1071,7 +1071,7 @@ Sont désignés par :
 
 - « Ventilation du financement du Fonds Maitre de garantie Trésor par compartiment » : conformément à la convention cadre des fonds de garantie entre Bpifrance et l’État du 29 juin 2009, Bpifrance réalise des simulations de la situation des fonds au 30 juin de chaque année. Le solde dégagé est affecté au financement des compartiments du Fonds Maitre de garantie Trésor pour couvrir les nouveaux engagements non couverts par des dotations nouvelles (se référer au tableau en partie 3 – article 3.4).
 
-#####  « Ventilation des produits financiers 2023 du fonds de mutualisation et du fonds de réserve
+##### • « Ventilation des produits financiers 2023 du fonds de mutualisation et du fonds de réserve
 
 par compartiment du Fonds Maitre de garantie Trésor » : conformément aux conventions relatives au Fonds de Mutualisation du 29 juin 2009 et Fonds de Réserve du 17 juin 2015, 90% des produits financiers issus des placements de ces fonds constatés au terme de l’année n-1, sont affectés au financement des compartiments du Fonds Maitre de garantie Trésor (se référer au tableau en partie 3 – article 3.4).
 
@@ -1513,7 +1513,7 @@ Les Fonds de garantie constituent une modalité sui generis de gestion financiè
 
 - Permettre à Bpifrance de garantir des crédits accordés par les banques de place sur des financements risqués et, partant, de combler des failles de marché (vision activité) ;
 
- Cantonner le risque potentiel lié à cette activité afin de protéger les fonds propres de la Banque (vision financière et risque).
+• Cantonner le risque potentiel lié à cette activité afin de protéger les fonds propres de la Banque (vision financière et risque).
 
 Les fonds de garantie sont des éléments de la comptabilité de Bpifrance destinés à lui permettre de rendre compte à l’État de l’utilisation des fonds que ce dernier lui verse pour lui permettre de remplir sa mission d’intérêt économique général.
 
@@ -1551,7 +1551,7 @@ La constitution d’un fonds de garantie repose sur la signature d’une convent
 
 - Les règles d’éligibilité du dispositif mis en place au titre du Fonds de Garantie ;
 
- Les règles de fonctionnement du Fonds de garantie.
+• Les règles de fonctionnement du Fonds de garantie.
 
 Les règles d’éligibilité précisent les éléments suivants :
 
@@ -1563,7 +1563,7 @@ Les règles d’éligibilité précisent les éléments suivants :
 
 - La quotité maximum : part du risque supporté par le Fonds de garantie ;
 
- Coût de la garantie : montant acquitté par les organismes financiers bénéficiaires de la garantie.
+• Coût de la garantie : montant acquitté par les organismes financiers bénéficiaires de la garantie.
 
 Les règles de fonctionnement du Fonds de garantie précisent les éléments suivants :
 
@@ -1579,7 +1579,7 @@ Les règles de fonctionnement du Fonds de garantie précisent les éléments sui
 
 - Les éléments de reporting (activité, solde comptable du Fonds) dus au dotateur et qui lui permettent de suivre le bon déroulement du dispositif ;
 
- Les autres dispositions juridiques (confidentialité, protection données personnelles, dénonciation, etc.).
+• Les autres dispositions juridiques (confidentialité, protection données personnelles, dénonciation, etc.).
 
 Les éléments relatifs aux fonds de garantie actifs et bénéficiant de dotations de l’État font l’objet d’une revue complète par les commissaires aux comptes. Ils sont publiés en annexe 5 du présent rapport.
 

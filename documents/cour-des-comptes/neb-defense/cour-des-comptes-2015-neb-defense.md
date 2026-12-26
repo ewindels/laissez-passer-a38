@@ -120,7 +120,7 @@ Dépenses fiscales
 
 ###### Principaux opérateurs :
 
- École polytechnique (X)  Office national d’études et de recherches aérospatiales (ONERA)  Institut supérieur de l’aéronautique et de l’espace (ISAE)
+• École polytechnique (X) • Office national d’études et de recherches aérospatiales (ONERA) • Institut supérieur de l’aéronautique et de l’espace (ISAE)
 
 Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 
@@ -246,7 +246,7 @@ La hausse des crédits affectés à la mission Défense lors de l’actualisatio
 
 En 2015, l’exécution budgétaire a été significativement marquée :
 
- par les attentats de janvier 2015 et le lancement de l’opération Sentinelle (176 M€3). L’évolution du schéma d’emplois associé a creusé l’insuffisance prévisionnelle du titre 2 ;  par les opérations extérieures qui ont continué à un rythme soutenu (1,11 Md€), bien au-delà de celui programmé en LFI ou dans la LPM (0,45 Md€) ;  enfin, le remplacement de 2,1 Md€ de ressources exceptionnelles par des crédits budgétaires, comme l’a analysé la Cour dans son rapport public annuel 2016. Ces crédits budgétaires ont toutefois été ouverts tardivement, le 30 décembre 2015, ce qui a conduit à des tensions de trésorerie.
+• par les attentats de janvier 2015 et le lancement de l’opération Sentinelle (176 M€3). L’évolution du schéma d’emplois associé a creusé l’insuffisance prévisionnelle du titre 2 ; • par les opérations extérieures qui ont continué à un rythme soutenu (1,11 Md€), bien au-delà de celui programmé en LFI ou dans la LPM (0,45 Md€) ; • enfin, le remplacement de 2,1 Md€ de ressources exceptionnelles par des crédits budgétaires, comme l’a analysé la Cour dans son rapport public annuel 2016. Ces crédits budgétaires ont toutefois été ouverts tardivement, le 30 décembre 2015, ce qui a conduit à des tensions de trésorerie.
 
 Entre programmation en LFI et exécution, la mission Défense a bénéficié de l’ouverture de + 4,21 Md€ de CP hors CAS Pensions, dont 2,14 Md€ en substitution des recettes exceptionnelles, 0,95 Md€ lié au BPC4 et 0,83 Md€ aux autres fonds de concours/attribution de produit. Hors substitution des sources de financement (budgétisation des ressources exceptionnelles) et évènement lié au BPC, et en tenant compte du gel de fin d’année (0,59 Md€), les crédits de paiement pour l’exercice 2015 ont été renforcés in fine de + 0,27 Md€.
 
@@ -887,7 +887,7 @@ Concernant le P178, l’augmentation significative correspond aux efforts suppl�
 
 Douze opérateurs sont financés par la mission Défense, dont deux pour lesquels celle-ci n’est pas chef de file (CEA et IRSN). Ce périmètre est stable depuis 2011.
 
- Programme 212 : le musée de l’armée, le musée national de la marine, le musée de l’air et de l’espace, le Service hydrographique et océanographique de la marine (SHOM), l’Etablissement de communication et de production de la défense (ECPAD), le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) et l’Institut de radioprotection et de sûreté nucléaire.  Programme 144 : l’École nationale supérieure de techniques avancées Bretagne, l’Ecole nationale supérieure de techniques avancées ParisTech, l’Institut supérieur de l’aéronautique et de l’espace (ISAE), l’Office national d’études et de recherches aérospatiales (ONERA) et l’Ecole polytechnique.
+• Programme 212 : le musée de l’armée, le musée national de la marine, le musée de l’air et de l’espace, le Service hydrographique et océanographique de la marine (SHOM), l’Etablissement de communication et de production de la défense (ECPAD), le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) et l’Institut de radioprotection et de sûreté nucléaire. • Programme 144 : l’École nationale supérieure de techniques avancées Bretagne, l’Ecole nationale supérieure de techniques avancées ParisTech, l’Institut supérieur de l’aéronautique et de l’espace (ISAE), l’Office national d’études et de recherches aérospatiales (ONERA) et l’Ecole polytechnique.
 
 ###### 2.5.1 Un plafond d’emploi des opérateurs stable, mais une forte croissance anticipée des emplois hors plafond
 
@@ -1232,7 +1232,7 @@ Pour l’année 2015, la LPM actualisée prévoit, dans son rapport annexé, que
 
 Les ressources issues de cessions ne représentent donc plus que 0,6 % des ressources financières totales de la LPM sur 2015-2019, soit :
 
- 730 M€ de ressources issues de cessions immobilières ;  200 M€ de ressources issues de cessions de matériels.
+• 730 M€ de ressources issues de cessions immobilières ; • 200 M€ de ressources issues de cessions de matériels.
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
@@ -1336,11 +1336,11 @@ Le PLF 2016 est également caractérisé par la mise en place progressive d’in
 
 Principaux axes d’amélioration pour le PLF 2016 :
 
- la poursuite de la rationalisation du dispositif de performance du ministère (objectifs en diminution : - 4 % et indicateurs stabilisés) à la demande de la DB ;  l’introduction d’un nouvel indicateur relatif au T2 ministériel (P212) pour mesurer le taux de satisfaction des employeurs ;  l’effort poursuivi de justification des prévisions et des cibles (notamment pour le P146, le P178 et les programmes du SGA).
+• la poursuite de la rationalisation du dispositif de performance du ministère (objectifs en diminution : - 4 % et indicateurs stabilisés) à la demande de la DB ; • l’introduction d’un nouvel indicateur relatif au T2 ministériel (P212) pour mesurer le taux de satisfaction des employeurs ; • l’effort poursuivi de justification des prévisions et des cibles (notamment pour le P146, le P178 et les programmes du SGA).
 
 Les indicateurs de performance du ministère de la défense sont orientés selon 3 axes :
 
- « efficacité socio-économique » à 44 % (16 indicateurs au profit du citoyen),  « efficience » à 44 % (16 indicateurs au profit du contribuable),  « qualité de service » à 11 % (4 indicateurs au profit des bénéficiaires/ usagers).
+• « efficacité socio-économique » à 44 % (16 indicateurs au profit du citoyen), • « efficience » à 44 % (16 indicateurs au profit du contribuable), • « qualité de service » à 11 % (4 indicateurs au profit des bénéficiaires/ usagers).
 
 Le dispositif de performance du ministère de la défense se stabilise désormais autour de 23 objectifs (-1/ PAP 2015) et de 36 indicateurs (stable / PAP 2015).
 

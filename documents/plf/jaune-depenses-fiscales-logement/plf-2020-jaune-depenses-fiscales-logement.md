@@ -34,7 +34,7 @@ errata: []
 
 Une grande variété de dépenses fiscales participe à la mise en œuvre de la politique du logement : accompagnement de l’effort de construction de logements sociaux, amélioration de l’habitat privé, soutien à l’accession à la propriété, etc. Le patrimoine immobilier est imposé lors de sa production, de son acquisition, de sa cession et durant sa période de détention. Les leviers fiscaux de la politique du logement sont donc nombreux et permettent d’agir sur des populations ciblées : particuliers accédant à la propriété, particuliers propriétaires occupants ou bailleurs, organismes de logement social. L’évolution des dépenses fiscales relatives au logement entre 2018 et 2020 figure dans le tableau des dépenses fiscales du projet annuel de performance du programme 135 « Urbanisme, territoires et amélioration de l’habitat » annexé au projet de loi de finances pour 2020. Avec environ 14 milliards d’euros de dépenses fiscales rattachées directement ou indirectement, le programme 135 est l’un des plus importants programmes de l’État en termes de volume de dépenses fiscales. Ce rapport présente les principales dépenses fiscales du programme 135 selon les trois objectifs poursuivis par ces dépenses :
 
- inciter à l’amélioration de l’habitat,  favoriser le développement de l’offre de logements,  soutenir le secteur du logement social. Par ailleurs, certaines dépenses fiscales relatives au logement sont rattachées à d’autres programmes, comme le dispositif « Malraux », rattaché au programme 175 « Patrimoines », ou le Crédit d’impôt transition énergétique (CITE), rattaché au programme 174 « Énergie, climat et après-mines », qui contribue à la rénovation énergétique des logements. Ces dépenses ne sont pas incluses dans l’analyse de ce rapport.
+• inciter à l’amélioration de l’habitat, • favoriser le développement de l’offre de logements, • soutenir le secteur du logement social. Par ailleurs, certaines dépenses fiscales relatives au logement sont rattachées à d’autres programmes, comme le dispositif « Malraux », rattaché au programme 175 « Patrimoines », ou le Crédit d’impôt transition énergétique (CITE), rattaché au programme 174 « Énergie, climat et après-mines », qui contribue à la rénovation énergétique des logements. Ces dépenses ne sont pas incluses dans l’analyse de ce rapport.
 
 ## 1. Inciter à l’amélioration de l’habitat
 
@@ -283,9 +283,9 @@ La difficulté à évaluer l’atteinte des objectifs assignés à la TVA à 5,5
 
 Des simulations micro et macro-économiques réalisés par le ministère en charge du logement en 2018, à partir de modèles d’évaluation développés par l’Ademe, permettent d’estimer l’impact positif d’un taux réduit de TVA sur les travaux de rénovation énergétique par rapport au taux de 10 % :
 
- une augmentation du nombre de rénovations énergétiques : + 127 000 sur une année ;
+• une augmentation du nombre de rénovations énergétiques : + 127 000 sur une année ;
 
- une augmentation de 10 000 emplois à terme.
+• une augmentation de 10 000 emplois à terme.
 
 D’après le modèle Res-IRF (outil d’évaluation économique de la transition énergétique développé par le Centre International de Recherche sur l’Environnement et le Développement – CIRED – et utilisé par le ministère en charge de l’énergie), le rapport coût-efficacité en énergie conventionnelle s’établit à 0,05 € par kWh évité pour la TVA à 5,5 %.
 

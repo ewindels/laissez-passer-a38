@@ -2069,7 +2069,7 @@ La dépense s’élève à 3,7 M€ en autorisations d’engagement et en crédi
 <!-- entete-page: 60 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p060-t126 pages=60 -->
-|  | Coût unitaire d’une action de parrainage (1) | Objectif/Réalisé (2) | Coût année pleine (3) = (1)  (2) | Cofinancements mobilisables localement * (4) | Crédits (3)  (4) |
+|  | Coût unitaire d’une action de parrainage (1) | Objectif/Réalisé (2) | Coût année pleine (3) = (1) × (2) | Cofinancements mobilisables localement * (4) | Crédits (3) × (4) |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2012 (AE) | 305 € | 26 230 | 8 M€ | 50 % du coût | 4 M€ |
 | Consommation 2012 (AE) | 305 € | 24 262 | 7,4 M€ | 50 % du coût | 3,7 M€ |
@@ -4197,7 +4197,7 @@ Les préretraites progressives (PRP) ont été supprimées par l’article 12 de
 <!-- tableau id=p113-t384 pages=113 -->
 Les écarts à la prévision de la LFI pour 2012 constatés en réalisation sont retracés ci-dessous : Prévision
 
-| Nombre moyen mensuel de bénéficiaires (1) | Allocation moyenne mensuelle (2) | Coût brut des allocations (3) = (1)  (2) x 12 | Frais de gestion de Pôle emploi | Coût brut des PRP (5) = (3) + (4) |
+| Nombre moyen mensuel de bénéficiaires (1) | Allocation moyenne mensuelle (2) | Coût brut des allocations (3) = (1) × (2) x 12 | Frais de gestion de Pôle emploi | Coût brut des PRP (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 487 | 762 € | 4,45 M€ | 0 04 M€ | 4,50 M€ |
 <!-- /tableau -->
@@ -4207,7 +4207,7 @@ Les écarts à la prévision de la LFI pour 2012 constatés en réalisation sont
 <!-- tableau id=p113-t480 pages=113 -->
 Réalisation
 
-| Nombre moyen mensuel de bénéficiaires (1) | Allocation moyenne mensuelle (2) | Coût brut des allocations (3) = (1)  (2) x 12 | Frais de gestion de Pôle emploi | Coût brut des PRP (5) = (3) + (4) |
+| Nombre moyen mensuel de bénéficiaires (1) | Allocation moyenne mensuelle (2) | Coût brut des allocations (3) = (1) × (2) x 12 | Frais de gestion de Pôle emploi | Coût brut des PRP (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 323 | 753 € | 2,92 M€ | 0,03 M€ | 2,95 M€ |
 <!-- /tableau -->
@@ -4230,7 +4230,7 @@ Les crédits relatifs aux CATS s’élevaient en LFI pour 2012 à 25,4 M€ en a
 <!-- tableau id=p114-t151 pages=114 -->
 La dépense au titre de l’année 2012 s’est établie à 21,61 M€ en autorisations d’engagement et en crédits de paiement, justifiée comme suit :
 
-| Nombre mensuel moyen de bénéficiaires (1) | Salaire mensuel moyen de référence (2) | Allocation mensuelle moyenne) (65 %) (3) = 65%  (2) | Participation de l’État (46,80 %) (4) = 46,8%  (3) | Coût brut des allocations (5) = (1)  (4)  12 | Prise en charge des cotisations de retraite complémentaire (6) = 3,05%  (1) * (2) * 12 | Crédits prévus en PLF 2011 (5) + (6) |
+| Nombre mensuel moyen de bénéficiaires (1) | Salaire mensuel moyen de référence (2) | Allocation mensuelle moyenne) (65 %) (3) = 65% × (2) | Participation de l’État (46,80 %) (4) = 46,8% × (3) | Coût brut des allocations (5) = (1) × (4) × 12 | Prise en charge des cotisations de retraite complémentaire (6) = 3,05% × (1) * (2) * 12 | Crédits prévus en PLF 2011 (5) + (6) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 103 | 2558,27 € | 1662,87 € | 778,23 € | 19,64 M€ | 1,97 M€ | 21,61 M€ |
 <!-- /tableau -->

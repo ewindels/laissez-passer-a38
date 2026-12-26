@@ -166,7 +166,7 @@ Quintiles 1 2
 
 4 5
 
-Source : SNDS ; traitement : Irdes, 2023.  Télécharger les données
+Source : SNDS ; traitement : Irdes, 2023. 🖱 Télécharger les données
 
 ### Deuxième mode d'adaptation : dans les zones les plus déficitaires, le temps de travail n'est pas plus élevé, mais le travail est plus intense
 
@@ -194,7 +194,7 @@ De plus, Silhol et al. (2020) se sont intéres­ sés aux zones qui sont devenue
 
 Lecture : Sur la période 2016-2022, dans les territoires appartenant au premier quintile d’APL en 2016, en moyenne, 47,8 % des MG libéraux sont toujours actifs en 2022, 25,1 % se sont installés depuis 2016, 27,1 % sont sortis avec, plus spécifiquement, un taux de 13,0 % de sortie pour un motif autre que la retraite.
 
-Source : SNDS ; traitement : Irdes, 2023.  Télécharger les données
+Source : SNDS ; traitement : Irdes, 2023. 🖱 Télécharger les données
 
 [^4]: 4 Autrement dit, la stratégie permettait d'éviter une partie du biais d'auto-sélection, avec des médecins qui se seraient installés dans les zones sous-dotées en toute connaissance de cause.
 

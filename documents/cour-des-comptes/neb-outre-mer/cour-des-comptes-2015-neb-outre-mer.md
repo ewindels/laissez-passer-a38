@@ -115,7 +115,7 @@ Nombre de dépenses fiscales : 26
 
 ###### Principal opérateur :
 
-######  L’Agence de l’Outre-Mer pour la Mobilité (LADOM)
+###### • L’Agence de l’Outre-Mer pour la Mobilité (LADOM)
 
 ###### Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 
@@ -417,18 +417,18 @@ Des crédits à hauteur de 76,95 M€ en AE et 78,95 M€ en CP ont fait l’obj
 
 Les montants mis en réserve pour le programme 123 s’élèvent à 70,87 M€ en AE et à 69,47 M€ en CP.
 
- Les dégels effectués pour utilisation en gestion
+▪ Les dégels effectués pour utilisation en gestion
 
 Sur les crédits mis en réserve, 47 % des AE et 8,63 % des CP ont été dégelés en fin de gestion aux fins d’usage en 2015 ce qui correspond en HT2 à 33,28 M€ en AE et 6,00 M€ en CP.
 
- Les dégels effectués pour report en 2016
+▪ Les dégels effectués pour report en 2016
 
 Des crédits ont été dégelés en vue de leur report sur l’année 2016 à hauteur de 18,65 M€ en CP  soit 26,84 % des CP mis en réserve. Ils sont destinés à couvrir notamment la ligne budgétaire unique, et également à effectuer des paiements au bénéfice du FEI et des contrats de projets et de développement.
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION OUTRE-MER 17 -->
 
- Les dégels effectués pour annulation
+▪ Les dégels effectués pour annulation
 
 Des crédits à hauteur de 37,59 M€ en AE et de 44,82 M€ en CP ont fait l’objet d’une annulation par décret en fin de gestion, soit 53,04 % des AE et 64,51% des CP mis en réserve.
 
@@ -436,15 +436,15 @@ Des crédits à hauteur de 37,59 M€ en AE et de 44,82 M€ en CP ont fait l’
 
 Les crédits du programme 138 mis en réserve s’élèvent en HT2 à 99,58 M€ en AE et à 98,52 M€ en CP, en T2 ils correspondent à 0,71 M€.
 
- Les dégels effectués pour utilisation en gestion
+▪ Les dégels effectués pour utilisation en gestion
 
 60,47 % des AE et 64,77 % des CP Hors T2 ont été dégelés en fin de gestion, à hauteur de 60,22 M€ en AE et de 63,82 M€ en CP,  pour couvrir les besoins des organismes de sécurité sociale dans le cadre de la compensation des exonérations de cotisations sociales patronales, ainsi que ceux de LADOM. Concernant le T2, CAS et Hors CAS, 75,42% des de la réserve a été dégelée soit 0,53 M€.
 
- Les dégels effectués pour report en 2016
+▪ Les dégels effectués pour report en 2016
 
 0,57 % des CP ont été dégelés en vue de leur report sur 2016 au profit du SMA soit 0,56 M€.
 
- Les dégels effectués pour annulation
+▪ Les dégels effectués pour annulation
 
 Des crédits à hauteur de 39,36 M€ en AE et de 34,14 M€ en CP, soit 39,52 % des AE et 34,65% des CP des crédits mis en réserve, ont fait l’objet d’une annulation par décrets n°2015-402 du 9 avril 2015, n°2015-639 du 9 juin 2015 et n°2015-1347 du 23 octobre 2015.
 
@@ -985,9 +985,9 @@ Le passage en établissement public administratif de l’Agence nécessite d’a
 
 Les enveloppes relevant du programme 138 ont ainsi fait l’objet d’abondements exceptionnels en fin de gestion :
 
- 9 000 000 € en AE et CP afin de régler les engagements les plus immédiats de la société et d’apurer une partie des dettes contractées auprès des transporteurs aériens en 2014 et en 2015,
+• 9 000 000 € en AE et CP afin de régler les engagements les plus immédiats de la société et d’apurer une partie des dettes contractées auprès des transporteurs aériens en 2014 et en 2015,
 
- 3 600 000 € de CP afin de faire face à l’accélération du rythme de facturations du marché AFPA en 2015.
+• 3 600 000 € de CP afin de faire face à l’accélération du rythme de facturations du marché AFPA en 2015.
 
 L’exercice 2016, présenté comme un exercice de transition, apparaît délicat pour l’Agence qui devra solder sa dette antérieure dans le courant du premier semestre, tout en réglant dans les délais, les interventions liées à l’activité 2016.
 
@@ -1184,7 +1184,7 @@ En dépit de la démarche de fiabilisation de la dette de l'Etat par retrait et 
 
 ###### Programme 123 « Conditions de vie outre-mer »
 
- Logement
+▪ Logement
 
 Le montant des restes à payer au titre de la LBU est évalué à fin 2015 à 823,5 M€, soit une diminution de 2% par rapport à celui enregistré à fin 2014 (843M€). Leur montant qui représente près de quatre annuités d’engagement sur cette ligne budgétaire, est considéré, par la DGOM, comme conforme au rythme d’avancement constaté pour les opérations financées en matière de logement social.
 
@@ -1209,11 +1209,11 @@ Source : DGOM
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
- Politique contractuelle
+▪ Politique contractuelle
 
 Le montant des restes à payer est évalué à 254 M€ au 31 décembre 2015, soit une baisse de 10% par rapport à fin 2014 (281M€). Cette diminution s’explique notamment par un rythme soutenu de consommation des CP pour les programmes relevant des contrats de plan Etat/Région (CPER), dans un contexte de transition entre l’ancienne génération et la nouvelle qui couvre la période 2015-2020. L’exigibilité des factures liées aux contreparties nationales du PO FEADER à fin 2015, sous peine de dégagement d’office, y contribue également.
 
- Divers
+▪ Divers
 
 Les autres dispositifs du programme 123 enregistrant des restes à payer dont l’échéance s’étale sur plusieurs exercices, concernent :
 
@@ -1311,7 +1311,7 @@ Source : DGOM
 
 ###### 2.9.1.2 La stabilité des indicateurs
 
-######  Une démarche globale de réduction des indicateurs
+###### ▪ Une démarche globale de réduction des indicateurs
 
 Dans le cadre des orientations interministérielles pour le triennal 2015-2017, la direction du budget a engagé une démarche de simplification du dispositif de performance visant à réduire le nombre d’indicateurs. Cette démarche tend à renforcer la lisibilité des projets annuels de performance afin d’améliorer la réflexion stratégique des responsables de programme. Dans cette perspective, la maquette du PAP 2015 de la mission outre-mer connaît deux évolutions affectant le programme 123 « Conditions de vie outre-mer ».
 
@@ -1324,7 +1324,7 @@ La seconde suppression concerne le sous-indicateur relatif aux bonifications de 
 
 La maquette de performance du programme 138 demeure pour sa part inchangée.
 
-######  Vers un indicateur synthétique de mission
+###### ▪ Vers un indicateur synthétique de mission
 
 La loi n°2015-411 du 14 avril 2015 portant sur  la prise en compte des nouveaux indicateurs de richesse dans la définition des politiques publiques prévoit que le gouvernement présente annuellement un rapport au Parlement sur les évolutions apportées dans ce domaine.
 

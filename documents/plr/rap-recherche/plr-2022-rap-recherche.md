@@ -14227,11 +14227,11 @@ Au regard des axes précités, l’ensemble des anciens projets a été réinter
 
 Biofonderie, plateforme de biologie de synthèse, lieu de production de démonstrateurs pour solutions d’ingénierie des systèmes biologiques. Ce projet, qui s’inscrit dans le projet régional francilien de création de quatre biofonderies au sein du DIM BioConvS (Domaine d’intérêt majeur BioConvergence pour la Santé), a fait l’objet d’une délibération de l’Assemblée générale du GIP le 25 novembre 2022 et de la signature d’un Bail emphythéotique avec la SEM Genopole le 29 novembre 2022.
 
-
+✇
 
 Protopia, ouverture d’un FoodTech Lab dans le domaine des protéines alternatives. Ce projet a été approuvé́ lors de l’Assemblée générale du 23 juin 2022, et doit être progressivement déployé en 2023 pour une mise en service en 2024.
 
-
+✇
 
 - Genopole a par ailleurs poursuivi les projets d’aménagement des bâtiments G1 et G2, avec la passation des marchés de travaux. Les travaux d’aménagement de G1 ont fait l’objet d’une réception fin 2022 et ceux concernant G2 ont été engagés en octobre 2022, pour une réception prévue en mars 2023.
 

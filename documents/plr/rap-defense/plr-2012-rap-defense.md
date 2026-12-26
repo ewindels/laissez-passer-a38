@@ -5486,7 +5486,7 @@ Les données présentées relatives à la réalisation des effectifs sont issues
 
 Le programme 178 rassemble 88 % des effectifs du ministère de la défense. Il se décompose en 16,5 % de personnel civil et 83,5 % de militaires. Le schéma d’emplois 2012 (au périmètre du PMEA) est fixé à -7 540 ETPT en LFI décomposés en :
 
- -3 570 ETPT au titre des extensions en année pleine des économies de 2011,  -3 472 ETPT au titre des économies en 2012,  - 503 ETPT au titre des transferts internes,  - 34 ETPT au titre des transferts externes,  +39 ETPT au titre des créations d'emplois Cyberdéfense y compris la mesure de périmètre des créations
+❑ -3 570 ETPT au titre des extensions en année pleine des économies de 2011, ❑ -3 472 ETPT au titre des économies en 2012, ❑ - 503 ETPT au titre des transferts internes, ❑ - 34 ETPT au titre des transferts externes, ❑ +39 ETPT au titre des créations d'emplois Cyberdéfense y compris la mesure de périmètre des créations
 
 <!-- tableau id=p144-t272 pages=144 -->
 2010 et 2011. Le tableau suivant présente la répartition des effectifs militaires selon les responsables organiques.
@@ -9794,7 +9794,7 @@ SCHEMA D’EMPLOIS
 <!-- p. 262 -->
 <!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-Les données présentées relatives à la réalisation des effectifs sont issues de l’outil interministériel de décompte des emplois INDIA-ODE. Le programme 212 rassemble 4,5 % des effectifs du ministère de la défense. Il se décompose en 76,5 % de personnel civil et 23,5 % de militaires. Le schéma d’emplois 2012 (au périmètre du PMEA) est fixé à +554 ETPT en LFI décomposés en :  -130 ETPT au titre des extensions en année pleine des économies de 2011 ;  -114 ETPT au titre des économies en 2012 ;  + 873 ETPT au titre des transferts internes ;  - 75 ETPT au titre des transferts externes.
+Les données présentées relatives à la réalisation des effectifs sont issues de l’outil interministériel de décompte des emplois INDIA-ODE. Le programme 212 rassemble 4,5 % des effectifs du ministère de la défense. Il se décompose en 76,5 % de personnel civil et 23,5 % de militaires. Le schéma d’emplois 2012 (au périmètre du PMEA) est fixé à +554 ETPT en LFI décomposés en : ❑ -130 ETPT au titre des extensions en année pleine des économies de 2011 ; ❑ -114 ETPT au titre des économies en 2012 ; ❑ + 873 ETPT au titre des transferts internes ; ❑ - 75 ETPT au titre des transferts externes.
 
 ### FLUX DE SORTIES ET D’ENTREES
 
@@ -16635,7 +16635,7 @@ Le programme 146 rassemble 4 % des effectifs du ministère de la défense. Il se
 
 Le schéma d’emplois 2012 (au périmètre du PMEA) est fixé à -496 ETPT décomposés en :
 
- -150 ETPT au titre des extensions en année pleine des économies de 2011,  -159 ETPT au titre des économies en 2012,  -230 ETPT au titre des transferts internes,  -1 ETPT au titre des transferts externes,  +44 ETPT au titre des créations cyberdéfense y compris la mesure de périmètre des créations 2010 et 2011.
+❑ -150 ETPT au titre des extensions en année pleine des économies de 2011, ❑ -159 ETPT au titre des économies en 2012, ❑ -230 ETPT au titre des transferts internes, ❑ -1 ETPT au titre des transferts externes, ❑ +44 ETPT au titre des créations cyberdéfense y compris la mesure de périmètre des créations 2010 et 2011.
 
 ### FLUX DE SORTIES ET D’ENTRÉES
 
