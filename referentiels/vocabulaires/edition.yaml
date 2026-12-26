@@ -1,0 +1,6 @@
+cle: edition
+sens: l'année de l'édition qui arrête une valeur révisable
+# Seulement quand la phase est marquée par-edition (une prévision révisée, une cible) : deux éditions
+# donnent alors deux valeurs, pas une contradiction. Ailleurs, l'édition est de la provenance.
+ouvert: true
+forme: \d{4}

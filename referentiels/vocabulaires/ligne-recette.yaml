@@ -1,0 +1,50 @@
+cle: ligne-recette
+sens: code d'une ligne de recette de l'état A du budget général (1101), ou d'un de ses regroupements (21)
+ouvert: true
+forme: \d{2}|\d{4}
+# Une règle réciproque vaut dans les deux sens : un point qui porte tous les tags que le code
+# implique reçoit aussi le code. La synthèse (« Impôt sur le revenu brut ») et l'état A (1101) ont
+# alors les mêmes tags, et le code reste cherchable des deux côtés.
+# Les codes 200-11-05 du tome I ne sont pas des lignes : ce sont des actions et sous-actions du
+# programme 200 (programme, action, sous-action).
+regles:
+- motif: 1\d{3}
+  implique:
+    grandeur: recette-brute
+    budget: budget-general
+  pourquoi: une ligne de recette fiscale de l'état A est un produit brut, du budget général
+- motif: 2\d(\d{2})?
+  implique:
+    grandeur: recette
+    budget: budget-general
+  pourquoi: une ligne de recette non fiscale n'a pas de remboursements ni de dégrèvements
+- motif: '1101'
+  implique:
+    impot: impot-sur-le-revenu
+  reciproque: true
+  pourquoi: la ligne 1101 est l'impôt sur le revenu
+- motif: '1301'
+  implique:
+    impot: impot-sur-les-societes
+  reciproque: true
+  pourquoi: la ligne 1301 est l'impôt sur les sociétés
+- motif: '1501'
+  implique:
+    impot: accise-sur-les-produits-energetiques
+  reciproque: true
+  pourquoi: la ligne 1501 est l'accise sur les produits énergétiques
+- motif: '1502'
+  implique:
+    impot: accise-sur-les-gaz-naturels
+  reciproque: true
+  pourquoi: la ligne 1502 est l'accise sur les gaz naturels
+- motif: '1503'
+  implique:
+    impot: accise-sur-l-electricite
+  reciproque: true
+  pourquoi: la ligne 1503 est l'accise sur l'électricité
+- motif: '1601'
+  implique:
+    impot: taxe-sur-la-valeur-ajoutee
+  reciproque: true
+  pourquoi: la ligne 1601 est la taxe sur la valeur ajoutée

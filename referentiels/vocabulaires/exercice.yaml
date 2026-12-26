@@ -1,0 +1,6 @@
+cle: exercice
+sens: l'année à laquelle se rapporte la valeur (exercice budgétaire, année civile)
+# Toujours présente. Le nom est celui de referentiels/composants.json et du Fiscal Data Package
+# (fiscalPeriod). La forme pourra s'élargir (trimestre, année scolaire) sans changer de clé.
+ouvert: true
+forme: \d{4}

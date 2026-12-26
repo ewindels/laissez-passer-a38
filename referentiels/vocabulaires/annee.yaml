@@ -1,4 +1,0 @@
-cle: annee
-sens: l'exercice auquel se rapporte la valeur
-ouvert: true
-forme: \d{4}

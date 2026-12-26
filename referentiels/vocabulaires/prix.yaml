@@ -1,0 +1,5 @@
+cle: prix
+sens: la base de prix d'un montant en euros constants
+absent: euros courants
+ouvert: true
+forme: constants-\d{4}

@@ -1,0 +1,18 @@
+cle: poste
+sens: un poste du produit d'un impôt, par mode de recouvrement ou par assiette
+absent: tout le produit
+# Ancien slug « composante », hors vocabulaire. Les transferts à une administration vont dans
+# administration, pas ici.
+valeurs:
+  prelevement-a-la-source:
+    nom: Prélèvement à la source
+    motifs:
+    - ^prelevement a la source\b
+  retenue-a-la-source:
+    nom: Retenue à la source
+    motifs:
+    - ^retenues? a la source\b
+  acomptes-contemporains:
+    nom: Acomptes contemporains
+    motifs:
+    - ^acomptes contemporains\b

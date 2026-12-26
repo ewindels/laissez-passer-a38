@@ -1,5 +1,10 @@
 cle: budget
-sens: le budget qui porte le montant
+sens: le budget de l'État qui porte le montant
+absent: tous les budgets de l'administration
 valeurs:
-  etat:
-    nom: Budget de l'État
+  budget-general:
+    nom: Budget général
+    implique:
+      administration: etat
+  # Pour ne pas bloquer : budgets-annexes, comptes-speciaux (le budget annexe ou le compte précis
+  # se lit par sa mission).

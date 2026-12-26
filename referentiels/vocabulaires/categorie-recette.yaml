@@ -1,0 +1,18 @@
+cle: categorie-recette
+sens: une catégorie de recettes, pour un total qui n'est ni un impôt ni une ligne
+absent: toutes les recettes du budget
+# Seulement sur les totaux : un impôt ou une ligne ne porte pas sa catégorie.
+valeurs:
+  recettes-fiscales:
+    nom: Recettes fiscales
+    motifs:
+    - ^recettes fiscales\b
+  recettes-non-fiscales:
+    nom: Recettes non fiscales
+    motifs:
+    - ^recettes non fiscales\b
+  autres-recettes-fiscales:
+    nom: Autres recettes fiscales
+    # reste du tableau : son périmètre dépend des impôts que l'édition détaille
+    motifs:
+    - ^autres recettes fiscales\b
