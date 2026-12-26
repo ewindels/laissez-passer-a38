@@ -857,21 +857,19 @@ Une enveloppe pour les prestations sociales de 716 000 € a été prévue pour 
 <!-- tableau id=p036-t173 pages=36 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 194 096 751 |  |  | 1 193 638 972 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 168 564 327 | 1 314 189 607 | 12 847 385 | 1 290 032 222 | 1 302 879 607 | 21 150 344 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 14 650 344 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 6 500 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 1 194 096 751 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 1 193 638 972 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 168 564 327 |
+| AE demandées pour 2010 | (4) | 1 314 189 607 |
+| CP demandés sur AE antérieures à 2010* | (5) | 12 847 385 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 1 290 032 222 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 1 302 879 607 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 21 150 344 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 14 650 344 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 6 500 000 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant inscrit dans le tableau ci-dessus au titre du solde des engagements non couverts par des paiements au 31 décembre 2008 doit être minoré des retraits sur engagements intervenus au cours des gestions précédentes, ramenant le total des restes à payer à cette date à 77 810 007 €. Sur ces engagements, 56 M€ correspondent à des opérations ouvertes dans le cadre de mesures pour l'emploi qui ont été transférés au ministère chargé de l'emploi. En outre, les efforts menés en 2009 et qui seront poursuivis en 2010 au niveau du traitement des autorisations d'engagements permettront de procéder à des clôtures d'opérations et à des retraits d'engagements estimés au total à 12 M€ pour ces deux années. Au 31 décembre 2010, les engagements non couverts s'élèveront à 21,15 M€ et concerneront en premier lieu la formation en mobilité : 9,84 M€  seront nécessaires  les années ultérieures pour assurer la rémunération des stagiaires entrés dans les dispositifs en 2009. Par ailleurs, pour solder les opérations d’infrastructures qui seront lancées en 2010 au titre de la montée en puissance du SMA 6000, 11,31 M€ seront mobilisés en 2011 (5,81 M€) et 2012 (5,50 M€).
 <!-- /tableau -->
@@ -2099,21 +2097,19 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p075-t173 pages=75 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 789 258 160 |  |  | 701 614 801 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 1 242 335 539 | 773 503 540 | 389 914 867 | 296 827 909 | 686 742 776 | 1 235 000 000 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 325 000 000 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 380 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 530 000 000 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 789 258 160 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 701 614 801 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 1 242 335 539 |
+| AE demandées pour 2010 | (4) | 773 503 540 |
+| CP demandés sur AE antérieures à 2010* | (5) | 389 914 867 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 296 827 909 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 686 742 776 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 1 235 000 000 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 325 000 000 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 380 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 530 000 000 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant inscrit dans le tableau ci-dessus au titre du solde des engagements non couverts par des paiements au 31 décembre 2008 est le montant inscrit dans le RAP 2008 minoré des retraits sur engagements annulés par la loi de règlement du 10 août 2009 ainsi que ceux opérés avant le 1er janvier 2006. Ainsi, le total de 1 392 617 878 € est corrigé des retraits d’engagement à hauteur de 150 282 339 €, ramenant le total des restes à payer à cette date à 1 242 335 539 €. Par ailleurs, 60 M€ en crédits de paiements ont été obtenus en cours de gestion 2009 au titre du plan de relance afin d'assurer le financement des opérations contractuelles déjà engagées. En outre, les efforts menés en 2009 et qui seront poursuivis en 2010 au niveau du traitement des autorisations d'engagements permettront de procéder à des clôtures d'opérations et à des retraits d'engagements estimés à 122 M€ pour ces deux années. Au regard de ces estimations, 1 235 000 000 € seront donc nécessaires à l'issue de l'exercice 2010 pour solder les engagements de l'État sur le programme 123. Ces opérations concernent essentiellement la participation du programme aux opérations en faveur du logement social et aux opérations d'investissement engagées dans le cadre des contrats de projets et de développement qui se déroulent sur plusieurs exercices.
 <!-- /tableau -->

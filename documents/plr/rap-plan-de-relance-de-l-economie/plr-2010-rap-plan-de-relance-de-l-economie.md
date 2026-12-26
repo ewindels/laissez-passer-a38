@@ -1012,24 +1012,32 @@ Le faible nombre de collectivités engagées dans le Plan de relance de l'écono
 <!-- tableau id=p039-t184 pages=39 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 18 088 999 |  |  |  |  |  |  |
-|  | 18 088 999 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2010 |  |  |  |  |  |  |
-|  | 2 100 999 |  |  |  |  |  |  |
-|  | 2 100 999 |  |  |  |  |  |  |
-|  | AE affectées |  |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2010 (*) |  |  |  |  | en 2010 (**) |  |
-|  |  |  |  |  |  | 494 655 000 |  |
-|  |  |  |  |  |  | 494 655 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | AE engagées en 2010 | Écart entre AE LR et AE RAP | Total des engagements réalisés au 31/12/2010 | CP consommés en 2010 sur engagements antérieurs à 2010 | CP consommés en 2010 sur engagements 2010 | Total des CP consommés en 2010 | Solde des engagements non couverts par des paiements au 31/12/2010 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-| › 453 366 000 | 15 988 000 | 0 | 469 354 000 | 453 366 000 | 15 988 000 | 469 354 000 | 0 |
-| › 453 366 000 | 15 988 000 | 0 | 469 354 000 | 453 366 000 | 15 988 000 | 469 354 000 | 0 |
-|  | AE reportées |  |  |  |  | CP reportés |  |
-|  | sur 2011 |  |  |  |  | sur 2011 |  |
-|  | 0 |  |  |  |  | 0 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2010 (**) |  | 18 088 999 |
+| + |  | 18 088 999 |
+| AE non affectées au 31/12/2010 |  | 2 100 999 |
+| + |  | 2 100 999 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | (1) | 453 366 000 |
+| + |  | 453 366 000 |
+| AE affectées non engagées au 31/12/2010 (*) AE engagées en 2010 | (2) | 15 988 000 |
+| + |  | 15 988 000 |
+| Écart entre AE LR et AE RAP | (3) | 0 |
+| + |  | 0 |
+| Total des engagements réalisés au 31/12/2010 | (4) = (1)+(2)+(3) | 469 354 000 |
+| + |  | 469 354 000 |
+| CP consommés en 2010 sur engagements antérieurs à 2010 | (5) = (7) - (6) | 453 366 000 |
+| + |  | 453 366 000 |
+| CP consommés en 2010 sur engagements 2010 | (6) | 15 988 000 |
+| + |  | 15 988 000 |
+| Total des CP consommés en 2010 | (7) | 469 354 000 |
+| + |  | 469 354 000 |
+| Solde des engagements non couverts par des paiements au 31/12/2010 | (8) = (4) - (7) | 0 |
+| + |  | 0 |
+| CP ouverts en 2010 (**) |  | 494 655 000 |
+| + |  | 494 655 000 |
+| AE reportées sur 2011 |  | 0 |
+| CP reportés sur 2011 |  | 0 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.
@@ -3070,25 +3078,32 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 <!-- tableau id=p093-t184 pages=93 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 1 392 855 031 |  |  |  |  |  |  |
-|  | 1 392 855 031 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2010 |  |  |  |  |  |  |
-|  | 33 681 333 |  |  |  |  |  |  |
-|  | 33 681 333 |  |  |  |  |  |  |
-|  | AE affectées |  |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2010 (*) |  |  |  |  | en 2010 (**) |  |
-|  |  |  |  |  |  | 1 614 027 189 |  |
-|  |  |  |  |  |  | 1 614 027 189 |  |
-| Engagements sur | AE engagées | Écart | Total des | CP consommés | CP consommés | Total des CP | Solde des |
-| années antérieures non couverts par des paiements au 31/12/2009 | en 2010 | entre AE LR et AE RAP | engagements réalisés au 31/12/2010 | en 2010 sur engagements antérieurs à 2010 | en 2010 sur engagements 2010 | consommés en 2010 | engagements non couverts par des paiements au 31/12/2010 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-| › 235 843 631 | 1 359 173 698 | 0 | 1 595 017 329 | 235 843 631 | 1 359 173 698 | 1 595 017 329 | 0 |
-| › 235 843 631 | 1 359 173 698 | 0 | 1 595 017 329 | 235 843 631 | 1 359 173 698 | 1 595 017 329 | 0 |
-|  | AE reportées |  |  |  |  | CP reportés |  |
-|  | sur 2011 |  |  |  |  | sur 2011 |  |
-|  | 0 |  |  |  |  | 0 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2010 (**) |  | 1 392 855 031 |
+| + |  | 1 392 855 031 |
+| AE non affectées au 31/12/2010 |  | 33 681 333 |
+| + |  | 33 681 333 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | (1) | 235 843 631 |
+| + |  | 235 843 631 |
+| AE affectées non engagées au 31/12/2010 (*) AE engagées en 2010 | (2) | 1 359 173 698 |
+| + |  | 1 359 173 698 |
+| Écart entre AE LR et AE RAP | (3) | 0 |
+| + |  | 0 |
+| Total des engagements réalisés au 31/12/2010 | (4) = (1)+(2)+(3) | 1 595 017 329 |
+| + |  | 1 595 017 329 |
+| CP consommés en 2010 sur engagements antérieurs à 2010 | (5) = (7) - (6) | 235 843 631 |
+| + |  | 235 843 631 |
+| CP consommés en 2010 sur engagements 2010 | (6) | 1 359 173 698 |
+| + |  | 1 359 173 698 |
+| Total des CP consommés en 2010 | (7) | 1 595 017 329 |
+| + |  | 1 595 017 329 |
+| Solde des engagements non couverts par des paiements au 31/12/2010 | (8) = (4) - (7) | 0 |
+| + |  | 0 |
+| CP ouverts en 2010 (**) |  | 1 614 027 189 |
+| + |  | 1 614 027 189 |
+| AE reportées sur 2011 |  | 0 |
+| CP reportés sur 2011 |  | 0 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.
@@ -4491,23 +4506,32 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 <!-- tableau id=p133-t184 pages=133 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 130 256 700 |  |  |  |  |  |  |
-|  | 130 256 700 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2010 |  |  |  |  |  |  |
-|  | 540 704 |  |  |  |  |  |  |
-|  | 540 704 |  |  |  |  |  |  |
-|  | AE affectées |  |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2010 (*) |  |  |  |  | en 2010 (**) |  |
-|  |  |  |  |  |  | 389 969 515 |  |
-|  |  |  |  |  |  | 389 969 515 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | AE engagées en 2010 | Écart entre AE LR et AE RAP | Total des engagements réalisés au 31/12/2010 | CP consommés en 2010 sur engagements antérieurs à 2010 | CP consommés en 2010 sur engagements 2010 | Total des CP consommés en 2010 | Solde des engagements non couverts par des paiements au 31/12/2010 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-| › 244 712 815 | 129 715 996 | 0 | 374 428 811 | 244 712 815 | 129 715 996 | 374 428 811 | 0 |
-| › 244 712 815 | 129 715 996 | 0 | 374 428 811 | 244 712 815 | 129 715 996 | 374 428 811 | 0 |
-|  | AE reportées sur 2011 |  |  |  |  | CP reportés sur 2011 |  |
-|  | 0 |  |  |  |  | 0 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2010 (**) |  | 130 256 700 |
+| + |  | 130 256 700 |
+| AE non affectées au 31/12/2010 |  | 540 704 |
+| + |  | 540 704 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | (1) | 244 712 815 |
+| + |  | 244 712 815 |
+| AE affectées non engagées au 31/12/2010 (*) AE engagées en 2010 | (2) | 129 715 996 |
+| + |  | 129 715 996 |
+| Écart entre AE LR et AE RAP | (3) | 0 |
+| + |  | 0 |
+| Total des engagements réalisés au 31/12/2010 | (4) = (1)+(2)+(3) | 374 428 811 |
+| + |  | 374 428 811 |
+| CP consommés en 2010 sur engagements antérieurs à 2010 | (5) = (7) - (6) | 244 712 815 |
+| + |  | 244 712 815 |
+| CP consommés en 2010 sur engagements 2010 | (6) | 129 715 996 |
+| + |  | 129 715 996 |
+| Total des CP consommés en 2010 | (7) | 374 428 811 |
+| + |  | 374 428 811 |
+| Solde des engagements non couverts par des paiements au 31/12/2010 | (8) = (4) - (7) | 0 |
+| + |  | 0 |
+| CP ouverts en 2010 (**) |  | 389 969 515 |
+| + |  | 389 969 515 |
+| AE reportées sur 2011 |  | 0 |
+| CP reportés sur 2011 |  | 0 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.

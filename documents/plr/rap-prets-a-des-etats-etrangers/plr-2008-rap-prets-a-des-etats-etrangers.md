@@ -553,17 +553,21 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 <!-- tableau id=p025-t173 pages=25 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 350 000 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | -178 516 513 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2008 (*) |  |  |  | CP ouverts en 2008 (**) |  |
-|  | 2 770 566 |  |  |  | 120 000 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 762 269 344 | 525 745 947 | 1 288 015 291 | 155 030 441 | 9 784 493 | 164 814 934 | 1 123 200 357 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 350 000 000 |
+| AE non affectées au 31/12/2008 |  | -178 516 513 |
+| AE affectées non engagées au 31/12/2008 (*) |  | 2 770 566 |
+| CP ouverts en 2008 (**) |  | 120 000 000 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 762 269 344 |
+| AE engagées en 2008 | (2) | 525 745 947 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 1 288 015 291 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 155 030 441 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 9 784 493 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 164 814 934 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 1 123 200 357 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS

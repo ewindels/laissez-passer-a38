@@ -1077,21 +1077,19 @@ Les engagements CPER : En 2010, les AE FNADT prévues pour les engagements CPER 
 <!-- tableau id=p041-t173 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 344 557 161 |  |  | 337 065 958 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 839 072 783 | 345 700 503 | 256 258 190 | 85 652 127 | 341 910 317 | 605 510 000 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 282 613 000 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 156 370 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 166 527 000 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 344 557 161 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 337 065 958 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 839 072 783 |
+| AE demandées pour 2010 | (4) | 345 700 503 |
+| CP demandés sur AE antérieures à 2010* | (5) | 256 258 190 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 85 652 127 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 341 910 317 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 605 510 000 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 282 613 000 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 156 370 000 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 166 527 000 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements sur années antérieures non couverts par les paiements au 31décembre 2008 (case 3) semblent ne pas tenir compte des retraits ou dégagements d’AE effectués sur ces années antérieures (chiffre non connu). Le montant tenant compte de ces opérations en gestion serait de 751,3 M€, soit 560,28 M€ au titre du FNADT et 191 M€ concernant la Prime d’aménagement du territoire (chiffres DIACT). Ce solde fera l’objet d’une correction lors de l’élaboration du rapport annuel de performance pour 2009. La prévision du solde des engagements non couverts par les CP au 31 décembre 2010 (case 8) intègre les retraits d’AE sur les années antérieures (2007 ; 2008 et 2009), soit au total 87,02 M€ dont 34,4 M€ déjà validés au titre de 2007 et 2008, ainsi que les crédits issus du plan de relance pour la couverture de la dette du FNADT, soit 70 M€ de CP. L’écart positif entre CP et AE en 2010, soit 51,21 M€, devrait également contribuer au recul des restes à couvrir fin 2010 qui devrait atteindre 565,51 M€, et non 605,51 M€ (case 8).
 <!-- /tableau -->
@@ -1937,21 +1935,19 @@ Le plan chlordécone étant inscrit au PITE jusqu'en 2010, la prévision pour 20
 <!-- tableau id=p071-t173 pages=71 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 41 931 253 |  |  | 46 160 942 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 301 396 609 | 39 265 356 | 27 113 729 | 9 114 286 | 36 228 015 | 72 304 171 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 34 014 249 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 28 610 919 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 9 679 003 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 41 931 253 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 46 160 942 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 301 396 609 |
+| AE demandées pour 2010 | (4) | 39 265 356 |
+| CP demandés sur AE antérieures à 2010* | (5) | 27 113 729 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 9 114 286 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 36 228 015 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 72 304 171 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 34 014 249 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 28 610 919 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 9 679 003 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le stock d’engagements sur années antérieures non couverts par des paiements au 31 décembre 2008 a été construit sur la base d’un périmètre du PITE comprenant 7 actions, soit 301,39 M€ (case 3). Selon le responsable de programme, ce chiffre serait en réalité de 255,9 M€. Le différentiel de 45,48 M€ correspondrait à un stock d’AE porté par le PITE au titre d’actions aujourd’hui retirées (Plan Durance, plan bois, etc.). Les actions 1, 3, 5 et 7 du programme 162 ont été retirées fin 2008 et les différentes opérations qu’elles portaient ont été transférées dans les programmes des ministères responsables des politiques publiques concernées, les engagements correspondants ayant été repris par ces programmes. Cependant, on peut d’ores et déjà souligner le poids très important de l’Agence de Financement des Infrastructures de Transport de France (AFITF) dans ces restes à couvrir. D’après le responsable de programme chargé de l’action 4, sur les 222 M€ de restes à payer constatés au 31 décembre 2008, une part importante est prise en charge par l’AFITF. Si on écarte les mesures couvertes par l’AFITF, les restes à payer sur le PITE tomberaient à 52,6 M€.
 <!-- /tableau -->

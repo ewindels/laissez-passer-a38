@@ -1601,24 +1601,34 @@ La LOPPSI 2 promeut un management soucieux d’accompagner les policiers qui exe
 <!-- tableau id=p054-t184 pages=54 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 8 820 146 221 |  |  |  |  |  |  |
-|  | 1 231 929 191 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2009 |  |  |  |  |  |  |
-|  | 119 230 329 |  |  |  |  |  |  |
-|  | 116 699 904 |  |  |  |  |  |  |
-|  | AE affectées |  |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2009 (*) |  |  |  |  | en 2009 (**) |  |
-|  | 77 747 740 |  |  |  |  | 8 733 180 899 |  |
-|  | 77 747 740 |  |  |  |  | 1 144 963 869 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE engagées en 2009 | Écart entre AE LR et AE RAP | Total des engagements réalisés au 31/12/2009 | CP consommés en 2009 sur engagements antérieurs à 2009 | CP consommés en 2009 sur engagements 2009 | Total des CP consommés en 2009 | Solde des engagements non couverts par des paiements au 31/12/2009 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-| › 674 667 730 | 8 623 168 152 | -913 310 | 9 296 922 572 | 219 788 473 | 8 497 566 346 | 8 717 354 819 | 579 567 753 |
-| › 674 667 730 | 1 037 481 547 | -913 310 | 1 711 235 967 | 219 788 473 | 911 879 741 | 1 131 668 214 | 579 567 753 |
-|  | AE reportées |  |  |  |  | CP reportés |  |
-|  | sur 2010 |  |  |  |  | sur 2010 |  |
-|  | 180 986 994 |  |  |  |  | 13 295 656 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2009 (**) |  | 8 820 146 221 |
+| + |  | 1 231 929 191 |
+| AE non affectées au 31/12/2009 |  | 119 230 329 |
+| + |  | 116 699 904 |
+| AE affectées non engagées au 31/12/2009 (*) |  | 77 747 740 |
+| + |  | 77 747 740 |
+| CP ouverts en 2009 (**) |  | 8 733 180 899 |
+| + |  | 1 144 963 869 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (1) | 674 667 730 |
+| + |  | 674 667 730 |
+| AE engagées en 2009 | (2) | 8 623 168 152 |
+| + |  | 1 037 481 547 |
+| Écart entre AE LR et AE RAP | (3) | -913 310 |
+| + |  | -913 310 |
+| Total des engagements réalisés au 31/12/2009 | (4) = (1)+(2)+(3) | 9 296 922 572 |
+| + |  | 1 711 235 967 |
+| CP consommés en 2009 sur engagements antérieurs à 2009 | (5) = (7) - (6) | 219 788 473 |
+| + |  | 219 788 473 |
+| CP consommés en 2009 sur engagements 2009 | (6) | 8 497 566 346 |
+| + |  | 911 879 741 |
+| Total des CP consommés en 2009 | (7) | 8 717 354 819 |
+| + |  | 1 131 668 214 |
+| Solde des engagements non couverts par des paiements au 31/12/2009 | (8) = (4) - (7) | 579 567 753 |
+| + |  | 579 567 753 |
+| AE reportées sur 2010 |  | 180 986 994 |
+| CP reportés sur 2010 |  | 13 295 656 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.

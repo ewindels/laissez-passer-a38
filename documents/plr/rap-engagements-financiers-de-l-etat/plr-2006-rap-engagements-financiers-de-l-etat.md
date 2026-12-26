@@ -911,20 +911,20 @@ Ces chiffres représentent la charge budgétaire en 2006 liée à la dette de l�
 <!-- tableau id=p033-t174 pages=33 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2006 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 39 028 600 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2006 |  |  |  |  |  |
-|  | 82 783 795 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2006 (*) |  |  |  | en 2006 (**) |  |
-|  |  |  |  |  | 39 028 600 000 |  |
-| Engagements sur | AE engagées | Total des | CP consommés | CP consommés | Total des CP | Solde des |
-| années antérieures non couverts par des paiements au 31/12/2005 | en 2006 | engagements réalisés au 31/12/2006 | en 2006 sur engagements antérieurs à 2006 | en 2006 sur engagements 2006 | consommés en 2006 | engagements non couverts par des paiements au 31/12/2006 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 38 945 816 205 | 38 945 816 205 | 0 | 38 941 337 157 | 38 941 337 157 | 4 479 048 |
-|  | AE reportées |  |  |  | CP reportés |  |
-|  | sur 2007 |  |  |  | sur 2007 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2006 (**) |  | 39 028 600 000 |
+| AE non affectées au 31/12/2006 |  | 82 783 795 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | (1) | 0 |
+| AE affectées non engagées au 31/12/2006 (*) AE engagées en 2006 | (2) | 38 945 816 205 |
+| Total des engagements réalisés au 31/12/2006 | (3) = (1) + (2) | 38 945 816 205 |
+| CP consommés en 2006 sur engagements antérieurs à 2006 | (4) | 0 |
+| CP consommés en 2006 sur engagements 2006 | (5) | 38 941 337 157 |
+| Total des CP consommés en 2006 | (6) = (4) + (5) | 38 941 337 157 |
+| Solde des engagements non couverts par des paiements au 31/12/2006 | (7) = (3) - (6) | 4 479 048 |
+| CP ouverts en 2006 (**) |  | 39 028 600 000 |
+| AE reportées sur 2007 |  |  |
+| CP reportés sur 2007 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS
@@ -2422,17 +2422,20 @@ La consommation réelle, observée en AE et CP sur le programme Epargne, est con
 <!-- tableau id=p087-t174 pages=87 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2006 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 1 420 000 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2006 |  |  |  |  |  |
-|  | -1 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2006 (*) |  |  |  | CP ouverts en 2006 (**) |  |
-|  |  |  |  |  | 1 420 000 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | AE engagées en 2006 | Total des engagements réalisés au 31/12/2006 | CP consommés en 2006 sur engagements antérieurs à 2006 | CP consommés en 2006 sur engagements 2006 | Total des CP consommés en 2006 | Solde des engagements non couverts par des paiements au 31/12/2006 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 1 420 000 001 | 1 420 000 001 | 0 | 1 420 000 001 | 1 420 000 001 | 0 |
-|  | AE reportées sur 2007 |  |  |  | CP reportés sur 2007 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2006 (**) |  | 1 420 000 000 |
+| AE non affectées au 31/12/2006 |  | -1 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | (1) | 0 |
+| AE affectées non engagées au 31/12/2006 (*) AE engagées en 2006 | (2) | 1 420 000 001 |
+| Total des engagements réalisés au 31/12/2006 | (3) = (1) + (2) | 1 420 000 001 |
+| CP consommés en 2006 sur engagements antérieurs à 2006 | (4) | 0 |
+| CP consommés en 2006 sur engagements 2006 | (5) | 1 420 000 001 |
+| Total des CP consommés en 2006 | (6) = (4) + (5) | 1 420 000 001 |
+| Solde des engagements non couverts par des paiements au 31/12/2006 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2006 (**) |  | 1 420 000 000 |
+| AE reportées sur 2007 |  |  |
+| CP reportés sur 2007 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.

@@ -424,18 +424,20 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 <!-- tableau id=p023-t173 pages=23 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 455 700 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2008 (*) |  |  |  | en 2008 (**) |  |
-|  |  |  |  |  | 455 700 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-|  | 455 700 000 | 455 700 000 | 0 | 428 190 815 | 428 190 815 | 27 509 185 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 455 700 000 |
+| AE non affectées au 31/12/2008 |  | 0 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) |  |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 455 700 000 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 455 700 000 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 428 190 815 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 428 190 815 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 27 509 185 |
+| CP ouverts en 2008 (**) |  | 455 700 000 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS
@@ -685,18 +687,20 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 <!-- tableau id=p035-t173 pages=35 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 27 300 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2008 (*) |  |  |  | en 2008 (**) |  |
-|  |  |  |  |  | 27 300 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-|  | 27 300 000 | 27 300 000 | 0 | 11 182 054 | 11 182 054 | 16 117 946 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 27 300 000 |
+| AE non affectées au 31/12/2008 |  | 0 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) |  |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 27 300 000 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 27 300 000 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 11 182 054 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 11 182 054 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 16 117 946 |
+| CP ouverts en 2008 (**) |  | 27 300 000 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS

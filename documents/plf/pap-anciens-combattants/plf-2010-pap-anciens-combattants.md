@@ -1072,21 +1072,19 @@ AU TITRE DE L’EXERCICE 2010
 <!-- tableau id=p037-t173 pages=37 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 183 905 470 |  |  | 164 972 454 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 19 225 016 | 147 364 778 | 11 606 330 | 141 088 448 | 152 694 778 | 19 142 220 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 12 142 220 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 7 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 183 905 470 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 164 972 454 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 19 225 016 |
+| AE demandées pour 2010 | (4) | 147 364 778 |
+| CP demandés sur AE antérieures à 2010* | (5) | 11 606 330 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 141 088 448 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 152 694 778 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 19 142 220 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 12 142 220 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 7 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant apparaissant par défaut dans la cellule « engagements sur années antérieures non couverts par des paiements au 31/12/2008 » dans Farandole est de 19 225 016 €. Il convient cependant de tenir compte du changement de périmètre constitué par le transfert des actions 2 & 3 du P167 vers le P212 de la mission défense, à hauteur de 9 237 058 €. Le solde de l’écart entre le montant inscrit en reste à payer au RAP 2008 et le montant, cohérent avec l’échéancier en ligne au programme, de 8 041 588 € s’explique par des retraits d’engagements antérieurs à 2009.
 <!-- /tableau -->

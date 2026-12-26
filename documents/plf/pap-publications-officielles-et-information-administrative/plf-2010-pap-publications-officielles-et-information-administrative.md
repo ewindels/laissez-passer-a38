@@ -917,21 +917,19 @@ Les cotisations employeurs sont de deux types pour le programme 623, comme pour 
 <!-- tableau id=p040-t173 pages=40 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 114 574 743 |  |  | 101 358 081 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 11 576 714 | 101 033 168 | 24 793 376 | 74 800 050 | 99 593 426 | 15 150 527 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 12 695 000 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 1 455 527 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 1 000 000 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 114 574 743 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 101 358 081 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 11 576 714 |
+| AE demandées pour 2010 | (4) | 101 033 168 |
+| CP demandés sur AE antérieures à 2010* | (5) | 24 793 376 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 74 800 050 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 99 593 426 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 15 150 527 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 12 695 000 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 1 455 527 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 1 000 000 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les restes à payer au 31/12/2010 concernent essentiellement les projets suivants : Le projet de regroupement des services et réaménagement des surfaces dont l'opération a été lancée en 2005. Son montant total estimé est de 10,3 M€. Les consommations en CP ont été de 0,7 M€ en 2008 et sont évaluées à 3 M€ en 2009, 1,85 M€ en 2010, 2,8 M€ en 2011, 0,9 M€ en 2012 et 1 M€ en 2013. Le projet de fiabilisation de courant dont l'opération a été lancée en 2006. Son montant total estimé est de 6,9 M€. Les consommations en CP ont été de 0,05 M€ en 2008 et sont estimées à 0,2 M€ en 2009, 3 M€ en 2010, 3,3 M€ en 2011 et le solde de 0,5 M€ en 2012. La création d'un monte-charge en cour industrielle dont l'opération d'un montant de 660 000 € doit se réaliser sur 2010. Il est prévu de consommer les CP à hauteur de 560 000 € en 2010 et le solde de 100 000 € en 2011.
 <!-- /tableau -->
@@ -1429,21 +1427,19 @@ Le taux du CAS Pension appliqué pour 2010 est de 62, 47% conformément à la ci
 <!-- tableau id=p064-t173 pages=64 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 94 651 056 |  |  | 95 480 018 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 15 341 360 | 98 394 255 | 14 512 398 | 78 760 381 | 93 272 779 | 19 633 874 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 3 104 885 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 2 041 765 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 14 487 224 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 94 651 056 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 95 480 018 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 15 341 360 |
+| AE demandées pour 2010 | (4) | 98 394 255 |
+| CP demandés sur AE antérieures à 2010* | (5) | 14 512 398 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 78 760 381 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 93 272 779 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 19 633 874 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 3 104 885 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 2 041 765 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 14 487 224 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les restes à payer au 31/12/2010 concernent essentiellement les projets suivants :
 <!-- /tableau -->

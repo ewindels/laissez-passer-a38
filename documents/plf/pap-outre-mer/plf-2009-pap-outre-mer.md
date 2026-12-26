@@ -671,21 +671,19 @@ Une enveloppe pour les prestations sociales de 716 000 € a été prévue pour 
 <!-- tableau id=p033-t173 pages=33 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 000 611 625 |  |  | 1 005 050 727 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 180 147 498 | 1 191 603 938 | 96 958 489 | 1 094 645 449 | 1 191 603 938 | 10 278 750 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 10 274 750 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 4 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 1 000 611 625 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 1 005 050 727 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 180 147 498 |
+| AE demandées pour 2009 | (4) | 1 191 603 938 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 96 958 489 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 1 094 645 449 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 1 191 603 938 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 10 278 750 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 10 274 750 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 4 000 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le chiffre de la 2ème colonne correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de la dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser au montant initial saisi informatiquement (abandon d’opérations, réalisation à moindre coût...).
 <!-- /tableau -->
@@ -1801,21 +1799,19 @@ Crédits de paiement de la génération CPER 2000-2006 :
 <!-- tableau id=p069-t173 pages=69 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 702 503 497 |  |  | 688 090 311 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 1 327 620 464 | 778 165 797 | 318 429 762 | 369 340 277 | 687 770 039 | 1 360 000 000 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 450 000 000 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 450 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 460 000 000 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 702 503 497 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 688 090 311 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 1 327 620 464 |
+| AE demandées pour 2009 | (4) | 778 165 797 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 318 429 762 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 369 340 277 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 687 770 039 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 1 360 000 000 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 450 000 000 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 450 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 460 000 000 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le chiffre de la 2ème colonne correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de la dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser au montant initial saisi informatiquement (abandon d’opérations, réalisation à moindre coût...).
 <!-- /tableau -->

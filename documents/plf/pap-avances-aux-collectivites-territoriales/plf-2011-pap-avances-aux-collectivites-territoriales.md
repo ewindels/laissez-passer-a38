@@ -489,20 +489,26 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 M€.
 <!-- tableau id=p025-t173 pages=25 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 6 800 000 |  |  | 6 800 000 |  |
-|  | 6 800 000 |  |  | 6 800 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * | AE demandées pour 2011 | CP demandés sur AE antérieures à 2011 ** | CP demandés sur AE nouvelles en 2011 | Total des CP demandés pour 2011 | Prévision du solde des engagements non couverts par des CP au 31/12/2011 |
-| (3) | (4) | (5) = (7) – (6) | (6) | (7) | (8) |
-| › 0 | 6 800 000 | 6 800 000 | 0 | 6 800 000 |  |
-| › 0 | 6 800 000 | 6 800 000 | 0 | 6 800 000 |  |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2011 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | Estimation des CP 2013 sur engagements non couverts au 31/12/2011 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2010 + reports 2009 vers 2010 | (1) | 6 800 000 |
+| + |  | 6 800 000 |
+| CP LFI 2010 + reports 2009 vers 2010 | (2) | 6 800 000 |
+| + |  | 6 800 000 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * | (3) | 0 |
+| + |  | 0 |
+| AE demandées pour 2011 | (4) | 6 800 000 |
+| + |  | 6 800 000 |
+| CP demandés sur AE antérieures à 2011 ** | (5) = (7) – (6) | 6 800 000 |
+| + |  | 6 800 000 |
+| CP demandés sur AE nouvelles en 2011 | (6) | 0 |
+| + |  | 0 |
+| Total des CP demandés pour 2011 | (7) | 6 800 000 |
+| + |  | 6 800 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2011 | (8) |  |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2011 | (9) |  |
+| Estimation des CP 2013 sur engagements non couverts au 31/12/2011 | (10) |  |
+| Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) |  |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.

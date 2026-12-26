@@ -366,19 +366,24 @@ ACTION n° 01 : Désendettement de l’État
 <!-- tableau id=p022-t184 pages=22 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0 |  |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2009 |  |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2009 (*) |  |  |  |  | CP ouverts en 2009 (**) |  |
-|  |  |  |  |  |  | 0 |  |
-|  |  |  |  |  |  | 0 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE engagées en 2009 | Écart entre AE LR et AE RAP | Total des engagements réalisés au 31/12/2009 | CP consommés en 2009 sur engagements antérieurs à 2009 | CP consommés en 2009 sur engagements 2009 | Total des CP consommés en 2009 | Solde des engagements non couverts par des paiements au 31/12/2009 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-|  | AE reportées sur 2010 |  |  |  |  | CP reportés sur 2010 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2009 (**) |  | 0 |
+| + |  | 0 |
+| AE non affectées au 31/12/2009 |  | 0 |
+| + |  | 0 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (1) |  |
+| AE affectées non engagées au 31/12/2009 (*) AE engagées en 2009 | (2) |  |
+| Écart entre AE LR et AE RAP | (3) |  |
+| Total des engagements réalisés au 31/12/2009 | (4) = (1)+(2)+(3) |  |
+| CP consommés en 2009 sur engagements antérieurs à 2009 | (5) = (7) - (6) |  |
+| CP consommés en 2009 sur engagements 2009 | (6) |  |
+| Total des CP consommés en 2009 | (7) |  |
+| Solde des engagements non couverts par des paiements au 31/12/2009 | (8) = (4) - (7) |  |
+| CP ouverts en 2009 (**) |  | 0 |
+| + |  | 0 |
+| AE reportées sur 2010 |  |  |
+| CP reportés sur 2010 |  |  |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.

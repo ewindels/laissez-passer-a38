@@ -470,21 +470,19 @@ A compter de 2008, l’ensemble des effectifs et des crédits du titre 2 de la m
 <!-- tableau id=p023-t173 pages=23 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 733 150 916 |  |  | 664 613 318 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 1 192 426 785 | 745 685 888 | 509 699 105 | 185 063 593 | 694 762 698 | 1 311 887 573 |
-|  |  |  |  |  | Estimation des CP 2009 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 507 109 994 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 322 937 305 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 481 840 274 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2007 + reports 2006 vers 2007 | (1) | 733 150 916 |
+| CP LFI 2007 + reports 2006 vers 2007 | (2) | 664 613 318 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (3) | 1 192 426 785 |
+| AE demandées pour 2008 | (4) | 745 685 888 |
+| CP demandés sur AE antérieures à 2008 * | (5) | 509 699 105 |
+| CP demandés sur AE nouvelles en 2008 | (6) | 185 063 593 |
+| Total des CP demandés pour 2008 | (7) = (5) + (6) | 694 762 698 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2008 | (8) | 1 311 887 573 |
+| Estimation des CP 2009 sur engagements non couverts au 31/12/2008 | (9) | 507 109 994 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 322 937 305 |
+| Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 481 840 274 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD et des régisseurs de police municipale font l’objet d’une consommation annuelle et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008.
 <!-- /tableau -->
@@ -1152,21 +1150,19 @@ L’ensemble des effectifs et des crédits de titre 2 de la mission « relations
 <!-- tableau id=p056-t173 pages=56 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 490 171 023 |  |  | 1 461 384 288 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 480 207 121 | 823 419 100 | 0 | 823 419 100 | 823 419 100 | 0 |
-|  |  |  |  |  | Estimation des CP 2009 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2007 + reports 2006 vers 2007 | (1) | 1 490 171 023 |
+| CP LFI 2007 + reports 2006 vers 2007 | (2) | 1 461 384 288 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (3) | 480 207 121 |
+| AE demandées pour 2008 | (4) | 823 419 100 |
+| CP demandés sur AE antérieures à 2008 * | (5) | 0 |
+| CP demandés sur AE nouvelles en 2008 | (6) | 823 419 100 |
+| Total des CP demandés pour 2008 | (7) = (5) + (6) | 823 419 100 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2008 | (8) | 0 |
+| Estimation des CP 2009 sur engagements non couverts au 31/12/2008 | (9) | 0 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 0 |
+| Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008. La prévision du solde des engagements non couverts par des CP au 31/12/2008 correspond par conséquent aux seules AE de la DRES restant à couvrir au titre de 2006 et 2007. Les AE au titre d’une année sont en effet couvertes par des CP selon un échéancier qui s’étale sur trois ans (42% la première année ; 35% la deuxième et 23% la troisième), conformément à l’article R4332-13 du Code général des collectivités territoriales dans la rédaction antérieure à la promulgation de la loi de finances pour 2008. Compte tenu du basculement de la DRES à compter de 2008 en prélèvement sur les recettes de l’Etat, les AE restant à couvrir au titre de 2006 et 2007 deviennent ainsi sans objet et seront supprimées ; les engagements correspondants seront repris par le prélèvement sur recettes.
 <!-- /tableau -->

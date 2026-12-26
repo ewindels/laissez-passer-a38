@@ -986,21 +986,19 @@ Les prestations versées au titre de la contribution aux transports des agents r
 <!-- tableau id=p042-t173 pages=42 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 441 265 641 |  |  | 449 988 612 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 14 059 773 | 488 957 704 | 12 421 080 | 468 136 624 | 480 557 704 | 13 736 802 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 8 242 081 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 4 807 881 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 686 840 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 441 265 641 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 449 988 612 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 14 059 773 |
+| AE demandées pour 2010 | (4) | 488 957 704 |
+| CP demandés sur AE antérieures à 2010* | (5) | 12 421 080 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 468 136 624 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 480 557 704 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 13 736 802 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 8 242 081 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 4 807 881 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 686 840 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échéancier est conçu à partir d’un montant de restes à payer de 14 059 773 € au 31 décembre 2008 relevant pour l’essentiel de l’action 4 « soutien » (dépenses informatiques et dépenses de fonctionnement courant) et de l’action 3 « lutte contre l’immigration irrégulière » (fonctionnement hôtelier des CRA, billetterie et prise en charge sanitaire et sociale des retenus). Les restes à payer au 31/10/2010 concernent essentiellement :
 <!-- /tableau -->
@@ -2089,21 +2087,19 @@ Source : Ministère de l’immigration, de l’intégration, de l’identité na
 <!-- tableau id=p084-t173 pages=84 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 75 674 410 |  |  | 75 674 410 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 1 193 988 | 79 845 000 | 489 600 | 79 355 400 | 79 845 000 | 1 193 988 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 716 393 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 417 896 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 59 699 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 75 674 410 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 75 674 410 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 1 193 988 |
+| AE demandées pour 2010 | (4) | 79 845 000 |
+| CP demandés sur AE antérieures à 2010* | (5) | 489 600 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 79 355 400 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 79 845 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 1 193 988 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 716 393 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 417 896 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 59 699 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échéancier est conçu à partir d’un montant de restes à payer de 1 193 988 € au 31 décembre 2008 relevant pour l’essentiel de dépenses de fonctionnement imputées sur l’ancienne action 15 « soutien ». Les restes à payer au 31/12/2010 relèvent essentiellement des modalités de mise en œuvre du dispositif relatif au "parcours de réussite professionnelle" (PARP). Ce dernier est destiné à soutenir, en complément des bourses de mérite, pendant les trois ans de leurs études supérieures, les meilleurs étudiants étrangers s'engageant dans un parcours universitaire professionnalisant. Il sera mis en place à partir de la rentrée scolaire 2009 à travers des conventions avec le CNOUS. Une convention d’un montant de  0,49 M€ a été conclue en 2009 pour la prise en charge de 100 étudiants. Un paiement de 50 % de la convention sera effectué au cours de l’exercice 2009. Pour 2010, il est anticipé une convention de 0,98 M€ au dernier quadrimestre 2010.
 <!-- /tableau -->

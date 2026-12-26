@@ -3829,18 +3829,21 @@ Consommation 2008 (synthèse)
 <!-- tableau id=p125-t174 pages=125 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 5 400 852 347 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 63 350 568 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2008 (*) |  |  |  | CP ouverts en 2008 (**) |  |
-|  | 231 822 |  |  |  | 5 421 012 015 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 208 021 559 | 5 337 269 957 | 5 545 291 516 | 5 323 093 038 | 25 386 624 | 5 348 479 662 | 196 811 854 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
-|  | 64 185 713 |  |  |  | 72 501 142 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 5 400 852 347 |
+| AE non affectées au 31/12/2008 |  | 63 350 568 |
+| AE affectées non engagées au 31/12/2008 (*) |  | 231 822 |
+| CP ouverts en 2008 (**) |  | 5 421 012 015 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 208 021 559 |
+| AE engagées en 2008 | (2) | 5 337 269 957 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 5 545 291 516 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 5 323 093 038 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 25 386 624 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 5 348 479 662 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 196 811 854 |
+| AE reportées sur 2009 |  | 64 185 713 |
+| CP reportés sur 2009 |  | 72 501 142 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS
