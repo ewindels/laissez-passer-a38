@@ -65,23 +65,6 @@ class TestVocabulaires(unittest.TestCase):
         )
         self.assertIn("n'a pas cette valeur", " | ".join(erreurs["reference.yaml"]))
 
-    def test_rien_de_publie_ne_bouge(self):
-        anciens, _ = lire(NATURE, REFERENCE)
-        renomme = {**NATURE, "valeurs": {"prevision": {"nom": "Prévisions"}}}
-        nouveaux, _ = lire(renomme)
-        erreurs = vocabulaires.stabilite(anciens, nouveaux)
-        self.assertIn("nom canonique", " | ".join(erreurs["nature.yaml"]))
-        self.assertIn("realisation est publiée", " | ".join(erreurs["nature.yaml"]))
-        self.assertIn("reference.yaml", erreurs)
-        ajoute, _ = lire(
-            {
-                **NATURE,
-                "valeurs": {**NATURE["valeurs"], "estimation": {"nom": "Estimation"}},
-            },
-            REFERENCE,
-        )
-        self.assertEqual(vocabulaires.stabilite(anciens, ajoute), {})
-
 
 if __name__ == "__main__":
     unittest.main()

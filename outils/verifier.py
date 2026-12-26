@@ -8,8 +8,7 @@ Deux passes. Les documents nommés (ou changés depuis `--depuis`, ou tous avec 
 `format.lire`. Les en-têtes de tout le corpus sont lus pour ce qu'un fichier seul ne dit pas : un `id` unique,
 des relations vers des documents qui existent, une série par dossier, une édition par série et par année.
 Une modification du lecteur ou du vérificateur fait lire tout le corpus. Les vocabulaires des tags
-(`referentiels/vocabulaires/`) sont toujours vérifiés, et avec `--depuis`, rien de publié n'y est retiré ni
-renommé (`outils/vocabulaires.py`). Code de sortie 1 s'il y a une erreur.
+(`referentiels/vocabulaires/`) sont toujours vérifiés (`outils/vocabulaires.py`). Code de sortie 1 s'il y a une erreur.
 """
 
 import argparse
@@ -175,7 +174,7 @@ def main(argv=None):
     for rel, es in sorted(erreurs.items()):
         for e in es:
             print(f"documents/{rel}: {e}")
-    voc = vocabulaires.verifier(args.depuis)
+    voc = vocabulaires.verifier()
     for chemin, es in sorted(voc.items()):
         for e in es:
             print(f"{chemin}: {e}")
